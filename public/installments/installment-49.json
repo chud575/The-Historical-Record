@@ -1,0 +1,590 @@
+{
+  "edition": "0.50",
+  "records": [
+    {
+      "id": "I49-001",
+      "event_date": "2026-05-01",
+      "publication_date": "2026-05-01",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Humanitarian Situation Report | 1 May 2026",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-1-may-2026",
+      "summary": "Funding shortfalls and service interruptions.",
+      "notes": "Highlights say over 10% funded, overview less than 10%; discrepancy unresolved.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-002",
+      "event_date": "2026-05-07",
+      "publication_date": "2026-05-07",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Humanitarian Situation Report | 7 May 2026",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-7-may-2026",
+      "summary": "Water and cargo access difficulties.",
+      "notes": "Selective source record; claims attributed; report date where applicable.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-003",
+      "event_date": "2026-05-08",
+      "publication_date": "2026-05-08",
+      "source": "UNICEF",
+      "kind": "Report",
+      "title": "UNICEF: State of Palestine Humanitarian Situation Report No. 47 – Reporting Period: 1 January to 31 March 2026",
+      "url": "https://www.un.org/unispal/document/unicef-state-of-palestine-humanitarian-situation-report-no-47-reporting-period-1-january-to-31-march-2026/",
+      "summary": "Quarterly child displacement and service assessment.",
+      "notes": "May publication of January–March data; HTML summary only.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-004",
+      "event_date": "2026-05-10",
+      "publication_date": "2026-05-10",
+      "source": "Reuters (syndicated)",
+      "kind": "Article",
+      "title": "Israeli strikes kill three people in Gaza, medics say, testing fragile ceasefire",
+      "url": "https://www.investing.com/news/world-news/israeli-strikes-in-gaza-kill-three-medics-say-testing-fragile-ceasefire-4674772",
+      "summary": "Renewed strikes; characterization of those targeted disputed.",
+      "notes": "Selective source record; claims attributed; report date where applicable.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-005",
+      "event_date": "2026-05-13",
+      "publication_date": "2026-05-13",
+      "source": "Reuters (syndicated)",
+      "kind": "Article",
+      "title": "Israel steps up attacks on Gaza since Iran truce, as military says Hamas rearming",
+      "url": "https://www.investing.com/news/world-news/israel-steps-up-attacks-on-gaza-since-iran-truce-as-military-says-hamas-rearming-4683739",
+      "summary": "Reports increased attacks and Israeli military allegation of Hamas rearming.",
+      "notes": "Selective source record; claims attributed; report date where applicable.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-006",
+      "event_date": "2026-05-14",
+      "publication_date": "2026-05-14",
+      "source": "Reuters",
+      "kind": "Article",
+      "title": "Gaza aid flotilla sets sail again after Israeli interceptions",
+      "url": "https://www.reuters.com/world/middle-east/gaza-aid-flotilla-sets-sail-again-after-israeli-interceptions-2026-05-14/",
+      "summary": "Flotilla departs Türkiye seeking to challenge blockade.",
+      "notes": "Indexed excerpt.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-007",
+      "event_date": "2026-05-15",
+      "publication_date": "2026-05-15",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Humanitarian Situation Report | 15 May 2026",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-15-may-2026",
+      "summary": "78% of tracked manifested cargo offloaded May 1–11; about half of Egypt aid trucks offloaded.",
+      "notes": "UN-tracked humanitarian cargo only.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-008",
+      "event_date": "2026-05-15",
+      "publication_date": "2026-05-15",
+      "source": "Board of Peace / United Nations",
+      "kind": "Primary document",
+      "title": "Implementation of UN Security Council Resolution 2803 (2025): Report of the Board of Peace through the Office of the High Representative for Gaza (S/2026/418)",
+      "url": "https://www.un.org/unispal/document/implementation-of-united-nations-security-council-resolution-2803-2025-report-of-the-board-of-peace-through-the-office-of-the-high-representative-for-gaza-s-2026-418/",
+      "summary": "First implementation report covers 17 November 2025–14 May 2026.",
+      "notes": "Implementing institution report, not independent evaluation.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-009",
+      "event_date": "2026-05-15",
+      "publication_date": "2026-05-15",
+      "source": "Palestinian presidency / United Nations",
+      "kind": "Statement",
+      "title": "Statement by H.E. Mr. Mahmoud Abbas on the 78th Anniversary of the Nakba",
+      "url": "https://www.un.org/unispal/document/statement-by-president-mahmoud-abbas-nakba78/",
+      "summary": "Abbas asserts 950,000 Palestinians uprooted.",
+      "notes": "Read by Riyad Mansour; count attributed, Arabic pending.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-010",
+      "event_date": "2026-05-17",
+      "publication_date": "2026-05-17",
+      "source": "The Times of Israel",
+      "kind": "Live update",
+      "title": "Netanyahu admits Israel taking more territory in Gaza: ‘We are tightening our grip on Hamas’",
+      "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-admits-israel-taking-more-territory-in-gaza-we-are-tightening-our-grip-on-hamas/",
+      "summary": "Netanyahu claims 60% control.",
+      "notes": "Not a surveyed boundary.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-011",
+      "event_date": "2026-05-19",
+      "publication_date": "2026-05-19",
+      "source": "US Treasury",
+      "kind": "Primary document",
+      "title": "Treasury Targets Flotilla Organizers and Muslim Brotherhood Networks Supporting Hamas",
+      "url": "https://home.treasury.gov/news/press-releases/sb0501",
+      "summary": "OFAC sanctions four people associated with flotilla and other actors.",
+      "notes": "Administrative designations; not judicial findings against all participants.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-012",
+      "event_date": "2026-05-19",
+      "publication_date": "2026-05-20",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Trump admin accuses Hamas of backing Gaza flotilla, sanctions activist and Muslim Brotherhood networks",
+      "url": "https://www.foxnews.com/politics/trump-admin-accuses-hamas-backing-gaza-flotilla-sanctions-activist-muslim-brotherhood-networks",
+      "summary": "Reports US sanctions and Samidoun’s denial.",
+      "notes": "Event May 19; publication May 20.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-013",
+      "event_date": "2026-05-20",
+      "publication_date": "2026-05-21",
+      "source": "ABC News",
+      "kind": "Article",
+      "title": "Global outcry after Israel's national security minister posts video appearing to flaunt harsh treatment of detained activists",
+      "url": "https://abcnews.com/International/global-outcry-after-israel-security-minister-posts-video/story?id=133179165",
+      "summary": "International and Israeli political condemnation of Ben-Gvir’s video.",
+      "notes": "Video posted May 20; reporting May 21; footage not audited.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-014",
+      "event_date": "2026-05-21",
+      "publication_date": "2026-05-21",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "Deported Gaza flotilla activists allege abuse while detained in Israel",
+      "url": "https://www.youtube.com/watch?v=ili9V0eqi_o",
+      "summary": "NBC channel upload reports activists’ allegations.",
+      "notes": "Metadata only; allegations not independently corroborated.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-015",
+      "event_date": "2026-05-21",
+      "publication_date": "2026-05-21",
+      "source": "United Nations",
+      "kind": "Meeting coverage",
+      "title": "Ceasefire, ‘Far from Perfect’, Remains Basis for Gaza Recovery, Speakers Tell Security Council amid Calls for Urgent, Full Implementation",
+      "url": "https://www.un.org/unispal/document/meeting-coverage-unsc-21may26/",
+      "summary": "Security Council hears ceasefire and reconstruction assessments.",
+      "notes": "Official summary, not verbatim.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-016",
+      "event_date": "2026-05-25",
+      "publication_date": "2026-05-25",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Humanitarian Situation Report | 25 May 2026",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-25-may-2026",
+      "summary": "Displacement, service constraints and insecurity.",
+      "notes": "Selective source record; claims attributed; report date where applicable.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-017",
+      "event_date": "2026-05-28",
+      "publication_date": "2026-05-28",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "Netanyahu says he directed Israeli military to take over 70% of Gaza",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/05/28/israeli-pm-netanyahu-says-he-directed-the-military-to-take-over-70-of-gaza/",
+      "summary": "Netanyahu announces directive to expand control to 70%; claims then-current 60%.",
+      "notes": "CNN Newsource; target not completed change.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-018",
+      "event_date": "2026-05-28",
+      "publication_date": "2026-05-28",
+      "source": "Reuters",
+      "kind": "Article",
+      "title": "Netanyahu directs Israeli forces to expand Gaza control to 70 percent",
+      "url": "https://www.reuters.com/world/middle-east/netanyahu-directs-israeli-forces-expand-gaza-control-70-percent-2026-05-28/",
+      "summary": "Announced 70% target; Reuters estimates 64% current effective control and 53% original ceasefire allocation.",
+      "notes": "Indexed excerpt; different measures, not independently surveyed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-019",
+      "event_date": "2026-05-28",
+      "publication_date": "2026-05-29",
+      "source": "CNN",
+      "kind": "Video",
+      "title": "Netanyahu says he directed Israeli military to take over 70% of Gaza",
+      "url": "https://www.youtube.com/watch?v=ON4xqAR4xzc",
+      "summary": "Original CNN video report on directive and Hamas objection.",
+      "notes": "May 29 upload; metadata only; not independent of CNN article.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I49-020",
+      "event_date": "2026-05-29",
+      "publication_date": "2026-05-29",
+      "source": "Reuters (syndicated)",
+      "kind": "Article",
+      "title": "Israeli push to take more of Gaza raises alarm as Hamas warns against escalation",
+      "url": "https://www.investing.com/news/world-news/hamas-calls-netanyahus-plan-to-expand-control-in-gaza-a-dangerous-escalation-4716967",
+      "summary": "Hamas and European objections to expansion announcement.",
+      "notes": "Attributed statements; no completed 70% control established.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+    }
+  ],
+  "collections": [
+    {
+      "collection": "The Land Through Time",
+      "date": "October 1993",
+      "title": "Map showing Israeli settlements established in the territories occupied in June 1967",
+      "notes": "UN Geospatial map 3070 Rev. 14; 1:700,000 approx. Catalogue checked, map image and rights not audited. Settlement locations not sovereign boundaries.",
+      "url": "https://digitallibrary.un.org/record/186853"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "October 1995",
+      "title": "Map showing Israeli settlements established in the territories occupied in June 1967",
+      "notes": "UN Geospatial map 3070 Rev. 16; 1:750,000 approx. Catalogue checked; image, legend and rights pending. No quantified comparison yet.",
+      "url": "https://digitallibrary.un.org/record/693289"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-05-15",
+      "title": "Mahmoud Abbas — Nakba anniversary statement",
+      "quote": "led to the uprooting of 950,000 Palestinians",
+      "notes": "Official English text read by Riyad Mansour. Historical count asserted, not independently confirmed; original Arabic pending.",
+      "url": "https://www.un.org/unispal/document/statement-by-president-mahmoud-abbas-nakba78/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-05-28",
+      "title": "Benjamin Netanyahu — proposed Gaza control expansion",
+      "quote": "first of all 70",
+      "notes": "Reported English translation of Hebrew remarks; directive, not completed territorial change; original audio pending.",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/05/28/israeli-pm-netanyahu-says-he-directed-the-military-to-take-over-70-of-gaza/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1998-12-14",
+      "title": "Audio Recording of President Clinton’s Remarks to the Palestine National Council and Other Palestinian Organizations in Gaza City",
+      "notes": "Clinton Library WHCA MP3 from cassette; 1:25:00 catalogue duration. Playback, completeness and rights pending.",
+      "url": "https://clinton.presidentiallibraries.us/items/show/117265"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-05-21",
+      "title": "Deported Gaza flotilla activists allege abuse while detained in Israel",
+      "notes": "Original NBC News upload; allegations attributed. Playback, duration and corroboration pending.",
+      "url": "https://www.youtube.com/watch?v=ili9V0eqi_o"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1948–2026",
+      "title": "CASE-011 — 1948 refugee estimates and return: what exactly was counted and proposed?",
+      "notes": "Preliminary. Distinguish refugee headcounts, relief recipients, descendants, displacement causes and legal claims. Resolution 194 paragraph 11 supports conditional return and compensation. UNCCP technical estimate 711,000 differs from Abbas's 950,000 claim; varying definitions may explain differences. Neither erases displacement; resolution is not an individual judicial ruling. Recover original scan, date, Israeli/Arab records, legal arguments and Jewish refugee histories separately.",
+      "url": "https://www.un.org/unispal/document/auto-insert-177019/",
+      "timeline": [
+        {
+          "date": "1948-12-11",
+          "detail": "Resolution 194 paragraph 11",
+          "url": "https://www.un.org/unispal/document/auto-insert-177019/"
+        },
+        {
+          "date": "Early UNCCP report (exact date pending)",
+          "detail": "Technical estimate of approximately 711,000; indexed excerpt only",
+          "url": "https://www.un.org/unispal/document/auto-insert-211411/"
+        },
+        {
+          "date": "1950-05-15",
+          "detail": "Secretariat working paper on paragraph 11",
+          "url": "https://www.un.org/unispal/document/auto-insert-211863/"
+        },
+        {
+          "date": "2026-05-15",
+          "detail": "Abbas's anniversary statement asserts 950,000",
+          "url": "https://www.un.org/unispal/document/statement-by-president-mahmoud-abbas-nakba78/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "date": "2026-05-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-05-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 record(s) indexed; further research pending",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-05-20",
+      "NBC News": "Pending research",
+      "ABC News": "1 record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-21",
+      "NBC News": "1 record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-05-22",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-23",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "2 record(s) indexed; further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2026-05-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-31",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    }
+  ]
+}
