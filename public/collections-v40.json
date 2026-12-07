@@ -42,21 +42,27 @@
       "date": "1950-04-27",
       "title": "Kenneth Younger — British recognition",
       "notes": "Official parliamentary transcript, recognition subject to qualifications. Audio not audited.",
-      "url": "https://hansard.parliament.uk/commons/1950-04-27/debates/47d8b05f-fad2-43e4-b280-76bdf92af88d/JordanAndIsrael%28GovernmentDecision%29"
+      "url": "https://hansard.parliament.uk/commons/1950-04-27/debates/47d8b05f-fad2-43e4-b280-76bdf92af88d/JordanAndIsrael%28GovernmentDecision%29",
+      "quote": "His Majesty's Government have decided to accord formal recognition to this union.",
+      "language": "English as recorded"
     },
     {
       "collection": "In Their Own Words",
       "date": "2025-07-07",
       "title": "Netanyahu — Palestinian self-government",
       "notes": "Press pool report, secondhand quotation; pool asks for verification against video.",
-      "url": "https://www.presidency.ucsb.edu/documents/pool-reports-july-7-2025"
+      "url": "https://www.presidency.ucsb.edu/documents/pool-reports-july-7-2025",
+      "quote": "I think the Palestinians should have all the powers to govern themselves, but none of the powers to threaten us.",
+      "language": "English as recorded"
     },
     {
       "collection": "In Their Own Words",
       "date": "2025-07-28",
       "title": "Guterres — diplomacy and peace",
       "notes": "Official as-delivered bilingual text; speaker assessment, not independent finding.",
-      "url": "https://www.un.org/sg/en/content/sg/statements/2025-07-28/secretary-generals-remarks-the-opening-segment-of-the-high-level-international-conference-for-the-peaceful-settlement-of-the-question-of-palestine-and-the"
+      "url": "https://www.un.org/sg/en/content/sg/statements/2025-07-28/secretary-generals-remarks-the-opening-segment-of-the-high-level-international-conference-for-the-peaceful-settlement-of-the-question-of-palestine-and-the",
+      "quote": "For decades, Middle East diplomacy has been far more process than peace.",
+      "language": "English excerpt of bilingual remarks"
     },
     {
       "collection": "Video & Audio Archive",
@@ -84,7 +90,47 @@
       "date": "1922–1994",
       "title": "Jordan and Israel: were territorial standards applied consistently?",
       "notes": "Preliminary case. British recognition of Jordanian union in 1950 warrants comparison, but Britain reserved Jerusalem sovereignty and final boundaries for both Jordan and Israel. Distinguish Transjordan independence from military annexation of West Bank. No verdict; wider international evidence needed.",
-      "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+      "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel",
+      "timeline": [
+        {
+          "date": "1922",
+          "detail": "Mandate Article 25 permitted separate arrangements east of the Jordan.",
+          "url": "https://www.un.org/unispal/document/auto-insert-201057/"
+        },
+        {
+          "date": "1946-05-25",
+          "detail": "Transjordan declared independence with British agreement; US recognition followed in 1949.",
+          "url": "https://history.state.gov/countries/jordan"
+        },
+        {
+          "date": "1949-04-03",
+          "detail": "Israel–Jordan armistice preserved future territorial claims.",
+          "url": "https://www.un.org/unispal/document/auto-insert-189953/"
+        },
+        {
+          "date": "1950-04-24",
+          "detail": "Jordanian Assembly adopted union, according to British statement.",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+        },
+        {
+          "date": "1950-04-27",
+          "detail": "Britain recognized union with reservations; also recognized Israel de jure with reservations.",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+        },
+        {
+          "date": "1967",
+          "detail": "Israel took control of West Bank; ICJ 2004 opinion describes resulting occupation.",
+          "url": "https://www.un.org/unispal/document/auto-insert-178825/"
+        },
+        {
+          "date": "1994-10-26",
+          "detail": "Peace treaty established bilateral boundary without prejudicing status of territories under Israeli military control since 1967.",
+          "url": "https://www.un.org/unispal/document/auto-insert-179122/"
+        }
+      ],
+      "support": "Britain’s 1950 recognition of Jordanian union is a concrete comparator for diplomatic treatment. The armistice did not establish final boundaries.",
+      "counterevidence": "Britain also recognized Israel de jure, reserving Jerusalem sovereignty and final boundaries for both. Independence east of the river and subsequent West Bank annexation are distinct. Earlier Jordanian control does not preclude the later legal characterization of occupation.",
+      "gaps": "Need Jordanian original Arabic law, Arab League and US responses, 1988 disengagement text, Israeli legal arguments and systematic comparative data."
     }
   ]
 }
