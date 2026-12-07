@@ -1,0 +1,577 @@
+{
+  "edition": "0.49",
+  "records": [
+    {
+      "id": "I48-003",
+      "event_date": "2026-04-01",
+      "publication_date": "2026-04-01",
+      "source": "UNRWA",
+      "kind": "Report",
+      "title": "UNRWA Situation Report #215 on the Humanitarian Crisis in the Gaza Strip and the Occupied West Bank, including East Jerusalem",
+      "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-215-humanitarian-crisis-gaza-strip-and-occupied-west",
+      "summary": "Reports deteriorating shelters; covers March 25–31.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-001",
+      "event_date": "2026-04-02",
+      "publication_date": "2026-04-02",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "OCHA Humanitarian Situation Report – 2 April 2026",
+      "url": "https://www.un.org/unispal/document/ocha-humanitarian-situation-report-2-april-2026/",
+      "summary": "OCHA reports supply constraints, cooking fuel shortages and displacement.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-002",
+      "event_date": "2026-04-02",
+      "publication_date": "2026-04-02",
+      "source": "Reuters",
+      "kind": "Article",
+      "title": "Hamas wants guarantees of Israeli troop withdrawal before disarmament talks, sources say",
+      "url": "https://www.reuters.com/world/middle-east/hamas-wants-guarantees-israeli-troop-withdrawal-before-disarmament-talks-sources-2026-04-02/",
+      "summary": "Anonymous sources describe sequencing dispute; no agreement established.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-004",
+      "event_date": "2026-04-10",
+      "publication_date": "2026-04-13",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Humanitarian Situation Report | 10 April 2026",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026",
+      "summary": "Report dated April 10, page dated April 13; aid constraints and West Bank displacement.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-005",
+      "event_date": "2026-04-13",
+      "publication_date": "2026-04-13",
+      "source": "Reuters (syndicated)",
+      "kind": "Article",
+      "title": "Israeli airstrikes kill four in Gaza following new ceasefire talks",
+      "url": "https://www.investing.com/news/world-news/israeli-fire-kills-three-in-gaza-following-new-ceasefire-talks-4609488",
+      "summary": "Deaths attributed to health officials; updated headline differs from URL.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-006",
+      "event_date": "2026-04-14",
+      "publication_date": "2026-04-15",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "US and Hamas hold first direct talks since Gaza truce as ceasefire process stalls",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/04/15/us-and-hamas-hold-first-direct-talks-since-gaza-truce-as-ceasefire-process-stalls/",
+      "summary": "April 14 meeting attributed to Hamas sources; reported April 15.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-007",
+      "event_date": "2026-04-15",
+      "publication_date": "2026-04-15",
+      "source": "ABC News",
+      "kind": "Video",
+      "title": "Settler violence against Palestinians intensifies in the West Bank",
+      "url": "https://abcnews.com/video/132074243/",
+      "summary": "Publisher description checked; no playback.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-008",
+      "event_date": "2026-04-16",
+      "publication_date": "2026-04-16",
+      "source": "ABC Australia",
+      "kind": "Article",
+      "title": "Palestinians fear Gaza is being forgotten as Iran war drags on",
+      "url": "https://www.abc.net.au/news/2026-04-16/palestinians-fear-gaza-is-being-forgotten-as-iran-war-drags-on/106565594",
+      "summary": "Displaced residents describe insecurity and inadequate shelters; Australian network.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-009",
+      "event_date": "2026-04-17",
+      "publication_date": "2026-04-17",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Humanitarian Situation Report | 17 April 2026",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-april-2026",
+      "summary": "37% reduction in UN and partner aid inflow; not necessarily all cargo.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-010",
+      "event_date": "2026-04-20",
+      "publication_date": "2026-04-20",
+      "source": "European Union / United Nations / World Bank",
+      "kind": "Press release",
+      "title": "Press release: Final Gaza Rapid Damage and Needs Assessment estimates $71.4 billion for recovery and reconstruction",
+      "url": "https://www.un.org/unispal/document/final-gaza-press-release-20apr26/",
+      "summary": "Ten-year needs estimate, not funds pledged or spent.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-011",
+      "event_date": "2026-04-20",
+      "publication_date": "2026-04-20",
+      "source": "Reuters (syndicated)",
+      "kind": "Article",
+      "title": "Board of Peace envoy says Gaza plan needs quick progress, Hamas talks ’not easy’",
+      "url": "https://www.investing.com/news/world-news/board-of-peace-envoy-says-gaza-plan-needs-quick-progress-hamas-talks-not-easy-4624200",
+      "summary": "Mladenov expresses optimism; no agreement inferred.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-012",
+      "event_date": "2026-04-22",
+      "publication_date": "2026-04-22",
+      "source": "ABC Australia",
+      "kind": "Article",
+      "title": "Gaza needs $US71 billion in next decade for recovery, UN and EU report finds",
+      "url": "https://www.abc.net.au/news/2026-04-22/gaza-strip-reconstruction-recovery-cost-israel-war-hamas/106587608",
+      "summary": "Coverage of April 20 assessment; Australian network.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-013",
+      "event_date": "2026-04-23",
+      "publication_date": "2026-04-24",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "OCHA Humanitarian Situation Report – 23 April 2026",
+      "url": "https://www.un.org/unispal/document/ocha-humanitarian-situation-report-23-april-2026/",
+      "summary": "925 movement obstacles reported; publication April 24.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-014",
+      "event_date": "2026-04-25",
+      "publication_date": "2026-04-25",
+      "source": "Fox News",
+      "kind": "Video",
+      "title": "Gaza holds FIRST ELECTIONS since Hamas takeover",
+      "url": "https://www.foxnews.com/video/6393869774112",
+      "summary": "36-second clip; publisher description conflates eligible voters and ballots cast; CEC provisional count 15,962 of 70,449.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-015",
+      "event_date": "2026-04-25",
+      "publication_date": "2026-04-25",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "Gaza holds first elections in 20 years amid stalled ceasefire process – but only in one city",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/04/25/gaza-holds-first-elections-in-20-years-amid-stalled-ceasefire-process-but-only-in-one-city/",
+      "summary": "Local vote in Deir al-Balah, not throughout Gaza.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-016",
+      "event_date": "2026-04-25",
+      "publication_date": "2026-04-25",
+      "source": "Associated Press",
+      "kind": "Article",
+      "title": "Palestinians vote in local elections in West Bank and part of Gaza",
+      "url": "https://apnews.com/article/75e9a23f30efaf567f1ac0c65cc9f320",
+      "summary": "Municipal voting; candidate restrictions and uncontested races.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-017",
+      "event_date": "2026-04-25",
+      "publication_date": "2026-04-25",
+      "source": "Central Elections Commission – Palestine",
+      "kind": "Statement",
+      "title": "The CEC: Polling Centers close their Doors in Deir al-Balah",
+      "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/5300/The-CEC-Polling-Centers-close-their-Doors-in-Deir-al-Balah.aspx",
+      "summary": "Provisional turnout 22.66%, 15,962 of 70,449 eligible; not final.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-018",
+      "event_date": "2026-04-28",
+      "publication_date": "2026-04-28",
+      "source": "United Nations",
+      "kind": "Briefing",
+      "title": "The situation in Gaza and the West Bank, including East Jerusalem, is steadily worsening",
+      "url": "https://www.un.org/unispal/document/security-council-briefing-delivered-by-asg-khiari-28apr26/",
+      "summary": "Khiari briefs Security Council on continued violence and stalled diplomacy.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    },
+    {
+      "id": "I48-019",
+      "event_date": "2026-04-30",
+      "publication_date": "2026-04-30",
+      "source": "Reuters (syndicated)",
+      "kind": "Article",
+      "title": "Israeli strikes kill four in Gaza, medics say, amid new ceasefire push",
+      "url": "https://www.investing.com/news/world-news/israeli-strikes-kill-four-in-gaza-medics-say-amid-new-ceasefire-push-4649770",
+      "summary": "Renewed strikes and talks; no immediate Israeli military comment.",
+      "notes": "Selective source record; claims attributed.",
+      "language": "English",
+      "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+    }
+  ],
+  "collections": [
+    {
+      "collection": "The Land Through Time",
+      "date": "1927",
+      "title": "Palestine / Survey of Palestine 1927",
+      "url": "https://www.nli.org.il/en/maps/NNL_ALEPH997009824688505171/NLI",
+      "notes": "Contemporary map catalogue. NLI identifies as public domain in Israel; credit Eran Laor collection. Exact image and legend not audited."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1934–1937",
+      "title": "Palestine compiled, drawn & printed by Survey of Palestine, 1934 ; revised January 1937",
+      "url": "https://www.nli.org.il/en/maps/NNL_ALEPH990023679370205171/NLI",
+      "notes": "Contemporary map, not the later Peel proposal. Public domain in Israel per NLI; acknowledge Eran Laor collection. Image not audited."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2000-07-25",
+      "title": "Bill Clinton — Camp David closing remarks",
+      "url": "https://clintonwhitehouse4.archives.gov/library/hot_releases/July_25_2000_3.html",
+      "notes": "Official transcript; mediator’s assessment, not proof of motives. Audio alignment pending.",
+      "quote": "Prime Minister Barak showed particular courage vision, and an understanding of the historical importance of this moment."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2001-01-27",
+      "title": "Israeli and Palestinian delegations — Taba",
+      "url": "https://www.un.org/unispal/document/auto-insert-202897/",
+      "notes": "Joint statement reproduced by UN; no final agreement. Original issued copy not acquired.",
+      "quote": "The sides declare that they have never been closer to reaching an agreement"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2000-07-11",
+      "title": "Photo-Op of President Clinton with Prime Minister Barak and Chairman Arafat at Camp David",
+      "url": "https://www.youtube.com/watch?v=OXnWGaxtqwA",
+      "notes": "Uploaded 2012-04-06, NAID 6037428, MT11751. Public domain per archive; courtesy William J. Clinton Presidential Library. Not private talks; no playback audit."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2000-07-05",
+      "title": "Pres. Clinton Announcing the Camp David Peace Accords (2000)(FOIA 2017-0234-F)",
+      "url": "https://www.youtube.com/watch?v=GrFG88G9eZY",
+      "notes": "Uploaded 2017-08-30, MT11727. Announced summit, not concluded accord. Public domain per publisher; courtesy William J. Clinton Presidential Library. Playback pending."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2000–2001",
+      "title": "Camp David and Taba: who rejected peace in 2000–2001?",
+      "url": "https://2001-2009.state.gov/p/nea/rls/22698.htm",
+      "notes": "Preliminary case; distinguish proposals, reservations, commitments and final agreement.",
+      "support": "Israeli MFA account says Barak urged the summit; Clinton praised his negotiating courage.",
+      "counterevidence": "Joint Camp David statement committed both parties to further talks; Taba joint statement reports progress but unresolved issues and political time constraints.",
+      "gaps": "Original maps, offer texts, reservations and records from both parties; Clinton Library says many records remain closed.",
+      "timeline": [
+        {
+          "date": "2000-07-05",
+          "detail": "Clinton announces summit",
+          "url": "https://www.youtube.com/watch?v=GrFG88G9eZY"
+        },
+        {
+          "date": "2000-07-25",
+          "detail": "Trilateral statement",
+          "url": "https://2001-2009.state.gov/p/nea/rls/22698.htm"
+        },
+        {
+          "date": "2000-07-25",
+          "detail": "Clinton closing remarks",
+          "url": "https://clintonwhitehouse4.archives.gov/library/hot_releases/July_25_2000_3.html"
+        },
+        {
+          "date": "2001-01-27",
+          "detail": "Taba joint statement and related documents",
+          "url": "https://www.un.org/unispal/document/auto-insert-202897/"
+        },
+        {
+          "date": "Archive finding aid",
+          "detail": "Camp David records, many closed",
+          "url": "https://www.clintonlibrary.gov/research/archives/finding-aids/2008-0729-f-middle-east-peace-process"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "date": "2026-04-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-04-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 selected record(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-15",
+      "NBC News": "Pending research",
+      "ABC News": "1 selected record(s); further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-20",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-04-21",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-22",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-23",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 selected record(s); further research pending",
+      "CNN": "1 selected record(s); further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2026-04-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-04-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-04-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    }
+  ]
+}
