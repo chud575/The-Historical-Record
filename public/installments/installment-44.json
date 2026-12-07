@@ -1,0 +1,651 @@
+{
+  "edition": "0.45",
+  "period": "2025-12",
+  "records": [
+    {
+      "id": "I44-001",
+      "event_date": "2025-12-02",
+      "publication_date": "2025-12-02",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "Death toll still rising in Gaza despite ceasefire",
+      "url": "https://www.youtube.com/watch?v=4pEZHl3xcXw",
+      "summary": "NBC reports continuing deaths attributed to Israeli strikes after the ceasefire.",
+      "notes": "Gaza health officials are the source of the figures; channel description only.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-002",
+      "event_date": "2025-12-03",
+      "publication_date": "2025-12-03",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Israel receives coffin believed to contain one of two remaining deceased hostages' bodies",
+      "url": "https://www.foxnews.com/world/israel-receives-coffin-believed-contain-one-two-remaining-deceased-hostages-bodies",
+      "summary": "Israel received remains pending forensic identification.",
+      "notes": "Identification not established at publication.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-003",
+      "event_date": "2025-12-04",
+      "publication_date": "2025-12-04",
+      "source": "ABC News",
+      "kind": "Liveblog entry",
+      "title": "Israel identifies returned remains as Thai national",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=127993926",
+      "summary": "ABC reported identification of returned hostage remains.",
+      "notes": "Shared mutable liveblog URL.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-004",
+      "event_date": "2025-12-04",
+      "publication_date": "2025-12-04",
+      "source": "ABC News",
+      "kind": "Liveblog entry",
+      "title": "Trump says ceasefire going 'well' despite clashes, Israeli strikes",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=127993926",
+      "summary": "Trump characterized the ceasefire positively despite continuing violence.",
+      "notes": "Political assessment; shared liveblog.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-005",
+      "event_date": "2025-12-05",
+      "publication_date": "2025-12-05",
+      "source": "ABC News",
+      "kind": "Liveblog entry",
+      "title": "US, allies preparing to announce transition to 2nd phase of Gaza peace plan in 'coming weeks'",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=127993926",
+      "summary": "Preparations for a transition were reported.",
+      "notes": "No completed transition established.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-006",
+      "event_date": "2025-12-07",
+      "publication_date": "2025-12-07",
+      "source": "ABC News",
+      "kind": "Liveblog entry",
+      "title": "Netanyahu reiterates opposition to Palestinian state",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=127993926",
+      "summary": "Netanyahu opposed Palestinian statehood at a joint press conference with Friedrich Merz.",
+      "notes": "Attributed policy position; shared liveblog.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-007",
+      "event_date": "2025-12-08",
+      "publication_date": "2025-12-08",
+      "source": "UN OCHA",
+      "kind": "Situation report",
+      "title": "OCHA: Gaza Humanitarian Response – Situation Report No. 41",
+      "url": "https://www.un.org/unispal/document/ocha-gaza-humanitarian-response-situation-report-no-41/",
+      "summary": "Flooding, food and clothing distributions.",
+      "notes": "Report date; information through December 7.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-008",
+      "event_date": "2025-12-11",
+      "publication_date": "2025-12-11",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "Palestinian baby dies of hypothermia as winter storms worsen Gaza’s humanitarian crisis",
+      "url": "https://kesq.com/news/national-world/cnn-world/2025/12/11/palestinian-baby-dies-of-hypothermia-as-winter-storms-worsen-gazas-humanitarian-crisis/",
+      "summary": "CNN reported the death of infant Rahaf Abu Jazar.",
+      "notes": "Family and Gaza health authorities attributed; independent medical verification pending.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-009",
+      "event_date": "2025-12-12",
+      "publication_date": "2025-12-12",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "Torrential rain brings more destruction to Gaza Strip",
+      "url": "https://www.youtube.com/watch?v=Uek4vDtvapA",
+      "summary": "Matt Bradley reports on severe weather affecting displaced Palestinians.",
+      "notes": "Publisher description only.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-010",
+      "event_date": "2025-12-13",
+      "publication_date": "2025-12-13",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Israel announces it killed one of the architects of the Oct 7 attacks",
+      "url": "https://www.foxnews.com/world/israel-announces-killed-one-architects-oct-7-attacks",
+      "summary": "Israel announced the killing of senior Hamas member Ra’ad Sa’ad.",
+      "notes": "Role in October 7 attributed to Israeli officials.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-011",
+      "event_date": "2025-12-18",
+      "publication_date": "2025-12-18",
+      "source": "UN OCHA",
+      "kind": "Situation report",
+      "title": "Humanitarian Situation Update #349 | Gaza Strip",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-349-gaza-strip",
+      "summary": "OCHA reports extensive storm flooding, access constraints and changes to food rations.",
+      "notes": "Report date.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-012",
+      "event_date": "2025-12-19",
+      "publication_date": "2025-12-19",
+      "source": "IPC",
+      "kind": "Technical assessment",
+      "title": "Gaza Strip: Acute Food Insecurity Situation for 16 October - 30 November 2025 and Projection for 1 December 2025 - 15 April 2026",
+      "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1159820/",
+      "summary": "Food access improved; around 1.6 million projected in Crisis or worse.",
+      "notes": "Area-level famine classification distinct from household Catastrophe; same-day correction to fatality figures; no PDF audit.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-013",
+      "event_date": "2025-12-19",
+      "publication_date": "2025-12-19",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "Gaza no longer in famine, says global hunger watchdog, after influx of aid following ceasefire",
+      "url": "https://ktvz.com/news/national-world/cnn-world/2025/12/19/gaza-no-longer-in-famine-says-global-hunger-watchdog-after-influx-of-aid-following-ceasefire/",
+      "summary": "CNN reported that no areas were classified in famine.",
+      "notes": "Household hunger remains; syndicated bylines.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-014",
+      "event_date": "2025-12-19",
+      "publication_date": "2025-12-19",
+      "source": "UN Secretary-General",
+      "kind": "Press encounter",
+      "title": "Secretary-General’s press encounter on Gaza",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2025-12-19/secretary-generals-press-encounter-gaza",
+      "summary": "Guterres welcomed progress but warned gains were fragile.",
+      "notes": "Official text; playback unaudited.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-015",
+      "event_date": "2025-12-23",
+      "publication_date": "2025-12-23",
+      "source": "NBC News",
+      "kind": "Retrospective video",
+      "title": "2025: A year of conflict, famine and truce in Gaza",
+      "url": "https://www.youtube.com/watch?v=WuWNaJEbbC8",
+      "summary": "Richard Engel reviews the year.",
+      "notes": "Publication date; retrospective, not one event.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-016",
+      "event_date": "2025-12-29",
+      "publication_date": "2025-12-29",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "LIVE: Trump and Netanyahu meet to discuss Gaza and Iran tensions | NBC News",
+      "url": "https://www.youtube.com/watch?v=WpDntpTGMjI",
+      "summary": "Network live coverage of the Mar-a-Lago meeting.",
+      "notes": "Expected agenda, not verified outcome; duplicate stream excluded.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-017",
+      "event_date": "2025-12-29",
+      "publication_date": "2025-12-29",
+      "source": "Fox News",
+      "kind": "Video",
+      "title": "WATCH: Trump, Netanyahu take questions following meeting",
+      "url": "https://www.foxnews.com/video/6387044475112",
+      "summary": "Joint press conference about the ceasefire and regional issues.",
+      "notes": "Catalogue duration 26:48; playback pending.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-018",
+      "event_date": "2025-12-29",
+      "publication_date": "2025-12-29",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "Takeaways from Trump and Netanyahu’s meeting in Florida",
+      "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/12/29/takeaways-from-trump-and-netanyahus-meeting-in-florida/",
+      "summary": "CNN analysis found no clear Gaza plan progress.",
+      "notes": "Attributed analysis.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-019",
+      "event_date": "2025-12-29",
+      "publication_date": "2025-12-29",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "Donald Trump And Benjamin Netanyahu To Discuss Phase Two Of Gaza Ceasefire; Volodymyr Zelenskyy Says Peace Plan Proposes That U.S. Guarantees Ukrainian Security For 15 Years; Round One Of Voting Ends In First Election Since 2021 Coup; Bulgaria To Introduce Euro On January 1.",
+      "url": "https://transcripts.cnn.com/show/ctw/date/2025-12-29/segment/02",
+      "summary": "Connect the World previewed discussions.",
+      "notes": "Multi-topic rush transcript; indexed excerpt only.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-020",
+      "event_date": "2025-12-30",
+      "publication_date": "2025-12-30",
+      "source": "Israel Ministry of Foreign Affairs",
+      "kind": "Official statement",
+      "title": "Israel’s Foreign Ministry responds to joint statement by UK-led group of countries on Gaza humanitarian situation",
+      "url": "https://www.un.org/unispal/document/israels-foreign-ministry-responds-to-joint-statement-by-uk-led-group-of-countries-on-gaza-humanitarian-situation-non-un-document/",
+      "summary": "Israel rejected criticism, emphasized improved humanitarian conditions and Hamas disarmament.",
+      "notes": "Official social-media statement reproduced by UN; claims attributed.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-021",
+      "event_date": "2025-12-30",
+      "publication_date": "2025-12-30",
+      "source": "Ten foreign ministers",
+      "kind": "Joint statement",
+      "title": "The Gaza humanitarian response",
+      "url": "https://www.un.org/unispal/document/the-gaza-humanitarian-response-joint-statement-of-the-foreign-ministers-of-canada-denmark-finland-france-iceland-japan-norway-sweden-switzerland-and-the-united-kingdom-non-un-document/",
+      "summary": "Ten governments warned of consequences of NGO deregistration.",
+      "notes": "UN reproduction dates statement Dec 30; ABC reports Dec 31.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-022",
+      "event_date": "2025-12-30",
+      "publication_date": "2025-12-30",
+      "source": "ABC News",
+      "kind": "Liveblog entry",
+      "title": "Doctors Without Borders warns of 'devastating consequences' for Palestinians if Israel halts operations",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=128744658",
+      "summary": "MSF warned of humanitarian impact.",
+      "notes": "Conditional warning; shared mutable liveblog.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-023",
+      "event_date": "2025-12-31",
+      "publication_date": "2025-12-31",
+      "source": "ABC News",
+      "kind": "Liveblog entry",
+      "title": "Foreign ministers from 10 countries urge Israel to allow NGO work",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=128744658",
+      "summary": "ABC reported objections to planned suspension of 37 NGOs.",
+      "notes": "Report date; planned not actual cessation.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    },
+    {
+      "id": "I44-024",
+      "event_date": "2025-12-31",
+      "publication_date": "2025-12-31",
+      "source": "IASC",
+      "kind": "Joint statement",
+      "title": "Revoke planned international NGO ban, humanitarian leaders urge Israeli authorities",
+      "url": "https://www.un.org/unispal/document/iasc-statement-31dec25/",
+      "summary": "Humanitarian leaders urged reconsideration of planned restrictions.",
+      "notes": "Advocacy and forecast; not a judicial determination.",
+      "language": "English",
+      "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+    }
+  ],
+  "collections_added": [
+    {
+      "collection": "The Land Through Time",
+      "date": "1945 (data); 1947/1950 publications",
+      "title": "Palestine land ownership by sub-districts (1945)",
+      "url": "https://digitallibrary.un.org/record/692512?v=%5B%27pdf%27%5D",
+      "notes": "UN map 94(b); Arab, Jewish and public land ownership by district. Original report A/AC.14/32 dated 11 November 1947. Image, boundaries and numeric labels unaudited; ownership is distinct from sovereignty; rights unestablished, link only."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1945",
+      "title": "Maps, plans, restorations, etc. Palestine map, Ordinance Survey, 1945",
+      "url": "https://www.loc.gov/pictures/resource/matpc.12336/",
+      "notes": "Library of Congress catalogue matpc 12336. Image, boundaries and rights unaudited; link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-12-19",
+      "title": "António Guterres — IPC assessment",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2025-12-19/secretary-generals-press-encounter-gaza",
+      "quote": "Famine has been pushed back.",
+      "language": "English as published",
+      "notes": "Official press encounter text. He immediately warned of fragile gains; playback pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-12-07",
+      "title": "Netanyahu — opposition to Palestinian statehood",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=127993926",
+      "quote": "They already had a state in Gaza, a de facto state",
+      "language": "English as published; speech alignment pending",
+      "notes": "Contemporary reported quotation; political characterization, not legal recognition of sovereignty. Full speech unaudited."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1993-09-13",
+      "title": "Signing of the Israeli-Palestinian Declaration of Principles",
+      "url": "https://clinton.presidentiallibraries.us/items/show/16037",
+      "notes": "Clinton Presidential Library official WHTV recording, 1:10:16, MT01142–44. Upload Aug 21, 2012 (https://www.youtube.com/watch?v=T8CFL6gHgxI). US public domain per publisher; credit Courtesy; William J. Clinton Presidential Library. Playback and languages pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1993-09-13",
+      "title": "Audio Recording of President Clinton's Remarks at the Signing Ceremony for the Israeli-Palestinian Declaration of Principles 9/13/1993",
+      "url": "https://clinton.presidentiallibraries.us/items/show/114597",
+      "notes": "Clinton Digital Library; WHCA cassette digitized as MP3; catalogue duration 1:16:00; original audio, content and rights not audited."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2025-12-29",
+      "title": "WATCH: Trump, Netanyahu take questions following meeting",
+      "url": "https://www.foxnews.com/video/6387044475112",
+      "notes": "Fox News clip; catalogue duration 26:48; playback and completeness unaudited; link only."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1945–1947",
+      "title": "Does private land ownership establish political sovereignty?",
+      "url": "https://www.un.org/unispal/document/auto-insert-185393/",
+      "notes": "Preliminary documentary comparison; no verdict. Distinguish cadastral ownership, public land, sovereignty and partition.",
+      "support": "1945 district statistics are relevant to the distribution of privately held land and property claims.",
+      "counterevidence": "Resolution 181 proposed boundaries separately from ownership and included restrictions on expropriation with compensation. Adoption did not ensure implementation.",
+      "gaps": "Need original Village Statistics tables, Ottoman tenure definitions, ownership records, both subcommittee positions, later land laws, and claims about confiscation and compensation.",
+      "timeline": [
+        {
+          "date": "1945",
+          "detail": "Land statistics",
+          "url": "https://digitallibrary.un.org/record/692512?v=%5B%27pdf%27%5D"
+        },
+        {
+          "date": "1947-11-11",
+          "detail": "Sub-Committee 2 report",
+          "url": "https://digitallibrary.un.org/record/602367"
+        },
+        {
+          "date": "1947-11-29",
+          "detail": "Resolution 181",
+          "url": "https://www.un.org/unispal/document/auto-insert-185393/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "date": "2025-12-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-02",
+      "NBC News": "1 direct record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 direct record(s) indexed; further research pending",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-04",
+      "NBC News": "Pending research",
+      "ABC News": "2 direct record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-12-05",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-07",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 syndicated record(s) indexed; further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-12",
+      "NBC News": "1 direct record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 direct record(s) indexed; further research pending",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 syndicated record(s) indexed; further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-12-20",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-21",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-22",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-23",
+      "NBC News": "1 direct record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-12-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-12-29",
+      "NBC News": "1 direct record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "1 direct record(s) indexed; further research pending",
+      "CNN": "1 direct record(s) indexed; 1 syndicated record(s) indexed; further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2025-12-30",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-12-31",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    }
+  ],
+  "limitations": "Condensed publication copy; indexed source metadata only; no playback, original-version, PDF or map-image audit."
+}
