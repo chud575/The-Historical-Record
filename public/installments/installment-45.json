@@ -1,0 +1,724 @@
+{
+  "edition": "0.46",
+  "period": "2026-01",
+  "records": [
+    {
+      "id": "I45-001",
+      "event_date": "2026-01-03",
+      "publication_date": "2026-01-03",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Gaza Humanitarian Response | Situation Report No. 58",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-58",
+      "summary": "Partners reported enough stock for full minimum-calorie rations; rains harmed water infrastructure.",
+      "notes": "As of Jan 2; supply target not universal receipt; UN repost Jan 5.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-002",
+      "event_date": "2026-01-06",
+      "publication_date": "2026-01-06",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Gaza Humanitarian Response | Situation Report No. 59",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-59",
+      "summary": "Initial full-ration distribution and health-service expansion.",
+      "notes": "As of Jan 5; preliminary figures.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-003",
+      "event_date": "2026-01-09",
+      "publication_date": "2026-01-09",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Gaza Humanitarian Response | Situation Report No. 60",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-60",
+      "summary": "Emergency shelter assistance amid storms and violence.",
+      "notes": "As of Jan 8; rocket launch reported, not independently established.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-004",
+      "event_date": "2026-01-13",
+      "publication_date": "2026-01-13",
+      "source": "Reuters",
+      "kind": "Article",
+      "title": "Six dead as Gaza's displaced struggle to hold ground in torrential rain",
+      "url": "https://www.reuters.com/business/environment/six-dead-gazas-displaced-struggle-hold-ground-torrential-rain-2026-01-13/",
+      "summary": "Reports flooding and unsafe shelter.",
+      "notes": "Indexed headline and summary.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-005",
+      "event_date": "2026-01-14",
+      "publication_date": "2026-01-14",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Trump envoy warns Hamas of 'serious consequences' as administration launches Phase 2 of Gaza plan",
+      "url": "https://www.foxnews.com/politics/trump-envoy-warns-hamas-serious-consequences-admin-launches-phase-two-gaza-plan",
+      "summary": "Witkoff announces phase two and demands final hostage return.",
+      "notes": "Announcement, not completed implementation.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-006",
+      "event_date": "2026-01-14",
+      "publication_date": "2026-01-14",
+      "source": "ABC News",
+      "kind": "Video",
+      "title": "Gaza entering phase 2 of ceasefire plan, Trump envoy says",
+      "url": "https://abcnews.com/video/129209771/",
+      "summary": "Network correspondents discuss announcement.",
+      "notes": "Description only.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-007",
+      "event_date": "2026-01-14",
+      "publication_date": "2026-01-14",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Humanitarian Situation Update #353 | Gaza Strip",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-353-gaza-strip",
+      "summary": "Flood exposure, improved food deliveries and continuing obstacles.",
+      "notes": "Report date.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-008",
+      "event_date": "2026-01-15",
+      "publication_date": "2026-01-15",
+      "source": "US Government Publishing Office",
+      "kind": "Primary document",
+      "title": "Statement on the Implementation of the Second Phase of the Cease-Fire Agreement Between Hamas and Israel",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600030/html/DCPD-202600030.htm",
+      "summary": "Trump endorses technocratic administration and demands disarmament.",
+      "notes": "Official statement, not outcome.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-009",
+      "event_date": "2026-01-16",
+      "publication_date": "2026-01-16",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Gaza Humanitarian Response | Situation Report No. 62",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-62",
+      "summary": "Storms affect displacement sites and disrupt shelter.",
+      "notes": "Report period Jan 12–15.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-010",
+      "event_date": "2026-01-19",
+      "publication_date": "2026-01-19",
+      "source": "ABC News",
+      "kind": "Article",
+      "title": "Trump's Board of Peace faces headwinds from allies as mandate appears broader than Gaza",
+      "url": "https://abcnews.com/Politics/trumps-board-peace-faces-headwinds-allies-mandate-appears/story?id=129349747",
+      "summary": "Concerns over the proposed organization's broader remit.",
+      "notes": "Draft charter, not final text.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-011",
+      "event_date": "2026-01-19",
+      "publication_date": "2026-01-19",
+      "source": "ICRC",
+      "kind": "Article",
+      "title": "Gaza: Severe winter conditions compound humanitarian crisis for displaced Palestinians",
+      "url": "https://www.icrc.org/en/article/gaza-severe-winter-conditions-compound-humanitarian-crisis-displaced-palestinians",
+      "summary": "Repeated displacement and dangerous shelter conditions.",
+      "notes": "Institutional assessment.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-012",
+      "event_date": "2026-01-20",
+      "publication_date": "2026-01-20",
+      "source": "ABC News",
+      "kind": "Video",
+      "title": "Israel begins to demolish UNRWA buildings in East Jerusalem",
+      "url": "https://www.youtube.com/watch?v=oX2cmNR9RfA",
+      "summary": "ABC analyst discusses demolition and international law.",
+      "notes": "Network metadata only.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-013",
+      "event_date": "2026-01-20",
+      "publication_date": "2026-01-20",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "Israel starts demolishing UN agency headquarters in East Jerusalem after ban",
+      "url": "https://kvia.com/news/us-world/cnn-world/2026/01/20/israel-starts-demolishing-un-agency-headquarters-in-east-jerusalem-after-ban/",
+      "summary": "Demolition and competing statements.",
+      "notes": "Tal Shalev, CNN, via KVIA.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-014",
+      "event_date": "2026-01-20",
+      "publication_date": "2026-01-20",
+      "source": "United Nations",
+      "kind": "Official briefing",
+      "title": "Noon briefing of 20 January 2026",
+      "url": "https://www.un.org/sg/en/content/highlight/2026-01-20.html",
+      "summary": "UN condemns demolition and asserts immunity.",
+      "notes": "Institutional position, not parcel title judgment.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-015",
+      "event_date": "2026-01-20",
+      "publication_date": "2026-01-20",
+      "source": "ABC News Australia",
+      "kind": "Article",
+      "title": "Israeli authorities begin demolishing former UNRWA compound in East Jerusalem",
+      "url": "https://www.abc.net.au/news/2026-01-20/israel-demolish-united-nations-headquarters-jerusalem/106250826",
+      "summary": "Israeli ownership and non-immunity claims and UNRWA objections.",
+      "notes": "Australian ABC, not US network; updated Jan 21.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-016",
+      "event_date": "2026-01-21",
+      "publication_date": "2026-01-21",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "Video Investigation: How the Israeli military responds to allegations of abuses in Gaza",
+      "url": "https://www.youtube.com/watch?v=kO4YWrYxm3s",
+      "summary": "NBC tracks military responses to allegations.",
+      "notes": "Retrospective investigation; description only.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-017",
+      "event_date": "2026-01-21",
+      "publication_date": "2026-01-21",
+      "source": "UNRWA",
+      "kind": "Official statement",
+      "title": "UNRWA Commissioner-General: Israel’s Claims Over Sheikh Jarrah Compound Are False, Illegal, and a Violation of International Law",
+      "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-israels-claims-over-sheikh-jarrah",
+      "summary": "UNRWA disputes Israeli ownership; says leased from Jordan in 1952.",
+      "notes": "Lease and title not inspected.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-018",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "How Gaza fits into Trump's 'Board of Peace'",
+      "url": "https://www.youtube.com/watch?v=9bozz1xi69g",
+      "summary": "Davos proposals contrasted with ongoing hardship.",
+      "notes": "Description only.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-019",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "LIVE: President Trump launches 'Board of Peace' charter | NBC News",
+      "url": "https://www.youtube.com/watch?v=sd1B_hLjxdY",
+      "summary": "Davos charter ceremony.",
+      "notes": "Metadata only.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-020",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "ABC News",
+      "kind": "Article",
+      "title": "Trump hosts signing ceremony for Board of Peace in Davos despite reservations from key allies",
+      "url": "https://abcnews.com/Politics/trump-plans-signing-ceremony-board-peace-davos-despite/story?id=129427679%5C",
+      "summary": "Signing and European reservations.",
+      "notes": "Indexed URL includes encoded backslash.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-021",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "ABC News",
+      "kind": "Article",
+      "title": "Jared Kushner lays out Trump-backed 'master plan' for post-war Gaza",
+      "url": "https://www-cdn.abcnews.com/Politics/jared-kushner-lays-trump-backed-master-plan-post/story?id=129461124",
+      "summary": "Proposed development program and renderings.",
+      "notes": "Proposal not completed construction.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-022",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Countries that signed Trump's Gaza Board of Peace charter",
+      "url": "https://www.foxnews.com/politics/countries-signed-trumps-gaza-board-peace-charter/",
+      "summary": "Delegations called to signing stage.",
+      "notes": "Stage participants not necessarily total membership.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-023",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "White House",
+      "kind": "Official statement",
+      "title": "President Trump Ratifies Board of Peace in Historic Ceremony, Opening Path to Hope and Dignity for Gazans",
+      "url": "https://www.whitehouse.gov/releases/2026/01/president-trump-ratifies-board-of-peace-in-historic-ceremony-opening-path-to-hope-and-dignity-for-gazans/",
+      "summary": "Announces ratification and stated objectives.",
+      "notes": "Official promotional headline retained, not endorsed.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-024",
+      "event_date": "2026-01-23",
+      "publication_date": "2026-01-23",
+      "source": "NBC News",
+      "kind": "Video",
+      "title": "NBC News investigates alleged incidents of wrongdoing by the IDF in Gaza",
+      "url": "https://www.youtube.com/watch?v=ub6XnJmTbo4",
+      "summary": "Follow-up on NBC investigation.",
+      "notes": "Related to Jan 21 report, not independent corroboration; description only.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-025",
+      "event_date": "2026-01-26",
+      "publication_date": "2026-01-26",
+      "source": "ABC News",
+      "kind": "Article",
+      "title": "Body of last remaining hostage retrieved from Gaza, Israel says",
+      "url": "https://abcnews.com/International/body-remaining-hostage-retrieved-gaza-israel/story?id=129566821",
+      "summary": "Ran Gvili's remains identified; competing ceasefire accounts.",
+      "notes": "ABC 843 days, Fox 842; count conventions not resolved.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-026",
+      "event_date": "2026-01-26",
+      "publication_date": "2026-01-26",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Israel confirms recovery of last hostage's remains from Gaza",
+      "url": "https://www.foxnews.com/world/israel-confirms-recovery-last-hostages-remains-from-gaza.amp",
+      "summary": "Recovery and conditional Rafah reopening.",
+      "notes": "Updated Jan 26; original snapshot unavailable.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-027",
+      "event_date": "2026-01-26",
+      "publication_date": "2026-01-26",
+      "source": "CNN (syndicated)",
+      "kind": "Article",
+      "title": "Israel recovers body of last hostage in Gaza",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/01/26/israel-recovers-body-of-last-hostage-in-gaza/",
+      "summary": "Final deceased Israeli hostage recovered.",
+      "notes": "Tal Shalev and Billy Stockwell, CNN via KESQ.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-028",
+      "event_date": "2026-01-27",
+      "publication_date": "2026-01-27",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN.com - Transcripts",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2026-01-27/segment/20",
+      "summary": "CNN Newsroom discusses recovery and Rafah uncertainty.",
+      "notes": "Generic archive title, not on-air headline; excerpt only.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-029",
+      "event_date": "2026-01-29",
+      "publication_date": "2026-01-29",
+      "source": "ICRC",
+      "kind": "Official statement",
+      "title": "Release and transfer operations under ceasefire agreement completed",
+      "url": "https://blogs.icrc.org/ilot/2026/01/29/release-and-transfer-operations-under-ceasefire-agreement-completed/",
+      "summary": "ICRC announces completion of its transfer operation.",
+      "notes": "Not all ceasefire obligations.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    },
+    {
+      "id": "I45-030",
+      "event_date": "2026-01-30",
+      "publication_date": "2026-01-30",
+      "source": "OCHA",
+      "kind": "Report",
+      "title": "Gaza Humanitarian Response | Situation Report No. 65",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-65",
+      "summary": "Israel announces limited bidirectional Rafah pedestrian movement from Feb 1.",
+      "notes": "Future reopening not verified here.",
+      "language": "English",
+      "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+    }
+  ],
+  "collections_added": [
+    {
+      "collection": "The Land Through Time",
+      "date": "6th century CE; photo c. 1900–1920",
+      "title": "Maps, plans, restorations, etc. Mosaic map of Palestine found at Madeba",
+      "url": "https://www.loc.gov/item/2019691678/",
+      "notes": "Library of Congress, American Colony Photo Department. Byzantine religious geography, not a sovereign boundary survey. Photo not visually audited; no known restrictions on publication per LOC."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "6th century CE; reproduction before 1899",
+      "title": "Reproduction of Madaba mosaic map",
+      "url": "https://www.si.edu/object/archives/sova-naa-ms281099",
+      "notes": "Smithsonian NAA.MS281099; linen paper reproduction acquired in Jerusalem in 1899; contact archive for rights. Not an ancient original."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-01-15",
+      "title": "Donald Trump — second phase announcement",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600030/html/DCPD-202600030.htm",
+      "notes": "Official written English statement. Political announcement, not full implementation.",
+      "quote": "we have officially entered the next phase of Gaza's 20-point peace plan."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-01-21",
+      "title": "Philippe Lazzarini — disputed Sheikh Jarrah property claim",
+      "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-israels-claims-over-sheikh-jarrah",
+      "notes": "Official statement; contested claim. UNRWA says leased from Jordan since 1952; Israeli Foreign Ministry claims state ownership; no title documents checked.",
+      "quote": "There has never been a transfer of property."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-01-22",
+      "title": "LIVE: President Trump launches 'Board of Peace' charter | NBC News",
+      "url": "https://www.youtube.com/watch?v=sd1B_hLjxdY",
+      "notes": "NBC original upload; duration, completeness and playback unverified; link only."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-01-20",
+      "title": "UNRWA, Palestine, Syria, & other topics - Daily Press Briefing (20 January 2026) | United Nations",
+      "url": "https://www.youtube.com/watch?v=h5_m1j4eku4",
+      "notes": "Official UN recording; briefing text and metadata checked; no playback audit; link only."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1952–2026",
+      "title": "Sheikh Jarrah UNRWA compound: property title, immunity and jurisdiction",
+      "url": "https://www.un.org/sg/en/content/highlight/2026-01-20.html",
+      "notes": "Preliminary case. Israeli Foreign Ministry claims state ownership and no immunity (Australian ABC, Jan 20). UNRWA says it leased from Jordan since 1952, no transfer; UN asserts inviolability. Need original lease, title, Israeli legislation and applicable legal instruments. Staff misconduct allegations do not themselves settle immunity.",
+      "timeline": [
+        {
+          "date": "1952",
+          "detail": "Lease begins according to UNRWA",
+          "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-israels-claims-over-sheikh-jarrah"
+        },
+        {
+          "date": "2026-01-20",
+          "detail": "Demolition and Israeli Foreign Ministry response",
+          "url": "https://www.abc.net.au/news/2026-01-20/israel-demolish-united-nations-headquarters-jerusalem/106250826"
+        },
+        {
+          "date": "2026-01-20",
+          "detail": "UN asserts premises immunity",
+          "url": "https://www.un.org/sg/en/content/highlight/2026-01-20.html"
+        },
+        {
+          "date": "2026-01-21",
+          "detail": "UNRWA disputes title",
+          "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-israels-claims-over-sheikh-jarrah"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "date": "2026-01-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-14",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "Fox News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-01-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-19",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-01-20",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "0 direct, 1 syndicated record(s) indexed; further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2026-01-21",
+      "NBC News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-01-22",
+      "NBC News": "2 direct, 0 syndicated record(s) indexed; further research pending",
+      "ABC News": "2 direct, 0 syndicated record(s) indexed; further research pending",
+      "Fox News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "CNN": "Pending research",
+      "new_records": 6
+    },
+    {
+      "date": "2026-01-23",
+      "NBC News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-26",
+      "NBC News": "Pending research",
+      "ABC News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "Fox News": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "CNN": "0 direct, 1 syndicated record(s) indexed; further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2026-01-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 direct, 0 syndicated record(s) indexed; further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-31",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    }
+  ],
+  "limitations": [
+    "Condensed public edition. Selected research only; no playback, original snapshot or complete daily audit."
+  ]
+}
