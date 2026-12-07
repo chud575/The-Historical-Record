@@ -1,0 +1,218 @@
+{
+  "edition": "0.41",
+  "status": "Preliminary link catalogue; map images and audiovisual playback not audited.",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "date": "1883",
+      "title": "Letts's historical & physical map of ancient Palestine",
+      "notes": "Retrospective reconstruction, not contemporary ancient boundaries. Catalogue rights statement and license conflict; link only.",
+      "url": "https://geodiscovery.uwm.edu/catalog/stanford-th164ft1551"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1946-10",
+      "title": "Palestine",
+      "notes": "UN catalogue map 21; contemporary administrative geography, not private ownership.",
+      "url": "https://digitallibrary.un.org/record/692513?ln=en"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-09",
+      "title": "Palestine: plan on partition with Economic Union: sketch map",
+      "notes": "Proposed borders, not implemented sovereignty; catalogue metadata only.",
+      "url": "https://digitallibrary.un.org/record/409230"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-11",
+      "title": "Palestine: Plan of Partition with Economic Union proposed by the Ad Hoc Committee",
+      "notes": "UN proposed partition map, not actual control.",
+      "url": "https://digitallibrary.un.org/record/412898"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-05",
+      "title": "Palestine — land possession and transfer regulations (descriptive label)",
+      "notes": "1944 land possession and 1940 regulations; not sovereignty.",
+      "url": "https://digitallibrary.un.org/record/413531?ln=en"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "1950-04-27",
+      "title": "Kenneth Younger — British recognition",
+      "notes": "Official parliamentary transcript, recognition subject to qualifications. Audio not audited.",
+      "url": "https://hansard.parliament.uk/commons/1950-04-27/debates/47d8b05f-fad2-43e4-b280-76bdf92af88d/JordanAndIsrael%28GovernmentDecision%29",
+      "quote": "His Majesty's Government have decided to accord formal recognition to this union.",
+      "language": "English as recorded"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-07-07",
+      "title": "Netanyahu — Palestinian self-government",
+      "notes": "Press pool report, secondhand quotation; pool asks for verification against video.",
+      "url": "https://www.presidency.ucsb.edu/documents/pool-reports-july-7-2025",
+      "quote": "I think the Palestinians should have all the powers to govern themselves, but none of the powers to threaten us.",
+      "language": "English as recorded"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-07-28",
+      "title": "Guterres — diplomacy and peace",
+      "notes": "Official as-delivered bilingual text; speaker assessment, not independent finding.",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2025-07-28/secretary-generals-remarks-the-opening-segment-of-the-high-level-international-conference-for-the-peaceful-settlement-of-the-question-of-palestine-and-the",
+      "quote": "For decades, Middle East diplomacy has been far more process than peace.",
+      "language": "English excerpt of bilingual remarks"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1958",
+      "title": "Declaration of Independence",
+      "notes": "17-minute retrospective documentary featuring Ben-Gurion's voice; not unedited 1948 ceremony.",
+      "url": "https://jfc.org.il/en/news_journal/57789/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1969",
+      "title": "Golda Meirs Governments Oath of Office",
+      "notes": "Three-minute newsreel; English/Hebrew subtitles listed.",
+      "url": "https://jfc.org.il/en/news_journal/60932-2/98075-2/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2024-09-26",
+      "title": "Mahmoud Abbas — UN General Assembly address",
+      "notes": "Official speech page with recording and Arabic statement; translation and playback unaudited.",
+      "url": "https://www.un.org/unispal/document/abbas-remarks-unga79-26sep24/"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1922–1994",
+      "title": "Jordan and Israel: were territorial standards applied consistently?",
+      "notes": "Preliminary case. British recognition of Jordanian union in 1950 warrants comparison, but Britain reserved Jerusalem sovereignty and final boundaries for both Jordan and Israel. Distinguish Transjordan independence from military annexation of West Bank. No verdict; wider international evidence needed.",
+      "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel",
+      "timeline": [
+        {
+          "date": "1922",
+          "detail": "Mandate Article 25 permitted separate arrangements east of the Jordan.",
+          "url": "https://www.un.org/unispal/document/auto-insert-201057/"
+        },
+        {
+          "date": "1946-05-25",
+          "detail": "Transjordan declared independence with British agreement; US recognition followed in 1949.",
+          "url": "https://history.state.gov/countries/jordan"
+        },
+        {
+          "date": "1949-04-03",
+          "detail": "Israel–Jordan armistice preserved future territorial claims.",
+          "url": "https://www.un.org/unispal/document/auto-insert-189953/"
+        },
+        {
+          "date": "1950-04-24",
+          "detail": "Jordanian Assembly adopted union, according to British statement.",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+        },
+        {
+          "date": "1950-04-27",
+          "detail": "Britain recognized union with reservations; also recognized Israel de jure with reservations.",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+        },
+        {
+          "date": "1967",
+          "detail": "Israel took control of West Bank; ICJ 2004 opinion describes resulting occupation.",
+          "url": "https://www.un.org/unispal/document/auto-insert-178825/"
+        },
+        {
+          "date": "1994-10-26",
+          "detail": "Peace treaty established bilateral boundary without prejudicing status of territories under Israeli military control since 1967.",
+          "url": "https://www.un.org/unispal/document/auto-insert-179122/"
+        }
+      ],
+      "support": "Britain’s 1950 recognition of Jordanian union is a concrete comparator for diplomatic treatment. The armistice did not establish final boundaries.",
+      "counterevidence": "Britain also recognized Israel de jure, reserving Jerusalem sovereignty and final boundaries for both. Independence east of the river and subsequent West Bank annexation are distinct. Earlier Jordanian control does not preclude the later legal characterization of occupation.",
+      "gaps": "Need Jordanian original Arabic law, Arab League and US responses, 1988 disengagement text, Israeli legal arguments and systematic comparative data."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "c. 1500 BCE",
+      "title": "Middle Bronze Age Empires",
+      "notes": "Stephen Batiuk, ASOR, October 2007; modern reconstruction of Hittite, Egyptian, Kassite Babylonian and Mitanni empires. Approximate territorial extent; image and rights not audited.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000022"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "c. 1300 BCE",
+      "title": "Late Bronze Age Empires",
+      "notes": "Stephen Batiuk, ASOR, October 2007; modern reconstruction, including Egyptian and Hittite empires. Approximate extent, not contemporary cartography; link only.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000021"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "14th century BCE",
+      "title": "Map of Canaan in 14th century BCE",
+      "notes": "Israel Museum, 2016 exhibition, Egyptian administrative and military presence; creation date of individual map not established, image and rights unaudited.",
+      "url": "https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/page/?id=pharaoh-in-canaan-the-untold-story"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "1974-11-13",
+      "title": "Yasser Arafat — UN General Assembly",
+      "notes": "English quotation verified in University of Exeter transcript catalogue; UN verbatim record A/PV.2282 located, full text and Arabic audio not compared.",
+      "quote": "Do not let the olive branch fall from my hand.",
+      "language": "Arabic speech; English interpretation",
+      "url": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/21884",
+      "timeline": [
+        {
+          "date": "1974-11-13",
+          "detail": "Official UN record",
+          "url": "https://www.un.org/unispal/document/auto-insert-187769/"
+        }
+      ]
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-08-07",
+      "title": "Benjamin Netanyahu — Fox News interview",
+      "notes": "Reuters syndicated transcript; stated intention concerning future civilian government, not implemented outcome; no playback audit.",
+      "quote": "We don't want to govern it.",
+      "language": "English",
+      "url": "https://www.marketscreener.com/news/netanyahu-says-he-wants-israel-take-control-all-gaza-ce7c5edddb80fe25"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1974-11-13",
+      "title": "Address to the United Nations / Yasir Arafat.",
+      "notes": "Pacifica Radio Archives KZ0211; KPFK broadcast date; two reels, 88 minutes total, not confirmed speech duration. Recording date, language, playback and rights unverified.",
+      "url": "https://pacificaradioarchives.org/recording/kz0211/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2025-08-07",
+      "title": "Netanyahu confirms Israel will take control of Gaza to ‘liberate’ people from Hamas",
+      "notes": "Fox News Bill Hemmer interview clip, 3:48 per catalogue. Not full interview; link only, playback not audited.",
+      "url": "https://www.foxnews.com/video/6376659553112"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2020-05-28",
+      "title": "Jewish and Palestinian Arab indigeneity: what can the evidence establish?",
+      "notes": "Preliminary case. Separate genetic ancestry, ancient population continuity, collective identity, cultural attachment and legal self-determination.",
+      "support": "Agranat-Tamir et al. (Cell, 2020) found substantial ancestry related to Bronze Age Levant populations among modern Levant-related groups, consistent with multiple populations having deep regional connections.",
+      "counterevidence": "Later migration and limitations of ancestry models matter. DNA does not assign exclusive land title or establish modern national identities of ancient individuals.",
+      "gaps": "Add archaeological inscriptions, demographic history, both Palestinian and Jewish historical scholarship, legal definitions and alternative evidence; no verdict.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10212583/",
+      "timeline": [
+        {
+          "date": "c. 3500–1150 BCE",
+          "detail": "Bronze Age southern Levant: ancient population history",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10212583/"
+        },
+        {
+          "date": "2020-05-28",
+          "detail": "Cell paper publication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32470400/"
+        }
+      ]
+    }
+  ]
+}
