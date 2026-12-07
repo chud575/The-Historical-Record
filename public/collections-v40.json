@@ -1,0 +1,90 @@
+{
+  "edition": "0.40",
+  "status": "Preliminary link catalogue; map images and audiovisual playback not audited.",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "date": "1883",
+      "title": "Letts's historical & physical map of ancient Palestine",
+      "notes": "Retrospective reconstruction, not contemporary ancient boundaries. Catalogue rights statement and license conflict; link only.",
+      "url": "https://geodiscovery.uwm.edu/catalog/stanford-th164ft1551"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1946-10",
+      "title": "Palestine",
+      "notes": "UN catalogue map 21; contemporary administrative geography, not private ownership.",
+      "url": "https://digitallibrary.un.org/record/692513?ln=en"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-09",
+      "title": "Palestine: plan on partition with Economic Union: sketch map",
+      "notes": "Proposed borders, not implemented sovereignty; catalogue metadata only.",
+      "url": "https://digitallibrary.un.org/record/409230"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-11",
+      "title": "Palestine: Plan of Partition with Economic Union proposed by the Ad Hoc Committee",
+      "notes": "UN proposed partition map, not actual control.",
+      "url": "https://digitallibrary.un.org/record/412898"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-05",
+      "title": "Palestine — land possession and transfer regulations (descriptive label)",
+      "notes": "1944 land possession and 1940 regulations; not sovereignty.",
+      "url": "https://digitallibrary.un.org/record/413531?ln=en"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "1950-04-27",
+      "title": "Kenneth Younger — British recognition",
+      "notes": "Official parliamentary transcript, recognition subject to qualifications. Audio not audited.",
+      "url": "https://hansard.parliament.uk/commons/1950-04-27/debates/47d8b05f-fad2-43e4-b280-76bdf92af88d/JordanAndIsrael%28GovernmentDecision%29"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-07-07",
+      "title": "Netanyahu — Palestinian self-government",
+      "notes": "Press pool report, secondhand quotation; pool asks for verification against video.",
+      "url": "https://www.presidency.ucsb.edu/documents/pool-reports-july-7-2025"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-07-28",
+      "title": "Guterres — diplomacy and peace",
+      "notes": "Official as-delivered bilingual text; speaker assessment, not independent finding.",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2025-07-28/secretary-generals-remarks-the-opening-segment-of-the-high-level-international-conference-for-the-peaceful-settlement-of-the-question-of-palestine-and-the"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1958",
+      "title": "Declaration of Independence",
+      "notes": "17-minute retrospective documentary featuring Ben-Gurion's voice; not unedited 1948 ceremony.",
+      "url": "https://jfc.org.il/en/news_journal/57789/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1969",
+      "title": "Golda Meirs Governments Oath of Office",
+      "notes": "Three-minute newsreel; English/Hebrew subtitles listed.",
+      "url": "https://jfc.org.il/en/news_journal/60932-2/98075-2/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2024-09-26",
+      "title": "Mahmoud Abbas — UN General Assembly address",
+      "notes": "Official speech page with recording and Arabic statement; translation and playback unaudited.",
+      "url": "https://www.un.org/unispal/document/abbas-remarks-unga79-26sep24/"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1922–1994",
+      "title": "Jordan and Israel: were territorial standards applied consistently?",
+      "notes": "Preliminary case. British recognition of Jordanian union in 1950 warrants comparison, but Britain reserved Jerusalem sovereignty and final boundaries for both Jordan and Israel. Distinguish Transjordan independence from military annexation of West Bank. No verdict; wider international evidence needed.",
+      "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+    }
+  ]
+}
