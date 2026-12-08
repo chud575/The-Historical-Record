@@ -1,0 +1,2032 @@
+{
+  "edition": "0.65",
+  "status": "Preliminary source catalogue; current ASOR map index states CC BY-ND 4.0, earlier recorded license differs; verify item rights before reuse.",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "date": "1883",
+      "title": "Letts's historical & physical map of ancient Palestine",
+      "notes": "Retrospective reconstruction, not contemporary ancient boundaries. Catalogue rights statement and license conflict; link only.",
+      "url": "https://geodiscovery.uwm.edu/catalog/stanford-th164ft1551"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1946-10",
+      "title": "Palestine",
+      "notes": "UN catalogue map 21; contemporary administrative geography, not private ownership.",
+      "url": "https://digitallibrary.un.org/record/692513?ln=en"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-09",
+      "title": "Palestine: plan on partition with Economic Union: sketch map",
+      "notes": "Proposed borders, not implemented sovereignty; catalogue metadata only.",
+      "url": "https://digitallibrary.un.org/record/409230"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-11",
+      "title": "Palestine: Plan of Partition with Economic Union proposed by the Ad Hoc Committee",
+      "notes": "UN proposed partition map, not actual control.",
+      "url": "https://digitallibrary.un.org/record/412898"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-05",
+      "title": "Palestine — land possession and transfer regulations (descriptive label)",
+      "notes": "1944 land possession and 1940 regulations; not sovereignty.",
+      "url": "https://digitallibrary.un.org/record/413531?ln=en"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "1950-04-27",
+      "title": "Kenneth Younger — British recognition",
+      "notes": "Official parliamentary transcript, recognition subject to qualifications. Audio not audited.",
+      "url": "https://hansard.parliament.uk/commons/1950-04-27/debates/47d8b05f-fad2-43e4-b280-76bdf92af88d/JordanAndIsrael%28GovernmentDecision%29",
+      "quote": "His Majesty's Government have decided to accord formal recognition to this union.",
+      "language": "English as recorded"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-07-07",
+      "title": "Netanyahu — Palestinian self-government",
+      "notes": "Press pool report, secondhand quotation; pool asks for verification against video.",
+      "url": "https://www.presidency.ucsb.edu/documents/pool-reports-july-7-2025",
+      "quote": "I think the Palestinians should have all the powers to govern themselves, but none of the powers to threaten us.",
+      "language": "English as recorded"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-07-28",
+      "title": "Guterres — diplomacy and peace",
+      "notes": "Official as-delivered bilingual text; speaker assessment, not independent finding.",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2025-07-28/secretary-generals-remarks-the-opening-segment-of-the-high-level-international-conference-for-the-peaceful-settlement-of-the-question-of-palestine-and-the",
+      "quote": "For decades, Middle East diplomacy has been far more process than peace.",
+      "language": "English excerpt of bilingual remarks"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1958",
+      "title": "Declaration of Independence",
+      "notes": "17-minute retrospective documentary featuring Ben-Gurion's voice; not unedited 1948 ceremony.",
+      "url": "https://jfc.org.il/en/news_journal/57789/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1969",
+      "title": "Golda Meirs Governments Oath of Office",
+      "notes": "Three-minute newsreel; English/Hebrew subtitles listed.",
+      "url": "https://jfc.org.il/en/news_journal/60932-2/98075-2/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2024-09-26",
+      "title": "Mahmoud Abbas — UN General Assembly address",
+      "notes": "Official speech page with recording and Arabic statement; translation and playback unaudited.",
+      "url": "https://www.un.org/unispal/document/abbas-remarks-unga79-26sep24/"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1922–1994",
+      "title": "Jordan and Israel: were territorial standards applied consistently?",
+      "notes": "Preliminary case. British recognition of Jordanian union in 1950 warrants comparison, but Britain reserved Jerusalem sovereignty and final boundaries for both Jordan and Israel. Distinguish Transjordan independence from military annexation of West Bank. No verdict; wider international evidence needed.",
+      "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel",
+      "timeline": [
+        {
+          "date": "1922",
+          "detail": "Mandate Article 25 permitted separate arrangements east of the Jordan.",
+          "url": "https://www.un.org/unispal/document/auto-insert-201057/"
+        },
+        {
+          "date": "1946-05-25",
+          "detail": "Transjordan declared independence with British agreement; US recognition followed in 1949.",
+          "url": "https://history.state.gov/countries/jordan"
+        },
+        {
+          "date": "1949-04-03",
+          "detail": "Israel–Jordan armistice preserved future territorial claims.",
+          "url": "https://www.un.org/unispal/document/auto-insert-189953/"
+        },
+        {
+          "date": "1950-04-24",
+          "detail": "Jordanian Assembly adopted union, according to British statement.",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+        },
+        {
+          "date": "1950-04-27",
+          "detail": "Britain recognized union with reservations; also recognized Israel de jure with reservations.",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel"
+        },
+        {
+          "date": "1967",
+          "detail": "Israel took control of West Bank; ICJ 2004 opinion describes resulting occupation.",
+          "url": "https://www.un.org/unispal/document/auto-insert-178825/"
+        },
+        {
+          "date": "1994-10-26",
+          "detail": "Peace treaty established bilateral boundary without prejudicing status of territories under Israeli military control since 1967.",
+          "url": "https://www.un.org/unispal/document/auto-insert-179122/"
+        }
+      ],
+      "support": "Britain’s 1950 recognition of Jordanian union is a concrete comparator for diplomatic treatment. The armistice did not establish final boundaries.",
+      "counterevidence": "Britain also recognized Israel de jure, reserving Jerusalem sovereignty and final boundaries for both. Independence east of the river and subsequent West Bank annexation are distinct. Earlier Jordanian control does not preclude the later legal characterization of occupation.",
+      "gaps": "Need Jordanian original Arabic law, Arab League and US responses, 1988 disengagement text, Israeli legal arguments and systematic comparative data."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "c. 1500 BCE",
+      "title": "Middle Bronze Age Empires",
+      "notes": "Stephen Batiuk / ASOR, October 2007. Modern reconstruction: original image visually inspected, shows Egyptian control along the southern Levant coast, including Megiddo. Approximate regional extent, not exact ancient boundaries or ownership.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000022",
+      "image_url": "https://www.asor.org/wp-content/uploads/2020/12/mid000022_Map_2007_10_Mitanni-Ancient-Ancient-Near-East.jpg",
+      "rights": "ASOR page states CC BY-NC-SA 4.0 for images; external source image shown with attribution."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "c. 1300 BCE",
+      "title": "Late Bronze Age Empires",
+      "notes": "Stephen Batiuk / ASOR, October 2007. Modern reconstruction: original image visually inspected, shows Egyptian control along the southern Levant coast, including Megiddo. Approximate regional extent, not exact ancient boundaries or ownership.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000021",
+      "image_url": "https://www.asor.org/wp-content/uploads/2020/12/mid000021_Map_2007_10_Middle-Assyrian-Ancient-Near-East.jpg",
+      "rights": "ASOR page states CC BY-NC-SA 4.0 for images; external source image shown with attribution."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "14th century BCE",
+      "title": "Map of Canaan in 14th century BCE",
+      "notes": "Israel Museum, 2016 exhibition, Egyptian administrative and military presence; creation date of individual map not established, image and rights unaudited.",
+      "url": "https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/page/?id=pharaoh-in-canaan-the-untold-story"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "1974-11-13",
+      "title": "Yasser Arafat — UN General Assembly",
+      "notes": "English quotation verified in University of Exeter transcript catalogue; UN verbatim record A/PV.2282 located, full text and Arabic audio not compared.",
+      "quote": "Do not let the olive branch fall from my hand.",
+      "language": "Arabic speech; English interpretation",
+      "url": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/21884",
+      "timeline": [
+        {
+          "date": "1974-11-13",
+          "detail": "Official UN record",
+          "url": "https://www.un.org/unispal/document/auto-insert-187769/"
+        }
+      ]
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-08-07",
+      "title": "Benjamin Netanyahu — Fox News interview",
+      "notes": "Reuters syndicated transcript; stated intention concerning future civilian government, not implemented outcome; no playback audit.",
+      "quote": "We don't want to govern it.",
+      "language": "English",
+      "url": "https://www.marketscreener.com/news/netanyahu-says-he-wants-israel-take-control-all-gaza-ce7c5edddb80fe25"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1974-11-13",
+      "title": "Address to the United Nations / Yasir Arafat.",
+      "notes": "Pacifica Radio Archives KZ0211; KPFK broadcast date; two reels, 88 minutes total, not confirmed speech duration. Recording date, language, playback and rights unverified.",
+      "url": "https://pacificaradioarchives.org/recording/kz0211/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2025-08-07",
+      "title": "Netanyahu confirms Israel will take control of Gaza to ‘liberate’ people from Hamas",
+      "notes": "Fox News Bill Hemmer interview clip, 3:48 per catalogue. Not full interview; link only, playback not audited.",
+      "url": "https://www.foxnews.com/video/6376659553112"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2020-05-28",
+      "title": "Jewish and Palestinian Arab indigeneity: what can the evidence establish?",
+      "notes": "Preliminary case. Separate genetic ancestry, ancient population continuity, collective identity, cultural attachment and legal self-determination.",
+      "support": "Agranat-Tamir et al. (Cell, 2020) found substantial ancestry related to Bronze Age Levant populations among modern Levant-related groups, consistent with multiple populations having deep regional connections.",
+      "counterevidence": "Later migration and limitations of ancestry models matter. DNA does not assign exclusive land title or establish modern national identities of ancient individuals.",
+      "gaps": "Add archaeological inscriptions, demographic history, both Palestinian and Jewish historical scholarship, legal definitions and alternative evidence; no verdict.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10212583/",
+      "timeline": [
+        {
+          "date": "c. 3500–1150 BCE",
+          "detail": "Bronze Age southern Levant: ancient population history",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10212583/"
+        },
+        {
+          "date": "2020-05-28",
+          "detail": "Cell paper publication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32470400/"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1180–700 BCE",
+      "title": "Map: Neo-Hittite and Aramean States – Levant (mid000032)",
+      "notes": "Stephen Batiuk / ASOR, September 2011. Modern reconstruction spanning centuries; catalogue checked, original image and specific boundary claims not inspected. Link only; current index states CC BY-ND 4.0, item-level terms need confirmation.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000032"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "800–600 BCE",
+      "title": "Map: Iron Age III Empires – Near East (mid000023)",
+      "notes": "Stephen Batiuk / ASOR, October 2007. Modern empire reconstruction; distinguish influence from local polities. Catalogue only, image unaudited. Link only; current index states CC BY-ND 4.0.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000023/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-09-25",
+      "title": "Mahmoud Abbas — UN General Assembly",
+      "quote": "do not represent the Palestinian people, nor their just struggle for freedom and independence",
+      "notes": "UN official meeting summary, attributed English translation of Arabic. Condemns the targeting of Israeli civilians on October 7; statement not proof of implementation. Full original speech and translation comparison pending.",
+      "url": "https://www.un.org/unispal/document/unga80-general-debate-press-release-25sep25/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-09-26",
+      "title": "Benjamin Netanyahu — UN General Assembly",
+      "quote": "Nearly 90% of Palestinians supported the attack on October 7th.",
+      "notes": "UN automatic English transcript; may contain errors. Public opinion claim not independently established. Compare representative polling, question wording, timing and geography; audio audit pending.",
+      "url": "https://webtv.un.org/zh/asset/k1y/k1y2gbpxxh"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2025-09-26",
+      "title": "Netanyahu — 80th UN General Assembly general debate",
+      "notes": "UN Web TV recording catalogue and automated transcript. English with Hebrew portion; duration not established, no playback audit, link only. Automated text is not official verbatim record.",
+      "url": "https://webtv.un.org/zh/asset/k1y/k1y2gbpxxh"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2025-09-29",
+      "title": "Special Report: Trump and Netanyahu announce new peace plan for Israel-Hamas war",
+      "notes": "NBC News verified network channel metadata. English, upload date checked; duration, completeness and playback unverified. Link only.",
+      "url": "https://www.youtube.com/watch?v=GlyDQItNvC4"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2025-09-16",
+      "title": "Genocide allegations: what does the September 2025 commission finding establish?",
+      "notes": "Preliminary legal evidence comparison; no independent merits determination. Distinguish commission findings, legal elements, interested-party responses and binding court judgments.",
+      "support": "UN commission concluded conduct in Gaza meets the Genocide Convention; landing-page conclusions identify state responsibility and prevention/punishment obligations.",
+      "counterevidence": "Israel rejects finding, alleges selective sourcing, and disputes interpretations of military intent. Interested-party position, not itself disproof. Test specific intent and underlying acts separately.",
+      "gaps": "Full report, evidentiary annexes, original-language quotations, independent methodological critiques and ICJ merits record require further audit. No equal-weight assumption.",
+      "timeline": [
+        {
+          "date": "2025-09-16",
+          "detail": "Commission paper A/HRC/60/CRP.3 published; scope is Gaza since October 2023.",
+          "url": "https://www.un.org/unispal/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3/"
+        },
+        {
+          "date": "2025-09-16",
+          "detail": "Israeli foreign ministry issues rejection and methodological objections.",
+          "url": "https://embassies.gov.il/ungeneva/en/news/16-09-2025"
+        }
+      ],
+      "url": "https://www.un.org/unispal/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3/"
+    },
+    {
+      "id": "MAP-011",
+      "title": "Palestine, with the Hauran, and the adjacent districts",
+      "period": "Ottoman-era regional geography",
+      "created": "1843",
+      "source": "Library of Congress / William Hughes",
+      "url": "https://www.loc.gov/item/2014592610/",
+      "classification": "Contemporary nineteenth-century European cartography",
+      "summary": "Catalogue describes Ottoman administrative divisions, towns and routes. The geographic name Palestine is not evidence of independent sovereignty.",
+      "uncertainty": "Map image and boundary accuracy not independently inspected; European compilation.",
+      "rights": "LOC collection generally free to reuse absent item advisory; credit Library of Congress, Geography and Map Division; link only.",
+      "collection": "The Land Through Time",
+      "date": "1843",
+      "notes": "Contemporary nineteenth-century European cartography · Catalogue describes Ottoman administrative divisions, towns and routes. The geographic name Palestine is not evidence of independent sovereignty. · Map image and boundary accuracy not independently inspected; European compilation. · LOC collection generally free to reuse absent item advisory; credit Library of Congress, Geography and Map Division; link only.",
+      "gaps": "Map image and boundary accuracy not independently inspected; European compilation."
+    },
+    {
+      "id": "MAP-012",
+      "title": "Modern Palestine showing the physical features and identified states",
+      "period": "Late Ottoman era",
+      "created": "[1915?]",
+      "source": "Library of Congress / George Philip & Son",
+      "url": "https://www.loc.gov/resource/g7501c.ct003105/",
+      "classification": "Historical physical map",
+      "summary": "Relief and Jerusalem inset; title uses geographic Palestine before the British Mandate.",
+      "uncertainty": "Date tentative per catalogue; image not independently inspected; title does not establish legal boundaries.",
+      "rights": "LOC collection generally free to reuse absent item advisory; link only.",
+      "collection": "The Land Through Time",
+      "date": "[1915?]",
+      "notes": "Historical physical map · Relief and Jerusalem inset; title uses geographic Palestine before the British Mandate. · Date tentative per catalogue; image not independently inspected; title does not establish legal boundaries. · LOC collection generally free to reuse absent item advisory; link only.",
+      "gaps": "Date tentative per catalogue; image not independently inspected; title does not establish legal boundaries."
+    },
+    {
+      "id": "QUOTE-008",
+      "title": "António Guterres — ceasefire agreement",
+      "date": "2025-10-08",
+      "source": "UN Secretary-General",
+      "url": "https://www.un.org/unispal/document/sg-statement-08oct25/",
+      "classification": "Official written statement",
+      "quote": "All hostages must be released in a dignified manner.",
+      "language": "English",
+      "summary": "Call for implementation and humanitarian access; not a claim that release had occurred.",
+      "uncertainty": "Official text checked; oral delivery not established.",
+      "collection": "In Their Own Words",
+      "notes": "Official written statement · Call for implementation and humanitarian access; not a claim that release had occurred. · Official text checked; oral delivery not established.",
+      "gaps": "Official text checked; oral delivery not established."
+    },
+    {
+      "id": "QUOTE-009",
+      "title": "JD Vance — ceasefire optimism",
+      "date": "2025-10-21",
+      "source": "ABC News",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates?entryId=126722718&id=126446763",
+      "classification": "Contemporary reported quotation",
+      "quote": "What we’ve seen in the past weeks gives me great optimism that the deal is gonna hold",
+      "language": "English",
+      "summary": "Prediction made during Israel visit, alongside acknowledgement of difficult negotiations.",
+      "uncertainty": "ABC text checked; exact audio wording not independently verified.",
+      "collection": "In Their Own Words",
+      "notes": "Contemporary reported quotation · Prediction made during Israel visit, alongside acknowledgement of difficult negotiations. · ABC text checked; exact audio wording not independently verified.",
+      "gaps": "ABC text checked; exact audio wording not independently verified."
+    },
+    {
+      "id": "AV-008",
+      "title": "Camp David signing and speeches by Carter, Sadat and Begin",
+      "date": "1978-09-17",
+      "source": "University of Maryland / presidential library footage",
+      "url": "https://sadat.umd.edu/resources/video-clips",
+      "classification": "Institutional audiovisual catalogue",
+      "summary": "Catalogue lists speeches and signing footage for the 1978 accords; separate 1979 treaty material also listed.",
+      "duration": "Not established",
+      "language": "Not independently checked",
+      "rights": "Link only; item rights not established",
+      "uncertainty": "Catalogue checked; direct item URL, playback and duration pending.",
+      "collection": "Video & Audio Archive",
+      "notes": "Institutional audiovisual catalogue · Catalogue lists speeches and signing footage for the 1978 accords; separate 1979 treaty material also listed. · Catalogue checked; direct item URL, playback and duration pending. · Link only; item rights not established · Duration: Not established",
+      "gaps": "Catalogue checked; direct item URL, playback and duration pending."
+    },
+    {
+      "id": "AV-009",
+      "title": "NBC Nightly News Full Episode - Oct. 13",
+      "date": "2025-10-13",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=wVh_pRGXtk8",
+      "classification": "Original network upload",
+      "summary": "Hostage release coverage; publisher chapters 02:14 and 08:43.",
+      "duration": "Not established",
+      "language": "English",
+      "rights": "Link only; NBC copyright",
+      "uncertainty": "Publisher chapter metadata checked, playback not audited.",
+      "collection": "Video & Audio Archive",
+      "notes": "Original network upload · Hostage release coverage; publisher chapters 02:14 and 08:43. · Publisher chapter metadata checked, playback not audited. · Link only; NBC copyright · Duration: Not established",
+      "gaps": "Publisher chapter metadata checked, playback not audited."
+    },
+    {
+      "id": "CASE-004",
+      "title": "Ceasefire implementation: how should competing breach allegations be evaluated?",
+      "classification": "Preliminary documentary comparison; no verdict",
+      "summary": "Separate announcement, commencement, exchanges, subsequent alleged violations and resumed enforcement; assess compliance term by term.",
+      "support": "ICRC documented actual transfers on October 13. Fox and NBC reported Israeli allegations about attacks and hostage remains; official declaration and OCHA establish diplomatic and humanitarian milestones.",
+      "counterevidence": "CNN and ABC recorded Hamas denials of responsibility for attacks cited by Israel. OCHA described continuing humanitarian constraints and renewed strikes. Neither denial nor official accusation alone establishes responsibility.",
+      "uncertainty": "Full operational agreement, verified incident evidence, independent investigations and complete compliance ledger required. The October 13 declaration is not the bilateral operational text.",
+      "timeline": [
+        {
+          "date": "2025-10-08",
+          "detail": "Agreement announcement welcomed by UN",
+          "url": "https://www.un.org/unispal/document/sg-statement-08oct25/"
+        },
+        {
+          "date": "2025-10-10",
+          "detail": "Ceasefire takes effect",
+          "url": "https://www.foxnews.com/world/israel-hamas-ceasefire-takes-effect-idf-begins-pulling-back-gaza/"
+        },
+        {
+          "date": "2025-10-13",
+          "detail": "ICRC confirms transfers and subsequently corrects detainee count",
+          "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-20-hostages-and-1809-detainees"
+        },
+        {
+          "date": "2025-10-19",
+          "detail": "Competing accounts of breaches and renewed enforcement",
+          "url": "https://kesq.com/news/national-world/cnn-world/2025/10/19/israel-strikes-gaza-after-accusing-hamas-of-blatant-violation-of-ceasefire-in-first-major-test-of-us-brokered-truce/"
+        },
+        {
+          "date": "2025-10-29",
+          "detail": "Resumption reported following renewed strikes",
+          "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates-search-continues-bodies-missing?entryId=126987986&id=126889888"
+        }
+      ],
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/10/the-trump-declaration-for-enduring-peace-and-prosperity/",
+      "collection": "Building the Case...",
+      "date": "2025-10-08",
+      "notes": "Preliminary documentary comparison; no verdict · Separate announcement, commencement, exchanges, subsequent alleged violations and resumed enforcement; assess compliance term by term. · Full operational agreement, verified incident evidence, independent investigations and complete compliance ledger required. The October 13 declaration is not the bilateral operational text.",
+      "gaps": "Full operational agreement, verified incident evidence, independent investigations and complete compliance ledger required. The October 13 declaration is not the bilateral operational text."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1899",
+      "title": "Empire Ottoman : division administrative",
+      "notes": "R. Huber, Library of Congress; contemporary administrative cartography. Catalogue checked, Levant boundaries not visually inspected; link only.",
+      "url": "https://www.loc.gov/item/2007633930/"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1953-10",
+      "title": "The Armistice lines of 1949",
+      "notes": "UN Geospatial Information Section map 547.1, approx. 1:1,500,000. Post-event map of armistice demarcation and former Mandate boundary, not final sovereignty. Image not inspected, rights not established.",
+      "url": "https://digitallibrary.un.org/record/411908?v=pdf"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-11-17",
+      "title": "Mike Waltz — Resolution 2803",
+      "notes": "Official as-delivered US Mission remarks; political argument, audio not audited.",
+      "quote": "a vote against this resolution was a vote to return to war",
+      "language": "English",
+      "url": "https://www.un.org/unispal/document/mike-waltz-usa-remarks-security-council-17nov25/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-11-19",
+      "title": "UN Special Rapporteur — Resolution 2803",
+      "notes": "Official press-release quotation; attributed assessment, not binding adjudication.",
+      "quote": "The resolution betrays the people it claims to protect.",
+      "language": "English as published",
+      "url": "https://www.un.org/unispal/document/un-expert-press-release-19nov25/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2025-11-24",
+      "title": "Gaza: first phase of the ceasefire “must be fully implemented” - UNSCO briefing | United Nations",
+      "notes": "Original UN upload; event/upload Nov 24; description checked; no playback or duration verification; link only.",
+      "url": "https://www.youtube.com/watch?v=YQuwwd5K0W4"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1993-09-13",
+      "title": "Remarks at the signing of the Israeli-Palestinian agreement",
+      "notes": "Official Clinton White House transcript, including Abbas, Rabin and Arafat. Audiovisual acquisition lead only; no recording located in this item.",
+      "url": "https://clintonwhitehouse6.archives.gov/1993/09/1993-09-13-remarks-by-the-president-and-others-at-israel-palestinian-sig.html"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2025-11-17",
+      "title": "Resolution 2803: can transitional administration support or undermine Palestinian self-determination?",
+      "notes": "Preliminary documentary comparison; no verdict. Authorization is not implementation.",
+      "support": "Council adoption 13–0–2; US and Secretary-General presented the plan as a route to peace.",
+      "counterevidence": "Special Rapporteur warned of external control; CNN noted unresolved timing of Palestinian Authority handover and statehood.",
+      "gaps": "Full meeting record, operational mandates, Palestinian and Israeli official positions and implementation evidence still needed.",
+      "timeline": [
+        {
+          "date": "2025-11-17",
+          "detail": "Official vote",
+          "url": "https://digitallibrary.un.org/record/4093209?ln=en"
+        },
+        {
+          "date": "2025-11-17",
+          "detail": "US ambassador defends resolution",
+          "url": "https://www.un.org/unispal/document/mike-waltz-usa-remarks-security-council-17nov25/"
+        },
+        {
+          "date": "2025-11-19",
+          "detail": "Special Rapporteur challenges resolution",
+          "url": "https://www.un.org/unispal/document/un-expert-press-release-19nov25/"
+        },
+        {
+          "date": "2025-11-24",
+          "detail": "UN deputy coordinator urges full implementation",
+          "url": "https://www.youtube.com/watch?v=YQuwwd5K0W4"
+        }
+      ],
+      "url": "https://www.un.org/unispal/document/security-council-resolution-on-president-donald-j-trumps-comprehensive-plan-to-end-the-gaza-conflict-s-res-2803-2025/"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1945 (data); 1947/1950 publications",
+      "title": "Palestine land ownership by sub-districts (1945)",
+      "url": "https://digitallibrary.un.org/record/692512?v=%5B%27pdf%27%5D",
+      "notes": "UN map 94(b); Arab, Jewish and public land ownership by district. Original report A/AC.14/32 dated 11 November 1947. Image, boundaries and numeric labels unaudited; ownership is distinct from sovereignty; rights unestablished, link only."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1945",
+      "title": "Maps, plans, restorations, etc. Palestine map, Ordinance Survey, 1945",
+      "url": "https://www.loc.gov/pictures/resource/matpc.12336/",
+      "notes": "Library of Congress catalogue matpc 12336. Image, boundaries and rights unaudited; link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-12-19",
+      "title": "António Guterres — IPC assessment",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2025-12-19/secretary-generals-press-encounter-gaza",
+      "quote": "Famine has been pushed back.",
+      "language": "English as published",
+      "notes": "Official press encounter text. He immediately warned of fragile gains; playback pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2025-12-07",
+      "title": "Netanyahu — opposition to Palestinian statehood",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/?id=127993926",
+      "quote": "They already had a state in Gaza, a de facto state",
+      "language": "English as published; speech alignment pending",
+      "notes": "Contemporary reported quotation; political characterization, not legal recognition of sovereignty. Full speech unaudited."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1993-09-13",
+      "title": "Signing of the Israeli-Palestinian Declaration of Principles",
+      "url": "https://clinton.presidentiallibraries.us/items/show/16037",
+      "notes": "Clinton Presidential Library official WHTV recording, 1:10:16, MT01142–44. Upload Aug 21, 2012 (https://www.youtube.com/watch?v=T8CFL6gHgxI). US public domain per publisher; credit Courtesy; William J. Clinton Presidential Library. Playback and languages pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1993-09-13",
+      "title": "Audio Recording of President Clinton's Remarks at the Signing Ceremony for the Israeli-Palestinian Declaration of Principles 9/13/1993",
+      "url": "https://clinton.presidentiallibraries.us/items/show/114597",
+      "notes": "Clinton Digital Library; WHCA cassette digitized as MP3; catalogue duration 1:16:00; original audio, content and rights not audited."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2025-12-29",
+      "title": "WATCH: Trump, Netanyahu take questions following meeting",
+      "url": "https://www.foxnews.com/video/6387044475112",
+      "notes": "Fox News clip; catalogue duration 26:48; playback and completeness unaudited; link only."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1945–1947",
+      "title": "Does private land ownership establish political sovereignty?",
+      "url": "https://www.un.org/unispal/document/auto-insert-185393/",
+      "notes": "Preliminary documentary comparison; no verdict. Distinguish cadastral ownership, public land, sovereignty and partition.",
+      "support": "1945 district statistics are relevant to the distribution of privately held land and property claims.",
+      "counterevidence": "Resolution 181 proposed boundaries separately from ownership and included restrictions on expropriation with compensation. Adoption did not ensure implementation.",
+      "gaps": "Need original Village Statistics tables, Ottoman tenure definitions, ownership records, both subcommittee positions, later land laws, and claims about confiscation and compensation.",
+      "timeline": [
+        {
+          "date": "1945",
+          "detail": "Land statistics",
+          "url": "https://digitallibrary.un.org/record/692512?v=%5B%27pdf%27%5D"
+        },
+        {
+          "date": "1947-11-11",
+          "detail": "Sub-Committee 2 report",
+          "url": "https://digitallibrary.un.org/record/602367"
+        },
+        {
+          "date": "1947-11-29",
+          "detail": "Resolution 181",
+          "url": "https://www.un.org/unispal/document/auto-insert-185393/"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "6th century CE; photo c. 1900–1920",
+      "title": "Maps, plans, restorations, etc. Mosaic map of Palestine found at Madeba",
+      "url": "https://www.loc.gov/item/2019691678/",
+      "notes": "Library of Congress, American Colony Photo Department. Byzantine religious geography, not a sovereign boundary survey. Photo not visually audited; no known restrictions on publication per LOC."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "6th century CE; reproduction before 1899",
+      "title": "Reproduction of Madaba mosaic map",
+      "url": "https://www.si.edu/object/archives/sova-naa-ms281099",
+      "notes": "Smithsonian NAA.MS281099; linen paper reproduction acquired in Jerusalem in 1899; contact archive for rights. Not an ancient original."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-01-15",
+      "title": "Donald Trump — second phase announcement",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600030/html/DCPD-202600030.htm",
+      "notes": "Official written English statement. Political announcement, not full implementation.",
+      "quote": "we have officially entered the next phase of Gaza's 20-point peace plan."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-01-21",
+      "title": "Philippe Lazzarini — disputed Sheikh Jarrah property claim",
+      "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-israels-claims-over-sheikh-jarrah",
+      "notes": "Official statement; contested claim. UNRWA says leased from Jordan since 1952; Israeli Foreign Ministry claims state ownership; no title documents checked.",
+      "quote": "There has never been a transfer of property."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-01-22",
+      "title": "LIVE: President Trump launches 'Board of Peace' charter | NBC News",
+      "url": "https://www.youtube.com/watch?v=sd1B_hLjxdY",
+      "notes": "NBC original upload; duration, completeness and playback unverified; link only."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-01-20",
+      "title": "UNRWA, Palestine, Syria, & other topics - Daily Press Briefing (20 January 2026) | United Nations",
+      "url": "https://www.youtube.com/watch?v=h5_m1j4eku4",
+      "notes": "Official UN recording; briefing text and metadata checked; no playback audit; link only."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1952–2026",
+      "title": "Sheikh Jarrah UNRWA compound: property title, immunity and jurisdiction",
+      "url": "https://www.un.org/sg/en/content/highlight/2026-01-20.html",
+      "notes": "Preliminary case. Israeli Foreign Ministry claims state ownership and no immunity (Australian ABC, Jan 20). UNRWA says it leased from Jordan since 1952, no transfer; UN asserts inviolability. Need original lease, title, Israeli legislation and applicable legal instruments. Staff misconduct allegations do not themselves settle immunity.",
+      "timeline": [
+        {
+          "date": "1952",
+          "detail": "Lease begins according to UNRWA",
+          "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-israels-claims-over-sheikh-jarrah"
+        },
+        {
+          "date": "2026-01-20",
+          "detail": "Demolition and Israeli Foreign Ministry response",
+          "url": "https://www.abc.net.au/news/2026-01-20/israel-demolish-united-nations-headquarters-jerusalem/106250826"
+        },
+        {
+          "date": "2026-01-20",
+          "detail": "UN asserts premises immunity",
+          "url": "https://www.un.org/sg/en/content/highlight/2026-01-20.html"
+        },
+        {
+          "date": "2026-01-21",
+          "detail": "UNRWA disputes title",
+          "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-israels-claims-over-sheikh-jarrah"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-019",
+      "date": "[1895?]; ancient monarchy depicted",
+      "title": "Palestine during the monarchy",
+      "url": "https://www.loc.gov/resource/g74812.ct006795/",
+      "notes": "G. Woolworth Colton / Library of Congress. Retrospective biblical-geography map, not ancient cartography; extent and historicity of united monarchy disputed. Catalogue excerpt checked, exact archival image and item rights unverified."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-020",
+      "date": "1912; 40 BCE–30 CE depicted",
+      "title": "Palestine in the time of Jesus, 4 B.C. - 30 A.D. : (including the period of Herod, 40 - 4 B.C.)",
+      "url": "https://www.loc.gov/resource/g7501s.ct002407/",
+      "notes": "Charles Foster Kent / Library of Congress. Retrospective map with Roman Jerusalem and Herod's temple insets. Not an ancient survey; modern scholarly comparison, image audit and rights pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-016",
+      "date": "2026-02-18",
+      "title": "Rosemary DiCarlo — opening for peace",
+      "url": "https://dppa.un.org/en/speeches-and-statements/usg-dicarlo-urges-action-to-sustain-gaza-ceasefire-and-advance-two",
+      "quote": "But that opening is neither assured nor indefinite.",
+      "language": "English as published",
+      "notes": "Official briefing text, political assessment; audio alignment pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-017",
+      "date": "2026-02-19",
+      "title": "Marco Rubio — no alternative plan",
+      "url": "https://www.youtube.com/watch?v=5eePKQZr-eI",
+      "quote": "There is no 'Plan B' for Gaza.",
+      "language": "English as described",
+      "notes": "ABC publisher description quotation; rhetorical claim, no audio check."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-017",
+      "date": "1948-05-14",
+      "title": "הכרזת העצמאות .[הקלטת שמע] — Declaration of Independence (audio catalogue)",
+      "url": "https://www.nli.org.il/en/items/NNL_MUSIC_AL990037528170205171/NLI",
+      "language": "Hebrew",
+      "notes": "National Library of Israel; Dizengoff House, two digital discs and comparison of recordings. Catalogue lead only; duration, publication date, playback and rights unknown."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-018",
+      "date": "1948-05-14; 1973 production",
+      "title": "Declaration of Independence of the State of Israel, 1948",
+      "url": "https://jfc.org.il/en/news_journal/70766-2/124152-2/",
+      "language": "Hebrew; English and Hebrew subtitles listed",
+      "notes": "Israel Film Archive 3-minute 1973 retrospective excerpt. Not unedited 1948 film; playback and rights unverified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-019",
+      "date": "2026-02-19",
+      "title": "President Trump Participates in the Board of Peace Event",
+      "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-the-board-of-peace-event/",
+      "notes": "Official White House video catalogue; remarks index gives 2:21:07. Playback, completeness and rights pending."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-008",
+      "date": "February 2026",
+      "title": "West Bank land registration: transparency, property protection or de facto annexation?",
+      "url": "https://apnews.com/article/4fab1fbdf76b9db674c38a9ba18ff32e",
+      "notes": "Preliminary comparison; no verdict. Distinguish property adjudication, political jurisdiction and occupation.",
+      "support": "Israeli Foreign Ministry describes process as transparency and objects to unauthorized Palestinian registration, according to AP. Actual fairness requires examination.",
+      "counterevidence": "Palestinian officials and UN warn of dispossession and expanded control; UN cites international law. Individual title and settlement legality are distinct.",
+      "gaps": "Original cabinet resolutions, appeal rights, actual adjudications and Palestinian records not acquired; no finding of completed land transfer.",
+      "timeline": [
+        {
+          "date": "2026-02-08",
+          "detail": "Administrative and property measures approved",
+          "url": "https://abcnews.com/International/israeli-government-adopts-measures-increasing-civil-control-west/story?id=130019110"
+        },
+        {
+          "date": "2026-02-15",
+          "detail": "Title registration decision; competing positions",
+          "url": "https://apnews.com/article/4fab1fbdf76b9db674c38a9ba18ff32e"
+        },
+        {
+          "date": "2026-02-16",
+          "detail": "UN Secretary-General objects",
+          "url": "https://www.un.org/sg/en/content/sg/statements/2026-02-16/statement-attributable-the-spokesperson-for-the-secretary-general-the-west-bank"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "200 BCE",
+      "title": "Kingdoms and Regions of the Hellenistic Levant and Mesopotamia",
+      "notes": "Stephen Batiuk, January 2005; modern reconstruction, not contemporary boundary survey. Image not audited. ASOR index CC BY-ND 4.0; earlier recorded license differs; link only.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000006"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "550–330 BCE",
+      "title": "Persian Road System",
+      "notes": "Stephen Batiuk, September 2013; trade and topographic reconstruction for Mesopotamia and Caucasus, not southern Levant sovereignty. Image not audited; link only.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000029"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "1994-07-25",
+      "title": "King Hussein — Washington Declaration",
+      "notes": "Official White House transcript; statement of intent; recording not aligned.",
+      "language": "English transcript",
+      "quote": "This is the moment of a commitment and of a vision.",
+      "url": "https://clintonwhitehouse6.archives.gov/1994/07/1994-07-25-president-king-hussein-pm-rabin-at-signing-ceremony.html"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-03-31",
+      "title": "Volker Türk — death penalty law",
+      "notes": "OHCHR official statement; attributed legal opinion, not judgment.",
+      "language": "English",
+      "quote": "It is patently inconsistent with Israel’s international law obligations",
+      "url": "https://www.un.org/unispal/document/ohchr-statement-death-penalty-israel/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1994-10-26",
+      "title": "President Clinton at Signing of the Israel-Jordan Peace Treaty (1994)",
+      "notes": "White House Television; 1:20:52; uploaded 2014-05-06; public domain, credit Clinton Presidential Library; playback pending. MT02887–MT02889. Video: https://www.youtube.com/watch?v=pTYrbzDJBKs",
+      "url": "https://clinton.presidentiallibraries.us/items/show/15769"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1996–2000",
+      "title": "Middle East Peace Process Video — collection finding aid",
+      "notes": "Thirty recordings, approximately 630 minutes. Finding aid, not single playable video. Item rights and playback pending.",
+      "url": "https://www.clintonlibrary.gov/research/archives/finding-aids/white-house-videos-middle-east-peace-process-video"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2026-03-30",
+      "title": "Capital punishment and equal treatment: Israel’s March 2026 law",
+      "notes": "Preliminary comparison; separate approval, promulgation, and enforcement.",
+      "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press30326r.aspx",
+      "support": "Knesset explanatory text argues imprisonment fails to deter because prisoner exchanges shorten sentences; causal effect requires evidence.",
+      "counterevidence": "OHCHR argues the differential regime and procedural restrictions violate international obligations. Knesset English summary explicitly excludes Israeli citizens or residents from the regional rule.",
+      "gaps": "Full Hebrew statutory text and translation, implementing military order, judicial challenges, actual sentencing, empirical deterrence evidence.",
+      "timeline": [
+        {
+          "date": "2026-03-30",
+          "detail": "Hebrew explanatory statement",
+          "url": "https://main.knesset.gov.il/News/PressReleases/pages/press30032026c.aspx"
+        },
+        {
+          "date": "2026-03-30",
+          "detail": "English official summary",
+          "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press30326r.aspx"
+        },
+        {
+          "date": "2026-03-31",
+          "detail": "OHCHR calls for repeal",
+          "url": "https://www.un.org/unispal/document/ohchr-statement-death-penalty-israel/"
+        },
+        {
+          "date": "2026-04-05",
+          "detail": "Publication and commencement listed in statute registry (forward reference)",
+          "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/pages/lawprimary.aspx?lawitemid=2242356&st=lawlaws&t=lawlaws"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1927",
+      "title": "Palestine / Survey of Palestine 1927",
+      "url": "https://www.nli.org.il/en/maps/NNL_ALEPH997009824688505171/NLI",
+      "notes": "Contemporary map catalogue. NLI identifies as public domain in Israel; credit Eran Laor collection. Exact image and legend not audited."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1934–1937",
+      "title": "Palestine compiled, drawn & printed by Survey of Palestine, 1934 ; revised January 1937",
+      "url": "https://www.nli.org.il/en/maps/NNL_ALEPH990023679370205171/NLI",
+      "notes": "Contemporary map, not the later Peel proposal. Public domain in Israel per NLI; acknowledge Eran Laor collection. Image not audited."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2000-07-25",
+      "title": "Bill Clinton — Camp David closing remarks",
+      "url": "https://clintonwhitehouse4.archives.gov/library/hot_releases/July_25_2000_3.html",
+      "notes": "Official transcript; mediator’s assessment, not proof of motives. Audio alignment pending.",
+      "quote": "Prime Minister Barak showed particular courage vision, and an understanding of the historical importance of this moment."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2001-01-27",
+      "title": "Israeli and Palestinian delegations — Taba",
+      "url": "https://www.un.org/unispal/document/auto-insert-202897/",
+      "notes": "Joint statement reproduced by UN; no final agreement. Original issued copy not acquired.",
+      "quote": "The sides declare that they have never been closer to reaching an agreement"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2000-07-11",
+      "title": "Photo-Op of President Clinton with Prime Minister Barak and Chairman Arafat at Camp David",
+      "url": "https://www.youtube.com/watch?v=OXnWGaxtqwA",
+      "notes": "Uploaded 2012-04-06, NAID 6037428, MT11751. Public domain per archive; courtesy William J. Clinton Presidential Library. Not private talks; no playback audit."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2000-07-05",
+      "title": "Pres. Clinton Announcing the Camp David Peace Accords (2000)(FOIA 2017-0234-F)",
+      "url": "https://www.youtube.com/watch?v=GrFG88G9eZY",
+      "notes": "Uploaded 2017-08-30, MT11727. Announced summit, not concluded accord. Public domain per publisher; courtesy William J. Clinton Presidential Library. Playback pending."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2000–2001",
+      "title": "Camp David and Taba: who rejected peace in 2000–2001?",
+      "url": "https://2001-2009.state.gov/p/nea/rls/22698.htm",
+      "notes": "Preliminary case; distinguish proposals, reservations, commitments and final agreement.",
+      "support": "Israeli MFA account says Barak urged the summit; Clinton praised his negotiating courage.",
+      "counterevidence": "Joint Camp David statement committed both parties to further talks; Taba joint statement reports progress but unresolved issues and political time constraints.",
+      "gaps": "Original maps, offer texts, reservations and records from both parties; Clinton Library says many records remain closed.",
+      "timeline": [
+        {
+          "date": "2000-07-05",
+          "detail": "Clinton announces summit",
+          "url": "https://www.youtube.com/watch?v=GrFG88G9eZY"
+        },
+        {
+          "date": "2000-07-25",
+          "detail": "Trilateral statement",
+          "url": "https://2001-2009.state.gov/p/nea/rls/22698.htm"
+        },
+        {
+          "date": "2000-07-25",
+          "detail": "Clinton closing remarks",
+          "url": "https://clintonwhitehouse4.archives.gov/library/hot_releases/July_25_2000_3.html"
+        },
+        {
+          "date": "2001-01-27",
+          "detail": "Taba joint statement and related documents",
+          "url": "https://www.un.org/unispal/document/auto-insert-202897/"
+        },
+        {
+          "date": "Archive finding aid",
+          "detail": "Camp David records, many closed",
+          "url": "https://www.clintonlibrary.gov/research/archives/finding-aids/2008-0729-f-middle-east-peace-process"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "October 1993",
+      "title": "Map showing Israeli settlements established in the territories occupied in June 1967",
+      "notes": "UN Geospatial map 3070 Rev. 14; 1:700,000 approx. Catalogue checked, map image and rights not audited. Settlement locations not sovereign boundaries.",
+      "url": "https://digitallibrary.un.org/record/186853"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "October 1995",
+      "title": "Map showing Israeli settlements established in the territories occupied in June 1967",
+      "notes": "UN Geospatial map 3070 Rev. 16; 1:750,000 approx. Catalogue checked; image, legend and rights pending. No quantified comparison yet.",
+      "url": "https://digitallibrary.un.org/record/693289"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-05-15",
+      "title": "Mahmoud Abbas — Nakba anniversary statement",
+      "quote": "led to the uprooting of 950,000 Palestinians",
+      "notes": "Official English text read by Riyad Mansour. Historical count asserted, not independently confirmed; original Arabic pending.",
+      "url": "https://www.un.org/unispal/document/statement-by-president-mahmoud-abbas-nakba78/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-05-28",
+      "title": "Benjamin Netanyahu — proposed Gaza control expansion",
+      "quote": "first of all 70",
+      "notes": "Reported English translation of Hebrew remarks; directive, not completed territorial change; original audio pending.",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/05/28/israeli-pm-netanyahu-says-he-directed-the-military-to-take-over-70-of-gaza/"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1998-12-14",
+      "title": "Audio Recording of President Clinton’s Remarks to the Palestine National Council and Other Palestinian Organizations in Gaza City",
+      "notes": "Clinton Library WHCA MP3 from cassette; 1:25:00 catalogue duration. Playback, completeness and rights pending.",
+      "url": "https://clinton.presidentiallibraries.us/items/show/117265"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-05-21",
+      "title": "Deported Gaza flotilla activists allege abuse while detained in Israel",
+      "notes": "Original NBC News upload; allegations attributed. Playback, duration and corroboration pending.",
+      "url": "https://www.youtube.com/watch?v=ili9V0eqi_o"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "1948–2026",
+      "title": "CASE-011 — 1948 refugee estimates and return: what exactly was counted and proposed?",
+      "notes": "Preliminary. Distinguish refugee headcounts, relief recipients, descendants, displacement causes and legal claims. Resolution 194 paragraph 11 supports conditional return and compensation. UNCCP technical estimate 711,000 differs from Abbas's 950,000 claim; varying definitions may explain differences. Neither erases displacement; resolution is not an individual judicial ruling. Recover original scan, date, Israeli/Arab records, legal arguments and Jewish refugee histories separately.",
+      "url": "https://www.un.org/unispal/document/auto-insert-177019/",
+      "timeline": [
+        {
+          "date": "1948-12-11",
+          "detail": "Resolution 194 paragraph 11",
+          "url": "https://www.un.org/unispal/document/auto-insert-177019/"
+        },
+        {
+          "date": "Early UNCCP report (exact date pending)",
+          "detail": "Technical estimate of approximately 711,000; indexed excerpt only",
+          "url": "https://www.un.org/unispal/document/auto-insert-211411/"
+        },
+        {
+          "date": "1950-05-15",
+          "detail": "Secretariat working paper on paragraph 11",
+          "url": "https://www.un.org/unispal/document/auto-insert-211863/"
+        },
+        {
+          "date": "2026-05-15",
+          "detail": "Abbas's anniversary statement asserts 950,000",
+          "url": "https://www.un.org/unispal/document/statement-by-president-mahmoud-abbas-nakba78/"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-09",
+      "title": "Palestine: plan on partition with Economic Union: sketch map (Majority proposal)",
+      "url": "https://digitallibrary.un.org/record/409230",
+      "notes": "UN map 82; 1:950,000; contemporary proposal, not sovereign boundaries; catalogue only, image and rights not audited."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1947-11",
+      "title": "Palestine: Plan of partition with Economic Union proposed by Sub-Committee I",
+      "url": "https://digitallibrary.un.org/record/412915",
+      "notes": "UN map 96; 1:950,000; proposed states and land in Jewish possession on June 30, 1947; ownership distinct from sovereignty; catalogue only; rights pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-06-11",
+      "title": "Christian Saunders — UNRWA dismissals",
+      "url": "https://www.unrwa.org/newsroom/official-statements/statement-commissioner-general-ad-interim-unrwa-christian-saunders",
+      "quote": "The dismissal of the staff is not part of a disciplinary process",
+      "notes": "Official written statement; individual evidence pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-06-18",
+      "title": "Tom Fletcher — humanitarian needs and diplomacy",
+      "url": "https://www.un.org/unispal/document/un-relief-chief-briefing-secco-18jun26/",
+      "quote": "Gaza civilians cannot wait for diplomacy",
+      "notes": "Official heading; exact audio alignment pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-06-18",
+      "title": "Tom Fletcher (OCHA) — Security Council 10177th meeting",
+      "url": "https://webtv.un.org/fr/asset/k15/k15r6dkud0",
+      "notes": "12:25 publisher duration; original and translated audio listed; playback, upload date and rights pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-06-18",
+      "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10177th meeting",
+      "url": "https://transcripts.un.org/en/sc/10177",
+      "notes": "2:35:39 publisher duration. Automatic transcript not official verbatim record; playback and rights pending."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2026-06-11",
+      "title": "UNRWA employee dismissals: what does administrative termination prove?",
+      "url": "https://www.unrwa.org/newsroom/official-statements/statement-commissioner-general-ad-interim-unrwa-christian-saunders",
+      "notes": "Fox reports Israeli allegations; UNRWA confirms 70 dismissals and denies they validate allegations. Neither guilt nor exoneration follows. Obtain individual evidence and independent investigation.",
+      "timeline": [
+        {
+          "date": "2026-06-11",
+          "detail": "Official dismissal statement",
+          "url": "https://www.unrwa.org/newsroom/official-statements/statement-commissioner-general-ad-interim-unrwa-christian-saunders"
+        },
+        {
+          "date": "2026-06-13",
+          "detail": "Fox reporting and Israeli allegations",
+          "url": "https://www.foxnews.com/world/unrwa-fires-70-gaza-staffers-amid-allegations-hamas-ties-says-terminations-not-admission-guilt"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1938 / May 1947 reproduction",
+      "title": "The C plan of partition",
+      "url": "https://digitallibrary.un.org/record/413528",
+      "notes": "UN map 56 reproduces 1938 proposed borders; not implemented or land ownership. Catalogue only; rights unverified."
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1949-04-03",
+      "title": "Israel-Jordan General Armistice Agreement - Cablegram from UN Acting Mediator, Map (Green Line)",
+      "url": "https://www.un.org/unispal/document/auto-insert-181069/",
+      "notes": "S/1302/Rev.1; military demarcation, not permanent sovereignty. Original image and rights not audited."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-07-12",
+      "title": "Ramiz Alakbarov — humanitarian obstruction",
+      "url": "https://unsco.unmissions.org/en/news/statement-by-the-united-nations-deputy-special-coordinator-for-the-middle-east-peace",
+      "quote": "I strongly condemn the recent obstruction of humanitarian operations in Gaza by the de facto authorities",
+      "language": "Published English; original delivery unverified",
+      "notes": "Official written statement; also cites Israeli expansion. Hamas denial reported by Reuters. Incident date disputed."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-07-24",
+      "title": "Samah Qasem — civilian testimony",
+      "url": "https://abcnews.com/International/family-fights-survival-israeli-airstrikes-continue-kill-civilians/story?id=135024566",
+      "quote": "What is the fault of the Palestinian people? What crime have we committed?",
+      "language": "Reported English; original audio and translation pending",
+      "notes": "First-person testimony; interview date not established separately."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-07-28",
+      "title": "(Resumed) The situation in the Middle East, including the Palestinian question - Security Council, 10203rd meeting",
+      "url": "https://webtv.un.org/en/asset/k1p/k1pejzc7u9",
+      "notes": "Resumed session only; 03:04:22 publisher duration. Morning session separate. Playback and rights pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-07-31",
+      "title": "Hamas agrees to conditionally disarm; Israeli ambassador reacts",
+      "url": "https://www.youtube.com/watch?v=CircZEKNkd0",
+      "notes": "Original CNN upload; chapter markers but duration, playback and transcription unverified."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2026-07-31",
+      "title": "July 2026 Gaza roadmap: agreement or conditional proposal?",
+      "url": "https://apnews.com/article/7347ef0f3b745f22c12b67f786b70f0f",
+      "notes": "Distinguish announcement, conditional acceptance, verified compliance and actual implementation.",
+      "support": "AP reproduced a phased roadmap; Trump and Board of Peace presented progress.",
+      "counterevidence": "CNN and Reuters reported incompatible sequencing demands and no Israeli public endorsement.",
+      "gaps": "Authenticated signed roadmap and annexes, original-language statements, implementation certification.",
+      "timeline": [
+        {
+          "date": "2026-07-06",
+          "detail": "Hamas announcement",
+          "url": "https://kesq.com/news/national-world/cnn-world/2026/07/06/hamas-says-it-will-dissolve-gaza-government-as-us-brokered-ceasefire-plan-stalls/"
+        },
+        {
+          "date": "2026-07-30",
+          "detail": "US announcement",
+          "url": "https://abcnews.com/International/trump-announces-hamas-disarmament-agreement-part-gaza-peace/story?id=135246610"
+        },
+        {
+          "date": "2026-07-31",
+          "detail": "Competing conditions",
+          "url": "https://www.investing.com/news/commodities-news/factboxwhere-trump-israel-and-hamas-stand-on-gaza-roadmap-4829053"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1500–1200 BCE (created January 2005)",
+      "title": "Late Bronze Age Central and Northern Transjordan",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000016",
+      "notes": "Stephen Batiuk / ASOR. Modern site and topographic reconstruction; not modern borders or ownership. Image and scholarly comparison pending. Collection CC BY-ND 4.0; item-level rights pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-08-09",
+      "title": "Benjamin Netanyahu — August 9 cabinet remarks",
+      "url": "https://abcnews.com/amp/International/netanyahu-rejects-board-peace-15-point-peace-plan/story?id=135497376",
+      "quote": "Israel rejects the 15-point document",
+      "notes": "Reported English translation from Hebrew; Fox covers the same remarks. Political position, not implementation evidence; original wording and audio unaudited."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-08-07",
+      "title": "Youssef Maarouf — displaced resident in Gaza City",
+      "url": "https://www.youtube.com/watch?v=CWScclvzBr0",
+      "quote": "Things are relatively quiet.",
+      "notes": "AP Archive English translation of Arabic testimony; uploaded August 12. Hope for return; original Arabic and independent corroboration pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1973-11-21",
+      "title": "Golda Meir Message",
+      "url": "https://www.yiddishbookcenter.org/collections/archival-recordings/frances-brandt/fbr-1055_5051/golda-meir-message-golda-meir",
+      "notes": "English institutional audio; added November 2015. Free MP3 listed; page advertises legacy player. Duration, completeness, playback and rights pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-08-26",
+      "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10214th meeting",
+      "url": "https://webtv.un.org/en/asset/k18/k1881wrz02",
+      "notes": "UN Web TV duration 03:05:09; production date August 26. Multiple languages; upload date, playback and rights unaudited."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2026-08-26",
+      "title": "August 2026 roadmap: sequencing and the limits of an announced agreement",
+      "url": "https://www.reuters.com/world/middle-east/trumps-gaza-plan-hinges-hamas-disarmament-israeli-withdrawals-2026-08-10/",
+      "notes": "Follow-up to CASE-013; distinguish draft rejection, conditional endorsement and compliance.",
+      "support": "ABC, Fox and AP document Netanyahu’s insistence on disarmament before withdrawal.",
+      "counterevidence": "Reuters reports the published roadmap links phased disarmament and withdrawal, and Hamas conditionally endorses original text. August 26 UN briefing still calls for implementation.",
+      "gaps": "Authenticated signed document and annexes, original-language statements, independent compliance reports.",
+      "timeline": [
+        {
+          "date": "2026-08-04",
+          "detail": "Reported rejection of draft",
+          "url": "https://apnews.com/article/1215e52022856b9de9837237a0e188fa"
+        },
+        {
+          "date": "2026-08-09",
+          "detail": "Cabinet remarks and Hamas response",
+          "url": "https://abcnews.com/amp/International/netanyahu-rejects-board-peace-15-point-peace-plan/story?id=135497376"
+        },
+        {
+          "date": "2026-08-10",
+          "detail": "Reuters sequencing comparison",
+          "url": "https://www.reuters.com/world/middle-east/trumps-gaza-plan-hinges-hamas-disarmament-israeli-withdrawals-2026-08-10/"
+        },
+        {
+          "date": "2026-08-16",
+          "detail": "Cairo mediation",
+          "url": "https://www.reuters.com/world/middle-east/trumps-envoys-middle-east-push-gaza-peace-plan-2026-08-16/"
+        },
+        {
+          "date": "2026-08-26",
+          "detail": "UN calls for implementation",
+          "url": "https://unsco.unmissions.org/en/news/security-council-briefing-26-august-2026"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-032",
+      "date": "1947-11",
+      "title": "Palestine: plan of partition with Economic Union proposed by the Ad Hoc Committee on the Palestinian Question",
+      "notes": "UN map 103 / A/516 Annex A. Contemporary proposal, not actual sovereignty or private property. Scale ~1:950,000; screenshot failed; rights unverified.",
+      "url": "https://digitallibrary.un.org/record/409073"
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-030",
+      "date": "2026-09-22",
+      "title": "António Guterres — opening of UN General Debate",
+      "quote": "Peace is far more than the absence of conflict.",
+      "notes": "Official English excerpt; audio alignment pending; political and legal assessment.",
+      "url": "https://www.un.org/unispal/document/sg-address-unga-81-22sep26/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-031",
+      "date": "2026-09-16",
+      "title": "Talal Al Harazin — Gaza City building collapse survivor",
+      "quote": "The dust was so thick that we could not even see our fingers.",
+      "notes": "OCHA published Sept 21; attributed testimony; original language and translation method not established.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-18-september-2026"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-032",
+      "date": "2026-09-24",
+      "title": "LIVE: Israeli Prime Minister Netanyahu speaks at United Nations General Assembly | NBC News",
+      "notes": "Original NBC News live upload; upload date Sept 24; duration, rights and playback not audited.",
+      "url": "https://www.youtube.com/watch?v=1B6bmEd7UvU"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-033",
+      "date": "2026-09-24",
+      "title": "(Day 3) General Debate - General Assembly: Plenary meeting, 81st session",
+      "notes": "UN searchable transcript; Abbas statement at marker 1:28:34. Duration, upload date, original audio and rights pending.",
+      "url": "https://transcripts.un.org/en/asset/k18/k18iyhzwip"
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-015",
+      "date": "2026-09-17",
+      "title": "UN headquarters access: visa denial and remote Palestinian participation",
+      "notes": "Preliminary; US cites security and foreign policy concerns; UN headquarters treaty sections 11–13 protect access for covered representatives. Vote permits remote participation, not a judicial ruling. Original US decision, statutory reservation, UN legal counsel and comparators pending.",
+      "url": "https://www.un.org/unispal/document/general-assembly-adopts-resolution-allowing-state-of-palestine-to-participate-virtually-in-high-level-debate/",
+      "timeline": [
+        {
+          "date": "1947-06-26",
+          "detail": "Headquarters Agreement concluded; treaty register 147",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164a86"
+        },
+        {
+          "date": "2026-09-17",
+          "detail": "Assembly vote permits remote participation",
+          "url": "https://www.un.org/unispal/document/general-assembly-adopts-resolution-allowing-state-of-palestine-to-participate-virtually-in-high-level-debate/"
+        },
+        {
+          "date": "2026-09-24",
+          "detail": "Abbas addresses Assembly remotely",
+          "url": "https://transcripts.un.org/en/asset/k18/k18iyhzwip"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "[1915?]",
+      "title": "Modern Palestine showing the physical features and identified states",
+      "url": "https://www.loc.gov/resource/g7501c.ct003105/",
+      "notes": "Historical physical wall map, not cadastral or necessarily contemporary political boundaries. Approximate date. Catalogue checked, image unaudited. LOC Geography and Map Division free reuse unless advisory."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-10-06",
+      "title": "António Guterres — third anniversary message",
+      "url": "https://www.un.org/unispal/document/secretary-generals-message-marking-three-years-since-the-attacks-of-7-october-2023/",
+      "quote": "These horrors must never be repeated.",
+      "language": "English official text; delivery language not audited",
+      "notes": "Official written statement condemns attacks and hostage abuse, recognizes Palestinian suffering."
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-10-15",
+      "title": "Ramiz Alakbarov — Security Council open debate",
+      "url": "https://dppa.un.org/en/node/137054",
+      "quote": "Palestinians and Israelis deserve more than short-term fixes.",
+      "language": "English retrieved text",
+      "notes": "Official indexed as-delivered text; direct open failed; no playback audit."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1977-11-20",
+      "title": "Anwar Sadat address to the Knesset and response by Menachem Begin",
+      "url": "https://www.yiddishbookcenter.org/collections/archival-recordings/frances-brandt/fbr-613_4612/anwar-sadat-president-egypt-adress-knesset-israel-and-anwar-sadat-menachem-begin",
+      "notes": "Jewish Public Library of Montreal/Yiddish Book Center; digitized November 2015. Hebrew, English, Arabic; free MP3 advertised; duration, completeness and reuse rights unverified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-10-15",
+      "title": "(Resumed) The situation in the Middle East, including the Palestinian question - Security Council, 10243rd meeting",
+      "url": "https://webtv.un.org/en/asset/k1k/k1ksu5aw8o",
+      "notes": "UN Web TV; resumed session only; duration 3:01:08; six official languages plus original; upload date, playback and rights pending."
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2026-10-06",
+      "title": "One year after the Gaza ceasefire: obligations, achievements and unresolved compliance",
+      "url": "https://mandates.un.org/mandate/S/RES/2803%282025%29",
+      "notes": "Annex links staged withdrawal to demilitarization; also envisages no annexation, staged handover and reconstruction. Israel alleges Hamas rearming; Hamas denies. Reuters reports hostage returns and stalled implementation. Commission alleges continued genocide, Israel denies. Separate legal test; no verdict.",
+      "timeline": [
+        {
+          "date": "2025-11-17",
+          "detail": "Security Council endorses comprehensive plan",
+          "url": "https://digitallibrary.un.org/record/4093207"
+        },
+        {
+          "date": "2026-10-06",
+          "detail": "Reuters one-year assessment",
+          "url": "https://www.reuters.com/world/middle-east/one-year-trumps-gaza-plan-has-not-stopped-israeli-fire-or-disarmed-hamas-2026-10-06/"
+        },
+        {
+          "date": "2026-10-15",
+          "detail": "UNSCO briefing",
+          "url": "https://dppa.un.org/en/node/137054"
+        },
+        {
+          "date": "2026-10-26",
+          "detail": "Commission findings and reported rebuttal",
+          "url": "https://www.washingtonpost.com/world/2026/10/26/israel-gaza-un-war-sexual-crimes/673026b4-d132-11f1-9931-2a41b76fc976_story.html"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1983-05",
+      "title": "Armistice agreements between Israel and Lebanon, Syria, Jordan and Egypt 1949",
+      "notes": "UN map 3242, retrospective 1983 reconstruction of 1949 demarcation and demilitarized zones; 1:1,500,000. Catalogue only; no sovereignty or title determination; rights unaudited.",
+      "url": "https://digitallibrary.un.org/record/413258"
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "2026-11-16",
+      "title": "Gaza Strip access and movement | November 2026",
+      "notes": "Contemporary OCHA humanitarian access map; different military and access layers, not sovereign borders. Indexed description checked; screenshot failed; rights unaudited.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_A0_2026_draft_Nov_16_2026.pdf#page=1"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-11-11",
+      "title": "Tom Fletcher — winter supplies",
+      "quote": "this is not an acceptable excuse",
+      "language": "English original written statement",
+      "notes": "Official written assessment of delays linked to Israeli government formation; not adjudication.",
+      "url": "https://www.un.org/unispal/document/no-more-delay-un-relief-chief-urges-immediate-entry-of-winter-supplies-into-gaza/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-11-12",
+      "title": "Ahmed al-Farra — Nasser Hospital director",
+      "quote": "without any indication or warning",
+      "language": "Arabic; AP English translation",
+      "notes": "Attributed first-person statement; no warning claim not independently established; recorded Nov 12, uploaded Nov 17; audio alignment pending.",
+      "url": "https://www.youtube.com/watch?v=0Qbl5JXiMY4"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "1993-09-13",
+      "title": "Signing of the Israeli-Palestinian Declaration of Principles",
+      "duration": "01:10:16",
+      "notes": "Original White House Television Betacam, digital MP4; archive lists unrestricted access; upload date, playback and rights audit pending.",
+      "url": "https://clinton.presidentiallibraries.us/items/show/16037"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-11-30",
+      "title": "Security Council, 10279th meeting",
+      "duration": "03:06:34",
+      "notes": "Institutional audiovisual archive; automatic transcript not official; playback and rights unaudited.",
+      "url": "https://transcripts.un.org/en/sc/10279"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2026-11-12",
+      "title": "Nasser Hospital: protected medical facilities, alleged military use and the November 12 strike",
+      "notes": "Preliminary; no legal verdict. ICRC customary Rule 28 protects medical units; exception for harmful acts under conditions. Israel alleged military use; Hamas denied; director says no warning. Even proven misuse does not remove proportionality and precaution duties. Obtain original statements, warning records and independent evidence.",
+      "url": "https://www.icrc.org/en/document/protection-hospitals-during-armed-conflicts-what-law-says",
+      "timeline": [
+        {
+          "date": "1949",
+          "detail": "Medical unit protection",
+          "url": "https://ihl-databases.icrc.org/en/customary-ihl/v1/rule28"
+        },
+        {
+          "date": "2026-11-12",
+          "detail": "ABC report",
+          "url": "https://abcnews.com/International/israeli-airstrike-gaza-hospital-kills-6-people-hamas/story?id=138073754"
+        },
+        {
+          "date": "2026-11-12",
+          "detail": "AP director interview, uploaded November 17",
+          "url": "https://www.youtube.com/watch?v=0Qbl5JXiMY4"
+        },
+        {
+          "date": "2026-11-20",
+          "detail": "OCHA report",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "date": "1948-01",
+      "title": "Plan of partition",
+      "notes": "UN map 111, January 1948; 1946 Survey of Palestine base; scale 1:250,000. Proposed borders, not implemented sovereignty. Catalogue checked, map image and rights pending.",
+      "url": "https://digitallibrary.un.org/record/413279?ln=en"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-12-01",
+      "title": "Khalilur Rahman — General Assembly president",
+      "notes": "Official as-delivered English text: 'International humanitarian law binds all parties, at all times.' Audio alignment pending.",
+      "url": "https://www.un.org/pga/81/documents/speeches/question-of-palestine-1-december-2026/"
+    },
+    {
+      "collection": "In Their Own Words",
+      "date": "2026-12-02",
+      "title": "Ahmad Hamdi al-Shawa — displaced Gaza resident",
+      "notes": "Attributed testimony: 'The tent is full of water and sewage'. ABC translation from Arabic, published Dec 3; original audio and independent site inspection pending.",
+      "url": "https://abcnews.com/amp/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-12-02",
+      "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+      "notes": "Reuters Connect footage catalogue; 4:58; Arabic interviews; customer licensing required; playback pending.",
+      "url": "https://www.reutersconnect.com/item/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMjc1NTAyMTIyMDI2UlAx"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "date": "2026-12-02",
+      "title": "Gaza's tent cities flood amid heavy rains",
+      "notes": "CNN original channel upload; metadata only; duration, rights and playback pending.",
+      "url": "https://www.youtube.com/watch?v=R-JLkFMI8iw"
+    },
+    {
+      "collection": "Building the Case...",
+      "date": "2026-12-04",
+      "title": "Winter shelter assistance: supply entry, funding, and actual delivery",
+      "notes": "COGAT reports tent entry and approved supplies awaiting collection; OCHA reports unmet needs and distinguishes stocks from delivery. Access, finance, logistics and distribution are distinct. Require manifests, clearance records and shelter quality data; no sole-cause or legal finding.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "detail": "Reuters compares damage estimates and reported tent entries",
+          "url": "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/"
+        },
+        {
+          "date": "2026-12-03",
+          "detail": "ABC reports flooding and agency positions",
+          "url": "https://abcnews.com/amp/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
+        },
+        {
+          "date": "2026-12-04",
+          "detail": "OCHA publishes Dec 3 report",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "MAP-037",
+      "collection": "The Land Through Time",
+      "date": "1200–550 BCE",
+      "title": "Southern Levant",
+      "notes": "Stephen Batiuk / ASOR, September 2005. Modern archaeological site map, not political boundaries or ownership; image and site chronology not audited.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000031/",
+      "rights": "ASOR collection CC BY-ND 4.0; link only."
+    },
+    {
+      "id": "MAP-038",
+      "collection": "The Land Through Time",
+      "date": "1200–550 BCE",
+      "title": "Iron Age Levant",
+      "notes": "Stephen Batiuk / ASOR, March 2012. Modern archaeological site map; not political boundaries or ownership; image and site chronology not audited.",
+      "url": "https://www.asor.org/resources/photo-collection/maps/mid000010",
+      "rights": "ASOR collection CC BY-ND 4.0; link only."
+    },
+    {
+      "id": "QUOTE-038",
+      "collection": "In Their Own Words",
+      "date": "1993-01-08",
+      "title": "Shimon Peres — IDF Radio interview",
+      "notes": "UN January peace process review reproduces attributed excerpt; original broadcast and translation not checked.",
+      "url": "https://www.un.org/unispal/document/auto-insert-204630/",
+      "quote": "I am looking to the future.",
+      "language": "English reproduction; original language/audio not obtained"
+    },
+    {
+      "id": "QUOTE-039",
+      "collection": "In Their Own Words",
+      "date": "1993-01-28",
+      "title": "Israel High Court of Justice — HCJ 5973/92",
+      "notes": "Judgment paragraph 17 distinguishes invalid general measure from individual orders. Hebrew reproduction text retrieved; visual and translation alignment pending.",
+      "url": "https://versa.cardozo.yu.edu/node/198",
+      "quote": "This conclusion does not invalidate the individual deportation orders.",
+      "language": "Hebrew original; English published translation"
+    },
+    {
+      "id": "AV-040",
+      "collection": "Video & Audio Archive",
+      "date": "1993-01-09",
+      "title": "Various Locations 1992 - 1993 , Palestinian Deportees Stage Protest March At Their Tent Camp In Sout",
+      "notes": "AP Archive / WTN compilation, upload 2021-04-15. Dec 29–Jan 9 footage descriptions; source IDs W092167 and W092241. Duration and playback unverified; licensing required.",
+      "url": "https://www.youtube.com/watch?v=Mu3QmLx5lmY"
+    },
+    {
+      "id": "CASE-019",
+      "collection": "Building the Case...",
+      "date": "1992–1993",
+      "title": "1992–1993 deportations: individual orders, due process and international law",
+      "notes": "Preliminary comparison; separate domestic administrative legality, international humanitarian law and individual culpability.",
+      "url": "https://versa.cardozo.yu.edu/node/198",
+      "support": "Israeli authorities argued security necessity and individual assessment; court preserved individual orders and required hearings.",
+      "counterevidence": "Resolution 799 demanded immediate return; Article 49 prohibits forcible deportation of protected persons. ICRC 2025 commentary rejects security grounds for such deportation. General temporary order invalidated; errors acknowledged.",
+      "gaps": "Individual files, appeal results, original ICRC records and Hebrew alignment pending. Later commentary is not a contemporaneous statement.",
+      "timeline": [
+        {
+          "date": "1992-12-18",
+          "detail": "Resolution 799 adopted unanimously",
+          "url": "https://digitallibrary.un.org/record/156019?ln=en"
+        },
+        {
+          "date": "1993-01-25",
+          "detail": "Secretary-General report",
+          "url": "https://www.un.org/unispal/document/auto-insert-180990/"
+        },
+        {
+          "date": "1993-01-28",
+          "detail": "Domestic court decision",
+          "url": "https://versa.cardozo.yu.edu/node/198"
+        },
+        {
+          "date": "1993-02-01",
+          "detail": "Cabinet decision",
+          "url": "https://www.un.org/unispal/document/auto-insert-176205/"
+        },
+        {
+          "date": "2025-10-17",
+          "detail": "Later ICRC commentary",
+          "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-49/commentary/2025"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-039",
+      "date": "1988",
+      "title": "Palestinian refugee camps",
+      "url": "https://www.loc.gov/resource/g7421f.ct001995/",
+      "notes": "CIA contemporary thematic map, identifier 1-88. Regional camp locations and alternate names, not sovereignty or private title. Indexed catalogue only; item rights review pending."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-040",
+      "date": "1993-12",
+      "title": "Israeli Settlements in the Gaza Strip, December 1993",
+      "url": "https://www.loc.gov/resource/g8302gm.gct00264/?sp=10",
+      "notes": "CIA January 1994 folio. Near-contemporary settlement geography, not proof of sovereignty or ownership. Indexed catalogue only; LOC reuse subject to rights advisory."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-040",
+      "date": "1993-03-15",
+      "title": "Yitzhak Rabin — joint press availability with Clinton",
+      "quote": "We are ready for compromise, but compromises cannot be one-sided.",
+      "url": "https://clintonwhitehouse6.archives.gov/1993/03/1993-03-15-press-conference-with-pm-rabin.html",
+      "notes": "Official English transcript; reciprocal concessions and security. No audio alignment."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-041",
+      "date": "1993-05-06",
+      "title": "Israeli delegation — draft principles",
+      "quote": "Overall security will remain under Israel's responsibility.",
+      "url": "https://www.un.org/unispal/document/auto-insert-195956/",
+      "notes": "English reproduction of proposal, not an adopted agreement. Original draft and language not independently verified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-041",
+      "date": "1993-03-15",
+      "title": "Audio Recording of President Clinton's Exchange With Reporters Prior to Discussions With Prime Minister Yitzhak Rabin of Israel 3/15/1993",
+      "url": "https://clinton.presidentiallibraries.us/items/show/114360",
+      "notes": "WHCA cassette; 4 minutes publisher duration. Not later joint press conference. Playback, upload and rights pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-042",
+      "date": "1993-09-13",
+      "title": "Peace Agreement Signing In Washington (B)",
+      "url": "https://www.youtube.com/watch?v=AJnaiCyZicA",
+      "notes": "AP Archive upload June 30, 2017; compilation description says Nov 13 header but Sep 13 footage. Playback, duration and completeness pending; AP licensing required."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-020",
+      "date": "1993-04–05",
+      "title": "Washington negotiations, April–May 1993: interim autonomy or agreement on sovereignty?",
+      "url": "https://www.un.org/unispal/document/auto-insert-195956/",
+      "notes": "May 6 Israeli draft and May 12 US proposal envisage interim institutions; the latter reserves sovereignty for later negotiations and records different positions on jurisdiction/security. UN footnote reports Palestinian rejection. No final-status agreement. Original drafts and counterproposals pending.",
+      "timeline": [
+        {
+          "date": "1993-04-21",
+          "detail": "Both sides announce return to talks",
+          "url": "https://www.un.org/unispal/document/auto-insert-199179/"
+        },
+        {
+          "date": "1993-04-27",
+          "detail": "Washington negotiations resume",
+          "url": "https://www.un.org/unispal/document/auto-insert-199179/"
+        },
+        {
+          "date": "1993-05-06",
+          "detail": "Israeli delegation presents draft",
+          "url": "https://www.un.org/unispal/document/auto-insert-195956/"
+        },
+        {
+          "date": "1993-05-12",
+          "detail": "US proposes draft joint statement; Palestinian rejection noted",
+          "url": "https://www.un.org/unispal/document/auto-insert-195956/"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-041",
+      "date": "1947-11",
+      "title": "Palestine: distribution of population by sub-districts with percentages of Jews and Arabs",
+      "url": "https://digitallibrary.un.org/record/686544?ln=en",
+      "notes": "UN map 93; 1946 estimates; demographic categories not land title or sovereignty; screenshot failed; rights unverified."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-042",
+      "date": "1950-08",
+      "title": "Palestine: Plan of partition with Economic Union proposed by Sub-Committee I (bilingual edition)",
+      "url": "https://digitallibrary.un.org/record/412911",
+      "notes": "UN map 96(b), later reproduction of proposed 1947 boundaries and possession layer; not implemented borders. Catalogue only; rights unverified."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-042",
+      "date": "1993-08-11",
+      "title": "Warren Christopher — reported MacNeil-Lehrer interview",
+      "url": "https://www.jta.org/archive/parties-invited-back-to-u-s-for-new-round-of-peace-talks",
+      "notes": "“I see a dim light.” Reported in English Aug 13; interview date inferred from weekday; original recording and transcript pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-043",
+      "date": "1993-09-13",
+      "title": "Israel and PLO — Declaration of Principles, Article V(4)",
+      "url": "https://www.un.org/unispal/document/auto-insert-180015/",
+      "notes": "Final-status outcome “should not be prejudiced or preempted by agreements reached for the interim period.” UN English reproduction; signed scan not audited."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-043",
+      "date": "1993-08-20",
+      "title": "VHS — POT-film, Signeringen av «Oslo-avtalen» 20.08.1993 — 0036a",
+      "url": "https://www.nasjonalarkivet.no/arkivene-etter-oslo-prosessen/",
+      "notes": "AV/RA-S-7261/E/Ea/L0021/0036a. Public playback/download offered; duration, upload date, spoken languages, completeness, rights not verified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-044",
+      "date": "1993-08-20",
+      "title": "VHS — POT-film, Signeringen av «Oslo-avtalen» 20.08.1993 — 0036b",
+      "url": "https://www.nasjonalarkivet.no/arkivene-etter-oslo-prosessen/",
+      "notes": "AV/RA-S-7261/E/Ea/L0021/0036b. Public playback/download offered; duration, upload date, spoken languages, completeness, rights not verified."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-021",
+      "date": "1993-08-20",
+      "title": "Oslo 1993: what did the August breakthrough actually establish?",
+      "url": "https://www.un.org/unispal/document/auto-insert-180015/",
+      "notes": "Public Washington and confidential Oslo channels distinct. Signed agreement establishes interim authority, reserves final-status issues. Norwegian catalogue Aug 20 vs CRS Aug 19; participant/date discrepancy unresolved. Compare original drafts and new Norwegian archive. Preliminary."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-043",
+      "date": "1980-09",
+      "title": "West Bank and Gaza areas of expropriation",
+      "url": "https://digitallibrary.un.org/record/686298?ln=fr&v=%5B%27pdf%27%5D",
+      "notes": "UN map 3071 Rev. 1; scale approximately 1:1,000,000, Gaza inset. Indexed catalogue only; not a title register or sovereign boundary map; rights and image pending."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-044",
+      "date": "1979",
+      "title": "Israel-Middle East, Gaza-West Bank, Settlements, Jerusalem",
+      "url": "https://digitallibrary.un.org/record/638694",
+      "notes": "Fourteen-map collection includes settlement, expropriation, groundwater, partition and armistice layers; mixed dates. Some maps overlap previous entries. Individual legends, underlying data and rights pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-044",
+      "date": "1993-10-01",
+      "title": "Bill Clinton — donor conference remarks",
+      "url": "https://clintonwhitehouse6.archives.gov/1993/10/1993-10-01-presidents-statement-with-peres-hassan.html",
+      "quote": "over $2 billion over the next five years",
+      "language": "English",
+      "notes": "Official White House text; pledges, not disbursements. First-year amount and participant count differ in later State Department account; audio pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-045",
+      "date": "1993-12-30",
+      "title": "Holy See and Israel — Fundamental Agreement, Article 14",
+      "url": "https://press.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19931230_santa-sede-israele_en.html",
+      "quote": "will establish full diplomatic relations",
+      "language": "English; Hebrew also authentic",
+      "notes": "Bilateral treaty; signature, entry into force and implementation distinct. Signed original and Hebrew comparison pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-045",
+      "date": "1995-01-20",
+      "title": "GAZA: YITZHAK RABIN / YASSER ARAFAT SETTLEMENT TALKS",
+      "url": "https://www.youtube.com/watch?v=cvltCvhdpRo",
+      "notes": "AP Archive description; uploaded 2015-07-21. Meeting may have occurred preceding day. English/Nat catalogue; duration and playback pending; AP license required."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-022",
+      "date": "1993-10-01",
+      "title": "Oslo implementation: aid pledges, institutions and actual delivery",
+      "url": "https://clintonwhitehouse6.archives.gov/1993/10/1993-10-01-presidents-statement-with-peres-hassan.html",
+      "notes": "Compare White House and State Department pledge totals and definitions; UNRWA initiative Oct 6; UNCTAD dates PECDAR Oct 31 vs PLO decision Nov 4. Distinguish commitments, disbursements and outcomes. Original administrative acts and audit records outstanding.",
+      "timeline": [
+        {
+          "date": "1993-10-01",
+          "detail": "Donor conference and White House statement",
+          "url": "https://clintonwhitehouse6.archives.gov/1993/10/1993-10-01-presidents-statement-with-peres-hassan.html"
+        },
+        {
+          "date": "1993-10-06",
+          "detail": "UNRWA initiative",
+          "url": "https://www.un.org/unispal/document/auto-insert-205332/"
+        },
+        {
+          "date": "1993-10-31",
+          "detail": "UNCTAD retrospective PECDAR date",
+          "url": "https://www.un.org/unispal/document/auto-insert-178468/"
+        },
+        {
+          "date": "1993-11-04",
+          "detail": "PLO decision",
+          "url": "https://www.un.org/unispal/document/auto-insert-195501/"
+        },
+        {
+          "date": "1993-12-14",
+          "detail": "UN resolution",
+          "url": "https://www.un.org/unispal/document/auto-insert-181869/"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-045",
+      "date": "1994",
+      "title": "Cairo Agreement on Gaza and Jericho — Map 1 (Hebrew)",
+      "url": "https://database.ecf.org.il/issues/issue/186",
+      "notes": "ECF catalogue lead; map 1 defines Gaza and interim arrangements, not final sovereignty or ownership. Original imagery, legend and rights unverified."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-046",
+      "date": "1994",
+      "title": "Cairo Agreement on Gaza and Jericho — Map 2 (Hebrew)",
+      "url": "https://database.ecf.org.il/issues/issue/186",
+      "notes": "ECF catalogue lead; map 2 defines Jericho area. Distinguish original agreement map from ECF's later interactive reconstruction. Image and rights unverified."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-046",
+      "date": "1994-03-16",
+      "title": "Yitzhak Rabin — joint press conference with Clinton",
+      "url": "https://clintonwhitehouse6.archives.gov/1994/03/1994-03-16-presidents-press-conference-with-israeli-pm-rabin.html",
+      "quote": "Security is a two-way street.",
+      "language": "English transcript; audio unverified",
+      "notes": "Official press transcript; Rabin condemned Hebron killings and urged renewed talks. Political position, not verification of implementation."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-047",
+      "date": "1994-05-04",
+      "title": "Israel and PLO — Gaza–Jericho Agreement, Article I",
+      "url": "https://2001-2009.state.gov/p/nea/rls/22676.htm",
+      "quote": "the Gaza Strip and the Jericho Area are delineated on map No. 1 and map No. 2",
+      "language": "English reproduction",
+      "notes": "Bilateral agreement, interim definition not permanent borders. Original signed maps and language comparison pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-046",
+      "date": "1994-03-16",
+      "title": "Bill Clinton and Yitzhak Rabin Press Conference",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-3",
+      "notes": "CNN special, 34-minute catalogue interval, playback pending. Official transcript: https://clintonwhitehouse6.archives.gov/1994/03/1994-03-16-presidents-press-conference-with-israeli-pm-rabin.html; network/archive rights apply."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-047",
+      "date": "1994-03-22",
+      "title": "Nightline: A Conversation With Yasir Arafat",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-3",
+      "notes": "ABC special, 29-minute catalogue interval. No full recording, transcript or individual segment link; licensing and access pending."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-023",
+      "date": "1994-05-04",
+      "title": "Gaza–Jericho 1994: interim authority versus permanent sovereignty",
+      "url": "https://2001-2009.state.gov/p/nea/rls/22676.htm",
+      "notes": "Distinguish February Cairo arrangements from May agreement, mapped interim jurisdiction from final sovereignty, and withdrawal deadline from actual implementation. Signed maps, original-language texts, police and withdrawal logs, independent observer records remain necessary.",
+      "timeline": [
+        {
+          "date": "1994-02-09",
+          "detail": "Agreement on passages and Jericho area",
+          "url": "https://www.un.org/unispal/document/auto-insert-199231/"
+        },
+        {
+          "date": "1994-03-16",
+          "detail": "Clinton–Rabin press conference",
+          "url": "https://clintonwhitehouse6.archives.gov/1994/03/1994-03-16-presidents-press-conference-with-israeli-pm-rabin.html"
+        },
+        {
+          "date": "1994-03-31",
+          "detail": "TIPH and renewed negotiations agreement",
+          "url": "https://www.un.org/unispal/document/auto-insert-194484/"
+        },
+        {
+          "date": "1994-05-04",
+          "detail": "Gaza–Jericho Agreement signed",
+          "url": "https://2001-2009.state.gov/p/nea/rls/22676.htm"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-047",
+      "date": "1994; 1996 supplements",
+      "title": "Israel–Jordan Peace Treaty Annex I map album",
+      "notes": "Contemporary treaty map catalogue; 29 sheets including 1996 charts. Catalogue scales differ from annex, and catalogue entry-into-force date October 26 conflicts with November 10 in UN Treaty Collection. Original imagery and rights not audited. Treaty distinguishes boundary from unresolved territory status.",
+      "url": "https://digitallibrary.un.org/record/627925?ln=en"
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-048",
+      "date": "1994-10-26",
+      "title": "King Hussein — signing ceremony",
+      "quote": "Peace be upon you. God’s peace.",
+      "notes": "Official English White House transcript; spoken language and audio alignment pending.",
+      "url": "https://clintonwhitehouse6.archives.gov/1994/10/1994-10-26-clinton-hussein-and-rabin-on-peace-treaty-signing.html"
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-049",
+      "date": "1994-10-26",
+      "title": "Israel and Jordan — Article 3(2)",
+      "quote": "without prejudice to the status of any territories that came under Israeli military government control in 1967.",
+      "notes": "Authentic English treaty text; Hebrew and Arabic equally authentic; English prevails on divergence. Originals not compared.",
+      "url": "https://www.gov.il/en/pages/israel-jordan-peace-treaty"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-048",
+      "date": "1994-07-25",
+      "title": "Israel-Jordan Washington Declaration Signing (1994)",
+      "notes": "Clinton Presidential Library White House Television recording MT02497; uploaded July 8, 2016; publisher states public domain with credit Courtesy; William J. Clinton Presidential Library. Duration and completeness unverified.",
+      "url": "https://www.youtube.com/watch?v=gyKZPt68hwg"
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-049",
+      "date": "1994-07-25",
+      "title": "Audio Recording of President Clinton’s Remarks at the Signing Ceremony for the Israel-Jordan Washington Declaration",
+      "notes": "Clinton Presidential Library WHCA MP3 from cassette, 27 minutes by catalogue. Digitization date, completeness, playback and reuse rights pending.",
+      "url": "https://clinton.presidentiallibraries.us/items/show/115059"
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-024",
+      "date": "1994-07-25 – 1994-11-10",
+      "title": "Israel–Jordan treaty: boundary recognition, West Bank reservation and private ownership",
+      "notes": "Article 3(2) expressly reserves status of territory under Israeli military control since 1967. Article 3(8) distinguishes Jordanian sovereignty and Israeli private ownership in Baqura. Does not resolve Palestinian permanent status or prior annexation legality. Compare original annexes, maps, Arabic/Hebrew, Jordanian annexation/disengagement records and Palestinian responses.",
+      "url": "https://www.gov.il/en/pages/israel-jordan-peace-treaty"
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-048",
+      "date": "1995",
+      "title": "Oslo II — Map No. 1: First Phase of Redeployment",
+      "url": "https://ecf.org.il/media_items/659",
+      "source": "Israel / PLO; ECF catalogue",
+      "classification": "Contemporary agreement map reproduction catalogue",
+      "summary": "Map delineates Areas A and B for first redeployment phase.",
+      "notes": "ECF metadata says 1970-01-17 although cited agreement is dated 1995. Original image, legend, signatures and rights not audited; not sovereignty or ownership."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-049",
+      "date": "1995-10",
+      "title": "Map showing Israeli settlements established in the territories occupied in June 1967 — Rev. 16",
+      "url": "https://digitallibrary.un.org/record/693289",
+      "source": "UN Cartographic Section",
+      "classification": "Contemporary thematic map catalogue",
+      "summary": "UN map 3070 Rev.16, approx. 1:750,000, covers Golan Heights, West Bank and Gaza.",
+      "notes": "Map image, legend and reuse rights not audited; does not establish private land ownership or sovereignty."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-050",
+      "date": "1995-02-12",
+      "title": "Bill Clinton — meeting with Middle Eastern leaders",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-meeting-with-middle-eastern-leaders",
+      "quote": "We cannot allow the rise of terror again to threaten this peace",
+      "classification": "Presidential transcript reproduction",
+      "language": "English",
+      "notes": "Clinton urged cooperation after Cairo summit. Audio alignment pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-051",
+      "date": "1995-05-01",
+      "title": "Yasser Arafat — remarks following Peace Now meeting",
+      "url": "https://www.un.org/unispal/document/auto-insert-206119/",
+      "quote": "We have no alternative but to continue in our effort to achieve peace",
+      "classification": "Attributed press quotation in contemporary secondary digest",
+      "language": "English rendering; original unverified",
+      "notes": "AFP via UN DPR. Original recording and dispatch not acquired; statement is not proof of conduct."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-050",
+      "date": "1995-02-12",
+      "title": "Audio Recording of President Clinton’s Remarks at a Meeting with Middle Eastern Leaders 2/12/1995",
+      "url": "https://clinton.presidentiallibraries.us/items/show/115336",
+      "classification": "Institutional audio catalogue",
+      "duration": "7 minutes",
+      "notes": "WHCA cassette, digitized MP3. Original upload date, completeness, audio alignment and reuse rights pending."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-025",
+      "date": "1995-03-07",
+      "title": "1967 displaced persons: agreement on a return mechanism versus actual return",
+      "url": "https://jewishvirtuallibrary.org/jsource/Peace/dps67a.html",
+      "classification": "Preliminary documentary comparison; no verdict",
+      "notes": "Article XII envisaged a committee; March 7 statement established its structure, not actual returns. UN resolution 52/59 in 1997 said process not effected; distinguish 1967 displacement from 1948 refugees and political resolution from judicial ruling. Original minutes, eligibility rules, positions and admission records pending.",
+      "timeline": [
+        {
+          "date": "1993-09-13",
+          "detail": "Declaration of Principles Article XII",
+          "url": "https://www.un.org/unispal/document/auto-insert-195501/"
+        },
+        {
+          "date": "1995-03-07",
+          "detail": "Quadripartite committee statement",
+          "url": "https://jewishvirtuallibrary.org/jsource/Peace/dps67a.html"
+        },
+        {
+          "date": "1997-12-10",
+          "detail": "General Assembly resolution 52/59 reports mechanism not effected",
+          "url": "https://www.un.org/unispal/document/auto-insert-182675/"
+        }
+      ]
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-050",
+      "date": "1995",
+      "title": "Israeli-Palestinian Interim Agreement (Oslo II) - Map No. 9 - Hebron (1995)",
+      "url": "https://ecf.org.il/media_items/284",
+      "classification": "Agreement map reproduction catalogue",
+      "notes": "ECF JPEG reproduction from Uri Savir (1998); metadata date 1970-01-17 conflicts with title. Interim jurisdiction/security, not sovereign borders or land title. Signed map, image, legend and reuse rights unverified."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-052",
+      "date": "1995-09-28",
+      "title": "Yasser Arafat — Oslo II signing remarks",
+      "url": "https://clintonwhitehouse6.archives.gov/1995/09/1995-09-28-remarks-at-israeli-palestinian-interim-agreement.html",
+      "classification": "Official English transcript rendering",
+      "quote": "For our part, we will honor our commitments.",
+      "notes": "Arafat promised reciprocal adherence and condemned violence against civilians; stated commitment not evidence of implementation. Original spoken language and interpretation not aligned."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-053",
+      "date": "1995-10-05",
+      "title": "Yitzhak Rabin — Knesset ratification address",
+      "url": "https://www.gov.il/en/pages/pm-rabin-in-knesset-ratification-of-interim-agreement-5-oct-1995",
+      "classification": "Official English speech reproduction",
+      "quote": "The security border of the State of Israel will be located in the Jordan Valley, in the broadest meaning of that term.",
+      "notes": "Unilateral permanent-status preference, not jointly accepted borders. Hebrew transcript and playback pending."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-051",
+      "date": "1995-09-28",
+      "title": "Pres. Clinton at Israeli-Palestinian Interim Agreement (1995)",
+      "url": "https://www.youtube.com/watch?v=Cvc73xCsICk",
+      "classification": "Original institutional footage catalogue",
+      "notes": "Clinton Presidential Library, uploaded 2017-10-26; MT04104–MT04107; public domain per publisher, credit Courtesy; William J. Clinton Presidential Library. Duration and full playback unverified."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-026",
+      "date": "1995-09-28",
+      "title": "Oslo II: interim jurisdiction and competing permanent-status positions",
+      "url": "https://www.un.org/unispal/document/auto-insert-185434/",
+      "classification": "Preliminary documentary comparison; no verdict",
+      "notes": "Articles X–XIII, XVII and XXXI allocate interim authority and defer final-status claims. Arafat envisaged an independent national entity; Rabin outlined Israeli security and Jerusalem preferences. Neither position constitutes an agreed final border. UN retrospective conflates or ambiguously dates August 27 protocol and September 28 agreement. Signed maps and implementation evidence pending.",
+      "timeline": [
+        {
+          "date": "1995-08-27",
+          "detail": "Further Transfer Protocol (distinct instrument)",
+          "url": "https://www.un.org/unispal/document/auto-insert-185434/"
+        },
+        {
+          "date": "1995-09-28",
+          "detail": "Interim agreement and Arafat signing remarks",
+          "url": "https://clintonwhitehouse6.archives.gov/1995/09/1995-09-28-remarks-at-israeli-palestinian-interim-agreement.html"
+        },
+        {
+          "date": "1995-10-05",
+          "detail": "Rabin Knesset address",
+          "url": "https://www.gov.il/en/pages/pm-rabin-in-knesset-ratification-of-interim-agreement-5-oct-1995"
+        }
+      ]
+    }
+  ]
+}
