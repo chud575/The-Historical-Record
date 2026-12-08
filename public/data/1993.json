@@ -1391,6 +1391,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I60-001",
+    "event_date": "1993-10-06",
+    "publication_date": "1993",
+    "source": "United Nations",
+    "kind": "Institutional retrospective",
+    "title": "UNRWA launches Peace Implementation Plan",
+    "summary": "UNRWA initiated infrastructure and employment projects after the Oslo signing.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205332/",
+    "notes": "Yearbook retrospective; pledges not actual disbursements.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
     "id": "R06-065",
     "event_date": "1993-10-11",
     "publication_date": "1993-10-31",
@@ -1404,6 +1417,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I60-002",
+    "event_date": "1993-10-11",
+    "publication_date": "1994-03",
+    "source": "Shimon Peres / UN reproduction",
+    "kind": "Speech catalogue",
+    "title": "Peres statement before the Knesset",
+    "summary": "UN compilation identifies a statement by the Israeli foreign minister.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195501/",
+    "notes": "Contents listing checked; full speech and Hebrew original not independently retrieved.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
     "id": "R06-066",
     "event_date": "1993-10-13",
     "publication_date": "1993-10-31",
@@ -1415,6 +1441,32 @@
     "notes": "UN monthly digest attributes this to Financial Times; original article not checked.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I60-003",
+    "event_date": "1993-10-15",
+    "publication_date": "1994-03",
+    "source": "US State Department / UN reproduction",
+    "kind": "Testimony catalogue",
+    "title": "Assistant Secretary of State testimony before Senate Foreign Relations Committee",
+    "summary": "UN compilation lists a Washington testimony on the peace process.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195501/",
+    "notes": "Contents listing only; original hearing transcript pending.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-004",
+    "event_date": "1993-10-17",
+    "publication_date": "1994-03",
+    "source": "King Hussein / UN reproduction",
+    "kind": "Speech catalogue",
+    "title": "King Hussein remarks on Jerusalem",
+    "summary": "UN compilation lists remarks delivered in Amman.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195501/",
+    "notes": "Contents listing only; original Arabic or English recording pending.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   },
   {
     "id": "R06-067",
@@ -1456,6 +1508,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I60-005",
+    "event_date": "1993-10-31",
+    "publication_date": "1994",
+    "source": "UNCTAD",
+    "kind": "Retrospective report",
+    "title": "UNCTAD dates establishment of PECDAR to October 31",
+    "summary": "UNCTAD identifies the economic council as an institution to coordinate assistance and development.",
+    "url": "https://www.un.org/unispal/document/auto-insert-178468/",
+    "notes": "Different date from PLO Executive Committee decision dated November 4; may be different administrative acts. No resolution assumed.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
     "id": "R06-070",
     "event_date": "1993-11-01",
     "publication_date": "1993-11-30",
@@ -1480,6 +1545,19 @@
     "notes": "UN monthly digest attributes this to Financial Times; original article not checked.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I60-006",
+    "event_date": "1993-11-04",
+    "publication_date": "1994-03",
+    "source": "PLO / UN reproduction",
+    "kind": "Official decision reproduction",
+    "title": "PLO Executive Committee decision establishing PECDAR",
+    "summary": "Decision at Tunis sets up a development council chaired by Arafat.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195501/",
+    "notes": "English reproduction; compare UNCTAD October 31 date; original Arabic decision pending.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   },
   {
     "id": "R06-072",
@@ -1508,6 +1586,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I60-007",
+    "event_date": "1993-11-23",
+    "publication_date": "1994-03",
+    "source": "King Hussein / UN reproduction",
+    "kind": "Speech catalogue",
+    "title": "King Hussein address to Parliament",
+    "summary": "UN compilation lists excerpts from an Amman parliamentary address.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195501/",
+    "notes": "Catalogue only, not a quotation or full transcript.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
     "id": "R06-074",
     "event_date": "1993-11-26",
     "publication_date": "1993-11-30",
@@ -1521,6 +1612,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I60-008",
+    "event_date": "1993-12-02",
+    "publication_date": "1993-12-02",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Peace Agreement and Violence",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
     "id": "R06-037",
     "event_date": "1993-12-04",
     "publication_date": "1993-12-04",
@@ -1532,6 +1636,110 @@
     "notes": "Editorial topic paraphrase of Vanderbilt catalog, not on-air wording. Evening news, item 16.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I60-009",
+    "event_date": "1993-12-05",
+    "publication_date": "1993-12-05",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Peace / Christopher Mission / Violence",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-010",
+    "event_date": "1993-12-06",
+    "publication_date": "1994-03",
+    "source": "US State Department / PLO / UN reproduction",
+    "kind": "Press conference catalogue",
+    "title": "Christopher and Arafat press conference in Amman",
+    "summary": "UN compilation lists remarks by both participants.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195501/",
+    "notes": "Contents listing checked; original recording and transcript pending.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-011",
+    "event_date": "1993-12-06",
+    "publication_date": "1993-12-06",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Violence and Peace",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-012",
+    "event_date": "1993-12-06",
+    "publication_date": "1993-12-06",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / West Bank Violence / Peace Process",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-013",
+    "event_date": "1993-12-07",
+    "publication_date": "1993-12-07",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israeli-PLO Peace",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-014",
+    "event_date": "1993-12-09",
+    "publication_date": "1993-12-09",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Peace Talks / US-Syria",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-015",
+    "event_date": "1993-12-10",
+    "publication_date": "1993-12-10",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Peace and Violence",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-016",
+    "event_date": "1993-12-12",
+    "publication_date": "1993-12-12",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israeli-PLO Peace Agreement",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   },
   {
     "id": "R06-038",
@@ -1560,6 +1768,19 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I60-017",
+    "event_date": "1993-12-14",
+    "publication_date": "1993-12-14",
+    "source": "United Nations General Assembly",
+    "kind": "Resolution",
+    "title": "Middle East peace process — A/RES/48/58",
+    "summary": "Assembly endorses Madrid and Oslo progress and calls for implementation and assistance.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181869/",
+    "notes": "Vote 155–3–1 per UN yearbook; Iran, Lebanon and Syria opposed; Libya abstained. Not a judicial finding.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
     "id": "R06-042",
     "event_date": "1993-12-15",
     "publication_date": "",
@@ -1571,6 +1792,45 @@
     "notes": "Institutional account; Israeli court text and individual case evidence not independently reviewed.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I60-018",
+    "event_date": "1993-12-16",
+    "publication_date": "1993-12-16",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / West Bank / Jewish Settlers",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-019",
+    "event_date": "1993-12-21",
+    "publication_date": "1993-12-21",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Israel-PLO Talks / Arafat",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-020",
+    "event_date": "1993-12-22",
+    "publication_date": "1993-12-22",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / West Bank Violence",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   },
   {
     "id": "R06-075",
@@ -1586,6 +1846,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I60-021",
+    "event_date": "1993-12-26",
+    "publication_date": "1993-12-26",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Peace Process / Jericho",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
     "id": "R06-076",
     "event_date": "1993-12-29",
     "publication_date": "1993-12-29",
@@ -1597,5 +1870,31 @@
     "notes": "Publisher heading; claim is attributed to Israeli officials, not a finding of responsibility.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I60-022",
+    "event_date": "1993-12-29",
+    "publication_date": "1993-12-29",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Peace Talks",
+    "summary": "Evening news segment listed by the Vanderbilt archive; content not independently verified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1993-12",
+    "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I60-023",
+    "event_date": "1993-12-30",
+    "publication_date": "1993-12-30",
+    "source": "Holy See / Israel",
+    "kind": "Bilateral agreement",
+    "title": "Fundamental Agreement between the Holy See and the State of Israel",
+    "summary": "Agreement addresses religious freedom, holy places and steps toward full diplomatic relations.",
+    "url": "https://press.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19931230_santa-sede-israele_en.html",
+    "notes": "Signed December 30; entry into force March 10, 1994 per Vatican ratification note; English and Hebrew authentic; English prevails on divergence.",
+    "language": "English (catalogue or reproduced text; original language not verified where translated)",
+    "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   }
 ]
