@@ -1,0 +1,391 @@
+{
+  "edition": "0.86",
+  "period": "2001-07–2001-09",
+  "records": [
+    {
+      "id": "I85-001",
+      "event_date": "2001-07-02",
+      "publication_date": "2001-07",
+      "source": "UN DPR / Reuters",
+      "kind": "Contemporary press digest",
+      "title": "Arafat calls for international protection",
+      "summary": "Arafat criticized Israeli targeted killings as violating the ceasefire and sought outside protection.",
+      "url": "https://www.un.org/unispal/document/auto-insert-199066/",
+      "notes": "Attributed political claim; original dispatch not recovered.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-002",
+      "event_date": "2001-07-19",
+      "publication_date": "2001-07-20",
+      "source": "US State Department / Washington File mirror",
+      "kind": "Press conference transcript",
+      "title": "G-8 Foreign Ministers Post-Meeting Press Conference",
+      "summary": "Ministers supported Mitchell implementation, a cooling-off interval and monitors mutually acceptable to the parties.",
+      "url": "https://usinfo.org/wf-archive/2001/010720/epf506.htm",
+      "notes": "Transcript dated July 19; Washington File release July 20; mirror, original audio unavailable.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-003",
+      "event_date": "2001-07-19",
+      "publication_date": "2001-07-20",
+      "source": "Associated Press / Cayman Compass",
+      "kind": "News article",
+      "title": "Israel rejects foreign monitors",
+      "summary": "AP reported that Israel opposed deploying observers before cessation of violence; the G8 proposal required both parties’ approval.",
+      "url": "https://www.caymancompass.com/2001/07/20/israel-rejects-foreign-monitors",
+      "notes": "Digitized print archive; original AP dispatch timestamp unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-004",
+      "event_date": "2001-07-21",
+      "publication_date": "2001-07",
+      "source": "UN DPR / AFP and Reuters",
+      "kind": "Contemporary press digest",
+      "title": "G8 leaders endorse monitoring proposal",
+      "summary": "G8 leaders endorsed their ministers’ recommendation for mutually accepted monitoring and called for implementation of Mitchell.",
+      "url": "https://www.un.org/unispal/document/auto-insert-199066/",
+      "notes": "Not evidence that observers were deployed.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-005",
+      "event_date": "2001-08-03",
+      "publication_date": "2001-08",
+      "source": "UN DPR / AFP",
+      "kind": "Contemporary press digest",
+      "title": "Jerusalem home demolition orders reported",
+      "summary": "AFP reported municipal demolition orders based on lack of building authorization; underlying orders and ownership not checked.",
+      "url": "https://www.un.org/unispal/document/auto-insert-207833/",
+      "notes": "Reported official action; no finding on legality or eventual demolition.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-006",
+      "event_date": "2001-08-10",
+      "publication_date": "2001-08-10",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Kharmi Interview",
+      "summary": "Evening-news item 2; indexed subject is Kharmi Interview.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-007",
+      "event_date": "2001-08-10",
+      "publication_date": "2001-08-10",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Jerusalem Bombing",
+      "summary": "Evening-news item 4; indexed subject is Jerusalem Bombing.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-008",
+      "event_date": "2001-08-11",
+      "publication_date": "2001-08-11",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Orient House",
+      "summary": "Evening-news item 2; indexed subject is Orient House.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-009",
+      "event_date": "2001-08-11",
+      "publication_date": "2001-08-11",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence",
+      "summary": "Evening-news item 8; indexed subject is Israeli-Palestinian violence.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-010",
+      "event_date": "2001-08-12",
+      "publication_date": "2001-08-12",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Haifa Suicide Bombing",
+      "summary": "Evening-news item 2; indexed subject is Haifa Suicide Bombing.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-011",
+      "event_date": "2001-08-12",
+      "publication_date": "2001-08-12",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Haifa Suicide Bombing",
+      "summary": "Evening-news item 2; indexed subject is Haifa Suicide Bombing.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-012",
+      "event_date": "2001-08-14",
+      "publication_date": "2001-08-14",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence",
+      "summary": "Evening-news item 6; indexed subject is Israeli-Palestinian violence.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-013",
+      "event_date": "2001-08-14",
+      "publication_date": "2001-08-14",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Israeli Attack",
+      "summary": "Evening-news item 4; indexed subject is Israeli Attack.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-014",
+      "event_date": "2001-08-27",
+      "publication_date": "2001-08-27",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Israelis vs. Palestinians / Violence",
+      "summary": "Evening-news item 7; indexed subject is Israeli-Palestinian violence.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+      "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue indexed excerpt checked; playback pending"
+    },
+    {
+      "id": "I85-015",
+      "event_date": "2001-08-24",
+      "publication_date": "2001-08",
+      "source": "UN DPR / BBC",
+      "kind": "Contemporary press digest",
+      "title": "Peres describes Orient House closure as temporary",
+      "summary": "Peres reportedly characterized the closure as temporary, in contrast with a reported statement by Sharon.",
+      "url": "https://www.un.org/unispal/document/auto-insert-207833/",
+      "notes": "BBC dispatch and original MBC interview not recovered; competing claims not proof of duration.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-016",
+      "event_date": "2001-09-10",
+      "publication_date": "2001-09",
+      "source": "UN DPR / AFP",
+      "kind": "Contemporary press digest",
+      "title": "Jordan Valley movement restrictions announced",
+      "summary": "Israeli tourism minister announced restrictions on Palestinian travel; a representative of Israeli farmers expressed concern over economic consequences.",
+      "url": "https://www.un.org/unispal/document/auto-insert-195901/",
+      "notes": "Original regulation, radio interviews and implementation not authenticated.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-017",
+      "event_date": "2001-09-18",
+      "publication_date": "2001-09-18",
+      "source": "White House",
+      "kind": "Official briefing",
+      "title": "Press Briefing by Ari Fleischer",
+      "summary": "The White House welcomed Arafat’s ceasefire call and Israel’s announced halt to offensive operations.",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010918-5.html",
+      "notes": "Announcement and diplomatic assessment, not verified compliance.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-018",
+      "event_date": "2001-09-18",
+      "publication_date": "2001-09-18",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "America’s New War: Erakat’s View on So-Called ‘Cease-Fire’",
+      "summary": "CNN interviewed Saeb Erakat about implementation mechanisms, outside observers and Palestinian movement restrictions.",
+      "url": "https://transcripts.cnn.com/show/lt/date/2001-09-18/segment/01",
+      "notes": "Publisher labels text a rush transcript; direct retrieval robots-blocked; no playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-019",
+      "event_date": "2001-09-18",
+      "publication_date": "2001-09-18",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "America’s New War: Middle East Peace Process Resumes",
+      "summary": "CNN reported ceasefire announcements and their potential implications for American diplomacy.",
+      "url": "https://transcripts.cnn.com/show/lad/date/2001-09-18/segment/11",
+      "notes": "Provisional publisher transcript; reported prospects, not proof of resumption.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-020",
+      "event_date": "2001-09-19",
+      "publication_date": "2001-09-19",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "America’s New War: Leaders of Hamas and Islamic Jihad Say They Will Not Take Part in Arafat’s Cease-Fire",
+      "summary": "CNN reported opposition to the ceasefire by leaders of Hamas and Islamic Jihad.",
+      "url": "https://transcripts.cnn.com/show/lad/date/2001-09-19/segment/04",
+      "notes": "Reported positions; no original statements or playback authenticated.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-021",
+      "event_date": "2001-09-25",
+      "publication_date": "2001-09-25",
+      "source": "US State Department",
+      "kind": "Official briefing",
+      "title": "Daily Press Briefing for September 25",
+      "summary": "Richard Boucher welcomed agreement for Peres and Arafat to meet and expressed hope for reduced violence.",
+      "url": "https://2001-2009.state.gov/r/pa/prs/dpb/2001/5051.htm",
+      "notes": "Official transcript indexed; future meeting was not yet completed.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-022",
+      "event_date": "2001-09-26",
+      "publication_date": "2001-09-26",
+      "source": "United Nations Secretary-General",
+      "kind": "Official statement",
+      "title": "Meeting between Peres and Arafat",
+      "summary": "Annan welcomed the meeting and the parties’ renewed undertakings on security coordination and implementation of Mitchell and Tenet.",
+      "url": "https://www.un.org/unispal/document/auto-insert-213377/",
+      "notes": "SG/SM/7970; statements are not proof of implementation.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-023",
+      "event_date": "2001-09-26",
+      "publication_date": "2001-09-26",
+      "source": "Israeli and Palestinian delegations / Jewish Virtual Library",
+      "kind": "Joint communiqué reproduction",
+      "title": "Israel-Palestinian Joint Communique",
+      "summary": "The parties proposed a joint senior committee, security cooperation, easing of closures and a follow-up meeting.",
+      "url": "https://jewishvirtuallibrary.org/jsource/Peace/jtcomm.html",
+      "notes": "Reproduction, not signed original; date supported by UN statement.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    },
+    {
+      "id": "I85-024",
+      "event_date": "2001-09-26",
+      "publication_date": "2001-09-26",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "Peres–Arafat meeting and joint statement (descriptive title)",
+      "summary": "CNN carried an excerpt attributed to Erakat reading the communiqué. The indexed transcript gives September 22, unlike the UN and reproduced communiqué (September 26).",
+      "url": "https://transcripts.cnn.com/show/se/date/2001-09-26/segment/11",
+      "notes": "Direct retrieval robots-blocked; transcription/date discrepancy unresolved; exact programme title not authenticated.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text checked; full source and underlying facts not independently audited"
+    }
+  ],
+  "collections": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-071",
+      "title": "Carte de la Palestine ou Terre Sainte",
+      "date": "1842",
+      "source": "Pierre Lapie / Pierre Antoine Tardieu / Library of Congress",
+      "url": "https://www.loc.gov/item/2012590215/",
+      "notes": "50 × 50 cm; relief by hachures. 1841 annotation and 1941 slip differ; 1842 catalogued publication retained. Historical cartography, not sovereign boundaries or ownership; image, scale and item rights unaudited; link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-093",
+      "title": "Saeb Erakat — fragility of ceasefire",
+      "date": "2001-09-18",
+      "source": "CNN Live Today",
+      "url": "https://transcripts.cnn.com/show/lt/date/2001-09-18/segment/01",
+      "quote": "it’s a very fragile situation",
+      "notes": "Indexed provisional English transcript; original audio and direct access unavailable. Attributed testimony, not independently established facts."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-082",
+      "title": "CNN Live Today — Erakat interview",
+      "date": "2001-09-18",
+      "source": "CNN",
+      "url": "https://transcripts.cnn.com/show/lt/date/2001-09-18/segment/01",
+      "notes": "Transcript acquisition lead, not recovered recording; duration and upload unknown; English transcript, audio unauthenticated; CNN rights. Same source as timeline and quotation."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-047",
+      "title": "Monitoring the 2001 ceasefire: agreement, consent and compliance",
+      "date": "2001-07–2001-09",
+      "url": "https://www.un.org/unispal/document/auto-insert-213377/",
+      "notes": "Preliminary case. G8 supported mutually acceptable observers; Israeli opposition prior to cessation reported by AP. CNN reported Hamas and Islamic Jihad opposition to Arafat's ceasefire. September 26 joint commitments did not establish complete compliance; subsequent UN reports describe some progress and continuing issues. Original documents, independent violence/movement data and monitoring logs needed.",
+      "timeline": [
+        {
+          "date": "2001-07-19",
+          "detail": "G8 foreign ministers’ position",
+          "url": "https://usinfo.org/wf-archive/2001/010720/epf506.htm"
+        },
+        {
+          "date": "2001-07-20",
+          "detail": "AP report on Israeli response",
+          "url": "https://www.caymancompass.com/2001/07/20/israel-rejects-foreign-monitors"
+        },
+        {
+          "date": "2001-09-18",
+          "detail": "White House welcomes reciprocal statements",
+          "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010918-5.html"
+        },
+        {
+          "date": "2001-09-19",
+          "detail": "CNN reports rejection by armed groups",
+          "url": "https://transcripts.cnn.com/show/lad/date/2001-09-19/segment/04"
+        },
+        {
+          "date": "2001-09-26",
+          "detail": "Joint communiqué",
+          "url": "https://jewishvirtuallibrary.org/jsource/Peace/jtcomm.html"
+        },
+        {
+          "date": "2001-10-25",
+          "detail": "Quartet asks for implementation",
+          "url": "https://www.un.org/unispal/document/auto-insert-208346/"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Indexed excerpts; CNN direct retrieval blocked; no recording playback or map image audit. August 26 NBC existing generic record not duplicated."
+  ]
+}
