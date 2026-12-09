@@ -767,6 +767,32 @@
     "status": "Catalogue label checked; playback pending"
   },
   {
+    "id": "R99-001",
+    "event_date": "2004-10-10",
+    "publication_date": "2004-10-10",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Movement / The Kids",
+    "summary": "Catalogue lists a segment about the peace movement and children.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-10",
+    "notes": "Indexed excerpt, item 17; date association inferred from adjacent October 10 listings; verify individual catalogue entry and playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue lead; date and playback pending"
+  },
+  {
+    "id": "R99-002",
+    "event_date": "2004-10-13",
+    "publication_date": "2004-10-13",
+    "source": "Knesset",
+    "kind": "Official voting record",
+    "title": "Agenda motion on Dov Weisglass interview and disengagement",
+    "summary": "Hebrew voting record documents an accepted motion to include the interview on the parliamentary agenda.",
+    "url": "https://main.knesset.gov.il/Activity/plenum/Votes/Pages/vote.aspx?voteId=3007",
+    "notes": "English descriptive title; not the October 26 disengagement approval vote.",
+    "language": "Hebrew (descriptive English title)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
     "id": "I09-032",
     "event_date": "2004-10-26",
     "publication_date": "2004-10-26",
@@ -804,6 +830,32 @@
     "notes": "Vanderbilt indexed catalog excerpt; editorial paraphrase of segment label, not on-air wording; no playback.",
     "language": "English",
     "status": "Catalog excerpt checked"
+  },
+  {
+    "id": "R99-003",
+    "event_date": "2004-10-26",
+    "publication_date": "",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Official retrospective record",
+    "title": "The 30th Government",
+    "summary": "Official government history records Uzi Landau’s dismissal following his vote against the disengagement resolution.",
+    "url": "https://www.gov.il/en/pages/gov30",
+    "notes": "Dismissal effective October 28; retrospective page publication date not established.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-004",
+    "event_date": "2004-10-29",
+    "publication_date": "",
+    "source": "US State Department / UNISPAL",
+    "kind": "Interview excerpt",
+    "title": "Powell Urges Palestinians to Prepare for Gaza Disengagement",
+    "summary": "Powell urged practical preparations for withdrawal despite concerns about Israeli intentions in the West Bank.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194777/",
+    "notes": "Interview date verified in indexed text; reproduction date and full recording unknown.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
   },
   {
     "id": "I09-035",
@@ -897,6 +949,84 @@
     "status": "Source page checked"
   },
   {
+    "id": "R99-005",
+    "event_date": "2004-11-11",
+    "publication_date": "",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Chronological review",
+    "title": "Chronological Review of Events/November 2004",
+    "summary": "Review records Rawhi Fattouh taking office as interim Palestinian Authority president.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198847/",
+    "notes": "Indexed digest; original legislative record and publication date unverified. Distinguish PA from PLO leadership.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-006",
+    "event_date": "2004-11-11",
+    "publication_date": "2004-11-11",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian Refugees Mourn Arafat",
+    "summary": "AP describes mourning and political demonstrations in refugee communities outside the Palestinian territories.",
+    "url": "https://www.foxnews.com/story/palestinian-refugees-mourn-arafat",
+    "notes": "AP syndication; publisher updated January 14, 2015. Not representative of all refugees.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-007",
+    "event_date": "2004-11-11",
+    "publication_date": "2004-11-11",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Mourning in Gaza, West Bank",
+    "summary": "AP documents public mourning and Israeli restrictions following Arafat’s death.",
+    "url": "https://www.foxnews.com/story/mourning-in-gaza-west-bank",
+    "notes": "AP syndication; updated January 14, 2015. Not a medical cause-of-death source.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-008",
+    "event_date": "2004-11-11",
+    "publication_date": "2004-11-12",
+    "source": "Fox News",
+    "kind": "Programme preview",
+    "title": "Thursday, Nov. 11: The Death of Arafat",
+    "summary": "DaySide programme listing describes planned coverage of the death and burial.",
+    "url": "https://www.foxnews.com/story/thursday-nov-11-the-death-of-arafat",
+    "notes": "Headline date November 11; publisher date November 12; not transcript or proof of broadcast. Updated January 14, 2015.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-009",
+    "event_date": "2004-11-12",
+    "publication_date": "2004-11-12",
+    "source": "White House",
+    "kind": "Joint statement",
+    "title": "U.S. and U.K. Joint Statement Concerning the Middle East Peace Process",
+    "summary": "Joint policy statement endorses elections, institutional reform and disengagement within renewed Roadmap diplomacy.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/11/20041112-3.html",
+    "notes": "Official English text; policy commitments do not establish implementation.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-010",
+    "event_date": "2004-11-12",
+    "publication_date": "2004-11-12",
+    "source": "White House",
+    "kind": "Press conference transcript",
+    "title": "President and Prime Minister Blair Discussed Iraq, Middle East",
+    "summary": "Bush and Blair describe support for a Palestinian state and Israeli security, linking diplomacy to institutional reform.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/11/text/20041112-5.html",
+    "notes": "Official transcript; 11:25–11:59 EST interval, not verified media duration.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
     "id": "I09-042",
     "event_date": "2004-11-15",
     "publication_date": "2004-11-15",
@@ -960,5 +1090,57 @@
     "notes": "Associated Press byline; publisher displays a January 2015 update; original version not independently recovered.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "R99-011",
+    "event_date": "2004-12-01",
+    "publication_date": "",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Official retrospective record",
+    "title": "The 30th Government",
+    "summary": "Government history records dismissal of Shinui ministers following opposition to the budget.",
+    "url": "https://www.gov.il/en/pages/gov30",
+    "notes": "Retrospective publication date unknown; not itself disengagement legislation.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-012",
+    "event_date": "2004-12-08",
+    "publication_date": "",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Humanitarian update – December 2004",
+    "summary": "OCHA records the Oslo donor coordination meeting supporting the Palestinian leadership transition.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200748/",
+    "notes": "Monthly institutional report; date here is meeting date, publication day unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-013",
+    "event_date": "2004-12-23",
+    "publication_date": "",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official retrospective election record",
+    "title": "Local election, 2004-2005",
+    "summary": "CEC describes the first local election phase in the West Bank and subsequent Gaza phase.",
+    "url": "https://www.elections.ps/tabid/168/language/en-US/Default.aspx",
+    "notes": "Indexed text says 22 West Bank localities and 14 Gaza localities; contemporaneous AP says 26 West Bank communities. Definitions and original results need reconciliation.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R99-014",
+    "event_date": "2004-12-23",
+    "publication_date": "2004-12-24",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Hamas Gets Strong Support in Elections",
+    "summary": "AP describes preliminary local results and gains by Hamas alongside Fatah successes.",
+    "url": "https://www.foxnews.com/story/hamas-gets-strong-support-in-elections",
+    "notes": "Updated January 14, 2015. Preliminary results from 26 reported communities, not national presidential or legislative election results.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or indexed source text checked; underlying factual audit pending"
   }
 ]
