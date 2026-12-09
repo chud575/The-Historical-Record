@@ -1,0 +1,285 @@
+{
+  "edition": "0.96",
+  "period": "2004-01-01 to 2004-03-31",
+  "records": [
+    {
+      "id": "R96-001",
+      "event_date": "2004-01-04",
+      "publication_date": "2004-01-04",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue record",
+      "title": "Middle East / Israelis vs. Palestinians",
+      "summary": "Vanderbilt catalogue lists a conflict-related segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-1",
+      "notes": "Item 14; indexed catalogue label, not authenticated on-air headline. Playback not audited.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-002",
+      "event_date": "2004-01-15",
+      "publication_date": "2004-01-23",
+      "source": "International Court of Justice / UNISPAL",
+      "kind": "Institutional press release",
+      "title": "League of Arab States participation in ICJ proceedings",
+      "summary": "ICJ announces authorization for the Arab League to submit written and oral material.",
+      "url": "https://www.un.org/unispal/document/auto-insert-206785/",
+      "notes": "Release internally dated Jan 15; UNISPAL catalogue publication Jan 23; registrar notification Jan 5.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-003",
+      "event_date": "2004-01-19",
+      "publication_date": "2004-01-22",
+      "source": "International Court of Justice / UNISPAL",
+      "kind": "Institutional press release",
+      "title": "OIC participation in ICJ proceedings",
+      "summary": "Court authorized participation by the Organization of the Islamic Conference, with registry correspondence dated January 19.",
+      "url": "https://www.un.org/unispal/document/auto-insert-213737/",
+      "notes": "January 22 press release; earlier notification date confirmed by February 3 release.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-004",
+      "event_date": "2004-01-29",
+      "publication_date": "2004-01-29",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue record",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Jerusalem Bombing",
+      "summary": "Vanderbilt catalogue lists a conflict-related segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-1",
+      "notes": "Item 2; indexed catalogue label, not authenticated on-air headline. Playback not audited.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-005",
+      "event_date": "2004-01-29",
+      "publication_date": "2004-01-29",
+      "source": "Government of Israel / UNISPAL",
+      "kind": "Legal submission catalogue",
+      "title": "Written Statement of the Government of Israel on Jurisdiction and Propriety",
+      "summary": "Israel submitted objections to the advisory proceedings; absence from oral hearings does not imply absence of written submissions.",
+      "url": "https://www.un.org/unispal/document/auto-insert-209289/",
+      "notes": "UNISPAL date Jan 29; ICJ written proceedings catalogue and full statement to be compared; annexes not audited.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-006",
+      "event_date": "2004-02-01",
+      "publication_date": "2015-07-21",
+      "source": "AP Archive",
+      "kind": "Audiovisual catalogue",
+      "title": "Sharon, Arafat comment on wall, Israeli cabinet meeting",
+      "summary": "Edited footage catalogue describes Israeli jurisdiction objections and Palestinian support for the hearings.",
+      "url": "https://www.youtube.com/watch?v=QIYa9qh-Hek",
+      "notes": "Event date in publisher description; online upload July 21, 2015. Playback not audited.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-007",
+      "event_date": "2004-02-03",
+      "publication_date": "2004-02-03",
+      "source": "Fox News / Associated Press",
+      "kind": "Publisher article",
+      "title": "Sharon Ready to Sacrifice Gov't for Gaza Withdrawal",
+      "summary": "Sharon expressed determination to advance settlement evacuation despite coalition risks.",
+      "url": "https://www.foxnews.com/story/sharon-ready-to-sacrifice-govt-for-gaza-withdrawal",
+      "notes": "AP syndication; indexed original publication Feb 3; updated Jan 14, 2015. Direct retrieval failed.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-008",
+      "event_date": "2004-02-03",
+      "publication_date": "2004-02-03",
+      "source": "International Court of Justice / UNISPAL",
+      "kind": "Institutional press release",
+      "title": "Filing of written statements",
+      "summary": "The ICJ lists submissions from Israel, Palestine, the United States and other participants.",
+      "url": "https://www.un.org/unispal/document/auto-insert-198826/",
+      "notes": "Deadline Jan 30; states listed in receipt order; later case overview gives a different aggregate count.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-009",
+      "event_date": "2004-02-20",
+      "publication_date": "2004-02-20",
+      "source": "International Court of Justice / UNISPAL",
+      "kind": "Institutional press release",
+      "title": "Final schedule of public hearings",
+      "summary": "Court publishes revised roster for three days of oral submissions.",
+      "url": "https://www.un.org/unispal/document/auto-insert-206091/",
+      "notes": "Schedule, not proof of actual attendance. Compare final Feb 25 statement.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-010",
+      "event_date": "2004-02-23",
+      "publication_date": "2004-02-23",
+      "source": "Fox News / Associated Press",
+      "kind": "Publisher article",
+      "title": "World Court Hearing on Israeli Barrier Begins",
+      "summary": "AP reports Palestinian oral submissions and Israeli opposition to the proceedings.",
+      "url": "https://www.foxnews.com/story/world-court-hearing-on-israeli-barrier-begins",
+      "notes": "Published Feb 23; updated Jan 14, 2015. Publisher page retrieved; written participation independently established by ICJ.",
+      "language": "English",
+      "status": "Publisher page retrieved"
+    },
+    {
+      "id": "R96-011",
+      "event_date": "2004-02-25",
+      "publication_date": "2004-02-25",
+      "source": "International Court of Justice / UNISPAL",
+      "kind": "Institutional press release",
+      "title": "Public hearing before ICJ on Israeli separation wall",
+      "summary": "Court announces oral hearings concluded and deliberations would follow.",
+      "url": "https://www.un.org/unispal/document/auto-insert-213201/",
+      "notes": "Release identifies participants and historic video archive route. Not final opinion.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-012",
+      "event_date": "2004-03-07",
+      "publication_date": "2004-03-07",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue record",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza Raid",
+      "summary": "Vanderbilt catalogue lists a conflict-related segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-3",
+      "notes": "Item 2; indexed catalogue label, not authenticated on-air headline. Playback not audited.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-013",
+      "event_date": "2004-03-14",
+      "publication_date": "2004-03-14",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue record",
+      "title": "Middle East / Israelis vs. Palestinians / Violence / Ashdod Suicide Bombings",
+      "summary": "Vanderbilt catalogue lists a conflict-related segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-3",
+      "notes": "Item 3; indexed catalogue label, not authenticated on-air headline. Playback not audited.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-014",
+      "event_date": "2004-03-22",
+      "publication_date": "2004-03-22",
+      "source": "Fox News / Associated Press",
+      "kind": "Publisher article",
+      "title": "European Leaders Condemn Yassin Killing",
+      "summary": "AP reports European criticism of the killing of the Hamas leader and calls for restraint.",
+      "url": "https://www.foxnews.com/story/european-leaders-condemn-yassin-killing.amp",
+      "notes": "AP syndication, indexed date; updated Jan 14, 2015. Diplomatic statements not judicial findings.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-015",
+      "event_date": "2004-03-22",
+      "publication_date": "2004-03-23",
+      "source": "Fox News",
+      "kind": "Edited interview transcript",
+      "title": "Natan Sharansky Goes 'On the Record'",
+      "summary": "Israeli cabinet minister defended Israeli policy in an interview following the killing of Hamas founder Ahmed Yassin.",
+      "url": "https://www.foxnews.com/story/natan-sharansky-goes-on-the-record",
+      "notes": "Broadcast March 22; publisher date March 23; explicitly partial and edited for clarity; updated Jan 14, 2015. Claims are attributed, not independently established.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    },
+    {
+      "id": "R96-016",
+      "event_date": "2004-03-22",
+      "publication_date": "2004-03-22",
+      "source": "Fox News / Associated Press",
+      "kind": "Publisher article",
+      "title": "Egyptian President Cancels Israel Trip",
+      "summary": "AP reports Egypt cancelled a planned parliamentary delegation visit after Yassin was killed.",
+      "url": "https://www.foxnews.com/story/egyptian-president-cancels-israel-trip",
+      "notes": "Headline differs from body: planned delegation, not necessarily Mubarak personally. Updated Jan 14, 2015.",
+      "language": "English",
+      "status": "Indexed source text or metadata checked"
+    }
+  ],
+  "collection_items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-081",
+      "date": "2004-03-07",
+      "title": "West Bank Barrier — March 2004 update map acquisition lead",
+      "url": "https://www.un.org/unispal/document/auto-insert-199846/",
+      "notes": "April 23 OCHA/UNRWA report references preceding March update; March original maps not acquired. Projected/constructed barrier is not a legal boundary, sovereign title or individual ownership. Scale, legend and rights unaudited."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-112",
+      "date": "2004-02-01",
+      "title": "Yosef Lapid on ICJ competence",
+      "url": "https://www.youtube.com/watch?v=QIYa9qh-Hek",
+      "quote": "We don't think that the international court in the Hague has competence to deal with this issue",
+      "language": "English (publisher description)",
+      "notes": "AP described soundbite; jurisdictional objection, not judicial determination. Playback unaudited."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-097",
+      "date": "2004-02-01",
+      "title": "Sharon, Arafat comment on wall, Israeli cabinet meeting",
+      "url": "https://www.youtube.com/watch?v=QIYa9qh-Hek",
+      "notes": "AP Archive edited footage. Event Feb 1, 2004; upload July 21, 2015. Hebrew, Arabic and English with catalogue translations; duration and playback unverified. AP licensing applies."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-098",
+      "date": "2004-02-23 to 2004-02-25",
+      "title": "ICJ public hearings on the separation barrier",
+      "url": "https://www.un.org/unispal/document/auto-insert-213201/",
+      "notes": "ICJ release references historic video archive and verbatim oral statements; current ICJ endpoint inaccessible. Recording upload, duration, rights and playback unverified."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-059",
+      "date": "2004-02-25",
+      "title": "Separation barrier: advisory jurisdiction, written participation and competing legal arguments",
+      "url": "https://www.un.org/unispal/document/auto-insert-198826/",
+      "notes": "Israel filed written objections; nonattendance at oral hearings is not nonparticipation. Security rationale is not itself proof of legality of particular route. February hearings differ from July 9 opinion. Full submissions, alternative-route evidence, humanitarian data and roster reconciliation remain outstanding.",
+      "timeline": [
+        {
+          "date": "2004-01-29",
+          "detail": "Israeli written statement catalogued",
+          "url": "https://www.un.org/unispal/document/auto-insert-209289/"
+        },
+        {
+          "date": "2004-02-03",
+          "detail": "ICJ lists written filings",
+          "url": "https://www.un.org/unispal/document/auto-insert-198826/"
+        },
+        {
+          "date": "2004-02-23",
+          "detail": "Oral hearings begin",
+          "url": "https://www.foxnews.com/story/world-court-hearing-on-israeli-barrier-begins"
+        },
+        {
+          "date": "2004-02-25",
+          "detail": "Hearings end",
+          "url": "https://www.un.org/unispal/document/auto-insert-213201/"
+        },
+        {
+          "date": "2004-07-09",
+          "detail": "Subsequent advisory opinion, retrospective context only",
+          "url": "https://www.un.org/unispal/document/auto-insert-213932/"
+        }
+      ]
+    }
+  ]
+}
