@@ -1,0 +1,415 @@
+{
+  "edition": "1.24",
+  "period": "2011-01–2011-03",
+  "records": [
+    {
+      "id": "I123-001",
+      "event_date": "2011-01-02",
+      "publication_date": "2011-01-03",
+      "source": "AP / Portland Press Herald",
+      "kind": "Syndicated news article",
+      "title": "Israeli premier urges nonstop talks until peace deal sealed",
+      "summary": "Netanyahu proposed continuous bilateral talks; Abbas reiterated his demand for a construction freeze.",
+      "url": "https://www.pressherald.com/2011/01/03/israeli-premier-urges-nonstop-talks-until-peace-deal-sealed_2011-01-03/",
+      "notes": "Reported public positions, not agreed negotiating terms.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-002",
+      "event_date": "2011-01-07",
+      "publication_date": "2011",
+      "source": "UN / Chile",
+      "kind": "Official statement reproduced in annual review",
+      "title": "Chile recognizes Palestine",
+      "summary": "Chile announced recognition of Palestine; the diplomatic act does not resolve final borders.",
+      "url": "https://www.un.org/unispal/document/auto-insert-200313/",
+      "notes": "Descriptive title; annual UN reproduction, not original Chilean signed instrument.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-003",
+      "event_date": "2011-01-13",
+      "publication_date": "2011-01-14",
+      "source": "AFP / ANTARA",
+      "kind": "Syndicated news article",
+      "title": "US meets with Israeli, Palestinian negotiators",
+      "summary": "George Mitchell held separate meetings with Palestinian and Israeli envoys.",
+      "url": "https://en.antaranews.com/news/66987/us-meets-with-israeli-palestinian-negotiators",
+      "notes": "Publication timestamp in GMT+7; event in Washington.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-004",
+      "event_date": "2011-01-23",
+      "publication_date": "2011-01-23",
+      "source": "Al Jazeera",
+      "kind": "Publisher article",
+      "title": "Introducing The Palestine Papers",
+      "summary": "Publisher announced a multiday disclosure of internal negotiation records from 1999–2010.",
+      "url": "https://www.aljazeera.com/amp/news/2011/1/23/introducing-the-palestine-papers",
+      "notes": "Publisher account of acquisition; no independent authentication of complete corpus.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-005",
+      "event_date": "2011-01-23",
+      "publication_date": "2011-01-23",
+      "source": "The Guardian",
+      "kind": "Publisher article",
+      "title": "The story behind the Palestine papers",
+      "summary": "Publisher describes authentication of much of the material by sources familiar with negotiations and acknowledges possible differences with other parties’ records.",
+      "url": "https://www.theguardian.com/world/2011/jan/23/story-behind-leaked-palestine-papers?intcmp=239",
+      "notes": "Authentication is the publisher’s reported process, not our forensic verification.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-006",
+      "event_date": "2011-01-24",
+      "publication_date": "2011-01-24",
+      "source": "Al Jazeera / news agencies",
+      "kind": "Publisher article",
+      "title": "PA negotiators reject leaked report",
+      "summary": "Abbas and Erekat disputed the portrayal of Palestinian negotiating positions.",
+      "url": "https://www.aljazeera.com/news/2011/1/24/pa-negotiators-reject-leaked-report",
+      "notes": "Attributed denials; not proof of fabrication. Original Arabic unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-007",
+      "event_date": "2011-01-27",
+      "publication_date": "2011-01-27",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Leaked documents reveal Mideast talks' human side",
+      "summary": "AP reported evidence of possible compromises on Jerusalem and refugees, as well as personal interactions between negotiators.",
+      "url": "https://www.foxnews.com/world/leaked-documents-reveal-mideast-talks-human-side.amp",
+      "notes": "Updated 2015-12-02; reported proposals are not finalized agreements.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-008",
+      "event_date": "2011-02-05",
+      "publication_date": "2011-02-05",
+      "source": "Middle East Quartet / UN",
+      "kind": "Official statement",
+      "title": "Statement by Middle East Quartet",
+      "summary": "Munich meeting reaffirmed negotiated two-state outcome, addressed regional change, regretted end of moratorium and condemned rocket fire from Gaza.",
+      "url": "https://www.un.org/unispal/document/auto-insert-202874/",
+      "notes": "September 2011 objective was aspirational; official press release.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-009",
+      "event_date": "2011-02-12",
+      "publication_date": "2011-02-12",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "Saeb Erekat, Head of the Negotiations Affairs Department, Resigns",
+      "summary": "WAFA reported that Erekat submitted resignation following an internal inquiry into leaks.",
+      "url": "https://english.wafa.ps/Pages/Details/110084",
+      "notes": "Submission was subject to review; no independent finding about specific leakers.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-010",
+      "event_date": "2011-02-12",
+      "publication_date": "2011-02-13",
+      "source": "Al Jazeera / news agencies",
+      "kind": "News article",
+      "title": "Erekat quits over Palestine Papers",
+      "summary": "Erekat attributed resignation to a leak from his own unit.",
+      "url": "https://www.aljazeera.com/amp/news/2011/2/13/erekat-quits-over-palestine-papers",
+      "notes": "Event Saturday Feb 12; publication Feb 13. Does not authenticate every document.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-011",
+      "event_date": "2011-02-14",
+      "publication_date": "2011-02",
+      "source": "UN Division for Palestinian Rights",
+      "kind": "Media monitoring review",
+      "title": "Palestinian cabinet resignation and Negotiations Support Unit dissolution",
+      "summary": "UN monthly summary records cabinet resignation and PLO dissolution of the negotiations unit.",
+      "url": "https://www.un.org/unispal/document/auto-insert-196883/",
+      "notes": "Descriptive label; underlying original news reports and official orders not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-012",
+      "event_date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "UN Security Council",
+      "kind": "Vetoed draft resolution",
+      "title": "S/2011/24 — Israeli settlements in the Occupied Palestinian Territory",
+      "summary": "Draft demanded an end to settlement activity and addressed obligations and negotiations of both sides. It was not adopted.",
+      "url": "https://www.un.org/unispal/document/auto-insert-180839/",
+      "notes": "Not an operative resolution; official vote 14–1–0: https://research.un.org/en/docs/sc/quick/meetings/2011",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-013",
+      "event_date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "UN Security Council",
+      "kind": "Verbatim meeting record",
+      "title": "S/PV.6484 — Security Council debate and vote",
+      "summary": "The US vetoed the draft; the other 14 Council members voted in favor. Delegates gave competing explanations.",
+      "url": "https://www.un.org/unispal/document/auto-insert-184399/",
+      "notes": "Primary institutional transcript; recording alignment unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-014",
+      "event_date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "U.S. Blocks U.N. Resolution Calling Israeli Settlements 'Illegal'",
+      "summary": "ABC reported the veto and Rice’s distinction between opposing settlements and opposing the proposed diplomatic mechanism.",
+      "url": "https://abcnews.com/Politics/us-blocks-resolution-calling-israeli-settlements-illegal/story?id=12952628",
+      "notes": "Publisher text and timestamp checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-015",
+      "event_date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "U.S. Vetoes U.N. Resolution That Would Have Condemned Israeli Settlements as 'Illegal'",
+      "summary": "Fox reported the veto and failed American diplomatic efforts to obtain a compromise.",
+      "url": "https://www.foxnews.com/world/u-s-vetoes-u-n-resolution-that-would-have-condemned-israeli-settlements-as-illegal",
+      "notes": "Publisher updated 2015-12-03; early original timestamp does not establish vote time.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-016",
+      "event_date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "Security Council veto and Susan Rice remarks [descriptive label]",
+      "summary": "Indexed transcript records Rice’s explanation and CNN discussion of the veto.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2011-02-18/segment/08",
+      "notes": "Indexed transcript erroneously gives 40 affirmative votes; official tally 14. Direct retrieval blocked; no playback, no authenticated broadcast headline.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed excerpt checked; transcript error flagged"
+    },
+    {
+      "id": "I123-017",
+      "event_date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "U.S. State Department",
+      "kind": "Official teleconference transcript",
+      "title": "Briefing on the United Nations Security Council Vote",
+      "summary": "Rice and Rhodes explained why the US opposed the draft while continuing to oppose Israeli settlement activity.",
+      "url": "https://2009-2017.state.gov/p/io/rm/2011/156821.htm",
+      "notes": "Official English transcript; policy rationale is attributed, not independently proven.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-018",
+      "event_date": "2011-02-22",
+      "publication_date": "2011-02-22",
+      "source": "OCHA",
+      "kind": "Map catalogue",
+      "title": "West Bank: Area C Map | February 2011",
+      "summary": "OCHA catalogue estimates about 62% of West Bank in Area C; map distinguishes administration and boundary categories.",
+      "url": "https://www.ochaopt.org/content/west-bank-area-c-map-february-2011",
+      "notes": "Original map visually checked; percentage not independently measured.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-021",
+      "event_date": "2011-03-04",
+      "publication_date": "2011-03-04",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue",
+      "title": "Israel / Bialik-Rogozin School",
+      "summary": "Vanderbilt March index lists this Israel-related school segment on NBC Evening News.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2011-3",
+      "notes": "Contextual Israel entry; exact conflict relevance and footage unverified. Catalogue label, not authenticated headline.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue lead; playback and relevance pending"
+    },
+    {
+      "id": "I123-019",
+      "event_date": "2011-03-16",
+      "publication_date": "2011-03-16",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Palestinian President Mahmoud Abbas Won't Run for Re-Election",
+      "summary": "Abbas proposed visiting Gaza to seek reconciliation and announced he would not seek reelection; Hamas welcomed the proposed visit.",
+      "url": "https://www.foxnews.com/world/palestinian-president-mahmoud-abbas-wont-run-for-re-election",
+      "notes": "Updated 2015-12-03; proposal and election promise are not evidence of implementation. Article also reports March 15 unity rallies.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I123-020",
+      "event_date": "2011-03-21",
+      "publication_date": "2011-03-21",
+      "source": "OHCHR / UN",
+      "kind": "Press release",
+      "title": "Report of the Committee of Independent Experts to the Follow-up to the Goldstone Report — Interactive dialogue with Human Rights Council",
+      "summary": "Committee reported on monitoring investigations by both sides; chair stressed the limited mandate and need for accountability.",
+      "url": "https://www.un.org/unispal/document/auto-insert-208189/",
+      "notes": "Media summary, not official verbatim record; underlying investigations not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-110",
+        "title": "West Bank: Area C Map",
+        "period": "February 2011",
+        "created": "February 2011; catalogue 2011-02-22",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_area_c_map_2011_02_22.pdf",
+        "classification": "Contemporary thematic cartography; PDF visually inspected",
+        "summary": "Legend combines A/B and C/nature reserves, distinguishes Green Line, international border, Jerusalem municipal boundary and barrier categories. Scale bar 0–10 km. Base data OCHA, PA MoP, JRC update 08. Catalogue estimates Area C about 62%. Not sovereign or private ownership boundaries.",
+        "uncertainty": "Underlying GIS, area denominator, legal claims in notes and reproduction rights not independently audited.",
+        "rights": "Unverified; link only"
+      },
+      {
+        "id": "MAP-111",
+        "title": "Palestine Papers: settlements under discussion",
+        "period": "2008 negotiations; published 2011-01-24",
+        "created": "2011-01-24",
+        "source": "The Guardian / B’Tselem base map",
+        "url": "https://www.theguardian.com/news/datablog/2011/jan/24/palestine-papers-settlements-israel-map-list",
+        "classification": "Retrospective journalistic graphic catalogue; not original treaty map",
+        "summary": "Publisher mapped locations discussed in possible land swaps, using a B’Tselem background map. Proposed territorial changes are not implemented borders.",
+        "uncertainty": "Graphic geometry and original underlying documents not independently inspected; attribution of proposals requires document-level audit.",
+        "rights": "Unverified; link only"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-167",
+        "title": "Susan Rice — Security Council vote briefing",
+        "date": "2011-02-18",
+        "source": "U.S. State Department",
+        "url": "https://2009-2017.state.gov/p/io/rm/2011/156821.htm",
+        "classification": "Official original-language transcript",
+        "quote": "we reject in the strongest terms the legitimacy of continued Israeli settlement activity.",
+        "language": "English",
+        "summary": "Rice explained the US veto as opposition to the diplomatic approach rather than approval of settlement construction.",
+        "uncertainty": "Recording alignment not checked."
+      },
+      {
+        "id": "QUOTE-168",
+        "title": "Saeb Erekat — initial response to the Palestine Papers",
+        "date": "2011-01-24",
+        "source": "Al Jazeera / news agencies",
+        "url": "https://www.aljazeera.com/news/2011/1/24/pa-negotiators-reject-leaked-report",
+        "classification": "Contemporary attributed quotation; original language unverified",
+        "quote": "a bunch of lies",
+        "language": "English as reported; original speech language unverified",
+        "summary": "Erekat rejected accounts of negotiations; later resigned after an inquiry identified a leak from his unit.",
+        "uncertainty": "Denial does not prove fabrication; resignation does not authenticate every document. Original recording and precise context outstanding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-128",
+        "title": "Ambassador Rice Comments on U.S. Veto on UN Resolution on Israeli Settlements",
+        "date": "2011-02-18",
+        "publication_date": "2011-02-18 (official YouTube listing)",
+        "source": "U.S. Department of State",
+        "url": "https://www.youtube.com/watch?v=QIFv_WwVFRQ",
+        "classification": "Official-channel recording listing; scope is comments, not full Council debate",
+        "summary": "Recording listing corroborates event and upload date. Council verbatim record: https://www.un.org/unispal/document/auto-insert-184399/",
+        "duration": "Unknown",
+        "language": "English",
+        "rights": "Recording-specific rights unverified; link only",
+        "uncertainty": "Playback, duration and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-100",
+        "title": "Palestine Papers: negotiating flexibility versus binding agreement",
+        "url": "https://www.aljazeera.com/amp/news/2011/1/23/introducing-the-palestine-papers",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare leaked negotiation records, publisher authentication claims, initial Palestinian denials, subsequent resignation and independent AP reporting.",
+        "support": "Documents as described by publishers indicate significant potential compromises on Jerusalem and refugees. Erekat’s resignation corroborates a breach at his office.",
+        "counterevidence": "Initial denials and disputes over interpretation remain relevant; records produced by one side do not establish both parties’ agreement. No signed final-status treaty resulted.",
+        "timeline": [
+          {
+            "date": "2011-01-23",
+            "detail": "Disclosure announced",
+            "url": "https://www.aljazeera.com/amp/news/2011/1/23/introducing-the-palestine-papers"
+          },
+          {
+            "date": "2011-01-24",
+            "detail": "Palestinian responses",
+            "url": "https://www.aljazeera.com/news/2011/1/24/pa-negotiators-reject-leaked-report"
+          },
+          {
+            "date": "2011-01-27",
+            "detail": "AP account",
+            "url": "https://www.foxnews.com/world/leaked-documents-reveal-mideast-talks-human-side.amp"
+          },
+          {
+            "date": "2011-02-12",
+            "detail": "Resignation submitted",
+            "url": "https://english.wafa.ps/Pages/Details/110084"
+          }
+        ],
+        "uncertainty": "Original document-level provenance, complete Israeli and American counterpart records, signed instruments and exact translations remain outstanding."
+      },
+      {
+        "id": "CASE-101",
+        "title": "US settlement veto: substantive opposition versus diplomatic mechanism",
+        "url": "https://www.un.org/unispal/document/auto-insert-180839/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish the vetoed draft from an adopted resolution and the American policy position from its vote.",
+        "support": "Official vote 14–1–0; Rice explicitly rejected settlement legitimacy but argued the draft would harm negotiations. The draft also called on both parties to meet obligations.",
+        "counterevidence": "Other Council members supported the resolution; US rationale does not establish that the alternative would have succeeded. Neither veto nor draft settles legal status by itself.",
+        "timeline": [
+          {
+            "date": "2011-02-05",
+            "detail": "Quartet statement",
+            "url": "https://www.un.org/unispal/document/auto-insert-202874/"
+          },
+          {
+            "date": "2011-02-18",
+            "detail": "Vetoed draft",
+            "url": "https://www.un.org/unispal/document/auto-insert-180839/"
+          },
+          {
+            "date": "2011-02-18",
+            "detail": "Debate",
+            "url": "https://www.un.org/unispal/document/auto-insert-184399/"
+          },
+          {
+            "date": "2011-02-18",
+            "detail": "US explanation",
+            "url": "https://2009-2017.state.gov/p/io/rm/2011/156821.htm"
+          }
+        ],
+        "uncertainty": "Comparative veto corpus, diplomatic correspondence and legal scholarship remain acquisition targets; no systematic double-standard conclusion."
+      }
+    ]
+  }
+}
