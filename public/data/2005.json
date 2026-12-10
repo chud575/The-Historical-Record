@@ -494,6 +494,32 @@
     "status": "Indexed source excerpt checked; further verification pending"
   },
   {
+    "id": "R102-001",
+    "event_date": "2005-07-13",
+    "publication_date": "2005-09-16",
+    "source": "Congressional Research Service",
+    "kind": "Retrospective report",
+    "title": "Gaza non-resident access closure (CRS timeline)",
+    "summary": "CRS dates the restriction on access by non-residents to July 13. It is not the start of settlement evacuation.",
+    "url": "https://www.everycrsreport.com/reports/RS22000.html",
+    "notes": "Later report dated September 16; original military order not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "R102-002",
+    "event_date": "2005-07-16",
+    "publication_date": "2005",
+    "source": "UN Yearbook",
+    "kind": "Retrospective report",
+    "title": "Abbas broadcasts statement on Palestinian Authority control",
+    "summary": "The UN yearbook records a radio and television address in which Abbas restated his intention to assert governmental authority over armed groups.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193215/",
+    "notes": "Yearbook summary, not a contemporaneous broadcast or direct quotation.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I10-006",
     "event_date": "2005-08-07",
     "publication_date": "2005-08-07",
@@ -518,6 +544,19 @@
     "notes": "Editorial description of publisher rush transcript; indexed excerpt only, direct access restricted; no playback.",
     "language": "English",
     "status": "Indexed transcript excerpt checked"
+  },
+  {
+    "id": "R102-003",
+    "event_date": "2005-08-09",
+    "publication_date": "2005-09-16",
+    "source": "Congressional Research Service",
+    "kind": "Retrospective report",
+    "title": "Northern West Bank access closure (CRS timeline)",
+    "summary": "CRS identifies a separate restriction on non-residents in the northern West Bank before evacuation.",
+    "url": "https://www.everycrsreport.com/reports/RS22000.html",
+    "notes": "Original order not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I10-008",
@@ -557,6 +596,45 @@
     "notes": "AP Archive upload dated July 21, 2015; playback not checked.",
     "language": "English",
     "status": "Media catalog metadata checked"
+  },
+  {
+    "id": "R102-004",
+    "event_date": "2005-08-14",
+    "publication_date": "2005-08-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal / Sapirstein Interview",
+    "summary": "ABC evening news interview segment catalogued.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt item 3; catalogue wording only; playback and actual on-air headline unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue entry checked; playback pending"
+  },
+  {
+    "id": "R102-005",
+    "event_date": "2005-08-14",
+    "publication_date": "2005-08-14",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal",
+    "summary": "CNN evening news segment catalogued.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt item 2; catalogue wording only; playback and actual on-air headline unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue entry checked; playback pending"
+  },
+  {
+    "id": "R102-006",
+    "event_date": "2005-08-14",
+    "publication_date": "2005-08-14",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal",
+    "summary": "FNC evening news segment catalogued.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt item 3; catalogue wording only; playback and actual on-air headline unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue entry checked; playback pending"
   },
   {
     "id": "I10-011",
@@ -637,6 +715,32 @@
     "status": "Indexed transcript excerpt checked"
   },
   {
+    "id": "R102-007",
+    "event_date": "2005-08-15",
+    "publication_date": "2005-08-15",
+    "source": "Government of Israel",
+    "kind": "Official speech",
+    "title": "PM Sharon addresses the nation",
+    "summary": "Sharon explains his rationale for ending settlements in Gaza and parts of the northern West Bank, acknowledges the distress of evacuees and sets out security expectations.",
+    "url": "https://www.gov.il/en/pages/pm-sharon-addresses-the-nation-15-aug-2005",
+    "notes": "Official English translation of Hebrew; Fox reproduction published August 16; original audio and Hebrew alignment pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "R102-008",
+    "event_date": "2005-08-15",
+    "publication_date": "2005-08-15",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal / The Settlers",
+    "summary": "CNN evening news segment catalogued.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt item 8; distinct from existing daytime CNN records; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue entry checked; playback pending"
+  },
+  {
     "id": "I10-017",
     "event_date": "2005-08-16",
     "publication_date": "2005-08-16",
@@ -713,6 +817,32 @@
     "notes": "Contemporaneous operational reporting; some details attributed to Israeli media.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "R102-009",
+    "event_date": "2005-08-16",
+    "publication_date": "2005-08-16",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal",
+    "summary": "CNN evening news segment catalogued.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt item 10; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue entry checked; playback pending"
+  },
+  {
+    "id": "R102-010",
+    "event_date": "2005-08-16",
+    "publication_date": "2005-08-16",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal",
+    "summary": "FNC evening news segment catalogued.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt item 2; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue entry checked; playback pending"
   },
   {
     "id": "I10-023",
@@ -793,6 +923,19 @@
     "status": "Media catalog metadata checked"
   },
   {
+    "id": "R102-011",
+    "event_date": "2005-08-17",
+    "publication_date": "2005-08-17",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal / U.N.",
+    "summary": "Separate Fox evening-news segment catalogued.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt item 22; distinct from item 2 already recorded; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue entry checked; playback pending"
+  },
+  {
     "id": "I10-029",
     "event_date": "2005-08-18",
     "publication_date": "2005-08-18",
@@ -858,6 +1001,32 @@
     "status": "Indexed catalog excerpt checked"
   },
   {
+    "id": "R102-012",
+    "event_date": "2005-08-22",
+    "publication_date": "2005-09-16",
+    "source": "Congressional Research Service",
+    "kind": "Retrospective report",
+    "title": "Completion of Gaza civilian settlement evacuation (CRS timeline)",
+    "summary": "All 21 Gaza settlements had been evacuated; military withdrawal was a separate subsequent phase.",
+    "url": "https://www.everycrsreport.com/reports/RS22000.html",
+    "notes": "Corroborated by Israeli government special update; report is dated September 16, not August 22.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "R102-013",
+    "event_date": "2005-08-23",
+    "publication_date": "2005-09-16",
+    "source": "Congressional Research Service",
+    "kind": "Retrospective report",
+    "title": "Completion of northern West Bank civilian settlement evacuation (CRS timeline)",
+    "summary": "Evacuation of residents from the four selected northern West Bank settlements completed.",
+    "url": "https://www.everycrsreport.com/reports/RS22000.html",
+    "notes": "Permanent local military presence ended later, according to UN briefing; no conclusion on all West Bank territory.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I10-034",
     "event_date": "2005-09-12",
     "publication_date": "2005-09-12",
@@ -897,6 +1066,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "R102-014",
+    "event_date": "2005-09-12",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Soldiers patrol border, Palestinian flags, voxpops",
+    "summary": "Edited footage catalogue includes Palestinian civilian interviews at Rafah about family contact and hopes of freer movement.",
+    "url": "https://www.youtube.com/watch?v=0YcX9753C5Q",
+    "notes": "Event September 12; upload July 21, 2015. Playback and translation alignment not audited. Individual views not representative.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "R102-015",
+    "event_date": "2005-09-15",
+    "publication_date": "2005-09-15",
+    "source": "UN General Assembly",
+    "kind": "Verbatim meeting record",
+    "title": "GA High-Level Plenary Meeting/PM Sharon: Palestinians entitled to sovereign State",
+    "summary": "Sharon describes the withdrawal and endorses a Palestinian state, while setting out security demands.",
+    "url": "https://www.un.org/unispal/document/auto-insert-178854/",
+    "notes": "A/60/PV.5; indexed English interpretation; Israeli government speech reproduction corroborates event.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I10-036",
     "event_date": "2005-09-16",
     "publication_date": "2005-09-16",
@@ -908,6 +1103,45 @@
     "notes": "Contemporaneous CRS report; not a final peace agreement.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "R102-016",
+    "event_date": "2005-09-16",
+    "publication_date": "2005-09-16",
+    "source": "UN General Assembly",
+    "kind": "Verbatim meeting record",
+    "title": "GA High-Level Plenary Meeting (Palestinian statement)",
+    "summary": "Nasser Al-Kidwa reads Mahmoud Abbas’s statement on independence, peace and building Palestinian institutions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184179/",
+    "notes": "A/60/PV.7; speaker was Al-Kidwa, not Abbas; Arabic original available in UN digital library catalogue; alignment pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "R102-017",
+    "event_date": "2005-09-20",
+    "publication_date": "2005-09-20",
+    "source": "Middle East Quartet",
+    "kind": "Official transcript",
+    "title": "Quartet principals meeting, statement on Gaza withdrawal, press conference",
+    "summary": "Quartet welcomes withdrawal, calls for continued security reform, easing movement restrictions and renewed reciprocal Roadmap action.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193278/",
+    "notes": "SG/SM/10115; published transcript includes questions; not proof of implementation.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "R102-018",
+    "event_date": "2005-09-23",
+    "publication_date": "2005-09-23",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "Mideast situation/Palestinian question - Special Coordinator De Soto briefs SecCo",
+    "summary": "De Soto reports that permanent Israeli military presence at the four evacuated northern West Bank settlements ended by September 20; recognizes unilateral decision and practical coordination.",
+    "url": "https://www.un.org/unispal/document/auto-insert-183346/",
+    "notes": "S/PV.5270; indexed briefing; not a legal determination ending occupation.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I10-037",
