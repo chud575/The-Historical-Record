@@ -1,0 +1,392 @@
+{
+  "edition": "1.16",
+  "period": "January–March 2009",
+  "records": [
+    {
+      "event_date": "2009-01-05",
+      "publication_date": "2009-01-05",
+      "source": "UNOSAT",
+      "kind": "Map",
+      "title": "Situation Map: Gaza Crisis, 25 December 2008–5 January 2009",
+      "summary": "Updated preliminary map, version 1.1; incident information derived from reporting rather than current satellite imagery.",
+      "url": "https://unispal.un.org/pdfs/UNOSAT_1322_050109.pdf",
+      "notes": "PDF text retrieved; visual check failed.",
+      "id": "R116-001",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-01-08",
+      "publication_date": "2009-01-08",
+      "source": "UN Security Council",
+      "kind": "Verbatim record",
+      "title": "S/PV.6063 — Security Council meeting",
+      "summary": "Council adopted resolution 1860 by 14 votes in favor and one US abstention.",
+      "url": "https://www.un.org/unispal/document/auto-insert-184715/",
+      "notes": "Indexed meeting record; direct retrieval failed. Existing resolution record retained; this is a distinct debate document.",
+      "id": "R116-002",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-01-16",
+      "publication_date": "2009-01-16",
+      "source": "UN General Assembly",
+      "kind": "Resolution",
+      "title": "A/RES/ES-10/18 — Immediate ceasefire in Gaza",
+      "summary": "Assembly called for implementation of resolution 1860 and humanitarian access.",
+      "url": "https://www.un.org/unispal/document/auto-insert-182640/",
+      "notes": "Official reproduction; no inference of implementation.",
+      "id": "R116-003",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-01-17",
+      "publication_date": "2009-01-17",
+      "source": "UN Secretary-General",
+      "kind": "Statement",
+      "title": "Secretary-General’s statement after Israel’s announcement of ceasefire",
+      "summary": "Ban welcomed the Israeli decision and urged cessation by Hamas, withdrawal and humanitarian access.",
+      "url": "https://www.un.org/sg/en/content/former-secretary-general/statements/2009-01-17/secretary-generals-statement-after-israels-announcement-of-ceasefire",
+      "notes": "Official English statement.",
+      "id": "R116-004",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-01-18",
+      "publication_date": "2009-01-18",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "State of the Union — Gaza ceasefire discussion",
+      "summary": "John King reported that Hamas had also announced a ceasefire; David Axelrod discussed incoming US diplomacy.",
+      "url": "https://transcripts.cnn.com/show/sotu/date/2009-01-18/segment/01",
+      "notes": "Indexed excerpt; original broadcast and full transcript not audited.",
+      "id": "R116-005",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-01-18",
+      "publication_date": "2009-01-18",
+      "source": "UN OCHA",
+      "kind": "Field update",
+      "title": "Gaza humanitarian situation / ceasefire announced",
+      "summary": "OCHA distinguishes the Israeli announcement on 17 January from commencement on 18 January and reports Hamas’s initial response.",
+      "url": "https://www.un.org/unispal/document/auto-insert-195897/",
+      "notes": "Institutional reporting; underlying observations not independently audited.",
+      "id": "R116-006",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-01-21",
+      "publication_date": "Unknown",
+      "source": "Security Council Report",
+      "kind": "Chronology",
+      "title": "Completion of Israeli withdrawal from Gaza",
+      "summary": "Chronology records completion of troop withdrawal and a Council briefing on implementation of resolution 1860.",
+      "url": "https://www.securitycouncilreport.org/update-report/lookup_c_glkwlemtisg_b_4922727.php?print=true",
+      "notes": "Secondary chronological account; exact report publication date unverified; date here is event date.",
+      "id": "R116-007",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-01-22",
+      "publication_date": "2009-01-22",
+      "source": "US State Department",
+      "kind": "Official remarks",
+      "title": "Appointment of George Mitchell as Middle East envoy",
+      "summary": "Clinton and Obama announced new diplomatic appointments, including Mitchell.",
+      "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2009a/01/115297.htm",
+      "notes": "Official English remarks; appointment not outcome.",
+      "id": "R116-008",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-02-05",
+      "publication_date": "2009-02-05",
+      "source": "UN OCHA",
+      "kind": "Correction",
+      "title": "Gaza humanitarian situation, 31 January–5 February",
+      "summary": "OCHA clarified that the 6 January Jabalia incident involved shell impacts outside the UNRWA school, correcting its 7 January wording.",
+      "url": "https://www.un.org/unispal/document/auto-insert-200664/",
+      "notes": "Correction concerns location, not denial of civilian harm or a ruling on legality.",
+      "id": "R116-009",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-02-10",
+      "publication_date": "2009-02-17",
+      "source": "Israeli Central Elections Committee",
+      "kind": "Official catalogue",
+      "title": "Elections to the 18th Knesset",
+      "summary": "Election day 10 February; official results booklet dated 17 February.",
+      "url": "https://www.gov.il/en/pages/election-committee-history",
+      "notes": "Later official catalogue; original Hebrew results booklet not inspected. 17 February is results booklet date, not later web catalogue publication.",
+      "id": "R116-010",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-02-20",
+      "publication_date": "2009-02-20",
+      "source": "Fox News",
+      "kind": "AP publisher article",
+      "title": "Netanyahu Chosen to Form New Israeli Government",
+      "summary": "Peres designated Netanyahu to form a coalition following the inconclusive election.",
+      "url": "https://www.foxnews.com/story/netanyahu-chosen-to-form-new-israeli-government",
+      "notes": "Publisher updated 14 January 2015; AP syndication.",
+      "id": "R116-011",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-02-21",
+      "publication_date": "2009-02-21",
+      "source": "ABC News",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Israelis vs. Palestinians / Gaza Violence",
+      "summary": "Vanderbilt evening news index identifies a Gaza-related segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2009-2",
+      "notes": "Catalog label, not authenticated on-air headline.",
+      "id": "R116-012",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-02-24",
+      "publication_date": "2009-02-24",
+      "source": "Fox News",
+      "kind": "AP publisher article",
+      "title": "U.S. Official Says Gaza Reconstruction to Top $900 Million",
+      "summary": "Anonymous US official anticipated a pledge still awaiting approval.",
+      "url": "https://www.foxnews.com/story/u-s-official-says-gaza-reconstruction-to-top-900-million",
+      "notes": "Anonymous attributed claim; updated 14 January 2015; not proof of disbursement.",
+      "id": "R116-013",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-02",
+      "publication_date": "2009-03-02",
+      "source": "NBC News",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Clinton Trip",
+      "summary": "Vanderbilt NBC evening news index records coverage of Clinton’s trip.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2009-3",
+      "notes": "Catalog label; playback untested.",
+      "id": "R116-014",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-02",
+      "publication_date": "2009-03-02",
+      "source": "ABC News",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Clinton Trip",
+      "summary": "Vanderbilt ABC evening news index records coverage of Clinton’s trip.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2009-3",
+      "notes": "Catalog label; playback untested.",
+      "id": "R116-015",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-02",
+      "publication_date": "2009-03-02",
+      "source": "Egypt / Norway",
+      "kind": "Conference conclusions",
+      "title": "International Conference on the Palestinian Economy and Gaza Reconstruction",
+      "summary": "Donors pledged approximately $4.48 billion over two years, as confirmed by the UN March bulletin.",
+      "url": "https://www.un.org/unispal/document/auto-insert-209980/",
+      "notes": "Chair text has ambiguous decimal notation; UN bulletin confirms magnitude. Pledges are not disbursements.",
+      "id": "R116-016",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-02",
+      "publication_date": "2009-03-02",
+      "source": "US State Department",
+      "kind": "Press availability",
+      "title": "Press Availability at the End of the Gaza Reconstruction Conference",
+      "summary": "Clinton announced a US pledge of over $900 million for Palestinian assistance.",
+      "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2009a/03/119929.htm",
+      "notes": "Official statement; includes Gaza and West Bank assistance; actual transfers not audited.",
+      "id": "R116-017",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-03",
+      "publication_date": "2009-03-03",
+      "source": "NBC News",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Clinton Trip",
+      "summary": "Vanderbilt NBC evening news index lists follow-up coverage.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2009-3",
+      "notes": "Catalog label; playback untested.",
+      "id": "R116-018",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-20",
+      "publication_date": "2009-03-20",
+      "source": "Fox News",
+      "kind": "AP publisher article",
+      "title": "Netanyahu Asks for Two More Weeks to Form Israeli Government",
+      "summary": "Peres granted additional time for coalition formation.",
+      "url": "https://www.foxnews.com/story/netanyahu-asks-for-two-more-weeks-to-form-israeli-government",
+      "notes": "AP syndication; updated 14 January 2015.",
+      "id": "R116-019",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-25",
+      "publication_date": "2009-03-25",
+      "source": "Human Rights Watch",
+      "kind": "Investigation",
+      "title": "Rain of Fire",
+      "summary": "HRW reported unlawful conduct causing civilian harm during the Gaza war and called for investigation.",
+      "url": "https://www.hrw.org/report/2009/03/25/rain-fire/israels-unlawful-use-white-phosphorus-gaza",
+      "notes": "NGO investigation, not criminal judgment; underlying interviews and military response not independently audited.",
+      "id": "R116-020",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    },
+    {
+      "event_date": "2009-03-31",
+      "publication_date": "Unknown",
+      "source": "Knesset",
+      "kind": "Official government catalogue",
+      "title": "Thirty-Second Government",
+      "summary": "Knesset dates the start of Netanyahu’s second government to 31 March.",
+      "url": "https://main.knesset.gov.il/EN/mk/government/Pages/governments.aspx?govid=32",
+      "notes": "Retrospective official catalogue; original parliamentary record pending.",
+      "id": "R116-021",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source or institutional text; claims attributed"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-102",
+        "title": "Situation Map: Gaza Crisis, 25 December 2008–5 January 2009",
+        "period": "25 December 2008–5 January 2009",
+        "created": "5 January 2009; base imagery 14 June 2007",
+        "source": "UNITAR / UNOSAT",
+        "url": "https://unispal.un.org/pdfs/UNOSAT_1322_050109.pdf",
+        "classification": "Contemporary preliminary thematic map",
+        "summary": "Version 1.1; 1:115,000 at A3, UTM 36N, WGS84. Media-derived incident data approximate and incomplete; boundary categories do not establish sovereignty or ownership.",
+        "uncertainty": "PDF text retrieved; screenshot failed. Geometry, release date and incident verification pending.",
+        "rights": "DigitalGlobe imagery copyright 2008; link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-151",
+        "title": "Ban Ki-moon — ceasefire statement",
+        "date": "2009-01-17",
+        "source": "UN Secretary-General",
+        "url": "https://www.un.org/sg/en/content/former-secretary-general/statements/2009-01-17/secretary-generals-statement-after-israels-announcement-of-ceasefire",
+        "classification": "Official English statement",
+        "quote": "Urgent humanitarian access for the people of Gaza is the immediate priority.",
+        "language": "English",
+        "summary": "Ban welcomed Israel’s decision and urged Hamas to cease rocket fire, while calling for withdrawal and access.",
+        "uncertainty": "Oral delivery and audiovisual alignment unverified."
+      },
+      {
+        "id": "QUOTE-152",
+        "title": "Hillary Clinton — reconstruction conference",
+        "date": "2009-03-02",
+        "source": "US State Department",
+        "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2009a/03/119929.htm",
+        "classification": "Official original-language English transcript",
+        "quote": "We have made a pledge of over $900 million for humanitarian and early recovery assistance.",
+        "language": "English",
+        "summary": "Statement of pledged assistance for Palestinians in Gaza and the West Bank; not a record of payment.",
+        "uncertainty": "Original recording, appropriations and disbursements not audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-119",
+        "title": "Security Council debate and adoption of Resolution 1860",
+        "date": "2009-01-08",
+        "source": "United Nations webcast archive",
+        "url": "https://www.un.org/webcast/sc2009.html",
+        "classification": "Institutional audiovisual catalogue",
+        "summary": "Full meeting in English and original language; separate three-minute Secretary-General excerpt.",
+        "duration": "1 hour per catalogue; playback untested",
+        "language": "Original languages and English interpretation",
+        "rights": "Recording-specific rights unverified; link only",
+        "uncertainty": "Upload date, surviving media endpoint and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-084",
+        "title": "Gaza war: UNRWA school reporting correction and civilian protection",
+        "classification": "Preliminary comparative case; no verdict",
+        "url": "https://www.un.org/unispal/document/auto-insert-200664/",
+        "summary": "Distinguish the January 6 incident, early descriptions, February 5 clarification and subsequent investigations. A correction about location neither negates civilian harm nor establishes lawful or unlawful conduct by itself.",
+        "support": "OCHA explicitly clarified that shells landed outside the Jabalia school; later Israeli official account likewise says no rounds struck the school itself.",
+        "counterevidence": "OCHA continued to document civilian harm; HRW’s March investigation alleged violations in other incidents. Military necessity and precautions require incident-specific evidence.",
+        "timeline": [
+          {
+            "date": "2009-01-06",
+            "detail": "Incident date, as recorded in correction",
+            "url": "https://www.un.org/unispal/document/auto-insert-200664/"
+          },
+          {
+            "date": "2009-02-05",
+            "detail": "OCHA clarification",
+            "url": "https://www.un.org/unispal/document/auto-insert-200664/"
+          },
+          {
+            "date": "2009-03-25",
+            "detail": "Separate HRW investigation",
+            "url": "https://www.hrw.org/report/2009/03/25/rain-fire/israels-unlawful-use-white-phosphorus-gaza"
+          }
+        ],
+        "uncertainty": "Original January 7 report, incident evidence, military records and later independent findings need audit."
+      },
+      {
+        "id": "CASE-085",
+        "title": "Gaza reconstruction: pledges, appropriations and beneficiaries",
+        "classification": "Preliminary comparative case; no verdict",
+        "url": "https://www.un.org/unispal/document/auto-insert-209980/",
+        "summary": "Separate global donor pledges, US commitments, planned channels, actual disbursements and ultimate beneficiaries.",
+        "support": "Conference chairs describe commitments through Palestinian Authority and existing international mechanisms; Clinton announced over $900 million.",
+        "counterevidence": "AP attributed a preconference prediction to an anonymous official. Later CRS analysis distinguishes $300 million for Gaza relief and $600 million for West Bank-related assistance; most was subject to appropriation.",
+        "timeline": [
+          {
+            "date": "2009-02-24",
+            "detail": "AP reports tentative pledge",
+            "url": "https://www.foxnews.com/story/u-s-official-says-gaza-reconstruction-to-top-900-million"
+          },
+          {
+            "date": "2009-03-02",
+            "detail": "Conference conclusions",
+            "url": "https://www.un.org/unispal/document/auto-insert-209980/"
+          },
+          {
+            "date": "2009-04-29",
+            "detail": "Later CRS analysis",
+            "url": "https://www.everycrsreport.com/files/20090429_RS22967_e39fac505b08163e1bf1cde213ee89874c3ee1d2.html"
+          }
+        ],
+        "uncertainty": "Appropriation, disbursement, recipient and audit records not reconciled; no inference of funding a specific armed group."
+      }
+    ]
+  }
+}
