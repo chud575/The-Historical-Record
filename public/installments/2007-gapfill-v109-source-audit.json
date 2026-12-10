@@ -1,0 +1,74 @@
+{
+  "edition": "1.09",
+  "audit_date": "2026-12-10",
+  "scope": "Supplementary documentary verification; no added timeline records. Preserves already published increment.",
+  "gazette": {
+    "url": "https://info.wafa.ps/userfiles/server/pdf/fact_71.pdf",
+    "issue": 71,
+    "publication_date": "2007-08-09",
+    "language": "Arabic",
+    "rights": "Unverified; link only",
+    "pages": [
+      {
+        "page": 5,
+        "decree": 8,
+        "event_date": "2007-06-14",
+        "finding": "Dismissal of Ismail Haniyeh; official gazette page visually inspected."
+      },
+      {
+        "page": 6,
+        "decree": 9,
+        "event_date": "2007-06-14",
+        "finding": "Emergency declaration expressly specifies thirty days; official gazette page visually inspected."
+      },
+      {
+        "page": 7,
+        "decree": 10,
+        "event_date": "2007-06-14",
+        "finding": "Creation of government charged with implementing emergency rules; its duties begin after legal oath; official gazette page visually inspected."
+      },
+      {
+        "page": 8,
+        "decree": 11,
+        "event_date": "2007-06-15",
+        "finding": "Suspends Basic Law Articles 65, 66 and 67; official gazette page visually inspected."
+      },
+      {
+        "page": 9,
+        "decree": 12,
+        "event_date": "2007-06-17",
+        "finding": "Suspends Article 79; official gazette page visually inspected."
+      },
+      {
+        "page": 10,
+        "decree": 13,
+        "event_date": "2007-06-17",
+        "finding": "Lists eleven cabinet members and references June 14 appointment letter. Page 10 visually inspected; page 11 screenshot failed; date corroborated by decree 15 preamble and contemporary reporting."
+      }
+    ]
+  },
+  "link_correction": {
+    "record": "R109-007",
+    "published_url": "https://mjr.ogb.gov.ps/Decrees/ViewText/24366/",
+    "status": "Short URL direct retrieval failed. Use visually checked official gazette page 8 instead.",
+    "verified_alternate": "https://info.wafa.ps/userfiles/server/pdf/fact_71.pdf#page=8"
+  },
+  "discrepancies": [
+    {
+      "sources": [
+        "https://info.wafa.ps/Pages/Details/33371",
+        "https://president.ps/Main/ContentPage/830",
+        "https://info.wafa.ps/userfiles/server/pdf/fact_71.pdf#page=6"
+      ],
+      "finding": "WAFA's separate web transcription leaves decree number blank and omits the thirty-day duration; presidency reproduction and official gazette agree."
+    },
+    {
+      "sources": [
+        "https://www.un.org/unispal/document/auto-insert-209128/",
+        "https://info.wafa.ps/userfiles/server/pdf/fact_71.pdf#page=5"
+      ],
+      "finding": "UN monthly review groups emergency measures under June 15; decree 8 and decree 9 bear June 14 dates. Preserve the difference between signed decree dates and subsequent reporting or implementation."
+    }
+  ],
+  "limitations": "Gazette publication, not signed originals; domestic constitutionality not independently adjudicated. Online upload dates unknown. No browser or audiovisual playback audit."
+}
