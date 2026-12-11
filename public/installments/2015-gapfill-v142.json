@@ -1,0 +1,552 @@
+{
+  "edition": "1.42",
+  "period": "2015-07-01–2015-09-30",
+  "records": [
+    {
+      "id": "I141-001",
+      "event_date": "2015-07-03",
+      "publication_date": "2015-07-03",
+      "source": "United Nations",
+      "kind": "Official resolution",
+      "title": "Ensuring accountability and justice for all violations of international law in the Occupied Palestinian Territory, including East Jerusalem",
+      "summary": "Calls for implementing the 2014 inquiry recommendations and cooperation with the ICC; vote 41–1–5.",
+      "url": "https://www.un.org/unispal/document/auto-insert-180305/",
+      "notes": "A/HRC/RES/29/25. US opposed; political resolution, not judicial determination.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-002",
+      "event_date": "2015-07-03",
+      "publication_date": "2015-07-03",
+      "source": "OHCHR",
+      "kind": "Official press release",
+      "title": "Human Rights Council adopts resolution on accountability and justice in OPT",
+      "summary": "Summarizes Israeli objections to the resolution and Palestinian support for it.",
+      "url": "https://www.un.org/unispal/document/auto-insert-193803/",
+      "notes": "Press account of same meeting, not independent evidence of underlying violations.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-003",
+      "event_date": "2015-07-27",
+      "publication_date": "2015-07-27",
+      "source": "UNSCO",
+      "kind": "Official statement",
+      "title": "UN Envoy Calls for Calm and for Preventing Religious Provocations",
+      "summary": "Mladenov urged restraint and respect for arrangements at Jerusalem holy sites.",
+      "url": "https://www.un.org/unispal/document/auto-insert-193734/",
+      "notes": "Statement, not independent verification of each incident.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-004",
+      "event_date": "2015-07-31",
+      "publication_date": "2015-07-31",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Jewish extremists kill Palestinian toddler, torch homes in West Bank",
+      "summary": "AP reported fatal violence against the Dawabsheh family in Duma and widespread condemnation.",
+      "url": "https://www.foxnews.com/world/jewish-extremists-kill-palestinian-toddler-torch-homes-in-west-bank",
+      "notes": "Updated Dec 10, 2015. Contemporary suspicion not a court judgment; headline more definitive than article.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-005",
+      "event_date": "2015-07-31",
+      "publication_date": "2015-07-31",
+      "source": "Times of Israel",
+      "kind": "News article",
+      "title": "Netanyahu orders PA be updated on Israeli efforts to find arsonists",
+      "summary": "Reported government coordination and Netanyahu’s condemnation of the Duma attack.",
+      "url": "https://www.timesofisrael.com/netanyahu-orders-pa-be-updated-on-israeli-efforts-to-find-arsonists/",
+      "notes": "Government account mediated by reporter; original statement pending.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-006",
+      "event_date": "2015-08-02",
+      "publication_date": "2015-08-02",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "After pair of attacks, Israeli prime minister pledges 'zero tolerance' for Jewish extremists",
+      "summary": "Reported Netanyahu’s condemnation and public protests.",
+      "url": "https://www.foxnews.com/world/after-pair-of-attacks-israeli-prime-minister-pledges-zero-tolerance-for-jewish-extremists",
+      "notes": "Updated Dec 8, 2015; stated policy does not prove implementation.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-007",
+      "event_date": "2015-08-25",
+      "publication_date": "2015-08-25",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Palestinians, Vatican seek to raise flags at UN headquarters before Pope Francis arrives",
+      "summary": "Reported draft proposal for flag displays by observer states.",
+      "url": "https://www.foxnews.com/world/palestinians-vatican-seek-to-raise-flags-at-un-headquarters-before-pope-francis-arrives",
+      "notes": "Updated Dec 11, 2015; headline framing does not establish Holy See sponsorship.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-008",
+      "event_date": "2015-09-01",
+      "publication_date": "2015-09-01",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Israel urges UN chief and assembly president to reject Palestinian attempt to raise flag at UN",
+      "summary": "Reported Israeli ambassador Ron Prosor’s objections to the proposal.",
+      "url": "https://www.foxnews.com/world/israel-urges-un-chief-and-assembly-president-to-reject-palestinian-attempt-to-raise-flag-at-un.amp",
+      "notes": "Updated Dec 9, 2015; original diplomatic letters pending.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-009",
+      "event_date": "2015-09-07",
+      "publication_date": "2015-09-07",
+      "source": "OCHA",
+      "kind": "Report catalogue",
+      "title": "Under Threat: Demolition orders in Area C of the West Bank",
+      "summary": "OCHA cites Israeli data indicating over 11,000 outstanding orders affecting an estimated 13,000 Palestinian-owned structures.",
+      "url": "https://www.ochaopt.org/content/under-threat-demolition-orders-area-c-west-bank",
+      "notes": "Catalogue date Sep 7; UN chronology cites Sep 8 reporting. Orders are not completed demolitions; original datasets pending.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-010",
+      "event_date": "2015-09-08",
+      "publication_date": "2015-09-08",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Palestinian, Vatican flags poised to fly above UN headquarters",
+      "summary": "Jonathan Wachtel reported prospective General Assembly vote.",
+      "url": "https://www.foxnews.com/world/palestinian-vatican-flags-poised-to-fly-above-un-headquarters",
+      "notes": "Updated May 4, 2016; prospective report not adoption.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-011",
+      "event_date": "2015-09-10",
+      "publication_date": "2015-09-15",
+      "source": "United Nations",
+      "kind": "Official resolution",
+      "title": "Raising the flags of non-member observer States at the United Nations",
+      "summary": "General Assembly approved display of flags of qualifying observer states.",
+      "url": "https://www.un.org/unispal/document/auto-insert-186467/",
+      "notes": "A/RES/69/320; adoption Sept 10, formal document dated Sept 15. Does not confer membership.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-012",
+      "event_date": "2015-09-10",
+      "publication_date": "2015-09-10",
+      "source": "United Nations",
+      "kind": "Voting record",
+      "title": "Raising the flags of non-member observer States at the United Nations [voting record]",
+      "summary": "Recorded vote database lists 119 yes, 8 no, 44 abstentions, 22 non-voting; resolution catalogue and press account list 45 abstentions.",
+      "url": "https://digitallibrary.un.org/record/820104",
+      "notes": "Discrepancy retained, not reconciled; same vote as resolution.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-013",
+      "event_date": "2015-09-13",
+      "publication_date": "2015-09-13",
+      "source": "UNSCO",
+      "kind": "Official statement",
+      "title": "Statement by UN Special Coordinator on escalating tensions in Old City of Jerusalem",
+      "summary": "Mladenov urged restraint and noted Netanyahu’s pledge to maintain the status quo.",
+      "url": "https://www.un.org/unispal/document/auto-insert-202633/",
+      "notes": "Pledge not proof of practice.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-014",
+      "event_date": "2015-09-14",
+      "publication_date": "2015-09-14",
+      "source": "United Nations",
+      "kind": "Official briefing note",
+      "title": "Secretary-General remains concerned by latest escalation at Holy Sites of Old City of Jerusalem",
+      "summary": "Secretary-General expressed concern about violence and religious access.",
+      "url": "https://www.un.org/unispal/document/auto-insert-204623/",
+      "notes": "Notes to correspondents; not a judicial finding.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-015",
+      "event_date": "2015-09-15",
+      "publication_date": "2015-09-15",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Palestinians say they expect 'hundreds of leaders' at UN flag-raising celebration",
+      "summary": "Reported Mansour’s expectations for the September 30 ceremony.",
+      "url": "https://www.foxnews.com/world/palestinians-say-they-expect-hundreds-of-leaders-at-un-flag-raising-celebration",
+      "notes": "Forecast not confirmed attendance.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-016",
+      "event_date": "2015-09-15",
+      "publication_date": "2015-09-15",
+      "source": "DPPA",
+      "kind": "Official briefing",
+      "title": "Security Council briefing on the situation in the Middle East, Special Coordinator Nickolay Mladenov",
+      "summary": "Described access restrictions, clashes, and Israeli assurances on holy-site arrangements.",
+      "url": "https://dppa.un.org/es/speeches-and-statements/security-council-briefing-on-the-situation-in-the-middle-east-3",
+      "notes": "Institutional reporting; underlying orders and incident files not audited.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-017",
+      "event_date": "2015-09-17",
+      "publication_date": "2015-09-17",
+      "source": "United Nations",
+      "kind": "Security Council press statement",
+      "title": "Security Council Press Statement on Situation in Jerusalem",
+      "summary": "Called for restraint, preservation of holy-site arrangements and recognition of Jordan’s special role under the 1994 treaty.",
+      "url": "https://www.un.org/unispal/document/auto-insert-203212/",
+      "notes": "SC/12052; press statement, not binding resolution or sovereignty determination.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-018",
+      "event_date": "2015-09-22",
+      "publication_date": "2015-09-22",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Statement on the situation in Jerusalem",
+      "summary": "General Assembly president urged restraint and preservation of historic arrangements.",
+      "url": "https://www.un.org/pga/70/2015/09/22/statement-attributable-to-the-spokesman-for-the-president-of-the-un-general-assembly-on-the-situation-in-jerusalem/",
+      "notes": "Official spokesman statement.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-019",
+      "event_date": "2015-09-28",
+      "publication_date": "2015-09-28",
+      "source": "UN Web TV",
+      "kind": "Recording catalogue",
+      "title": "Item:9 General Debate - 32nd Meeting, 30th Regular Session Human Rights Council",
+      "summary": "Catalogue lists multiple delegation interventions.",
+      "url": "https://webtv.un.org/en/asset/k15/k157w7n7hp",
+      "notes": "Duration 43:03 in index; direct retrieval failed, playback pending.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-020",
+      "event_date": "2015-09-30",
+      "publication_date": "2015-09-30",
+      "source": "State of Palestine",
+      "kind": "Prepared address",
+      "title": "President Abbas’ statement at 70th session of General Assembly",
+      "summary": "Abbas alleged violations of holy-site arrangements and challenged continued Palestinian adherence to agreements with Israel.",
+      "url": "https://www.un.org/unispal/document/auto-insert-209668/",
+      "notes": "Prepared text marked check against delivery; indexed only, original Arabic and playback not recovered.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-021",
+      "event_date": "2015-09-30",
+      "publication_date": "2015-09-30",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Abbas says no longer bound by agreements with Israel, asks for global protection",
+      "summary": "AP reported Abbas’s warning without a specified deadline.",
+      "url": "https://www.foxnews.com/world/abbas-says-no-longer-bound-by-agreements-with-israel-asks-for-global-protection",
+      "notes": "Updated Dec 10, 2015. Political declaration not evidence that every agreement ceased operating.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-022",
+      "event_date": "2015-09-30",
+      "publication_date": "2015-09-30",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Palestinian president raises flag of the state of Palestine at the UN for the first time",
+      "summary": "AP reported implementation of flag-display decision at UN headquarters.",
+      "url": "https://www.foxnews.com/world/palestinian-president-raises-flag-of-the-state-of-palestine-at-the-un-for-the-first-time",
+      "notes": "Updated Dec 11, 2015; observer status unchanged.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-023",
+      "event_date": "2015-09-30",
+      "publication_date": "2015-09-30",
+      "source": "United Nations",
+      "kind": "Official press account",
+      "title": "Palestinian Flag-Raising at United Nations, Global Refugee Crisis among Top Issues during Day Three of General Assembly Debate",
+      "summary": "Summarized Abbas’s address and flag raising.",
+      "url": "https://www.un.org/unispal/document/auto-insert-209483/",
+      "notes": "GA/11695; press account not verbatim meeting record.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I141-024",
+      "event_date": "2015-09-30",
+      "publication_date": "2015-09-30",
+      "source": "Reuters",
+      "kind": "News article hosted by Euronews",
+      "title": "Clashes erupt at holy site in Jerusalem",
+      "summary": "Reported clashes and competing claims about changes to holy-site access.",
+      "url": "https://www.euronews.com/2015/09/30/clashes-erupt-at-holy-site-in-jerusalem",
+      "notes": "Published Sep 30; covers prior days as well. Allegations and denials distinguished.",
+      "language": "English publisher text or translation",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-130",
+        "title": "West Bank — Access to Land and Livelihood in Area C",
+        "period": "Oslo administrative zones and access restrictions",
+        "created": "Atlas published 2015-09-01; sheet observation date not established",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/humatlas2015.pdf#page=24",
+        "classification": "Contemporary thematic map; indexed legend only",
+        "summary": "Indexed legend distinguishes planned barrier, closed military zones, settlement limits, Areas A/B/C and Wye reserves; not a sovereignty or land-title instrument.",
+        "uncertainty": "PDF retrieval and screenshot failed; geometry, scale, data date and rights unaudited.",
+        "rights": "Unknown; link only"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-206",
+        "title": "Benjamin Netanyahu — condemnation of extremism",
+        "date": "2015-08-02",
+        "source": "AP via Fox News",
+        "url": "https://www.foxnews.com/world/after-pair-of-attacks-israeli-prime-minister-pledges-zero-tolerance-for-jewish-extremists",
+        "classification": "Attributed press quotation",
+        "quote": "hate, fanaticism and terrorism from whatever side",
+        "language": "English as reported; original spoken language unverified",
+        "summary": "Cabinet remarks following violence; stated policy not evidence of enforcement.",
+        "uncertainty": "Original recording and official transcript pending."
+      },
+      {
+        "id": "QUOTE-207",
+        "title": "UN Security Council — holy-site status quo",
+        "date": "2015-09-17",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/document/auto-insert-203212/",
+        "classification": "Institutional press statement",
+        "quote": "upholding unchanged the historic status quo",
+        "language": "English published text",
+        "summary": "Council called for restraint and maintenance of existing arrangements.",
+        "uncertainty": "No independent audit of implementation."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-155",
+        "title": "Item:9 General Debate - 32nd Meeting, 30th Regular Session Human Rights Council",
+        "date": "2015-09-28",
+        "publication_date": "Upload date unknown",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k15/k157w7n7hp",
+        "classification": "Indexed institutional recording catalogue",
+        "summary": "Multi-delegation general debate under item 9.",
+        "duration": "43:03 (catalogue)",
+        "language": "Not independently verified",
+        "rights": "Unknown; link only",
+        "uncertainty": "Direct retrieval failed; completeness and playback unverified."
+      },
+      {
+        "id": "AV-156",
+        "title": "Mahmoud Abbas — 70th General Debate",
+        "date": "2015-09-30",
+        "publication_date": "Speech catalogue 2015-09-30; recording upload unknown",
+        "source": "UNISPAL",
+        "url": "https://www.un.org/unispal/document/auto-insert-209668/",
+        "classification": "Speech and webcast catalogue lead",
+        "summary": "Prepared address links to UN general debate and Arabic document.",
+        "duration": "Unknown",
+        "language": "Original Arabic lead; English prepared text indexed",
+        "rights": "Unknown; link only",
+        "uncertainty": "Original media endpoint, actual delivery and playback not recovered."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-146",
+        "title": "UN accountability vote: mandate, findings and adjudication",
+        "url": "https://www.un.org/unispal/document/auto-insert-180305/",
+        "classification": "Preliminary comparative case",
+        "summary": "UN accountability vote: mandate, findings and adjudication",
+        "support": "41–1–5 vote requested implementation and ICC cooperation.",
+        "counterevidence": "Israel objected to framing; resolution is not an individual criminal judgment.",
+        "uncertainty": "Original meeting record, methodology and implementation pending.",
+        "timeline": [
+          {
+            "date": "2015-07-03",
+            "detail": "Ensuring accountability and justice for all violations of international law in the Occupied Palestinian Territory, including East Jerusalem",
+            "url": "https://www.un.org/unispal/document/auto-insert-180305/"
+          },
+          {
+            "date": "2015-07-03",
+            "detail": "Human Rights Council adopts resolution on accountability and justice in OPT",
+            "url": "https://www.un.org/unispal/document/auto-insert-193803/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-147",
+        "title": "Duma: condemnation versus enforcement",
+        "url": "https://www.foxnews.com/world/jewish-extremists-kill-palestinian-toddler-torch-homes-in-west-bank",
+        "classification": "Preliminary comparative case",
+        "summary": "Duma: condemnation versus enforcement",
+        "support": "Contemporary reporting documents official condemnation and public protests.",
+        "counterevidence": "Rhetoric does not prove effective investigation or equal enforcement. Initial allegations require later judicial evidence.",
+        "uncertainty": "Original statements, prosecution and judgments to be linked in later installments.",
+        "timeline": [
+          {
+            "date": "2015-07-31",
+            "detail": "Jewish extremists kill Palestinian toddler, torch homes in West Bank",
+            "url": "https://www.foxnews.com/world/jewish-extremists-kill-palestinian-toddler-torch-homes-in-west-bank"
+          },
+          {
+            "date": "2015-07-31",
+            "detail": "Netanyahu orders PA be updated on Israeli efforts to find arsonists",
+            "url": "https://www.timesofisrael.com/netanyahu-orders-pa-be-updated-on-israeli-efforts-to-find-arsonists/"
+          },
+          {
+            "date": "2015-08-02",
+            "detail": "After pair of attacks, Israeli prime minister pledges 'zero tolerance' for Jewish extremists",
+            "url": "https://www.foxnews.com/world/after-pair-of-attacks-israeli-prime-minister-pledges-zero-tolerance-for-jewish-extremists"
+          }
+        ]
+      },
+      {
+        "id": "CASE-148",
+        "title": "Observer-state flag display versus membership",
+        "url": "https://www.foxnews.com/world/palestinians-vatican-seek-to-raise-flags-at-un-headquarters-before-pope-francis-arrives",
+        "classification": "Preliminary comparative case",
+        "summary": "Observer-state flag display versus membership",
+        "support": "Resolution and subsequent flag display establish symbolic/procedural change.",
+        "counterevidence": "No grant of full UN membership or agreed territorial borders.",
+        "uncertainty": "Resolve 44 versus 45 abstention discrepancy against verbatim record.",
+        "timeline": [
+          {
+            "date": "2015-08-25",
+            "detail": "Palestinians, Vatican seek to raise flags at UN headquarters before Pope Francis arrives",
+            "url": "https://www.foxnews.com/world/palestinians-vatican-seek-to-raise-flags-at-un-headquarters-before-pope-francis-arrives"
+          },
+          {
+            "date": "2015-09-01",
+            "detail": "Israel urges UN chief and assembly president to reject Palestinian attempt to raise flag at UN",
+            "url": "https://www.foxnews.com/world/israel-urges-un-chief-and-assembly-president-to-reject-palestinian-attempt-to-raise-flag-at-un.amp"
+          },
+          {
+            "date": "2015-09-10",
+            "detail": "Raising the flags of non-member observer States at the United Nations",
+            "url": "https://www.un.org/unispal/document/auto-insert-186467/"
+          },
+          {
+            "date": "2015-09-10",
+            "detail": "Raising the flags of non-member observer States at the United Nations [voting record]",
+            "url": "https://digitallibrary.un.org/record/820104"
+          },
+          {
+            "date": "2015-09-30",
+            "detail": "Palestinian president raises flag of the state of Palestine at the UN for the first time",
+            "url": "https://www.foxnews.com/world/palestinian-president-raises-flag-of-the-state-of-palestine-at-the-un-for-the-first-time"
+          }
+        ]
+      },
+      {
+        "id": "CASE-149",
+        "title": "Jerusalem holy-site arrangements: pledges versus access practice",
+        "url": "https://www.un.org/unispal/document/auto-insert-193734/",
+        "classification": "Preliminary comparative case",
+        "summary": "Jerusalem holy-site arrangements: pledges versus access practice",
+        "support": "UN documents preserve calls for restraint and Israeli assurances.",
+        "counterevidence": "Reported restrictions and Palestinian allegations require incident-level checks; custodianship is not sovereignty.",
+        "uncertainty": "Original Israeli orders, Jordanian records and 1994 treaty implementation needed.",
+        "timeline": [
+          {
+            "date": "2015-07-27",
+            "detail": "UN Envoy Calls for Calm and for Preventing Religious Provocations",
+            "url": "https://www.un.org/unispal/document/auto-insert-193734/"
+          },
+          {
+            "date": "2015-09-13",
+            "detail": "Statement by UN Special Coordinator on escalating tensions in Old City of Jerusalem",
+            "url": "https://www.un.org/unispal/document/auto-insert-202633/"
+          },
+          {
+            "date": "2015-09-15",
+            "detail": "Security Council briefing on the situation in the Middle East, Special Coordinator Nickolay Mladenov",
+            "url": "https://dppa.un.org/es/speeches-and-statements/security-council-briefing-on-the-situation-in-the-middle-east-3"
+          },
+          {
+            "date": "2015-09-17",
+            "detail": "Security Council Press Statement on Situation in Jerusalem",
+            "url": "https://www.un.org/unispal/document/auto-insert-203212/"
+          },
+          {
+            "date": "2015-09-30",
+            "detail": "President Abbas’ statement at 70th session of General Assembly",
+            "url": "https://www.un.org/unispal/document/auto-insert-209668/"
+          },
+          {
+            "date": "2015-09-30",
+            "detail": "Clashes erupt at holy site in Jerusalem",
+            "url": "https://www.euronews.com/2015/09/30/clashes-erupt-at-holy-site-in-jerusalem"
+          }
+        ]
+      },
+      {
+        "id": "CASE-150",
+        "title": "Oslo commitments: political warning versus legal termination",
+        "url": "https://www.un.org/unispal/document/auto-insert-209668/",
+        "classification": "Preliminary comparative case",
+        "summary": "Oslo commitments: political warning versus legal termination",
+        "support": "Abbas publicly challenged continued adherence; AP reported no deadline.",
+        "counterevidence": "Speech alone does not demonstrate formal termination or cessation of each arrangement.",
+        "uncertainty": "Original Arabic, bilateral notices and subsequent implementation pending.",
+        "timeline": [
+          {
+            "date": "2015-09-30",
+            "detail": "President Abbas’ statement at 70th session of General Assembly",
+            "url": "https://www.un.org/unispal/document/auto-insert-209668/"
+          },
+          {
+            "date": "2015-09-30",
+            "detail": "Abbas says no longer bound by agreements with Israel, asks for global protection",
+            "url": "https://www.foxnews.com/world/abbas-says-no-longer-bound-by-agreements-with-israel-asks-for-global-protection"
+          },
+          {
+            "date": "2015-09-30",
+            "detail": "Palestinian Flag-Raising at United Nations, Global Refugee Crisis among Top Issues during Day Three of General Assembly Debate",
+            "url": "https://www.un.org/unispal/document/auto-insert-209483/"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Indexed evidence only for sources; map PDF and playback not verified.",
+    "UN voting record discrepancy: 44 vs 45 abstentions.",
+    "No additional NBC, ABC or CNN entries authenticated."
+  ]
+}
