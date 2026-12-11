@@ -1,0 +1,389 @@
+{
+  "edition": "1.32",
+  "period": "2013-01-01–2013-03-31",
+  "records": [
+    {
+      "id": "I131-001",
+      "event_date": "2013-01-06",
+      "publication_date": "2013-01-31",
+      "source": "UN DPR",
+      "kind": "Media-monitoring compilation",
+      "title": "Abbas directs use of State of Palestine on official documents (descriptive label)",
+      "summary": "Monthly review reports a directive on official naming.",
+      "url": "https://www.un.org/unispal/document/auto-insert-196590/",
+      "notes": "Original signed decree not recovered; recognition does not establish territorial control.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-002",
+      "event_date": "2013-01-14",
+      "publication_date": "2013-01-31",
+      "source": "UN DPR",
+      "kind": "Media-monitoring compilation",
+      "title": "Secretary-General calls for rescission of E1 plans (descriptive label)",
+      "summary": "Monthly review records UN opposition to settlement planning.",
+      "url": "https://www.un.org/unispal/document/auto-insert-196590/",
+      "notes": "Original statement not retrieved; secondary index.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-003",
+      "event_date": "2013-01-22",
+      "publication_date": "Unknown; retrospective catalogue",
+      "source": "Knesset",
+      "kind": "Official election results",
+      "title": "Election to the nineteenth Knesset (translated descriptive label)",
+      "summary": "Official results list Likud–Yisrael Beiteinu with 31 seats, Yesh Atid 19, Labor 15 and Jewish Home 12.",
+      "url": "https://main.knesset.gov.il/About/History/Pages/KnessetHistory.aspx?kns=19",
+      "notes": "Not a direct election of the prime minister; final results rather than exit polls.",
+      "language": "Hebrew; assistant summary",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-004",
+      "event_date": "2013-01-22",
+      "publication_date": "2013-01-22",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Netanyahu, allies narrowly cling to victory in Israeli election",
+      "summary": "AP described a weaker-than-expected showing and anticipated coalition negotiations.",
+      "url": "https://www.foxnews.com/world/netanyahu-allies-narrowly-cling-to-victory-in-israeli-election",
+      "notes": "Updated 2015-12-07; article refers to Wednesday counts although page publication date is Tuesday.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-005",
+      "event_date": "2013-01-30",
+      "publication_date": "Unknown; retrospective catalogue",
+      "source": "Israeli Central Elections Committee",
+      "kind": "Official catalogue",
+      "title": "Publication of nineteenth Knesset election results (descriptive label)",
+      "summary": "Historical catalogue identifies official gazette issue 6540, page 2492, dated January 30.",
+      "url": "https://www.gov.il/he/pages/election-committee-history?chapterindex=2",
+      "notes": "Catalogue also lists a correction dated February 12; original gazette not visually checked.",
+      "language": "Hebrew; assistant summary",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-006",
+      "event_date": "2013-01-31",
+      "publication_date": "2013-01-31",
+      "source": "UNOG",
+      "kind": "Institutional press release",
+      "title": "Fact-finding mission publishes report on implications of Israeli settlements on human rights of the Palestinian people",
+      "summary": "Mission described interconnected rights violations and discrimination associated with settlements.",
+      "url": "https://www.un.org/unispal/document/auto-insert-200450/",
+      "notes": "Press release expressly not an official verbatim record; full report catalogue A/HRC/22/63 located, direct retrieval failed.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-007",
+      "event_date": "2013-01-31",
+      "publication_date": "2013-01-31",
+      "source": "Reuters / Hürriyet Daily News",
+      "kind": "News article",
+      "title": "Israel refused to cooperate with U.N. investigation",
+      "summary": "Reuters reported mission recommendations to end settlement activity and withdraw settlers, and Israeli non-cooperation.",
+      "url": "https://www.hurriyetdailynews.com/israel-refused-to-cooperate-with-un-investigation-40219",
+      "notes": "Syndicated article; original Reuters dispatch not separately recovered.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-008",
+      "event_date": "2013-02-22",
+      "publication_date": "2013-02-22",
+      "source": "OCHA",
+      "kind": "Map catalogue",
+      "title": "West Bank Access Restrictions | December 2012",
+      "summary": "Catalogue lists A0 map for December 2012 conditions.",
+      "url": "https://www.ochaopt.org/content/west-bank-access-restrictions-december-2012",
+      "notes": "Catalogue only; map image not retrieved. Publication date not map reference period.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-009",
+      "event_date": "2013-03-01",
+      "publication_date": "2013-03-01",
+      "source": "OCHA",
+      "kind": "Map catalogue",
+      "title": "Settler Violence and Land Takeover, Qusra and Jalud | January 2013",
+      "summary": "OCHA released thematic map of cultivation, closures and reported settler violence.",
+      "url": "https://www.ochaopt.org/content/settler-violence-and-land-takeover-qusra-and-jalud-january-2013",
+      "notes": "January reference period; visual verification of linked PDF separately recorded in MAP-119.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-010",
+      "event_date": "2013-03-06",
+      "publication_date": "2013-03-06",
+      "source": "UNICEF",
+      "kind": "Institutional report",
+      "title": "Children in Israeli Military detention: Observations and Recommendations",
+      "summary": "UNICEF reported a pattern of alleged ill-treatment based on case monitoring, legal review and interviews, and offered 38 recommendations.",
+      "url": "https://unispal.un.org/pdfs/1EE6B43BA34634F885257B260051C8FF.pdf",
+      "notes": "PDF text retrieved; screenshot failed. Institutional findings, not adjudicated individual allegations.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-011",
+      "event_date": "2013-03-15",
+      "publication_date": "2013-03-31",
+      "source": "UN DPR",
+      "kind": "Media-monitoring compilation",
+      "title": "Israeli coalition agreements signed (descriptive label)",
+      "summary": "Monthly review reports agreement among political leaders to establish a government.",
+      "url": "https://www.un.org/unispal/document/auto-insert-201717/",
+      "notes": "Original coalition agreements not recovered.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-012",
+      "event_date": "2013-03-18",
+      "publication_date": "2013-03-18",
+      "source": "UN Human Rights Council",
+      "kind": "Institutional press release",
+      "title": "Human Rights Council holds interactive dialogue with fact-finding mission on Israeli settlements",
+      "summary": "Chair presented findings and answered questions regarding legal remedies and implementation.",
+      "url": "https://www.un.org/unispal/document/auto-insert-205659/",
+      "notes": "Press summary, not verbatim debate or binding judicial decision.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-013",
+      "event_date": "2013-03-20",
+      "publication_date": "2013-03-20–23",
+      "source": "White House",
+      "kind": "Institutional itinerary",
+      "title": "Middle East Trip 2013",
+      "summary": "Institutional itinerary records arrival in Israel and subsequent meetings in Israel, the West Bank and Jordan.",
+      "url": "https://obamawhitehouse.archives.gov/middle-east-trip-2013/",
+      "notes": "Composite archival page; exact upload date unverified.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-014",
+      "event_date": "2013-03-21",
+      "publication_date": "2013-03-21",
+      "source": "ABC News",
+      "kind": "Prepared speech text",
+      "title": "Text: Obama Remarks to People of Israel",
+      "summary": "ABC reproduced the prepared remarks for the Jerusalem address.",
+      "url": "https://abcnews.com/Politics/remarks-president-barack-obama-people-israel/story?id=18781413",
+      "notes": "Prepared text differs from as-delivered transcript; not independent corroboration of speech content.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-015",
+      "event_date": "2013-03-21",
+      "publication_date": "2013-03-21",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Obama Stands Firm on Mideast Two-State Solution",
+      "summary": "ABC reported Obama’s appeal for a negotiated two-state outcome and mutual recognition and security.",
+      "url": "https://abcnews.com/Politics/TheNote/obama-stands-firm-mideast-state-solution/story?id=18779933",
+      "notes": "Publisher headline and bylines Mary Bruce and Arlette Saenz checked.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-016",
+      "event_date": "2013-03-21",
+      "publication_date": "2013-03-21",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Obama–Abbas joint press conference (descriptive label)",
+      "summary": "Indexed transcript includes Obama’s remarks supporting Palestinian sovereignty.",
+      "url": "https://transcripts.cnn.com/show/sp/date/2013-03-21/segment/02",
+      "notes": "Direct CNN access restricted; search excerpt only, no playback.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-017",
+      "event_date": "2013-03-21",
+      "publication_date": "2013-03-21",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Obama Jerusalem speech (descriptive label)",
+      "summary": "Indexed live-feed transcript includes introductory remarks about Jewish history and US–Israeli ties.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2013-03-21/segment/04",
+      "notes": "Direct CNN access restricted; search excerpt only, no playback.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-018",
+      "event_date": "2013-03-22",
+      "publication_date": "2013-03-22",
+      "source": "White House",
+      "kind": "Official press briefing",
+      "title": "Press Briefing by Senior Administration Officials",
+      "summary": "US officials described Netanyahu apologizing to Erdoğan for deaths resulting from operational mistakes during the flotilla incident; Erdoğan accepted.",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/22/press-briefing-senior-administration-officials",
+      "notes": "Second-hand official account of private call, not verbatim leader transcript; Israeli/Turkish originals pending.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I131-019",
+      "event_date": "2013-03-22",
+      "publication_date": "2013-03-22",
+      "source": "White House",
+      "kind": "Official statement",
+      "title": "Statement by President Obama on Turkey and Israel",
+      "summary": "Obama welcomed the leaders’ call and expressed hope for normalized relations.",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/22/statement-president-obama-turkey-and-israel",
+      "notes": "A diplomatic statement, not proof normalization had been completed.",
+      "language": "English",
+      "status": "Indexed source text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-119",
+        "title": "Qusra and Jalud (Nablus): Settler Violence and Land Takeover",
+        "period": "January 2013",
+        "created": "2013-01; catalogue 2013-03-01",
+        "source": "OCHA oPt; land data credited to Dror Etkes",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_qusra_and_jalud_february_2013_english.pdf",
+        "classification": "Contemporary thematic satellite-base map; visually verified PDF page 1",
+        "summary": "Legend separates Palestinian and Israeli built-up areas, outposts, reported settler cultivation, closures requiring coordination and Palestinian local authority boundaries.",
+        "uncertainty": "Reported use and control do not independently establish legal title. Scale bar printed 0–100 kilometers appears inconsistent with local geography; do not use for measurement without original GIS. Independent cadastral and incident-level verification outstanding.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-183",
+        "title": "Barack Obama — Jerusalem address",
+        "date": "2013-03-21",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/21/remarks-president-barack-obama-people-israel/",
+        "classification": "Official as-delivered English transcript",
+        "quote": "two states for two peoples.",
+        "language": "Original English",
+        "summary": "Obama advocated Palestinian statehood, Israeli security and negotiated peace.",
+        "uncertainty": "No recording alignment; prepared ABC text is a separate version."
+      },
+      {
+        "id": "QUOTE-184",
+        "title": "Mahmoud Abbas — Ramallah press conference",
+        "date": "2013-03-21",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/21/remarks-president-obama-and-president-abbas-palestinian-authority-joint-",
+        "classification": "Official interpreted English transcript",
+        "quote": "their ancestors, extending since the ancient times over this land",
+        "language": "English interpretation; original Arabic not retrieved",
+        "summary": "Abbas asserted historical Palestinian continuity; political testimony is not independent archaeological evidence.",
+        "uncertainty": "Original Arabic and recording alignment pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-141",
+        "title": "President Obama Speaks to the People of Israel",
+        "date": "2013-03-21",
+        "publication_date": "Unknown; event 2013-03-21",
+        "source": "White House archive",
+        "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2013/03/21/president-obama-speaks-people-israel",
+        "classification": "Institutional recording catalogue",
+        "summary": "Jerusalem address; catalogue lists MP4 1884 MB and MP3 120 MB and transcript; cross-reference inherited I13-001.",
+        "duration": "49:56",
+        "language": "English",
+        "rights": "Catalogue designates public domain",
+        "uncertainty": "Actual playback, upload date, completeness and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-117",
+        "title": "Settlement fact-finding: findings, institutional authority and response",
+        "url": "https://www.un.org/unispal/document/auto-insert-200450/",
+        "classification": "Preliminary comparative case",
+        "summary": "Distinguishes UN mission findings from a court judgment and tests claims about settlement law and rights.",
+        "support": "Mission press release and March dialogue describe systematic rights harms; Reuters reports withdrawal recommendations.",
+        "counterevidence": "The 2012 Levy Committee contested the international-law interpretation; Israeli non-cooperation limits direct official evidence but does not disprove documented findings. ICJ 2004 advisory opinion has distinct judicial authority.",
+        "timeline": [
+          {
+            "date": "2012-07-13",
+            "detail": "Levy conclusions in English translation",
+            "url": "https://www.un.org/unispal/document/auto-insert-206325/"
+          },
+          {
+            "date": "2013-01-31",
+            "detail": "Mission findings released",
+            "url": "https://www.un.org/unispal/document/auto-insert-200450/"
+          },
+          {
+            "date": "2013-03-18",
+            "detail": "Council dialogue",
+            "url": "https://www.un.org/unispal/document/auto-insert-205659/"
+          }
+        ],
+        "uncertainty": "Full report, Israeli response, individual exhibits and judicial records require direct audit."
+      },
+      {
+        "id": "CASE-118",
+        "title": "Obama visit: prepared remarks, delivered speech and negotiated statehood",
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/21/remarks-president-barack-obama-people-israel/",
+        "classification": "Preliminary comparative case",
+        "summary": "Tests whether the visit established a new binding peace agreement.",
+        "support": "Official Jerusalem address and Ramallah press conference advocate negotiated sovereignty and security.",
+        "counterevidence": "ABC prepared speech and delivered transcript differ; no signed agreement or jointly approved border map is documented.",
+        "timeline": [
+          {
+            "date": "2013-03-20",
+            "detail": "Visit begins",
+            "url": "https://obamawhitehouse.archives.gov/middle-east-trip-2013/"
+          },
+          {
+            "date": "2013-03-21",
+            "detail": "Prepared remarks reproduced",
+            "url": "https://abcnews.com/Politics/remarks-president-barack-obama-people-israel/story?id=18781413"
+          },
+          {
+            "date": "2013-03-21",
+            "detail": "Delivered speech transcript",
+            "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/21/remarks-president-barack-obama-people-israel/"
+          }
+        ],
+        "uncertainty": "Original Arabic interpretation and full recording alignment pending; later negotiation outcomes separately indexed."
+      },
+      {
+        "id": "CASE-119",
+        "title": "Military detention of children: findings and procedural reforms",
+        "url": "https://unispal.un.org/pdfs/1EE6B43BA34634F885257B260051C8FF.pdf",
+        "classification": "Preliminary comparative case",
+        "summary": "Assesses UNICEF’s 2013 institutional findings and proposed protections.",
+        "support": "UNICEF reviewed case documentation, legal materials and interviews and recommended procedural safeguards.",
+        "counterevidence": "Report acknowledges changes announced by Israeli authorities; their implementation and individual allegations need separate verification. Security allegations do not remove child-protection obligations.",
+        "timeline": [
+          {
+            "date": "2013-03-06",
+            "detail": "UNICEF report",
+            "url": "https://unispal.un.org/pdfs/1EE6B43BA34634F885257B260051C8FF.pdf"
+          },
+          {
+            "date": "2015 (date pending)",
+            "detail": "Later UNICEF update (month-level date to verify)",
+            "url": "https://www.un.org/unispal/document/auto-insert-203602/"
+          }
+        ],
+        "uncertainty": "Individual case records, original military orders, corroboration and reform implementation remain unaudited; later update date not independently confirmed."
+      }
+    ]
+  }
+}
