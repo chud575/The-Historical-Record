@@ -1,0 +1,416 @@
+{
+  "edition": "1.48",
+  "period": "2017-01-01–2017-03-31",
+  "records": [
+    {
+      "id": "I147-001",
+      "event_date": "2017-01-15",
+      "publication_date": "2017-01-15",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "World diplomats in Paris to urge renewed Mideast peace talks",
+      "summary": "Reports multinational diplomatic effort to revive negotiations.",
+      "url": "https://www.foxnews.com/world/world-diplomats-in-paris-to-urge-renewed-mideast-peace-talks",
+      "notes": "Publisher display dated Jan 15; AP syndication.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-002",
+      "event_date": "2017-01-15",
+      "publication_date": "2017-01-17",
+      "source": "France / UNISPAL",
+      "kind": "Primary document",
+      "title": "Joint declaration of the International Conference on Peace in the Middle East – Letter from France",
+      "summary": "Participants endorsed a negotiated two-state settlement; letter transmits Jan 15 declaration to Security Council.",
+      "url": "https://www.un.org/unispal/document/auto-insert-182778/",
+      "notes": "Letter dated Jan 17; conference endorsement not a bilateral agreement.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-003",
+      "event_date": "2017-02-01",
+      "publication_date": "2017-02-10",
+      "source": "OCHA",
+      "kind": "Retrospective humanitarian bulletin",
+      "title": "Monthly Overview: January 2017",
+      "summary": "Reports enforcement of the court order removing Amona residents and distinguishes removal from restoration of access for landowners.",
+      "url": "https://www.ochaopt.org/content/monthly-overview-january-2017",
+      "notes": "February bulletin describes February 1 event; court order not independently obtained.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-004",
+      "event_date": "2017-02-06",
+      "publication_date": "2017-02-06",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Israel passes law legalizing thousands of West Bank settlement homes",
+      "summary": "Reports Knesset passage by 60–52 and compensation provisions for affected Palestinian owners.",
+      "url": "https://www.foxnews.com/world/israel-passes-law-legalizing-thousands-of-west-bank-settlement-homes",
+      "notes": "Domestic legislation does not itself settle international legality; original statute pending.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-005",
+      "event_date": "2017-02-07",
+      "publication_date": "2017-02-07",
+      "source": "UN Secretary-General / UNISPAL",
+      "kind": "Official statement",
+      "title": "UN Secretary-General “Deeply Regrets” Adoption of “Regularization Bill”",
+      "summary": "Spokesperson condemns the law as contrary to international law and urges negotiated settlement.",
+      "url": "https://www.un.org/unispal/document/auto-insert-197734/",
+      "notes": "SG/SM/18429; media statement, not judicial determination.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-006",
+      "event_date": "2017-02-07",
+      "publication_date": "2017-02-07",
+      "source": "European Union / UNISPAL",
+      "kind": "Official statement",
+      "title": "Statement by EU High Representative Mogherini on the “Regularisation Law” adopted by the Israeli Knesset",
+      "summary": "EU rejects retroactive authorization of seizure of private property in occupied territory.",
+      "url": "https://www.un.org/unispal/document/auto-insert-201325/",
+      "notes": "Institutional legal position, not court judgment.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-007",
+      "event_date": "2017-02-10",
+      "publication_date": "2017-02-10",
+      "source": "OCHA",
+      "kind": "Humanitarian research",
+      "title": "The humanitarian impact of de facto settlement expansion: The case of Elon Moreh",
+      "summary": "OCHA compares 1,844 dunums of declared municipal area with roughly 15,500 dunums of restricted access; cites Civil Administration land-status data and field research.",
+      "url": "https://www.ochaopt.org/content/humanitarian-impact-de-facto-settlement-expansion-case-elon-moreh",
+      "notes": "GIS and title records not independently audited.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-008",
+      "event_date": "2017-02-15",
+      "publication_date": "2017-02-15",
+      "source": "White House / GovInfo",
+      "kind": "Official transcript",
+      "title": "The President's News Conference With Prime Minister Benjamin Netanyahu of Israel",
+      "summary": "Trump expresses openness to either state configuration if accepted by both parties; Netanyahu specifies recognition and security conditions.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-201700122/html/DCPD-201700122.htm",
+      "notes": "DCPD-201700122; no bilateral agreement or recording audit.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-009",
+      "event_date": "2017-02-15",
+      "publication_date": "2017-02-15",
+      "source": "ABC News",
+      "kind": "News report",
+      "title": "Trump says he 'can live with' either one- or two-state solution in Israel",
+      "summary": "Meghan Keneally reports departure from exclusive two-state framing and request for settlement restraint.",
+      "url": "https://abcnews.com/amp/Politics/trump-state-state-solution-israel/story?id=45509779",
+      "notes": "AMP publisher text; original snapshot not recovered.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-010",
+      "event_date": "2017-02-15",
+      "publication_date": "2017-02-15",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "Amanpour — Ahmad Tibi on US peace policy [editorial segment label]",
+      "summary": "Tibi advocates two states and argues any single state would require equal political rights.",
+      "url": "https://prod.transcripts.cnn.com/show/ampr/date/2017-02-15/segment/01",
+      "notes": "Indexed transcript excerpt; direct playback not checked; label is editorial.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-011",
+      "event_date": "2017-03-10",
+      "publication_date": "2017-03-10",
+      "source": "White House / UNISPAL",
+      "kind": "Official readout",
+      "title": "Readout of US President Trump’s Call with Palestinian President Abbas",
+      "summary": "Trump invites Abbas to Washington and emphasizes direct negotiations without imposed terms.",
+      "url": "https://www.un.org/unispal/document/readout-of-us-president-trumps-call-with-palestinian-president-abbas/",
+      "notes": "Not a complete transcript or proof of a later meeting.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-012",
+      "event_date": "2017-03-11",
+      "publication_date": "2017-03-11",
+      "source": "OCHA",
+      "kind": "Humanitarian research",
+      "title": "The humanitarian impact of de facto settlement expansion: common features, conclusions and the way forward",
+      "summary": "Synthesizes three selected settlement cases and attributes expansion beyond official boundaries to a mixture of unauthorized activities and official acquiescence or support.",
+      "url": "https://www.ochaopt.org/content/humanitarian-impact-de-facto-settlement-expansion-common-features-conclusions-and-way",
+      "notes": "Nonrepresentative case selection; text misdates regularization law to January, compared with Feb 6 AP and UN statements.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-013",
+      "event_date": "2017-03-17",
+      "publication_date": "2017-03-17",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "UN agency head resigns after Israel 'apartheid' report",
+      "summary": "Reports Rima Khalaf resignation following demand to withdraw ESCWA report alleging apartheid.",
+      "url": "https://www.foxnews.com/world/un-agency-head-resigns-after-israel-apartheid-report",
+      "notes": "Report authors’ conclusions not a UN-wide or judicial determination.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-014",
+      "event_date": "2017-03-17",
+      "publication_date": "2017-03-17",
+      "source": "The Washington Post",
+      "kind": "News report",
+      "title": "U.N. agency head quits over report calling Israel an ‘apartheid regime’",
+      "summary": "Reports UN spokesperson framing withdrawal as a procedural issue and competing political objections.",
+      "url": "https://www.washingtonpost.com/world/un-agency-head-quits-over-report-calling-israel-an-apartheid-regime/2017/03/17/bb591e98-0b3b-11e7-8884-96e6a6713f4b_story.html",
+      "notes": "Original press briefing not obtained; attributed statement.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-015",
+      "event_date": "2017-03-24",
+      "publication_date": "2017-03-24",
+      "source": "UN Security Council / UNISPAL",
+      "kind": "Verbatim record catalogue",
+      "title": "UN Special Coordinator Mladenov Briefs Security Council on the Situation in the Middle East, Including the Palestinian Question – Verbatim Record",
+      "summary": "Catalogue identifies S/PV.7908, first reporting period after resolution 2334; separate OCHA and Security Council Report accounts describe lack of settlement cessation.",
+      "url": "https://www.un.org/unispal/document/un-special-coordinator-mladenov-briefs-security-council-on-the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record/",
+      "notes": "Catalogue checked only; full PDF and audiovisual record not audited.",
+      "language": "English (published text or translation)",
+      "status": "Institutional catalogue checked; full document pending"
+    },
+    {
+      "id": "I147-016",
+      "event_date": "2017-03-30",
+      "publication_date": "2017-03-30",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Israeli cabinet approves new settlement, first in 2 decades",
+      "summary": "Reports security cabinet approval of a new settlement for former Amona residents.",
+      "url": "https://www.foxnews.com/world/israeli-cabinet-approves-new-settlement-first-in-2-decades",
+      "notes": "Approval distinguished from completed construction; prior outpost authorization not counted as new settlement in this headline.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I147-017",
+      "event_date": "2017-03-31",
+      "publication_date": "2017-03-31",
+      "source": "Fox News",
+      "kind": "News report",
+      "title": "Anti-Israel 'apartheid' report was no secret, despite UN chief's disavowal",
+      "summary": "Adam Shaw reports an email suggesting prior availability of the ESCWA report to UN officials.",
+      "url": "https://www.foxnews.com/politics/anti-israel-apartheid-report-was-no-secret-despite-un-chiefs-disavowal",
+      "notes": "Alleged email not independently obtained; availability differs from formal clearance.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-136",
+        "title": "Elon Moreh settlement: official and de facto boundaries",
+        "period": "West Bank, contemporary 2017",
+        "created": "Published 2017-02-10; observation date not established",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/content/humanitarian-impact-de-facto-settlement-expansion-case-elon-moreh",
+        "classification": "Contemporary thematic map catalogue",
+        "summary": "Compares municipal boundaries with areas of limited Palestinian access. Not a sovereignty or cadastral adjudication.",
+        "uncertainty": "Caption and methodology indexed; map visual, exact geometry, GIS layer and underlying title records not audited.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-218",
+        "title": "Donald Trump — state configuration",
+        "date": "2017-02-15",
+        "source": "GovInfo official transcript",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-201700122/html/DCPD-201700122.htm",
+        "classification": "Official English transcript; policy position",
+        "quote": "I can live with either one.",
+        "language": "English (original)",
+        "summary": "Answer concerning one- or two-state frameworks conditional on agreement of both parties; ABC and CNN coverage corroborate wording.",
+        "uncertainty": "Audio not independently aligned; not a negotiated agreement."
+      },
+      {
+        "id": "QUOTE-219",
+        "title": "Benjamin Netanyahu — prerequisites for peace",
+        "date": "2017-02-15",
+        "source": "White House archive",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-israel-joint-press-conference/",
+        "classification": "Official English transcript; attributed policy position",
+        "quote": "the Palestinians must recognize the Jewish state.",
+        "language": "English (original)",
+        "summary": "One of two conditions he articulated, alongside Israeli security control west of the Jordan River.",
+        "uncertainty": "Not evidence of Palestinian acceptance; audio not checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-165",
+        "title": "Trump, Netanyahu Full Press Conference | ABC News",
+        "date": "2017-02-15",
+        "publication_date": "2017-02-15",
+        "source": "ABC News verified YouTube channel",
+        "url": "https://www.youtube.com/watch?v=SmfseeZt5fA",
+        "classification": "Publisher recording catalogue; labelled full press conference",
+        "summary": "Companion to official GovInfo transcript and contemporary ABC article.",
+        "duration": "Not established",
+        "language": "English",
+        "rights": "Link only; reuse rights not verified.",
+        "uncertainty": "Completeness and playback not independently checked; event and upload date match."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-169",
+        "title": "Paris and Washington: two-state endorsement versus negotiated alternatives",
+        "url": "https://www.un.org/unispal/document/auto-insert-182778/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Paris and Washington: two-state endorsement versus negotiated alternatives",
+        "support": "Paris participants reaffirmed two states; Trump later expressed willingness to accept a mutually agreed alternative.",
+        "counterevidence": "Netanyahu’s security conditions and Tibi’s equal-rights objection illustrate substantive disputes not resolved by the number of states.",
+        "uncertainty": "Obtain Palestinian original responses and subsequent negotiating documents; no signed agreement here.",
+        "timeline": [
+          {
+            "date": "2017-01-15",
+            "detail": "Joint declaration of the International Conference on Peace in the Middle East – Letter from France",
+            "url": "https://www.un.org/unispal/document/auto-insert-182778/"
+          },
+          {
+            "date": "2017-02-15",
+            "detail": "The President's News Conference With Prime Minister Benjamin Netanyahu of Israel",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-201700122/html/DCPD-201700122.htm"
+          },
+          {
+            "date": "2017-02-15",
+            "detail": "Amanpour — Ahmad Tibi on US peace policy [editorial segment label]",
+            "url": "https://prod.transcripts.cnn.com/show/ampr/date/2017-02-15/segment/01"
+          },
+          {
+            "date": "2017-03-10",
+            "detail": "Readout of US President Trump’s Call with Palestinian President Abbas",
+            "url": "https://www.un.org/unispal/document/readout-of-us-president-trumps-call-with-palestinian-president-abbas/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-170",
+        "title": "Settlement regularization: private title versus legislative authorization",
+        "url": "https://www.ochaopt.org/content/monthly-overview-january-2017",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Settlement regularization: private title versus legislative authorization",
+        "support": "Knesset law offered compensation and domestic regularization; court-ordered removal of Amona illustrates existing domestic property enforcement.",
+        "counterevidence": "UN and EU objected on international-law grounds; OCHA documented access restrictions beyond municipal boundaries.",
+        "uncertainty": "Original statute, court decisions and private title records needed; OCHA synthesis misdates passage.",
+        "timeline": [
+          {
+            "date": "2017-02-01",
+            "detail": "Monthly Overview: January 2017",
+            "url": "https://www.ochaopt.org/content/monthly-overview-january-2017"
+          },
+          {
+            "date": "2017-02-06",
+            "detail": "Israel passes law legalizing thousands of West Bank settlement homes",
+            "url": "https://www.foxnews.com/world/israel-passes-law-legalizing-thousands-of-west-bank-settlement-homes"
+          },
+          {
+            "date": "2017-02-07",
+            "detail": "UN Secretary-General “Deeply Regrets” Adoption of “Regularization Bill”",
+            "url": "https://www.un.org/unispal/document/auto-insert-197734/"
+          },
+          {
+            "date": "2017-02-07",
+            "detail": "Statement by EU High Representative Mogherini on the “Regularisation Law” adopted by the Israeli Knesset",
+            "url": "https://www.un.org/unispal/document/auto-insert-201325/"
+          },
+          {
+            "date": "2017-02-10",
+            "detail": "The humanitarian impact of de facto settlement expansion: The case of Elon Moreh",
+            "url": "https://www.ochaopt.org/content/humanitarian-impact-de-facto-settlement-expansion-case-elon-moreh"
+          },
+          {
+            "date": "2017-03-11",
+            "detail": "The humanitarian impact of de facto settlement expansion: common features, conclusions and the way forward",
+            "url": "https://www.ochaopt.org/content/humanitarian-impact-de-facto-settlement-expansion-common-features-conclusions-and-way"
+          },
+          {
+            "date": "2017-03-30",
+            "detail": "Israeli cabinet approves new settlement, first in 2 decades",
+            "url": "https://www.foxnews.com/world/israeli-cabinet-approves-new-settlement-first-in-2-decades"
+          }
+        ]
+      },
+      {
+        "id": "CASE-171",
+        "title": "ESCWA apartheid report: substantive allegation versus institutional clearance",
+        "url": "https://www.foxnews.com/world/un-agency-head-resigns-after-israel-apartheid-report",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "ESCWA apartheid report: substantive allegation versus institutional clearance",
+        "support": "ESCWA report authors alleged systemic oppression; Khalaf stood by publication and resigned after withdrawal demand.",
+        "counterevidence": "UN spokesperson characterized controversy as procedural; US and Israel rejected conclusions. Fox reported alleged prepublication availability, which does not establish approval.",
+        "uncertainty": "Retrieve original report, legal elements and underlying evidence; verify original correspondence. Withdrawal is neither legal exoneration nor adjudication of apartheid.",
+        "timeline": [
+          {
+            "date": "2017-03-17",
+            "detail": "UN agency head resigns after Israel 'apartheid' report",
+            "url": "https://www.foxnews.com/world/un-agency-head-resigns-after-israel-apartheid-report"
+          },
+          {
+            "date": "2017-03-17",
+            "detail": "U.N. agency head quits over report calling Israel an ‘apartheid regime’",
+            "url": "https://www.washingtonpost.com/world/un-agency-head-quits-over-report-calling-israel-an-apartheid-regime/2017/03/17/bb591e98-0b3b-11e7-8884-96e6a6713f4b_story.html"
+          },
+          {
+            "date": "2017-03-31",
+            "detail": "Anti-Israel 'apartheid' report was no secret, despite UN chief's disavowal",
+            "url": "https://www.foxnews.com/politics/anti-israel-apartheid-report-was-no-secret-despite-un-chiefs-disavowal"
+          }
+        ]
+      },
+      {
+        "id": "CASE-172",
+        "title": "Resolution 2334: compliance reporting versus implementation",
+        "url": "https://www.un.org/unispal/document/un-special-coordinator-mladenov-briefs-security-council-on-the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Resolution 2334: compliance reporting versus implementation",
+        "support": "UN monitoring reported no cessation during first reporting period; subsequent cabinet decision authorized new settlement.",
+        "counterevidence": "Israel disputes treatment of settlements outside final-status negotiations; approval does not establish actual construction.",
+        "uncertainty": "Original verbatim record and cabinet decision, permit and construction data pending.",
+        "timeline": [
+          {
+            "date": "2017-03-24",
+            "detail": "UN Special Coordinator Mladenov Briefs Security Council on the Situation in the Middle East, Including the Palestinian Question – Verbatim Record",
+            "url": "https://www.un.org/unispal/document/un-special-coordinator-mladenov-briefs-security-council-on-the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record/"
+          },
+          {
+            "date": "2017-03-30",
+            "detail": "Israeli cabinet approves new settlement, first in 2 decades",
+            "url": "https://www.foxnews.com/world/israeli-cabinet-approves-new-settlement-first-in-2-decades"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": "Selective indexed research; no audiovisual playback or map visual audit; original ESCWA report and law pending. Existing CNN press-conference entry retained."
+}
