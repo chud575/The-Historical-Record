@@ -1,0 +1,399 @@
+{
+  "edition": "1.41",
+  "period": "2015-04-01–2015-06-30",
+  "records": [
+    {
+      "id": "I140-001",
+      "event_date": "2015-04-01",
+      "publication_date": "2015-04-01",
+      "source": "OCHA",
+      "kind": "Map / catalogue",
+      "title": "Gaza Strip Palestinian Internally Displaced Persons",
+      "summary": "OCHA catalogue dates a displacement mapping product to April 1.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-palestinian-internally-displaced-persons",
+      "notes": "Direct catalogue opened; image, methodology, data date and rights not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-002",
+      "event_date": "2015-04-27",
+      "publication_date": "2015-04-27",
+      "source": "United Nations",
+      "kind": "Official letter and inquiry summary",
+      "title": "Letter dated 27 April 2015 from the Secretary-General addressed to the President of the Security Council",
+      "summary": "Public summary of the internal inquiry into ten incidents involving UN facilities was transmitted to the Council.",
+      "url": "https://www.un.org/unispal/document/auto-insert-181630/",
+      "notes": "S/2015/286; full Board report confidential. Separate from Human Rights Council commission; indexed text checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-003",
+      "event_date": "2015-04-27",
+      "publication_date": "2015-04-27",
+      "source": "United Nations",
+      "kind": "Official press briefing",
+      "title": "Noon briefing of 27 April 2015",
+      "summary": "UN spokesperson described the findings and acknowledged cooperation by Israel and contacts with Palestinian authorities.",
+      "url": "https://www.un.org/sg/en/content/highlight/2015-04-27.html",
+      "notes": "Same inquiry as preceding record, not independent corroboration.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-004",
+      "event_date": "2015-05-05",
+      "publication_date": "2015-05-05",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Israel's Netanyahu scrambles to form governing coalition",
+      "summary": "AP reported difficulty forming a governing majority after the March election.",
+      "url": "https://www.foxnews.com/world/israels-netanyahu-scrambles-to-form-governing-coalition",
+      "notes": "Updated December 4, 2015; contemporary negotiations, not completed government.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-005",
+      "event_date": "2015-05-06",
+      "publication_date": "2015-05-06",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Israel's Netanyahu completes formation of government",
+      "summary": "AP reported a coalition agreement yielding a one-seat majority.",
+      "url": "https://www.foxnews.com/world/israels-netanyahu-completes-formation-of-government.amp",
+      "notes": "Updated May 21, 2015; distinguish coalition agreement from May 14 parliamentary approval.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-006",
+      "event_date": "2015-05-13",
+      "publication_date": "2015-05-13",
+      "source": "Fox News",
+      "kind": "AP news article",
+      "title": "Vatican recognizes state of Palestine in new treaty",
+      "summary": "AP reported that the negotiated accord was finalized, with signature still to follow.",
+      "url": "https://www.foxnews.com/world/vatican-recognizes-state-of-palestine-in-new-treaty",
+      "notes": "Updated December 9, 2015; June 26 signature separately indexed.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-007",
+      "event_date": "2015-05-14",
+      "publication_date": "2019-04-23",
+      "source": "Israel Prime Minister’s Office",
+      "kind": "Retrospective official government catalogue",
+      "title": "The Government [34th government entry]",
+      "summary": "The Knesset approved the government by 61 votes to 59.",
+      "url": "https://www.gov.il/en/pages/gov34",
+      "notes": "Official catalogue published April 23, 2019; updated January 1, 2023. Event not publication date.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-008",
+      "event_date": "2015-05-18",
+      "publication_date": "2015-05-18",
+      "source": "Fox News",
+      "kind": "AP correction",
+      "title": "Correction: Vatican-Palestinians story",
+      "summary": "AP corrected its earlier translation of Pope Francis’s May 16 remark to Abbas by restoring a qualifying phrase.",
+      "url": "https://www.foxnews.com/world/correction-vatican-palestinians-story",
+      "notes": "Updated May 21, 2015; original Italian printed by AP, not independently audio verified. Direct open failed; indexed correction recovered.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-009",
+      "event_date": "2015-05-19",
+      "publication_date": "2015-05-19",
+      "source": "CNN",
+      "kind": "Indexed broadcast transcript",
+      "title": "Connect the World — Palestinian diplomatic recognition [editorial segment label]",
+      "summary": "CNN reporter discussed Vatican recognition and competing assessments of outside diplomatic pressure.",
+      "url": "https://prod.transcripts.cnn.com/show/ctw/date/2015-05-19/segment/01",
+      "notes": "Indexed transcript excerpt only; direct retrieval restricted; no original broadcast or exact on-air headline.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-011",
+      "event_date": "2015-06-14",
+      "publication_date": "2015-06-14",
+      "source": "Israel Ministry of Foreign Affairs",
+      "kind": "Official briefing catalogue",
+      "title": "Briefing on publication of Israeli Report: 2014 Gaza Conflict",
+      "summary": "Government page identifies presentations by Tzipi Hotovely and Dore Gold.",
+      "url": "https://www.gov.il/en/pages/briefing-on-publciation-of-israeli-report-2014-gaza-conflict-14-jun-2015",
+      "notes": "Indexed page; direct retrieval failed. Embedded video endpoints and playback not established.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-013",
+      "event_date": "2015-06-22",
+      "publication_date": "2015-06-22",
+      "source": "UN Human Rights Council",
+      "kind": "Detailed findings catalogue / indexed text",
+      "title": "Report of detailed findings of Gaza inquiry commission",
+      "summary": "A/HRC/29/CRP.4 describes cooperation, submissions and unanswered requests for information.",
+      "url": "https://www.un.org/unispal/document/auto-insert-178649/",
+      "notes": "UNISPAL catalogue publication June 22; direct page open failed. Full PDF not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-014",
+      "event_date": "2015-06-22",
+      "publication_date": "2015-06-22",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel fires back at UN report accusing it and Hamas of violating world law in Gaza war",
+      "summary": "Fox reported the inquiry and Israeli objections.",
+      "url": "https://www.foxnews.com/world/israel-fires-back-at-un-report-accusing-it-and-hamas-of-violating-world-law-in-gaza-war",
+      "notes": "Published June 22, updated May 4, 2016. Attributed positions; not independent legal findings.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-015",
+      "event_date": "2015-06-24",
+      "publication_date": "2015-06-24",
+      "source": "UN Digital Library",
+      "kind": "Official report catalogue",
+      "title": "Report of the Independent Commission of Inquiry established pursuant to Human Rights Council resolution S-21/1",
+      "summary": "A/HRC/29/52 catalogue gives formal document date June 24 and lists six UN-language editions.",
+      "url": "https://digitallibrary.un.org/record/800768?v=pdf",
+      "notes": "June 24 document date distinct from June 22 announcement; direct retrieval failed. Not an additional independent investigation.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-016",
+      "event_date": "2015-06-26",
+      "publication_date": "2015-06-26",
+      "source": "Holy See / UNISPAL",
+      "kind": "Official joint statement and speeches",
+      "title": "Joint statement on occasion of Comprehensive Agreement between Holy See and State of Palestine",
+      "summary": "The parties signed a comprehensive agreement following their earlier 2000 arrangement with the PLO.",
+      "url": "https://www.un.org/unispal/document/auto-insert-208959/",
+      "notes": "Signature established by joint statement; full treaty text and entry into force not independently checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I140-017",
+      "event_date": "2015-06-29",
+      "publication_date": "2015-06-29",
+      "source": "UN Office at Geneva",
+      "kind": "Official press summary",
+      "title": "Human Rights Council hears from Independent Commission of Inquiry on 2014 Gaza Conflict",
+      "summary": "Council held an interactive dialogue and subsequent general debate.",
+      "url": "https://www.un.org/unispal/document/auto-insert-206638/",
+      "notes": "Press summary, not verbatim meeting record. No audiovisual audit.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text/metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-129",
+        "title": "Gaza Strip Palestinian Internally Displaced Persons",
+        "period": "Post-2014 conflict displacement",
+        "created": "Catalogue April 1, 2015; underlying observation date unknown",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/content/gaza-strip-palestinian-internally-displaced-persons",
+        "classification": "Contemporary thematic map catalogue",
+        "summary": "Catalogue identifies a displacement mapping product; not a legal boundary, land title or sovereignty map.",
+        "uncertainty": "Map image, legend, scale, underlying datasets and observation date not recovered; no quantitative reading made.",
+        "rights": "Unknown; link only"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-203",
+        "title": "Kuniko Ozaki — obligations of Rome Statute accession",
+        "date": "2015-04-01",
+        "source": "ICC Assembly of States Parties",
+        "url": "https://asp.icc-cpi.int/press-releases/pr1103",
+        "classification": "Official published quotation",
+        "quote": "Accession to a treaty is, of course, just the first step.",
+        "language": "English as published by ICC; spoken language not independently verified",
+        "summary": "Remarks welcoming Palestine as the 123rd State Party; membership entails rights and duties.",
+        "uncertainty": "Original recording, complete delivery and any translation not checked."
+      },
+      {
+        "id": "QUOTE-204",
+        "title": "Pope Francis — corrected remark to Mahmoud Abbas",
+        "date": "2015-05-16",
+        "publication_date": "2015-05-18",
+        "source": "Associated Press / Fox News",
+        "url": "https://www.foxnews.com/world/correction-vatican-palestinians-story",
+        "classification": "Corrected attributed quotation; indexed AP correction",
+        "quote": "Lei e un po un angelo della pace.",
+        "language": "Italian as printed by AP; corrected English: “you are a bit an angel of peace”",
+        "summary": "AP acknowledged an earlier omission of a qualifier.",
+        "uncertainty": "Original spoken audio and spelling/diacritics not checked; direct page retrieval failed; not a factual finding about Abbas."
+      },
+      {
+        "id": "QUOTE-205",
+        "title": "Mary McGowan Davis — civilian suffering and fear",
+        "date": "2015-06-22",
+        "source": "OHCHR",
+        "url": "https://www.un.org/unispal/document/auto-insert-200346/",
+        "classification": "Official press-release quotation",
+        "quote": "there is also on-going fear in Israel among communities who come under regular threat",
+        "language": "English as published; delivery not audited",
+        "summary": "Commission chair described both destruction in Gaza and fear among Israeli communities.",
+        "uncertainty": "Not full transcript; no playback alignment."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-153",
+        "title": "Deputy FM Tzipi Hotovely’s Press briefing on Israeli Report on the 2014 Gaza Conflict",
+        "date": "2015-06-14",
+        "publication_date": "2015-06-14 (page; upload unknown)",
+        "source": "Israel Ministry of Foreign Affairs",
+        "url": "https://www.gov.il/en/pages/briefing-on-publciation-of-israeli-report-2014-gaza-conflict-14-jun-2015",
+        "classification": "Institutional audiovisual catalogue lead",
+        "summary": "Official page labels a presentation of the Israeli report.",
+        "duration": "Unknown",
+        "language": "Unknown",
+        "rights": "Unknown; link only",
+        "uncertainty": "Direct retrieval failed; recording endpoint, completeness, actual event date and playback not verified."
+      },
+      {
+        "id": "AV-154",
+        "title": "Press conference on UN report",
+        "date": "2015-06-22",
+        "publication_date": "2015-06-22 (liveblog)",
+        "source": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/watch-press-conference-on-un-report/",
+        "classification": "Contemporary media recording lead",
+        "summary": "Liveblog linked a press conference about the Gaza inquiry findings.",
+        "duration": "Unknown",
+        "language": "Unknown",
+        "rights": "Unknown; link only",
+        "uncertainty": "Recording endpoint, upload date, completeness and playback not verified; not a full institutional recording."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-143",
+        "title": "Two inquiries into the 2014 conflict: mandate and cooperation",
+        "url": "https://www.un.org/unispal/document/auto-insert-181630/",
+        "classification": "Preliminary comparative case",
+        "summary": "Compare the Secretary-General’s internal Board of Inquiry with the separate Human Rights Council commission.",
+        "support": "April 27 briefing records Israeli cooperation with the Board. June 22 commission announcement records lack of direct access and unanswered requests.",
+        "counterevidence": "Cooperation with one inquiry does not establish cooperation with another. Neither inquiry is a criminal court; lack of access limits investigation but does not automatically invalidate findings.",
+        "uncertainty": "Full confidential Board report, commission interview records, original correspondence and subsequent legal determinations remain unaudited.",
+        "timeline": [
+          {
+            "date": "2015-04-27",
+            "detail": "Letter dated 27 April 2015 from the Secretary-General addressed to the President of the Security Council",
+            "url": "https://www.un.org/unispal/document/auto-insert-181630/"
+          },
+          {
+            "date": "2015-04-27",
+            "detail": "Noon briefing of 27 April 2015",
+            "url": "https://www.un.org/sg/en/content/highlight/2015-04-27.html"
+          },
+          {
+            "date": "2015-06-22",
+            "detail": "UN Gaza Inquiry Commission finds credible allegations of war crimes committed in 2014 by both Israel and Palestinian armed groups",
+            "url": "https://www.un.org/unispal/document/auto-insert-200346/"
+          },
+          {
+            "date": "2015-06-22",
+            "detail": "Report of detailed findings of Gaza inquiry commission",
+            "url": "https://www.un.org/unispal/document/auto-insert-178649/"
+          },
+          {
+            "date": "2015-06-24",
+            "detail": "Report of the Independent Commission of Inquiry established pursuant to Human Rights Council resolution S-21/1",
+            "url": "https://digitallibrary.un.org/record/800768?v=pdf"
+          },
+          {
+            "date": "2015-06-29",
+            "detail": "Human Rights Council hears from Independent Commission of Inquiry on 2014 Gaza Conflict",
+            "url": "https://www.un.org/unispal/document/auto-insert-206638/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-144",
+        "title": "Competing 2015 legal accounts of the 2014 Gaza conflict",
+        "url": "https://www.gov.il/en/pages/2014-gaza-conflict-factual-and-legal-aspects",
+        "classification": "Preliminary comparative case",
+        "summary": "Compare Israel’s published legal account with the UN commission’s findings and contemporary reporting.",
+        "support": "Israel described its legal rationale, civilian protection measures and domestic investigations. UN commission identified possible serious violations by Israel and Palestinian armed groups.",
+        "counterevidence": "A claim of lawful military objectives does not resolve the legality of each operation; the commission’s findings do not establish individual guilt. Apply distinction, proportionality and feasible precautions consistently.",
+        "uncertainty": "Complete case files, witness statements, operational records and investigation outcomes require independent review.",
+        "timeline": [
+          {
+            "date": "2015-06-14",
+            "detail": "The 2014 Gaza Conflict: Factual and Legal Aspects",
+            "url": "https://www.gov.il/en/pages/2014-gaza-conflict-factual-and-legal-aspects"
+          },
+          {
+            "date": "2015-06-22",
+            "detail": "UN Gaza Inquiry Commission finds credible allegations of war crimes committed in 2014 by both Israel and Palestinian armed groups",
+            "url": "https://www.un.org/unispal/document/auto-insert-200346/"
+          },
+          {
+            "date": "2015-06-22",
+            "detail": "Report of detailed findings of Gaza inquiry commission",
+            "url": "https://www.un.org/unispal/document/auto-insert-178649/"
+          },
+          {
+            "date": "2015-06-22",
+            "detail": "Israel fires back at UN report accusing it and Hamas of violating world law in Gaza war",
+            "url": "https://www.foxnews.com/world/israel-fires-back-at-un-report-accusing-it-and-hamas-of-violating-world-law-in-gaza-war"
+          },
+          {
+            "date": "2015-06-24",
+            "detail": "Report of the Independent Commission of Inquiry established pursuant to Human Rights Council resolution S-21/1",
+            "url": "https://digitallibrary.un.org/record/800768?v=pdf"
+          },
+          {
+            "date": "2015-06-29",
+            "detail": "Human Rights Council hears from Independent Commission of Inquiry on 2014 Gaza Conflict",
+            "url": "https://www.un.org/unispal/document/auto-insert-206638/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-145",
+        "title": "Holy See agreement: diplomatic recognition versus treaty signature",
+        "url": "https://www.foxnews.com/world/vatican-recognizes-state-of-palestine-in-new-treaty",
+        "classification": "Preliminary comparative case",
+        "summary": "Test whether May reporting establishes a signed treaty.",
+        "support": "May 13 AP report described finalization; June 26 joint statement establishes signature.",
+        "counterevidence": "Recognition and treaty conclusion are separate; neither fixes borders or proves effective governance.",
+        "uncertainty": "Full treaty, entry into force and implementation remain to be verified.",
+        "timeline": [
+          {
+            "date": "2015-05-13",
+            "detail": "Vatican recognizes state of Palestine in new treaty",
+            "url": "https://www.foxnews.com/world/vatican-recognizes-state-of-palestine-in-new-treaty"
+          },
+          {
+            "date": "2015-05-19",
+            "detail": "Connect the World — Palestinian diplomatic recognition [editorial segment label]",
+            "url": "https://prod.transcripts.cnn.com/show/ctw/date/2015-05-19/segment/01"
+          },
+          {
+            "date": "2015-06-26",
+            "detail": "Joint statement on occasion of Comprehensive Agreement between Holy See and State of Palestine",
+            "url": "https://www.un.org/unispal/document/auto-insert-208959/"
+          }
+        ]
+      }
+    ]
+  }
+}
