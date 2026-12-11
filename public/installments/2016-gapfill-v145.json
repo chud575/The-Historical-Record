@@ -1,0 +1,418 @@
+{
+  "edition": "1.45",
+  "period": "2016-04-01–2016-06-30",
+  "records": [
+    {
+      "id": "I144-001",
+      "event_date": "2016-04-03",
+      "publication_date": "2016-04-09",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian report",
+      "title": "Protection of Civilians Weekly Report | 29 March - 4 April 2016",
+      "summary": "OCHA reported a temporary expansion of permitted southern Gaza fishing access and suspension of private-sector cement imports following diversion allegations.",
+      "url": "https://www.ochaopt.org/content/protection-civilians-weekly-report-29-march-4-april-2016",
+      "notes": "Event date distinct from report date; allegations not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-002",
+      "event_date": "2016-04-18",
+      "publication_date": "2016-04-18",
+      "source": "United Nations",
+      "kind": "Press release",
+      "title": "Security Council holds open debate on situation in Middle East, including Palestinian question",
+      "summary": "Ban Ki-moon expressed concern that settlement activity and demolitions threatened the two-state framework. Israeli and Palestinian representatives disputed responsibility.",
+      "url": "https://www.un.org/unispal/document/auto-insert-208355/",
+      "notes": "SC/12327; meeting 7673; press account not verbatim minutes.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-003",
+      "event_date": "2016-05-25",
+      "publication_date": "2016-05-25",
+      "source": "CNN",
+      "kind": "Broadcast rush transcript",
+      "title": "Coalition expansion and Lieberman appointment (editorial segment label)",
+      "summary": "CNN discussed the coalition’s policy positions and Netanyahu’s statement of continued support for negotiations.",
+      "url": "https://prod.transcripts.cnn.com/show/ctw/date/2016-05-25/segment/01",
+      "notes": "Indexed transcript only; direct access failed, exact on-air headline and playback unknown.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-004",
+      "event_date": "2016-05-30",
+      "publication_date": "2016-05-30",
+      "source": "KSL / AP",
+      "kind": "News article",
+      "title": "Israel's new defense minister backs two-state solution",
+      "summary": "AP reported Lieberman’s swearing-in and publicly stated support for a two-state outcome; Netanyahu expressed willingness to negotiate revisions to the Arab Peace Initiative.",
+      "url": "https://www.ksl.com/article/39986590/israels-new-defense-minister-backs-two-state-solution",
+      "notes": "Policy statement not evidence of an agreed proposal. Official government catalogue corroborates date: https://www.gov.il/en/pages/gov34 (inherited URL).",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-005",
+      "event_date": "2016-06-03",
+      "publication_date": "2016-06-03",
+      "source": "France MoFA / UNISPAL",
+      "kind": "Joint communiqué",
+      "title": "Middle East Peace initiative - Joint communiqué",
+      "summary": "Delegations reaffirmed support for a negotiated two-state settlement and called for action against violence and settlement expansion; proposed a further conference.",
+      "url": "https://www.un.org/unispal/document/auto-insert-208986/",
+      "notes": "France MoFA English text reproduced by UN; no bilateral agreement.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-006",
+      "event_date": "2016-06-03",
+      "publication_date": "2016-06-03",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Diplomats try to revive Mideast peace process in Paris",
+      "summary": "AP reported that neither Israel nor the Palestinians attended the ministerial meeting.",
+      "url": "https://www.foxnews.com/world/diplomats-try-to-revive-mideast-peace-process-in-paris",
+      "notes": "Publisher index shows same-day update; original first-version snapshot unavailable.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-007",
+      "event_date": "2016-06-03",
+      "publication_date": "2016-06-03",
+      "source": "Élysée",
+      "kind": "Prepared remarks",
+      "title": "Déclaration de M. François Hollande, Président de la République, en faveur de la relance du processus de paix au Proche Orient, à Paris le 3 juin 2016.",
+      "summary": "Hollande opened the meeting and advocated renewed diplomatic work.",
+      "url": "https://www.elysee.fr/francois-hollande/2016/06/03/declaration-de-m-francois-hollande-president-de-la-republique-en-faveur-de-la-relance-du-processus-de-paix-au-proche-orient-a-paris-le-3-juin-2016",
+      "notes": "French original prepared text; delivery controls.",
+      "language": "French",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-008",
+      "event_date": "2016-06-03",
+      "publication_date": "2016-06-03",
+      "source": "United Nations",
+      "kind": "Press release",
+      "title": "Secretary-General tells French Ministerial Conference: Israelis & Palestinians must commit to two-State solution",
+      "summary": "Ban advocated renewed talks and referred to the forthcoming Quartet assessment.",
+      "url": "https://www.un.org/unispal/document/auto-insert-204982/",
+      "notes": "SG/SM/17816; press release expressly not official meeting record.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-009",
+      "event_date": "2016-06-03",
+      "publication_date": "2016-06-03",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian bulletin",
+      "title": "Expansion of the fishing zone results in significantly higher catch",
+      "summary": "OCHA attributed an increase in reported April catch to temporary expanded access; other influences and underlying data not audited.",
+      "url": "https://www.ochaopt.org/content/expansion-fishing-zone-results-significantly-higher-catch",
+      "notes": "Monthly bulletin for May, published June 3.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-010",
+      "event_date": "2016-06-08",
+      "publication_date": "2016-06-09",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Tel Aviv Shooting Leaves 4 Dead, Deemed Terror Attack",
+      "summary": "ABC reported a deadly attack against civilians and the police characterization of terrorism.",
+      "url": "https://abcnews.com/International/shooting-tel-aviv-market-leaves-dead-wounded/story?id=39705816",
+      "notes": "Canonical display June 9 00:23; AMP June 8 20:23 ET; event date June 8. No original video playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-011",
+      "event_date": "2016-06-13",
+      "publication_date": "2016-06-13",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian overview",
+      "title": "2015 Overview: Movement and access restrictions",
+      "summary": "OCHA reviewed 2015 restrictions, some early 2016 easing and continuing humanitarian effects; it reported private-sector cement imports suspended April 3 to May 22.",
+      "url": "https://www.ochaopt.org/content/2015-overview-movement-and-access-restrictions",
+      "notes": "Retrospective overview of 2015 with 2016 updates; survey methodology not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-012",
+      "event_date": "2016-06-22",
+      "publication_date": "2016-06-22",
+      "source": "European Parliament",
+      "kind": "Press release",
+      "title": "Israeli President calls on MEPs to help build trust in the Middle East",
+      "summary": "Rivlin expressed support for two states but argued circumstances did not permit a permanent agreement at that time.",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20160622IPR33210/israeli-president-calls-on-meps-to-help-build-trust-in-the-middle-east",
+      "notes": "Official institutional summary rather than verbatim original-language transcript.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-013",
+      "event_date": "2016-06-23",
+      "publication_date": "2016-06-23",
+      "source": "European Parliament",
+      "kind": "Press release",
+      "title": "Palestinian President puts his state’s case to MEPs",
+      "summary": "Abbas urged a two-state settlement based on 1967 lines and deadlines for negotiations. The release does not mention a subsequently retracted inflammatory allegation.",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20160622IPR33211/palestinian-president-puts-his-state-s-case-to-meps",
+      "notes": "Institutional summary; replay links catalogued; not full speech.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-014",
+      "event_date": "2016-06-23",
+      "publication_date": "",
+      "source": "European Parliament",
+      "kind": "Interpreted speech transcript",
+      "title": "Speech by Palestinian President Abbas at the EP Plenary on 23 June 2016",
+      "summary": "English interpretation records an unsupported allegation about rabbis and Palestinian water, subsequently retracted, as well as policy proposals and condemnation of terrorism.",
+      "url": "https://www.europarl.europa.eu/meetdocs/2014_2019/documents/dpal/dv/3d_presidentabbas_speech_ep_plenary_/3d_presidentabbas_speech_ep_plenary_en.pdf#page=1",
+      "notes": "Event dated; document publication date not established. PDF text extracted; screenshot blocked. Disclaimer says interpretation is not authentic record; original Arabic pending. Allegation false, not evidence against Jews. See June 25 Reuters report.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-015",
+      "event_date": "2016-06-25",
+      "publication_date": "2016-06-25",
+      "source": "Arab News / Reuters",
+      "kind": "News article",
+      "title": "Abbas retracts claim of rabbis poisoning water",
+      "summary": "Reuters reported Abbas’s office withdrew the baseless allegation made in Brussels, which echoed a historical antisemitic trope.",
+      "url": "https://www.arabnews.com/middle-east/abbas-retracts-claim-of-rabbis-poisoning-water-944711",
+      "notes": "Direct article checked; original office statement and original Arabic speech pending.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-016",
+      "event_date": "2016-06-26",
+      "publication_date": "2016-06-26",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israeli official: Reconciliation deal reached with Turkey",
+      "summary": "AP reported an unnamed Israeli official’s confirmation of an agreement before formal announcement.",
+      "url": "https://www.foxnews.com/world/israeli-official-reconciliation-deal-reached-with-turkey.amp",
+      "notes": "Anonymous-source claim; later announcement corroborates agreement, not all anticipated terms.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-017",
+      "event_date": "2016-06-27",
+      "publication_date": "2016-06-27",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Netanyahu: Israel's deal normalizing ties with Turkey promotes 'stability'",
+      "summary": "AP reported reconciliation terms involving diplomatic ties, compensation and aid through Israel. Turkish and Israeli leaders differed on whether this amounted to easing the blockade.",
+      "url": "https://www.foxnews.com/world/netanyahu-israels-deal-normalizing-ties-with-turkey-promotes-stability",
+      "notes": "Announcement, not proof of implementation; signed agreement not retrieved.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I144-018",
+      "event_date": "2016-06-27",
+      "publication_date": "2016-08-10",
+      "source": "OCHA oPt",
+      "kind": "Retrospective humanitarian bulletin",
+      "title": "Gaza fishing zone restricted after brief expansion",
+      "summary": "OCHA retrospectively dated the return to the previous fishing limit to June 27.",
+      "url": "https://www.ochaopt.org/content/gaza-fishing-zone-restricted-after-brief-expansion",
+      "notes": "Earlier weekly report dates reduction June 26: https://www.ochaopt.org/content/protection-civilians-weekly-report-21-27-june-2016; discrepancy retained; underlying order not obtained.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-133",
+        "title": "Gaza Strip access restrictions and crossings — Fragmented Lives: Humanitarian Overview 2015",
+        "period": "2015 overview; June 2016 publication",
+        "created": "June 2016 report; exact map observation date unestablished",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/annual-humanitarian-overview_10_06_2016_english.pdf#page=14",
+        "classification": "Contemporary thematic map of access restrictions; PDF page 14 visually checked",
+        "summary": "Printed page 12 separates maritime access limits, land restrictions, fencing and crossing status. It shows the baseline six nautical mile limit, not the temporary April–June 2016 expansion. Not a sovereignty or cadastral map.",
+        "uncertainty": "Underlying GIS and map observation date not audited; compare April expansion and June reduction records.",
+        "rights": "Reuse rights not checked; link only"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-212",
+        "title": "François Hollande — opening of Paris ministerial meeting",
+        "date": "2016-06-03",
+        "source": "Élysée",
+        "url": "https://www.elysee.fr/francois-hollande/2016/06/03/declaration-de-m-francois-hollande-president-de-la-republique-en-faveur-de-la-relance-du-processus-de-paix-au-proche-orient-a-paris-le-3-juin-2016",
+        "classification": "Official French prepared remarks; delivery controls",
+        "quote": "Cette initiative n’a qu’un seul but : la paix au Proche-Orient.",
+        "language": "French; assistant translation: This initiative has only one aim: peace in the Middle East.",
+        "summary": "Statement of diplomatic intent.",
+        "uncertainty": "Original recording and delivery alignment not audited."
+      },
+      {
+        "id": "QUOTE-213",
+        "title": "Mahmoud Abbas — European Parliament, subsequently retracted allegation",
+        "date": "2016-06-23",
+        "source": "European Parliament",
+        "url": "https://www.europarl.europa.eu/meetdocs/2014_2019/documents/dpal/dv/3d_presidentabbas_speech_ep_plenary_/3d_presidentabbas_speech_ep_plenary_en.pdf#page=1",
+        "classification": "English interpreted transcript; unsupported and subsequently retracted allegation",
+        "quote": "certain rabbis in Israel have said very clearly",
+        "language": "Original Arabic not recovered; English interpretation fragment only",
+        "summary": "The allegation of water poisoning was baseless and retracted June 25, per Reuters. It echoes an antisemitic trope; not evidence of conduct by rabbis or Jews. Retraction: https://www.arabnews.com/middle-east/abbas-retracts-claim-of-rabbis-poisoning-water-944711",
+        "uncertainty": "Original Arabic recording and original retraction statement not recovered; screenshot blocked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-160",
+        "title": "Address by Mahmoud ABBAS, President of the Palestinian National Authority: extracts from the Formal sitting",
+        "date": "2016-06-23",
+        "publication_date": "",
+        "source": "European Parliament Multimedia / EbS",
+        "url": "https://api.multimedia.europarl.europa.eu/documents/20125/14699535/I122928%5BSD-EN%5D.pdf#page=1",
+        "classification": "Institutional shot-list metadata; edited extracts, not complete recording",
+        "summary": "Reference I-122928. Catalogue describes Arabic and German clips; original language prevails over interpretation.",
+        "duration": "00:04:49",
+        "language": "Arabic/German, per catalogue",
+        "rights": "Unknown; source link only",
+        "uncertainty": "Screenshot blocked; playback, upload date, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-161",
+        "title": "Mahmoud Abbas — European Parliament plenary replay",
+        "date": "2016-06-23",
+        "publication_date": "",
+        "source": "European Parliament",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20160622IPR33211/palestinian-president-puts-his-state-s-case-to-meps",
+        "classification": "Institutional replay link catalogue",
+        "summary": "Press release links to a replay of Abbas’s statement; distinct from edited 4:49 extracts.",
+        "duration": "Unknown",
+        "language": "Arabic per interpreted transcript",
+        "rights": "Unknown; link only",
+        "uncertainty": "Media endpoint, duration, upload, completeness and playback unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-157",
+        "title": "Paris initiative: international endorsement versus bilateral agreement",
+        "url": "https://www.un.org/unispal/document/auto-insert-208986/",
+        "classification": "Preliminary comparative case",
+        "summary": "Paris initiative: international endorsement versus bilateral agreement",
+        "support": "International participants supported a negotiated settlement and planned a further conference.",
+        "counterevidence": "Israel and Palestine were not represented at the ministerial meeting; the communiqué did not bind them to a final agreement.",
+        "uncertainty": "Original diplomatic negotiating records and subsequent implementation pending.",
+        "timeline": [
+          {
+            "date": "2016-05-30",
+            "detail": "Israeli public positions",
+            "url": "https://www.ksl.com/article/39986590/israels-new-defense-minister-backs-two-state-solution"
+          },
+          {
+            "date": "2016-06-03",
+            "detail": "Joint communiqué",
+            "url": "https://www.un.org/unispal/document/auto-insert-208986/"
+          },
+          {
+            "date": "2016-06-03",
+            "detail": "AP attendance reporting",
+            "url": "https://www.foxnews.com/world/diplomats-try-to-revive-mideast-peace-process-in-paris"
+          }
+        ]
+      },
+      {
+        "id": "CASE-158",
+        "title": "False allegation and retraction: Abbas at the European Parliament",
+        "url": "https://www.europarl.europa.eu/meetdocs/2014_2019/documents/dpal/dv/3d_presidentabbas_speech_ep_plenary_/3d_presidentabbas_speech_ep_plenary_en.pdf#page=1",
+        "classification": "Preliminary comparative case",
+        "summary": "False allegation and retraction: Abbas at the European Parliament",
+        "support": "Interpreted transcript documents the allegation; Reuters documents the subsequent retraction.",
+        "counterevidence": "The allegation was baseless; the speech is evidence of rhetoric, not of conduct by rabbis or Jews. The parliamentary press summary omitted it.",
+        "uncertainty": "Original Arabic delivery and office statement pending; no collective attribution to Palestinians.",
+        "timeline": [
+          {
+            "date": "2016-06-23",
+            "detail": "Interpreted speech",
+            "url": "https://www.europarl.europa.eu/meetdocs/2014_2019/documents/dpal/dv/3d_presidentabbas_speech_ep_plenary_/3d_presidentabbas_speech_ep_plenary_en.pdf#page=1"
+          },
+          {
+            "date": "2016-06-23",
+            "detail": "Institutional summary",
+            "url": "https://www.europarl.europa.eu/news/en/press-room/20160622IPR33211/palestinian-president-puts-his-state-s-case-to-meps"
+          },
+          {
+            "date": "2016-06-25",
+            "detail": "Reuters retraction report",
+            "url": "https://www.arabnews.com/middle-east/abbas-retracts-claim-of-rabbis-poisoning-water-944711"
+          }
+        ]
+      },
+      {
+        "id": "CASE-159",
+        "title": "Israel–Turkey reconciliation: humanitarian access versus lifting blockade",
+        "url": "https://www.foxnews.com/world/netanyahu-israels-deal-normalizing-ties-with-turkey-promotes-stability",
+        "classification": "Preliminary comparative case",
+        "summary": "Israel–Turkey reconciliation: humanitarian access versus lifting blockade",
+        "support": "Announcement described compensation and aid access through Israeli port.",
+        "counterevidence": "Israeli and Turkish descriptions differed regarding the blockade; Egypt’s restrictions and actual deliveries are separate questions.",
+        "uncertainty": "Signed agreement, recipient-level delivery and implementation records not recovered.",
+        "timeline": [
+          {
+            "date": "2016-06-26",
+            "detail": "Anonymous advance confirmation",
+            "url": "https://www.foxnews.com/world/israeli-official-reconciliation-deal-reached-with-turkey.amp"
+          },
+          {
+            "date": "2016-06-27",
+            "detail": "Formal announcement reporting",
+            "url": "https://www.foxnews.com/world/netanyahu-israels-deal-normalizing-ties-with-turkey-promotes-stability"
+          }
+        ]
+      },
+      {
+        "id": "CASE-160",
+        "title": "Gaza fishing access: temporary expansion versus maritime sovereignty",
+        "url": "https://www.ochaopt.org/content/expansion-fishing-zone-results-significantly-higher-catch",
+        "classification": "Preliminary comparative case",
+        "summary": "Gaza fishing access: temporary expansion versus maritime sovereignty",
+        "support": "OCHA reported increased catch during expanded access.",
+        "counterevidence": "Security rationale and other factors require independent scrutiny; access limits are not maritime sovereignty.",
+        "uncertainty": "June 26/27 reduction date discrepancy; original orders, fisheries data and causal analysis outstanding.",
+        "timeline": [
+          {
+            "date": "2016-04-03",
+            "detail": "Temporary expansion",
+            "url": "https://www.ochaopt.org/content/protection-civilians-weekly-report-29-march-4-april-2016"
+          },
+          {
+            "date": "2016-06-03",
+            "detail": "Catch report",
+            "url": "https://www.ochaopt.org/content/expansion-fishing-zone-results-significantly-higher-catch"
+          },
+          {
+            "date": "2016-06-27",
+            "detail": "Retrospective reduction date",
+            "url": "https://www.ochaopt.org/content/gaza-fishing-zone-restricted-after-brief-expansion"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": "Selective text and metadata checks; one baseline map visually checked; no media playback audit."
+}
