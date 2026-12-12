@@ -1,0 +1,352 @@
+{
+  "edition": "1.62",
+  "period": "2020-07-01–2020-09-30",
+  "records": [
+    {
+      "id": "I161-001",
+      "event_date": "2020-07-15",
+      "publication_date": "2020-07-15",
+      "source": "Reuters / Ynet",
+      "kind": "News article",
+      "title": "Coronavirus resurgence sidelines Israel's annexation plans",
+      "summary": "Reuters reported that pandemic pressures and coalition differences delayed annexation deliberations.",
+      "url": "https://www.ynetnews.com/article/H1szJYhyv",
+      "notes": "Syndicated Reuters; anonymous minister account, not proof of all cabinet proceedings.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-002",
+      "event_date": "2020-08-13",
+      "publication_date": "2020-08-13",
+      "source": "US National Archives / Office of the Federal Register",
+      "kind": "Primary document",
+      "title": "Joint Statement by President Trump, Prime Minister Benjamin Netanyahu of Israel, and Crown Prince Mohammed bin Zayed Al Nuhayyan of Abu Dhabi, Deputy Supreme Commander of the Armed Forces of the United Arab Emirates, on the Full Normalization of Relations Between Israel and the United Arab Emirates",
+      "summary": "Official compilation records the suspension of prospective sovereignty declarations.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202000600/html/DCPD-202000600.htm",
+      "notes": "Parallel official version of inherited record I15-039; compiler explicitly notes original unavailable for verification. UAE ministry rendition differs in paragraphs; compare separately.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-003",
+      "event_date": "2020-08-13",
+      "publication_date": "2020-08-13",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Israel, UAE agree to normalize ties in what Trump calls 'historic' agreement",
+      "summary": "ABC covered the normalization announcement and its link to postponing annexation.",
+      "url": "https://abcnews.com/amp/International/israel-uae-agree-normalize-ties-trump-calls-historic/story?id=72350077",
+      "notes": "Announcement rather than treaty entry into force.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-004",
+      "event_date": "2020-08-13",
+      "publication_date": "2020-08-13",
+      "source": "UN Secretary-General",
+      "kind": "Official statement",
+      "title": "Secretary-General Welcomes Joint Statement Suspending Israel’s Plans to Annex West Bank, Expresses Hope for Renewed Talks towards Two-State Solution",
+      "summary": "Spokesperson welcomed suspension and called for renewed Israeli-Palestinian negotiations.",
+      "url": "https://www.un.org/unispal/document/secretary-general-welcomes-joint-statement-suspending-israels-plans-to-annex-west-bank-expresses-hope-for-renewed-talks-towards-two-state-solution-press-release/",
+      "notes": "SG/SM/20205; press release, not formal meeting record.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-005",
+      "event_date": "2020-08-13",
+      "publication_date": "2020-08-13",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Israel and United Arab Emirates Strikes Historic Peace Deal [Amanpour segment label]",
+      "summary": "Amanpour discussed normalization and the postponement of annexation with former Israeli foreign minister Tzipi Livni.",
+      "url": "https://transcripts.cnn.com/show/ampr/date/2020-08-13/segment/01",
+      "notes": "Indexed rush transcript; direct retrieval restricted; playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed transcript excerpt checked"
+    },
+    {
+      "id": "I161-006",
+      "event_date": "2020-08-14",
+      "publication_date": "2020-08-14",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Newsroom — UAE-Israel agreement and Palestinian response [editorial segment label]",
+      "summary": "CNN reported Palestinian leadership opposition to normalization without a settlement.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2020-08-14/segment/21",
+      "notes": "Indexed excerpt; direct retrieval restricted.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed transcript excerpt checked"
+    },
+    {
+      "id": "I161-007",
+      "event_date": "2020-08-31",
+      "publication_date": "2020-08-31",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Jared Kushner Joins Historic Flight From Israel To United Arab Emirates | NBC News NOW",
+      "summary": "Network catalogue describes a direct Israeli-airline flight carrying American and Israeli officials to the UAE.",
+      "url": "https://www.youtube.com/watch?v=ZVQicGAdCLs",
+      "notes": "Verified publisher channel; catalogue only, not video playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher catalogue checked"
+    },
+    {
+      "id": "I161-008",
+      "event_date": "2020-08-31",
+      "publication_date": "2020-08-31",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Quest Means Business — Israeli delegation arrives in UAE [editorial segment label]",
+      "summary": "CNN covered the delegation’s direct commercial flight and diplomatic discussions.",
+      "url": "https://prod.transcripts.cnn.com/show/qmb/date/2020-08-31/segment/01",
+      "notes": "Indexed transcript excerpt; recording unaudited.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed transcript excerpt checked"
+    },
+    {
+      "id": "I161-009",
+      "event_date": "2020-09-11",
+      "publication_date": "2020-09-11",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Trump announces deal between Bahrain, Israel to normalize relations in push for Mideast peace",
+      "summary": "Fox reported the announcement of Bahrain-Israel normalization.",
+      "url": "https://www.foxnews.com/politics/trump-bahrain-israel-mideast-deal-peace",
+      "notes": "Signing followed September 15.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-010",
+      "event_date": "2020-09-11",
+      "publication_date": "2020-09-11",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Trump announces Bahrain, Israel will normalize relations",
+      "summary": "ABC reported plans for the subsequent joint signing ceremony.",
+      "url": "https://abcnews.com/Politics/trump-announces-bahrain-israel-normalize-relations/story?id=72955097",
+      "notes": "",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-011",
+      "event_date": "2020-09-15",
+      "publication_date": "2020-09-15",
+      "source": "US National Archives / Office of the Federal Register",
+      "kind": "Primary document",
+      "title": "The Abraham Accords Declaration [short document label]",
+      "summary": "Four signatories endorse interfaith dialogue and diplomatic cooperation.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202000685/html/DCPD-202000685.htm",
+      "notes": "General declaration distinct from bilateral UAE treaty and Bahrain declaration.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-012",
+      "event_date": "2020-09-15",
+      "publication_date": "2021-03-09",
+      "source": "UN Treaty Collection",
+      "kind": "Treaty registry",
+      "title": "Abraham Accords Peace Agreement: Treaty of peace, diplomatic relations and full normalization between the United Arab Emirates and the State of Israel",
+      "summary": "Treaty registry confirms September 15 signature, January 5 2021 entry into force and March 9 2021 registration.",
+      "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805a7d1f",
+      "notes": "Retrospective registry; publication date unknown; registration date recorded separately.",
+      "language": "English (publisher text or translation)",
+      "status": "Official treaty registry checked"
+    },
+    {
+      "id": "I161-013",
+      "event_date": "2020-09-18",
+      "publication_date": "2020-09-18",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | August 2020",
+      "summary": "OCHA describes August escalation, restrictions on fuel and goods, and mediated de-escalation on August 31.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-august-2020",
+      "notes": "Monthly reporting; source estimates not independently reproduced.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-014",
+      "event_date": "2020-09-25",
+      "publication_date": "2020-09-25",
+      "source": "UN General Assembly",
+      "kind": "Official meeting record",
+      "title": "A/75/PV.10 — 10th plenary meeting [document label]",
+      "summary": "Annex III contains Abbas’s prerecorded statement opposing normalization outside the Arab Peace Initiative and requesting an international conference.",
+      "url": "https://digitallibrary.un.org/record/3903142/files/A_75_PV.10-EN.pdf#page=16",
+      "notes": "English translation supplied by delegation; screenshot failed; date of original recording not established.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-015",
+      "event_date": "2020-09-06",
+      "publication_date": "2020-10-23",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | September 2020",
+      "summary": "OCHA reported a temporary WHO mechanism for medical travel permits following the interruption of coordination.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-september-2020",
+      "notes": "Retrospective monthly report dated October 23; event date refers to mechanism activation.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I161-016",
+      "event_date": "2020-09-10",
+      "publication_date": "2020-09-10",
+      "source": "OCHA",
+      "kind": "Official statement",
+      "title": "Unlawful demolitions in the West Bank spike during COVID-19",
+      "summary": "Humanitarian coordinator reported an increase in demolitions and displacement during the pandemic.",
+      "url": "https://www.ochaopt.org/content/unlawful-demolitions-west-bank-spike-during-covid-19",
+      "notes": "Attributed legal characterization and provisional statistics; not a judicial determination.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-151",
+        "title": "Gaza Strip: Snapshot — September 2020",
+        "period": "2020-09",
+        "created": "September 2020 reporting period; published 2020-10-23",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_key_trends_and_indicators_september_2020.pdf",
+        "classification": "Contemporary thematic access map; page 1 visually inspected",
+        "summary": "Distinguishes coastal access zones, crossing status, armistice line and international boundary. Not a sovereignty or land-title instrument.",
+        "uncertainty": "Underlying GIS and daily variation not audited; map shows access categories, not a territorial settlement.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-250",
+        "title": "US-Israel-UAE joint statement — suspension",
+        "date": "2020-08-13",
+        "source": "US National Archives / Federal Register",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202000600/html/DCPD-202000600.htm",
+        "classification": "Official compilation of joint statement; original unavailable to compiler",
+        "quote": "Israel will suspend declaring sovereignty over areas outlined in the President’s Vision for Peace",
+        "language": "English published text (apostrophe normalized)",
+        "summary": "Suspension is not permanent renunciation; no territorial transfer established.",
+        "uncertainty": "Compiler says original unavailable; compare UAE ministry version and contemporaneous news."
+      },
+      {
+        "id": "QUOTE-251",
+        "title": "Mahmoud Abbas — Palestinian negotiating mandate",
+        "date": "2020-09-25",
+        "source": "UN General Assembly A/75/PV.10 annex III",
+        "url": "https://digitallibrary.un.org/record/3903142/files/A_75_PV.10-EN.pdf#page=16",
+        "classification": "Official record of delegation-supplied English translation of prerecorded Arabic statement",
+        "quote": "has not given a mandate to anyone to speak or negotiate on behalf of the Palestinian people",
+        "language": "Arabic original; English translation supplied by delegation",
+        "summary": "Abbas objected to the regional normalization agreements and called for an international conference.",
+        "uncertainty": "Arabic text, recording date and delivery alignment not audited; PDF screenshot failed."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-200",
+        "title": "Jared Kushner Joins Historic Flight From Israel To United Arab Emirates | NBC News NOW",
+        "date": "2020-08-31",
+        "publication_date": "2020-08-31",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=ZVQicGAdCLs",
+        "classification": "Verified-channel catalogue; playback untested",
+        "summary": "Publisher news coverage of diplomatic flight.",
+        "duration": "Unknown",
+        "language": "Catalogue English; spoken language not independently audited",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Completeness, playback and transcript alignment unverified; date is event/release, not necessarily recording date."
+      },
+      {
+        "id": "AV-201",
+        "title": "President Trump Participates in the Abraham Accords Signing Ceremony at the White House",
+        "date": "2020-09-15",
+        "publication_date": "2020-09-15",
+        "source": "US Department of State",
+        "url": "https://www.youtube.com/watch?v=ZUaFtfJTSaQ",
+        "classification": "Verified-channel catalogue; playback untested",
+        "summary": "Institutional ceremony catalogue; compare with White House transcript.",
+        "duration": "Unknown",
+        "language": "Catalogue English; spoken language not independently audited",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Completeness, playback and transcript alignment unverified; date is event/release, not necessarily recording date."
+      },
+      {
+        "id": "AV-202",
+        "title": "Palestine - President Addresses General Debate, 75th Session",
+        "date": "2020-09-25",
+        "publication_date": "2020-09-25",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=TR4v9WKH2XQ",
+        "classification": "Verified-channel catalogue; playback untested",
+        "summary": "UN catalogue for prerecorded Abbas address; compare A/75/PV.10 annex III.",
+        "duration": "Unknown",
+        "language": "Catalogue English; spoken language not independently audited",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Completeness, playback and transcript alignment unverified; date is event/release, not necessarily recording date."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-218",
+        "title": "Abraham Accords: regional normalization versus Palestinian final-status settlement",
+        "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805a7d1f",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish announcement, signature, ratification, entry into force, registration and territorial settlement.",
+        "support": "UAE-Israel treaty and Bahrain signed declaration document concrete interstate cooperation; suspension of annexation was explicitly announced.",
+        "counterevidence": "Abbas objected to normalization outside the Arab Peace Initiative; Palestinian final-status rights were not resolved by these agreements. Treaty entry into force occurred later.",
+        "uncertainty": "Long-term implementation and diplomatic negotiating records not audited; full signed multilingual UAE treaty not inspected.",
+        "timeline": [
+          {
+            "date": "2020-08-13",
+            "detail": "Normalization announced; prospective annexation suspended.",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-202000600/html/DCPD-202000600.htm"
+          },
+          {
+            "date": "2020-09-15",
+            "detail": "Bahrain declaration signed; UAE treaty signed.",
+            "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/09/DECLARATION-OF-PEACE.pdf"
+          },
+          {
+            "date": "2020-09-25",
+            "detail": "Abbas objects and proposes international conference.",
+            "url": "https://digitallibrary.un.org/record/3903142/files/A_75_PV.10-EN.pdf#page=16"
+          },
+          {
+            "date": "2021-01-05",
+            "detail": "UAE treaty enters into force, outside quarter.",
+            "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805a7d1f"
+          }
+        ]
+      },
+      {
+        "id": "CASE-219",
+        "title": "Gaza medical access and pandemic: coordination breakdown versus interim mitigation",
+        "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-september-2020",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate disease-control measures, Israeli and Egyptian restrictions, Palestinian coordination decisions and WHO mitigation.",
+        "support": "OCHA reported activation of temporary WHO permit mechanism on September 6 after coordination stopped.",
+        "counterevidence": "OCHA reported persistent restricted movement and permit difficulties; mechanism activation does not establish access for every patient.",
+        "uncertainty": "Patient-level permits, decisions, original administrative records and legal assessment remain outstanding.",
+        "timeline": [
+          {
+            "date": "2020-09-06",
+            "detail": "WHO mechanism activated, according to later OCHA report.",
+            "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-september-2020"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": "Targeted July–September 2020, not exhaustive. Bahrain signed declaration and September OCHA access map visually inspected; Abbas and August demolition PDF screenshots failed. NBC video catalogue only; CNN indexed excerpts only. Direct playback and original Arabic/Hebrew audit pending. Treaty registry publication date unknown; registration date used as explicitly labelled proxy. Dropbox materialization failed; cumulative local parent used."
+}
