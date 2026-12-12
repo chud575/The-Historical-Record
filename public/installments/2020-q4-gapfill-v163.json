@@ -1,0 +1,355 @@
+{
+  "edition": "1.63",
+  "period": "2020-10–2020-12",
+  "records": [
+    {
+      "id": "I162-001",
+      "event_date": "2020-10-23",
+      "publication_date": "2020-10-23",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Trump lifts sanctions on Sudan as he announces deal between African nation and Israel",
+      "summary": "ABC reported congressional notification of intended removal from the terrorism-sponsor list and the normalization announcement.",
+      "url": "https://abcnews.com/Politics/trump-lifts-sanctions-sudan-announces-deal-israel/story?id=73788360",
+      "notes": "Headline does not establish that the designation was already legally rescinded; formal recognition and implementation were uncertain.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-002",
+      "event_date": "2020-10-23",
+      "publication_date": "2020-10-23",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Trump announces peace deal between Sudan and Israel, says more nations will normalize relations",
+      "summary": "Fox reported the announcement and Trump’s forecast of further agreements.",
+      "url": "https://www.foxnews.com/politics/trump-sudan-to-join-uae-bahrain-in-recognizing-israel",
+      "notes": "Forecast is attributed; not evidence of subsequent agreements.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-003",
+      "event_date": "2020-10-23",
+      "publication_date": "2020-10-23",
+      "source": "White House",
+      "kind": "Official statement",
+      "title": "Statement from the Press Secretary on Sudan",
+      "summary": "Administration notified Congress of its intention to rescind Sudan’s designation; reported compensation escrow transfer.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-sudan/",
+      "notes": "Official account of notification; implementation and underlying financial records not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-004",
+      "event_date": "2020-10-23",
+      "publication_date": "2020-10-23",
+      "source": "White House",
+      "kind": "Official transcript",
+      "title": "Remarks by President Trump Announcing Normalization of Relations Between Sudan and Israel",
+      "summary": "Official transcript records the announcement and contemplated negotiations on cooperation.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-announcing-normalization-relations-sudan-israel/",
+      "notes": "Transcript explicitly begins in progress; not a full call record.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-005",
+      "event_date": "2020-11-10",
+      "publication_date": "2020-11-10",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Saeb Erekat, Veteran Palestinian Negotiator, Dies from COVID-19",
+      "summary": "Connect the World broadcast covered the death of the Palestinian negotiator.",
+      "url": "https://transcripts.cnn.com/show/ctw/date/2020-11-10/segment/01",
+      "notes": "Multi-topic rundown label, not a standalone article headline; rush transcript indexed excerpt.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed transcript excerpt checked; playback and full text not audited"
+    },
+    {
+      "id": "I162-006",
+      "event_date": "2020-11-10",
+      "publication_date": "2020-11-10",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Secretary-General, Deeply Saddened by Palestinian Chief Negotiator Saeb Erekat’s, Death, Hails His Dedication to Peaceful Pursuit of Dignity, Legitimate Rights – Statement",
+      "summary": "Guterres expressed condolences and reiterated support for a negotiated two-state settlement.",
+      "url": "https://www.un.org/unispal/document/secretary-general-deeply-saddened-by-palestinian-chief-negotiator-saeb-erekats-death-hails-his-dedication-to-peaceful-pursuit-of-dignity-legitimate-rights-statement/",
+      "notes": "Tribute and policy position; not an independent appraisal of every negotiation.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-007",
+      "event_date": "2020-11-17",
+      "publication_date": "2020-11-17",
+      "source": "Washington Post",
+      "kind": "News article",
+      "title": "Palestinians and Israel agree to resume security, financial cooperation",
+      "summary": "A senior Palestinian official announced restored coordination after a six-month interruption; reported Israeli commitments to existing agreements.",
+      "url": "https://www.washingtonpost.com/world/middle_east/palestinians-israel-security-cooperation/2020/11/17/8bd0587a-2906-11eb-9c21-3cc501d0981f_story.html?itid=lk_inline_manual_42",
+      "notes": "Original written commitments not retrieved.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-008",
+      "event_date": "2020-12-04",
+      "publication_date": "2020-12-15",
+      "source": "US National Archives / Federal Register",
+      "kind": "Primary document",
+      "title": "Proclamation 10126—Recognizing the Sovereignty of the Kingdom of Morocco Over the Western Sahara",
+      "summary": "US proclamation recognizes Moroccan sovereignty and supports an autonomy framework.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm",
+      "notes": "Signed December 4, released December 10, filed December 14, Federal Register publication December 15; unilateral recognition, not a UN boundary settlement. Publication date is Federal Register date.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-009",
+      "event_date": "2020-12-10",
+      "publication_date": "2020-12-10",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "Morocco joins other Arab nations agreeing to normalize Israel ties",
+      "summary": "Reuters reported normalization and the associated American recognition of Moroccan sovereignty over Western Sahara.",
+      "url": "https://www.investing.com/news/world-news/israel-morocco-agree-to-normalize-relations-in-latest-usbrokered-deal-2366083",
+      "notes": "Syndicated Reuters; distinguish announcement from signed declaration.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-010",
+      "event_date": "2020-12-10",
+      "publication_date": "2020-12-10",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Connect the World — Israel and Morocco normalization report",
+      "summary": "CNN reported the announcement and associated Western Sahara recognition.",
+      "url": "https://transcripts.cnn.com/show/ctw/date/2020-12-10/segment/02",
+      "notes": "Editorial segment description; indexed excerpt only.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed transcript excerpt checked; playback and full text not audited"
+    },
+    {
+      "id": "I162-011",
+      "event_date": "2020-12-10",
+      "publication_date": "2020-12-10",
+      "source": "United Nations",
+      "kind": "Press briefing",
+      "title": "Normalization Agreements Between Israel and Other Countries – 10 Dec. 2020 Daily Press Briefing – (Excerpts)",
+      "summary": "UN spokesperson stated that efforts toward resolving both conflicts would continue.",
+      "url": "https://www.un.org/unispal/document/normalization-agreements-between-israel-and-other-countries-10-dec-2020-daily-press-briefing-excerpts/",
+      "notes": "Source explicitly labelled for information media, not an official record.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-012",
+      "event_date": "2020-12-10",
+      "publication_date": "2020-12-21",
+      "source": "UN General Assembly",
+      "kind": "Resolution catalogue",
+      "title": "Question of Western Sahara : resolution / adopted by the General Assembly",
+      "summary": "A/RES/75/106 adopted without a vote on December 10; issued December 21.",
+      "url": "https://digitallibrary.un.org/record/3895872",
+      "notes": "Catalogue metadata; full resolution not inspected.",
+      "language": "English (publisher text or translation)",
+      "status": "Institutional catalogue checked; full text pending"
+    },
+    {
+      "id": "I162-013",
+      "event_date": "2020-12-22",
+      "publication_date": "2020-12-22",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Newsroom — Israeli delegation travels to Morocco",
+      "summary": "CNN described the diplomatic flight and expected normalization steps.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2020-12-22/segment/19",
+      "notes": "Editorial segment description; indexed excerpt, not playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed transcript excerpt checked; playback and full text not audited"
+    },
+    {
+      "id": "I162-014",
+      "event_date": "2020-12-22",
+      "publication_date": "2021-01",
+      "source": "US State Department",
+      "kind": "Primary document",
+      "title": "Joint Declaration — Morocco, United States and Israel",
+      "summary": "Declaration dated December 22 sets out restoration of diplomatic contacts, travel and cooperation and notes Morocco’s stated position on Palestine.",
+      "url": "https://2017-2021.state.gov/wp-content/uploads/2021/01/Joint-Declaration-US-Morrocco-Israel.pdf",
+      "notes": "January 2021 URL directory is a provisional archive publication month, exact upload date unknown. PDF extracted text inspected; signature screenshot failed.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-015",
+      "event_date": "2020-12-23",
+      "publication_date": "2020-12-23",
+      "source": "Knesset",
+      "kind": "Official statement",
+      "title": "23rd Knesset dissolves automatically after deadline for passing state budget expires",
+      "summary": "Knesset announced dissolution at midnight because the 2020 budget had not passed.",
+      "url": "https://m.knesset.gov.il/en/news/pressreleases/pages/press231220v.aspx",
+      "notes": "Local calendar date; earlier international reporting may use December 22.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I162-016",
+      "event_date": "2020-12",
+      "publication_date": "2021-01-22",
+      "source": "OCHA",
+      "kind": "Monthly report",
+      "title": "Gaza Strip: Snapshot | December 2020",
+      "summary": "OCHA reports 930 medical exit-permit applications, with 71% approved, after resumed Palestinian coordination; Rafah remained largely inaccessible.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+      "notes": "Monthly event period, not assigned to a fabricated daily date; underlying patient records unaudited; publication outside quarter.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-152",
+        "title": "Gaza Strip: Snapshot — December 2020",
+        "period": "2020-12",
+        "created": "December 2020 reporting period; published 2021-01-22",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_snapshot_december_2020.pdf",
+        "classification": "Contemporary thematic access map; page 1 screenshot visually inspected",
+        "summary": "Shows maritime access categories, crossing symbols and dashed boundary legend. The legend combines armistice declaration line and international boundary in one symbol.",
+        "uncertainty": "Underlying GIS, changes within month, and mapping conventions not audited; not proof of sovereignty or ownership. Rafah crossing symbol does not establish actual operation.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-252",
+        "title": "US–Sudan–Israel joint statement — normalization",
+        "date": "2020-10-23",
+        "source": "White House",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-united-states-republic-sudan-state-israel/",
+        "classification": "Official published joint statement, English",
+        "quote": "agreed to the normalization of relations between Sudan and Israel",
+        "language": "English published text; drafting languages unknown",
+        "summary": "Leaders announced intentions to normalize and negotiate cooperation agreements.",
+        "uncertainty": "Signed original and implementation instruments not retrieved; corroborated by ABC, Fox and Reuters."
+      },
+      {
+        "id": "QUOTE-253",
+        "title": "Donald Trump — Western Sahara recognition",
+        "date": "2020-12-04",
+        "source": "National Archives / Federal Register",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm",
+        "classification": "Official English proclamation",
+        "quote": "the entire Western Sahara territory is part of the Kingdom of Morocco",
+        "language": "English",
+        "summary": "Unilateral US recognition, signed December 4, released December 10, printed December 15.",
+        "uncertainty": "Does not establish international consensus; UN position remained unchanged. No autograph scan audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-203",
+        "title": "Trump Announces Peace Agreement Between Israel And Sudan | NBC News NOW",
+        "date": "2020-10-23",
+        "publication_date": "2020-10-23",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=cu0Qw0Kdzew",
+        "classification": "Verified publisher-channel catalogue; playback untested",
+        "summary": "Contemporary news coverage of normalization announcement; not authenticated full recording.",
+        "duration": "Unknown",
+        "language": "Catalogue English; spoken-language alignment not audited",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Completeness, playback, duration, transcript alignment and rights pending."
+      },
+      {
+        "id": "AV-204",
+        "title": "Netanyahu Thanks Trump For ‘Historic Peace’ Of New Morocco Agreement | NBC News NOW",
+        "date": "2020-12-10",
+        "publication_date": "2020-12-10",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=UKyJ9K8XqOo",
+        "classification": "Verified publisher-channel catalogue; playback untested",
+        "summary": "Contemporary news coverage of normalization announcement; not authenticated full recording.",
+        "duration": "Unknown",
+        "language": "Catalogue English; spoken-language alignment not audited",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Completeness, playback, duration, transcript alignment and rights pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-220",
+        "title": "Sudan normalization — announced intention versus implementation",
+        "url": "https://abcnews.com/Politics/trump-lifts-sanctions-sudan-announces-deal-israel/story?id=73788360",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish US diplomatic incentives, intended designation rescission, and Sudan–Israel normalization.",
+        "support": "Joint statement confirms agreement in principle and plans for negotiations.",
+        "counterevidence": "ABC contemporaneously noted ambiguity about formal recognition; announcement does not establish final treaty or durable implementation.",
+        "uncertainty": "Sudanese domestic approval, effective sanctions changes and subsequent treaty instruments require separate audit.",
+        "timeline": [
+          {
+            "date": "2020-10-23",
+            "detail": "Announcement and US notice of intended rescission",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-sudan/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-221",
+        "title": "Morocco normalization and Western Sahara — recognition versus self-determination",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare diplomatic recognition standards with the Golan and Palestinian territory without conflating legal histories.",
+        "support": "US proclamation and trilateral declaration document recognition and normalization commitments.",
+        "counterevidence": "UN briefing maintained its approach to both disputes; Moroccan declaration reiterates its stated Palestinian position. Recognition alone does not settle sovereign title.",
+        "uncertainty": "Need original multilingual records, Sahrawi evidence, ICJ/UN legal history, comparable resolution and state-recognition dataset.",
+        "timeline": [
+          {
+            "date": "2020-12-04",
+            "detail": "Proclamation signed",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm"
+          },
+          {
+            "date": "2020-12-10",
+            "detail": "Public announcement and UN response",
+            "url": "https://www.un.org/unispal/document/normalization-agreements-between-israel-and-other-countries-10-dec-2020-daily-press-briefing-excerpts/"
+          },
+          {
+            "date": "2020-12-22",
+            "detail": "Trilateral declaration dated",
+            "url": "https://2017-2021.state.gov/wp-content/uploads/2021/01/Joint-Declaration-US-Morrocco-Israel.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-222",
+        "title": "Resumed PA coordination — formal cooperation versus access outcomes",
+        "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test whether resumed coordination mitigated medical access disruption.",
+        "support": "November 17 reporting confirms announcement; OCHA later reported increased medical permit submissions and 71% approval in December.",
+        "counterevidence": "Applications and approvals are not unique patients or completed treatment; movement remained severely restricted.",
+        "uncertainty": "Need patient-level outcomes, processing delays, original written commitments and competing causal factors including pandemic restrictions.",
+        "timeline": [
+          {
+            "date": "2020-11-17",
+            "detail": "Resumption announcement",
+            "url": "https://www.washingtonpost.com/world/middle_east/palestinians-israel-security-cooperation/2020/11/17/8bd0587a-2906-11eb-9c21-3cc501d0981f_story.html?itid=lk_inline_manual_42"
+          },
+          {
+            "date": "2021-01-22",
+            "detail": "OCHA December report published",
+            "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": "Targeted October–December 2020, not exhaustive. Sudan and Morocco announcement vs implementation; Western Sahara proclamation signature/release/publication dates separated. Morocco PDF signature screenshot failed; OCHA map page 1 visually inspected. NBC audiovisual catalogues only; CNN indexed excerpts. Monthly OCHA record not assigned invented daily date. Dropbox retrieval failed; checksum-verified local parent used."
+}
