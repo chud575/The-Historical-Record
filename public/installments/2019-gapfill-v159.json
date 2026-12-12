@@ -1,0 +1,355 @@
+{
+  "edition": "1.59",
+  "period": "2019-10-01–2019-12-31",
+  "records": [
+    {
+      "id": "I158-001",
+      "event_date": "2019-10-21",
+      "publication_date": "2019-10-21",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Benjamin Netanyahu fails to form new government, leaving rival to take up challenge",
+      "summary": "Netanyahu returned his coalition mandate; Gantz was expected to receive the next opportunity.",
+      "url": "https://www.foxnews.com/world/benjamin-netanyahu-new-government-rival-challenge",
+      "notes": "Contemporary forecast distinguished from eventual appointment.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-002",
+      "event_date": "2019-11-04",
+      "publication_date": "2019-11-04",
+      "source": "EEAS",
+      "kind": "Official statement",
+      "title": "Statement by the Spokesperson on latest settlement announcement by Israeli authorities",
+      "summary": "EU opposed October housing-plan advancement and road authorization, citing fragmentation of the West Bank.",
+      "url": "https://www.eeas.europa.eu/eeas/statement-spokesperson-latest-settlement-announcement-israeli-authorities_en",
+      "notes": "Approvals are not completed construction; source is an interested diplomatic institution.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-003",
+      "event_date": "2019-11-18",
+      "publication_date": "2019-11-18",
+      "source": "US State Department / UNISPAL",
+      "kind": "Official transcript",
+      "title": "US Secretary of State Pompeo’s Remarks to the Press on US Policy Towards Israeli Settlements",
+      "summary": "Pompeo announced a revised US legal-policy position, reserving individual settlement legality and final territorial status.",
+      "url": "https://www.un.org/unispal/document/us-secretary-of-state-pompeos-remarks-to-the-press-on-us-policy-towards-israeli-settlements/",
+      "notes": "UN-hosted reproduction of US statement, not UN endorsement.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-004",
+      "event_date": "2019-11-18",
+      "publication_date": "2019-11-18",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Trump administration eases US stance toward Israeli settlements in West Bank",
+      "summary": "Fox reported reversal of the US position on the legality of civilian settlements.",
+      "url": "https://www.foxnews.com/politics/pompeo-expected-to-announce-softening-on-us-stance-towards-israeli-settlements",
+      "notes": "Policy announcement, not international adjudication.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-005",
+      "event_date": "2019-11-18",
+      "publication_date": "2019-11-18",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Netanyahu pushed US policy change on settlements for months, report says",
+      "summary": "Fox relayed a report attributed to an unnamed Israeli official about lobbying for the policy change.",
+      "url": "https://www.foxnews.com/world/netanyahu-pushed-us-policy-change-on-settlements-for-months-report-says",
+      "notes": "Anonymous-source claim; Fox reported no immediate confirmation from prime minister’s office.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-006",
+      "event_date": "2019-11-18",
+      "publication_date": "2019-11-18",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "U.S. Will No Longer Consider Israeli Settlements In West Bank Illegal; Violence Escalates In Hong Kong; Did President Trump Lie In Written Testimony?",
+      "summary": "The Global Brief covered the policy change and Palestinian objections.",
+      "url": "https://transcripts.cnn.com/show/bbn/date/2019-11-18/segment/01",
+      "notes": "Search-indexed rush transcript; direct retrieval blocked; multi-topic programme label.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-007",
+      "event_date": "2019-11-18",
+      "publication_date": "2019-11-18",
+      "source": "EEAS",
+      "kind": "Official statement",
+      "title": "Statement by High Representative/Vice-President Federica Mogherini on Israeli settlement policy",
+      "summary": "EU maintained its position opposing settlements under international law and cited Security Council resolution 2334.",
+      "url": "https://www.eeas.europa.eu/eeas/statement-high-representativevice-president-federica-mogherini-israeli-settlement-policy_en",
+      "notes": "Attributed legal position.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-008",
+      "event_date": "2019-11-21",
+      "publication_date": "2019-11-21",
+      "source": "NBC News (Euronews syndication)",
+      "kind": "News article",
+      "title": "Israeli PM Netanyahu indicted on charges of bribery, fraud and breach of trust",
+      "summary": "NBC-attributed report described indictment announcement during caretaker government and Netanyahu’s denial.",
+      "url": "https://www.euronews.com/2019/11/21/israeli-pm-netanyahu-indicted-charges-bribery-fraud-breach-trust-n1084831",
+      "notes": "Syndicated publisher copy; original NBC page not authenticated.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-009",
+      "event_date": "2019-11-21",
+      "publication_date": "2019-11-21",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Israeli Prime Minister Benjamin Netanyahu indicted for bribery, fraud, breach of trust",
+      "summary": "ABC reported the attorney general’s decision in three cases and Netanyahu’s rejection of the allegations.",
+      "url": "https://abcnews.com/International/israels-prime-minister-benjamin-netanyahu-indicted-bribery-fraud/story?id=67199981",
+      "notes": "Charges are not convictions; original indictment and Hebrew remarks not acquired.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-010",
+      "event_date": "2019-11-27",
+      "publication_date": "2019-11-27",
+      "source": "EEAS",
+      "kind": "Official speech",
+      "title": "Speech by Federica Mogherini at the European Parliament plenary debate on the situation in Israel and Palestine, including the settlements",
+      "summary": "Mogherini defended a negotiated two-state outcome and reiterated EU settlement policy.",
+      "url": "https://www.eeas.europa.eu/eeas/speech-federica-mogherini-european-parliament-plenary-debate-situation-israel-and-palestine_en",
+      "notes": "Published text marked check against delivery; playback not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-011",
+      "event_date": "2019-12-11",
+      "publication_date": "2019-12-11",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel on verge of third election in 1 year after parliament vote",
+      "summary": "Fox reported renewed failure to assemble a parliamentary majority.",
+      "url": "https://www.foxnews.com/world/israel-third-election-parliament-vote-netanyahu",
+      "notes": "US publication date; midnight local deadline crosses into December 12.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-012",
+      "event_date": "2019-12-11",
+      "publication_date": "2019-12-12",
+      "source": "AP / CBS News",
+      "kind": "News article",
+      "title": "Israeli parliament fails to form government, triggering third election this year",
+      "summary": "AP described the expired coalition deadline and prospect of another election.",
+      "url": "https://www.cbsnews.com/news/israel-news-israeli-parliament-fails-to-form-government-triggering-third-election-this-year/",
+      "notes": "Displayed date is update date; local midnight boundary noted.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-013",
+      "event_date": "2019-12-20",
+      "publication_date": "2019-12-20",
+      "source": "Israel Attorney General",
+      "kind": "Official statement",
+      "title": "Israel's Attorney General is publishing today his legal opinion regarding the ICC's lack of jurisdiction",
+      "summary": "Israeli attorney general disputed ICC jurisdiction, citing statehood, territorial delegation and negotiated status.",
+      "url": "https://www.gov.il/en/pages/1-english",
+      "notes": "Official legal position, not judicial determination.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-014",
+      "event_date": "2019-12-20",
+      "publication_date": "2019-12-20",
+      "source": "Palestinian Ministry of Foreign Affairs",
+      "kind": "Official statement",
+      "title": "The State of Palestine welcomes the announcement of the Office of the Prosecutor of the International Criminal Court",
+      "summary": "Palestinian ministry welcomed the preliminary examination conclusion and request for a territorial ruling.",
+      "url": "https://www.mofa.pna.ps/en-us/mediaoffice/politicalstatement/the-state-of-palestine-welcomes-the-announcement-of-the-office-of-the-prosecutor-of-the-international-criminal-court",
+      "notes": "Political and legal response, not court decision.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I158-015",
+      "event_date": "2019-12-20",
+      "publication_date": "2019-12-20",
+      "source": "OCHA",
+      "kind": "Report catalogue",
+      "title": "West Bank demolitions and displacement | November 2019",
+      "summary": "OCHA documented 64 structures demolished or seized in November and 141 displaced people.",
+      "url": "https://www.ochaopt.org/content/west-bank-demolitions-and-displacement-november-2019",
+      "notes": "Publication date used for monthly report; PDF data not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-148",
+        "title": "Locations of demolitions and seizures in 2019",
+        "period": "2019",
+        "created": "2020-05-28 (report publication; map compilation date unknown)",
+        "source": "EEAS / UN OCHA demolition database",
+        "url": "https://www.eeas.europa.eu/sites/default/files/20200528_final_six-month_report_on_demolitions_jul-dec_2019.pdf#page=3",
+        "classification": "Retrospective thematic incident-location map; extracted description checked",
+        "summary": "Reports annual geographic distribution of demolitions and seizures; no determination of title or sovereignty.",
+        "uncertainty": "Screenshot failed; underlying GIS and incident records not audited. Report footnote dates database access April 20, 2019, before reporting period ended; unresolved.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-244",
+        "title": "Mike Pompeo — settlement policy qualification",
+        "date": "2019-11-18",
+        "source": "US State Department / UNISPAL",
+        "url": "https://www.un.org/unispal/document/us-secretary-of-state-pompeos-remarks-to-the-press-on-us-policy-towards-israeli-settlements/",
+        "classification": "Official published English transcript; policy position",
+        "quote": "we are not addressing or prejudging the ultimate status of the West Bank",
+        "language": "English (original published text)",
+        "summary": "Limits scope of US policy change; leaves territorial status to negotiation.",
+        "uncertainty": "Delivery alignment not audited."
+      },
+      {
+        "id": "QUOTE-245",
+        "title": "Fatou Bensouda — threshold for investigation",
+        "date": "2019-12-20",
+        "source": "ICC Office of the Prosecutor",
+        "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-fatou-bensouda-conclusion-preliminary-examination-situation-palestine",
+        "classification": "Official English prosecutor statement; preliminary evidentiary threshold",
+        "quote": "a reasonable basis to proceed with an investigation",
+        "language": "English (official text)",
+        "summary": "Prosecutor found statutory conditions met and sought territorial jurisdiction ruling before commencing investigation.",
+        "uncertainty": "Not a judicial finding of individual criminal responsibility."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-193",
+        "title": "Secretary Pompeo remarks to the Press",
+        "date": "2019-11-18",
+        "publication_date": "2019-11-18",
+        "source": "US Department of State verified channel",
+        "url": "https://www.youtube.com/watch?v=iS_Xe3BcK80",
+        "classification": "Official recording catalogue",
+        "summary": "Press briefing containing settlement policy announcement; related official transcript collected.",
+        "duration": "Unknown for this copy",
+        "language": "English",
+        "rights": "Link only; reuse unverified for this copy.",
+        "uncertainty": "Playback and completeness not audited. Separate Wikimedia copy lists about 18 minutes; equivalence not established."
+      },
+      {
+        "id": "AV-194",
+        "title": "Major US policy reversal over Israeli settlements on West Bank l ABC News",
+        "date": "2019-11-18",
+        "publication_date": "2019-11-19",
+        "source": "ABC News verified channel",
+        "url": "https://www.youtube.com/watch?v=8LhmoGnmLOE",
+        "classification": "Publisher news coverage catalogue",
+        "summary": "Coverage of November 18 announcement; not authenticated full briefing.",
+        "duration": "Unknown",
+        "language": "English catalogue",
+        "rights": "Link only; publisher reuse rights unverified.",
+        "uncertainty": "Playback and completeness not audited."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-209",
+        "title": "US settlement policy: diplomatic interpretation versus international legal position",
+        "url": "https://www.un.org/unispal/document/us-secretary-of-state-pompeos-remarks-to-the-press-on-us-policy-towards-israeli-settlements/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test whether US policy reversal determined settlement legality or territorial title.",
+        "support": "Pompeo rejected blanket illegality, reserved individual cases and negotiations.",
+        "counterevidence": "EU reaffirmed contrary interpretation and cited UNSC 2334; US policy does not alter international law by itself.",
+        "uncertainty": "1978 legal memorandum, settlement-specific judgments, and treaty interpretation require full audit.",
+        "timeline": [
+          {
+            "date": "2019-11-18",
+            "detail": "US announcement",
+            "url": "https://www.un.org/unispal/document/us-secretary-of-state-pompeos-remarks-to-the-press-on-us-policy-towards-israeli-settlements/"
+          },
+          {
+            "date": "2019-11-18",
+            "detail": "EU response",
+            "url": "https://www.eeas.europa.eu/eeas/statement-high-representativevice-president-federica-mogherini-israeli-settlement-policy_en"
+          }
+        ]
+      },
+      {
+        "id": "CASE-210",
+        "title": "ICC Palestine: preliminary threshold versus jurisdiction and responsibility",
+        "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-fatou-bensouda-conclusion-preliminary-examination-situation-palestine",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish reasonable basis, territorial jurisdiction, admissibility and individual criminal liability.",
+        "support": "Prosecutor found statutory criteria met; Palestinian ministry welcomed development.",
+        "counterevidence": "Israeli attorney general disputed statehood and delegation of jurisdiction; neither position was a judicial ruling in December 2019.",
+        "uncertainty": "Full submissions and later February 2021 jurisdiction decision must be treated separately; not a conviction or sovereignty ruling.",
+        "timeline": [
+          {
+            "date": "2019-12-20",
+            "detail": "Prosecutor announcement",
+            "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-fatou-bensouda-conclusion-preliminary-examination-situation-palestine"
+          },
+          {
+            "date": "2019-12-20",
+            "detail": "Israeli legal objections",
+            "url": "https://www.gov.il/en/pages/1-english"
+          },
+          {
+            "date": "2019-12-20",
+            "detail": "Palestinian response",
+            "url": "https://www.mofa.pna.ps/en-us/mediaoffice/politicalstatement/the-state-of-palestine-welcomes-the-announcement-of-the-office-of-the-prosecutor-of-the-international-criminal-court"
+          }
+        ]
+      },
+      {
+        "id": "CASE-211",
+        "title": "Israeli coalition deadlock and indictment: allegations versus political authority",
+        "url": "https://abcnews.com/International/israels-prime-minister-benjamin-netanyahu-indicted-bribery-fraud/story?id=67199981",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate electoral mandate, caretaker status, indictment and trial outcomes.",
+        "support": "Contemporary coverage confirms attorney general decision and coalition failures.",
+        "counterevidence": "Netanyahu denied wrongdoing; allegations are not convictions or automatic loss of office.",
+        "uncertainty": "Original Hebrew charge documents and statutory coalition provisions not audited.",
+        "timeline": [
+          {
+            "date": "2019-10-21",
+            "detail": "Mandate returned",
+            "url": "https://www.foxnews.com/world/benjamin-netanyahu-new-government-rival-challenge"
+          },
+          {
+            "date": "2019-11-21",
+            "detail": "Indictment announcement",
+            "url": "https://abcnews.com/International/israels-prime-minister-benjamin-netanyahu-indicted-bribery-fraud/story?id=67199981"
+          },
+          {
+            "date": "2019-12-11",
+            "detail": "Renewed coalition failure",
+            "url": "https://www.foxnews.com/world/israel-third-election-parliament-vote-netanyahu"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "2019 Q4 targeted enrichment; not exhaustive. ICC prosecutor December 20 statement already present and retained. No direct NBC article check; syndicated NBC article and CNN indexed rush transcript distinguished. Original Hebrew/Arabic, complete criminal filings, audiovisual playback and map screenshot outstanding.",
+    "December 11–12 coalition deadline date boundary; no conviction inferred from indictment. EU retrospective map footnote appears to date database access April 20, 2019 before end of reporting period; unresolved."
+  ]
+}
