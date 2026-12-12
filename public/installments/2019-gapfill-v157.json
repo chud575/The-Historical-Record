@@ -1,0 +1,496 @@
+{
+  "edition": "1.57",
+  "period": "2019-04-01–2019-06-30",
+  "records": [
+    {
+      "id": "I156-001",
+      "event_date": "2019-04-06",
+      "publication_date": "2019-04-06",
+      "source": "ABC News",
+      "kind": "Analysis",
+      "title": "Benjamin Netanyahu faces strong challenge in final days before election: Analysis",
+      "summary": "Pre-election analysis discusses Netanyahu, Gantz, coalition politics and legal proceedings.",
+      "url": "https://abcnews.com/amp/International/benjamin-netanyahu-faces-strong-challenge-final-days-election/story?id=62194499",
+      "notes": "Analysis, not results; intended indictment subject to hearing.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-002",
+      "event_date": "2019-04-09",
+      "publication_date": "2019-04-10",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Israeli elections: What you need to know",
+      "summary": "Profiles parties and candidates while counting remained incomplete.",
+      "url": "https://abcnews.com/International/israeli-elections/story?id=62267191",
+      "notes": "Preliminary counts, not final official allocation.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-003",
+      "event_date": "2019-04-09",
+      "publication_date": "2019-04-17",
+      "source": "Israel Central Elections Committee",
+      "kind": "Official results",
+      "title": "תוצאות ארציות — תוצאות סופיות רשמיות",
+      "summary": "Final official results: Likud and Blue and White each won 35 seats; turnout 68.46%.",
+      "url": "https://votes21.bechirot.gov.il/nationalresults",
+      "notes": "Hebrew results site; April 17 gazette date established by committee history, not webpage posting date.",
+      "language": "Hebrew",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-004",
+      "event_date": "2019-04-11",
+      "publication_date": "2019-04-11",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Trump administration preparing to roll out Kushner's Israeli-Palestinian 'peace plan': Sources",
+      "summary": "Unnamed sources described anticipated rollout of US proposal.",
+      "url": "https://abcnews.com/Politics/trump-administration-preparing-roll-kushners-israeli-palestinian-peace/story?id=62317060",
+      "notes": "Reported prediction, not actual release; premature election victory framing.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-005",
+      "event_date": "2019-05-04",
+      "publication_date": "2019-05-04",
+      "source": "UNSCO",
+      "kind": "Official statement",
+      "title": "Statement by United Nations Special Coordinator Nickolay Mladenov on the Situation in Gaza",
+      "summary": "Coordinator urged de-escalation and described mediation with Egypt.",
+      "url": "https://unsco.unmissions.org/en/news/statement-united-nations-special-coordinator-nickolay-mladenov-situation-gaza",
+      "notes": "Official statement; not independent verification of individual incidents.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-006",
+      "event_date": "2019-05-05",
+      "publication_date": "2019-05-05",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Secretary-General, Following Events in Gaza with “Deep Concern”, Condemns Rocket Fire into Israel, Warning against Further Escalation, Loss of Life – Press Release (SG/SM/19563)",
+      "summary": "Secretary-General condemned attacks targeting Israeli civilians and urged restraint from all parties.",
+      "url": "https://www.un.org/unispal/document/secretary-general-following-events-in-gaza-with-deep-concern-condemns-rocket-fire-into-israel-warning-against-further-escalation-loss-of-life-press-release-sg-sm-19563/",
+      "notes": "Press release, not verbatim meeting record.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-007",
+      "event_date": "2019-05-06",
+      "publication_date": "2019-05-06",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "New Day — Cease-Fire Holding Between Israel and Gaza Militants (segment label)",
+      "summary": "CNN reported that fighting had subsided and that a Palestinian armed group announced a ceasefire.",
+      "url": "https://transcripts.cnn.com/show/nday/date/2019-05-06/segment/02",
+      "notes": "Rush transcript; signed agreement not recovered; playback not checked.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-008",
+      "event_date": "2019-05-06",
+      "publication_date": "2019-05-06",
+      "source": "United Nations",
+      "kind": "Official briefing",
+      "title": "Daily Press Briefing – Prevent the Situation in Gaza from Escalating and to Provide Humanitarian Relief to the Population (Excerpts)",
+      "summary": "UN reported mediation with Egypt, Qatar and the parties and called for implementation of understandings.",
+      "url": "https://www.un.org/unispal/document/daily-press-briefing-prevent-the-situation-in-gaza-from-escalating-and-to-provide-humanitarian-relief-to-the-population-excerpts/",
+      "notes": "Official excerpt; underlying terms and subsequent compliance pending.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-009",
+      "event_date": "2019-05-19",
+      "publication_date": "2019-05-19",
+      "source": "White House / Bahrain",
+      "kind": "Official statement",
+      "title": "Joint Statement from the United States of America and the Kingdom of Bahrain",
+      "summary": "Announced June 25–26 Manama economic workshop.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-united-states-america-kingdom-bahrain/",
+      "notes": "Proposed investments contingent on peace; no agreement established.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-010",
+      "event_date": "2019-05-21",
+      "publication_date": "2019-05-21",
+      "source": "OCHA / United Nations",
+      "kind": "Fact sheet catalogue",
+      "title": "Gaza Crossings’ Operations Status: OCHA Monthly Update (April 2019)",
+      "summary": "April crossings report catalogued May 21; PDF creation date May 15.",
+      "url": "https://www.un.org/unispal/document/gaza-crossings-operations-status-ocha-monthly-update-april-2019/",
+      "notes": "Reporting period differs from publication; screenshot failed; MAP-145.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-011",
+      "event_date": "2019-05-28",
+      "publication_date": "2019-05-28",
+      "source": "NBC News / AP (Euronews syndication)",
+      "kind": "News article",
+      "title": "Netanyahu political crisis centers on requiring ultra-Orthodox to serve in the military",
+      "summary": "AP with NBC attribution describes coalition deadlock over conscription.",
+      "url": "https://www.euronews.com/2019/05/28/netanyahu-political-crisis-centers-requiring-ultra-orthodox-serve-military-n1010686",
+      "notes": "Syndicated text; direct NBC blocked.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-012",
+      "event_date": "2019-05-28",
+      "publication_date": "2019-05-28",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Kushner travels to Middle East to drum up support for Israeli-Palestinian peace plan",
+      "summary": "Reports outreach to regional governments ahead of economic workshop.",
+      "url": "https://www.foxnews.com/politics/kushner-travels-to-middle-east-to-drum-up-support-for-israeli-palestinian-peace-plan",
+      "notes": "Political terms not yet disclosed.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-013",
+      "event_date": "2019-05-29",
+      "publication_date": "2019-05-29",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Newsroom — Israel P.M. Facing Deadline To Form Coalition Government (segment label)",
+      "summary": "Reports coalition impasse before deadline.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2019-05-29/segment/18",
+      "notes": "Rush transcript; predictions not established outcomes.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-014",
+      "event_date": "2019-05-30",
+      "publication_date": "2019-05-30",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israel faces new elections after parliament dissolves",
+      "summary": "Reports dissolution after failed coalition formation and September 17 election date.",
+      "url": "https://www.foxnews.com/world/israel-faces-new-elections-after-parliament-dissolves",
+      "notes": "Local event early May 30.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-015",
+      "event_date": "2019-05-30",
+      "publication_date": "2019-05-29",
+      "source": "Reuters (Yahoo syndication)",
+      "kind": "News article",
+      "title": "Israel faces new election as Netanyahu misses deadline to form governing coalition",
+      "summary": "Reuters reports 74–45 dissolution vote.",
+      "url": "https://finance.yahoo.com/news/israel-faces-election-netanyahu-misses-213803975.html",
+      "notes": "Host date May 29, Jerusalem dateline May 30; local event date used.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-016",
+      "event_date": "2019-06-11",
+      "publication_date": "2019-06-11",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "US says Egypt, Jordan and Morocco to attend peace workshop",
+      "summary": "US official reported attendance commitments by three countries.",
+      "url": "https://www.foxnews.com/us/us-says-egypt-jordan-and-morocco-to-attend-peace-workshop",
+      "notes": "Announcements do not prove actual attendance.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-017",
+      "event_date": "2019-06-20",
+      "publication_date": "2019-06-20",
+      "source": "PLO Negotiations Affairs Department",
+      "kind": "Official position",
+      "title": "Palestine’s Position on the Manama Economic Workshop",
+      "summary": "Palestinian leadership rejected attendance, arguing that economic proposals could not substitute for political rights.",
+      "url": "https://www.nad.ps/en/publication-resources/faqs/palestine%E2%80%99s-position-manama-economic-workshop",
+      "notes": "Official party position; does not establish uniform public opinion.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-018",
+      "event_date": "2019-06-22",
+      "publication_date": "2019-06-22",
+      "source": "White House",
+      "kind": "Official announcement",
+      "title": "President Trump Announces Presidential Delegation to Bahrain to Attend the Peace to Prosperity Workshop",
+      "summary": "Mnuchin named delegation leader; Kushner and other officials listed.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/president-trump-announces-presidential-delegation-bahrain-attend-peace-prosperity-workshop/",
+      "notes": "",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-019",
+      "event_date": "2019-06-25",
+      "publication_date": "2019-06-25",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "US-led Palestinian economic workshop opens to rejection, indifference",
+      "summary": "Reports Palestinian leadership boycott and proposed regional investment fund.",
+      "url": "https://abcnews.com/International/us-led-palestinian-economic-workshop-opens-rejection-indifference/story?id=63930501",
+      "notes": "Distinguish official representation from private attendees, corroborated by NBC and Fox.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-020",
+      "event_date": "2019-06-25",
+      "publication_date": "2019-06-25",
+      "source": "NBC News (Euronews syndication)",
+      "kind": "News article",
+      "title": "Kushner faces battle to sell economic plan for Palestinians",
+      "summary": "NBC-attributed report includes Palestinian objections and private participation.",
+      "url": "https://www.euronews.com/2019/06/25/kushner-faces-battle-sell-economic-plan-palestinians-peace-conference-n1021316",
+      "notes": "Syndication verified; direct NBC inaccessible.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-021",
+      "event_date": "2019-06-25",
+      "publication_date": "2019-06-25",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Quest Means Business — Bahrain economic workshop (editorial segment label)",
+      "summary": "Reports launch of US economic proposal and absence of official Israeli and Palestinian delegations.",
+      "url": "https://transcripts.cnn.com/show/qmb/date/2019-06-25/segment/01",
+      "notes": "Rush transcript; playback pending.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-022",
+      "event_date": "2019-06-25",
+      "publication_date": "2019-07-04",
+      "source": "White House",
+      "kind": "Official speech",
+      "title": "Remarks by White House Senior Advisor Jared Kushner at the Peace to Prosperity Workshop",
+      "summary": "Kushner linked economic development to a future political settlement while deferring political details.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-white-house-senior-advisor-jared-kushner-peace-prosperity-workshop/",
+      "notes": "Speech June 25; official web release July 4; no playback alignment.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-023",
+      "event_date": "2019-06-26",
+      "publication_date": "2019-06-26",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Jared Kushner says successful Mideast peace plan will be ‘Iran’s worst nightmare’",
+      "summary": "Interview describes prospective $50 billion investment and informal attendees from both sides.",
+      "url": "https://www.foxnews.com/world/jared-kushner-says-successful-mideast-peace-plan-will-be-irans-worst-nightmare.amp",
+      "notes": "Investment aspiration not disbursement; geopolitical prediction attributed.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I156-024",
+      "event_date": "2019-06-26",
+      "publication_date": "2019-06-26",
+      "source": "Reuters (Euronews syndication)",
+      "kind": "News article",
+      "title": "U.S. pushes Middle East economic plan in face of Palestinian disdain and doubts",
+      "summary": "Reports contrasting business and diplomatic opinions on sequencing economic and political reforms.",
+      "url": "https://www.euronews.com/2019/06/26/us-pushes-middle-east-economic-plan-in-face-of-palestinian-disdain-and-doubts",
+      "notes": "Syndicated Reuters; opinions attributed, not outcomes.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-145",
+        "title": "Gaza crossings’ operations status — April 2019",
+        "period": "April 2019",
+        "created": "2019-05-15",
+        "publication_date": "2019-05-21 (UN catalogue)",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_april_2019.pdf",
+        "classification": "Contemporary thematic access map; extracted legend checked",
+        "summary": "Distinguishes armistice line, international boundary and crossing status. OCHA reports 13,699 Rafah crossing movements, including 7,226 entries and 6,473 exits.",
+        "uncertainty": "Screenshot failed. Underlying geometry and administrative data unaudited; crossing movements are not unique people; no ownership or sovereignty determination.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-239",
+        "title": "Jared Kushner — Manama economic workshop",
+        "date": "2019-06-25",
+        "publication_date": "2019-07-04",
+        "source": "White House",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-white-house-senior-advisor-jared-kushner-peace-prosperity-workshop/",
+        "classification": "Official published transcript; policy position",
+        "quote": "today is not about the political issues",
+        "language": "English original",
+        "summary": "Political issues deferred; speech also explicitly links prosperity to a lasting political settlement.",
+        "uncertainty": "Recording alignment pending; no negotiated terms."
+      },
+      {
+        "id": "QUOTE-240",
+        "title": "PLO Negotiations Affairs Department — Manama position",
+        "date": "2019-06-20",
+        "source": "PLO NAD",
+        "url": "https://www.nad.ps/en/publication-resources/faqs/palestine%E2%80%99s-position-manama-economic-workshop",
+        "classification": "Official published position; attributed political argument",
+        "quote": "Palestine is not willing to entertain any initiative aimed at stripping Palestinians of their rights",
+        "language": "English published text; drafting language unknown",
+        "summary": "Leadership explained refusal to participate; claims regarding US intentions remain attributed.",
+        "uncertainty": "Original drafting language unknown; private attendance reported separately."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-186",
+        "title": "Peace to Prosperity Jared Kushner",
+        "date": "2019-06-25",
+        "publication_date": "Exact upload date unverified",
+        "source": "Peace to Prosperity Workshop channel",
+        "url": "https://www.youtube.com/channel/UCcbUsLFSLT0_9wh-vy_9M4w",
+        "classification": "Workshop channel catalogue; individual video URL not recovered",
+        "summary": "Channel lists Kushner presentation and multiple panels; completeness not established.",
+        "duration": "22:11 (catalogue)",
+        "language": "English catalogue; spoken language not independently checked",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Channel-level link, playback and institutional ownership not authenticated."
+      },
+      {
+        "id": "AV-187",
+        "title": "Jared Kushner Recaps the Peace to Prosperity Summit in Bahrain",
+        "date": "2019-06-26",
+        "publication_date": "2019-06-26",
+        "source": "Trump White House Archived verified channel",
+        "url": "https://www.youtube.com/watch?v=_p0iEqQvmnY",
+        "classification": "Official recording catalogue; recap",
+        "summary": "Workshop recap; not full opening speech.",
+        "duration": "Unverified",
+        "language": "English catalogue",
+        "rights": "Link only; item-level rights unverified.",
+        "uncertainty": "Playback and transcript alignment pending."
+      },
+      {
+        "id": "AV-188",
+        "title": "'Opportunity Of The Century': Jared Kushner On His Middle East Peace Plan | NBC News",
+        "date": "2019-06-25",
+        "publication_date": "2019-06-25",
+        "source": "NBC News verified channel",
+        "url": "https://www.youtube.com/watch?v=Uz4TrB0Ps9Q",
+        "classification": "News recording catalogue; completeness unverified",
+        "summary": "NBC catalogue identifies opening remarks from Manama.",
+        "duration": "Unverified",
+        "language": "English catalogue",
+        "rights": "Link only; NBC licensing applies.",
+        "uncertainty": "Playback and transcript alignment pending."
+      },
+      {
+        "id": "AV-189",
+        "title": "Jared Kushner says progress is being made on Mideast peace plan",
+        "date": "2019-06-26",
+        "publication_date": "2019-06-26",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/6052611043001",
+        "classification": "Publisher-labelled clip",
+        "summary": "Interview report concerning responses to economic proposal.",
+        "duration": "2:46 (publisher)",
+        "language": "English catalogue",
+        "rights": "Link only; Fox licensing applies.",
+        "uncertainty": "Playback and completeness not established."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-202",
+        "title": "April election: plurality, coalition mandate and actual government",
+        "url": "https://votes21.bechirot.gov.il/nationalresults",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare provisional and final results with coalition outcome.",
+        "support": "Likud led in vote share; final allocation tied at 35 seats each with Blue and White.",
+        "counterevidence": "Coalition formation failed; electoral plurality did not produce a new government. Contemporary reports prematurely suggested a fifth term.",
+        "uncertainty": "Original dissolution statute and coalition agreements not acquired; no counterfactual coalition outcome established.",
+        "timeline": [
+          {
+            "date": "2019-04-09",
+            "detail": "Election; official final results",
+            "url": "https://votes21.bechirot.gov.il/nationalresults"
+          },
+          {
+            "date": "2019-05-30",
+            "detail": "Knesset dissolved; Reuters reports 74–45 vote",
+            "url": "https://finance.yahoo.com/news/israel-faces-election-netanyahu-misses-213803975.html"
+          }
+        ]
+      },
+      {
+        "id": "CASE-203",
+        "title": "May Gaza de-escalation: mediated understandings versus binding agreement",
+        "url": "https://www.un.org/unispal/document/daily-press-briefing-prevent-the-situation-in-gaza-from-escalating-and-to-provide-humanitarian-relief-to-the-population-excerpts/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UN and CNN reports corroborate reduction in fighting; not proof of durable peace.",
+        "support": "UN reported mediation involving Egypt and Qatar and understandings on humanitarian conditions.",
+        "counterevidence": "Terms not recovered; parties still needed to implement understandings. Civilian protection obligations apply to all sides.",
+        "uncertainty": "Signed terms, compliance and individual incidents unaudited.",
+        "timeline": [
+          {
+            "date": "2019-05-04",
+            "detail": "Mladenov appeals for restraint",
+            "url": "https://unsco.unmissions.org/en/news/statement-united-nations-special-coordinator-nickolay-mladenov-situation-gaza"
+          },
+          {
+            "date": "2019-05-06",
+            "detail": "UN reports de-escalation",
+            "url": "https://www.un.org/unispal/document/daily-press-briefing-prevent-the-situation-in-gaza-from-escalating-and-to-provide-humanitarian-relief-to-the-population-excerpts/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-204",
+        "title": "Manama workshop: economic opportunity versus political self-determination",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-united-states-america-kingdom-bahrain/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare US economic-first approach with Palestinian leadership objection that rights and sovereignty are prerequisites.",
+        "support": "US proposed regional investment over ten years and explicitly acknowledged need for political settlement.",
+        "counterevidence": "PLO boycotted workshop; critics argued restrictions and unresolved sovereignty would impede implementation. Private attendees do not establish official assent.",
+        "uncertainty": "Full economic proposal PDF only indexed; project-level financing, political terms, signed commitments and disbursements not audited. Not a complete peace offer.",
+        "timeline": [
+          {
+            "date": "2019-05-19",
+            "detail": "US–Bahrain workshop announcement",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-united-states-america-kingdom-bahrain/"
+          },
+          {
+            "date": "2019-06-20",
+            "detail": "PLO official objection",
+            "url": "https://www.nad.ps/en/publication-resources/faqs/palestine%E2%80%99s-position-manama-economic-workshop"
+          },
+          {
+            "date": "2019-06-25",
+            "detail": "Workshop opens; political questions deferred",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-white-house-senior-advisor-jared-kushner-peace-prosperity-workshop/"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "2019 Q2 targeted research; direct NBC blocked, syndication verified; OCHA screenshot and economic proposal PDF access failed. Parent 1.56 embedded database omitted eight collection entries present in its separate JSON and HTML; reconciled without modifying parent files. Playback and original-language audits incomplete."
+  ]
+}
