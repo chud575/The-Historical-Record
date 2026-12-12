@@ -1,0 +1,430 @@
+{
+  "edition": "1.68",
+  "period": "2021-10-01–2021-12-31",
+  "records": [
+    {
+      "id": "I167-001",
+      "event_date": "2021-10-19",
+      "publication_date": "2021-10-22",
+      "source": "Amnesty International / HRW",
+      "kind": "Joint statement",
+      "title": "Israel/OPT: Designation of Palestinian civil society groups as terrorists a brazen attack on human rights",
+      "summary": "Joint statement dates the designation instrument to October 19 and criticizes its impact on civil society.",
+      "url": "https://www.amnesty.org/en/latest/news/2021/10/israel-opt-designation-of-palestinian-civil-society-groups-as-terrorists-a-brazen-attack-on-human-rights/",
+      "notes": "October 22 public announcement distinct; original signed orders not audited. Advocacy statement, not adjudication.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-002",
+      "event_date": "2021-10-22",
+      "publication_date": "2021-10-22",
+      "source": "CNN",
+      "kind": "Syndicated news article",
+      "title": "Israel labels six Palestinian civil society groups ‘terrorist,’ setting challenge for international donors",
+      "summary": "CNN Newsource dispatch by Andrew Carey and Abeer Salman reports Israeli allegations of covert PFLP links and criticism from rights advocates.",
+      "url": "https://keyt.com/news/national-world/cnn-europe-mideast-africa/2021/10/22/israel-labels-six-palestinian-civil-society-groups-terrorist-setting-challenge-for-international-donors/",
+      "notes": "Syndicated on KEYT; not direct CNN URL. Allegations not independently established.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-003",
+      "event_date": "2021-10-22",
+      "publication_date": "2021-10-22",
+      "source": "Associated Press",
+      "kind": "Syndicated news article",
+      "title": "Israel outlaws Palestinian rights groups, alleging terrorism",
+      "summary": "AP reports the announcement and potential consequences for the six groups.",
+      "url": "https://abc17news.com/news/ap-national-news/2021/10/22/israel-outlaws-palestinian-rights-groups-alleging-terrorism/",
+      "notes": "Local ABC affiliate, not national ABC News; separate from CNN dispatch.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-004",
+      "event_date": "2021-10-22",
+      "publication_date": "2021-10-22",
+      "source": "US State Department",
+      "kind": "Official transcript",
+      "title": "Department Press Briefing - October 22, 2021",
+      "summary": "Ned Price says Washington will request further information and says advance warning was not provided.",
+      "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-22-2021/",
+      "notes": "Official statement of US position; advance-notice claim subsequently challenged.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-005",
+      "event_date": "2021-10-25",
+      "publication_date": "2021-10-25",
+      "source": "US State Department",
+      "kind": "Official transcript",
+      "title": "Department Press Briefing - October 25, 2021",
+      "summary": "Journalist raises Israeli disagreement with US account of advance notice; Price does not resolve the dispute.",
+      "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-25-2021/",
+      "notes": "Question records attributed assertion, not independent proof of notification.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-006",
+      "event_date": "2021-10-26",
+      "publication_date": "2021-10-26",
+      "source": "OHCHR",
+      "kind": "Official statement",
+      "title": "UN High Commissioner for Human Rights Bachelet Calls Israel’s “Terrorism” Designation an Unjustified Attack on Palestinian Civil Society",
+      "summary": "Bachelet calls for revocation and challenges the justification for designation.",
+      "url": "https://www.un.org/unispal/document/un-high-commissioner-for-human-rights-bachelet-calls-israels-terrorism-designation-an-unjustified-attack-on-palestinian-civil-society-press-release/",
+      "notes": "Official assessment, not a judicial determination.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-007",
+      "event_date": "2021-10-26",
+      "publication_date": "2021-10-26",
+      "source": "US State Department",
+      "kind": "Official transcript",
+      "title": "Department Press Briefing - October 26, 2021",
+      "summary": "Price distinguishes roughly 1,300 units tendered on Sunday from thousands due for planning advancement Wednesday and opposes expansion.",
+      "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-26-2021/",
+      "notes": "Tenders, planning approvals and completed construction are distinct.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-008",
+      "event_date": "2021-10-26",
+      "publication_date": "2021-10-26",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Biden admin criticizes reported Israeli settlement expansion in West Bank",
+      "summary": "Caitlin McFall reports US objections to settlement development and legalization of outposts.",
+      "url": "https://www.foxnews.com/politics/biden-admin-israeli-settlement-expansion-west-bank",
+      "notes": "Direct publisher headline and date verified; compare official transcript for distinction between tenders and planning.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-009",
+      "event_date": "2021-10-27",
+      "publication_date": "2021-10-28",
+      "source": "German Federal Foreign Office",
+      "kind": "Joint diplomatic statement",
+      "title": "Statement by Spokespersons of the Foreign Ministries of Belgium, Denmark, Finland, France, Germany, Ireland, Italy, the Netherlands, Norway, Poland, Spain and Sweden on Israeli Settlements",
+      "summary": "Twelve governments object to advancement of approximately 3,000 housing units; background dates planning council decision to October 27.",
+      "url": "https://www.auswaertiges-amt.de/en/newsroom/news/settlements-israel-2492586",
+      "notes": "Publication October 28; underlying Israeli planning records unaudited.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-010",
+      "event_date": "2021-10-28",
+      "publication_date": "2021-10-28",
+      "source": "CNN",
+      "kind": "Syndicated news article",
+      "title": "Israeli settlement plans in the West Bank draw condemnation from US, UK, Europe",
+      "summary": "CNN Newsource describes separate tender and planning stages and Israeli disagreement with international legal position.",
+      "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2021/10/28/israeli-settlement-plans-in-the-west-bank-draw-condemnation-from-us-uk-europe/",
+      "notes": "Affiliate copy, not direct CNN nor national ABC News.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-011",
+      "event_date": "2021-11-03",
+      "publication_date": "2021-11-03",
+      "source": "US State Department",
+      "kind": "Official transcript",
+      "title": "Department Press Briefing - November 03, 2021",
+      "summary": "Price confirms discussions with Israeli delegation but provides no public conclusion on the six designations.",
+      "url": "https://2021-2025.state.gov/briefings/department-press-briefing-november-03-2021/",
+      "notes": "No inference of US endorsement or rejection from lack of public update.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-012",
+      "event_date": "2021-11-07",
+      "publication_date": "2021-11-09",
+      "source": "UN agencies / AIDA",
+      "kind": "Joint statement",
+      "title": "UN Agencies and the Association of International Development Agencies stand by civil society organisations in the Occupied Palestinian Territory",
+      "summary": "Statement reports military orders declaring six groups unauthorized in West Bank and says participating agencies had not received written substantiation.",
+      "url": "https://palestine.un.org/en/157386-un-agencies1-and-association-international-development-agencies2-stand-civil-society",
+      "notes": "Separate step from October Israeli designation; statement is not proof no evidence existed.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-013",
+      "event_date": "2021-12-11",
+      "publication_date": "2021-12-12",
+      "source": "Palestinian Central Elections Commission",
+      "kind": "Official election statement",
+      "title": "CEC announces the results for the (First phase) of the 2021 Local Elections, and the calendar for its (Second Phase)",
+      "summary": "CEC reports turnout of 66.14%, with 268,318 voters, in first-phase local elections.",
+      "url": "https://www.elections.ps/tabid/1083/artmid/9183/articleid/2905/cec-announces-the-results-for-the-first-phase-of-the-2021-local-elections-and-the-calendar-for-its-second-phase.aspx",
+      "notes": "Initial announcement says 154 localities; December 26 final statement says 153. No explanation independently recovered.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-014",
+      "event_date": "2021-12-26",
+      "publication_date": "2021-12-26",
+      "source": "Palestinian Central Elections Commission",
+      "kind": "Official election statement",
+      "title": "CEC endorses Final Elections Results for the 2021 Local Elections",
+      "summary": "CEC endorses results after appeals and recounts; identifies 153 contested localities and 162 decided by acclamation.",
+      "url": "https://www.elections.ps/TabId/146/ArtMID/9115/ArticleID/2920/CEC-endorses-Final-Elections-Results-for-the-2021-Local-Elections.aspx",
+      "notes": "English version says March 2021 for second phase; December 23 calendar gives March 2022. Arabic final version says next March.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-015",
+      "event_date": "2021-12-28",
+      "publication_date": "2021-12-29",
+      "source": "Israeli Ministry of Foreign Affairs",
+      "kind": "Official statement",
+      "title": "DM Gantz Meets with PA Chairman Abbas",
+      "summary": "Defense ministry confirms December 28 meeting and intentions to advance civilian and economic confidence-building and security coordination.",
+      "url": "https://www.gov.il/en/pages/dm-gantz-meets-with-pa-chairman-abbas-29-dec-2021",
+      "notes": "Interested-party readout; private minutes and implementation unaudited.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-016",
+      "event_date": "2021-12-29",
+      "publication_date": "2021-12-29",
+      "source": "CBS News / AP",
+      "kind": "Syndicated news article",
+      "title": "Top Israeli official and Palestinian president hold rare meeting inside Israel",
+      "summary": "AP reports announced tax, residency and permit measures following meeting.",
+      "url": "https://www.cbsnews.com/news/benny-gantz-mahmoud-abbas-top-israeli-official-palestinian-president-rare-meeting-inside-israel/",
+      "notes": "Actual transfers and issuance not verified.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I167-017",
+      "event_date": "2021-12-28",
+      "publication_date": "2021-12-29",
+      "source": "FRANCE 24",
+      "kind": "Audiovisual catalogue",
+      "title": "Palestinian President Mahmoud Abbas meets with Israeli Defense Minister Benny Gantz",
+      "summary": "Publisher catalogue describes meeting on security and economic matters.",
+      "url": "https://www.youtube.com/watch?v=ChbGLUTP9Vg",
+      "notes": "Edited news coverage; playback not verified.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-156",
+        "title": "Map of demolition locations in the occupied Palestinian territory",
+        "period": "2021 report; individual incident dates unverified",
+        "created": "Report directory November 2021; precise creation/publication date unverified",
+        "source": "UN Palestine; map credits OCHA OPT (2021)",
+        "url": "https://palestine.un.org/sites/default/files/2021-11/sdg_11_report_english.pdf#page=21",
+        "classification": "Thematic incident-location map; extracted description checked; screenshot failed",
+        "summary": "Page 21 of SDG 11 report depicts demolition locations in the West Bank and East Jerusalem, grouped geographically by governorate.",
+        "uncertainty": "Underlying data cutoff, geometry, projection, exact legend and completeness unaudited; locations do not determine title or sovereignty.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-261",
+        "title": "Ned Price — advance notice dispute",
+        "date": "2021-10-22",
+        "source": "US State Department",
+        "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-22-2021/",
+        "classification": "Official English transcript; disputed factual claim",
+        "quote": "The Israeli Government did not give the U.S. advance warning that they would be designated.",
+        "language": "English",
+        "summary": "US spokesperson answers a question about six NGO designations. October 25 briefing records a journalist reporting Israeli disagreement.",
+        "uncertainty": "Diplomatic communications unavailable; no independent resolution."
+      },
+      {
+        "id": "QUOTE-262",
+        "title": "Ned Price — settlement expansion",
+        "date": "2021-10-26",
+        "source": "US State Department",
+        "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-26-2021/",
+        "classification": "Official published English transcript",
+        "quote": "We strongly oppose the expansion of settlements",
+        "language": "English",
+        "summary": "Price objects to new tenders and advancement of plans; Fox News corroborates public statement.",
+        "uncertainty": "Audio alignment and implementation of diplomatic policy unaudited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-214",
+        "title": "Watch live as Ned Price holds State Department briefing",
+        "date": "2021-10-26",
+        "publication_date": "2021-10-26",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/tv/news/watch-live-as-ned-price-holds-state-department-briefing-b2189649.html",
+        "classification": "Publisher recording catalogue; matching date to official transcript",
+        "summary": "Multi-topic briefing listing; relevant exchange indexed in State Department transcript.",
+        "duration": "01:04:15 (publisher display)",
+        "language": "English",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Actual playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-215",
+        "title": "Palestinian President Mahmoud Abbas meets with Israeli Defense Minister Benny Gantz",
+        "date": "2021-12-28",
+        "publication_date": "2021-12-29",
+        "source": "FRANCE 24",
+        "url": "https://www.youtube.com/watch?v=ChbGLUTP9Vg",
+        "classification": "Verified-channel catalogue; edited coverage",
+        "summary": "News report on meeting, not recording of full private talks.",
+        "duration": "Unknown",
+        "language": "English catalogue; recording language unaudited",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback and exact duration unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-234",
+        "title": "Six NGO designations — security allegations versus civil society rights",
+        "url": "https://keyt.com/news/national-world/cnn-europe-mideast-africa/2021/10/22/israel-labels-six-palestinian-civil-society-groups-terrorist-setting-challenge-for-international-donors/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test evidentiary sufficiency for each organization and distinguish Israeli legal designation from proof of alleged organizational ties.",
+        "support": "Israel alleged links to PFLP, a designated terrorist group; subsequent West Bank military orders reported.",
+        "counterevidence": "Rights groups deny or challenge allegations; UN agencies reported no written evidence supplied to them by November 9; US did not announce a conclusion in November 3 briefing.",
+        "uncertainty": "Original orders, organization-specific evidence, judicial review and diplomatic communications unaudited.",
+        "timeline": [
+          {
+            "date": "2021-10-22",
+            "detail": "CNN Newsource dispatch by Andrew Carey and Abeer Salman reports Israeli allegations of covert PFLP links and criticism from rights advocates.",
+            "url": "https://keyt.com/news/national-world/cnn-europe-mideast-africa/2021/10/22/israel-labels-six-palestinian-civil-society-groups-terrorist-setting-challenge-for-international-donors/"
+          },
+          {
+            "date": "2021-10-22",
+            "detail": "Ned Price says Washington will request further information and says advance warning was not provided.",
+            "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-22-2021/"
+          },
+          {
+            "date": "2021-10-25",
+            "detail": "Journalist raises Israeli disagreement with US account of advance notice; Price does not resolve the dispute.",
+            "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-25-2021/"
+          },
+          {
+            "date": "2021-10-26",
+            "detail": "Bachelet calls for revocation and challenges the justification for designation.",
+            "url": "https://www.un.org/unispal/document/un-high-commissioner-for-human-rights-bachelet-calls-israels-terrorism-designation-an-unjustified-attack-on-palestinian-civil-society-press-release/"
+          },
+          {
+            "date": "2021-11-03",
+            "detail": "Price confirms discussions with Israeli delegation but provides no public conclusion on the six designations.",
+            "url": "https://2021-2025.state.gov/briefings/department-press-briefing-november-03-2021/"
+          },
+          {
+            "date": "2021-11-07",
+            "detail": "Statement reports military orders declaring six groups unauthorized in West Bank and says participating agencies had not received written substantiation.",
+            "url": "https://palestine.un.org/en/157386-un-agencies1-and-association-international-development-agencies2-stand-civil-society"
+          }
+        ]
+      },
+      {
+        "id": "CASE-235",
+        "title": "Settlement expansion — tender, planning and construction",
+        "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-26-2021/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate administrative planning stages from construction, ownership and territorial status.",
+        "support": "US and European statements document distinct tenders and plans and international legal objections.",
+        "counterevidence": "Israel disputes the prevailing international legal position, per CNN; actual planning council files not recovered.",
+        "uncertainty": "Parcel-level plans, approvals, ownership, dates of construction and official Israeli legal position pending.",
+        "timeline": [
+          {
+            "date": "2021-10-26",
+            "detail": "Price distinguishes roughly 1,300 units tendered on Sunday from thousands due for planning advancement Wednesday and opposes expansion.",
+            "url": "https://2021-2025.state.gov/briefings/department-press-briefing-october-26-2021/"
+          },
+          {
+            "date": "2021-10-26",
+            "detail": "Caitlin McFall reports US objections to settlement development and legalization of outposts.",
+            "url": "https://www.foxnews.com/politics/biden-admin-israeli-settlement-expansion-west-bank"
+          },
+          {
+            "date": "2021-10-27",
+            "detail": "Twelve governments object to advancement of approximately 3,000 housing units; background dates planning council decision to October 27.",
+            "url": "https://www.auswaertiges-amt.de/en/newsroom/news/settlements-israel-2492586"
+          },
+          {
+            "date": "2021-10-28",
+            "detail": "CNN Newsource describes separate tender and planning stages and Israeli disagreement with international legal position.",
+            "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2021/10/28/israeli-settlement-plans-in-the-west-bank-draw-condemnation-from-us-uk-europe/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-236",
+        "title": "Palestinian municipal elections — participation versus national mandate",
+        "url": "https://www.elections.ps/tabid/1083/artmid/9183/articleid/2905/cec-announces-the-results-for-the-first-phase-of-the-2021-local-elections-and-the-calendar-for-its-second-phase.aspx",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Municipal elections occurred despite postponed national elections; local mandates are not presidential or legislative mandates.",
+        "support": "CEC first-phase turnout and final certification documented.",
+        "counterevidence": "Coverage and contestation differ by locality; acclamation and absent polling are not equivalent to contested voting.",
+        "uncertainty": "154 versus 153 locality count and local-level results require audit; English second-phase year error documented.",
+        "timeline": [
+          {
+            "date": "2021-12-11",
+            "detail": "CEC reports turnout of 66.14%, with 268,318 voters, in first-phase local elections.",
+            "url": "https://www.elections.ps/tabid/1083/artmid/9183/articleid/2905/cec-announces-the-results-for-the-first-phase-of-the-2021-local-elections-and-the-calendar-for-its-second-phase.aspx"
+          },
+          {
+            "date": "2021-12-26",
+            "detail": "CEC endorses results after appeals and recounts; identifies 153 contested localities and 162 decided by acclamation.",
+            "url": "https://www.elections.ps/TabId/146/ArtMID/9115/ArticleID/2920/CEC-endorses-Final-Elections-Results-for-the-2021-Local-Elections.aspx"
+          }
+        ]
+      },
+      {
+        "id": "CASE-237",
+        "title": "Gantz–Abbas dialogue — confidence-building versus implemented measures",
+        "url": "https://www.gov.il/en/pages/dm-gantz-meets-with-pa-chairman-abbas-29-dec-2021",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish meeting, stated intentions, announcements and actual execution.",
+        "support": "Israeli ministry and AP confirm talks and reported measures.",
+        "counterevidence": "Neither source establishes final-status agreement or actual completion of financial and residency measures.",
+        "uncertainty": "Palestinian official readout, transaction records, permits, and subsequent monitoring outstanding.",
+        "timeline": [
+          {
+            "date": "2021-12-28",
+            "detail": "Defense ministry confirms December 28 meeting and intentions to advance civilian and economic confidence-building and security coordination.",
+            "url": "https://www.gov.il/en/pages/dm-gantz-meets-with-pa-chairman-abbas-29-dec-2021"
+          },
+          {
+            "date": "2021-12-29",
+            "detail": "AP reports announced tax, residency and permit measures following meeting.",
+            "url": "https://www.cbsnews.com/news/benny-gantz-mahmoud-abbas-top-israeli-official-palestinian-president-rare-meeting-inside-israel/"
+          },
+          {
+            "date": "2021-12-28",
+            "detail": "Publisher catalogue describes meeting on security and economic matters.",
+            "url": "https://www.youtube.com/watch?v=ChbGLUTP9Vg"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "October–December 2021 targeted pass; CNN Newsource copies authenticated on local affiliates, not direct CNN. Direct Fox article verified; no national NBC or ABC article newly verified.",
+    "October 19 instrument date reported by advocacy groups; October 22 announcement and November 7 West Bank orders differentiated. Original orders and evidentiary dossier not audited.",
+    "Local election English reports contain locality-count discrepancy and second-phase year error; Arabic final statement supports next March; December 23 CEC calendar specifies March 26, 2022.",
+    "SDG map extracted description only; screenshot failed; month-level map not artificially dated. AV playback and rights remain pending."
+  ]
+}
