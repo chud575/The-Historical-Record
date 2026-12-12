@@ -1,0 +1,362 @@
+{
+  "edition": "1.71",
+  "period": "2022-07-01–2022-09-30",
+  "records": [
+    {
+      "id": "I170-001",
+      "event_date": "2022-07-15",
+      "publication_date": "2022-07-15",
+      "source": "US Government Publishing Office",
+      "kind": "Official transcript",
+      "title": "Remarks to Members of the Press With President Mahmoud Abbas of the Palestinian Authority in Bethlehem, Palestinian Territories",
+      "summary": "Abbas advocated a two-state settlement on the 1967 lines and Biden reaffirmed longstanding support.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202200624/html/DCPD-202200624.htm",
+      "notes": "Event date in compilation; actual posting date unverified. Abbas interpreted; compare CNN rush transcript.",
+      "language": "English and interpreted Arabic",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-002",
+      "event_date": "2022-08-07",
+      "publication_date": "2022-08-07",
+      "source": "American Presidency Project",
+      "kind": "Archived presidential statement",
+      "title": "Statement on the Cease-Fire in Gaza",
+      "summary": "Biden welcomed the ceasefire, credited regional diplomacy and reaffirmed Israeli security.",
+      "url": "https://www.presidency.ucsb.edu/documents/statement-the-cease-fire-gaza",
+      "notes": "Presidential statement reproduced by academic archive; original release time not checked.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-003",
+      "event_date": "2022-08-08",
+      "publication_date": "2022-08-08",
+      "source": "UN Security Council",
+      "kind": "Meeting press summary",
+      "title": "Ceasefire Between Israel, Palestinian Militants “Fragile”, Middle East Coordinator Tells Security Council, Urging All Parties to Uphold Truce, Safeguard Past Gains",
+      "summary": "SC/14994 records Wennesland’s assessment and competing diplomatic accounts.",
+      "url": "https://www.un.org/unispal/document/ceasefire-between-israel-palestinian-militants-fragile-middle-east-coordinator-tells-security-council-urging-all-parties-to-uphold-truce-safeguard-past-gains-press-release-sc-14994/",
+      "notes": "Press summary is not the verbatim record; underlying allegations require separate verification.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-004",
+      "event_date": "2022-08-08",
+      "publication_date": "2022-08-08",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Newsroom — Gaza ceasefire and civilian testimony (editorial description)",
+      "summary": "Broadcast excerpt reports the truce and includes an interpreted statement by injured Gaza resident Leen Matar.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2022-08-08/segment/18",
+      "notes": "Indexed excerpt only; no playback, original Arabic or full transcript audit.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-005",
+      "event_date": "2022-08-09",
+      "publication_date": "2022-08-09",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Three Palestinian Militants Killed In West Bank Days After Gaza Ceasefire",
+      "summary": "NBC catalogue reports a separate West Bank operation after the Gaza ceasefire.",
+      "url": "https://www.youtube.com/watch?v=FzB0mSUgc4E",
+      "notes": "Publisher title as displayed; status of individuals attributed to reporting; video not played.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-006",
+      "event_date": "2022-08-16",
+      "publication_date": "2022-08-16",
+      "source": "OCHA",
+      "kind": "Humanitarian assessment",
+      "title": "Humanitarian impact in Gaza of escalation of hostilities - Immediate needs and funding requirements | August 2022",
+      "summary": "OCHA reports that the ceasefire held at the time of writing and identifies new humanitarian needs.",
+      "url": "https://www.ochaopt.org/content/humanitarian-impact-gaza-escalation-hostilities-immediate-needs-and-funding-requirements-august-2022",
+      "notes": "Report date, not single incident date. Estimates not expenditure or individual case audit.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-007",
+      "event_date": "2022-09-05",
+      "publication_date": "2022-09-05",
+      "source": "IDF",
+      "kind": "Official investigation statement",
+      "title": "Final Conclusions of Shireen Abu Akleh Investigation",
+      "summary": "Military review considered accidental Israeli gunfire highly possible but did not definitively identify the source; military prosecutor declined to initiate criminal investigation.",
+      "url": "https://www.idf.il/en/articles/2022/final-conclusions-of-shireen-abu-akleh-investigation/",
+      "notes": "Interested-party findings, not independent adjudication; underlying evidence not recovered.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-008",
+      "event_date": "2022-09-05",
+      "publication_date": "2022-09-05",
+      "source": "WAFA",
+      "kind": "News article / reproduced family statement",
+      "title": "Family of slain journalist Abu Akleh rejects Israeli army report on her killing",
+      "summary": "Family rejected the military review and demanded accountability from the US.",
+      "url": "https://english.wafa.ps/Pages/Details/130741",
+      "notes": "Reproduction of family letter; original signed letter and independent investigation outstanding.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-009",
+      "event_date": "2022-09-05",
+      "publication_date": "2022-09-05",
+      "source": "Associated Press (NY1)",
+      "kind": "Wire article",
+      "title": "Israeli army says soldier likely killed Al-Jazeera reporter",
+      "summary": "AP records Israeli findings and objections by family and Palestinian officials.",
+      "url": "https://ny1.com/nyc/queens/ap-top-news/2022/09/05/israeli-army-says-soldier-likely-killed-al-jazeera-reporter",
+      "notes": "Syndicated wire; independent corroboration of public responses, not forensic evidence.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-010",
+      "event_date": "2022-09-22",
+      "publication_date": "2022-09-22",
+      "source": "Israel Ministry of Foreign Affairs",
+      "kind": "Official speech",
+      "title": "Prime Minister Lapid addresses the United Nations General Assembly",
+      "summary": "Lapid supported two states conditional on Palestinian state peacefulness and Israeli security.",
+      "url": "https://www.gov.il/en/pages/pm-lapid-addresses-unga-22-sep-2022",
+      "notes": "Official English speech; political commitment not a negotiated proposal with borders.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-011",
+      "event_date": "2022-09-23",
+      "publication_date": "2022-09-23",
+      "source": "UN News",
+      "kind": "Speech report",
+      "title": "Palestine Calls for Full UN Membership and a Plan to End the Occupation",
+      "summary": "Abbas requested full UN membership and argued that occupation and settlement policy threatened peace prospects.",
+      "url": "https://www.un.org/unispal/document/palestine-calls-for-full-un-membership-and-a-plan-to-end-the-occupation-un-news/",
+      "notes": "UN news summary with interpreted excerpts, not verbatim original Arabic transcript.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I170-012",
+      "event_date": "2022-09-26",
+      "publication_date": "2022-09-26",
+      "source": "OCHA",
+      "kind": "Monthly movement report",
+      "title": "Movement in and out of Gaza: update covering August 2022",
+      "summary": "OCHA reports 2,067 medical exit-permit applications, of which 42% were not approved on time, and notes increased exits through Egypt.",
+      "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-august-2022",
+      "notes": "Publication date used for monthly aggregate. Applications, unique patients and completed trips are distinct.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-160",
+        "title": "Gaza access map in OCHA Flash Update #2",
+        "period": "August 2022",
+        "created": "2022-08-08",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Flash_Update_2_August_2022.pdf#page=1",
+        "classification": "Contemporary thematic map; page 1 visually inspected",
+        "summary": "Legend differentiates open and closed crossings, internal checkpoint and maritime access restrictions; scale bar 5 km. Depicts access administration rather than cadastral ownership or sovereignty.",
+        "uncertainty": "Projection and geometry provenance not independently checked; does not establish legal status of restrictions.",
+        "rights": "Link only; map-specific reproduction terms unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-267",
+        "title": "Yair Lapid — two-state support",
+        "date": "2022-09-22",
+        "source": "Israel Prime Minister’s Office",
+        "url": "https://www.gov.il/en/pages/event-speech-un220922",
+        "classification": "Official English speech excerpt; political position",
+        "quote": "An agreement with the Palestinians, based on two states for two peoples, is the right thing for Israel’s security",
+        "language": "English; typography normalized",
+        "summary": "Lapid linked a future Palestinian state to Israeli security guarantees.",
+        "uncertainty": "Not a signed agreement or a poll substantiating claimed majority support."
+      },
+      {
+        "id": "QUOTE-268",
+        "title": "Leen Matar — civilian testimony",
+        "date": "2022-08-08",
+        "source": "CNN",
+        "url": "https://transcripts.cnn.com/show/cnr/date/2022-08-08/segment/18",
+        "classification": "Indexed rush transcript; interpreted firsthand testimony",
+        "quote": "We don't want to keep going through this.",
+        "language": "English interpretation; original Arabic not checked",
+        "summary": "CNN identified the speaker as injured in Gaza and included a short translated excerpt.",
+        "uncertainty": "Exact interview date and full context, playback and attribution beyond CNN pending."
+      },
+      {
+        "id": "QUOTE-269",
+        "title": "Mahmoud Abbas — international double standards",
+        "date": "2022-09-23",
+        "source": "UN News",
+        "url": "https://www.un.org/unispal/document/palestine-calls-for-full-un-membership-and-a-plan-to-end-the-occupation-un-news/",
+        "classification": "Official news report of interpreted address; evaluative claim",
+        "quote": "We are the only ones in the world on whom double standards are being applied.",
+        "language": "English interpretation; original Arabic alignment pending",
+        "summary": "Abbas argued for Palestinian full UN membership and criticized differential treatment.",
+        "uncertainty": "Comparative institutional practice requires independent evidence; claim not established by speech."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-220",
+        "title": "Israel - Prime Minister Addresses General Debate, 77th Session",
+        "date": "2022-09-22",
+        "publication_date": "2022-09-22",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1i/k1iegppt6m",
+        "classification": "Institutional speech recording catalogue",
+        "summary": "Lapid address; official recording catalogue.",
+        "duration": "23:58 (catalogue)",
+        "language": "Original and six UN languages listed",
+        "rights": "Link only; reproduction rights unverified",
+        "uncertainty": "Catalogue checked; playback, completeness and transcript alignment not audited."
+      },
+      {
+        "id": "AV-221",
+        "title": "State of Palestine - President Addresses UN General Debate, 77th Session",
+        "date": "2022-09-23",
+        "publication_date": "2022-09-23",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=wrSFPQR03rM",
+        "classification": "Institutional original-language recording catalogue",
+        "summary": "Original-language Abbas address; English version https://www.youtube.com/watch?v=MqUemsuPP8U.",
+        "duration": "Unverified",
+        "language": "Arabic (catalogue)",
+        "rights": "Link only; reproduction rights unverified",
+        "uncertainty": "Catalogue checked; playback, completeness and transcript alignment not audited."
+      },
+      {
+        "id": "AV-222",
+        "title": "Conflict between Israel and Islamic Jihad intensifies",
+        "date": "2022-08-06",
+        "publication_date": "2022-08-06",
+        "source": "ABC News",
+        "url": "https://abcnews.com/video/88046543/",
+        "classification": "Edited news video catalogue",
+        "summary": "Existing timeline source; publisher title and date rechecked.",
+        "duration": "Unverified",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights unverified",
+        "uncertainty": "Catalogue checked; playback, completeness and transcript alignment not audited."
+      },
+      {
+        "id": "AV-223",
+        "title": "Three Palestinian Militants Killed In West Bank Days After Gaza Ceasefire",
+        "date": "2022-08-09",
+        "publication_date": "2022-08-09",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=FzB0mSUgc4E",
+        "classification": "Edited news video catalogue",
+        "summary": "Publisher metadata on West Bank events following Gaza truce.",
+        "duration": "Unverified",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights unverified",
+        "uncertainty": "Catalogue checked; playback, completeness and transcript alignment not audited."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-246",
+        "title": "Two states — public endorsement versus negotiated terms",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202200624/html/DCPD-202200624.htm",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test whether public statements are evidence of an agreed settlement.",
+        "support": "Biden and Lapid endorsed two states; Abbas requested sovereignty on 1967 lines.",
+        "counterevidence": "Security conditions, borders, refugee issues and implementation remain unresolved; Abbas questioned viability.",
+        "uncertainty": "No jointly accepted final-status instrument identified; speech translations not fully aligned.",
+        "timeline": [
+          {
+            "date": "2022-07-15",
+            "detail": "Joint press remarks.",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-202200624/html/DCPD-202200624.htm"
+          },
+          {
+            "date": "2022-09-22",
+            "detail": "Lapid address.",
+            "url": "https://www.gov.il/en/pages/pm-lapid-addresses-unga-22-sep-2022"
+          },
+          {
+            "date": "2022-09-23",
+            "detail": "Abbas address.",
+            "url": "https://www.un.org/unispal/document/palestine-calls-for-full-un-membership-and-a-plan-to-end-the-occupation-un-news/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-247",
+        "title": "August Gaza ceasefire — cessation versus civilian recovery",
+        "url": "https://www.un.org/unispal/document/ceasefire-between-israel-palestinian-militants-fragile-middle-east-coordinator-tells-security-council-urging-all-parties-to-uphold-truce-safeguard-past-gains-press-release-sc-14994/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare ceasefire implementation with humanitarian access and continuing needs.",
+        "support": "UN coordinator reported truce holding; OCHA documented easing of crossing restrictions.",
+        "counterevidence": "OCHA also documented electricity disruption, housing damage and medical access barriers; Israeli security concerns were cited.",
+        "uncertainty": "No underlying individual permit records or signed ceasefire terms recovered.",
+        "timeline": [
+          {
+            "date": "2022-08-08",
+            "detail": "UN emergency briefing.",
+            "url": "https://www.un.org/unispal/document/ceasefire-between-israel-palestinian-militants-fragile-middle-east-coordinator-tells-security-council-urging-all-parties-to-uphold-truce-safeguard-past-gains-press-release-sc-14994/"
+          },
+          {
+            "date": "2022-08-16",
+            "detail": "Needs assessment.",
+            "url": "https://www.ochaopt.org/content/humanitarian-impact-gaza-escalation-hostilities-immediate-needs-and-funding-requirements-august-2022"
+          },
+          {
+            "date": "2022-09-26",
+            "detail": "August movement report.",
+            "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-august-2022"
+          }
+        ]
+      },
+      {
+        "id": "CASE-248",
+        "title": "Abu Akleh — military review versus independent accountability",
+        "url": "https://2021-2025.state.gov/on-the-killing-of-shireen-abu-akleh/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish likely attribution, intent, criminal threshold and independent review.",
+        "support": "Israeli review acknowledged likely accidental Israeli gunfire; US called for accountability.",
+        "counterevidence": "Family rejected review and requested independent accountability; AP notes no new supporting evidence for alternative attribution.",
+        "uncertainty": "Raw evidence and independent prosecution assessment not available. No criminal verdict established by these statements.",
+        "timeline": [
+          {
+            "date": "2022-07-04",
+            "detail": "US assessment.",
+            "url": "https://2021-2025.state.gov/on-the-killing-of-shireen-abu-akleh/"
+          },
+          {
+            "date": "2022-09-05",
+            "detail": "IDF final conclusions.",
+            "url": "https://www.idf.il/en/articles/2022/final-conclusions-of-shireen-abu-akleh-investigation/"
+          },
+          {
+            "date": "2022-09-05",
+            "detail": "Family response reproduced by WAFA.",
+            "url": "https://english.wafa.ps/Pages/Details/130741"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "July–September 2022 targeted second pass. Existing Fox, ABC, CNN and official records retained. ABC August video catalogue checked; July ABC article direct access failed. NBC catalogue verified, direct NBC article access restricted; CNN indexed excerpts only.",
+    "OCHA map page 1 visually inspected. August 8 report lists differing child death totals in summary and detailed text; original individual records not audited. No attempt to reconcile by assumption.",
+    "No audiovisual playback or Arabic alignment; publication dates for archived official statements are event/document dates where posting unavailable. No claim of exhaustive coverage."
+  ]
+}
