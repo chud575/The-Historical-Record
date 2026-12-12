@@ -1,0 +1,389 @@
+{
+  "edition": "1.70",
+  "period": "2022-04-01–2022-06-30",
+  "records": [
+    {
+      "id": "I169-001",
+      "event_date": "2022-04-15",
+      "publication_date": "2022-04-15",
+      "source": "Fox News (AP)",
+      "kind": "News article",
+      "title": "Clashes erupt at Jerusalem holy site, 152 Palestinians hurt: report",
+      "summary": "AP describes clashes during overlapping religious holidays and differing accounts of escalation.",
+      "url": "https://www.foxnews.com/world/clashes-erupt-at-jerusalem-holy-site-152-palestinians-hurt-report",
+      "notes": "Headline as displayed; injury figure attributed to medics, not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-002",
+      "event_date": "2022-05-04",
+      "publication_date": "2022-05-06",
+      "source": "OCHA",
+      "kind": "Official statement",
+      "title": "Court ruling on Masafer Yatta",
+      "summary": "UN coordinator reports rejection of petitions opposing eviction orders and warns of possible unlawful displacement.",
+      "url": "https://www.ochaopt.org/content/statement-united-nations-resident-and-humanitarian-coordinator-occupied-palestinian-territory-lynn-hastings",
+      "notes": "Domestic judgment itself not retrieved; international-law assessment attributed to OCHA.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-003",
+      "event_date": "2022-05-09",
+      "publication_date": "2022-05-09",
+      "source": "UN Digital Library",
+      "kind": "Report catalogue",
+      "title": "Report of the Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem, and Israel",
+      "summary": "Catalogue identifies A/HRC/50/21 and document date May 9.",
+      "url": "https://digitallibrary.un.org/record/3976157?ln=en",
+      "notes": "Document date, not June 7 public release. Full PDF inaccessible in this run.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-004",
+      "event_date": "2022-05-16",
+      "publication_date": "2022-05-16",
+      "source": "OCHA",
+      "kind": "Official statement",
+      "title": "International officials: Massafer Yatta Palestinians should be allowed to stay in their homes with dignity",
+      "summary": "UN agencies and diplomatic representatives visit residents facing eviction.",
+      "url": "https://www.ochaopt.org/content/international-officials-massafer-yatta-palestinians-should-be-allowed-stay-their-homes-dignity",
+      "notes": "Risk of displacement distinct from completed eviction.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-005",
+      "event_date": "2022-05-19",
+      "publication_date": "2022-05-19",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Connect the World — Abu Akleh investigation (editorial description)",
+      "summary": "CNN discusses the Israeli military internal inquiry and absence of an immediate criminal investigation.",
+      "url": "https://prod.transcripts.cnn.com/show/ctw/date/2022-05-19/segment/02",
+      "notes": "Indexed transcript excerpt; not original on-air title or independently verified playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-006",
+      "event_date": "2022-06-07",
+      "publication_date": "2022-06-07",
+      "source": "UN Human Rights Council",
+      "kind": "Press release",
+      "title": "Commission of Inquiry on the OPT, Including East Jerusalem, and Israel, Issues First Report",
+      "summary": "Commission identifies occupation and discrimination as major drivers of conflict and criticizes failures of accountability on both sides.",
+      "url": "https://www.un.org/unispal/document/commission-of-inquiry-on-the-opt-including-east-jerusalem-and-israel-issues-first-report/",
+      "notes": "Institutional findings; not a judicial judgment. May 9 document date distinguished.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-007",
+      "event_date": "2022-06-07",
+      "publication_date": "2022-06-07",
+      "source": "US State Department",
+      "kind": "Official statement",
+      "title": "The UN Human Rights Council’s Commission of Inquiry on the Situation in Israel, the West Bank, and Gaza",
+      "summary": "US criticizes the inquiry mandate and perceived disproportionate treatment of Israel.",
+      "url": "https://2021-2025.state.gov/the-un-human-rights-councils-commission-of-inquiry-on-the-situation-in-israel-the-west-bank-and-gaza/",
+      "notes": "Official policy position, not independent proof of bias in any specific finding.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-008",
+      "event_date": "2022-06-07",
+      "publication_date": "2022-06-07",
+      "source": "Israel MFA via Human Rights Voices",
+      "kind": "Reproduced official statement",
+      "title": "Israel Ministry of Foreign Affairs Response to the Report of the Human Rights Council’s Commission of Inquiry",
+      "summary": "Reproduced statement alleges bias and insufficient attention to Palestinian terrorism and incitement.",
+      "url": "https://hrvoices.org/article/israel-ministry-of-foreign-affairs-response-to-the-report-of-the-human-rights-councils-commission-of-inquiry-published-today/",
+      "notes": "Advocacy-hosted copy; original government page not independently retrieved.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-009",
+      "event_date": "2022-06-07",
+      "publication_date": "2022-06-07",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "The Lead — calls for accountability in Abu Akleh killing (editorial description)",
+      "summary": "CNN reports bipartisan US senators seeking an investigation and describes its own findings.",
+      "url": "https://transcripts.cnn.com/show/cg/date/2022-06-07/segment/02",
+      "notes": "Indexed transcript; claims of intent require separate evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-010",
+      "event_date": "2022-06-07",
+      "publication_date": "2022-06-10",
+      "source": "OCHA",
+      "kind": "Official report",
+      "title": "A whole community at risk of displacement in Masafer Yatta",
+      "summary": "OCHA reports demolition orders affecting a Palestinian community.",
+      "url": "https://www.ochaopt.org/content/whole-community-risk-displacement-masafer-yatta",
+      "notes": "Orders are not evidence of completed demolition; published June 10.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-011",
+      "event_date": "2022-06-20",
+      "publication_date": "2022-06-20",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel calls for new elections one month before Biden visit",
+      "summary": "Bennett and Lapid announce intention to dissolve parliament amid coalition instability.",
+      "url": "https://www.foxnews.com/world/israel-calls-for-new-elections-one-month-before-biden-visit",
+      "notes": "Contemporary forecast of October election superseded by November 1 date in enacted legislation.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-012",
+      "event_date": "2022-06-23",
+      "publication_date": "2022-06-23",
+      "source": "OCHA",
+      "kind": "Official statement",
+      "title": "Masafer Yatta Palestinians at increased risk since court ruling",
+      "summary": "UN coordinator describes escalating displacement risks for residents.",
+      "url": "https://www.ochaopt.org/content/masafer-yatta-palestinians-increased-risk-court-ruling",
+      "notes": "OCHA assessment, not an independently audited population census.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-013",
+      "event_date": "2022-06-24",
+      "publication_date": "2022-06-24",
+      "source": "UN Geneva Multimedia Newsroom",
+      "kind": "Video catalogue",
+      "title": "Shireen Abu Akleh Killing - OHCHR 24 June 2022",
+      "summary": "Edited institutional news clip accompanying OHCHR findings.",
+      "url": "https://www.unognewsroom.org/story/en/1194/shireen-abu-akleh-killing-ohchr-24-june-2022",
+      "notes": "Catalogue duration 1:50; download marked expired. Playback not tested.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-014",
+      "event_date": "2022-06-28",
+      "publication_date": "2022-06-28",
+      "source": "Knesset",
+      "kind": "Official statement",
+      "title": "Knesset Plenum approves in first reading bills for dissolution of the 24th Knesset",
+      "summary": "First reading approved by 53 members; final election date not yet fixed.",
+      "url": "https://m.knesset.gov.il/EN/News/PressReleases/Pages/press280622p.aspx",
+      "notes": "Official English text; final enactment June 30 distinct.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I169-015",
+      "event_date": "2022-06-30",
+      "publication_date": "2022-06-30",
+      "source": "Knesset",
+      "kind": "Official statement",
+      "title": "Bill for dissolution of the 24th Knesset passes in final readings; elections for 25th Knesset will be held on November 1",
+      "summary": "Final reading approved by 92 members without opposition; election fixed for November 1.",
+      "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press300622e.aspx",
+      "notes": "Official English parliamentary release. Lapid assumes premiership July 1; retrospective Knesset government catalogue confirms.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-159",
+        "title": "WEST BANK: MASAFER YATTA",
+        "period": "June 2022 thematic conditions",
+        "created": "Published 2022-07-06; report dated June 2022",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Factsheet-Masafer-Yatta-june-2022.pdf#page=5",
+        "classification": "Contemporary thematic map; PDF pages 1 and 5 visually inspected",
+        "summary": "Legend separates closed military zone, settlement built-up/outer/municipal areas, Oslo Areas A/B, and barrier status; 1 km scale. Map shows 214 households and 1,144 people at risk.",
+        "uncertainty": "Cover text gives 215 households and about 1,150 people; underlying census, projection and geometry not independently audited. Not a title or sovereignty map.",
+        "rights": "OCHA attribution; link only, reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-265",
+        "title": "Ravina Shamdasani — OHCHR monitoring findings",
+        "date": "2022-06-24",
+        "source": "OHCHR",
+        "url": "https://www.un.org/unispal/document/killing-of-journalist-in-opt-un-high-commissioner-for-human-rights-spokesperson-statement/",
+        "classification": "Official English published statement; finding attributed",
+        "quote": "All information we have gathered",
+        "language": "English published text; recording alignment pending",
+        "summary": "OHCHR reports evidence consistent with Israeli security forces being responsible for the fatal gunfire; source and intent distinct.",
+        "uncertainty": "Full forensic evidence unavailable; July 4 US assessment is a later cross-reference."
+      },
+      {
+        "id": "QUOTE-266",
+        "title": "Ned Price — inquiry mandate objection",
+        "date": "2022-06-07",
+        "source": "US State Department",
+        "url": "https://2021-2025.state.gov/the-un-human-rights-councils-commission-of-inquiry-on-the-situation-in-israel-the-west-bank-and-gaza/",
+        "classification": "Official English statement; evaluative claim",
+        "quote": "a one-sided, biased approach",
+        "language": "English",
+        "summary": "US objects to the open-ended commission and disproportionate scrutiny of Israel.",
+        "uncertainty": "Comparative UN agenda and mandate audit pending; statement does not establish substantive findings false."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-218",
+        "title": "Palestinian-American Journalist Killed While Covering Israeli Military Raid",
+        "date": "2022-05-11",
+        "publication_date": "2022-05-11",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=Ljze1ilGgJk",
+        "classification": "Verified publisher catalogue; existing timeline record",
+        "summary": "Contemporary coverage of Abu Akleh death and conflicting initial accounts.",
+        "duration": "Unknown",
+        "language": "English catalogue",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback and completeness not checked."
+      },
+      {
+        "id": "AV-219",
+        "title": "Shireen Abu Akleh Killing - OHCHR 24 June 2022",
+        "date": "2022-06-24",
+        "publication_date": "2022-06-24",
+        "source": "UN Geneva Multimedia Newsroom",
+        "url": "https://www.unognewsroom.org/story/en/1194/shireen-abu-akleh-killing-ohchr-24-june-2022",
+        "classification": "Edited institutional news item, not full briefing",
+        "summary": "OHCHR monitoring findings; catalogue indicates expired download.",
+        "duration": "1:50 (catalogue)",
+        "language": "English catalogue",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback unavailable for verification; download marked expired, transcript alignment pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-242",
+        "title": "Masafer Yatta — domestic eviction ruling versus occupation law",
+        "url": "https://www.ochaopt.org/content/statement-united-nations-resident-and-humanitarian-coordinator-occupied-palestinian-territory-lynn-hastings",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish residence history, land title, military designation, domestic remedies and international obligations.",
+        "support": "OCHA records eviction risk and argues military training does not justify forcible transfer.",
+        "counterevidence": "Israeli authorities argued residents were not permanent inhabitants at designation; domestic court rejected petitions, as reported by OCHA.",
+        "uncertainty": "Original judgments, military orders, residence and land records missing; July 6 map cross-reference.",
+        "timeline": [
+          {
+            "date": "2022-05-04",
+            "detail": "Ruling reported.",
+            "url": "https://www.ochaopt.org/content/statement-united-nations-resident-and-humanitarian-coordinator-occupied-palestinian-territory-lynn-hastings"
+          },
+          {
+            "date": "2022-06-07",
+            "detail": "Demolition orders reported.",
+            "url": "https://www.ochaopt.org/content/whole-community-risk-displacement-masafer-yatta"
+          },
+          {
+            "date": "2022-06-23",
+            "detail": "Displacement warning.",
+            "url": "https://www.ochaopt.org/content/masafer-yatta-palestinians-increased-risk-court-ruling"
+          }
+        ]
+      },
+      {
+        "id": "CASE-243",
+        "title": "Abu Akleh — responsibility for gunfire versus proof of intent",
+        "url": "https://www.un.org/unispal/document/killing-of-journalist-in-opt-un-high-commissioner-for-human-rights-spokesperson-statement/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish initial claims, independent monitoring, ballistic attribution and criminal intent.",
+        "support": "OHCHR finds evidence consistent with Israeli security forces; CNN describes its investigation.",
+        "counterevidence": "Initial Israeli statements raised alternative attribution; July 4 US assessment found Israeli gunfire likely but no indication of intent and inconclusive ballistics.",
+        "uncertainty": "Full investigation files and forensic chain of custody not audited; July 4 is outside quarter.",
+        "timeline": [
+          {
+            "date": "2022-05-11",
+            "detail": "ABC reports death and conflicting claims.",
+            "url": "https://abcnews.com/International/al-jazeera-journalist-killed-west-bank/story?id=84638875"
+          },
+          {
+            "date": "2022-06-24",
+            "detail": "OHCHR findings.",
+            "url": "https://www.un.org/unispal/document/killing-of-journalist-in-opt-un-high-commissioner-for-human-rights-spokesperson-statement/"
+          },
+          {
+            "date": "2022-07-04",
+            "detail": "US assessment (cross-reference).",
+            "url": "https://2021-2025.state.gov/on-the-killing-of-shireen-abu-akleh/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-244",
+        "title": "UN commission — institutional mandate, findings and alleged bias",
+        "url": "https://www.un.org/unispal/document/commission-of-inquiry-on-the-opt-including-east-jerusalem-and-israel-issues-first-report/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate evidence supporting findings from criticisms of the mandate or composition.",
+        "support": "Commission reviews earlier UN findings and failures of accountability, including Palestinian armed groups.",
+        "counterevidence": "US and Israel dispute mandate and alleged one-sidedness; commission lacked Israeli cooperation.",
+        "uncertainty": "Full report and original correspondence not audited; compare mandates and substantive evidence consistently.",
+        "timeline": [
+          {
+            "date": "2022-05-09",
+            "detail": "Document date.",
+            "url": "https://digitallibrary.un.org/record/3976157?ln=en"
+          },
+          {
+            "date": "2022-06-07",
+            "detail": "Public release.",
+            "url": "https://www.un.org/unispal/document/commission-of-inquiry-on-the-opt-including-east-jerusalem-and-israel-issues-first-report/"
+          },
+          {
+            "date": "2022-06-07",
+            "detail": "US objection.",
+            "url": "https://2021-2025.state.gov/the-un-human-rights-councils-commission-of-inquiry-on-the-situation-in-israel-the-west-bank-and-gaza/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-245",
+        "title": "Israeli coalition — political announcement versus statutory dissolution",
+        "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press300622e.aspx",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test distinction between declared intent, legislative votes and final election date.",
+        "support": "Official Knesset records show first reading June 28 and final approval June 30.",
+        "counterevidence": "Early press forecast October election; law fixed November 1.",
+        "uncertainty": "Original Hebrew law and subsequent election results separately indexed.",
+        "timeline": [
+          {
+            "date": "2022-06-20",
+            "detail": "Announcement.",
+            "url": "https://www.foxnews.com/world/israel-calls-for-new-elections-one-month-before-biden-visit"
+          },
+          {
+            "date": "2022-06-28",
+            "detail": "First reading.",
+            "url": "https://m.knesset.gov.il/EN/News/PressReleases/Pages/press280622p.aspx"
+          },
+          {
+            "date": "2022-06-30",
+            "detail": "Final approval.",
+            "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press300622e.aspx"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "April–June 2022 targeted second pass; existing ABC, NBC and CNN May 11 records and June 24 OHCHR record retained, not duplicated. New Fox articles and CNN indexed transcripts checked; NBC catalogue rechecked.",
+    "OCHA map pages 1 and 5 visually checked; household/population count discrepancy retained. July 6 publication is cross-reference only. A/HRC/50/21 PDF retrieval failed; catalogue and release checked.",
+    "July 4 US assessment is a cross-reference, not new quarter timeline record. No actual AV playback; UN download marked expired.",
+    "Original Hebrew court and parliamentary instruments, original Israeli MFA response, forensic evidence and complete report audit pending."
+  ]
+}
