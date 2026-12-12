@@ -1,0 +1,456 @@
+{
+  "edition": "1.49",
+  "period": "2017-04-01–2017-06-30",
+  "records": [
+    {
+      "id": "I148-001",
+      "event_date": "2017-05-01",
+      "publication_date": "2017-05-01",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Israel official: 870 Palestinians remain on hunger strike",
+      "summary": "Prison service reports declining participation in protest over prison conditions.",
+      "url": "https://www.foxnews.com/world/israel-official-870-palestinians-remain-on-hunger-strike",
+      "notes": "Published May 1, updated May 23; count attributed, not independently verified.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-002",
+      "event_date": "2017-05-01",
+      "publication_date": "2017-05-02",
+      "source": "CNN Arabic",
+      "kind": "News report",
+      "title": "الوثيقة السياسية الجديدة.. حماس: إسرائيل لا تريدنا \"حركة معتدلة\".. وتل أبيب: يحاولون خداع العالم",
+      "summary": "Reports new Hamas policy document and Israeli rejection of its claimed moderation. Acceptance of a Palestinian state on 1967 lines does not amount to recognition of Israel.",
+      "url": "https://arabic.cnn.com/middle-east/2017/05/02/hamas-policy-document-palestinian-israeli",
+      "notes": "Published May 2 GMT; event May 1. Arabic publisher text; original complete document and implementation not audited.",
+      "language": "Arabic (publisher text)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-003",
+      "event_date": "2017-05-03",
+      "publication_date": "2017-05-03",
+      "source": "White House archive",
+      "kind": "Official transcript",
+      "title": "Remarks by President Trump and President Abbas of the Palestinian Authority in Joint Statement",
+      "summary": "Public statements express support for negotiations and American mediation.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statement/",
+      "notes": "English and interpreted Arabic; private meeting not transcribed.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-004",
+      "event_date": "2017-05-03",
+      "publication_date": "2017-05-03",
+      "source": "Fox News",
+      "kind": "News report",
+      "title": "Trump meets with Abbas, vows to 'get it done' on peace deal",
+      "summary": "Reports Trump’s mediation pledge and demands concerning terrorism.",
+      "url": "https://www.foxnews.com/politics/trump-meets-with-abbas-vows-to-get-it-done-on-peace-deal",
+      "notes": "Published May 3, updated May 24; pledge not outcome.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-005",
+      "event_date": "2017-05-03",
+      "publication_date": "2017-05-03",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Inside Politics — Trump and Abbas statements [editorial segment label]",
+      "summary": "Indexed broadcast transcript records the leaders’ public remarks.",
+      "url": "https://transcripts.cnn.com/show/ip/date/2017-05-03/segment/01",
+      "notes": "Rush transcript; direct retrieval restricted; no playback.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-006",
+      "event_date": "2017-05-07",
+      "publication_date": "2017-05-07",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Connect the World — Hamas leadership and policy changes [editorial segment label]",
+      "summary": "Correspondent describes policy changes and competing Israeli assessment.",
+      "url": "https://transcripts.cnn.com/show/ctw/date/2017-05-07/segment/01",
+      "notes": "Indexed rush transcript; direct retrieval restricted; no playback.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-007",
+      "event_date": "2017-05-09",
+      "publication_date": "2017-05-09",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Palestinians stay on hunger strike despite 'snacking' claims",
+      "summary": "Israeli authorities allege video shows strike leader eating; supporters dispute authenticity.",
+      "url": "https://www.foxnews.com/world/palestinians-stay-on-hunger-strike-despite-snacking-claims",
+      "notes": "Video not audited; article publication and body weekday inconsistent; indexed by publication date.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-008",
+      "event_date": "2017-05-23",
+      "publication_date": "2017-05-23",
+      "source": "ABC News",
+      "kind": "News report",
+      "title": "President Trump meets with Abbas in Bethlehem, says 'truly hopeful' for peace deal",
+      "summary": "Reports meeting and public optimism about negotiations.",
+      "url": "https://abcnews.com/International/president-trump-meet-abbas-bethlehem-visit-yad-vashem/story?id=47560699",
+      "notes": "US ABC, not Australian ABC; no bilateral agreement established.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-009",
+      "event_date": "2017-05-23",
+      "publication_date": "2017-05-23",
+      "source": "White House archive",
+      "kind": "Official transcript",
+      "title": "Remarks by President Trump and President Abbas of the Palestinian Authority in Joint Statements",
+      "summary": "Abbas describes occupation and statehood concerns; Trump emphasizes mediation and opposition to violence.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statements-2/",
+      "notes": "English transcript includes interpreted Arabic; 11:05–11:19 local time per archive; no recording audit.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-010",
+      "event_date": "2017-05-23",
+      "publication_date": "2017-05-23",
+      "source": "White House archive",
+      "kind": "Official readout",
+      "title": "Readout of Meeting Between President Donald J. Trump and President Mahmoud Abbas of the Palestinian Authority",
+      "summary": "States discussions covered peace, prisoner payments and the Palestinian economy.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/readout-meeting-president-donald-j-trump-president-mahmoud-abbas-palestinian-authority-2/",
+      "notes": "Official summary, not full private transcript or payment audit.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-011",
+      "event_date": "2017-05-25",
+      "publication_date": "2017-05-25",
+      "source": "ICRC",
+      "kind": "Institutional statement",
+      "title": "Palestinian detainees on hunger strike at risk of irreversible health consequences",
+      "summary": "ICRC doctors monitored detainees and warned of health deterioration.",
+      "url": "https://blogs.icrc.org/ilot/2017/05/25/palestinian-detainees-on-hunger-strike-at-risk-of-irreversible-health-consequences/",
+      "notes": "Institutional assessment; confidential medical data not accessed.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-012",
+      "event_date": "2017-05-25",
+      "publication_date": "2017-05-25",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Israel to reduce Gaza electricity citing Palestinian spat",
+      "summary": "Reports intended Israeli electricity reduction following PA payment decision.",
+      "url": "https://www.foxnews.com/world/israel-to-reduce-gaza-electricity-citing-palestinian-spat",
+      "notes": "Announcement does not establish implementation date.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-013",
+      "event_date": "2017-05-27",
+      "publication_date": "2017-05-27",
+      "source": "UNSCO / UNISPAL",
+      "kind": "Official statement",
+      "title": "UN Special Coordinator for the Middle East Peace Process on End of Mass Hunger Strike in Israeli Prisons – UNSCO Statement",
+      "summary": "UN coordinator welcomes reports that strike was suspended following agreement.",
+      "url": "https://www.un.org/unispal/document/un-special-coordinator-for-the-middle-east-peace-process-on-end-of-mass-hunger-strike-in-israeli-prisons-unsco-statement/",
+      "notes": "Agreement text not obtained; competing accounts of negotiations.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-014",
+      "event_date": "2017-05-27",
+      "publication_date": "2017-05-27",
+      "source": "The Times of Israel",
+      "kind": "News report",
+      "title": "Palestinian prisoners end hunger strike, Israel says it met none of their demands",
+      "summary": "Reports additional family visit and disputes over direct negotiations with prisoners.",
+      "url": "https://www.timesofisrael.com/palestinian-hunger-strike-over-after-deal-reached-with-prisoners/",
+      "notes": "Attributed accounts; signed terms and implementation pending. Duration reported differently by Guardian (41 vs 40 days).",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-015",
+      "event_date": "2017-06-06",
+      "publication_date": "2017-06-06",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "After Hamas decade, Gaza short on freedom, jobs, electricity",
+      "summary": "Reports restrictions on dissent under Hamas rule and deteriorating living conditions.",
+      "url": "https://www.foxnews.com/world/after-hamas-decade-gaza-short-on-freedom-jobs-electricity",
+      "notes": "Retrospective feature; underlying economic and polling datasets not audited.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-016",
+      "event_date": "2017-06-14",
+      "publication_date": "2017-06-14",
+      "source": "OCHA",
+      "kind": "Institutional statement",
+      "title": "Statement by the UN Humanitarian Coordinator in the oPt, Robert Piper, on the rapidly deteriorating humanitarian situation in Gaza",
+      "summary": "Warns of potential public-service collapse following planned electricity cuts; calls on PA, Hamas and Israel to protect civilians.",
+      "url": "https://www.ochaopt.org/content/statement-un-humanitarian-coordinator-opt-robert-piper-rapidly-deteriorating-humanitarian",
+      "notes": "Conditional forecast, not observed two-hour supply.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-017",
+      "event_date": "2017-06-21",
+      "publication_date": "2017-06-21",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Egypt sends fuel to power-starved Gaza, undercuts Abbas",
+      "summary": "Reports Egyptian fuel delivery during intra-Palestinian fiscal dispute.",
+      "url": "https://www.foxnews.com/world/egypt-sends-fuel-to-power-starved-gaza-undercuts-abbas",
+      "notes": "Delivery reported; procurement and receipt records unaudited.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-018",
+      "event_date": "2017-06-22",
+      "publication_date": "2017-06-22",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Gaza power plant back on, with help of alliance of old foes",
+      "summary": "Reports partial restart following Egyptian fuel supply.",
+      "url": "https://www.foxnews.com/world/gaza-power-plant-back-on-with-help-of-alliance-of-old-foes.amp",
+      "notes": "Partial restart does not establish sustained availability.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I148-019",
+      "event_date": "2017-06-22",
+      "publication_date": "2017-06-22",
+      "source": "OCHA",
+      "kind": "Institutional monitoring",
+      "title": "Protection of Civilians Report | 13 - 19 June 2017",
+      "summary": "Reports Israeli supply reduction from 120 to 72 MW over June 19–22 and partial local generation restart.",
+      "url": "https://www.ochaopt.org/content/protection-civilians-report-13-19-june-2017",
+      "notes": "Published June 22; includes updates after headline reporting period. GEDCO figures attributed.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-137",
+        "title": "Pre-April 2017 supply by source",
+        "period": "Gaza, pre-April 2017 supply baseline",
+        "created": "June 2017 factsheet; baseline before April",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_fact_sheet_june_2017_english_final.pdf#page=2",
+        "classification": "Contemporary thematic infrastructure map, PDF text inspected",
+        "summary": "Distinguishes electricity sources and infrastructure; not a territorial or property determination.",
+        "uncertainty": "Screenshot failed; geometry, underlying records and reproduction terms not verified.",
+        "rights": "Link only; reuse not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-220",
+        "title": "Mahmoud Abbas — occupation and religion",
+        "date": "2017-05-23",
+        "source": "White House archive",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statements-2/",
+        "classification": "Official interpreted English transcript; policy assertion",
+        "quote": "The problem is not between us and Judaism.",
+        "language": "Arabic (original not acquired); official English interpretation",
+        "summary": "Distinguishes stated conflict with occupation from religion.",
+        "uncertainty": "Actual Arabic wording and conduct not independently audited."
+      },
+      {
+        "id": "QUOTE-221",
+        "title": "Donald Trump — violence and peace",
+        "date": "2017-05-23",
+        "source": "White House archive",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statements-2/",
+        "classification": "Official original English transcript; stated policy",
+        "quote": "Peace can never take root in an environment where violence is tolerated, funded and even rewarded.",
+        "language": "English (original)",
+        "summary": "Public opposition to support for violence.",
+        "uncertainty": "Not evidence of any specific financial transfer; playback not checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-166",
+        "title": "Trump Welcomes Abbas to WH, Hopes for Peace Deal",
+        "date": "2017-05-03",
+        "publication_date": "2017-05-03",
+        "source": "Associated Press verified YouTube channel",
+        "url": "https://www.youtube.com/watch?v=BiqJWDPZPMA",
+        "classification": "Publisher recording catalogue; completeness not established",
+        "summary": "Public White House visit news video; official transcript separately available.",
+        "duration": "Not established",
+        "language": "English / interpretation (transcript; media unverified)",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Playback, duration and completeness not checked."
+      },
+      {
+        "id": "AV-167",
+        "title": "Trump meets with Palestinian leader (Full event)",
+        "date": "2017-05-03",
+        "publication_date": "2017-05-03 (third-party index)",
+        "source": "CNN / Filmot indexed captions",
+        "url": "https://filmot.com/sidebyside/xuRLd8JnV9c/en/en/English/English/Trump%2Bmeets%2Bwith%2BPalestinian%2Bleader%2B%28Full%2Bevent%29",
+        "classification": "Third-party recording catalogue and indexed captions; publisher full-event label not independently authenticated",
+        "summary": "Captions correspond to opening White House remarks.",
+        "duration": "Not established",
+        "language": "English / interpreted Arabic",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Original endpoint, playback, duration, upload date and completeness not independently verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-173",
+        "title": "Hamas 2017 policy document: territorial formula versus recognition",
+        "url": "https://arabic.cnn.com/middle-east/2017/05/02/hamas-policy-document-palestinian-israeli",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Hamas 2017 policy document: territorial formula versus recognition",
+        "support": "CNN Arabic reports 1967-line state formula and continuing rejection of Israeli legitimacy.",
+        "counterevidence": "A revised territorial formula and language differ from 1988; they do not establish recognition or abandonment of violence.",
+        "uncertainty": "Full original Arabic document, implementation and comparison with 1988 charter pending.",
+        "timeline": [
+          {
+            "date": "2017-05-01",
+            "detail": "الوثيقة السياسية الجديدة.. حماس: إسرائيل لا تريدنا \"حركة معتدلة\".. وتل أبيب: يحاولون خداع العالم",
+            "url": "https://arabic.cnn.com/middle-east/2017/05/02/hamas-policy-document-palestinian-israeli"
+          },
+          {
+            "date": "2017-05-07",
+            "detail": "CNN Connect the World — Hamas leadership and policy changes [editorial segment label]",
+            "url": "https://transcripts.cnn.com/show/ctw/date/2017-05-07/segment/01"
+          }
+        ]
+      },
+      {
+        "id": "CASE-174",
+        "title": "Prisoner hunger strike: visitation agreement versus contested negotiations",
+        "url": "https://www.foxnews.com/world/israel-official-870-palestinians-remain-on-hunger-strike",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Prisoner hunger strike: visitation agreement versus contested negotiations",
+        "support": "ICRC health warning and UNSCO suspension statement corroborate the protest and its end.",
+        "counterevidence": "Israeli and Palestinian accounts differ on direct negotiations and concessions.",
+        "uncertainty": "Signed agreement, prison records, medical data and disputed video not verified; contemporary accounts differ on duration.",
+        "timeline": [
+          {
+            "date": "2017-05-01",
+            "detail": "Israel official: 870 Palestinians remain on hunger strike",
+            "url": "https://www.foxnews.com/world/israel-official-870-palestinians-remain-on-hunger-strike"
+          },
+          {
+            "date": "2017-05-09",
+            "detail": "Palestinians stay on hunger strike despite 'snacking' claims",
+            "url": "https://www.foxnews.com/world/palestinians-stay-on-hunger-strike-despite-snacking-claims"
+          },
+          {
+            "date": "2017-05-25",
+            "detail": "Palestinian detainees on hunger strike at risk of irreversible health consequences",
+            "url": "https://blogs.icrc.org/ilot/2017/05/25/palestinian-detainees-on-hunger-strike-at-risk-of-irreversible-health-consequences/"
+          },
+          {
+            "date": "2017-05-27",
+            "detail": "UN Special Coordinator for the Middle East Peace Process on End of Mass Hunger Strike in Israeli Prisons – UNSCO Statement",
+            "url": "https://www.un.org/unispal/document/un-special-coordinator-for-the-middle-east-peace-process-on-end-of-mass-hunger-strike-in-israeli-prisons-unsco-statement/"
+          },
+          {
+            "date": "2017-05-27",
+            "detail": "Palestinian prisoners end hunger strike, Israel says it met none of their demands",
+            "url": "https://www.timesofisrael.com/palestinian-hunger-strike-over-after-deal-reached-with-prisoners/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-175",
+        "title": "Gaza electricity: intra-Palestinian fiscal dispute versus external restrictions",
+        "url": "https://www.foxnews.com/world/israel-to-reduce-gaza-electricity-citing-palestinian-spat",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Gaza electricity: intra-Palestinian fiscal dispute versus external restrictions",
+        "support": "OCHA and AP attribute worsening supply to PA payment cuts, local generation disruption and Israeli supply reduction.",
+        "counterevidence": "Egyptian fuel enabled partial restart; longstanding external restrictions and local governance also affected supply. No single-factor attribution established.",
+        "uncertainty": "Original billing and government orders, supply data and civilian impact audit pending.",
+        "timeline": [
+          {
+            "date": "2017-05-25",
+            "detail": "Israel to reduce Gaza electricity citing Palestinian spat",
+            "url": "https://www.foxnews.com/world/israel-to-reduce-gaza-electricity-citing-palestinian-spat"
+          },
+          {
+            "date": "2017-06-14",
+            "detail": "Statement by the UN Humanitarian Coordinator in the oPt, Robert Piper, on the rapidly deteriorating humanitarian situation in Gaza",
+            "url": "https://www.ochaopt.org/content/statement-un-humanitarian-coordinator-opt-robert-piper-rapidly-deteriorating-humanitarian"
+          },
+          {
+            "date": "2017-06-21",
+            "detail": "Egypt sends fuel to power-starved Gaza, undercuts Abbas",
+            "url": "https://www.foxnews.com/world/egypt-sends-fuel-to-power-starved-gaza-undercuts-abbas"
+          },
+          {
+            "date": "2017-06-22",
+            "detail": "Gaza power plant back on, with help of alliance of old foes",
+            "url": "https://www.foxnews.com/world/gaza-power-plant-back-on-with-help-of-alliance-of-old-foes.amp"
+          },
+          {
+            "date": "2017-06-22",
+            "detail": "Protection of Civilians Report | 13 - 19 June 2017",
+            "url": "https://www.ochaopt.org/content/protection-civilians-report-13-19-june-2017"
+          }
+        ]
+      },
+      {
+        "id": "CASE-176",
+        "title": "Trump–Abbas diplomacy: public positions versus agreed terms",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statement/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Trump–Abbas diplomacy: public positions versus agreed terms",
+        "support": "Official May 3 and May 23 statements endorse negotiations and discuss security and payments.",
+        "counterevidence": "No jointly agreed Israeli–Palestinian terms established by these meetings.",
+        "uncertainty": "Private discussions, later implementation and payment records pending.",
+        "timeline": [
+          {
+            "date": "2017-05-03",
+            "detail": "Remarks by President Trump and President Abbas of the Palestinian Authority in Joint Statement",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statement/"
+          },
+          {
+            "date": "2017-05-23",
+            "detail": "President Trump meets with Abbas in Bethlehem, says 'truly hopeful' for peace deal",
+            "url": "https://abcnews.com/International/president-trump-meet-abbas-bethlehem-visit-yad-vashem/story?id=47560699"
+          },
+          {
+            "date": "2017-05-23",
+            "detail": "Remarks by President Trump and President Abbas of the Palestinian Authority in Joint Statements",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statements-2/"
+          },
+          {
+            "date": "2017-05-23",
+            "detail": "Readout of Meeting Between President Donald J. Trump and President Mahmoud Abbas of the Palestinian Authority",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/readout-meeting-president-donald-j-trump-president-mahmoud-abbas-palestinian-authority-2/"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": "April–June 2017 targeted pass; no April-specific new source, no NBC addition, map screenshot failed, no playback. Direct CNN transcript access restricted; original Hamas document, visitation agreement and energy records unaudited. Dropbox materialization failed; checksum-verified local parent used."
+}
