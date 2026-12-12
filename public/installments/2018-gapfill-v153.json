@@ -1,0 +1,487 @@
+{
+  "edition": "1.53",
+  "period": "2018-04-01–2018-06-30",
+  "records": [
+    {
+      "id": "I152-001",
+      "event_date": "2018-04-06",
+      "publication_date": "2018-04-06",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "At least 8 Palestinians dead in 2nd major mass protest at Gaza fence",
+      "summary": "Contemporary reporting cites Palestinian health officials and Israeli military estimates; continuing demonstrations.",
+      "url": "https://abcnews.com/International/palestinians-gear-gaza-protests-bloody-start/story?id=54279801",
+      "notes": "Preliminary attributed figures; no individual incident adjudication.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-002",
+      "event_date": "2018-04-13",
+      "publication_date": "2018-04-13",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian bulletin",
+      "title": "Humanitarian snapshot: escalation of violence in the Gaza Strip",
+      "summary": "OCHA describes pressure on medical services and requests emergency supplies.",
+      "url": "https://www.ochaopt.org/content/humanitarian-snapshot-escalation-violence-gaza-strip",
+      "notes": "Institutional assessment; preliminary data.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-003",
+      "event_date": "2018-05-10",
+      "publication_date": "2018-05-10",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian bulletin",
+      "title": "Numerous casualties during demonstrations near the perimeter fence in Gaza",
+      "summary": "Reports civilian participation, instances of violent conduct, and concerns regarding force.",
+      "url": "https://www.ochaopt.org/content/numerous-casualties-during-demonstrations-near-perimeter-fence-gaza",
+      "notes": "Individual conduct and legal responsibility require case-level evidence.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-004",
+      "event_date": "2018-05-11",
+      "publication_date": "2018-05-11",
+      "source": "US State Department",
+      "kind": "Official media note",
+      "title": "U.S. Embassy Jerusalem Dedication Ceremony",
+      "summary": "Announces dedication and reiterates that the US does not decide contested territorial boundaries.",
+      "url": "https://2017-2021.state.gov/u-s-embassy-jerusalem-dedication-ceremony/",
+      "notes": "Announcement, not evidence that the ceremony already occurred.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-005",
+      "event_date": "2018-05-14",
+      "publication_date": "2018-05-14",
+      "source": "US State Department",
+      "kind": "Official speech",
+      "title": "Remarks at the Dedication Ceremony of the U.S. Embassy in Jerusalem",
+      "summary": "Deputy Secretary John Sullivan welcomes guests to the new embassy.",
+      "url": "https://2017-2021.state.gov/remarks-at-the-dedication-ceremony-of-the-u-s-embassy-in-jerusalem/index.html",
+      "notes": "Official English text; recording alignment pending.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-006",
+      "event_date": "2018-05-14",
+      "publication_date": "2018-05-14",
+      "source": "US State Department",
+      "kind": "Official statement",
+      "title": "On the Opening of U.S. Embassy Jerusalem",
+      "summary": "Pompeo marks embassy opening and restates stated commitment to peace.",
+      "url": "https://2017-2021.state.gov/on-the-opening-of-u-s-embassy-jerusalem/",
+      "notes": "",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-007",
+      "event_date": "2018-05-14",
+      "publication_date": "2018-05-14",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "Inside Politics — embassy opening and Gaza protests [editorial segment label]",
+      "summary": "Contemporary discussion of competing positions on Jerusalem and final-status negotiations.",
+      "url": "https://prod.transcripts.cnn.com/show/ip/date/2018-05-14/segment/01",
+      "notes": "Indexed transcript; audiovisual alignment pending.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-008",
+      "event_date": "2018-05-14",
+      "publication_date": "2018-05-14",
+      "source": "Fox News",
+      "kind": "Broadcast transcript",
+      "title": "The politics of Trump’s Middle East strategy",
+      "summary": "Panel discusses embassy relocation and US regional policy.",
+      "url": "https://www.foxnews.com/transcript/the-politics-of-trumps-middle-east-strategy",
+      "notes": "Rush transcript; updated May 15.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-009",
+      "event_date": "2018-05-18",
+      "publication_date": "2018-05-18",
+      "source": "UN Human Rights Council",
+      "kind": "Official meeting account",
+      "title": "Human Rights Council Concludes Special Session on the Deteriorating Human Rights Situation in the oPt – Press Release",
+      "summary": "Council votes 29–2–14 to establish a commission of inquiry into alleged violations associated with demonstrations.",
+      "url": "https://www.un.org/unispal/document/human-rights-council-concludes-special-session-on-the-deteriorating-human-rights-situation-in-the-opt-press-release/",
+      "notes": "Mandate, not final findings or a court judgment.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-010",
+      "event_date": "2018-05-31",
+      "publication_date": "2018-05-31",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian bulletin",
+      "title": "Humanitarian snapshot: mass casualties in the context of demonstrations in the Gaza Strip",
+      "summary": "Preliminary cumulative health assessment cites Gaza Ministry of Health; includes some deaths outside demonstrations and unclear circumstances.",
+      "url": "https://www.ochaopt.org/content/humanitarian-snapshot-mass-casualties-context-demonstrations-gaza-strip-5",
+      "notes": "PDF screenshot checked separately; denominator must not be interpreted as exclusively peaceful protest participants.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-011",
+      "event_date": "2018-06-01",
+      "publication_date": "2018-06-01",
+      "source": "UN Security Council",
+      "kind": "Official meeting account",
+      "title": "Amid Middle East Violence, Security Council Fails to Adopt Competing Resolutions on Israeli Force, Hamas Role in Conflict – Press Release",
+      "summary": "Kuwaiti draft failed by US veto (10–1–4); US draft attracted only one affirmative vote.",
+      "url": "https://www.un.org/unispal/document/amid-middle-east-violence-security-council-fails-to-adopt-competing-resolutions-on-israeli-force-hamas-role-in-conflict-press-release/",
+      "notes": "Neither text became an adopted resolution.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-012",
+      "event_date": "2018-06-05",
+      "publication_date": "2018-06-05",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian bulletin",
+      "title": "Overview: May 2018",
+      "summary": "May humanitarian review describes pressure on Gaza health services.",
+      "url": "https://www.ochaopt.org/content/overview-may-2018",
+      "notes": "Retrospective monthly summary; publication date used for ledger.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-013",
+      "event_date": "2018-06-13",
+      "publication_date": "2018-06-13",
+      "source": "UN General Assembly",
+      "kind": "Official meeting account",
+      "title": "General Assembly Adopts Resolution on Protecting Palestinian Civilians Following Rejection of United States Amendment to Condemn Hamas Rocket Fire – Press Release",
+      "summary": "Amendment received 62 yes, 58 no, 42 abstentions but lacked required two-thirds; final resolution adopted 120–8–45.",
+      "url": "https://www.un.org/unispal/document/general-assembly-adopts-resolution-on-protecting-palestinian-civilians-following-rejection-of-united-states-amendment-to-condemn-hamas-rocket-fire-press-release/",
+      "notes": "Official account records a separate procedural challenge. Majority support for amendment is not adoption.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-014",
+      "event_date": "2018-06-13",
+      "publication_date": "2018-06-18",
+      "source": "UN General Assembly",
+      "kind": "Resolution catalogue",
+      "title": "Protection of the Palestinian civilian population : resolution / adopted by the General Assembly",
+      "summary": "A/RES/ES-10/20 adopted June 13, 120–8–45; catalogue publication June 18.",
+      "url": "https://digitallibrary.un.org/record/1630295?ln=en&v=pdf",
+      "notes": "Catalogue checked; full multilingual text not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-015",
+      "event_date": "2018-06-13",
+      "publication_date": "2018-06-13",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "After vote fails to condemn Hamas, Haley calls UN an unserious force for Middle East peace",
+      "summary": "Reports US objections to handling of proposed Hamas amendment.",
+      "url": "https://www.foxnews.com/world/after-vote-fails-to-condemn-hamas-haley-calls-un-an-unserious-force-for-middle-east-peace",
+      "notes": "Lead claims amendment defeated before vote; official UN meeting account records a substantive 62–58–42 vote following rejection of no-action motion. Preserve discrepancy.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-016",
+      "event_date": "2018-06-19",
+      "publication_date": "2018-06-19",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "US withdraws from UN Human Rights Council",
+      "summary": "Reports US withdrawal, longstanding reform demands, and timing following criticism of US immigration policy.",
+      "url": "https://abcnews.com/Politics/us-withdraws-human-rights-council/story?id=56009661",
+      "notes": "Timing does not prove motive.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-017",
+      "event_date": "2018-06-19",
+      "publication_date": "2018-06-19",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "US withdraws from UN Human Rights Council as Haley decries 'cesspool of political bias'",
+      "summary": "Reports Haley’s criticism of Council membership and treatment of Israel.",
+      "url": "https://www.foxnews.com/politics/us-withdraws-from-un-human-rights-council-as-haley-decries-cesspool-of-political-bias",
+      "notes": "Attributed criticism rather than independently proven bias.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-018",
+      "event_date": "2018-06-19",
+      "publication_date": "2018-06-19",
+      "source": "US State Department",
+      "kind": "Official speech",
+      "title": "Remarks on the UN Human Rights Council",
+      "summary": "Pompeo and Haley announce withdrawal and describe US objections to Council practices.",
+      "url": "https://2017-2021.state.gov/remarks-on-the-un-human-rights-council/",
+      "notes": "Original English official transcript.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-019",
+      "event_date": "2018-06-19",
+      "publication_date": "2018-06-19",
+      "source": "NBC News (Euronews syndication)",
+      "kind": "News article",
+      "title": "U.S. to withdraw from U.N. Human Rights Council",
+      "summary": "NBC-attributed preannouncement reporting on planned withdrawal.",
+      "url": "https://www.euronews.com/2018/06/19/u-s-withdraw-u-n-human-rights-council-n884751",
+      "notes": "Syndicated copy credited to Abigail Williams with NBC News Politics; direct NBC blocked by robots.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I152-020",
+      "event_date": "2018-06-20",
+      "publication_date": "2018-06-20",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Newsroom — US withdrawal from Human Rights Council [editorial segment label]",
+      "summary": "Richard Roth reports withdrawal and Haley’s stated criticism of agenda item 7.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2018-06-20/segment/20",
+      "notes": "Indexed transcript, not independently played.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-141",
+        "title": "Gaza humanitarian snapshot — May 31, 2018",
+        "period": "March–May 2018",
+        "created": "2018-05-31",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_snapshot_31_may_2018.pdf",
+        "classification": "Contemporary thematic humanitarian map; visually inspected",
+        "summary": "Illustrates hospitals, crossing operation status and aggregate humanitarian impacts. Not a sovereignty or private-title map.",
+        "uncertainty": "Underlying GIS and health records unaudited; preliminary numbers encompass unclear circumstances and incidents outside demonstrations. PDF uses duplicate double-asterisk footnote marks, although the deaths heading has a single asterisk.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-230",
+        "title": "US State Department — Jerusalem territorial qualification",
+        "date": "2018-05-11",
+        "source": "US State Department",
+        "url": "https://2017-2021.state.gov/u-s-embassy-jerusalem-dedication-ceremony/",
+        "classification": "Official English written statement; stated policy",
+        "quote": "We are not taking a position on final status issues",
+        "language": "English (original written statement)",
+        "summary": "The note explicitly leaves contested boundaries unresolved.",
+        "uncertainty": "Not evidence of mutual agreement or territorial title."
+      },
+      {
+        "id": "QUOTE-231",
+        "title": "Nikki Haley — Human Rights Council withdrawal",
+        "date": "2018-06-19",
+        "source": "US State Department",
+        "url": "https://2017-2021.state.gov/remarks-on-the-un-human-rights-council/",
+        "classification": "Official English transcript; attributed institutional criticism",
+        "quote": "our call for reform was not heeded",
+        "language": "English (original transcript)",
+        "summary": "Haley stated that reform efforts had failed and announced withdrawal.",
+        "uncertainty": "Recording alignment and independent comparative audit of reform claims pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-174",
+        "title": "US embassy opens in Jerusalem | Full ceremony",
+        "date": "2018-05-14",
+        "publication_date": "2018-05-14",
+        "source": "Fox News verified channel",
+        "url": "https://www.youtube.com/watch?v=MISVkrFAiFk",
+        "classification": "Publisher-labelled full ceremony; playback not checked",
+        "summary": "Catalogue describes embassy dedication and remarks by American and Israeli officials.",
+        "duration": "Unknown",
+        "language": "English; other languages unverified",
+        "rights": "Link only; Fox rights not cleared",
+        "uncertainty": "Duration, completeness, actual playback pending."
+      },
+      {
+        "id": "AV-175",
+        "title": "Secretary of State Mike Pompeo and UN Ambassador Nikki Haley joint press availability, at the Department of State",
+        "date": "2018-06-19",
+        "publication_date": "2018-06-19",
+        "source": "DVIDS / US State Department",
+        "url": "https://www.dvidshub.net/video/608622/secretary-state-mike-pompeo-and-un-ambassador-nikki-haley-joint-press-availability-department-state",
+        "classification": "Official video catalogue; playback not checked",
+        "summary": "Joint remarks on US withdrawal from Human Rights Council. Video ID 608622.",
+        "duration": "00:14:32 (catalogue)",
+        "language": "English",
+        "rights": "DVIDS labels public domain; third-party rights not independently audited.",
+        "uncertainty": "Completeness and transcript alignment pending."
+      },
+      {
+        "id": "AV-176",
+        "title": "Resumed Tenth Emergency Special Session",
+        "date": "2018-06-13",
+        "publication_date": "Unknown",
+        "source": "UN General Assembly",
+        "url": "https://www.un.org/en/ga/sessions/emergency10th.shtml",
+        "classification": "Institutional session recording catalogue",
+        "summary": "UN index lists a RealPlayer recording for the June 13 session.",
+        "duration": "2 hours 43 minutes (catalogue)",
+        "language": "Interpretation tracks unverified",
+        "rights": "Link only; reuse not established",
+        "uncertainty": "Legacy player; direct media endpoint, actual playback and completeness unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-188",
+        "title": "Jerusalem embassy: diplomatic implementation versus territorial settlement",
+        "url": "https://2017-2021.state.gov/u-s-embassy-jerusalem-dedication-ceremony/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test whether opening the embassy constituted agreement on sovereignty boundaries.",
+        "support": "Official May 11 note explicitly reserves disputed boundaries; May 14 ceremony confirms relocation.",
+        "counterevidence": "Palestinian and other critics regard the recognition as prejudicing negotiations; diplomatic effects differ from legal title.",
+        "uncertainty": "Compare recognition instruments, land/title documentation and responses; no final-status agreement shown.",
+        "timeline": [
+          {
+            "date": "2018-05-11",
+            "detail": "U.S. Embassy Jerusalem Dedication Ceremony",
+            "url": "https://2017-2021.state.gov/u-s-embassy-jerusalem-dedication-ceremony/"
+          },
+          {
+            "date": "2018-05-14",
+            "detail": "Remarks at the Dedication Ceremony of the U.S. Embassy in Jerusalem",
+            "url": "https://2017-2021.state.gov/remarks-at-the-dedication-ceremony-of-the-u-s-embassy-in-jerusalem/index.html"
+          },
+          {
+            "date": "2018-05-14",
+            "detail": "Inside Politics — embassy opening and Gaza protests [editorial segment label]",
+            "url": "https://prod.transcripts.cnn.com/show/ip/date/2018-05-14/segment/01"
+          }
+        ]
+      },
+      {
+        "id": "CASE-189",
+        "title": "Gaza demonstrations: humanitarian reporting versus individual accountability",
+        "url": "https://abcnews.com/International/palestinians-gear-gaza-protests-bloody-start/story?id=54279801",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate medical outcomes, protests, violent acts, legal standards and individual responsibility.",
+        "support": "OCHA reports medical strain and civilian harm; Council establishes inquiry.",
+        "counterevidence": "Reports also describe violent conduct; this does not justify force against all demonstrators.",
+        "uncertainty": "Acquire individual evidence and subsequent commission findings and Israeli responses; aggregate data not individual adjudications.",
+        "timeline": [
+          {
+            "date": "2018-04-06",
+            "detail": "At least 8 Palestinians dead in 2nd major mass protest at Gaza fence",
+            "url": "https://abcnews.com/International/palestinians-gear-gaza-protests-bloody-start/story?id=54279801"
+          },
+          {
+            "date": "2018-05-10",
+            "detail": "Numerous casualties during demonstrations near the perimeter fence in Gaza",
+            "url": "https://www.ochaopt.org/content/numerous-casualties-during-demonstrations-near-perimeter-fence-gaza"
+          },
+          {
+            "date": "2018-05-18",
+            "detail": "Human Rights Council Concludes Special Session on the Deteriorating Human Rights Situation in the oPt – Press Release",
+            "url": "https://www.un.org/unispal/document/human-rights-council-concludes-special-session-on-the-deteriorating-human-rights-situation-in-the-opt-press-release/"
+          },
+          {
+            "date": "2018-05-31",
+            "detail": "Humanitarian snapshot: mass casualties in the context of demonstrations in the Gaza Strip",
+            "url": "https://www.ochaopt.org/content/humanitarian-snapshot-mass-casualties-context-demonstrations-gaza-strip-5"
+          }
+        ]
+      },
+      {
+        "id": "CASE-190",
+        "title": "UN Gaza votes: procedural outcomes versus institutional bias",
+        "url": "https://www.un.org/unispal/document/amid-middle-east-violence-security-council-fails-to-adopt-competing-resolutions-on-israeli-force-hamas-role-in-conflict-press-release/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test claims that UN voting rules or decisions disproportionately target Israel.",
+        "support": "Kuwait draft vetoed; US draft failed; US amendment in Assembly had plurality of votes cast but not two-thirds.",
+        "counterevidence": "Final resolution and proposed amendment differ in substance; assess full text and consistent application of voting rules.",
+        "uncertainty": "Official press release contradicts Fox lead that amendment never received a vote; original plenary record and comparative procedural audit outstanding.",
+        "timeline": [
+          {
+            "date": "2018-06-01",
+            "detail": "Amid Middle East Violence, Security Council Fails to Adopt Competing Resolutions on Israeli Force, Hamas Role in Conflict – Press Release",
+            "url": "https://www.un.org/unispal/document/amid-middle-east-violence-security-council-fails-to-adopt-competing-resolutions-on-israeli-force-hamas-role-in-conflict-press-release/"
+          },
+          {
+            "date": "2018-06-13",
+            "detail": "General Assembly Adopts Resolution on Protecting Palestinian Civilians Following Rejection of United States Amendment to Condemn Hamas Rocket Fire – Press Release",
+            "url": "https://www.un.org/unispal/document/general-assembly-adopts-resolution-on-protecting-palestinian-civilians-following-rejection-of-united-states-amendment-to-condemn-hamas-rocket-fire-press-release/"
+          },
+          {
+            "date": "2018-06-13",
+            "detail": "Protection of the Palestinian civilian population : resolution / adopted by the General Assembly",
+            "url": "https://digitallibrary.un.org/record/1630295?ln=en&v=pdf"
+          },
+          {
+            "date": "2018-06-13",
+            "detail": "After vote fails to condemn Hamas, Haley calls UN an unserious force for Middle East peace",
+            "url": "https://www.foxnews.com/world/after-vote-fails-to-condemn-hamas-haley-calls-un-an-unserious-force-for-middle-east-peace"
+          }
+        ]
+      },
+      {
+        "id": "CASE-191",
+        "title": "US exit from Human Rights Council: reform demands versus effects",
+        "url": "https://abcnews.com/Politics/us-withdraws-human-rights-council/story?id=56009661",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish stated motives, institutional structure, and policy consequences.",
+        "support": "Official US statement and contemporaneous reporting identify agenda and membership objections.",
+        "counterevidence": "Critics of withdrawal argue engagement better serves rights; contemporaneous US immigration criticism also documented, not causal proof.",
+        "uncertainty": "Compare agenda item 7, resolution types, comparable country situations, membership and reform proposals; no quantitative conclusion yet.",
+        "timeline": [
+          {
+            "date": "2018-06-19",
+            "detail": "US withdraws from UN Human Rights Council",
+            "url": "https://abcnews.com/Politics/us-withdraws-human-rights-council/story?id=56009661"
+          },
+          {
+            "date": "2018-06-19",
+            "detail": "US withdraws from UN Human Rights Council as Haley decries 'cesspool of political bias'",
+            "url": "https://www.foxnews.com/politics/us-withdraws-from-un-human-rights-council-as-haley-decries-cesspool-of-political-bias"
+          },
+          {
+            "date": "2018-06-19",
+            "detail": "Remarks on the UN Human Rights Council",
+            "url": "https://2017-2021.state.gov/remarks-on-the-un-human-rights-council/"
+          },
+          {
+            "date": "2018-06-19",
+            "detail": "U.S. to withdraw from U.N. Human Rights Council",
+            "url": "https://www.euronews.com/2018/06/19/u-s-withdraw-u-n-human-rights-council-n884751"
+          },
+          {
+            "date": "2018-06-20",
+            "detail": "CNN Newsroom — US withdrawal from Human Rights Council [editorial segment label]",
+            "url": "https://transcripts.cnn.com/show/cnr/date/2018-06-20/segment/20"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Selected sources, not comprehensive daily coverage.",
+    "NBC direct domain blocked; syndicated article checked.",
+    "OCHA map visually inspected; recordings not played."
+  ]
+}
