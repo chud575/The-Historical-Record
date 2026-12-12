@@ -1,0 +1,480 @@
+{
+  "edition": "1.60",
+  "period": "2020-01-01–2020-03-31",
+  "records": [
+    {
+      "id": "I159-001",
+      "event_date": "2020-01-27",
+      "publication_date": "2020-01-27",
+      "source": "White House",
+      "kind": "Official transcript",
+      "title": "Remarks by President Trump and Prime Minister Netanyahu of the State of Israel Before Bilateral Meeting",
+      "summary": "Trump previewed the following day’s proposal and said he would also meet Gantz.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-state-israel-bilateral-meeting/",
+      "notes": "Official published English; not a negotiated agreement.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-002",
+      "event_date": "2020-01-28",
+      "publication_date": "2020-01-28",
+      "source": "White House",
+      "kind": "Document catalogue",
+      "title": "Peace to Prosperity Full Plan",
+      "summary": "Catalogue links to the January political and economic proposal.",
+      "url": "https://trumpwhitehouse.archives.gov/media/peace-prosperity-full-plan/",
+      "notes": "Full PDF open failed; indexed sections and map description available. Proposed borders, not enacted.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-003",
+      "event_date": "2020-01-28",
+      "publication_date": "2020-01-28",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Secretary-General Note to Correspondents In Response to US Plan for Middle East",
+      "summary": "UN reaffirmed a negotiated two-state settlement based on pre-1967 lines and applicable resolutions.",
+      "url": "https://www.un.org/unispal/document/secretary-general-note-to-correspondents-in-response-to-us-plan-for-middle-east/",
+      "notes": "Institutional position.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-004",
+      "event_date": "2020-01-29",
+      "publication_date": "2020-01-29",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "CNN Newsroom — peace plan and Palestinian response [editorial segment label]",
+      "summary": "CNN reported Palestinian opposition and described the proposed map.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2020-01-29/segment/18",
+      "notes": "Indexed transcript excerpt; playback pending.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-005",
+      "event_date": "2020-02-01",
+      "publication_date": "2020-02-01",
+      "source": "AFP via Ahram Online",
+      "kind": "News article",
+      "title": "Arab League rejects Trump’s Mideast plan",
+      "summary": "Arab League rejected proposal and reaffirmed support for a state based on pre-1967 lines.",
+      "url": "https://english.ahram.org.eg/NewsPrint/362691.aspx",
+      "notes": "Original resolution not recovered; AFP attributed reporting; announcement of ending relations not proof of implementation.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-006",
+      "event_date": "2020-02-03",
+      "publication_date": "2020-02-03",
+      "source": "OIC via UN archive",
+      "kind": "Official resolution",
+      "title": "Resolution Adopted at OIC Executive Committee Meeting of Foreign Ministers to Discuss Implications of the US Peace Plan",
+      "summary": "OIC rejected US proposal and reiterated its preferred peace framework.",
+      "url": "https://www.un.org/unispal/document/resolution-adopted-at-oic-executive-committee-meeting-of-foreign-ministers-to-discuss-implications-of-the-us-peace-plan/",
+      "notes": "Non-UN document reproduced by UN; reproduction does not establish UN endorsement.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-007",
+      "event_date": "2020-02-11",
+      "publication_date": "2020-02-11",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Palestinian president dismisses Trump’s Mideast peace plan at UN Security Council meeting",
+      "summary": "Abbas rejected proposal and objected to sole US mediation; planned draft vote did not occur.",
+      "url": "https://www.foxnews.com/world/palestinian-president-abbas-un-security-council-middle-east-peace-plan.amp",
+      "notes": "Updated same day; no adopted resolution inferred.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-008",
+      "event_date": "2020-02-11",
+      "publication_date": "2020-02-11",
+      "source": "United Nations",
+      "kind": "Verbatim record catalogue",
+      "title": "The Situation in the Middle East, Including the Palestinian Question – Verbatim Record (S/PV.8717)",
+      "summary": "Meeting catalogue and indexed extracts establish competing positions of Abbas and Danon.",
+      "url": "https://www.un.org/unispal/document/the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record-s-pv-8717/",
+      "notes": "PDF screenshot failed; official English interpretation, Arabic original not aligned.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-009",
+      "event_date": "2020-02-11",
+      "publication_date": "2020-02-12",
+      "source": "Embassy of the State of Palestine",
+      "kind": "Official speech summary",
+      "title": "Briefing: President Abbas Addresses Security Council",
+      "summary": "Palestinian mission summarized objections to annexation, Jerusalem status and the terms of statehood.",
+      "url": "https://palestineembassy.ie/news/briefing-president-abbas-addresses-security-council/",
+      "notes": "Publication Feb 12; institutional summary, not independently verified full speech.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-010",
+      "event_date": "2020-02-11",
+      "publication_date": "2020-02-11",
+      "source": "United Nations",
+      "kind": "Official remarks",
+      "title": "Political Resolution of Israeli-Palestinian Conflict Still Crucial to Sustainable Middle East Peace, Secretary-General Stresses in Security Council",
+      "summary": "Guterres called for political resolution of the conflict.",
+      "url": "https://www.un.org/unispal/document/un-secretary-generals-remarks-at-security-council-briefing-on-the-middle-east/",
+      "notes": "SG/SM/19969.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-011",
+      "event_date": "2020-02-12",
+      "publication_date": "2020-02-13",
+      "source": "ABC Australia (not US ABC News)",
+      "kind": "News article",
+      "title": "UN report names 112 companies doing business with Israeli settlements in the West Bank",
+      "summary": "Reported release of OHCHR business database and responses.",
+      "url": "https://www.abc.net.au/news/2020-02-13/un-report-lists-companies-dealing-with-israeli-settlements/11961444",
+      "notes": "Australian ABC, not a principal US network. Local publication Feb 13.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-012",
+      "event_date": "2020-02-12",
+      "publication_date": "2020-02-28",
+      "source": "OHCHR / UN Digital Library",
+      "kind": "Report catalogue",
+      "title": "Database of all business enterprises involved in the activities detailed in paragraph 96 [shortened catalogue title]",
+      "summary": "A/HRC/43/71 identified 112 entities under the HRC mandate; advance version released Feb 12.",
+      "url": "https://digitallibrary.un.org/record/3872338?ln=en",
+      "notes": "Formal distribution Feb 28; methodology is factual reasonable-grounds assessment, not legal judgment.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-013",
+      "event_date": "2020-03-02",
+      "publication_date": "2020-03-02",
+      "source": "NBC News (syndicated by Euronews)",
+      "kind": "News article",
+      "title": "Netanyahu pulls ahead but remains one seat shy of governing majority, exit poll suggests",
+      "summary": "NBC-attributed report described preliminary exit polling.",
+      "url": "https://www.euronews.com/2020/03/02/netanyahu-pulls-ahead-rival-remains-one-seat-shy-governing-majority-n1147251",
+      "notes": "Exit poll forecast 37 Likud seats; final result 36. Not direct NBC publisher page.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-014",
+      "event_date": "2020-03-02",
+      "publication_date": "2020-03-02",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "Connect the World — Israeli election [editorial segment label]",
+      "summary": "CNN reported third election in under a year and caretaker status.",
+      "url": "https://prod.transcripts.cnn.com/show/ctw/date/2020-03-02/segment/01",
+      "notes": "Rush transcript; playback pending; includes attributed claim about edited campaign footage.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-015",
+      "event_date": "2020-03-02",
+      "publication_date": "2020-03-10",
+      "source": "Israel Central Elections Committee",
+      "kind": "Official election results",
+      "title": "National results of the elections for the 23rd Knesset [translated label]",
+      "summary": "Final results: Likud 36 seats (1,352,449 votes), Blue and White 33 (1,220,381), Joint List 15 (581,507); turnout 71.52%.",
+      "url": "https://votes23.bechirot.gov.il/nationalresults",
+      "notes": "Original Hebrew table checked via indexed text; formal publication March 10 per official historical index.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-016",
+      "event_date": "2020-03-05",
+      "publication_date": "2020-03-05",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "Palestinian premier, with emergency powers, shuts down country for one month over corona",
+      "summary": "Shtayyeh announced closures and movement limits following Abbas’s emergency decree.",
+      "url": "https://english.wafa.ps/page.aspx?id=ctGcj9a115309634715actGcj9",
+      "notes": "State news report; closures begin March 6; original decree not obtained.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-017",
+      "event_date": "2020-03-16",
+      "publication_date": "2020-03-16",
+      "source": "Times of Israel",
+      "kind": "News article",
+      "title": "Tasked by president, Gantz says he’s aiming for ‘patriotic government’ in days",
+      "summary": "Rivlin formally granted Gantz mandate to form a government.",
+      "url": "https://www.timesofisrael.com/accepting-task-of-forming-government-gantz-says-hell-work-to-form-one-in-days/",
+      "notes": "March 15 announcement distinct from March 16 ceremony; mandate not coalition formation.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-018",
+      "event_date": "2020-03-19",
+      "publication_date": "2020-03-19",
+      "source": "OCHA",
+      "kind": "Situation report",
+      "title": "Protection of Civilians Report | 3 - 16 March 2020",
+      "summary": "Report includes COVID-19 response in West Bank and absence of detected Gaza cases as of March 19.",
+      "url": "https://www.ochaopt.org/poc/3-16-march-2020",
+      "notes": "Report publication/event date used; epidemiological snapshot not exhaustive.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-019",
+      "event_date": "2020-03-22",
+      "publication_date": "2020-03-22",
+      "source": "Palestinian Prime Minister Office",
+      "kind": "Official statement",
+      "title": "PM Shtayyeh Announces Set of New Precautionary Measures Against Spread of COVID-19",
+      "summary": "Announced strict movement and home quarantine rules under March 5 decree.",
+      "url": "https://pmo.pna.ps/en/Article/4958/PM-Shtayyeh-Announces-Set-of-New-Precautionary-Measures-Against-Spread-of-COVID-19",
+      "notes": "Official published English; original Arabic and implementation audit pending.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-020",
+      "event_date": "2020-03-24",
+      "publication_date": "2020-03-24",
+      "source": "OCHA",
+      "kind": "Situation report",
+      "title": "COVID-19 Emergency Situation Report 1 (as of 1200 hrs, 24 March 2020)",
+      "summary": "Reported first detected Gaza cases, quarantine conditions and West Bank restrictions; also reported Israeli–Palestinian arrangements for workers.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-1",
+      "notes": "Attributed operational report; no independent clinical data audit.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I159-021",
+      "event_date": "2020-03-26",
+      "publication_date": "2020-03-26",
+      "source": "Washington Post",
+      "kind": "News article",
+      "title": "Israel takes step toward emergency government as Gantz is elected parliament speaker",
+      "summary": "Knesset elected Gantz speaker during emergency government talks; Blue and White alliance split.",
+      "url": "https://www.washingtonpost.com/world/middle_east/israel-takes-step-toward-emergency-government-as-gantz-is-elected-parliament-speaker/2020/03/26/1f9dbb80-6f6f-11ea-a156-0048b62cdb51_story.html",
+      "notes": "A prospective coalition is not yet a formed government.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-149",
+        "title": "Vision for Peace — Conceptual Map: A Future State of Palestine",
+        "period": "2020-01-28",
+        "created": "2020-01-28 (proposal release)",
+        "source": "US White House",
+        "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/01/Peace-to-Prosperity-0120.pdf#page=46",
+        "classification": "Contemporary proposed territorial configuration; indexed map description",
+        "summary": "Conceptual proposed Palestinian territories and links; not enacted sovereignty, property ownership or current military control.",
+        "uncertainty": "Full PDF and screenshot failed. Geometry not measured. Commons map file history documents recoloring on Feb 26; do not treat latest Commons image as unchanged original. https://commons.wikimedia.org/wiki/File%3ATrump_Peace_Plan_Map.jpg",
+        "rights": "Link only; US federal work generally public domain in US; third-party components and other jurisdictions not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-246",
+        "title": "Donald Trump — conceptual map and conditions",
+        "date": "2020-01-28",
+        "source": "White House",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-state-israel-joint-statements/",
+        "classification": "Official English published remarks; policy statement",
+        "quote": "when the conditions for statehood are met",
+        "language": "English original published transcript",
+        "summary": "Trump described prospective Palestinian statehood and a joint US-Israeli mapping committee.",
+        "uncertainty": "Delivery alignment pending; not proof of Palestinian acceptance."
+      },
+      {
+        "id": "QUOTE-247",
+        "title": "Mahmoud Abbas — opposition and peaceful resistance",
+        "date": "2020-02-11",
+        "source": "UN Security Council S/PV.8717",
+        "url": "https://www.un.org/unispal/wp-content/uploads/2020/02/S.PV_.8717.pdf#page=8",
+        "classification": "Official English interpretation in indexed verbatim record",
+        "quote": "We will fight using peaceful, popular resistance.",
+        "language": "Arabic speech; official English interpretation",
+        "summary": "Abbas stated opposition to the US plan and pledged peaceful resistance; a stated position, not verification of all conduct.",
+        "uncertainty": "Original Arabic and delivery alignment not audited; screenshot failed."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-195",
+        "title": "President Donald Trump Unveils Controversial New Plan For Middle East Peace | NBC Nightly News",
+        "date": "2020-01-28",
+        "publication_date": "2020-01-28",
+        "source": "NBC News verified channel",
+        "url": "https://www.youtube.com/watch?v=lirLauWm5ZA",
+        "classification": "Recording catalogue; edited news coverage",
+        "summary": "Coverage of peace proposal or subsequent Security Council debate.",
+        "duration": "Unknown",
+        "language": "English catalogue; speech languages/interpretation vary",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not tested."
+      },
+      {
+        "id": "AV-196",
+        "title": "Trump unveils Middle East plan that was swiftly rejected by Palestinians",
+        "date": "2020-01-28",
+        "publication_date": "2020-01-28",
+        "source": "CNN verified channel",
+        "url": "https://www.youtube.com/watch?v=n7_qxCf0xQU",
+        "classification": "Recording catalogue; edited news coverage",
+        "summary": "Coverage of peace proposal or subsequent Security Council debate.",
+        "duration": "Unknown",
+        "language": "English catalogue; speech languages/interpretation vary",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not tested."
+      },
+      {
+        "id": "AV-197",
+        "title": "Security Council meeting 8717 — US Peace Proposal",
+        "date": "2020-02-11",
+        "publication_date": "Unknown (catalogue date 2020-02-11)",
+        "source": "UN institutional webcast catalogue",
+        "url": "https://www.un.org/unispal/document/the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record-s-pv-8717/",
+        "classification": "Recording catalogue; multi-speaker institutional meeting listing",
+        "summary": "Coverage of peace proposal or subsequent Security Council debate.",
+        "duration": "Unknown",
+        "language": "English catalogue; speech languages/interpretation vary",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not tested."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-212",
+        "title": "2020 Peace to Prosperity: conditional statehood versus sovereignty",
+        "url": "https://trumpwhitehouse.archives.gov/media/peace-prosperity-full-plan/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish a detailed proposal, bilateral agreement, territory, security authority and refugee rights.",
+        "support": "US proposal offered prospective Palestinian statehood, investment and transport connections; Israeli leaders supported negotiations on the framework.",
+        "counterevidence": "Palestinian leaders rejected territorial fragmentation, annexation and terms of Jerusalem and refugees; UN reaffirmed its prior framework. Rejection of this specific plan is not evidence of rejection of all negotiated settlements.",
+        "uncertainty": "Original PDF full audit and map geometry outstanding; no signed agreement.",
+        "timeline": [
+          {
+            "date": "2020-01-28",
+            "detail": "Plan announced",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-state-israel-joint-statements/"
+          },
+          {
+            "date": "2020-02-03",
+            "detail": "OIC rejects proposal",
+            "url": "https://www.un.org/unispal/document/resolution-adopted-at-oic-executive-committee-meeting-of-foreign-ministers-to-discuss-implications-of-the-us-peace-plan/"
+          },
+          {
+            "date": "2020-02-11",
+            "detail": "UN debate",
+            "url": "https://www.un.org/unispal/document/the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record-s-pv-8717/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-213",
+        "title": "Settlement business database: factual listing versus legal liability",
+        "url": "https://digitallibrary.un.org/record/3872338?ln=en",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare institutional mandate, evidentiary threshold and legal liability.",
+        "support": "OHCHR assessed specified activities under HRC resolution 31/36 and identified 112 entities.",
+        "counterevidence": "The methodology expressly disclaims a judicial or quasi-judicial process; listing does not independently establish legal liability. Israeli objections require primary-source acquisition.",
+        "uncertainty": "Advance release Feb 12 versus formal distribution Feb 28; company responses and later changes require audit.",
+        "timeline": [
+          {
+            "date": "2020-02-12",
+            "detail": "Advance release",
+            "url": "https://digitallibrary.un.org/record/3872338?ln=en"
+          },
+          {
+            "date": "2020-02-28",
+            "detail": "Formal UN distribution",
+            "url": "https://digitallibrary.un.org/record/3872338?ln=en"
+          },
+          {
+            "date": "2023-06-30",
+            "detail": "Later update (retrospective context)",
+            "url": "https://www.un.org/unispal/document/updated-database-of-business-ohchr2023/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-214",
+        "title": "March election: plurality versus coalition mandate",
+        "url": "https://votes23.bechirot.gov.il/nationalresults",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate provisional projections, final results, parliamentary recommendation and coalition formation.",
+        "support": "Likud won 36 seats and Blue and White 33; Joint List 15.",
+        "counterevidence": "Gantz received the mandate on March 16 despite Likud plurality; speaker election on March 26 did not establish a government.",
+        "uncertainty": "Original legal instruments and full coalition negotiation records not recovered.",
+        "timeline": [
+          {
+            "date": "2020-03-02",
+            "detail": "Election",
+            "url": "https://votes23.bechirot.gov.il/nationalresults"
+          },
+          {
+            "date": "2020-03-16",
+            "detail": "Gantz mandate",
+            "url": "https://www.timesofisrael.com/accepting-task-of-forming-government-gantz-says-hell-work-to-form-one-in-days/"
+          },
+          {
+            "date": "2020-03-26",
+            "detail": "Speaker election",
+            "url": "https://www.washingtonpost.com/world/middle_east/israel-takes-step-toward-emergency-government-as-gantz-is-elected-parliament-speaker/2020/03/26/1f9dbb80-6f6f-11ea-a156-0048b62cdb51_story.html"
+          }
+        ]
+      },
+      {
+        "id": "CASE-215",
+        "title": "COVID-19: public health restrictions versus pre-existing access constraints",
+        "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-1",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish pandemic-specific measures from existing Israeli, Egyptian and Palestinian restrictions and health responsibilities.",
+        "support": "PA issued emergency restrictions; OCHA documented worker accommodation arrangements between authorities.",
+        "counterevidence": "OCHA also documented hospital access limitations, precarious quarantine and funding shortfall; cooperation does not establish adequate protection or settle legal obligations.",
+        "uncertainty": "Original orders, clinical data, individual accounts and implementation not independently audited.",
+        "timeline": [
+          {
+            "date": "2020-03-05",
+            "detail": "Emergency decree reported",
+            "url": "https://english.wafa.ps/page.aspx?id=ctGcj9a115309634715actGcj9"
+          },
+          {
+            "date": "2020-03-22",
+            "detail": "Stricter movement restrictions",
+            "url": "https://pmo.pna.ps/en/Article/4958/PM-Shtayyeh-Announces-Set-of-New-Precautionary-Measures-Against-Spread-of-COVID-19"
+          },
+          {
+            "date": "2020-03-24",
+            "detail": "OCHA report",
+            "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-1"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted 2020 Q1 enrichment; not exhaustive. Existing ABC US, Fox, NBC catalogue and CNN peace-plan records retained. Indexed source excerpts; PDF screenshot verification failed for plan and S/PV.8717. Original Arabic and playback not audited.",
+    "OHCHR advance release Feb 12 versus formal distribution Feb 28; Australian ABC is not US ABC. March 2 election exit polling is not final result. WAFA emergency coverage corroborated by official PM statement and OCHA.",
+    "Map source is proposed territory; Commons derivative recolored on Feb 26. No inference of actual sovereignty or property title."
+  ]
+}
