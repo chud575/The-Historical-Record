@@ -1,0 +1,305 @@
+{
+  "edition": "1.61",
+  "period": "2020-04-01–2020-06-30",
+  "records": [
+    {
+      "id": "I160-001",
+      "event_date": "2020-04-20",
+      "publication_date": "2020-04-20",
+      "source": "Euronews",
+      "kind": "News article",
+      "title": "Coronavirus: Israel PM Benjamin Netanyahu creates 'emergency' unity government with opposition",
+      "summary": "Netanyahu and Gantz announced a coalition agreement during the pandemic, ending the immediate prospect of a fourth election.",
+      "url": "https://www.euronews.com/2020/04/20/coronavirus-israel-pm-benjamin-netanyahu-creates-emergency-unity-government-with-oppositio",
+      "notes": "Announcement, not swearing-in.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-002",
+      "event_date": "2020-04-20",
+      "publication_date": "2020-04-20",
+      "source": "Axios",
+      "kind": "News article",
+      "title": "Israel's Netanyahu, Gantz agree to form emergency coalition government",
+      "summary": "The reported agreement provided for an 18-month rotation and permitted annexation deliberations from July 1, subject to US agreement.",
+      "url": "https://www.axios.com/2020/04/20/netanyahu-gantz-israel-emergency-government",
+      "notes": "Reported agreement terms; original signed Hebrew document not recovered.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-003",
+      "event_date": "2020-04-20",
+      "publication_date": "2020-04-21",
+      "source": "ABC Australia / AP",
+      "kind": "News article",
+      "title": "Benjamin Netanyahu to remain in power in Israel after formation of coalition government with Benny Gantz",
+      "summary": "The agreement envisaged a rotating premiership; Gantz expressed reservations about annexation without broad international support.",
+      "url": "https://www.abc.net.au/news/2020-04-21/netanyahu-remains-israel-pm-forms-coalition-gantz/12167692",
+      "notes": "Australian ABC, not US ABC; publication date Australian local time.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-004",
+      "event_date": "2020-05-14",
+      "publication_date": "2020-05-14",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel's Netanyahu, Gantz postpone swearing-in of new unity government, again",
+      "summary": "The ceremony was delayed until May 17 amid reported disputes over cabinet appointments.",
+      "url": "https://www.foxnews.com/world/israel-netanyahu-gantz-postpone-unity-government-swearing-in",
+      "notes": "Reported reasons attributed to Reuters; not a new coalition agreement.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-005",
+      "event_date": "2020-05-17",
+      "publication_date": "2020-05-20",
+      "source": "UNSCO",
+      "kind": "Official briefing",
+      "title": "Security Council Briefing on the situation in the Middle East, including the Palestinian question (As delivered by SC Mladenov)",
+      "summary": "Mladenov confirmed the coalition had been sworn in three days earlier, and stressed cooperation during the pandemic.",
+      "url": "https://unsco.unmissions.org/en/node/14208",
+      "notes": "Event date inferred explicitly from May 20 briefing; official institutional statement.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-006",
+      "event_date": "2020-05-19",
+      "publication_date": "2020-05-19",
+      "source": "Axios",
+      "kind": "News article",
+      "title": "Palestinian president says all agreements with U.S. and Israel void due to annexation plans",
+      "summary": "Abbas announced that the Palestinian leadership considered itself released from agreements with Israel and the US, including security commitments.",
+      "url": "https://www.axios.com/2020/05/19/abbas-palestinian-west-bank-annexation-israel",
+      "notes": "Declaration and implementation distinguished; reported English translation.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-007",
+      "event_date": "2020-05-20",
+      "publication_date": "2020-05-20",
+      "source": "UN Security Council",
+      "kind": "Meeting account",
+      "title": "Israel’s Threat of Partial West Bank Annexation Will Deal “Devastating Blow” to Two-State Solution, Middle East Coordinator Warns Security Council",
+      "summary": "UN coordinator warned against unilateral annexation; participants discussed the Palestinian decision to end cooperation.",
+      "url": "https://www.un.org/unispal/document/israels-threat-of-partial-west-bank-annexation-will-deal-devastating-blow-to-two-state-solution-middle-east-coordinator-warns-security-council-press-release-sc-14192/",
+      "notes": "Institutional press account, SC/14192; not full verbatim record.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-008",
+      "event_date": "2020-06-18",
+      "publication_date": "2020-06-18",
+      "source": "UN Secretary-General",
+      "kind": "Official report",
+      "title": "Implementation of Security Council Resolution 2334 – Report of the Secretary-General (S/2020/555)",
+      "summary": "Quarterly report covers March 21 to June 4; describes settlement activity, violence, cooperation changes and annexation plans.",
+      "url": "https://www.un.org/unispal/document/implementation-of-security-council-resolution-2334-report-of-the-secretary-general-s-2020-555/",
+      "notes": "Document date, not all underlying incident dates. PDF text retrieved; screenshot failed.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-009",
+      "event_date": "2020-06-24",
+      "publication_date": "2020-06-24",
+      "source": "UN Secretary-General",
+      "kind": "Official remarks",
+      "title": "Briefing Security Council, Secretary-General Calls on Israel to Renounce West Bank Annexation Plans",
+      "summary": "Guterres urged Israel to abandon the proposal and both parties to return to negotiations.",
+      "url": "https://www.un.org/unispal/document/briefing-security-council-secretary-general-calls-on-israel-to-renounce-west-bank-annexation-plans-press-release-sg-sm-20141/",
+      "notes": "SG/SM/20141 published remarks; media release, not official verbatim meeting record.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-010",
+      "event_date": "2020-06-24",
+      "publication_date": "2020-06-24",
+      "source": "UNSCO",
+      "kind": "Official briefing",
+      "title": "Security Council Briefing on the Situation in the Middle East, Reporting on UNSCR 2334 (As delivered by Special Coordinator Mladenov)",
+      "summary": "Mladenov presented the fourteenth implementation report and reiterated concern over the prospect of annexation.",
+      "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-reporting-on-unscr-2334-10",
+      "notes": "As-delivered label from publisher; no audio alignment.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-011",
+      "event_date": "2020-06-24",
+      "publication_date": "2020-06-24",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "President Abbas: Annexation means Israel have to assume full responsibility for occupied lands",
+      "summary": "Abbas told the Arab Parliament virtual meeting that annexation would require Israel to assume occupation responsibilities.",
+      "url": "https://english.wafa.ps/Pages/Details/102978",
+      "notes": "Official Palestinian news agency; attributed position; Arabic delivery not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I160-012",
+      "event_date": "2020-06-29",
+      "publication_date": "2020-06-29",
+      "source": "OHCHR",
+      "kind": "Official statement",
+      "title": "UN High Commissioner for Human Rights Urges Israel to Halt West Bank Annexation Plans, Warning “Shockwaves Will Last for Decades”",
+      "summary": "Bachelet opposed annexation and warned of potential effects on movement, rights and regional stability.",
+      "url": "https://www.un.org/unispal/document/un-high-commissioner-for-human-rights-urges-israel-to-halt-west-bank-annexation-plans-warning-shockwaves-will-last-for-decades/",
+      "notes": "Forecast and legal assessment, not observed effects of a completed annexation.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-150",
+        "title": "West Bank Access Restrictions | June 2020",
+        "period": "2020-06",
+        "created": "2020-06-25 (Canadian institutional catalogue); OCHA publication 2020-07-09",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/content/west-bank-access-restrictions-june-2020",
+        "classification": "Contemporary thematic access map; catalogue verified",
+        "summary": "Access restrictions, not a sovereignty or cadastral map. Publication falls in next quarter.",
+        "uncertainty": "Original PDF retrieval and screenshot failed; geometry not audited. Commons copy has later date and 2021 compression revision: https://commons.wikimedia.org/wiki/File%3AWest_Bank_Access_Restrictions_June_2020.pdf",
+        "rights": "Link only; Commons labels derivative public domain; original third-party layers not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-248",
+        "title": "Mahmoud Abbas — agreements declaration",
+        "date": "2020-05-19",
+        "source": "Axios; UN report S/2020/555",
+        "url": "https://www.axios.com/2020/05/19/abbas-palestinian-west-bank-annexation-israel",
+        "classification": "Reported English translation; corroborated institutional report",
+        "quote": "including the security ones",
+        "language": "Arabic speech; English reporting",
+        "summary": "Abbas declared the Palestinian leadership released from obligations in response to the annexation proposal.",
+        "uncertainty": "Original Arabic and complete recording not audited; declaration is not a legal adjudication."
+      },
+      {
+        "id": "QUOTE-249",
+        "title": "António Guterres — call to abandon annexation plans",
+        "date": "2020-06-24",
+        "source": "UN Secretary-General",
+        "url": "https://www.un.org/unispal/document/briefing-security-council-secretary-general-calls-on-israel-to-renounce-west-bank-annexation-plans-press-release-sg-sm-20141/",
+        "classification": "Official English published remarks",
+        "quote": "I call on the Israeli Government to abandon its annexation plans.",
+        "language": "English published remarks",
+        "summary": "Opposed prospective annexation and urged renewed negotiations.",
+        "uncertainty": "Actual delivery and video alignment not checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-198",
+        "title": "Security Council VTC on Middle East, implementation of resolution 2334 (2016)",
+        "date": "2020-06-24",
+        "publication_date": "Unknown",
+        "source": "UN institutional event listing",
+        "url": "https://www.un.org/unispal/event/security-council-vtc-on-middle-east-implementation-of-resolution-2334-2016/",
+        "classification": "Webcast event listing only; recording acquisition lead",
+        "summary": "Event listing advertises UN Web TV; permanent recording not confirmed.",
+        "duration": "Unknown; scheduled window not actual runtime",
+        "language": "English catalogue; speech languages vary",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Recording URL, playback, completeness and upload date not established."
+      },
+      {
+        "id": "AV-199",
+        "title": "UN chief slams Israel's West Bank annexation plan",
+        "date": "2020-06-24",
+        "publication_date": "2020-06-24",
+        "source": "Al Jazeera English",
+        "url": "https://www.youtube.com/watch?v=EjKKp0bznn8",
+        "classification": "Verified-channel news video catalogue; not full session",
+        "summary": "Edited news coverage of diplomatic opposition and protests.",
+        "duration": "Unknown",
+        "language": "English catalogue",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Playback and transcript alignment not tested."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-216",
+        "title": "Coalition agreement: proposed rotation versus government formation",
+        "url": "https://www.axios.com/2020/04/20/netanyahu-gantz-israel-emergency-government",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish a coalition agreement, cabinet swearing-in and future rotation.",
+        "support": "Parties announced a power-sharing agreement April 20 citing the pandemic; new cabinet sworn in May 17.",
+        "counterevidence": "Ceremony was postponed; prospective rotation did not establish future transfer of power. Original coalition text and court ruling remain outstanding.",
+        "uncertainty": "Signed Hebrew agreement not retrieved.",
+        "timeline": [
+          {
+            "date": "2020-04-20",
+            "detail": "Netanyahu and Gantz announced a coalition agreement during the pandemic, ending the immediate prospect of a fourth election.",
+            "url": "https://www.euronews.com/2020/04/20/coronavirus-israel-pm-benjamin-netanyahu-creates-emergency-unity-government-with-oppositio"
+          },
+          {
+            "date": "2020-05-14",
+            "detail": "The ceremony was delayed until May 17 amid reported disputes over cabinet appointments.",
+            "url": "https://www.foxnews.com/world/israel-netanyahu-gantz-postpone-unity-government-swearing-in"
+          },
+          {
+            "date": "2020-05-17",
+            "detail": "Mladenov confirmed the coalition had been sworn in three days earlier, and stressed cooperation during the pandemic.",
+            "url": "https://unsco.unmissions.org/en/node/14208"
+          }
+        ]
+      },
+      {
+        "id": "CASE-217",
+        "title": "Annexation and suspended cooperation: competing diplomatic and humanitarian claims",
+        "url": "https://www.un.org/unispal/document/briefing-security-council-secretary-general-calls-on-israel-to-renounce-west-bank-annexation-plans-press-release-sg-sm-20141/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate conditional Israeli plans, Palestinian declaration, actual coordination and duties under international law.",
+        "support": "Coalition agreement reportedly provided for July deliberations with US agreement; supporters framed territorial policy as a security and diplomatic objective.",
+        "counterevidence": "UN and Palestinian authorities opposed unilateral annexation; July OCHA follow-up described disruption to medical referrals after PA ended coordination. No completed annexation established in this quarter.",
+        "uncertainty": "Original signed instruments, actual administrative directives, patient-level data and comparative Jordanian annexation analysis remain outstanding.",
+        "timeline": [
+          {
+            "date": "2020-04-20",
+            "detail": "The reported agreement provided for an 18-month rotation and permitted annexation deliberations from July 1, subject to US agreement.",
+            "url": "https://www.axios.com/2020/04/20/netanyahu-gantz-israel-emergency-government"
+          },
+          {
+            "date": "2020-05-19",
+            "detail": "Abbas announced that the Palestinian leadership considered itself released from agreements with Israel and the US, including security commitments.",
+            "url": "https://www.axios.com/2020/05/19/abbas-palestinian-west-bank-annexation-israel"
+          },
+          {
+            "date": "2020-05-20",
+            "detail": "UN coordinator warned against unilateral annexation; participants discussed the Palestinian decision to end cooperation.",
+            "url": "https://www.un.org/unispal/document/israels-threat-of-partial-west-bank-annexation-will-deal-devastating-blow-to-two-state-solution-middle-east-coordinator-warns-security-council-press-release-sc-14192/"
+          },
+          {
+            "date": "2020-06-24",
+            "detail": "Guterres urged Israel to abandon the proposal and both parties to return to negotiations.",
+            "url": "https://www.un.org/unispal/document/briefing-security-council-secretary-general-calls-on-israel-to-renounce-west-bank-annexation-plans-press-release-sg-sm-20141/"
+          },
+          {
+            "date": "2020-07-20",
+            "detail": "OCHA follow-up documents medical referral disruption (outside quarter)",
+            "url": "https://www.ochaopt.org/content/end-palestinian-authority-coordination-israel-response-annexation-threat-decision-already"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted April–June 2020 research, not exhaustive. Fox News authenticated; NBC and US ABC searches did not yield new verified items; CNN access blocked. Australian ABC is separate.",
+    "OCHA map catalogue checked; original PDF and UN report screenshot failed. AV entries are catalogue leads; no playback, original Arabic or Hebrew audit.",
+    "Dropbox v18 materialization failed; existing prior local archive used."
+  ]
+}
