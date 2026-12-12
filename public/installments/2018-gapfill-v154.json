@@ -1,0 +1,443 @@
+{
+  "edition": "1.54",
+  "period": "2018-07-01–2018-09-30",
+  "records": [
+    {
+      "id": "I153-001",
+      "event_date": "2018-07-16",
+      "publication_date": "2018-07-16",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Contentious bill defines Israel as Jewish nation-state",
+      "summary": "Reports committee deliberation, objections from critics and the president, and revisions to proposed wording.",
+      "url": "https://www.foxnews.com/world/contentious-bill-defines-israel-as-jewish-nation-state",
+      "notes": "Draft not enacted text.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-002",
+      "event_date": "2018-07-19",
+      "publication_date": "2018-07-19",
+      "source": "Knesset",
+      "kind": "Primary document",
+      "title": "Full text of Basic Law: Israel as the Nation State of the Jewish People",
+      "summary": "The enacted law reserves national self-determination to Jews, gives Arabic special status with a preservation clause, and encourages Jewish settlement.",
+      "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/Pr13978_pg.aspx",
+      "notes": "Contemporary unofficial English translation. Hebrew text separately checked.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-003",
+      "event_date": "2018-07-26",
+      "publication_date": "2020-05-13",
+      "source": "Knesset",
+      "kind": "Primary document",
+      "title": "חוק-יסוד: ישראל – מדינת הלאום של העם היהודי",
+      "summary": "Hebrew text of the Basic Law. Footnote identifies official publication on July 26, distinct from passage July 19.",
+      "url": "https://m.knesset.gov.il/Activity/Legislation/Documents/yesod18.pdf",
+      "notes": "Both pages visually checked; consolidated copy updated May 13, 2020, not original gazette scan.",
+      "language": "Hebrew",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-004",
+      "event_date": "2018-08-04",
+      "publication_date": "2018-08-04",
+      "source": "Reuters via Investing.com",
+      "kind": "News article",
+      "title": "Israeli Druze rally against new nation-state law",
+      "summary": "Druze and other Israelis protested the law; government defended its national identity provisions.",
+      "url": "https://www.investing.com/news/world-news/israeli-druze-rally-against-new-nationstate-law-1560466",
+      "notes": "Contemporary syndicated report; participant count not independently audited.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-005",
+      "event_date": "2018-08-08",
+      "publication_date": "2018-08-08",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Druze army vets campaign against Israel's Jewish state law",
+      "summary": "Profiles Druze veterans organizing against the law and reports supporters’ defense.",
+      "url": "https://www.foxnews.com/world/druze-army-vets-campaign-against-israels-jewish-state-law",
+      "notes": "Report date; previous rally August 4.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-006",
+      "event_date": "2018-08-09",
+      "publication_date": "2018-08-09",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Newsroom — Gaza escalation [editorial segment label]",
+      "summary": "Reports renewed hostilities and stalled ceasefire efforts, citing opposing official sources.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2018-08-09/segment/20",
+      "notes": "Indexed transcript; no playback or independent incident verification.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-007",
+      "event_date": "2018-08-10",
+      "publication_date": "2018-08-10",
+      "source": "CNN",
+      "kind": "Broadcast transcript",
+      "title": "CNN Newsroom — disputed Gaza ceasefire [editorial segment label]",
+      "summary": "Diplomatic source reported ceasefire; Israeli official denied an agreement; Hamas had not commented at broadcast time.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2018-08-10/segment/20",
+      "notes": "Anonymous-source claim, not verified agreement text.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-008",
+      "event_date": "2018-08-10",
+      "publication_date": "2018-08-10",
+      "source": "OCHA oPt",
+      "kind": "Humanitarian report",
+      "title": "Gaza Crossings’ Operations Status: Monthly Update — July 2018",
+      "summary": "Reports 12,294 Rafah crossing movements and tightened goods restrictions since July 9.",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_july_2018.pdf",
+      "notes": "Report date; PDF internal title says March 2017, visible pages July 2018. Map screenshot failed. Movements are not unique people.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-009",
+      "event_date": "2018-08-31",
+      "publication_date": "2018-08-31",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "US cuts nearly $300 million in aid for Palestinian refugees",
+      "summary": "Reports US decision to stop additional UNRWA contributions.",
+      "url": "https://www.foxnews.com/politics/us-cuts-nearly-300-million-in-aid-for-palestinian-refugees",
+      "notes": "Funding announcement, not recipient-level audit.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-010",
+      "event_date": "2018-08-31",
+      "publication_date": "2018-08-31",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Secretary-General Regrets US Decision Providing No Further Funding to UNRWA",
+      "summary": "Secretary-General defended agency services and called for replacement funding.",
+      "url": "https://www.un.org/unispal/document/secretary-general-regrets-us-decision-providing-no-further-funding-to-unrwa-statement/",
+      "notes": "Media statement, not official meeting record.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-011",
+      "event_date": "2018-09-01",
+      "publication_date": "2018-09-01",
+      "source": "UNRWA",
+      "kind": "Official statement",
+      "title": "Open letter from UNRWA Commissioner-General to Palestine Refugees and UNRWA Staff",
+      "summary": "Commissioner-General rejected US rationale and pledged continuing operations.",
+      "url": "https://www.unrwa.org/news-reports/official-statements/open-letter-unrwa-commissioner-general-palestine-refugees-and",
+      "notes": "Agency position, not audited implementation.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-012",
+      "event_date": "2018-09-10",
+      "publication_date": "2018-09-10",
+      "source": "US State Department",
+      "kind": "Official statement",
+      "title": "Closure of the PLO Office in Washington",
+      "summary": "Announced closure decision, citing negotiations and ICC concerns.",
+      "url": "https://2017-2021.state.gov/closure-of-the-plo-office-in-washington/",
+      "notes": "Rationale is attributed; actual closure date not verified.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-013",
+      "event_date": "2018-09-10",
+      "publication_date": "2018-09-10",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Trump administration shutting down Palestinian office in Washington DC",
+      "summary": "Reports decision and Palestinian rejection; effective date unclear in report.",
+      "url": "https://abcnews.com/Politics/trump-administration-shutting-palestinian-office-washington-dc/story?id=57728300",
+      "notes": "Contemporary account.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-014",
+      "event_date": "2018-09-10",
+      "publication_date": "2018-09-10",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Trump administration closing PLO mission in Washington",
+      "summary": "Reports administration rationale regarding diplomacy and ICC proceedings.",
+      "url": "https://www.foxnews.com/politics/trump-administration-closing-plo-mission-in-washington.amp",
+      "notes": "AMP publisher page; no conclusion on merits of ICC allegations.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-015",
+      "event_date": "2018-09-27",
+      "publication_date": "2018-09-27",
+      "source": "United Nations",
+      "kind": "Meeting summary",
+      "title": "General Assembly General Debate (10th and 11th Meetings) – Press Release (GA/12068) (Excerpts)",
+      "summary": "Summarizes Abbas’s opposition to Nation-State Law and Netanyahu’s rejection of apartheid allegation.",
+      "url": "https://www.un.org/unispal/document/general-assembly-general-debate-10th-and-11th-meetings-press-release-ga12068-excerpts/",
+      "notes": "Institutional summary, not verbatim record.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-016",
+      "event_date": "2018-09-27",
+      "publication_date": "2018-09-27",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "President Abbas at UN calls on US to rescind decisions on Jerusalem, refugees",
+      "summary": "Abbas urged reversal of US decisions and compliance with prior agreements.",
+      "url": "https://english.wafa.ps/page.aspx?id=13hgtSa103087222689a13hgtS",
+      "notes": "English attributed report; original Arabic alignment outstanding.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I153-017",
+      "event_date": "2018-09-27",
+      "publication_date": "2018-09-27",
+      "source": "United Nations",
+      "kind": "Speech catalogue",
+      "title": "Record #3792778",
+      "summary": "Catalogue identifies Netanyahu’s address, meeting A/73/PV.10.",
+      "url": "https://digitallibrary.un.org/record/3792778",
+      "notes": "Catalogue label, not speech headline.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-142",
+        "title": "Gaza crossings’ operations status — July 2018",
+        "period": "July 2018",
+        "created": "2018-08-10",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_july_2018.pdf",
+        "classification": "Contemporary thematic access map; extracted text checked",
+        "summary": "Legend separates armistice line, international boundary and open/closed crossings. Data are crossing movements, not persons; source cites Gaza Ministry of National Economy, UNRWA, UNSCO and Paltrade.",
+        "uncertainty": "PDF metadata title says March 2017; visible page text says July 2018. Screenshot failed; geometry and underlying data unaudited. No determination of sovereignty or title.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-232",
+        "title": "Knesset — Basic Law section 1(c)",
+        "date": "2018-07-19",
+        "source": "Knesset",
+        "url": "https://m.knesset.gov.il/Activity/Legislation/Documents/yesod18.pdf",
+        "classification": "Enacted legal wording; original Hebrew visually verified",
+        "quote": "מימוש הזכות להגדרה עצמית לאומית במדינת ישראל ייחודי לעם היהודי.",
+        "language": "Hebrew; English translation in summary",
+        "summary": "Translation: Exercise of the right to national self-determination in the State of Israel is exclusive to the Jewish people. Contemporary unofficial English translation corroborates. Adoption July 19; gazette publication July 26.",
+        "uncertainty": "2020 consolidated copy; legal effects and constitutional interpretation separate from text."
+      },
+      {
+        "id": "QUOTE-233",
+        "title": "Heather Nauert — UNRWA funding decision",
+        "date": "2018-08-31",
+        "source": "US State Department",
+        "url": "https://2017-2021.state.gov/on-u-s-assistance-to-unrwa/",
+        "classification": "Official policy statement; original English text checked",
+        "quote": "the United States will not make additional contributions to UNRWA.",
+        "language": "English",
+        "summary": "Announcement after January contribution; Fox News and UNRWA response corroborate decision, not its rationale.",
+        "uncertainty": "No recipient-level audit or financial reconciliation."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-177",
+        "title": "Palestine - President Addresses General Debate, 73rd Session",
+        "date": "2018-09-27",
+        "publication_date": "2018-09-27",
+        "source": "United Nations verified channel",
+        "url": "https://www.youtube.com/watch?v=sltw8cQIacw",
+        "classification": "Publisher recording catalogue; actual playback unverified",
+        "summary": "Institutional address catalogue",
+        "duration": "Unverified",
+        "language": "Arabic speech; interpretation availability unverified",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-178",
+        "title": "Israel - Prime Minister Addresses General Debate, 73rd Session",
+        "date": "2018-09-27",
+        "publication_date": "2018-09-27",
+        "source": "United Nations verified channel",
+        "url": "https://www.youtube.com/watch?v=HTugN3Wtb28",
+        "classification": "Publisher recording catalogue; actual playback unverified",
+        "summary": "Institutional address catalogue",
+        "duration": "Unverified",
+        "language": "English speech",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-179",
+        "title": "US shutting down the PLO office in Washington",
+        "date": "2018-09-10",
+        "publication_date": "2018-09-10",
+        "source": "ABC News",
+        "url": "https://abcnews.com/video/57731610/",
+        "classification": "Publisher recording catalogue; actual playback unverified",
+        "summary": "Publisher video concerning Bolton’s closure remarks; not labelled full speech.",
+        "duration": "Unverified",
+        "language": "English",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-192",
+        "title": "Nation-State Basic Law: collective self-determination versus equality",
+        "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/Pr13978_pg.aspx",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish national identity, individual rights, land policy and legal apartheid elements.",
+        "support": "Section 1(c) restricts national self-determination; section 7 promotes Jewish settlement; Druze veterans objected.",
+        "counterevidence": "Supporters argue the law codifies national identity without removing individual rights; section 4 preserves prior practical Arabic status. These claims require examination of enforcement.",
+        "uncertainty": "Audit other Basic Laws, later court interpretation, access to housing and land, and distinct legal regimes in occupied territory; no verdict from statute alone.",
+        "timeline": [
+          {
+            "date": "2018-07-19",
+            "detail": "Full text of Basic Law: Israel as the Nation State of the Jewish People",
+            "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/Pr13978_pg.aspx"
+          },
+          {
+            "date": "2018-07-26",
+            "detail": "חוק-יסוד: ישראל – מדינת הלאום של העם היהודי",
+            "url": "https://m.knesset.gov.il/Activity/Legislation/Documents/yesod18.pdf"
+          },
+          {
+            "date": "2018-08-04",
+            "detail": "Israeli Druze rally against new nation-state law",
+            "url": "https://www.investing.com/news/world-news/israeli-druze-rally-against-new-nationstate-law-1560466"
+          },
+          {
+            "date": "2018-08-08",
+            "detail": "Druze army vets campaign against Israel's Jewish state law",
+            "url": "https://www.foxnews.com/world/druze-army-vets-campaign-against-israels-jewish-state-law"
+          },
+          {
+            "date": "2018-09-27",
+            "detail": "General Assembly General Debate (10th and 11th Meetings) – Press Release (GA/12068) (Excerpts)",
+            "url": "https://www.un.org/unispal/document/general-assembly-general-debate-10th-and-11th-meetings-press-release-ga12068-excerpts/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-193",
+        "title": "Gaza ceasefire: mediated de-escalation versus confirmed agreement",
+        "url": "https://transcripts.cnn.com/show/cnr/date/2018-08-09/segment/20",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate press reports, parties’ statements, actual cessation and crossing access.",
+        "support": "CNN reported third-party mediation and a diplomatic-source ceasefire claim.",
+        "counterevidence": "Israeli official denied an agreement; Hamas had not commented in the cited report.",
+        "uncertainty": "Original terms and subsequent compliance not established; no inference from silence.",
+        "timeline": [
+          {
+            "date": "2018-08-09",
+            "detail": "CNN Newsroom — Gaza escalation [editorial segment label]",
+            "url": "https://transcripts.cnn.com/show/cnr/date/2018-08-09/segment/20"
+          },
+          {
+            "date": "2018-08-10",
+            "detail": "CNN Newsroom — disputed Gaza ceasefire [editorial segment label]",
+            "url": "https://transcripts.cnn.com/show/cnr/date/2018-08-10/segment/20"
+          },
+          {
+            "date": "2018-08-10",
+            "detail": "Gaza Crossings’ Operations Status: Monthly Update — July 2018",
+            "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_july_2018.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-194",
+        "title": "UNRWA termination: financial reform versus humanitarian impact",
+        "url": "https://www.foxnews.com/politics/us-cuts-nearly-300-million-in-aid-for-palestinian-refugees",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish cancellation of future contributions, donor burden, service outcomes and ultimate recipients.",
+        "support": "US argued cost-sharing and beneficiary model were unsustainable.",
+        "counterevidence": "UN and UNRWA defended services and sought new donors; agency pledged continuity.",
+        "uncertainty": "Audit actual disbursements, budget gaps, eligibility and independent evaluations. No inference of diversion from funding amounts alone.",
+        "timeline": [
+          {
+            "date": "2018-08-31",
+            "detail": "US cuts nearly $300 million in aid for Palestinian refugees",
+            "url": "https://www.foxnews.com/politics/us-cuts-nearly-300-million-in-aid-for-palestinian-refugees"
+          },
+          {
+            "date": "2018-08-31",
+            "detail": "Secretary-General Regrets US Decision Providing No Further Funding to UNRWA",
+            "url": "https://www.un.org/unispal/document/secretary-general-regrets-us-decision-providing-no-further-funding-to-unrwa-statement/"
+          },
+          {
+            "date": "2018-09-01",
+            "detail": "Open letter from UNRWA Commissioner-General to Palestine Refugees and UNRWA Staff",
+            "url": "https://www.unrwa.org/news-reports/official-statements/open-letter-unrwa-commissioner-general-palestine-refugees-and"
+          }
+        ]
+      },
+      {
+        "id": "CASE-195",
+        "title": "PLO office closure: negotiating pressure versus diplomatic access",
+        "url": "https://2017-2021.state.gov/closure-of-the-plo-office-in-washington/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate decision, actual closure, negotiation conditions and ICC jurisdiction.",
+        "support": "State Department cited lack of direct negotiations and concerns over Palestinian ICC activity.",
+        "counterevidence": "Palestinian representatives argued the US had undermined mediation through prior policy decisions.",
+        "uncertainty": "Original waiver and notice, effective date, and subsequent negotiation evidence outstanding.",
+        "timeline": [
+          {
+            "date": "2018-09-10",
+            "detail": "Closure of the PLO Office in Washington",
+            "url": "https://2017-2021.state.gov/closure-of-the-plo-office-in-washington/"
+          },
+          {
+            "date": "2018-09-10",
+            "detail": "Trump administration shutting down Palestinian office in Washington DC",
+            "url": "https://abcnews.com/Politics/trump-administration-shutting-palestinian-office-washington-dc/story?id=57728300"
+          },
+          {
+            "date": "2018-09-10",
+            "detail": "Trump administration closing PLO mission in Washington",
+            "url": "https://www.foxnews.com/politics/trump-administration-closing-plo-mission-in-washington.amp"
+          },
+          {
+            "date": "2018-09-27",
+            "detail": "President Abbas at UN calls on US to rescind decisions on Jerusalem, refugees",
+            "url": "https://english.wafa.ps/page.aspx?id=13hgtSa103087222689a13hgtS"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Selected sources, not comprehensive daily coverage.",
+    "Hebrew law PDF visually inspected; OCHA map screenshot failed. No direct NBC record newly authenticated.",
+    "No audiovisual playback or full original Arabic verification. Existing UNRWA decision, ABC Nation-State article and CRS analysis retained."
+  ]
+}
