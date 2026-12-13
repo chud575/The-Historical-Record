@@ -1,0 +1,418 @@
+{
+  "edition": "1.74",
+  "period": "2023-04-01–2023-06-30",
+  "records": [
+    {
+      "id": "I173-001",
+      "event_date": "2023-04-05",
+      "publication_date": "2023-04-05",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Israeli police clash with Palestinians inside Al-Aqsa Mosque",
+      "summary": "NBC correspondent reports on clashes during Ramadan and Passover.",
+      "url": "https://www.youtube.com/watch?v=mGgpJnL6yWI",
+      "notes": "Official verified channel metadata; duration and playback not checked.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-002",
+      "event_date": "2023-04-05",
+      "publication_date": "2023-04-05",
+      "source": "CNN",
+      "kind": "Rush transcript index",
+      "title": "CNN Newsroom — Israeli Police Storm Al-Aqsa Mosque (segment label)",
+      "summary": "Indexed programme transcript covers police action and arrests in Jerusalem.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2023-04-05/segment/11",
+      "notes": "Search-index excerpt only; direct access restricted; heading is one segment of a multi-topic broadcast.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-003",
+      "event_date": "2023-04-05",
+      "publication_date": "2023-04-05",
+      "source": "UNSCO",
+      "kind": "Official statement",
+      "title": "Statement by UN Special Coordinator for the Middle East Peace Process, Tor Wennesland, on the Situation in Jerusalem",
+      "summary": "Wennesland criticized apparent police mistreatment and use of fireworks and stones inside the mosque; urged preservation of the holy-site arrangements.",
+      "url": "https://unsco.unmissions.org/en/node/14283",
+      "notes": "Attributed official assessment; exact conduct and individual responsibility not adjudicated.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-004",
+      "event_date": "2023-05-12",
+      "publication_date": "2023-05-12",
+      "source": "Fox News",
+      "kind": "Video catalogue",
+      "title": "Gaza militants fire rockets into Israel, ceasefire talks collapse",
+      "summary": "Edited news report on the failure of negotiations at that point.",
+      "url": "https://www.foxnews.com/video/6327298792112",
+      "notes": "Catalogue duration 1:44; next-day agreement superseded the negotiating situation; no playback audit.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-005",
+      "event_date": "2023-05-13",
+      "publication_date": "2023-05-13",
+      "source": "US Department of State",
+      "kind": "Official statement",
+      "title": "Welcoming Ceasefire Agreement in Israel and Gaza",
+      "summary": "Matthew Miller welcomed the agreement, credited Egyptian mediation and Qatari de-escalation efforts, and urged supplies to Gaza.",
+      "url": "https://2021-2025.state.gov/welcoming-ceasefire-agreement-in-israel-and-gaza/",
+      "notes": "Official diplomatic position; not signed ceasefire instrument.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-006",
+      "event_date": "2023-05-13",
+      "publication_date": "2023-05-13",
+      "source": "Reuters / Investing.com",
+      "kind": "News article",
+      "title": "Israel and Palestinian Islamic Jihad agree Gaza truce",
+      "summary": "Reuters reported that an Egyptian-mediated truce had entered into effect.",
+      "url": "https://www.investing.com/news/world-news/israel-strikes-gaza-palestinians-fire-rockets-as-truce-bid-lingers-3081691",
+      "notes": "Wire syndication; article updated May 13; not independently verified agreement text.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-007",
+      "event_date": "2023-05-21",
+      "publication_date": "2023-05-21",
+      "source": "US Department of State",
+      "kind": "Official statement",
+      "title": "Settlements in the West Bank",
+      "summary": "US objected to the order permitting permanent Israeli presence at Homesh, citing private Palestinian land and earlier diplomatic commitments; also criticized a holy-site visit.",
+      "url": "https://2021-2025.state.gov/settlements-in-the-west-bank/",
+      "notes": "Underlying Israeli order, original title records and diplomatic undertakings not inspected.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-008",
+      "event_date": "2023-05-22",
+      "publication_date": "2023-05-25",
+      "source": "OCHA",
+      "kind": "Official humanitarian statement",
+      "title": "Palestinian community compelled to relocate amid Israeli settlement practices",
+      "summary": "OCHA reported that Ein Samiya residents began leaving on May 22, citing settler violence; it also described demolitions and reduced grazing access.",
+      "url": "https://www.ochaopt.org/content/palestinian-community-compelled-relocate-amid-israeli-settlement-practices",
+      "notes": "Statement issued May 25; attribution to residents and humanitarian coordinator. Legal characterization and individual testimony not independently audited.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-009",
+      "event_date": "2023-05-26",
+      "publication_date": "2023-05-26",
+      "source": "OCHA",
+      "kind": "Map catalogue",
+      "title": "West Bank Access Restrictions | May 2023",
+      "summary": "Contemporary thematic access map catalogue with administrative and movement categories.",
+      "url": "https://www.ochaopt.org/content/west-bank-access-restrictions-may-2023",
+      "notes": "Indexed PDF text reviewed; direct PDF open and screenshot failed; geometry not visually verified.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-010",
+      "event_date": "2023-06-02",
+      "publication_date": "2023-06-02",
+      "source": "OCHA",
+      "kind": "Humanitarian monitoring report",
+      "title": "Protection of Civilians Report | 16-29 May 2023",
+      "summary": "OCHA reported displacement from demolitions and changes at Homesh during the reporting period.",
+      "url": "https://www.ochaopt.org/poc/16-29-may-2023",
+      "notes": "Publication date rather than individual event date; attributed monitoring report; underlying records pending.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-011",
+      "event_date": "2023-06-18",
+      "publication_date": "2023-06-18",
+      "source": "Axios",
+      "kind": "News article",
+      "title": "Israel moves to expedite West Bank settlement building ahead of U.S. official’s visit",
+      "summary": "Reported cabinet changes to the approval procedure and Palestinian decision to boycott an economic meeting.",
+      "url": "https://www.axios.com/2023/06/18/israel-west-bank-settlements-biden-admin-tensions-smotrich",
+      "notes": "Updated article; cabinet text and implementation records not inspected.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-012",
+      "event_date": "2023-06-18",
+      "publication_date": "2023-06-19",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Alarmed by New Decision on Settlements, Secretary-General Urges Israeli Government to Cease Such Activities in OPT – Statement (SG/SM/21847)",
+      "summary": "Secretary-General objected to changes in settlement planning and anticipated approvals, calling for compliance with earlier commitments.",
+      "url": "https://www.un.org/unispal/document/unsg-statement-sg-sm-21847/",
+      "notes": "Statement dated June 19; cabinet decision June 18; prospective figures not final approvals.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-013",
+      "event_date": "2023-06-26",
+      "publication_date": "2023-06-26",
+      "source": "Fox News",
+      "kind": "AP syndicated news article",
+      "title": "Israeli government approves Jewish housing plan in West Bank despite US criticism",
+      "summary": "AP reported that thousands of housing units advanced at different planning stages; construction timing remained unclear.",
+      "url": "https://www.foxnews.com/world/israels-government-approves-jewish-housing-plan-west-bank-despite-us-criticism",
+      "notes": "Fox is host, AP author; not independent Fox reporting or evidence of completed homes.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-014",
+      "event_date": "2023-06-26",
+      "publication_date": "2023-06-26",
+      "source": "US Department of State",
+      "kind": "Official briefing transcript",
+      "title": "Department Press Briefing - June 26, 2023",
+      "summary": "Spokesperson objected to settlement planning changes and called for fulfillment of Aqaba and Sharm commitments.",
+      "url": "https://2021-2025.state.gov/briefings/department-press-briefing-june-26-2023/",
+      "notes": "Questioner and spokesperson cite differing approximate totals; neither establishes completed construction.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-015",
+      "event_date": "2023-06-27",
+      "publication_date": "2023-06-27",
+      "source": "UNSCO",
+      "kind": "Official briefing",
+      "title": "Security Council Briefing on the Situation in the Middle East, Reporting on UNSCR 2334 (As delivered by UN Special Coordinator Wennesland)",
+      "summary": "Wennesland addressed June planning changes and reported advancement of more than 5,500 units, also condemning violence against civilians and incitement.",
+      "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-reporting-on-unscr-2334-0",
+      "notes": "Written reporting period March 14–June 14; later oral update separately covers June developments. Original planning files not audited.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I173-016",
+      "event_date": "2023-06-27",
+      "publication_date": "2023-06-27",
+      "source": "UN Web TV",
+      "kind": "Video catalogue",
+      "title": "Lana Nusseibeh (UAE, SC President) on Middle East - Security Council Media Stakeout",
+      "summary": "Council president delivers press elements following Middle East meeting.",
+      "url": "https://webtv.un.org/en/asset/k18/k18gca0tpo",
+      "notes": "Catalogue 3:36, original English; not full council debate; playback unverified.",
+      "language": "English",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-164",
+        "title": "West Bank Access Restrictions — May 2023",
+        "period": "May 2023",
+        "created": "2023-05-26",
+        "source": "OCHA oPt Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/Westbank_A0_2023_final-min_0.pdf#page=1",
+        "classification": "Contemporary thematic map; catalogue and indexed PDF text only",
+        "summary": "Legend differentiates barrier completion, movement obstacles, Israeli settlement development, military zones and Oslo administrative areas. Indexed text states 710 km of barrier route, 64% built. Base data: OCHA, PCBS, Peace Now.",
+        "uncertainty": "December 2022 OCHA fact sheet used about 713 km and 65%; reconcile route revisions and methods before inferring changes. Screenshot failed. No cadastral or sovereignty inference.",
+        "rights": "Indexed map text requires express reference to United Nations OCHA oPt for reproduction or use. Link only; verify original rights notice before reuse."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-274",
+        "title": "Tor Wennesland — historic holy-site status quo",
+        "date": "2023-04-05",
+        "source": "UNSCO",
+        "url": "https://unsco.unmissions.org/en/node/14283",
+        "classification": "Official published English statement",
+        "quote": "The historic status quo of the Holy Sites must be upheld",
+        "language": "English published original; spoken delivery not established",
+        "summary": "Appeal for preservation of holy-site arrangements and Jordan’s special role; criticized conduct by both police and Palestinians.",
+        "uncertainty": "Not a judicial interpretation of sovereignty or the exact terms of the status quo."
+      },
+      {
+        "id": "QUOTE-275",
+        "title": "Yvonne Helle — Ein Samiya displacement",
+        "date": "2023-05-25",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/content/palestinian-community-compelled-relocate-amid-israeli-settlement-practices",
+        "classification": "Official humanitarian statement; attributed assessment",
+        "quote": "These families are not leaving by choice",
+        "language": "English published text; residents’ original words not supplied",
+        "summary": "Acting humanitarian coordinator described a coercive environment affecting the community.",
+        "uncertainty": "Primary resident interviews, Israeli response, title and enforcement files outstanding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-230",
+        "title": "Israeli police clash with Palestinians inside Al-Aqsa Mosque",
+        "date": "2023-04-05",
+        "publication_date": "2023-04-05",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=mGgpJnL6yWI",
+        "classification": "Broadcaster or institutional catalogue; playback unverified",
+        "summary": "Edited network report, not unedited incident footage.",
+        "duration": "Unknown",
+        "language": "English catalogue; audio unverified",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not checked."
+      },
+      {
+        "id": "AV-231",
+        "title": "Gaza militants fire rockets into Israel, ceasefire talks collapse",
+        "date": "2023-05-12",
+        "publication_date": "2023-05-12",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/6327298792112",
+        "classification": "Broadcaster or institutional catalogue; playback unverified",
+        "summary": "Edited news report preceding May 13 agreement.",
+        "duration": "1:44 (catalogue)",
+        "language": "English catalogue; audio unverified",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not checked."
+      },
+      {
+        "id": "AV-232",
+        "title": "Lana Nusseibeh (UAE, SC President) on Middle East - Security Council Media Stakeout",
+        "date": "2023-06-27",
+        "publication_date": "2023-06-27",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k18/k18gca0tpo",
+        "classification": "Broadcaster or institutional catalogue; playback unverified",
+        "summary": "Institutional stakeout, not full meeting.",
+        "duration": "3:36 (catalogue)",
+        "language": "English original listed in catalogue; playback unverified",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-257",
+        "title": "Jerusalem holy sites: security rationale versus freedom of worship",
+        "url": "https://unsco.unmissions.org/en/node/14283",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test the justification and proportionality of police action separately from competing sovereignty claims.",
+        "support": "Police alleged disorder inside the mosque; Wennesland also objected to use of fireworks and stones.",
+        "counterevidence": "Wennesland condemned apparent mistreatment and called for peaceful worship; ABC reported police action and arrests. Jordan’s custodial role is not a determination of title.",
+        "uncertainty": "Full original footage, police instructions, detainee testimony and applicable holy-site arrangements require review.",
+        "timeline": [
+          {
+            "date": "2023-04-05",
+            "detail": "UN statement",
+            "url": "https://unsco.unmissions.org/en/node/14283"
+          },
+          {
+            "date": "2023-04-05",
+            "detail": "NBC edited report",
+            "url": "https://www.youtube.com/watch?v=mGgpJnL6yWI"
+          },
+          {
+            "date": "2023-05-21",
+            "detail": "US statement on holy sites and Homesh",
+            "url": "https://2021-2025.state.gov/settlements-in-the-west-bank/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-258",
+        "title": "May Gaza truce: negotiations versus implementation",
+        "url": "https://2021-2025.state.gov/welcoming-ceasefire-agreement-in-israel-and-gaza/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish a reported negotiating setback from a subsequently agreed truce and recovery.",
+        "support": "Fox May 12 reported talks collapsing; US and Reuters May 13 documented the later truce.",
+        "counterevidence": "OCHA’s May 16 publication (report cutoff May 15) records reopening steps and continued humanitarian needs; ceasefire does not resolve wider conflict.",
+        "uncertainty": "Signed terms, compliance monitoring and damage audits remain outstanding.",
+        "timeline": [
+          {
+            "date": "2023-05-12",
+            "detail": "Negotiating setback reported",
+            "url": "https://www.foxnews.com/video/6327298792112"
+          },
+          {
+            "date": "2023-05-13",
+            "detail": "US welcomes ceasefire",
+            "url": "https://2021-2025.state.gov/welcoming-ceasefire-agreement-in-israel-and-gaza/"
+          },
+          {
+            "date": "2023-05-15",
+            "detail": "OCHA assessment cutoff; published May 16",
+            "url": "https://www.ochaopt.org/content/flash-update-5-15-may-2023"
+          }
+        ]
+      },
+      {
+        "id": "CASE-259",
+        "title": "Ein Samiya: departure versus coercive displacement",
+        "url": "https://www.ochaopt.org/content/palestinian-community-compelled-relocate-amid-israeli-settlement-practices",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test whether departure was voluntary, coerced or legally attributable to specific actors.",
+        "support": "OCHA describes residents citing settler violence, repeated demolitions and reduced grazing access.",
+        "counterevidence": "Independent resident testimony, official Israeli explanation and enforcement/land records are not yet acquired; absence of those sources does not negate the documented report.",
+        "uncertainty": "Specific causal responsibility and legal elements of forcible transfer require independent investigation.",
+        "timeline": [
+          {
+            "date": "2023-05-22",
+            "detail": "Reported beginning of departure",
+            "url": "https://www.ochaopt.org/content/palestinian-community-compelled-relocate-amid-israeli-settlement-practices"
+          },
+          {
+            "date": "2023-05-25",
+            "detail": "OCHA statement published",
+            "url": "https://www.ochaopt.org/content/palestinian-community-compelled-relocate-amid-israeli-settlement-practices"
+          },
+          {
+            "date": "2023-05-26",
+            "detail": "Regional access-map catalogue",
+            "url": "https://www.ochaopt.org/content/west-bank-access-restrictions-may-2023"
+          }
+        ]
+      },
+      {
+        "id": "CASE-260",
+        "title": "Settlement planning: June approvals versus Aqaba commitments",
+        "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-reporting-on-unscr-2334-0",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare time-limited diplomatic commitments with dated administrative actions.",
+        "support": "June 18 decision changes planning approval procedures; June 26 advancement reported by AP and UN. US and UN called for compliance with prior commitments.",
+        "counterevidence": "Approval stages are distinct from final tenders and construction. March–June UN written report ends June 14; June 27 oral update covers later decisions.",
+        "uncertainty": "Original cabinet resolution, unit-level dates, prior agenda and Israeli legal interpretation outstanding; cannot count all units as completed homes.",
+        "timeline": [
+          {
+            "date": "2023-02-26",
+            "detail": "Aqaba communiqué",
+            "url": "https://2021-2025.state.gov/aqaba-joint-communique/"
+          },
+          {
+            "date": "2023-06-18",
+            "detail": "Planning changes reported",
+            "url": "https://www.axios.com/2023/06/18/israel-west-bank-settlements-biden-admin-tensions-smotrich"
+          },
+          {
+            "date": "2023-06-26",
+            "detail": "AP report on planning advancement",
+            "url": "https://www.foxnews.com/world/israels-government-approves-jewish-housing-plan-west-bank-despite-us-criticism"
+          },
+          {
+            "date": "2023-06-27",
+            "detail": "UN oral briefing",
+            "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-reporting-on-unscr-2334-0"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "April–June 2023 targeted gapfill; ABC April 5 article and prior May OCHA sources retained. May 15 OCHA cutoff versus May 16 publication, and May 19 publication of May 2–15 report noted; inherited records unchanged. Map direct retrieval and screenshot failed; catalogue and indexed text only. No audiovisual playback, signed terms, land records, or complete legal audit. No final printable edition."
+  ]
+}
