@@ -1,0 +1,886 @@
+{
+  "edition": "1.94",
+  "period": "2025-04 (with February backfill)",
+  "records": [
+    {
+      "id": "I193-001",
+      "event_date": "2025-02-28",
+      "publication_date": "2025-02-28",
+      "source": "Israel / ICJ",
+      "kind": "Written submission",
+      "title": "Statement of the State of Israel pursuant to the Court’s order of 23 December 2024 relating to the advisory proceedings initiated by General Assembly resolution 79/232",
+      "summary": "Israel argued that the referral was biased, questioned UNRWA neutrality and asserted alternative agencies could deliver assistance.",
+      "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/196/196-20250228-wri-22-00-en.pdf",
+      "notes": "Filing date from ICJ filename and deadline; written argument, not judicial determination. Extracted text checked; screenshot failed; annexes not audited.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-002",
+      "event_date": "2025-04-08",
+      "publication_date": "2025-04-08",
+      "source": "UN OCHA / UN archive",
+      "kind": "Institutional statement",
+      "title": "OCHA calls for reopening of Gaza crossings to cargo and aid",
+      "summary": "OCHA reported that crossing closures since March 2 prevented incoming humanitarian and commercial supplies. It said nutrition screening had declined relative to February.",
+      "url": "https://www.un.org/unispal/en/document/ocha-calls-for-reopening-of-gaza-crossings-to-cargo-and-aid",
+      "notes": "Separate briefing from OCHA situation update; institutional account.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-003",
+      "event_date": "2025-04-09",
+      "publication_date": "2025-04-09",
+      "source": "ICJ / UN archive",
+      "kind": "Court announcement",
+      "title": "Public hearings to be held from Monday 28 April to Friday 2 May 2025 – Obligations of Israel in relation to the Presence and Activities of the United Nations, Other International Organizations and Third States in and in relation to the Occupied Palestinian Territory (Request for Advisory Opinion)",
+      "summary": "The court announced oral hearings; 40 states and four international organizations had expressed intent to participate.",
+      "url": "https://www.un.org/unispal/document/public-hearings-timeline-icj-09april2025/",
+      "notes": "Schedule announcement, not actual attendance or judgment; revised schedule subsequently issued.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-004",
+      "event_date": "2025-04-18",
+      "publication_date": "2025-04-18",
+      "source": "NBC News (third-party index)",
+      "kind": "Article acquisition lead",
+      "title": "Aid groups describe dire conditions in Gaza as Israel says there is no shortage of aid",
+      "summary": "Index attributes the report to NBC and describes divergent Israeli and aid-agency accounts of supply availability and diversion.",
+      "url": "https://my.headtopics.com/news/aid-groups-describe-dire-conditions-in-gaza-as-israel-says-68122460",
+      "notes": "Date displayed by third-party index; original NBC URL and publication timestamp not authenticated.",
+      "language": "English (published)",
+      "status": "Third-party indexed excerpt only; original publisher access blocked; acquisition lead"
+    },
+    {
+      "id": "I193-005",
+      "event_date": "2025-04-23",
+      "publication_date": "2025-04-23",
+      "source": "WFP / UN archive",
+      "kind": "Institutional situation report",
+      "title": "WFP State of Palestine Emergency Response External Situation Report #51",
+      "summary": "WFP reported depleted supplies and expected community kitchen stock exhaustion within days.",
+      "url": "https://www.un.org/unispal/en/document/wfp-state-of-palestine-emergency-response-external-situation-report-51",
+      "notes": "Compare April 25 press release; reporting cutoff and operational definitions not independently reconciled.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-006",
+      "event_date": "2025-04-24",
+      "publication_date": "2025-04-24",
+      "source": "UNRWA",
+      "kind": "Institutional situation report",
+      "title": "UNRWA Situation Report #168 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+      "summary": "UNRWA reported exhaustion of its flour inventory and 250 food parcels remaining as of April 22.",
+      "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-168-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
+      "notes": "Publication April 24; reporting period April 16–22; agency inventory distinct from territory-wide supply.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-007",
+      "event_date": "2025-04-25",
+      "publication_date": "2025-04-25",
+      "source": "CNN (syndicated)",
+      "kind": "News article",
+      "title": "UN runs out of food in Gaza two months after Israel’s total blockade",
+      "summary": "CNN reported WFP stock depletion and Israel’s stated objective of pressuring Hamas in negotiations.",
+      "url": "https://kvia.com/news/us-world/cnn-world/2025/04/25/un-runs-out-of-food-in-gaza-two-months-after-israels-total-blockade/",
+      "notes": "CNN Newsource reproduction; headline refers to WFP supplies, not every food source.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-008",
+      "event_date": "2025-04-25",
+      "publication_date": "2025-04-25",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "UN food stocks run out in Gaza | United Nations",
+      "summary": "UN publisher description reports final WFP supplies delivered to supported kitchens.",
+      "url": "https://www.youtube.com/watch?v=14faPJryN-E",
+      "notes": "Upload date shown; duration, completeness and playback unverified.",
+      "language": "English (published)",
+      "status": "Publisher catalogue metadata checked; playback unverified"
+    },
+    {
+      "id": "I193-009",
+      "event_date": "2025-04-28",
+      "publication_date": "2025-04-28",
+      "source": "Fox News (Reuters)",
+      "kind": "Syndicated news article",
+      "title": "Gaza ceasefire talks seeing 'significant breakthrough' in Cairo: sources",
+      "summary": "Reuters reported unnamed Egyptian security sources describing movement in negotiations while disagreement over disarmament remained.",
+      "url": "https://www.foxnews.com/world/gaza-ceasefire-talks-seeing-significant-breakthrough-cairo-sources",
+      "notes": "Anonymous-source account; no concluded agreement or authenticated negotiating instrument.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-010",
+      "event_date": "2025-04-28",
+      "publication_date": "2025-04-28",
+      "source": "Times of Israel",
+      "kind": "Liveblog entry",
+      "title": "As ICJ holds hearings on aid for Palestinians, Sa’ar says Israel-UNRWA cooperation ‘won’t happen’",
+      "summary": "Foreign minister Gideon Sa’ar rejected renewed cooperation with UNRWA and criticized the court proceedings.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/as-icj-holds-hearings-on-aid-for-palestinians-saar-says-israel-unwra-cooperation-wont-happen/",
+      "notes": "Attributed press-conference remarks; original recording and Hebrew text not verified.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-011",
+      "event_date": "2025-04-29",
+      "publication_date": "2025-04-29",
+      "source": "UN OCHA",
+      "kind": "Institutional situation report",
+      "title": "Gaza Humanitarian Response Update | 13-26 April 2025",
+      "summary": "OCHA reported approximately one million meals daily across roughly 170 kitchens as of April 25, while partners exhausted supplies.",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-13-26-april-2025",
+      "notes": "Reports all 25 UN-supported bakeries closed as of March 31; compare earlier OCHA April 3 account. Counts span partners, not WFP alone.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-012",
+      "event_date": "2025-04-30",
+      "publication_date": "2025-04-30",
+      "source": "UN Web TV",
+      "kind": "Hearing recording catalogue",
+      "title": "THE HAGUE – The International Court of Justice (ICJ) holds public hearings in the advisory proceedings on the Obligations of Israel – United States of America; Russian Federation; France; Hungary; Indonesia",
+      "summary": "Institutional catalogue identifies oral statements by five states.",
+      "url": "https://webtv.un.org/en/asset/k1v/k1vlrkh9h2",
+      "notes": "Catalogue duration 02:30:57; English/French; playback and transcript synchronization unverified.",
+      "language": "English (published)",
+      "status": "Institutional audiovisual catalogue checked; playback unverified"
+    },
+    {
+      "id": "I193-013",
+      "event_date": "2025-04-30",
+      "publication_date": "2025-04-30",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot / map",
+      "title": "Reported impact snapshot | Gaza Strip (30 April 2025)",
+      "summary": "OCHA map estimates 70% of Gaza subject to restricted access, displacement orders or both. Heading and creation footer agree on April 30, 2025.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_April_2025_0.pdf",
+      "notes": "Page 1 visually inspected; October 2024 IPC forecast is not an observed April assessment. Operational restrictions are not a property or sovereignty map.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-014",
+      "event_date": "2025-04-30",
+      "publication_date": "2025-05-01",
+      "source": "UNOPS / UN archive",
+      "kind": "Retrospective institutional report",
+      "title": "Monthly Overview - April 2025 - UN2720 Mechanism for Gaza - UNOPS",
+      "summary": "UNOPS reports zero April deliveries through the mechanism, with over 124,000 metric tons approved but pending as of April 30.",
+      "url": "https://www.un.org/unispal/en/document/monthly-overview-april-2025-un2720-mechanism-for-gaza-unops",
+      "notes": "Mechanism-specific figures do not represent total aid; report published May 1.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    },
+    {
+      "id": "I193-015",
+      "event_date": "2025-04-30",
+      "publication_date": "2025-04-30",
+      "source": "AP",
+      "kind": "News article",
+      "title": "US tells World Court that Israel is not required to work with UN Palestinian refugee agency",
+      "summary": "AP reports US legal adviser argued Israel must provide humanitarian aid but need not cooperate with UNRWA if alternatives are available.",
+      "url": "https://apnews.com/article/c05318a6e38c8bff30de8d9feabef01a",
+      "notes": "Party legal argument, not the court’s ruling. The subsequent October 22 opinion must be separately dated.",
+      "language": "English (published)",
+      "status": "Publisher text checked; underlying factual claims not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-187",
+        "title": "Gaza humanitarian access map — April 30, 2025",
+        "period": "2025-04-30",
+        "created": "April 30, 2025 (heading and footer)",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_April_2025_0.pdf",
+        "classification": "Contemporary operational map; page 1 visually inspected",
+        "summary": "OCHA estimates 70% of Gaza under movement restrictions, displacement orders, or both. This measures operational access categories, not sovereign title or ownership.",
+        "uncertainty": "Underlying GIS, classification overlaps, and actual civilian access not independently audited.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-315",
+        "title": "Israel written submission — objections to advisory referral",
+        "date": "2025-02-28",
+        "publication_date": "2025-02-28",
+        "source": "Israel / ICJ",
+        "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/196/196-20250228-wri-22-00-en.pdf",
+        "classification": "Official English written submission; excerpt checked; visual inspection failed",
+        "quote": "Israel’s obligations are, indeed, neither absolute nor unqualified.",
+        "language": "English (published)",
+        "summary": "Paragraph 5 presents Israel’s legal position in context of its security and sovereignty arguments.",
+        "uncertainty": "Attributed legal argument, not a judicial finding; original drafting language not established."
+      },
+      {
+        "id": "QUOTE-316",
+        "title": "Elinor Hammarskjöld — UN opening remarks to ICJ",
+        "date": "2025-04-28",
+        "publication_date": "2025-04-28",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/en/document/icj-hearing-statement-sg-28apr25",
+        "classification": "Official published English opening statement",
+        "quote": "including the hostages and their families and all those affected by the ongoing armed conflict",
+        "language": "English (published opening statement)",
+        "summary": "UN legal counsel contextualized the advisory request in suffering of populations in Israel and the occupied Palestinian territory.",
+        "uncertainty": "Oral delivery not independently reviewed; quoted excerpt not a factual finding."
+      },
+      {
+        "id": "QUOTE-317",
+        "title": "Mona Al-Raqab — civilian testimony about food scarcity",
+        "date": "2025-04-25",
+        "publication_date": "2025-04-25",
+        "source": "ABC News",
+        "url": "https://abcnews.com/International/malnutrition-gaza-worsens-israeli-blockade-supplies-passes-50/story?id=121147278",
+        "classification": "Attributed interview in published reporting; underlying medical records not authenticated",
+        "quote": "My son suffers from malnutrition",
+        "language": "English as published; original interview language not established",
+        "summary": "Mother described food scarcity and her child’s health to ABC News; publication date used because interview date not stated.",
+        "uncertainty": "Original interview and medical records not independently obtained; not extrapolated to entire population."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-289",
+        "title": "UN food stocks run out in Gaza | United Nations",
+        "date": "2025-04-25",
+        "publication_date": "2025-04-25",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=14faPJryN-E",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "UN publisher description reports final WFP supplies delivered to supported kitchens.",
+        "duration": "Not verified",
+        "language": "English catalogue",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript synchronization unverified."
+      },
+      {
+        "id": "AV-290",
+        "title": "THE HAGUE – The International Court of Justice (ICJ) holds public hearings in the advisory proceedings on the Obligations of Israel – United States of America; Russian Federation; France; Hungary; Indonesia",
+        "date": "2025-04-30",
+        "publication_date": "2025-04-30",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1v/k1vlrkh9h2",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "Institutional catalogue identifies oral statements by five states.",
+        "duration": "02:30:57 (institutional catalogue)",
+        "language": "English/French",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Playback, completeness and transcript synchronization unverified."
+      },
+      {
+        "id": "AV-291",
+        "title": "ICJ public hearings — United Nations and Palestine",
+        "date": "2025-04-28",
+        "publication_date": "2025-04-28",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k15/k15vtfs00s",
+        "classification": "Institutional catalogue; production date confirmed; playback unverified",
+        "summary": "Catalogue lists UN and Palestinian oral statements.",
+        "duration": "02:59:57 (institutional catalogue)",
+        "language": "English/French",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Upload date not separately shown; playback and transcript synchronization unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-334",
+        "title": "Humanitarian duties versus UNRWA-specific cooperation",
+        "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/196/196-20250228-wri-22-00-en.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Humanitarian duties versus UNRWA-specific cooperation",
+        "support": "UN and Palestinian representatives argued for humanitarian access; reports describe stock depletion.",
+        "counterevidence": "Israel disputed the referral and UNRWA neutrality; US argued alternative providers could meet duties. This does not negate duties to civilians.",
+        "uncertainty": "Full oral records, annexes, operational capacity, and October 22 advisory opinion require separate review.",
+        "timeline": [
+          {
+            "date": "2025-02-28",
+            "detail": "Statement of the State of Israel pursuant to the Court’s order of 23 December 2024 relating to the advisory proceedings initiated by General Assembly resolution 79/232",
+            "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/196/196-20250228-wri-22-00-en.pdf"
+          },
+          {
+            "date": "2025-04-09",
+            "detail": "Public hearings to be held from Monday 28 April to Friday 2 May 2025 – Obligations of Israel in relation to the Presence and Activities of the United Nations, Other International Organizations and Third States in and in relation to the Occupied Palestinian Territory (Request for Advisory Opinion)",
+            "url": "https://www.un.org/unispal/document/public-hearings-timeline-icj-09april2025/"
+          },
+          {
+            "date": "2025-04-28",
+            "detail": "As ICJ holds hearings on aid for Palestinians, Sa’ar says Israel-UNRWA cooperation ‘won’t happen’",
+            "url": "https://www.timesofisrael.com/liveblog_entry/as-icj-holds-hearings-on-aid-for-palestinians-saar-says-israel-unwra-cooperation-wont-happen/"
+          },
+          {
+            "date": "2025-04-30",
+            "detail": "THE HAGUE – The International Court of Justice (ICJ) holds public hearings in the advisory proceedings on the Obligations of Israel – United States of America; Russian Federation; France; Hungary; Indonesia",
+            "url": "https://webtv.un.org/en/asset/k1v/k1vlrkh9h2"
+          },
+          {
+            "date": "2025-04-30",
+            "detail": "US tells World Court that Israel is not required to work with UN Palestinian refugee agency",
+            "url": "https://apnews.com/article/c05318a6e38c8bff30de8d9feabef01a"
+          }
+        ]
+      },
+      {
+        "id": "CASE-335",
+        "title": "Agency inventory versus meals delivered and pipeline approval",
+        "url": "https://www.un.org/unispal/en/document/wfp-state-of-palestine-emergency-response-external-situation-report-51",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Agency inventory versus meals delivered and pipeline approval",
+        "support": "WFP and UNRWA reported depleted supplies; UNOPS reports zero mechanism deliveries during April.",
+        "counterevidence": "OCHA reports ongoing cooking with remaining partner inventories; approval of consignments is not delivery. Different agencies and time cutoffs explain why figures cannot simply be summed.",
+        "uncertainty": "Daily inventory and distribution data, nutritional adequacy, and prior bakery closure discrepancy remain outstanding.",
+        "timeline": [
+          {
+            "date": "2025-04-23",
+            "detail": "WFP State of Palestine Emergency Response External Situation Report #51",
+            "url": "https://www.un.org/unispal/en/document/wfp-state-of-palestine-emergency-response-external-situation-report-51"
+          },
+          {
+            "date": "2025-04-24",
+            "detail": "UNRWA Situation Report #168 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+            "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-168-humanitarian-crisis-gaza-strip-and-west-bank-including-east"
+          },
+          {
+            "date": "2025-04-25",
+            "detail": "UN runs out of food in Gaza two months after Israel’s total blockade",
+            "url": "https://kvia.com/news/us-world/cnn-world/2025/04/25/un-runs-out-of-food-in-gaza-two-months-after-israels-total-blockade/"
+          },
+          {
+            "date": "2025-04-29",
+            "detail": "Gaza Humanitarian Response Update | 13-26 April 2025",
+            "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-13-26-april-2025"
+          },
+          {
+            "date": "2025-04-30",
+            "detail": "Monthly Overview - April 2025 - UN2720 Mechanism for Gaza - UNOPS",
+            "url": "https://www.un.org/unispal/en/document/monthly-overview-april-2025-un2720-mechanism-for-gaza-unops"
+          }
+        ]
+      },
+      {
+        "id": "CASE-336",
+        "title": "Reported negotiating progress versus concluded ceasefire",
+        "url": "https://www.foxnews.com/world/gaza-ceasefire-talks-seeing-significant-breakthrough-cairo-sources",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Reported negotiating progress versus concluded ceasefire",
+        "support": "Unnamed Egyptian sources reported movement in talks.",
+        "counterevidence": "Disarmament remained contested; no signed agreement authenticated.",
+        "uncertainty": "Named mediator confirmation and original proposals outstanding.",
+        "timeline": [
+          {
+            "date": "2025-04-28",
+            "detail": "Gaza ceasefire talks seeing 'significant breakthrough' in Cairo: sources",
+            "url": "https://www.foxnews.com/world/gaza-ceasefire-talks-seeing-significant-breakthrough-cairo-sources"
+          }
+        ]
+      },
+      {
+        "id": "CASE-337",
+        "title": "Operational access categories versus ownership and sovereignty",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_April_2025_0.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Operational access categories versus ownership and sovereignty",
+        "support": "OCHA map reports restricted areas and displacement orders.",
+        "counterevidence": "Operational restrictions and inability to access property documents do not establish ownership transfer or final sovereign boundaries.",
+        "uncertainty": "Original GIS, cadastral records, actual access and legal status require separate evidence.",
+        "timeline": [
+          {
+            "date": "2025-04-30",
+            "detail": "Reported impact snapshot | Gaza Strip (30 April 2025)",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_April_2025_0.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "April 2025 targeted gap fill, with February 28 Israeli written-submission backfill and May 1 retrospective UNOPS publication.",
+    "NBC third-party lead only; existing ABC source checked without duplicate entry.",
+    "OCHA PDF visually verified; Israeli PDF extracted text checked but screenshot failed. Playback, translations, underlying records, browser interaction and final printable edition outstanding.",
+    "Existing daily ledger discrepancy 1993-09-13 retained; dates with no records are not proof of no events."
+  ],
+  "coverage": [
+    {
+      "date": "2025-04-01",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-04",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-05",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-04-06",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-07",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 6
+    },
+    {
+      "date": "2025-04-08",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-04-09",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-11",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-12",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "2 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-04-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-15",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-04-16",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-18",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-19",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-20",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-04-21",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-22",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-24",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-04-25",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-04-26",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-27",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-04-28",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 6
+    },
+    {
+      "date": "2025-04-29",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-04-30",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 5
+    }
+  ],
+  "coverage_feb": [
+    {
+      "date": "2025-02-01",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-04",
+      "ABC News": "3 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 6
+    },
+    {
+      "date": "2025-02-05",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2025-02-06",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-07",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-08",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-09",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-11",
+      "ABC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 8
+    },
+    {
+      "date": "2025-02-12",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-15",
+      "ABC News": "Pending research",
+      "NBC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-02-16",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-18",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-02-19",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-20",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-21",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-22",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-24",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-25",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-02-26",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-27",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-02-28",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 3
+    }
+  ]
+}
