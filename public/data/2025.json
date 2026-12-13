@@ -1196,6 +1196,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I193-001",
+    "event_date": "2025-02-28",
+    "publication_date": "2025-02-28",
+    "source": "Israel / ICJ",
+    "kind": "Written submission",
+    "title": "Statement of the State of Israel pursuant to the Court’s order of 23 December 2024 relating to the advisory proceedings initiated by General Assembly resolution 79/232",
+    "summary": "Israel argued that the referral was biased, questioned UNRWA neutrality and asserted alternative agencies could deliver assistance.",
+    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/196/196-20250228-wri-22-00-en.pdf",
+    "notes": "Filing date from ICJ filename and deadline; written argument, not judicial determination. Extracted text checked; screenshot failed; annexes not audited.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
     "id": "I35-001",
     "event_date": "2025-03-02",
     "publication_date": "2025-03-02",
@@ -2002,6 +2015,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I193-002",
+    "event_date": "2025-04-08",
+    "publication_date": "2025-04-08",
+    "source": "UN OCHA / UN archive",
+    "kind": "Institutional statement",
+    "title": "OCHA calls for reopening of Gaza crossings to cargo and aid",
+    "summary": "OCHA reported that crossing closures since March 2 prevented incoming humanitarian and commercial supplies. It said nutrition screening had declined relative to February.",
+    "url": "https://www.un.org/unispal/en/document/ocha-calls-for-reopening-of-gaza-crossings-to-cargo-and-aid",
+    "notes": "Separate briefing from OCHA situation update; institutional account.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I193-003",
+    "event_date": "2025-04-09",
+    "publication_date": "2025-04-09",
+    "source": "ICJ / UN archive",
+    "kind": "Court announcement",
+    "title": "Public hearings to be held from Monday 28 April to Friday 2 May 2025 – Obligations of Israel in relation to the Presence and Activities of the United Nations, Other International Organizations and Third States in and in relation to the Occupied Palestinian Territory (Request for Advisory Opinion)",
+    "summary": "The court announced oral hearings; 40 states and four international organizations had expressed intent to participate.",
+    "url": "https://www.un.org/unispal/document/public-hearings-timeline-icj-09april2025/",
+    "notes": "Schedule announcement, not actual attendance or judgment; revised schedule subsequently issued.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
     "id": "I36-012",
     "event_date": "2025-04-10",
     "publication_date": "2025-04-10",
@@ -2106,6 +2145,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I193-004",
+    "event_date": "2025-04-18",
+    "publication_date": "2025-04-18",
+    "source": "NBC News (third-party index)",
+    "kind": "Article acquisition lead",
+    "title": "Aid groups describe dire conditions in Gaza as Israel says there is no shortage of aid",
+    "summary": "Index attributes the report to NBC and describes divergent Israeli and aid-agency accounts of supply availability and diversion.",
+    "url": "https://my.headtopics.com/news/aid-groups-describe-dire-conditions-in-gaza-as-israel-says-68122460",
+    "notes": "Date displayed by third-party index; original NBC URL and publication timestamp not authenticated.",
+    "language": "English (published)",
+    "status": "Third-party indexed excerpt only; original publisher access blocked; acquisition lead"
+  },
+  {
     "id": "I36-020",
     "event_date": "2025-04-20",
     "publication_date": "2025-04-20",
@@ -2132,6 +2184,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I193-005",
+    "event_date": "2025-04-23",
+    "publication_date": "2025-04-23",
+    "source": "WFP / UN archive",
+    "kind": "Institutional situation report",
+    "title": "WFP State of Palestine Emergency Response External Situation Report #51",
+    "summary": "WFP reported depleted supplies and expected community kitchen stock exhaustion within days.",
+    "url": "https://www.un.org/unispal/en/document/wfp-state-of-palestine-emergency-response-external-situation-report-51",
+    "notes": "Compare April 25 press release; reporting cutoff and operational definitions not independently reconciled.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
     "id": "I36-022",
     "event_date": "2025-04-24",
     "publication_date": "2025-04-25",
@@ -2143,6 +2208,19 @@
     "notes": "April 24 findings announced; April 25 coverage. Separate incident from March 23 medical workers; not a final verdict.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I193-006",
+    "event_date": "2025-04-24",
+    "publication_date": "2025-04-24",
+    "source": "UNRWA",
+    "kind": "Institutional situation report",
+    "title": "UNRWA Situation Report #168 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+    "summary": "UNRWA reported exhaustion of its flour inventory and 250 food parcels remaining as of April 22.",
+    "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-168-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
+    "notes": "Publication April 24; reporting period April 16–22; agency inventory distinct from territory-wide supply.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
   },
   {
     "id": "I36-023",
@@ -2169,6 +2247,32 @@
     "notes": "Agency statement; distinct from a formal IPC famine classification.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I193-007",
+    "event_date": "2025-04-25",
+    "publication_date": "2025-04-25",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "UN runs out of food in Gaza two months after Israel’s total blockade",
+    "summary": "CNN reported WFP stock depletion and Israel’s stated objective of pressuring Hamas in negotiations.",
+    "url": "https://kvia.com/news/us-world/cnn-world/2025/04/25/un-runs-out-of-food-in-gaza-two-months-after-israels-total-blockade/",
+    "notes": "CNN Newsource reproduction; headline refers to WFP supplies, not every food source.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I193-008",
+    "event_date": "2025-04-25",
+    "publication_date": "2025-04-25",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "UN food stocks run out in Gaza | United Nations",
+    "summary": "UN publisher description reports final WFP supplies delivered to supported kitchens.",
+    "url": "https://www.youtube.com/watch?v=14faPJryN-E",
+    "notes": "Upload date shown; duration, completeness and playback unverified.",
+    "language": "English (published)",
+    "status": "Publisher catalogue metadata checked; playback unverified"
   },
   {
     "id": "I36-025",
@@ -2223,6 +2327,45 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I193-009",
+    "event_date": "2025-04-28",
+    "publication_date": "2025-04-28",
+    "source": "Fox News (Reuters)",
+    "kind": "Syndicated news article",
+    "title": "Gaza ceasefire talks seeing 'significant breakthrough' in Cairo: sources",
+    "summary": "Reuters reported unnamed Egyptian security sources describing movement in negotiations while disagreement over disarmament remained.",
+    "url": "https://www.foxnews.com/world/gaza-ceasefire-talks-seeing-significant-breakthrough-cairo-sources",
+    "notes": "Anonymous-source account; no concluded agreement or authenticated negotiating instrument.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I193-010",
+    "event_date": "2025-04-28",
+    "publication_date": "2025-04-28",
+    "source": "Times of Israel",
+    "kind": "Liveblog entry",
+    "title": "As ICJ holds hearings on aid for Palestinians, Sa’ar says Israel-UNRWA cooperation ‘won’t happen’",
+    "summary": "Foreign minister Gideon Sa’ar rejected renewed cooperation with UNRWA and criticized the court proceedings.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/as-icj-holds-hearings-on-aid-for-palestinians-saar-says-israel-unwra-cooperation-wont-happen/",
+    "notes": "Attributed press-conference remarks; original recording and Hebrew text not verified.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I193-011",
+    "event_date": "2025-04-29",
+    "publication_date": "2025-04-29",
+    "source": "UN OCHA",
+    "kind": "Institutional situation report",
+    "title": "Gaza Humanitarian Response Update | 13-26 April 2025",
+    "summary": "OCHA reported approximately one million meals daily across roughly 170 kitchens as of April 25, while partners exhausted supplies.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-13-26-april-2025",
+    "notes": "Reports all 25 UN-supported bakeries closed as of March 31; compare earlier OCHA April 3 account. Counts span partners, not WFP alone.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
     "id": "I36-029",
     "event_date": "2025-04-30",
     "publication_date": "2025-04-30",
@@ -2234,6 +2377,58 @@
     "notes": "Agency assessment; underlying data attributed.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I193-012",
+    "event_date": "2025-04-30",
+    "publication_date": "2025-04-30",
+    "source": "UN Web TV",
+    "kind": "Hearing recording catalogue",
+    "title": "THE HAGUE – The International Court of Justice (ICJ) holds public hearings in the advisory proceedings on the Obligations of Israel – United States of America; Russian Federation; France; Hungary; Indonesia",
+    "summary": "Institutional catalogue identifies oral statements by five states.",
+    "url": "https://webtv.un.org/en/asset/k1v/k1vlrkh9h2",
+    "notes": "Catalogue duration 02:30:57; English/French; playback and transcript synchronization unverified.",
+    "language": "English (published)",
+    "status": "Institutional audiovisual catalogue checked; playback unverified"
+  },
+  {
+    "id": "I193-013",
+    "event_date": "2025-04-30",
+    "publication_date": "2025-04-30",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot / map",
+    "title": "Reported impact snapshot | Gaza Strip (30 April 2025)",
+    "summary": "OCHA map estimates 70% of Gaza subject to restricted access, displacement orders or both. Heading and creation footer agree on April 30, 2025.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_April_2025_0.pdf",
+    "notes": "Page 1 visually inspected; October 2024 IPC forecast is not an observed April assessment. Operational restrictions are not a property or sovereignty map.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I193-014",
+    "event_date": "2025-04-30",
+    "publication_date": "2025-05-01",
+    "source": "UNOPS / UN archive",
+    "kind": "Retrospective institutional report",
+    "title": "Monthly Overview - April 2025 - UN2720 Mechanism for Gaza - UNOPS",
+    "summary": "UNOPS reports zero April deliveries through the mechanism, with over 124,000 metric tons approved but pending as of April 30.",
+    "url": "https://www.un.org/unispal/en/document/monthly-overview-april-2025-un2720-mechanism-for-gaza-unops",
+    "notes": "Mechanism-specific figures do not represent total aid; report published May 1.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I193-015",
+    "event_date": "2025-04-30",
+    "publication_date": "2025-04-30",
+    "source": "AP",
+    "kind": "News article",
+    "title": "US tells World Court that Israel is not required to work with UN Palestinian refugee agency",
+    "summary": "AP reports US legal adviser argued Israel must provide humanitarian aid but need not cooperate with UNRWA if alternatives are available.",
+    "url": "https://apnews.com/article/c05318a6e38c8bff30de8d9feabef01a",
+    "notes": "Party legal argument, not the court’s ruling. The subsequent October 22 opinion must be separately dated.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
   },
   {
     "id": "I37-001",
