@@ -1,0 +1,654 @@
+{
+  "edition": "1.91",
+  "period": "2025-01",
+  "records": [
+    {
+      "id": "I190-001",
+      "event_date": "2025-01-15",
+      "publication_date": "2025-01-15",
+      "source": "Qatar Ministry of Foreign Affairs",
+      "kind": "Joint mediator statement",
+      "title": "Qatar, Egypt, and the United States Announce that the Two Parties to the Conflict in Gaza have Reached an Agreement to Exchange Detainees and Prisoners and Return to Sustainable Calm",
+      "summary": "Mediators announced a three-stage agreement expected to begin January 19; first stage lasts 42 days and covers releases, humanitarian assistance and return of displaced persons.",
+      "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar--egypt--and-the-united-states-announce-that-the-two-parties-to-the-conflict-in-gaza-have-reached-an-agreement-to-exchange-detainees-and-prisoners-and-return-to-sustainable-calm",
+      "notes": "Official English publication; signed text and annexes not recovered. Later phases and actual compliance separate.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-002",
+      "event_date": "2025-01-15",
+      "publication_date": "2025-01-15",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel-Hamas cease-fire, hostage release deal reached: 'Americans will be part of that'",
+      "summary": "Fox reported the agreement and expected first-phase release of 33 hostages, including some believed dead.",
+      "url": "https://www.foxnews.com/world/israel-hamas-cease-fire-hostage-deal-reached",
+      "notes": "Publisher page dated and updated January 15; expected releases are not actual releases.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-003",
+      "event_date": "2025-01-17",
+      "publication_date": "2025-01-17",
+      "source": "United Nations",
+      "kind": "Edited video catalogue",
+      "title": "UNRWA: Situation in Gaza",
+      "summary": "Lazzarini welcomed the agreement and described the agency’s readiness to expand assistance.",
+      "url": "https://webtv.un.org/en/asset/k1l/k1l60qylng",
+      "notes": "Catalogue duration 1:10; edited clip, playback not verified.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-004",
+      "event_date": "2025-01-19",
+      "publication_date": "2025-01-20",
+      "source": "ICRC",
+      "kind": "Official operational statement",
+      "title": "Israel and the occupied territories: ICRC helps facilitate release of 3 hostages and 90 detainees, bringing hope and relief to families",
+      "summary": "ICRC reported facilitating transfer of three hostages and 90 Palestinian detainees.",
+      "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-helps-facilitate-release-3-hostages-and-90-detainees",
+      "notes": "First release event January 19; statement dated January 20. ICRC does not establish lawfulness of individual detentions.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-005",
+      "event_date": "2025-01-22",
+      "publication_date": "2025-01-22",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot and map",
+      "title": "Reported impact snapshot | Gaza Strip (22 January 2025)",
+      "summary": "Pre-ceasefire access figures and post-agreement access map; 117 of 300 coordinated missions facilitated in January 1–18 (39%).",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_21_January_2025.pdf",
+      "notes": "Visual check: header 22 Jan 2025, filename 21 Jan 2025, footer Created 22 Jan 2024. Date discrepancy unresolved; map represents operational access, not sovereign borders.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-006",
+      "event_date": "2025-01-23",
+      "publication_date": "2025-01-23",
+      "source": "UNRWA",
+      "kind": "Situation report",
+      "title": "UNRWA Situation Report #156 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+      "summary": "Report covers January 15–22 and describes aid scale-up after the ceasefire.",
+      "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-156-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
+      "notes": "Reporting window and publication date distinct; distribution and actual receipt not interchangeable.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-007",
+      "event_date": "2025-01-25",
+      "publication_date": "2025-01-25",
+      "source": "ICRC",
+      "kind": "Official operational statement",
+      "title": "Israel and the occupied territories: ICRC completes second phase of release operations, reuniting more families",
+      "summary": "ICRC reported four hostages transferred and 128 detainees transferred by ICRC, with a separate authority-organized release.",
+      "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-second-phase-release-operations",
+      "notes": "ICRC transfer count is not total prisoner release count. Second release operation is not phase two of the diplomatic agreement.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-008",
+      "event_date": "2025-01-26",
+      "publication_date": "2025-01-26",
+      "source": "ABC News",
+      "kind": "Live blog entry (heading)",
+      "title": "Hamas agrees to hostages release, civilians to return to northern Gaza",
+      "summary": "ABC reported a mediated arrangement to resolve a dispute over releases and permit displaced residents to return north.",
+      "url": "https://abcnews.com/International/live-updates/middle-east-live-updates-red-cross-details-complex/?id=117876972",
+      "notes": "Live blog entry dated January 26; page contains multiple updates. Attribution to Qatari and Israeli statements.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-009",
+      "event_date": "2025-01-27",
+      "publication_date": "2025-01-27",
+      "source": "CNN (syndicated)",
+      "kind": "Syndicated news article",
+      "title": "Palestinians finally returning to devastated northern Gaza after ceasefire dispute delay",
+      "summary": "CNN reported return of displaced Palestinians and Israeli allegations that Hamas had breached release terms.",
+      "url": "https://www.wral.com/archive/21828966/",
+      "notes": "WRAL syndicated copy; not direct CNN publisher. Allegations remain attributed; no signed annex reviewed.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-010",
+      "event_date": "2025-01-28",
+      "publication_date": "2025-01-28",
+      "source": "UN OCHA",
+      "kind": "Situation update",
+      "title": "Humanitarian Situation Update #259 | Gaza Strip",
+      "summary": "OCHA estimated more than 376,000 people returned north and reported improved aid access and extensive infrastructure destruction.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-259-gaza-strip",
+      "notes": "Estimated movements do not establish habitability, permanent resettlement, or property title.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-011",
+      "event_date": "2025-01-28",
+      "publication_date": "2025-01-28",
+      "source": "UNRWA",
+      "kind": "Official speech text",
+      "title": "Statement by Philippe Lazzarini, Commissioner-General of UNRWA at the United Nations Security Council",
+      "summary": "Lazzarini warned that implementation of Israeli legislation would severely impair humanitarian operations.",
+      "url": "https://www.unrwa.org/newsroom/official-statements/statement-philippe-lazzarini-commissioner-general-unrwa-united-nations",
+      "notes": "Published English wording; institutional position, not independent outcome evaluation. Quoted civilian letter not independently authenticated.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-012",
+      "event_date": "2025-01-28",
+      "publication_date": "2025-01-28",
+      "source": "Israel Ministry of Foreign Affairs",
+      "kind": "Official speech text (PDF)",
+      "title": "Speech before the Security Council by Israel’s Ambassador to the United Nations Danny Danon",
+      "summary": "Danon confirmed January 30 commencement and argued restrictions were justified by alleged infiltration; expressed readiness to cooperate with other UN agencies.",
+      "url": "https://govextra.gov.il/media/txkbdjye/amb-danon-speech-unsc-28-january-2025.pdf",
+      "notes": "PDF text retrieved; screenshots failed. Allegations attributed; original evidence and full oral delivery unverified.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-013",
+      "event_date": "2025-01-28",
+      "publication_date": "2025-01-28",
+      "source": "United Nations",
+      "kind": "Meeting record catalogue",
+      "title": "Security Council – 9852nd meeting: Briefing by Philippe Lazzarini, UNRWA Commissioner-General – Verbatim record (S/PV.9852)",
+      "summary": "Institutional record catalogue for Council discussion of UNRWA legislation.",
+      "url": "https://www.un.org/unispal/en/document/security-council-9852nd-meeting-briefing-by-philippe-lazzarini-unrwa-commissioner-general-verbatim-record-s-pv-9852",
+      "notes": "Catalogue only; full multilingual meeting record and recording alignment not audited.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I190-014",
+      "event_date": "2025-01-30",
+      "publication_date": "2025-01-30",
+      "source": "ICRC",
+      "kind": "Official operational statement",
+      "title": "Israel and the occupied territories: More families reunited as ICRC completes third stage of release operations",
+      "summary": "ICRC confirmed transfer of three Israeli and five Thai hostages and 75 detainees; called for safe and dignified transfers.",
+      "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-third-stage-release-operations",
+      "notes": "Third release operation, not phase three of the agreement. ICRC transfer figure not total releases by all authorities.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-184",
+        "title": "Gaza humanitarian access map — January 22, 2025",
+        "period": "2025-01-22",
+        "created": "Header 22 January 2025; filename 21 January 2025; footer 22 January 2024",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_21_January_2025.pdf",
+        "classification": "Contemporary operational map; PDF visually inspected",
+        "summary": "Humanitarian access designations during early ceasefire, distinct from sovereign borders, ownership and proposed borders.",
+        "uncertainty": "Conflicting date labels; access conditions can change; underlying GIS data and scale not audited.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-308",
+        "title": "Lazzarini — humanitarian operations",
+        "date": "2025-01-28",
+        "publication_date": "2025-01-28",
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/newsroom/official-statements/statement-philippe-lazzarini-commissioner-general-unrwa-united-nations",
+        "classification": "Official published English speech; attribution verified; prediction",
+        "quote": "our operations in the occupied Palestinian territory will be crippled",
+        "language": "English (published)",
+        "summary": "Predicted effects of the forthcoming legislation.",
+        "uncertainty": "Actual service continuity and alternatives require subsequent evidence; oral delivery unverified."
+      },
+      {
+        "id": "QUOTE-309",
+        "title": "Danon — cooperation with other agencies",
+        "date": "2025-01-28",
+        "publication_date": "2025-01-28",
+        "source": "Israel Ministry of Foreign Affairs",
+        "url": "https://govextra.gov.il/media/txkbdjye/amb-danon-speech-unsc-28-january-2025.pdf",
+        "classification": "Official published English speech text; attributed policy commitment",
+        "quote": "we reaffirm our readiness to cooperate with other UN agencies",
+        "language": "English (published)",
+        "summary": "Israel’s response to objections concerning service continuity.",
+        "uncertainty": "PDF screenshot unavailable; actual replacement capacity and oral delivery not verified."
+      },
+      {
+        "id": "QUOTE-310",
+        "title": "Spoljaric — dignity of transfers",
+        "date": "2025-01-30",
+        "publication_date": "2025-01-30",
+        "source": "ICRC",
+        "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-third-stage-release-operations",
+        "classification": "Official published English statement; attribution verified",
+        "quote": "ensuring operations take place in a safe and dignified manner",
+        "language": "English (published)",
+        "summary": "ICRC President urged improvements to release conditions.",
+        "uncertainty": "Not an independent audit of treatment during captivity."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-280",
+        "title": "Israel, Hamas reach cease-fire deal that will return hostages",
+        "date": "2025-01-15",
+        "publication_date": "2025-01-15",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/6367134283112",
+        "classification": "Broadcaster catalogue; playback unverified",
+        "summary": "Outnumbered clip reporting ceasefire terms.",
+        "duration": "17:47 (catalogue)",
+        "language": "English",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Complete clip and broadcast transcript not reviewed."
+      },
+      {
+        "id": "AV-281",
+        "title": "UNRWA: Situation in Gaza",
+        "date": "2025-01-17",
+        "publication_date": "2025-01-17 (production date; upload not separately established)",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1l/k1l60qylng",
+        "classification": "Institutional edited video catalogue; playback unverified",
+        "summary": "Lazzarini comments on agreement and humanitarian response.",
+        "duration": "1:10 (catalogue)",
+        "language": "English",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Edited excerpt; full recording and transcript alignment outstanding."
+      },
+      {
+        "id": "AV-282",
+        "title": "UNRWA Chief Briefs Security Council | United Nations",
+        "date": "2025-01-28",
+        "publication_date": "2025-01-28",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=tc3odD6pfxg",
+        "classification": "Institutional video catalogue; playback unverified",
+        "summary": "Lazzarini briefing concerning UNRWA legislation.",
+        "duration": "Not established",
+        "language": "English (catalogue description)",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Fullness and transcript alignment not verified; compare S/PV.9852."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-322",
+        "title": "Ceasefire phases versus release operations",
+        "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar--egypt--and-the-united-states-announce-that-the-two-parties-to-the-conflict-in-gaza-have-reached-an-agreement-to-exchange-detainees-and-prisoners-and-return-to-sustainable-calm",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Ceasefire phases versus release operations",
+        "support": "Mediator announcement establishes agreement and 42-day first phase; ICRC confirms actual transfers.",
+        "counterevidence": "Three release operations are not three diplomatic phases. ICRC counts only transfers it facilitates; detained persons have varied legal status.",
+        "uncertainty": "Signed annexes, release lists and compliance review pending.",
+        "timeline": [
+          {
+            "date": "2025-01-15",
+            "detail": "Joint mediator announcement",
+            "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar--egypt--and-the-united-states-announce-that-the-two-parties-to-the-conflict-in-gaza-have-reached-an-agreement-to-exchange-detainees-and-prisoners-and-return-to-sustainable-calm"
+          },
+          {
+            "date": "2025-01-19",
+            "detail": "First releases (statement next day)",
+            "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-helps-facilitate-release-3-hostages-and-90-detainees"
+          },
+          {
+            "date": "2025-01-25",
+            "detail": "Second release operation",
+            "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-second-phase-release-operations"
+          },
+          {
+            "date": "2025-01-30",
+            "detail": "Third release operation",
+            "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-third-stage-release-operations"
+          }
+        ]
+      },
+      {
+        "id": "CASE-323",
+        "title": "Return of displaced civilians versus durable return",
+        "url": "https://abcnews.com/International/live-updates/middle-east-live-updates-red-cross-details-complex/?id=117876972",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Return of displaced civilians versus durable return",
+        "support": "OCHA estimates more than 376,000 returned north; ABC and CNN describe return and family reunions.",
+        "counterevidence": "Destroyed homes and infrastructure, uncertain headcounts and access restrictions impede durable recovery. Israeli and Hamas compliance claims require the agreement text.",
+        "uncertainty": "Tracking methodology, shelter conditions, land title and negotiating annexes outstanding.",
+        "timeline": [
+          {
+            "date": "2025-01-26",
+            "detail": "ABC mediated arrangement",
+            "url": "https://abcnews.com/International/live-updates/middle-east-live-updates-red-cross-details-complex/?id=117876972"
+          },
+          {
+            "date": "2025-01-27",
+            "detail": "CNN syndicated return report",
+            "url": "https://www.wral.com/archive/21828966/"
+          },
+          {
+            "date": "2025-01-28",
+            "detail": "OCHA update",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-update-259-gaza-strip"
+          }
+        ]
+      },
+      {
+        "id": "CASE-324",
+        "title": "UNRWA restrictions: security concerns versus humanitarian continuity",
+        "url": "https://govextra.gov.il/media/txkbdjye/amb-danon-speech-unsc-28-january-2025.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UNRWA restrictions: security concerns versus humanitarian continuity",
+        "support": "Israel cites security and alleged infiltration, and proposes cooperation with alternative agencies.",
+        "counterevidence": "UNRWA warns of major service disruptions; prior OIOS findings and Colonna review require differentiated assessment, not collective guilt.",
+        "uncertainty": "Original evidentiary dossiers, actual replacement capacity, applicable law and implementation audit outstanding.",
+        "timeline": [
+          {
+            "date": "2025-01-28",
+            "detail": "Danon speech",
+            "url": "https://govextra.gov.il/media/txkbdjye/amb-danon-speech-unsc-28-january-2025.pdf"
+          },
+          {
+            "date": "2025-01-28",
+            "detail": "Lazzarini speech",
+            "url": "https://www.unrwa.org/newsroom/official-statements/statement-philippe-lazzarini-commissioner-general-unrwa-united-nations"
+          },
+          {
+            "date": "2025-01-28",
+            "detail": "Security Council catalogue",
+            "url": "https://www.un.org/unispal/en/document/security-council-9852nd-meeting-briefing-by-philippe-lazzarini-unrwa-commissioner-general-verbatim-record-s-pv-9852"
+          }
+        ]
+      },
+      {
+        "id": "CASE-325",
+        "title": "Pre-ceasefire access versus post-ceasefire delivery",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_21_January_2025.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Pre-ceasefire access versus post-ceasefire delivery",
+        "support": "OCHA chart shows 117 of 300 missions facilitated January 1–18; later updates describe improved access and aid expansion.",
+        "counterevidence": "Chart does not measure post-ceasefire movement or actual civilian receipt; map footer conflicts with reporting date.",
+        "uncertainty": "Mission-level data, access definitions, delivery and recipient-level audit outstanding.",
+        "timeline": [
+          {
+            "date": "2025-01-22",
+            "detail": "Visually inspected snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_21_January_2025.pdf"
+          },
+          {
+            "date": "2025-01-28",
+            "detail": "Humanitarian update",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-update-259-gaza-strip"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted January 2025 gap-filling, not exhaustive; existing NBC, ABC, CNN records rechecked without duplication.",
+    "No signed ceasefire annex recovered. OCHA map visually inspected; Danon PDF screenshot failed; text retrieved.",
+    "Original media playback, reproduction rights, Arabic and Hebrew language alignment and final printable edition outstanding."
+  ],
+  "coverage": [
+    {
+      "date": "2025-01-01",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-04",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-05",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-01-06",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-07",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-08",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-09",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-01-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-11",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-12",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-01-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-14",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-01-15",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "2 collected record(s); further research pending",
+      "CNN": "2 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 9
+    },
+    {
+      "date": "2025-01-16",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-01-18",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-01-19",
+      "ABC News": "2 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2025-01-20",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-21",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-01-22",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-01-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-01-24",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-25",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "2 collected record(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-01-26",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-01-27",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "1 collected record(s); further research pending",
+      "CNN": "2 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-01-28",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 5
+    },
+    {
+      "date": "2025-01-29",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-01-30",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-01-31",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    }
+  ]
+}
