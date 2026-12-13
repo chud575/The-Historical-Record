@@ -1,0 +1,679 @@
+{
+  "edition": "1.92",
+  "period": "2025-02",
+  "records": [
+    {
+      "id": "I191-001",
+      "event_date": "2025-02-11",
+      "publication_date": "2025-02-11",
+      "source": "National Archives / Office of the Federal Register",
+      "kind": "Official transcript catalogue",
+      "title": "Remarks Prior to a Meeting With King Abdullah II of Jordan and an Exchange With Reporters",
+      "summary": "Official catalogue identifies the February 11 Oval Office exchange.",
+      "url": "https://www.govinfo.gov/app/details/DCPD-202500252",
+      "notes": "Full transcript not audited; catalogue and indexed PDF extract checked.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-002",
+      "event_date": "2025-02-11",
+      "publication_date": "2025-02-11",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Trump doubles down on controversial Gaza plan while meeting Jordan’s King Abdullah",
+      "summary": "NBC catalogue describes Trump’s redevelopment proposal and Abdullah’s offer of medical treatment for children.",
+      "url": "https://www.youtube.com/watch?v=xIbalE4EOHQ",
+      "notes": "Publisher channel metadata only; playback and duration unverified.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-003",
+      "event_date": "2025-02-11",
+      "publication_date": "2025-02-11",
+      "source": "White House",
+      "kind": "Official video catalogue",
+      "title": "President Trump Hosts a Bilateral Meeting with the King of Jordan and the Crown Prince of Jordan",
+      "summary": "Official recording listing; duration 19:40 in White House video library.",
+      "url": "https://www.whitehouse.gov/videos/president-trump-hosts-a-bilateral-meeting-with-the-king-of-jordan-and-the-crown-prince-of-jordan/",
+      "notes": "Public remarks only; no evidence of complete private bilateral talks; playback unverified.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-004",
+      "event_date": "2025-02-11",
+      "publication_date": "2025-02-11",
+      "source": "UN special procedure mandate holders",
+      "kind": "Official statement",
+      "title": "US proposal to ‘take over’ Gaza would shatter fundamental rules of international order, warn UN experts",
+      "summary": "Experts argued that forced population removal and territorial acquisition by force would violate international law.",
+      "url": "https://www.un.org/unispal/document/special-rapporteur-press-release-11feb25/",
+      "notes": "Attributed expert legal assessment, not a judicial judgment; hypothetical implementation distinguished from proposal.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-005",
+      "event_date": "2025-02-11",
+      "publication_date": "2025-02-11",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "Trump presses Jordan to take in Palestinians from Gaza; king opposes displacement",
+      "summary": "Reuters reported opposition from Jordan and proposed alternative Arab reconstruction arrangements.",
+      "url": "https://www.reuters.com/world/middle-east/trump-jordans-king-set-tense-meeting-gazas-future-2025-02-11/",
+      "notes": "Indexed reporting; proposal is not an implemented transfer.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-006",
+      "event_date": "2025-02-11",
+      "publication_date": "2025-02-12",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "Trump pushes Gaza plan, meets with Jordan’s King Abdullah",
+      "summary": "ABC catalogues reporting on Trump’s proposal at his meeting with the king.",
+      "url": "https://www-cdn.abcnews.com/video/118727493/",
+      "notes": "Event February 11; video posting February 12; playback not checked.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-007",
+      "event_date": "2025-02-15",
+      "publication_date": "2025-02-15",
+      "source": "ICRC",
+      "kind": "Official operational statement",
+      "title": "ICRC facilitates safe transfer of three hostages and 343 detainees, and calls for dignified conditions in ongoing release operations",
+      "summary": "ICRC reports 343 detainee transfers out of 369 total releases that day.",
+      "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-safe-transfer-three-hostages-and-343-detainees",
+      "notes": "Operational counts; 26 releases outside its direct transfer count. ICRC urged privacy and dignity.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-008",
+      "event_date": "2025-02-17",
+      "publication_date": "2025-02-17",
+      "source": "Royal Hashemite Court",
+      "kind": "Official Arabic statement",
+      "title": "الملك يجدد التأكيد على لاءاته الثلاث ويشدد على أن موقفه لم يتغير منذ 25 عاما",
+      "summary": "Jordan’s king reaffirmed opposition to displacement, resettlement and an alternative homeland.",
+      "url": "https://www.rhc.jo/ar/news/king-reaffirms-jordans-firm-stance-on-palestinian-cause-rejection-of-displacement-resettlement-alternative-homeland",
+      "notes": "Official Arabic report; corresponding English publication checked, not recording or certified translation.",
+      "language": "Arabic",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-009",
+      "event_date": "2025-02-18",
+      "publication_date": "2025-02-18",
+      "source": "World Bank",
+      "kind": "Official press release",
+      "title": "New Report Assesses Damages, Losses and Needs in Gaza and the West Bank",
+      "summary": "Joint interim assessment estimates about $53 billion in reconstruction and recovery needs using October 2023–October 2024 data.",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/02/18/new-report-assesses-damages-losses-and-needs-in-gaza-and-the-west-bank",
+      "notes": "Physical damage, economic losses and future needs are distinct categories; estimates not audited.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-010",
+      "event_date": "2025-02-18",
+      "publication_date": "2025-02-18",
+      "source": "United Nations in Palestine",
+      "kind": "Report catalogue",
+      "title": "Gaza and West Bank Interim Rapid Damage and Needs Assessment - February 2025",
+      "summary": "UN release estimates $53.2 billion in decade-long recovery needs, including $20 billion in the first three years.",
+      "url": "https://palestine.un.org/en/289429-gaza-and-west-bank-interim-rapid-damage-and-needs-assessment-february-2025",
+      "notes": "World Bank full-report catalogue dated Feb 21, distinct from Feb 18 release; full report not audited.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-011",
+      "event_date": "2025-02-19",
+      "publication_date": "2025-02-19",
+      "source": "WHO / UNICEF",
+      "kind": "Joint statement",
+      "title": "Mass polio vaccination campaign to continue in the Gaza Strip",
+      "summary": "Campaign scheduled for Feb 22–26 following poliovirus detection in wastewater; estimated target above 591,000 children.",
+      "url": "https://www.who.int/news/item/19-02-2025-mass-polio-vaccination-campaign-to-continue-in-the-gaza-strip",
+      "notes": "Target is not observed coverage; environmental detection is not a count of clinical illness.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-012",
+      "event_date": "2025-02-19",
+      "publication_date": "2025-02-19",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Mass polio vaccination campaign to continue in Gaza after virus detected in wastewater samples",
+      "summary": "ABC reported WHO’s vaccination target and planned collaboration with humanitarian agencies.",
+      "url": "https://abcnews.com/International/mass-polio-vaccination-campaign-continues-gaza-who/story?id=118960293",
+      "notes": "Publisher text checked; subsequent outcomes require later reports.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-013",
+      "event_date": "2025-02-23",
+      "publication_date": "2025-02-23",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Trump envoy Witkoff seeking 'extension' of Phase 1 of Israel-Hamas ceasefire deal, to head back to Middle East",
+      "summary": "Witkoff described seeking extra time to negotiate subsequent arrangements.",
+      "url": "https://www.foxnews.com/politics/trump-envoy-witkoff-seeking-extension-phase-1-israel-hamas-ceasefire-deal-head-back-middle-east",
+      "notes": "Interview as reported by Fox; proposed extension not a concluded agreement.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-014",
+      "event_date": "2025-02-25",
+      "publication_date": "2025-02-25",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot and map",
+      "title": "Reported impact snapshot | Gaza Strip (25 February 2025)",
+      "summary": "Operational map and multi-sector statistics; average water production and supply 135,590 cubic metres per day for Feb 8–21.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_February_2025.pdf",
+      "notes": "Original PDF visually inspected. Heading Feb 25 2025; footer Feb 25 2024. IPC values are earlier forecasts; operational access not sovereignty.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-015",
+      "event_date": "2025-02-25",
+      "publication_date": "2025-02-25",
+      "source": "UN Geneva / WHO",
+      "kind": "Edited video catalogue",
+      "title": "OPT health update - WHO",
+      "summary": "Catalogue reports intermediate vaccination count of almost 548,000.",
+      "url": "https://www.unognewsroom.org/story/en/2529/opt-health-update-who",
+      "notes": "Edited package 2:39; download marked expired; playback and completeness unverified.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-016",
+      "event_date": "2025-02-27",
+      "publication_date": "2025-02-27",
+      "source": "ICRC",
+      "kind": "Official operational statement",
+      "title": "Israel and the occupied territories: ICRC facilitates return of remains, detainees under ceasefire agreement",
+      "summary": "ICRC reports 537 detainee transfers and 642 total releases that day.",
+      "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-remains-detainees",
+      "notes": "Distinguish direct transfers from all releases; CNN subsequently reported 643. Reconciliation requires original registers.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-017",
+      "event_date": "2025-02-28",
+      "publication_date": "2025-02-28",
+      "source": "CNN",
+      "kind": "Indexed programme transcript",
+      "title": "CNN Newsroom — ceasefire phase-one exchange and negotiations (editorial description)",
+      "summary": "CNN’s indexed transcript reports 643 releases and unresolved negotiations.",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2025-02-28/segment/21",
+      "notes": "Indexed excerpt only; headline is editorial description, not verified broadcast title. ICRC reported 642.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I191-018",
+      "event_date": "2025-02-28",
+      "publication_date": "2025-02-28",
+      "source": "WHO / UNICEF",
+      "kind": "Joint statement",
+      "title": "Humanitarian access improves quality of polio vaccination campaign in the Gaza Strip",
+      "summary": "WHO reports nearly 603,000 children reached during the Feb 22–26 campaign and links improved reach to ceasefire access.",
+      "url": "https://www.who.int/news/item/28-02-2025-humanitarian-access-improves-quality-of-polio-vaccination-campaign-in-the-gaza-strip",
+      "notes": "Approximate count exceeds prior estimated target; not proof of universal coverage or eradication.",
+      "language": "English (publisher text)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-185",
+        "title": "Gaza humanitarian access map — February 25, 2025",
+        "period": "2025-02-25",
+        "created": "Heading 25 February 2025; footer 25 February 2024",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_February_2025.pdf",
+        "classification": "Contemporary operational map; original PDF visually inspected",
+        "summary": "Access designations during ceasefire; not sovereignty, ownership or final borders.",
+        "uncertainty": "Footer conflicts with reporting date; GIS data and access outcomes unaudited.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-311",
+        "title": "Abdullah II — three refusals",
+        "date": "2025-02-17",
+        "publication_date": "2025-02-17",
+        "source": "Royal Hashemite Court",
+        "url": "https://www.rhc.jo/ar/news/king-reaffirms-jordans-firm-stance-on-palestinian-cause-rejection-of-displacement-resettlement-alternative-homeland",
+        "classification": "Official Arabic published attribution; parallel English text checked",
+        "quote": "كلا للتهجير، كلا للتوطين، كلا للوطن البديل",
+        "language": "Arabic; English: no to displacement, no to resettlement, no to the alternative homeland",
+        "summary": "Jordanian position stated at meeting with military retirees.",
+        "uncertainty": "English parallel: https://www.rhc.jo/en/news/king-reaffirms-jordans-firm-stance-on-palestinian-cause-rejection-of-displacement-resettlement-alternative-homeland ; oral delivery and independent translation review unverified."
+      },
+      {
+        "id": "QUOTE-312",
+        "title": "ICRC — dignity and privacy during transfers",
+        "date": "2025-02-15",
+        "publication_date": "2025-02-15",
+        "source": "ICRC",
+        "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-safe-transfer-three-hostages-and-343-detainees",
+        "classification": "Official published English institutional statement",
+        "quote": "more must be done by all sides, including the mediators, to improve future transfers",
+        "language": "English (published)",
+        "summary": "Institution called for dignified releases and declined to distribute footage.",
+        "uncertainty": "Not a finding of individual criminal liability."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-283",
+        "title": "Trump doubles down on controversial Gaza plan while meeting Jordan’s King Abdullah",
+        "date": "2025-02-11",
+        "publication_date": "2025-02-11",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=xIbalE4EOHQ",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "NBC catalogue describes Trump’s redevelopment proposal and Abdullah’s offer of medical treatment for children.",
+        "duration": "Not established",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Publisher channel metadata only; playback and duration unverified."
+      },
+      {
+        "id": "AV-284",
+        "title": "President Trump Hosts a Bilateral Meeting with the King of Jordan and the Crown Prince of Jordan",
+        "date": "2025-02-11",
+        "publication_date": "2025-02-11",
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/videos/president-trump-hosts-a-bilateral-meeting-with-the-king-of-jordan-and-the-crown-prince-of-jordan/",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "Official recording listing; duration 19:40 in White House video library.",
+        "duration": "19:40 (White House video index)",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Public remarks only; no evidence of complete private bilateral talks; playback unverified."
+      },
+      {
+        "id": "AV-285",
+        "title": "OPT health update - WHO",
+        "date": "2025-02-25",
+        "publication_date": "2025-02-25",
+        "source": "UN Geneva / WHO",
+        "url": "https://www.unognewsroom.org/story/en/2529/opt-health-update-who",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "Catalogue reports intermediate vaccination count of almost 548,000.",
+        "duration": "2:39 (UN Geneva catalogue)",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Edited package 2:39; download marked expired; playback and completeness unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-326",
+        "title": "Gaza redevelopment versus displacement and self-determination",
+        "url": "https://www.govinfo.gov/app/details/DCPD-202500252",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish reconstruction, consent, temporary medical evacuation and coerced permanent relocation.",
+        "support": "Trump argued redevelopment would improve conditions; Jordan offered medical treatment for children.",
+        "counterevidence": "Jordan rejected displacement and UN experts argued forcible removal and acquisition of land by force would violate international law.",
+        "uncertainty": "No agreed plan, consent process or legal instrument recovered; historical Jordan annexation comparison not completed.",
+        "timeline": [
+          {
+            "date": "2025-02-11",
+            "detail": "Remarks Prior to a Meeting With King Abdullah II of Jordan and an Exchange With Reporters",
+            "url": "https://www.govinfo.gov/app/details/DCPD-202500252"
+          },
+          {
+            "date": "2025-02-11",
+            "detail": "Trump doubles down on controversial Gaza plan while meeting Jordan’s King Abdullah",
+            "url": "https://www.youtube.com/watch?v=xIbalE4EOHQ"
+          },
+          {
+            "date": "2025-02-11",
+            "detail": "US proposal to ‘take over’ Gaza would shatter fundamental rules of international order, warn UN experts",
+            "url": "https://www.un.org/unispal/document/special-rapporteur-press-release-11feb25/"
+          },
+          {
+            "date": "2025-02-17",
+            "detail": "الملك يجدد التأكيد على لاءاته الثلاث ويشدد على أن موقفه لم يتغير منذ 25 عاما",
+            "url": "https://www.rhc.jo/ar/news/king-reaffirms-jordans-firm-stance-on-palestinian-cause-rejection-of-displacement-resettlement-alternative-homeland"
+          }
+        ]
+      },
+      {
+        "id": "CASE-327",
+        "title": "Reconstruction needs versus assessed damage and economic loss",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/02/18/new-report-assesses-damages-losses-and-needs-in-gaza-and-the-west-bank",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Different measures answer different questions.",
+        "support": "World Bank estimated about $30bn physical damage and $19bn economic losses; UN estimated $53.2bn future recovery needs.",
+        "counterevidence": "Future recovery costs need not equal damage plus losses; access limits and October 2024 cutoff make estimates interim.",
+        "uncertainty": "Underlying datasets, full report and valuation assumptions not audited.",
+        "timeline": [
+          {
+            "date": "2025-02-18",
+            "detail": "New Report Assesses Damages, Losses and Needs in Gaza and the West Bank",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/02/18/new-report-assesses-damages-losses-and-needs-in-gaza-and-the-west-bank"
+          },
+          {
+            "date": "2025-02-18",
+            "detail": "Gaza and West Bank Interim Rapid Damage and Needs Assessment - February 2025",
+            "url": "https://palestine.un.org/en/289429-gaza-and-west-bank-interim-rapid-damage-and-needs-assessment-february-2025"
+          }
+        ]
+      },
+      {
+        "id": "CASE-328",
+        "title": "Ceasefire exchange totals and transfer dignity",
+        "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-safe-transfer-three-hostages-and-343-detainees",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Direct humanitarian transfers differ from total releases.",
+        "support": "ICRC recorded 343 of 369 on Feb 15 and 537 of 642 on Feb 27; CNN reported 643 for the latter.",
+        "counterevidence": "Reports may count categories differently; competing claims of breach need the signed agreement.",
+        "uncertainty": "Individual release registers, signed annexes, custody records and independent review absent.",
+        "timeline": [
+          {
+            "date": "2025-02-15",
+            "detail": "ICRC facilitates safe transfer of three hostages and 343 detainees, and calls for dignified conditions in ongoing release operations",
+            "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-safe-transfer-three-hostages-and-343-detainees"
+          },
+          {
+            "date": "2025-02-23",
+            "detail": "Trump envoy Witkoff seeking 'extension' of Phase 1 of Israel-Hamas ceasefire deal, to head back to Middle East",
+            "url": "https://www.foxnews.com/politics/trump-envoy-witkoff-seeking-extension-phase-1-israel-hamas-ceasefire-deal-head-back-middle-east"
+          },
+          {
+            "date": "2025-02-27",
+            "detail": "Israel and the occupied territories: ICRC facilitates return of remains, detainees under ceasefire agreement",
+            "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-remains-detainees"
+          },
+          {
+            "date": "2025-02-28",
+            "detail": "CNN Newsroom — ceasefire phase-one exchange and negotiations (editorial description)",
+            "url": "https://transcripts.cnn.com/show/cnr/date/2025-02-28/segment/21"
+          }
+        ]
+      },
+      {
+        "id": "CASE-329",
+        "title": "Polio coverage versus access and denominator uncertainty",
+        "url": "https://www.who.int/news/item/19-02-2025-mass-polio-vaccination-campaign-to-continue-in-the-gaza-strip",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare planned target and reported results without claiming eradication.",
+        "support": "WHO reports nearly 603,000 vaccinated after a target exceeding 591,000 and broader access during ceasefire.",
+        "counterevidence": "Estimated denominator and movement complicate percentage; wastewater detection signals ongoing risk even without new clinical reports.",
+        "uncertainty": "Independent monitoring, updated population denominators, and laboratory series outstanding.",
+        "timeline": [
+          {
+            "date": "2025-02-19",
+            "detail": "Mass polio vaccination campaign to continue in the Gaza Strip",
+            "url": "https://www.who.int/news/item/19-02-2025-mass-polio-vaccination-campaign-to-continue-in-the-gaza-strip"
+          },
+          {
+            "date": "2025-02-19",
+            "detail": "Mass polio vaccination campaign to continue in Gaza after virus detected in wastewater samples",
+            "url": "https://abcnews.com/International/mass-polio-vaccination-campaign-continues-gaza-who/story?id=118960293"
+          },
+          {
+            "date": "2025-02-25",
+            "detail": "OPT health update - WHO",
+            "url": "https://www.unognewsroom.org/story/en/2529/opt-health-update-who"
+          },
+          {
+            "date": "2025-02-28",
+            "detail": "Humanitarian access improves quality of polio vaccination campaign in the Gaza Strip",
+            "url": "https://www.who.int/news/item/28-02-2025-humanitarian-access-improves-quality-of-polio-vaccination-campaign-in-the-gaza-strip"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "February 2025 targeted gap-filling; no exhaustive daily audit.",
+    "OCHA February map visually checked; footer year inconsistent. Full IRDNA and signed ceasefire annexes not audited.",
+    "Media playback, reproduction rights and independent translation audit outstanding."
+  ],
+  "coverage": [
+    {
+      "date": "2025-02-01",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-04",
+      "ABC News": "3 collected record(s); further research pending",
+      "NBC News": "1 collected record(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 6
+    },
+    {
+      "date": "2025-02-05",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2025-02-06",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-07",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-08",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-09",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "2 collected record(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-11",
+      "ABC News": "2 collected record(s); further research pending",
+      "NBC News": "1 collected record(s); further research pending",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 8
+    },
+    {
+      "date": "2025-02-12",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-15",
+      "ABC News": "Pending research",
+      "NBC News": "2 collected record(s); further research pending",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-02-16",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-18",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-02-19",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-20",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-21",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-22",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-02-24",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-02-25",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-02-26",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s); further research pending",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-02-27",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-02-28",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    }
+  ]
+}
