@@ -13,19 +13,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "event_date": "2024-01-11",
-    "publication_date": "2024-01-11",
-    "source": "CNN",
-    "kind": "Broadcast catalog",
-    "title": "South Africa presents its case at the ICJ",
-    "summary": "CNN Connect the World listed coverage of South Africa’s arguments and Blinken’s regional diplomacy.",
-    "url": "https://transcripts.cnn.com/show/ctw?start_fileid=ctw_2024-01-15_01",
-    "notes": "Editorial description of program index; full playback not checked.",
-    "id": "I21-001",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I178-002",
     "event_date": "2024-01-11",
     "publication_date": "2024-01-11",
@@ -39,15 +26,15 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "event_date": "2024-01-12",
-    "publication_date": "2024-01-12",
+    "event_date": "2024-01-11",
+    "publication_date": "2024-01-11",
     "source": "CNN",
     "kind": "Broadcast catalog",
-    "title": "Israel disputes genocide allegations at The Hague",
-    "summary": "CNN Connect the World indexed Israel’s response to the allegations.",
+    "title": "South Africa presents its case at the ICJ",
+    "summary": "CNN Connect the World listed coverage of South Africa’s arguments and Blinken’s regional diplomacy.",
     "url": "https://transcripts.cnn.com/show/ctw?start_fileid=ctw_2024-01-15_01",
-    "notes": "Editorial description; program index checked, not footage.",
-    "id": "I21-002",
+    "notes": "Editorial description of program index; full playback not checked.",
+    "id": "I21-001",
     "language": "English",
     "status": "Source page checked"
   },
@@ -63,6 +50,19 @@
     "notes": "Official UN channel metadata; CR 2024/2 indexed; playback and duration not established.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2024-01-12",
+    "publication_date": "2024-01-12",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Israel disputes genocide allegations at The Hague",
+    "summary": "CNN Connect the World indexed Israel’s response to the allegations.",
+    "url": "https://transcripts.cnn.com/show/ctw?start_fileid=ctw_2024-01-15_01",
+    "notes": "Editorial description; program index checked, not footage.",
+    "id": "I21-002",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I178-004",
@@ -89,6 +89,58 @@
     "id": "I21-003",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I178-005",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "ICJ / UN",
+    "kind": "Court order excerpt",
+    "title": "Order of 26 January 2024 — paragraphs 58–62",
+    "summary": "Court distinguished plausibility of rights and urgency from determination of Convention violations.",
+    "url": "https://www.un.org/unispal/sites/default/files/2024/01/192-20240126-ord-01-00-en-1.pdf#page=21",
+    "notes": "Indexed PDF text; direct full retrieval and screenshot failed; not a merits ruling.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I178-006",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "US State Department",
+    "kind": "Official statement",
+    "title": "Statement on UNRWA Allegations",
+    "summary": "US temporarily paused additional funding pending review of allegations and UN response.",
+    "url": "https://2021-2025.state.gov/statement-on-unrwa-allegations/",
+    "notes": "Original published statement; allegations not findings.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I178-007",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "UNRWA / UN",
+    "kind": "Official statement",
+    "title": "Serious allegations against UNRWA staff in the Gaza Strip",
+    "summary": "Commissioner-General announced contract terminations and an investigation following Israeli allegations.",
+    "url": "https://www.un.org/unispal/document/serious-allegations-against-unrwa-staff-in-the-gaza-strip-26jan-2024/",
+    "notes": "Original published statement reproduced by UN; no individual finding of guilt.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I178-008",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "State Dept. pauses funding for UN agency amid allegations employees involved in Israel attack",
+    "summary": "ABC reported temporary suspension of new funding and UN investigation.",
+    "url": "https://abcnews.com/amp/International/state-department-temporarily-pauses-funding-unrwa-reviewing-allegations/story?id=106708513",
+    "notes": "Embedded video caption says 12 fired; Jan 28 UN update specifies nine terminations.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "event_date": "2024-01-26",
@@ -182,54 +234,15 @@
     "status": "Source page checked"
   },
   {
-    "id": "I178-005",
-    "event_date": "2024-01-26",
-    "publication_date": "2024-01-26",
-    "source": "ICJ / UN",
-    "kind": "Court order excerpt",
-    "title": "Order of 26 January 2024 — paragraphs 58–62",
-    "summary": "Court distinguished plausibility of rights and urgency from determination of Convention violations.",
-    "url": "https://www.un.org/unispal/sites/default/files/2024/01/192-20240126-ord-01-00-en-1.pdf#page=21",
-    "notes": "Indexed PDF text; direct full retrieval and screenshot failed; not a merits ruling.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I178-006",
-    "event_date": "2024-01-26",
-    "publication_date": "2024-01-26",
-    "source": "US State Department",
+    "id": "I178-009",
+    "event_date": "2024-01-27",
+    "publication_date": "2024-01-27",
+    "source": "UNRWA",
     "kind": "Official statement",
-    "title": "Statement on UNRWA Allegations",
-    "summary": "US temporarily paused additional funding pending review of allegations and UN response.",
-    "url": "https://2021-2025.state.gov/statement-on-unrwa-allegations/",
-    "notes": "Original published statement; allegations not findings.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I178-007",
-    "event_date": "2024-01-26",
-    "publication_date": "2024-01-26",
-    "source": "UNRWA / UN",
-    "kind": "Official statement",
-    "title": "Serious allegations against UNRWA staff in the Gaza Strip",
-    "summary": "Commissioner-General announced contract terminations and an investigation following Israeli allegations.",
-    "url": "https://www.un.org/unispal/document/serious-allegations-against-unrwa-staff-in-the-gaza-strip-26jan-2024/",
-    "notes": "Original published statement reproduced by UN; no individual finding of guilt.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I178-008",
-    "event_date": "2024-01-26",
-    "publication_date": "2024-01-26",
-    "source": "ABC News",
-    "kind": "News article",
-    "title": "State Dept. pauses funding for UN agency amid allegations employees involved in Israel attack",
-    "summary": "ABC reported temporary suspension of new funding and UN investigation.",
-    "url": "https://abcnews.com/amp/International/state-department-temporarily-pauses-funding-unrwa-reviewing-allegations/story?id=106708513",
-    "notes": "Embedded video caption says 12 fired; Jan 28 UN update specifies nine terminations.",
+    "title": "UNRWA’s lifesaving aid may end due to funding suspension",
+    "summary": "Lazzarini warned that nine donors had suspended contributions and that humanitarian operations were threatened.",
+    "url": "https://www.unrwa.org/news-reports/official-statements/unrwas-lifesaving-aid-may-end-due-funding-suspension",
+    "notes": "Agency assessment; not audited funding receipts.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -245,19 +258,6 @@
     "id": "I21-011",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I178-009",
-    "event_date": "2024-01-27",
-    "publication_date": "2024-01-27",
-    "source": "UNRWA",
-    "kind": "Official statement",
-    "title": "UNRWA’s lifesaving aid may end due to funding suspension",
-    "summary": "Lazzarini warned that nine donors had suspended contributions and that humanitarian operations were threatened.",
-    "url": "https://www.unrwa.org/news-reports/official-statements/unrwas-lifesaving-aid-may-end-due-funding-suspension",
-    "notes": "Agency assessment; not audited funding receipts.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I178-010",
@@ -364,6 +364,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I179-004",
+    "event_date": "2024-02-12",
+    "publication_date": "2024-02-12",
+    "source": "ICJ / UN",
+    "kind": "Official procedural notice",
+    "title": "Urgent request for additional measures under Article 75(1)",
+    "summary": "South Africa filed a request in case 192 concerning Rafah.",
+    "url": "https://www.un.org/unispal/en/document/southafricavsisrael-icj-13feb2024",
+    "notes": "Shortened catalogue label; application PDF not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I22-003",
     "event_date": "2024-02-12",
     "publication_date": "2024-02-12",
@@ -388,19 +401,6 @@
     "notes": "Liveblog page title and dated entries; casualty claims attributed, not independently adjudicated.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I179-004",
-    "event_date": "2024-02-12",
-    "publication_date": "2024-02-12",
-    "source": "ICJ / UN",
-    "kind": "Official procedural notice",
-    "title": "Urgent request for additional measures under Article 75(1)",
-    "summary": "South Africa filed a request in case 192 concerning Rafah.",
-    "url": "https://www.un.org/unispal/en/document/southafricavsisrael-icj-13feb2024",
-    "notes": "Shortened catalogue label; application PDF not audited.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I179-005",
@@ -429,19 +429,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I22-005",
-    "event_date": "2024-02-16",
-    "publication_date": "2024-02-16",
-    "source": "ICJ / UN",
-    "kind": "Primary document",
-    "title": "Decision on South Africa’s request for additional provisional measures",
-    "summary": "The court declined additional measures, stressing that existing January measures applied in Rafah and must be implemented.",
-    "url": "https://www.un.org/unispal/document/south-africa-v-israel-decision-of-the-court-on-south-africas-request-for-addition-16feb2024/",
-    "notes": "Editorial short title; dated ICJ release reproduced by UN. Not a merits judgment.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I179-006",
     "event_date": "2024-02-16",
     "publication_date": "2024-02-16",
@@ -453,6 +440,19 @@
     "notes": "Party characterization; court did not indicate new measures on this date.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I22-005",
+    "event_date": "2024-02-16",
+    "publication_date": "2024-02-16",
+    "source": "ICJ / UN",
+    "kind": "Primary document",
+    "title": "Decision on South Africa’s request for additional provisional measures",
+    "summary": "The court declined additional measures, stressing that existing January measures applied in Rafah and must be implemented.",
+    "url": "https://www.un.org/unispal/document/south-africa-v-israel-decision-of-the-court-on-south-africas-request-for-addition-16feb2024/",
+    "notes": "Editorial short title; dated ICJ release reproduced by UN. Not a merits judgment.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I22-006",
@@ -702,19 +702,6 @@
     "status": "Source page checked"
   },
   {
-    "id": "I23-008",
-    "event_date": "2024-03-22",
-    "publication_date": "2024-03-22",
-    "source": "ABC News",
-    "kind": "Archival video",
-    "title": "US-sponsored UN resolution calling for Gaza cease-fire fails",
-    "summary": "ABC reported that the U.S.-sponsored Security Council draft failed to pass.",
-    "url": "https://abcnews.com/video/108391318/",
-    "notes": "Publisher video title, date and description checked; no playback audit.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I180-004",
     "event_date": "2024-03-22",
     "publication_date": "2024-03-22",
@@ -728,67 +715,15 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I23-009",
-    "event_date": "2024-03-25",
-    "publication_date": "2024-03-25",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "UN Security Council adopts Gaza cease-fire resolution",
-    "summary": "ABC reported the 14–0 vote with the U.S. abstaining and the resolution’s demands for a Ramadan ceasefire and release of hostages.",
-    "url": "https://abcnews.com/International/security-council-adopts-gaza-cease-fire-resolution/story?id=108470063",
-    "notes": "Original digital headline and date checked; not a print or on-air headline.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I23-010",
-    "event_date": "2024-03-25",
-    "publication_date": "2024-03-25",
+    "id": "I23-008",
+    "event_date": "2024-03-22",
+    "publication_date": "2024-03-22",
     "source": "ABC News",
     "kind": "Archival video",
-    "title": "UN passes Gaza cease-fire resolution",
-    "summary": "ABC’s video posting covered the Security Council decision and cancellation of a planned Israeli visit.",
-    "url": "https://www.youtube.com/watch?v=A5GaLtPl-Jc",
-    "notes": "Verified US ABC channel title, date and description; no playback audit; separate format may overlap article.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I23-011",
-    "event_date": "2024-03-25",
-    "publication_date": "2024-03-25",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "Biden admin 'perplexed' by Netanyahu decision to cancel Israeli delegation",
-    "summary": "Fox reported White House reaction to Netanyahu’s cancellation of a delegation following the U.S. abstention.",
-    "url": "https://www.foxnews.com/world/biden-admin-perplexed-netanyahu-decision-cancel-israeli-delegation",
-    "notes": "Original digital headline and date checked; government assessments attributed.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I23-012",
-    "event_date": "2024-03-25",
-    "publication_date": "2024-03-25",
-    "source": "CNN",
-    "kind": "Broadcast transcript",
-    "title": "Security Council vote and U.S.–Israeli diplomatic disagreement",
-    "summary": "The Situation Room discussed differing U.S. and Israeli assessments of the abstention and cancellation, and uncertainties in negotiations.",
-    "url": "https://transcripts.cnn.com/show/sitroom/date/2024-03-25/segment/02",
-    "notes": "Editorial topic label; dated rush transcript retrieved via search index; no playback audit.",
-    "language": "English",
-    "status": "Search-index excerpt checked"
-  },
-  {
-    "id": "I23-013",
-    "event_date": "2024-03-25",
-    "publication_date": "2024-03-25",
-    "source": "United Nations Security Council",
-    "kind": "Primary document",
-    "title": "Resolution 2728 (2024)",
-    "summary": "The Council demanded a Ramadan ceasefire leading to a lasting ceasefire, unconditional release of hostages, and greater humanitarian access.",
-    "url": "https://www.un.org/unispal/document/sc-adopted-resolution-2728-2024-demanding-for-an-immediate-ceasefire-during-the-month-of-ramadan-25mar24/",
-    "notes": "Official text reproduced on UN site; vote 14–0–1 verified separately in UN digital library; implementation and legal interpretation not settled here.",
+    "title": "US-sponsored UN resolution calling for Gaza cease-fire fails",
+    "summary": "ABC reported that the U.S.-sponsored Security Council draft failed to pass.",
+    "url": "https://abcnews.com/video/108391318/",
+    "notes": "Publisher video title, date and description checked; no playback audit.",
     "language": "English",
     "status": "Source page checked"
   },
@@ -858,15 +793,67 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I23-014",
-    "event_date": "2024-03-28",
-    "publication_date": "2024-03-28",
-    "source": "International Court of Justice",
+    "id": "I23-009",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "UN Security Council adopts Gaza cease-fire resolution",
+    "summary": "ABC reported the 14–0 vote with the U.S. abstaining and the resolution’s demands for a Ramadan ceasefire and release of hostages.",
+    "url": "https://abcnews.com/International/security-council-adopts-gaza-cease-fire-resolution/story?id=108470063",
+    "notes": "Original digital headline and date checked; not a print or on-air headline.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "I23-010",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "ABC News",
+    "kind": "Archival video",
+    "title": "UN passes Gaza cease-fire resolution",
+    "summary": "ABC’s video posting covered the Security Council decision and cancellation of a planned Israeli visit.",
+    "url": "https://www.youtube.com/watch?v=A5GaLtPl-Jc",
+    "notes": "Verified US ABC channel title, date and description; no playback audit; separate format may overlap article.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "I23-011",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "Biden admin 'perplexed' by Netanyahu decision to cancel Israeli delegation",
+    "summary": "Fox reported White House reaction to Netanyahu’s cancellation of a delegation following the U.S. abstention.",
+    "url": "https://www.foxnews.com/world/biden-admin-perplexed-netanyahu-decision-cancel-israeli-delegation",
+    "notes": "Original digital headline and date checked; government assessments attributed.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "I23-012",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "CNN",
+    "kind": "Broadcast transcript",
+    "title": "Security Council vote and U.S.–Israeli diplomatic disagreement",
+    "summary": "The Situation Room discussed differing U.S. and Israeli assessments of the abstention and cancellation, and uncertainties in negotiations.",
+    "url": "https://transcripts.cnn.com/show/sitroom/date/2024-03-25/segment/02",
+    "notes": "Editorial topic label; dated rush transcript retrieved via search index; no playback audit.",
+    "language": "English",
+    "status": "Search-index excerpt checked"
+  },
+  {
+    "id": "I23-013",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "United Nations Security Council",
     "kind": "Primary document",
-    "title": "Additional provisional measures — ICJ order of 28 March 2024",
-    "summary": "The Court added binding interim requirements for humanitarian assistance and instructed Israel to report on implementation within one month.",
-    "url": "https://www.un.org/unispal/document/icj-order-gaza-genocide-covention-28mar24/",
-    "notes": "Editorial short title; official order reproduced by UN; provisional measures, not a judgment on genocide merits.",
+    "title": "Resolution 2728 (2024)",
+    "summary": "The Council demanded a Ramadan ceasefire leading to a lasting ceasefire, unconditional release of hostages, and greater humanitarian access.",
+    "url": "https://www.un.org/unispal/document/sc-adopted-resolution-2728-2024-demanding-for-an-immediate-ceasefire-during-the-month-of-ramadan-25mar24/",
+    "notes": "Official text reproduced on UN site; vote 14–0–1 verified separately in UN digital library; implementation and legal interpretation not settled here.",
     "language": "English",
     "status": "Source page checked"
   },
@@ -882,6 +869,19 @@
     "notes": "Syndicated AP report; not a final merits judgment.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I23-014",
+    "event_date": "2024-03-28",
+    "publication_date": "2024-03-28",
+    "source": "International Court of Justice",
+    "kind": "Primary document",
+    "title": "Additional provisional measures — ICJ order of 28 March 2024",
+    "summary": "The Court added binding interim requirements for humanitarian assistance and instructed Israel to report on implementation within one month.",
+    "url": "https://www.un.org/unispal/document/icj-order-gaza-genocide-covention-28mar24/",
+    "notes": "Editorial short title; official order reproduced by UN; provisional measures, not a judgment on genocide merits.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I180-011",
@@ -962,19 +962,6 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I24-006",
-    "event_date": "2024-04-04",
-    "publication_date": "2024-04-04",
-    "source": "World Central Kitchen",
-    "kind": "Primary document",
-    "title": "WCK calls for independent investigation into IDF strikes",
-    "summary": "The organization demanded an external inquiry into the April 1 deaths and preservation of evidence.",
-    "url": "https://wck.org/news/idf-investigation/",
-    "notes": "Interested party’s statement; allegations about intent are not treated as findings.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I181-001",
     "event_date": "2024-04-04",
     "publication_date": "2024-04-04",
@@ -1012,6 +999,19 @@
     "notes": "Rush transcript excerpt only; full direct access restricted.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I24-006",
+    "event_date": "2024-04-04",
+    "publication_date": "2024-04-04",
+    "source": "World Central Kitchen",
+    "kind": "Primary document",
+    "title": "WCK calls for independent investigation into IDF strikes",
+    "summary": "The organization demanded an external inquiry into the April 1 deaths and preservation of evidence.",
+    "url": "https://wck.org/news/idf-investigation/",
+    "notes": "Interested party’s statement; allegations about intent are not treated as findings.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I24-007",
@@ -1053,6 +1053,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I181-005",
+    "event_date": "2024-04-14",
+    "publication_date": "2024-04-14",
+    "source": "G7 / UK Government",
+    "kind": "Joint statement",
+    "title": "G7 statement on Iran’s attack against Israel - 14 April 2024",
+    "summary": "G7 condemned Iran’s attack, urged restraint, and reaffirmed efforts toward a Gaza ceasefire, hostage release and humanitarian assistance.",
+    "url": "https://www.gov.uk/government/news/g7-statement-on-irans-attack-against-israel-14-april-2024",
+    "notes": "",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I24-009",
     "event_date": "2024-04-14",
     "publication_date": "2024-04-14",
@@ -1079,19 +1092,6 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I181-005",
-    "event_date": "2024-04-14",
-    "publication_date": "2024-04-14",
-    "source": "G7 / UK Government",
-    "kind": "Joint statement",
-    "title": "G7 statement on Iran’s attack against Israel - 14 April 2024",
-    "summary": "G7 condemned Iran’s attack, urged restraint, and reaffirmed efforts toward a Gaza ceasefire, hostage release and humanitarian assistance.",
-    "url": "https://www.gov.uk/government/news/g7-statement-on-irans-attack-against-israel-14-april-2024",
-    "notes": "",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I181-006",
     "event_date": "2024-04-17",
     "publication_date": "2024-04-17",
@@ -1103,19 +1103,6 @@
     "notes": "Catalogue checked; full report not reviewed.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I24-011",
-    "event_date": "2024-04-18",
-    "publication_date": "2024-04-23",
-    "source": "United Nations",
-    "kind": "Primary document",
-    "title": "Special report on the use of the veto at the 9609th meeting of the Security Council",
-    "summary": "The April 18 draft recommending Palestine’s admission to UN membership received 12 affirmative votes; the U.S. vetoed it, and two members abstained.",
-    "url": "https://www.un.org/unispal/document/use-of-the-veto-palestine-admission-letter-sc-president-23apr24/",
-    "notes": "Editorial shortened title; report dated April 23; event April 18. Admission recommendation, not a vote by the General Assembly.",
-    "language": "English",
-    "status": "Source page checked"
   },
   {
     "id": "I181-007",
@@ -1157,6 +1144,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I24-011",
+    "event_date": "2024-04-18",
+    "publication_date": "2024-04-23",
+    "source": "United Nations",
+    "kind": "Primary document",
+    "title": "Special report on the use of the veto at the 9609th meeting of the Security Council",
+    "summary": "The April 18 draft recommending Palestine’s admission to UN membership received 12 affirmative votes; the U.S. vetoed it, and two members abstained.",
+    "url": "https://www.un.org/unispal/document/use-of-the-veto-palestine-admission-letter-sc-president-23apr24/",
+    "notes": "Editorial shortened title; report dated April 23; event April 18. Admission recommendation, not a vote by the General Assembly.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
     "id": "I24-012",
     "event_date": "2024-04-20",
     "publication_date": "2024-04-22",
@@ -1168,19 +1168,6 @@
     "notes": "Submitted April 20, posted April 22. Executive summary checked; separate OIOS investigation of individual October 7 allegations was outside this review.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I181-010",
-    "event_date": "2024-04-22",
-    "publication_date": "2024-07-15",
-    "source": "UNRWA / Catherine Colonna",
-    "kind": "Official transcript",
-    "title": "Transcript – Ms. Catherine Colonna’s remarks to the press on the Independent Review of Mechanisms and Procedures to Ensure Adherence by UNRWA to the Humanitarian Principle of Neutrality",
-    "summary": "Colonna expressly separated her institutional review from the OIOS investigation of individual allegations.",
-    "url": "https://www.unrwa.org/transcript-%E2%80%93-ms-catherine-colonna%E2%80%99s-remarks-press-independent-review-mechanisms",
-    "notes": "Speech April 22; transcript published July 15. Original recording alignment pending.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I181-011",
@@ -1209,6 +1196,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I181-010",
+    "event_date": "2024-04-22",
+    "publication_date": "2024-07-15",
+    "source": "UNRWA / Catherine Colonna",
+    "kind": "Official transcript",
+    "title": "Transcript – Ms. Catherine Colonna’s remarks to the press on the Independent Review of Mechanisms and Procedures to Ensure Adherence by UNRWA to the Humanitarian Principle of Neutrality",
+    "summary": "Colonna expressly separated her institutional review from the OIOS investigation of individual allegations.",
+    "url": "https://www.unrwa.org/transcript-%E2%80%93-ms-catherine-colonna%E2%80%99s-remarks-press-independent-review-mechanisms",
+    "notes": "Speech April 22; transcript published July 15. Original recording alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I24-013",
     "event_date": "2024-04-24",
     "publication_date": "2024-04-24",
@@ -1222,19 +1222,6 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I24-014",
-    "event_date": "2024-04-28",
-    "publication_date": "2024-04-28",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "World Central Kitchen will resume operations in Gaza on Monday, it says",
-    "summary": "The charity announced plans to restart its food relief work the following day.",
-    "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war-iran-latest/world-central-kitchen-will-resume-operations-in-gaza-on-monday-it-says-109727413?id=109478595",
-    "notes": "Dated live-blog subheading; announcement, not independent confirmation of resumption.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I181-013",
     "event_date": "2024-04-28",
     "publication_date": "2024-04-28",
@@ -1246,6 +1233,19 @@
     "notes": "Announcement does not establish completed deliveries; WCK self-reported figures.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I24-014",
+    "event_date": "2024-04-28",
+    "publication_date": "2024-04-28",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "World Central Kitchen will resume operations in Gaza on Monday, it says",
+    "summary": "The charity announced plans to restart its food relief work the following day.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war-iran-latest/world-central-kitchen-will-resume-operations-in-gaza-on-monday-it-says-109727413?id=109478595",
+    "notes": "Dated live-blog subheading; announcement, not independent confirmation of resumption.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I24-015",
@@ -1339,19 +1339,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I25-003",
-    "event_date": "2024-05-08",
-    "publication_date": "2024-05-08",
-    "source": "NBC News",
-    "kind": "Archival video",
-    "title": "Biden halts arms shipment to Israel over military offensive in Rafah",
-    "summary": "NBC reported the US president’s decision to pause an arms shipment and his warning concerning a major Rafah operation, alongside domestic criticism.",
-    "url": "https://www.youtube.com/watch?v=Jwazjuf9I84",
-    "notes": "Verified publisher channel; title, posting date and description checked; playback unaudited.",
-    "language": "English",
-    "status": "Source metadata checked"
-  },
-  {
     "id": "I182-003",
     "event_date": "2024-05-08",
     "publication_date": "2024-05-08",
@@ -1363,6 +1350,19 @@
     "notes": "Entry timestamp May 8; underlying logistics not independently checked.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I25-003",
+    "event_date": "2024-05-08",
+    "publication_date": "2024-05-08",
+    "source": "NBC News",
+    "kind": "Archival video",
+    "title": "Biden halts arms shipment to Israel over military offensive in Rafah",
+    "summary": "NBC reported the US president’s decision to pause an arms shipment and his warning concerning a major Rafah operation, alongside domestic criticism.",
+    "url": "https://www.youtube.com/watch?v=Jwazjuf9I84",
+    "notes": "Verified publisher channel; title, posting date and description checked; playback unaudited.",
+    "language": "English",
+    "status": "Source metadata checked"
   },
   {
     "id": "I25-004",
@@ -1378,19 +1378,6 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I25-005",
-    "event_date": "2024-05-10",
-    "publication_date": "2024-05-14",
-    "source": "United Nations",
-    "kind": "Primary document",
-    "title": "Admission of new Members to the United Nations",
-    "summary": "Resolution ES-10/23 supported Palestine’s qualification for membership and recommended renewed Security Council consideration. The vote was 143–9, with 25 abstentions.",
-    "url": "https://digitallibrary.un.org/record/4048289/",
-    "notes": "Adopted May 10; UN bibliographic issue date May 14. Expanded participation rights did not constitute full UN membership. Resolution text separately available at https://www.un.org/unispal/document/admission-of-new-members-10may24/.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I25-006",
     "event_date": "2024-05-10",
     "publication_date": "2024-05-10",
@@ -1400,6 +1387,19 @@
     "summary": "The UN meeting summary records the vote and arguments by delegations.",
     "url": "https://www.un.org/unispal/document/general-assembly-overwhelmingly-backs-membership-of-palestine-10may24/",
     "notes": "Official meeting summary, not verbatim transcript. Delegation statements are attributed positions.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "I25-005",
+    "event_date": "2024-05-10",
+    "publication_date": "2024-05-14",
+    "source": "United Nations",
+    "kind": "Primary document",
+    "title": "Admission of new Members to the United Nations",
+    "summary": "Resolution ES-10/23 supported Palestine’s qualification for membership and recommended renewed Security Council consideration. The vote was 143–9, with 25 abstentions.",
+    "url": "https://digitallibrary.un.org/record/4048289/",
+    "notes": "Adopted May 10; UN bibliographic issue date May 14. Expanded participation rights did not constitute full UN membership. Resolution text separately available at https://www.un.org/unispal/document/admission-of-new-members-10may24/.",
     "language": "English",
     "status": "Source page checked"
   },
@@ -1428,32 +1428,6 @@
     "notes": "Receipt by civilians not established.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I25-007",
-    "event_date": "2024-05-20",
-    "publication_date": "2024-05-20",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "ICC requests arrest warrants for Netanyahu, Hamas leaders over ‘war crimes’",
-    "summary": "Fox reported the ICC prosecutor’s applications concerning two Israeli officials and three Hamas leaders.",
-    "url": "https://www.foxnews.com/world/icc-requests-arrest-warrants-netanyahu-hamas-leaders-war-crimes",
-    "notes": "Original publisher headline and date checked. Applications were not issued warrants or convictions; embedded video playback unaudited.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I25-008",
-    "event_date": "2024-05-20",
-    "publication_date": "2024-05-20",
-    "source": "International Criminal Court",
-    "kind": "Primary document",
-    "title": "Statement of ICC Prosecutor Karim A.A. Khan KC: Applications for arrest warrants in the situation in the State of Palestine",
-    "summary": "The prosecutor described allegations against Sinwar, Deif, Haniyeh, Netanyahu and Gallant and requested warrants from the pre-trial chamber.",
-    "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-karim-aa-khan-kc-applications-arrest-warrants-situation-state",
-    "notes": "Prosecutor’s allegations, not judicial findings of guilt. Statement includes a video link; playback not audited.",
-    "language": "English",
-    "status": "Source page checked"
   },
   {
     "id": "I182-006",
@@ -1495,6 +1469,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I25-007",
+    "event_date": "2024-05-20",
+    "publication_date": "2024-05-20",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "ICC requests arrest warrants for Netanyahu, Hamas leaders over ‘war crimes’",
+    "summary": "Fox reported the ICC prosecutor’s applications concerning two Israeli officials and three Hamas leaders.",
+    "url": "https://www.foxnews.com/world/icc-requests-arrest-warrants-netanyahu-hamas-leaders-war-crimes",
+    "notes": "Original publisher headline and date checked. Applications were not issued warrants or convictions; embedded video playback unaudited.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "I25-008",
+    "event_date": "2024-05-20",
+    "publication_date": "2024-05-20",
+    "source": "International Criminal Court",
+    "kind": "Primary document",
+    "title": "Statement of ICC Prosecutor Karim A.A. Khan KC: Applications for arrest warrants in the situation in the State of Palestine",
+    "summary": "The prosecutor described allegations against Sinwar, Deif, Haniyeh, Netanyahu and Gallant and requested warrants from the pre-trial chamber.",
+    "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-karim-aa-khan-kc-applications-arrest-warrants-situation-state",
+    "notes": "Prosecutor’s allegations, not judicial findings of guilt. Statement includes a video link; playback not audited.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
     "id": "I25-009",
     "event_date": "2024-05-22",
     "publication_date": "2024-05-22",
@@ -1504,19 +1504,6 @@
     "summary": "The Irish foreign minister explained recognition as support for a negotiated two-state solution and acknowledged suffering on both sides.",
     "url": "https://www.gov.ie/en/department-of-foreign-affairs/speeches/t%C3%A1naiste-micheal-martins-remarks-on-palestinian-statehood/",
     "notes": "Prepared remarks marked check against delivery. Recognition took effect May 28; speech date differs from effective date.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I25-010",
-    "event_date": "2024-05-24",
-    "publication_date": "2024-05-24",
-    "source": "International Court of Justice / UN",
-    "kind": "Primary document",
-    "title": "ICJ Order: Application of the Convention on the Prevention and Punishment of the Crime of Genocide in the Gaza Strip (South Africa v. Israel)",
-    "summary": "The ICJ reaffirmed earlier measures, ordered a halt to the Rafah offensive and other actions capable of bringing about destructive conditions of life for Palestinians in Gaza, and ordered aid access and access for authorized investigators.",
-    "url": "https://www.un.org/unispal/document/icj-order-24may24/",
-    "notes": "Official text reproduced by UN. See paragraph 57 for exact wording and separate judicial opinions; scope of the halt was interpreted differently by judges. Provisional order, not a merits judgment.",
     "language": "English",
     "status": "Source page checked"
   },
@@ -1547,6 +1534,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I25-010",
+    "event_date": "2024-05-24",
+    "publication_date": "2024-05-24",
+    "source": "International Court of Justice / UN",
+    "kind": "Primary document",
+    "title": "ICJ Order: Application of the Convention on the Prevention and Punishment of the Crime of Genocide in the Gaza Strip (South Africa v. Israel)",
+    "summary": "The ICJ reaffirmed earlier measures, ordered a halt to the Rafah offensive and other actions capable of bringing about destructive conditions of life for Palestinians in Gaza, and ordered aid access and access for authorized investigators.",
+    "url": "https://www.un.org/unispal/document/icj-order-24may24/",
+    "notes": "Official text reproduced by UN. See paragraph 57 for exact wording and separate judicial opinions; scope of the halt was interpreted differently by judges. Provisional order, not a merits judgment.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
     "id": "I25-011",
     "event_date": "2024-05-26",
     "publication_date": "2024-05-27",
@@ -1571,6 +1571,32 @@
     "notes": "Editorial program label, not verbatim headline. Search-index transcript checked; direct access blocked by robots. Rush transcript, subject to revision; playback not audited.",
     "language": "English",
     "status": "Transcript excerpt checked"
+  },
+  {
+    "id": "I182-011",
+    "event_date": "2024-05-28",
+    "publication_date": "2024-05-28",
+    "source": "Norway Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Norway recognises Palestine today",
+    "summary": "Formal recognition effective May 28; document presented on May 26.",
+    "url": "https://www.regjeringen.no/en/whats-new/norway-recognises-palestine-today/id3040890/",
+    "notes": "Recognition does not determine all borders or effective control.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-012",
+    "event_date": "2024-05-28",
+    "publication_date": "2024-05-28",
+    "source": "Spain / La Moncloa",
+    "kind": "Official transcript",
+    "title": "Institutional declaration by the President of the Government of Spain on the recognition of the State of Palestine",
+    "summary": "Sánchez announces recognition as part of a two-state policy, rejects Hamas and requests release of hostages.",
+    "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2024/20240528-declaration-palestine.aspx",
+    "notes": "Edited official English transcript of Spanish/English speech; spoken alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I25-013",
@@ -1599,28 +1625,15 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I182-011",
-    "event_date": "2024-05-28",
-    "publication_date": "2024-05-28",
-    "source": "Norway Ministry of Foreign Affairs",
-    "kind": "Official statement",
-    "title": "Norway recognises Palestine today",
-    "summary": "Formal recognition effective May 28; document presented on May 26.",
-    "url": "https://www.regjeringen.no/en/whats-new/norway-recognises-palestine-today/id3040890/",
-    "notes": "Recognition does not determine all borders or effective control.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I182-012",
-    "event_date": "2024-05-28",
-    "publication_date": "2024-05-28",
-    "source": "Spain / La Moncloa",
-    "kind": "Official transcript",
-    "title": "Institutional declaration by the President of the Government of Spain on the recognition of the State of Palestine",
-    "summary": "Sánchez announces recognition as part of a two-state policy, rejects Hamas and requests release of hostages.",
-    "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2024/20240528-declaration-palestine.aspx",
-    "notes": "Edited official English transcript of Spanish/English speech; spoken alignment pending.",
+    "id": "I182-013",
+    "event_date": "2024-05-31",
+    "publication_date": "2024-05-31",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Biden addresses Trump guilty verdict and outlines new Gaza cease-fire proposal",
+    "summary": "NBC catalogue describes Biden’s announcement of a three-stage proposal.",
+    "url": "https://www.youtube.com/watch?v=COTt2M1MMDw",
+    "notes": "Proposal not implemented agreement; playback unverified.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -1662,19 +1675,6 @@
     "notes": "Video ID 925752; date taken and posted May 31; catalog metadata checked, playback unaudited.",
     "language": "English",
     "status": "Source metadata checked"
-  },
-  {
-    "id": "I182-013",
-    "event_date": "2024-05-31",
-    "publication_date": "2024-05-31",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "Biden addresses Trump guilty verdict and outlines new Gaza cease-fire proposal",
-    "summary": "NBC catalogue describes Biden’s announcement of a three-stage proposal.",
-    "url": "https://www.youtube.com/watch?v=COTt2M1MMDw",
-    "notes": "Proposal not implemented agreement; playback unverified.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I182-014",
@@ -1768,6 +1768,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I183-003",
+    "event_date": "2024-06-10",
+    "publication_date": "2024-06-10",
+    "source": "United Nations",
+    "kind": "Provisional meeting record",
+    "title": "Security Council: 9650th meeting (S/PV.9650)",
+    "summary": "The Council adopted resolution 2735 with 14 votes in favor and Russia abstaining; delegates differed on clarity of Israeli acceptance.",
+    "url": "https://digitallibrary.un.org/record/4051918/files/S_PV.9650-EN.pdf#page=4",
+    "notes": "Extracted text checked; screenshot failed; provisional record.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
     "id": "I26-005",
     "event_date": "2024-06-10",
     "publication_date": "2024-06-10",
@@ -1777,19 +1790,6 @@
     "summary": "Reports adoption of the U.S.-drafted resolution urging acceptance and implementation of a ceasefire proposal.",
     "url": "https://abcnews.com/amp/International/un-security-council-vote-cease-fire-resolution-gaza/story?id=110989116",
     "notes": "Shannon K. Kingston; original publisher AMP page. Not proof of a ceasefire taking effect.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I26-006",
-    "event_date": "2024-06-10",
-    "publication_date": "2024-06-11",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "UN Security Council passes US-backed Gaza cease-fire proposal",
-    "summary": "Reports the Council vote and uncertainty about the parties’ public commitments.",
-    "url": "https://www.foxnews.com/politics/un-security-council-passes-us-backed-gaza-cease-fire-proposal",
-    "notes": "Anders Hagstrom; vote June 10, publication June 11. Positions attributed to their speakers.",
     "language": "English",
     "status": "Source page checked"
   },
@@ -1833,17 +1833,17 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I183-003",
+    "id": "I26-006",
     "event_date": "2024-06-10",
-    "publication_date": "2024-06-10",
-    "source": "United Nations",
-    "kind": "Provisional meeting record",
-    "title": "Security Council: 9650th meeting (S/PV.9650)",
-    "summary": "The Council adopted resolution 2735 with 14 votes in favor and Russia abstaining; delegates differed on clarity of Israeli acceptance.",
-    "url": "https://digitallibrary.un.org/record/4051918/files/S_PV.9650-EN.pdf#page=4",
-    "notes": "Extracted text checked; screenshot failed; provisional record.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text checked; underlying factual audit pending"
+    "publication_date": "2024-06-11",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "UN Security Council passes US-backed Gaza cease-fire proposal",
+    "summary": "Reports the Council vote and uncertainty about the parties’ public commitments.",
+    "url": "https://www.foxnews.com/politics/un-security-council-passes-us-backed-gaza-cease-fire-proposal",
+    "notes": "Anders Hagstrom; vote June 10, publication June 11. Positions attributed to their speakers.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I183-004",
@@ -1857,19 +1857,6 @@
     "notes": "Anonymous-source accounts, not verified text of reply.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text checked; underlying factual audit pending"
-  },
-  {
-    "id": "I26-010",
-    "event_date": "2024-06-12",
-    "publication_date": "2024-06-12",
-    "source": "UN Commission of Inquiry / UNISPAL",
-    "kind": "Official statement",
-    "title": "Israeli authorities, Palestinian armed groups are responsible for war crimes, other grave violations of international law, UN Inquiry finds",
-    "summary": "Commission announces findings of war crimes by Israeli authorities and Palestinian armed groups, and crimes against humanity by Israeli authorities.",
-    "url": "https://www.un.org/unispal/document/coi-war-crimes-isreal-hamas-gaza-12jun24/",
-    "notes": "Findings attributed to commission, not criminal convictions. Commission reported access restrictions. Full underlying reports and Israeli response require follow-up.",
-    "language": "English",
-    "status": "Source page checked"
   },
   {
     "id": "I183-005",
@@ -1937,6 +1924,19 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "id": "I26-010",
+    "event_date": "2024-06-12",
+    "publication_date": "2024-06-12",
+    "source": "UN Commission of Inquiry / UNISPAL",
+    "kind": "Official statement",
+    "title": "Israeli authorities, Palestinian armed groups are responsible for war crimes, other grave violations of international law, UN Inquiry finds",
+    "summary": "Commission announces findings of war crimes by Israeli authorities and Palestinian armed groups, and crimes against humanity by Israeli authorities.",
+    "url": "https://www.un.org/unispal/document/coi-war-crimes-isreal-hamas-gaza-12jun24/",
+    "notes": "Findings attributed to commission, not criminal convictions. Commission reported access restrictions. Full underlying reports and Israeli response require follow-up.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
     "id": "I183-010",
     "event_date": "2024-06-14",
     "publication_date": "2024-06-14",
@@ -2002,6 +2002,32 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "id": "I183-012",
+    "event_date": "2024-06-25",
+    "publication_date": "2024-06-25",
+    "source": "OCHA",
+    "kind": "Map catalogue",
+    "title": "Gaza Strip: Humanitarian access constraints | 24 June 2024",
+    "summary": "Catalogue labels map June 24 but actual PDF masthead reads June 25.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-humanitarian-access-constraints-24-june-2024",
+    "notes": "Publication June 25; map dating conflict, not silently harmonized.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I183-013",
+    "event_date": "2024-06-25",
+    "publication_date": "2024-06-25",
+    "source": "IPC",
+    "kind": "Primary assessment",
+    "title": "GAZA STRIP: IPC Acute Food Insecurity Special Snapshot | 1 May - 30 September 2024",
+    "summary": "Assessment estimated 343,000 people in household Phase 5 through June 15; projected 495,000 for June 16–September 30. Area Phase 4 classifications and famine risk were distinguished.",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_MaySept2024_Special_Snapshot.pdf",
+    "notes": "Both pages visually checked. Data cutoff June 4; projections not observed outcomes.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
     "id": "I26-014",
     "event_date": "2024-06-25",
     "publication_date": "2024-06-25",
@@ -2052,32 +2078,6 @@
     "notes": "Editorial topic description, not original headline; rush transcript excerpt checked, playback unaudited.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I183-012",
-    "event_date": "2024-06-25",
-    "publication_date": "2024-06-25",
-    "source": "OCHA",
-    "kind": "Map catalogue",
-    "title": "Gaza Strip: Humanitarian access constraints | 24 June 2024",
-    "summary": "Catalogue labels map June 24 but actual PDF masthead reads June 25.",
-    "url": "https://www.ochaopt.org/content/gaza-strip-humanitarian-access-constraints-24-june-2024",
-    "notes": "Publication June 25; map dating conflict, not silently harmonized.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text checked; underlying factual audit pending"
-  },
-  {
-    "id": "I183-013",
-    "event_date": "2024-06-25",
-    "publication_date": "2024-06-25",
-    "source": "IPC",
-    "kind": "Primary assessment",
-    "title": "GAZA STRIP: IPC Acute Food Insecurity Special Snapshot | 1 May - 30 September 2024",
-    "summary": "Assessment estimated 343,000 people in household Phase 5 through June 15; projected 495,000 for June 16–September 30. Area Phase 4 classifications and famine risk were distinguished.",
-    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_MaySept2024_Special_Snapshot.pdf",
-    "notes": "Both pages visually checked. Data cutoff June 4; projections not observed outcomes.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text checked; underlying factual audit pending"
   },
   {
     "id": "I183-014",
@@ -2145,19 +2145,6 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I27-003",
-    "event_date": "2024-07-08",
-    "publication_date": "2024-07-08",
-    "source": "UNFPA",
-    "kind": "Archival video",
-    "title": "Babies in intensive care in Gaza hospital forced to be evacuated",
-    "summary": "UNFPA describes the evacuation of intensive-care patients and humanitarian coordination.",
-    "url": "https://www.unfpa.org/video/babies-intensive-care-gaza-hospital-forced-be-evacuated",
-    "notes": "Date is posting date; underlying evacuation occurred earlier in July. Playback unaudited.",
-    "language": "English",
-    "status": "Source metadata checked"
-  },
-  {
     "id": "I184-002",
     "event_date": "2024-07-08",
     "publication_date": "2024-07-08",
@@ -2169,6 +2156,19 @@
     "notes": "Publisher catalogue; no actual playback or independent event audit.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I27-003",
+    "event_date": "2024-07-08",
+    "publication_date": "2024-07-08",
+    "source": "UNFPA",
+    "kind": "Archival video",
+    "title": "Babies in intensive care in Gaza hospital forced to be evacuated",
+    "summary": "UNFPA describes the evacuation of intensive-care patients and humanitarian coordination.",
+    "url": "https://www.unfpa.org/video/babies-intensive-care-gaza-hospital-forced-be-evacuated",
+    "notes": "Date is posting date; underlying evacuation occurred earlier in July. Playback unaudited.",
+    "language": "English",
+    "status": "Source metadata checked"
   },
   {
     "id": "I184-003",
@@ -2236,32 +2236,6 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I27-007",
-    "event_date": "2024-07-19",
-    "publication_date": "2024-07-19",
-    "source": "ICJ / UN",
-    "kind": "Primary document",
-    "title": "Legal Consequences arising from the Policies and Practices of Israel in the Occupied Palestinian Territory, including East Jerusalem",
-    "summary": "The Court concluded by 11–4 that Israel’s continued presence in the occupied Palestinian territory is unlawful and should end as rapidly as possible.",
-    "url": "https://www.un.org/unispal/document/advisory-opinion-icj-19jul24/",
-    "notes": "Advisory opinion, not binding contentious judgment or genocide ruling. Separate and dissenting opinions linked by the UN.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I27-008",
-    "event_date": "2024-07-19",
-    "publication_date": "2024-07-19",
-    "source": "NBC News",
-    "kind": "Archival video",
-    "title": "U.N.'s top court says Israel breaches international law in occupation of Palestinian territories",
-    "summary": "NBC reports on the Court’s advisory opinion and its nonbinding character.",
-    "url": "https://www.youtube.com/watch?v=9Hv-xz-MbLs",
-    "notes": "Verified publisher channel; metadata and description checked, not playback.",
-    "language": "English",
-    "status": "Source metadata checked"
-  },
-  {
     "id": "I184-005",
     "event_date": "2024-07-19",
     "publication_date": "2024-07-19",
@@ -2325,6 +2299,32 @@
     "notes": "Recording length and completeness unverified; Israeli response attributed to media reports.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I27-007",
+    "event_date": "2024-07-19",
+    "publication_date": "2024-07-19",
+    "source": "ICJ / UN",
+    "kind": "Primary document",
+    "title": "Legal Consequences arising from the Policies and Practices of Israel in the Occupied Palestinian Territory, including East Jerusalem",
+    "summary": "The Court concluded by 11–4 that Israel’s continued presence in the occupied Palestinian territory is unlawful and should end as rapidly as possible.",
+    "url": "https://www.un.org/unispal/document/advisory-opinion-icj-19jul24/",
+    "notes": "Advisory opinion, not binding contentious judgment or genocide ruling. Separate and dissenting opinions linked by the UN.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "I27-008",
+    "event_date": "2024-07-19",
+    "publication_date": "2024-07-19",
+    "source": "NBC News",
+    "kind": "Archival video",
+    "title": "U.N.'s top court says Israel breaches international law in occupation of Palestinian territories",
+    "summary": "NBC reports on the Court’s advisory opinion and its nonbinding character.",
+    "url": "https://www.youtube.com/watch?v=9Hv-xz-MbLs",
+    "notes": "Verified publisher channel; metadata and description checked, not playback.",
+    "language": "English",
+    "status": "Source metadata checked"
   },
   {
     "id": "I27-009",
@@ -2418,19 +2418,6 @@
     "status": "Source page checked"
   },
   {
-    "id": "I27-016",
-    "event_date": "2024-07-25",
-    "publication_date": "2024-07-25",
-    "source": "ABC News",
-    "kind": "Archival video",
-    "title": "Fallout after Netanyahu speaks to Congress amid protests",
-    "summary": "Follow-up coverage of the address and protests.",
-    "url": "https://abcnews.com/video/112261394/",
-    "notes": "Follow-up posting date; address itself occurred July 24. Playback unaudited.",
-    "language": "English",
-    "status": "Source metadata checked"
-  },
-  {
     "id": "I184-010",
     "event_date": "2024-07-25",
     "publication_date": "2024-07-25",
@@ -2481,6 +2468,19 @@
     "notes": "Heading says July 25; subheading says July 24. Official readout and ABC establish July 25 meeting; actual playback not checked.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I27-016",
+    "event_date": "2024-07-25",
+    "publication_date": "2024-07-25",
+    "source": "ABC News",
+    "kind": "Archival video",
+    "title": "Fallout after Netanyahu speaks to Congress amid protests",
+    "summary": "Follow-up coverage of the address and protests.",
+    "url": "https://abcnews.com/video/112261394/",
+    "notes": "Follow-up posting date; address itself occurred July 24. Playback unaudited.",
+    "language": "English",
+    "status": "Source metadata checked"
   },
   {
     "id": "I27-017",
@@ -2535,6 +2535,19 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I185-001",
+    "event_date": "2024-08-05",
+    "publication_date": "2024-08-05",
+    "source": "UN Secretary-General",
+    "kind": "Official statement",
+    "title": "Note to correspondents – on the UN Office of Internal Oversight Services (OIOS) investigation of the UN Relief and Works Agency for Palestine Refugees in the Near East (UNRWA)",
+    "summary": "Of 19 investigated staff, one case lacked supporting evidence, nine had insufficient evidence and nine involved evidence suggesting possible participation; employment termination announced.",
+    "url": "https://www.un.org/sg/en/content/sg/notes-correspondents/2024-08-05/note-correspondents-the-un-office-of-internal-oversight-services-%28oios%29-investigation-of-the-un-relief-and-works-agency-for-palestine-refugees-the-near-east",
+    "notes": "Compare Lazzarini’s qualification that evidence requires authentication and corroboration; not criminal convictions. Individual dossiers unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I28-001",
     "event_date": "2024-08-05",
     "publication_date": "2024-08-05",
@@ -2561,19 +2574,6 @@
     "status": "Syndicated publisher page checked"
   },
   {
-    "id": "I185-001",
-    "event_date": "2024-08-05",
-    "publication_date": "2024-08-05",
-    "source": "UN Secretary-General",
-    "kind": "Official statement",
-    "title": "Note to correspondents – on the UN Office of Internal Oversight Services (OIOS) investigation of the UN Relief and Works Agency for Palestine Refugees in the Near East (UNRWA)",
-    "summary": "Of 19 investigated staff, one case lacked supporting evidence, nine had insufficient evidence and nine involved evidence suggesting possible participation; employment termination announced.",
-    "url": "https://www.un.org/sg/en/content/sg/notes-correspondents/2024-08-05/note-correspondents-the-un-office-of-internal-oversight-services-%28oios%29-investigation-of-the-un-relief-and-works-agency-for-palestine-refugees-the-near-east",
-    "notes": "Compare Lazzarini’s qualification that evidence requires authentication and corroboration; not criminal convictions. Individual dossiers unavailable.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I28-003",
     "event_date": "2024-08-13",
     "publication_date": "2024-08-13",
@@ -2583,19 +2583,6 @@
     "summary": "Rosemary DiCarlo addressed the August 10 school strike, regional escalation, West Bank violence and mediation efforts.",
     "url": "https://www.un.org/unispal/document/usg-dicarlo-briefing-securitycouncil-13aug24/",
     "notes": "Official remarks; attributed assessments, not independently adjudicated findings. Title is speech heading.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
-    "id": "I28-004",
-    "event_date": "2024-08-16",
-    "publication_date": "2024-08-16",
-    "source": "WHO / UNICEF",
-    "kind": "Primary document",
-    "title": "Humanitarian pauses vital for critical polio vaccination campaign in the Gaza Strip",
-    "summary": "Health agencies requested pauses to enable two vaccination rounds targeting more than 640,000 children under ten.",
-    "url": "https://www.who.int/news/item/16-08-2024-humanitarian-pauses-vital-for-critical-polio-vaccination-campaign-in-the-gaza-strip",
-    "notes": "Target and proposed pauses, not completed vaccinations.",
     "language": "English",
     "status": "Source page checked"
   },
@@ -2626,30 +2613,17 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I28-005",
-    "event_date": "2024-08-19",
-    "publication_date": "2024-08-19",
-    "source": "CNN",
-    "kind": "Broadcast transcript",
-    "title": "Blinken: Could Be Last Chance For Gaza Ceasefire Deal",
-    "summary": "CNN Newsroom covered Blinken’s warning during negotiations over a ceasefire and hostage agreement.",
-    "url": "https://transcripts.cnn.com/show/cnr/date/2024-08-19/segment/24",
-    "notes": "First topic of multi-topic rush transcript; search-index excerpt checked, audio not audited.",
+    "id": "I28-004",
+    "event_date": "2024-08-16",
+    "publication_date": "2024-08-16",
+    "source": "WHO / UNICEF",
+    "kind": "Primary document",
+    "title": "Humanitarian pauses vital for critical polio vaccination campaign in the Gaza Strip",
+    "summary": "Health agencies requested pauses to enable two vaccination rounds targeting more than 640,000 children under ten.",
+    "url": "https://www.who.int/news/item/16-08-2024-humanitarian-pauses-vital-for-critical-polio-vaccination-campaign-in-the-gaza-strip",
+    "notes": "Target and proposed pauses, not completed vaccinations.",
     "language": "English",
-    "status": "Transcript excerpt checked"
-  },
-  {
-    "id": "I28-006",
-    "event_date": "2024-08-19",
-    "publication_date": "2024-08-19",
-    "source": "CNN",
-    "kind": "Original headline",
-    "title": "Blinken says Israel has agreed to US proposal to close remaining gaps on ceasefire deal and calls on Hamas to do the same",
-    "summary": "Blinken said Israel accepted a bridging proposal; Hamas had not agreed and implementation details remained unresolved.",
-    "url": "https://kesq.com/news/national-world/cnn-world/2024/08/19/blinken-stresses-decisive-moment-for-ceasefire-and-hostage-deal-as-he-meets-with-israeli-president/",
-    "notes": "CNN Newsource syndication; statement attributed to Blinken, not a concluded agreement.",
-    "language": "English",
-    "status": "Syndicated publisher page checked"
+    "status": "Source page checked"
   },
   {
     "id": "I185-004",
@@ -2702,6 +2676,32 @@
     "notes": "Segment label abbreviated; rush transcript not final or playback verified.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I28-005",
+    "event_date": "2024-08-19",
+    "publication_date": "2024-08-19",
+    "source": "CNN",
+    "kind": "Broadcast transcript",
+    "title": "Blinken: Could Be Last Chance For Gaza Ceasefire Deal",
+    "summary": "CNN Newsroom covered Blinken’s warning during negotiations over a ceasefire and hostage agreement.",
+    "url": "https://transcripts.cnn.com/show/cnr/date/2024-08-19/segment/24",
+    "notes": "First topic of multi-topic rush transcript; search-index excerpt checked, audio not audited.",
+    "language": "English",
+    "status": "Transcript excerpt checked"
+  },
+  {
+    "id": "I28-006",
+    "event_date": "2024-08-19",
+    "publication_date": "2024-08-19",
+    "source": "CNN",
+    "kind": "Original headline",
+    "title": "Blinken says Israel has agreed to US proposal to close remaining gaps on ceasefire deal and calls on Hamas to do the same",
+    "summary": "Blinken said Israel accepted a bridging proposal; Hamas had not agreed and implementation details remained unresolved.",
+    "url": "https://kesq.com/news/national-world/cnn-world/2024/08/19/blinken-stresses-decisive-moment-for-ceasefire-and-hostage-deal-as-he-meets-with-israeli-president/",
+    "notes": "CNN Newsource syndication; statement attributed to Blinken, not a concluded agreement.",
+    "language": "English",
+    "status": "Syndicated publisher page checked"
   },
   {
     "id": "I185-008",
@@ -2821,6 +2821,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I185-010",
+    "event_date": "2024-08-29",
+    "publication_date": "2024-08-29",
+    "source": "United Nations",
+    "kind": "Meeting summary",
+    "title": "Speakers in Security Council Urge Israel to Refrain from Military Action, Evacuation Orders in Gaza as UN, Aid Partners Prepare for Vaccine Campaign amid Polio Outbreak- Security Council’s 9715th Meeting",
+    "summary": "UN summary reports geographically limited humanitarian pauses and planned September 1 start.",
+    "url": "https://www.un.org/unispal/document/world-cannot-stand-by-as-gazas-health-system-crumbles-top-world-health-organization-official-tells-security-council-citing-first-confirmed-polio-case-in-25-years-security-councils-9715t/",
+    "notes": "Summary also describes infant as deceased, in tension with WHO’s earlier stable assessment; original verbatim record and medical outcome needed.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I28-014",
     "event_date": "2024-08-29",
     "publication_date": "2024-08-29",
@@ -2847,19 +2860,6 @@
     "status": "Source page checked"
   },
   {
-    "id": "I185-010",
-    "event_date": "2024-08-29",
-    "publication_date": "2024-08-29",
-    "source": "United Nations",
-    "kind": "Meeting summary",
-    "title": "Speakers in Security Council Urge Israel to Refrain from Military Action, Evacuation Orders in Gaza as UN, Aid Partners Prepare for Vaccine Campaign amid Polio Outbreak- Security Council’s 9715th Meeting",
-    "summary": "UN summary reports geographically limited humanitarian pauses and planned September 1 start.",
-    "url": "https://www.un.org/unispal/document/world-cannot-stand-by-as-gazas-health-system-crumbles-top-world-health-organization-official-tells-security-council-citing-first-confirmed-polio-case-in-25-years-security-councils-9715t/",
-    "notes": "Summary also describes infant as deceased, in tension with WHO’s earlier stable assessment; original verbatim record and medical outcome needed.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I185-011",
     "event_date": "2024-08-30",
     "publication_date": "2024-08-30",
@@ -2882,6 +2882,19 @@
     "summary": "OCHA reports 598 coordinated movements; 250 facilitated, 99 impeded, 176 denied.",
     "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-august-2024",
     "notes": "Month-end indexing; publication September 20. Chart differs by one movement in facilitated and denied totals; northern percentage inconsistent.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I186-001",
+    "event_date": "2024-09-01",
+    "publication_date": "2024-09-01",
+    "source": "BBC News",
+    "kind": "Video catalogue",
+    "title": "Pause in fighting holds as Gaza children get polio vaccine | BBC News",
+    "summary": "BBC reports vaccination rollout and a local pause, attributed to a Gaza health official.",
+    "url": "https://www.youtube.com/watch?v=QeF_8iedJ78",
+    "notes": "Broadcaster metadata only; target of 640,000 was an estimate.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -2925,15 +2938,15 @@
     "status": "Publisher title/date/description checked; playback unaudited"
   },
   {
-    "id": "I186-001",
-    "event_date": "2024-09-01",
-    "publication_date": "2024-09-01",
-    "source": "BBC News",
+    "id": "I186-002",
+    "event_date": "2024-09-02",
+    "publication_date": "2024-09-02",
+    "source": "ABC News",
     "kind": "Video catalogue",
-    "title": "Pause in fighting holds as Gaza children get polio vaccine | BBC News",
-    "summary": "BBC reports vaccination rollout and a local pause, attributed to a Gaza health official.",
-    "url": "https://www.youtube.com/watch?v=QeF_8iedJ78",
-    "notes": "Broadcaster metadata only; target of 640,000 was an estimate.",
+    "title": "Polio vaccination campaign starts in Gaza",
+    "summary": "ABC reports vaccination plans for children under ten.",
+    "url": "https://abcnews.com/video/113327171/",
+    "notes": "Catalogue date is September 2; campaign started September 1.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -2949,19 +2962,6 @@
     "notes": "Official verified NBC channel; participation estimate not independently audited.",
     "language": "English",
     "status": "Publisher title/date/description checked; playback unaudited"
-  },
-  {
-    "id": "I186-002",
-    "event_date": "2024-09-02",
-    "publication_date": "2024-09-02",
-    "source": "ABC News",
-    "kind": "Video catalogue",
-    "title": "Polio vaccination campaign starts in Gaza",
-    "summary": "ABC reports vaccination plans for children under ten.",
-    "url": "https://abcnews.com/video/113327171/",
-    "notes": "Catalogue date is September 2; campaign started September 1.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I29-005",
@@ -3029,6 +3029,19 @@
     "status": "Publisher title/date/description checked; playback unaudited"
   },
   {
+    "id": "I29-013",
+    "event_date": "2024-09-10",
+    "publication_date": "",
+    "source": "Roll Call / Factba.se",
+    "kind": "Debate transcript",
+    "title": "ABC Hosts a Presidential Debate with Kamala Harris and Donald Trump, September 10, 2024",
+    "summary": "The transcript records Harris advocating a ceasefire, hostage release and two-state solution; Trump asserted his presidency would have prevented the war and claimed he could end it.",
+    "url": "https://rollcall.com/factbase/harris/transcript/kamala-harris-debate-first-presidential-donald-trump-philadelphia-september-10-2024/",
+    "notes": "Transcript-relative topic starts at 00:56:17; not synced to ABC replay. Campaign assertions not independent findings; event date in title, original posting date not independently established.",
+    "language": "English",
+    "status": "Transcript excerpt checked"
+  },
+  {
     "id": "I29-009",
     "event_date": "2024-09-10",
     "publication_date": "2024-09-10",
@@ -3081,17 +3094,17 @@
     "status": "Publisher title/date/description checked; playback unaudited"
   },
   {
-    "id": "I29-013",
-    "event_date": "2024-09-10",
-    "publication_date": "",
-    "source": "Roll Call / Factba.se",
-    "kind": "Debate transcript",
-    "title": "ABC Hosts a Presidential Debate with Kamala Harris and Donald Trump, September 10, 2024",
-    "summary": "The transcript records Harris advocating a ceasefire, hostage release and two-state solution; Trump asserted his presidency would have prevented the war and claimed he could end it.",
-    "url": "https://rollcall.com/factbase/harris/transcript/kamala-harris-debate-first-presidential-donald-trump-philadelphia-september-10-2024/",
-    "notes": "Transcript-relative topic starts at 00:56:17; not synced to ABC replay. Campaign assertions not independent findings; event date in title, original posting date not independently established.",
-    "language": "English",
-    "status": "Transcript excerpt checked"
+    "id": "I186-004",
+    "event_date": "2024-09-11",
+    "publication_date": "2024-09-11",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot",
+    "title": "Reported impact snapshot | Gaza Strip",
+    "summary": "Humanitarian conditions and evacuation-order map; IPC projection date differs between key figures and detailed section.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_11_September_2024.pdf",
+    "notes": "Original single-page PDF visually checked. 495,000 is a forecast, not an observed September count.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I29-014",
@@ -3118,19 +3131,6 @@
     "notes": "Event September 11; publication September 12. Casualty figures and military rationale require separate audit.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I186-004",
-    "event_date": "2024-09-11",
-    "publication_date": "2024-09-11",
-    "source": "UN OCHA",
-    "kind": "Statistical snapshot",
-    "title": "Reported impact snapshot | Gaza Strip",
-    "summary": "Humanitarian conditions and evacuation-order map; IPC projection date differs between key figures and detailed section.",
-    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_11_September_2024.pdf",
-    "notes": "Original single-page PDF visually checked. 495,000 is a forecast, not an observed September count.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I186-005",
@@ -3172,17 +3172,17 @@
     "status": "Source page checked"
   },
   {
-    "id": "I29-018",
+    "id": "I186-006",
     "event_date": "2024-09-18",
-    "publication_date": "2024-09-19",
+    "publication_date": "2024-09-18",
     "source": "United Nations",
-    "kind": "Primary document",
-    "title": "A/RES/ES-10/24 — advisory opinion and occupation resolution",
-    "summary": "The assembly adopted the resolution 124–14 with 43 abstentions, demanding an end to Israel’s unlawful presence in the occupied territory within twelve months.",
-    "url": "https://digitallibrary.un.org/record/4062853?v=%5B%27pdf%27%5D",
-    "notes": "Short editorial document label. Adopted September 18; catalog issue date September 19. General Assembly resolution, not a Security Council enforcement order. Catalog checked; PDF not audited.",
-    "language": "English",
-    "status": "Source page checked"
+    "kind": "Meeting summary",
+    "title": "General Assembly Overwhelmingly Adopts Historic Text Demanding Israel End Its Unlawful Presence, Policies in Occupied Palestinian Territory within 1 Year",
+    "summary": "Adoption by 124 votes to 14 with 43 abstentions; debate summary includes competing positions.",
+    "url": "https://www.un.org/unispal/en/document/un-ga-press-release-18sep24",
+    "notes": "Meeting summary, not verbatim record. Resolution catalogue already archived; nonbinding Assembly demand distinct from underlying legal obligations.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I29-019",
@@ -3198,17 +3198,17 @@
     "status": "Publisher title/date/description checked; playback unaudited"
   },
   {
-    "id": "I186-006",
+    "id": "I29-018",
     "event_date": "2024-09-18",
-    "publication_date": "2024-09-18",
+    "publication_date": "2024-09-19",
     "source": "United Nations",
-    "kind": "Meeting summary",
-    "title": "General Assembly Overwhelmingly Adopts Historic Text Demanding Israel End Its Unlawful Presence, Policies in Occupied Palestinian Territory within 1 Year",
-    "summary": "Adoption by 124 votes to 14 with 43 abstentions; debate summary includes competing positions.",
-    "url": "https://www.un.org/unispal/en/document/un-ga-press-release-18sep24",
-    "notes": "Meeting summary, not verbatim record. Resolution catalogue already archived; nonbinding Assembly demand distinct from underlying legal obligations.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    "kind": "Primary document",
+    "title": "A/RES/ES-10/24 — advisory opinion and occupation resolution",
+    "summary": "The assembly adopted the resolution 124–14 with 43 abstentions, demanding an end to Israel’s unlawful presence in the occupied territory within twelve months.",
+    "url": "https://digitallibrary.un.org/record/4062853?v=%5B%27pdf%27%5D",
+    "notes": "Short editorial document label. Adopted September 18; catalog issue date September 19. General Assembly resolution, not a Security Council enforcement order. Catalog checked; PDF not audited.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I186-007",
@@ -3289,6 +3289,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I186-010",
+    "event_date": "2024-09-26",
+    "publication_date": "2024-09-26",
+    "source": "WAFA",
+    "kind": "Speech reporting",
+    "title": "President Abbas at UN General Assembly: We demand suspension of Israel’s UN membership",
+    "summary": "Palestinian official news agency reports Abbas’s demand for suspension, withdrawal and Palestinian governance of Gaza.",
+    "url": "https://english.wafa.ps/Pages/Details/149670",
+    "notes": "Attributed official agency report in English; Arabic alignment pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I29-023",
     "event_date": "2024-09-26",
     "publication_date": "2024-09-26",
@@ -3302,15 +3315,28 @@
     "status": "Source page checked"
   },
   {
-    "id": "I186-010",
-    "event_date": "2024-09-26",
-    "publication_date": "2024-09-26",
-    "source": "WAFA",
-    "kind": "Speech reporting",
-    "title": "President Abbas at UN General Assembly: We demand suspension of Israel’s UN membership",
-    "summary": "Palestinian official news agency reports Abbas’s demand for suspension, withdrawal and Palestinian governance of Gaza.",
-    "url": "https://english.wafa.ps/Pages/Details/149670",
-    "notes": "Attributed official agency report in English; Arabic alignment pending.",
+    "id": "I186-011",
+    "event_date": "2024-09-27",
+    "publication_date": "2024-09-27",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Netanyahu calls Mideast conflicts choice between 'blessing or a curse,' warns about Israel's 'long arm'",
+    "summary": "Fox reports Netanyahu’s address and criticism of UN bias.",
+    "url": "https://www.foxnews.com/world/netanyahu-calls-mid-east-conflicts-choice-blessing-curse-warns-israels-long-arm",
+    "notes": "Headline and indexed excerpt checked; full article access limited.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I186-012",
+    "event_date": "2024-09-27",
+    "publication_date": "2024-09-27",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Netanyahu's UNGA speech 'one of the lowest points of Israeli propaganda' says former PM advisor",
+    "summary": "CNN panel discusses the prime minister’s speech; evaluative language is attributed to a participant.",
+    "url": "https://www.youtube.com/watch?v=sF2yl4jOuM0",
+    "notes": "Verified channel metadata, not transcript or playback audit.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -3352,32 +3378,6 @@
     "notes": "Publisher credits UNTV; listed duration 7:23.",
     "language": "English",
     "status": "Publisher title/date/description checked; playback unaudited"
-  },
-  {
-    "id": "I186-011",
-    "event_date": "2024-09-27",
-    "publication_date": "2024-09-27",
-    "source": "Fox News",
-    "kind": "News article",
-    "title": "Netanyahu calls Mideast conflicts choice between 'blessing or a curse,' warns about Israel's 'long arm'",
-    "summary": "Fox reports Netanyahu’s address and criticism of UN bias.",
-    "url": "https://www.foxnews.com/world/netanyahu-calls-mid-east-conflicts-choice-blessing-curse-warns-israels-long-arm",
-    "notes": "Headline and indexed excerpt checked; full article access limited.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I186-012",
-    "event_date": "2024-09-27",
-    "publication_date": "2024-09-27",
-    "source": "CNN",
-    "kind": "Video catalogue",
-    "title": "Netanyahu's UNGA speech 'one of the lowest points of Israeli propaganda' says former PM advisor",
-    "summary": "CNN panel discusses the prime minister’s speech; evaluative language is attributed to a participant.",
-    "url": "https://www.youtube.com/watch?v=sF2yl4jOuM0",
-    "notes": "Verified channel metadata, not transcript or playback audit.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I29-027",
@@ -3441,6 +3441,19 @@
     "summary": "OCHA attributes reported impact figures to the originating authorities and notes that identified fatality data have an earlier cutoff.",
     "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-october-2024",
     "notes": "Web catalogue text checked; linked image not visually audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I187-002",
+    "event_date": "2024-10-07",
+    "publication_date": "2024-10-07",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Top Story with Tom Llamas - Oct. 7 | NBC News NOW",
+    "summary": "Multi-topic broadcast includes anniversary commemorations and discussion of prior warnings.",
+    "url": "https://www.youtube.com/watch?v=oN0m6ZYazsI",
+    "notes": "Verified broadcaster catalogue; playback and individual claims unverified.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -3510,19 +3523,6 @@
     "status": "Publisher metadata checked; playback pending"
   },
   {
-    "id": "I187-002",
-    "event_date": "2024-10-07",
-    "publication_date": "2024-10-07",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "Top Story with Tom Llamas - Oct. 7 | NBC News NOW",
-    "summary": "Multi-topic broadcast includes anniversary commemorations and discussion of prior warnings.",
-    "url": "https://www.youtube.com/watch?v=oN0m6ZYazsI",
-    "notes": "Verified broadcaster catalogue; playback and individual claims unverified.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I187-003",
     "event_date": "2024-10-09",
     "publication_date": "2024-10-09",
@@ -3573,6 +3573,58 @@
     "notes": "Official US position; not a finding that assistance was suspended.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I187-004",
+    "event_date": "2024-10-17",
+    "publication_date": "2024-10-17",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "Hamas leader Yahya Sinwar killed in Gaza by Israeli forces: Officials",
+    "summary": "ABC reports Israeli officials’ confirmation of the death of Hamas leader Yahya Sinwar.",
+    "url": "https://www.youtube.com/watch?v=QdqIFaJjgHQ",
+    "notes": "Broadcaster catalogue only; no playback.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I187-005",
+    "event_date": "2024-10-17",
+    "publication_date": "2024-10-17",
+    "source": "American Presidency Project",
+    "kind": "Archived presidential readout",
+    "title": "Readout of President Joe Biden’s Call with Prime Minister Netanyahu of Israel",
+    "summary": "The archived readout describes discussion of hostage release, Israeli security and ending the war.",
+    "url": "https://www.presidency.ucsb.edu/documents/readout-president-joe-bidens-call-with-prime-minister-netanyahu-israel-8",
+    "notes": "Public diplomatic objectives are not an agreement.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I187-006",
+    "event_date": "2024-10-17",
+    "publication_date": "2024-10-17",
+    "source": "American Presidency Project",
+    "kind": "Archived remarks",
+    "title": "Remarks by the Vice President on the Death of Yahya Sinwar in Milwaukee, Wisconsin",
+    "summary": "Harris discusses Sinwar’s death, Israeli victims and Palestinian civilian suffering.",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-death-yahya-sinwar-milwaukee-wisconsin",
+    "notes": "Published English transcript; recording unverified.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I187-007",
+    "event_date": "2024-10-17",
+    "publication_date": "2024-10-17",
+    "source": "IPC",
+    "kind": "Statistical assessment",
+    "title": "GAZA STRIP: IPC Acute Food Insecurity and Acute Malnutrition Special Snapshot | September 2024 - April 2025",
+    "summary": "IPC estimates 133,000 people in household Phase 5 in September–October and projects 345,000 for November–April; area classification Phase 4.",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Sep2024_Apr2025_Special_Snapshot.pdf",
+    "notes": "Data cutoff October 4; pages 1–2 visually checked; projection not observed outcome. Annual child malnutrition cases are not a point prevalence.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I30-011",
@@ -3640,58 +3692,6 @@
     "status": "Source page checked"
   },
   {
-    "id": "I187-004",
-    "event_date": "2024-10-17",
-    "publication_date": "2024-10-17",
-    "source": "ABC News",
-    "kind": "Video catalogue",
-    "title": "Hamas leader Yahya Sinwar killed in Gaza by Israeli forces: Officials",
-    "summary": "ABC reports Israeli officials’ confirmation of the death of Hamas leader Yahya Sinwar.",
-    "url": "https://www.youtube.com/watch?v=QdqIFaJjgHQ",
-    "notes": "Broadcaster catalogue only; no playback.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I187-005",
-    "event_date": "2024-10-17",
-    "publication_date": "2024-10-17",
-    "source": "American Presidency Project",
-    "kind": "Archived presidential readout",
-    "title": "Readout of President Joe Biden’s Call with Prime Minister Netanyahu of Israel",
-    "summary": "The archived readout describes discussion of hostage release, Israeli security and ending the war.",
-    "url": "https://www.presidency.ucsb.edu/documents/readout-president-joe-bidens-call-with-prime-minister-netanyahu-israel-8",
-    "notes": "Public diplomatic objectives are not an agreement.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I187-006",
-    "event_date": "2024-10-17",
-    "publication_date": "2024-10-17",
-    "source": "American Presidency Project",
-    "kind": "Archived remarks",
-    "title": "Remarks by the Vice President on the Death of Yahya Sinwar in Milwaukee, Wisconsin",
-    "summary": "Harris discusses Sinwar’s death, Israeli victims and Palestinian civilian suffering.",
-    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-death-yahya-sinwar-milwaukee-wisconsin",
-    "notes": "Published English transcript; recording unverified.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I187-007",
-    "event_date": "2024-10-17",
-    "publication_date": "2024-10-17",
-    "source": "IPC",
-    "kind": "Statistical assessment",
-    "title": "GAZA STRIP: IPC Acute Food Insecurity and Acute Malnutrition Special Snapshot | September 2024 - April 2025",
-    "summary": "IPC estimates 133,000 people in household Phase 5 in September–October and projects 345,000 for November–April; area classification Phase 4.",
-    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Sep2024_Apr2025_Special_Snapshot.pdf",
-    "notes": "Data cutoff October 4; pages 1–2 visually checked; projection not observed outcome. Annual child malnutrition cases are not a point prevalence.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I187-008",
     "event_date": "2024-10-22",
     "publication_date": "2024-10-22",
@@ -3742,6 +3742,19 @@
     "notes": "Exact relevant segment label, not a judicial finding; air date, posting date not shown.",
     "language": "English",
     "status": "Transcript page checked; playback pending"
+  },
+  {
+    "id": "I187-011",
+    "event_date": "2024-10-28",
+    "publication_date": "2024-10-28",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Statement of the Secretary-General on Israeli legislation on UNRWA",
+    "summary": "Guterres warns the two laws threaten humanitarian services and invokes international obligations.",
+    "url": "https://www.un.org/unispal/document/sg-statement-28oct24/",
+    "notes": "Warning is a prospective assessment, not an observed implementation outcome.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I30-019",
@@ -3796,45 +3809,6 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I187-011",
-    "event_date": "2024-10-28",
-    "publication_date": "2024-10-28",
-    "source": "United Nations",
-    "kind": "Official statement",
-    "title": "Statement of the Secretary-General on Israeli legislation on UNRWA",
-    "summary": "Guterres warns the two laws threaten humanitarian services and invokes international obligations.",
-    "url": "https://www.un.org/unispal/document/sg-statement-28oct24/",
-    "notes": "Warning is a prospective assessment, not an observed implementation outcome.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I30-021",
-    "event_date": "2024-10-29",
-    "publication_date": "2024-10-29",
-    "source": "NBC News",
-    "kind": "Video",
-    "title": "Israeli airstrike on Gaza residential building kills more than 90 people",
-    "summary": "NBC reported a deadly residential building strike and the Knesset’s UNRWA legislation.",
-    "url": "https://www.youtube.com/watch?v=4n1cVzdjF7M",
-    "notes": "Original headline preserves the contemporaneous reported toll; not independently confirmed.",
-    "language": "English",
-    "status": "Publisher metadata checked; playback pending"
-  },
-  {
-    "id": "I30-022",
-    "event_date": "2024-10-29",
-    "publication_date": "2024-10-29",
-    "source": "UN OCHA",
-    "kind": "Situation report",
-    "title": "Humanitarian Situation Update #233 | Gaza Strip",
-    "summary": "OCHA reported health-system constraints and casualty estimates attributed to Gaza health authorities and Israeli sources.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-233-gaza-strip",
-    "notes": "Reported figures are time-specific and not independently audited.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I187-012",
     "event_date": "2024-10-29",
     "publication_date": "2024-10-29",
@@ -3872,6 +3846,32 @@
     "notes": "English summary is an editorial paraphrase; full Spanish transcript not checked.",
     "language": "Spanish",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I30-021",
+    "event_date": "2024-10-29",
+    "publication_date": "2024-10-29",
+    "source": "NBC News",
+    "kind": "Video",
+    "title": "Israeli airstrike on Gaza residential building kills more than 90 people",
+    "summary": "NBC reported a deadly residential building strike and the Knesset’s UNRWA legislation.",
+    "url": "https://www.youtube.com/watch?v=4n1cVzdjF7M",
+    "notes": "Original headline preserves the contemporaneous reported toll; not independently confirmed.",
+    "language": "English",
+    "status": "Publisher metadata checked; playback pending"
+  },
+  {
+    "id": "I30-022",
+    "event_date": "2024-10-29",
+    "publication_date": "2024-10-29",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #233 | Gaza Strip",
+    "summary": "OCHA reported health-system constraints and casualty estimates attributed to Gaza health authorities and Israeli sources.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-233-gaza-strip",
+    "notes": "Reported figures are time-specific and not independently audited.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I187-015",
@@ -3939,6 +3939,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I188-001",
+    "event_date": "2024-11-05",
+    "publication_date": "2024-11-06",
+    "source": "WHO and UNICEF",
+    "kind": "Official joint release",
+    "title": "Second round of polio campaign in Gaza completed amid ongoing conflict and attacks: UNICEF and WHO",
+    "summary": "556,774 second doses against a revised target of 591,714 (94.1%); central coverage reported as 103%, southern 91%, northern approximately 88%.",
+    "url": "https://www.who.int/news/item/06-11-2024-second-round-of-polio-campaign-in-gaza-completed-amid-ongoing-conflict-and-attacks--unicef-and-who",
+    "notes": "Administrative estimates, not exact population coverage; 7,000–10,000 children estimated unvaccinated in inaccessible northern areas.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I31-002",
     "event_date": "2024-11-05",
     "publication_date": "2024-11-06",
@@ -3965,19 +3978,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I188-001",
-    "event_date": "2024-11-05",
-    "publication_date": "2024-11-06",
-    "source": "WHO and UNICEF",
-    "kind": "Official joint release",
-    "title": "Second round of polio campaign in Gaza completed amid ongoing conflict and attacks: UNICEF and WHO",
-    "summary": "556,774 second doses against a revised target of 591,714 (94.1%); central coverage reported as 103%, southern 91%, northern approximately 88%.",
-    "url": "https://www.who.int/news/item/06-11-2024-second-round-of-polio-campaign-in-gaza-completed-amid-ongoing-conflict-and-attacks--unicef-and-who",
-    "notes": "Administrative estimates, not exact population coverage; 7,000–10,000 children estimated unvaccinated in inaccessible northern areas.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I188-002",
     "event_date": "2024-11-06",
     "publication_date": "2024-11-06",
@@ -3989,19 +3989,6 @@
     "notes": "Verified institutional channel metadata; no playback, duration or transcript synchronization.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I31-004",
-    "event_date": "2024-11-08",
-    "publication_date": "2024-11-08",
-    "source": "United Nations",
-    "kind": "Video",
-    "title": "Gaza, Lebanon & other topics - Daily Press Briefing | United Nations",
-    "summary": "UN spokesperson discussed deteriorating conditions in Gaza, the famine alert and West Bank operations.",
-    "url": "https://www.youtube.com/watch?v=m-zkNGmhiQc",
-    "notes": "Publisher description contains briefing summary; famine warning is a risk assessment, not definitive classification.",
-    "language": "English",
-    "status": "Publisher video metadata checked; playback pending"
   },
   {
     "id": "I188-003",
@@ -4017,17 +4004,17 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I31-005",
-    "event_date": "2024-11-12",
-    "publication_date": "2024-11-12",
-    "source": "UNRWA",
-    "kind": "Situation report",
-    "title": "UNRWA Situation Report #147 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
-    "summary": "UNRWA reported restrictions and falling aid deliveries and cited the November 8 famine alert.",
-    "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-147-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
-    "notes": "Report covers November 1–11; agency figures are attributed, not independently audited.",
+    "id": "I31-004",
+    "event_date": "2024-11-08",
+    "publication_date": "2024-11-08",
+    "source": "United Nations",
+    "kind": "Video",
+    "title": "Gaza, Lebanon & other topics - Daily Press Briefing | United Nations",
+    "summary": "UN spokesperson discussed deteriorating conditions in Gaza, the famine alert and West Bank operations.",
+    "url": "https://www.youtube.com/watch?v=m-zkNGmhiQc",
+    "notes": "Publisher description contains briefing summary; famine warning is a risk assessment, not definitive classification.",
     "language": "English",
-    "status": "Publisher page / indexed text checked"
+    "status": "Publisher video metadata checked; playback pending"
   },
   {
     "id": "I188-004",
@@ -4054,6 +4041,19 @@
     "notes": "Institutional reporting; distinguish geographic scope, cutoffs and other agencies’ movements.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I31-005",
+    "event_date": "2024-11-12",
+    "publication_date": "2024-11-12",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "UNRWA Situation Report #147 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+    "summary": "UNRWA reported restrictions and falling aid deliveries and cited the November 8 famine alert.",
+    "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-147-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
+    "notes": "Report covers November 1–11; agency figures are attributed, not independently audited.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I31-006",
@@ -4108,6 +4108,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I188-006",
+    "event_date": "2024-11-20",
+    "publication_date": "2024-11-20",
+    "source": "United Nations",
+    "kind": "Vetoed draft resolution",
+    "title": "Ceasefire in Gaza - Security Council draft resolution (vetoed) (S/2024/835)",
+    "summary": "Draft separately demanded an unconditional ceasefire and unconditional hostage release; not adopted.",
+    "url": "https://www.un.org/unispal/en/document/ceasefire-in-gaza-vetoed-resolution-20nov24",
+    "notes": "Original published text checked; distinguish two demands from explicit linkage between them.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I31-010",
     "event_date": "2024-11-20",
     "publication_date": "2024-11-20",
@@ -4134,19 +4147,6 @@
     "status": "Indexed rush transcript excerpt checked; playback pending"
   },
   {
-    "id": "I188-006",
-    "event_date": "2024-11-20",
-    "publication_date": "2024-11-20",
-    "source": "United Nations",
-    "kind": "Vetoed draft resolution",
-    "title": "Ceasefire in Gaza - Security Council draft resolution (vetoed) (S/2024/835)",
-    "summary": "Draft separately demanded an unconditional ceasefire and unconditional hostage release; not adopted.",
-    "url": "https://www.un.org/unispal/en/document/ceasefire-in-gaza-vetoed-resolution-20nov24",
-    "notes": "Original published text checked; distinguish two demands from explicit linkage between them.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I188-007",
     "event_date": "2024-11-20",
     "publication_date": "2024-11-25",
@@ -4156,6 +4156,45 @@
     "summary": "Fourteen in favour; US veto; no abstentions.",
     "url": "https://www.un.org/unispal/en/document/special-report-of-the-security-council-on-security-council-resolution-s-2024-835-letter-from-the-president-of-the-security-council-addressed-to-the-president-of-the-general-assembly-a-79-627",
     "notes": "Event and publication dates separated; draft did not acquire force as an adopted resolution.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I188-008",
+    "event_date": "2024-11-21",
+    "publication_date": "2024-11-21",
+    "source": "United Nations / ICC",
+    "kind": "Archived judicial announcement",
+    "title": "International Criminal Court issues arrest warrants: Pre-Trial Chamber I rejects Israel’s challenges to jurisdiction and issues warrants of arrest for Benjamin Netanyahu and Yoav Gallant (Non-UN Document)",
+    "summary": "Chamber announced warrants and jurisdiction decisions, applying the reasonable-grounds threshold.",
+    "url": "https://www.un.org/unispal/en/document/icc-arrest-warrant-netanyahu-21nov24",
+    "notes": "UN reproduction of ICC announcement; underlying warrants classified secret; no conviction or genocide finding.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I188-009",
+    "event_date": "2024-11-21",
+    "publication_date": "2024-11-21",
+    "source": "CNN",
+    "kind": "Rush transcript",
+    "title": "CNN International: ICC Issues Arrest Warrant for Israeli PM Netanyahu",
+    "summary": "Multi-topic programme discusses ICC warrants and Israeli objections.",
+    "url": "https://prod.transcripts.cnn.com/show/cnr/date/2024-11-21/segment/23",
+    "notes": "Abbreviated topic label from indexed rush transcript; full programme and playback not audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I188-010",
+    "event_date": "2024-11-21",
+    "publication_date": "2024-11-21",
+    "source": "Reuters",
+    "kind": "Contemporary reporting",
+    "title": "ICC issues arrest warrants for Israel’s Netanyahu, Gallant and Hamas leader",
+    "summary": "Reports warrants for Netanyahu, Gallant and Mohammed Deif and conflicting reactions.",
+    "url": "https://www.reuters.com/world/icc-issues-arrest-warrants-israels-netanyahu-gallant-hamas-leader-2024-11-21/",
+    "notes": "Indexed report; Deif’s death was not confirmed by Hamas at that time. Warrant is not conviction.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -4264,41 +4303,15 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I188-008",
-    "event_date": "2024-11-21",
-    "publication_date": "2024-11-21",
-    "source": "United Nations / ICC",
-    "kind": "Archived judicial announcement",
-    "title": "International Criminal Court issues arrest warrants: Pre-Trial Chamber I rejects Israel’s challenges to jurisdiction and issues warrants of arrest for Benjamin Netanyahu and Yoav Gallant (Non-UN Document)",
-    "summary": "Chamber announced warrants and jurisdiction decisions, applying the reasonable-grounds threshold.",
-    "url": "https://www.un.org/unispal/en/document/icc-arrest-warrant-netanyahu-21nov24",
-    "notes": "UN reproduction of ICC announcement; underlying warrants classified secret; no conviction or genocide finding.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I188-009",
-    "event_date": "2024-11-21",
-    "publication_date": "2024-11-21",
-    "source": "CNN",
-    "kind": "Rush transcript",
-    "title": "CNN International: ICC Issues Arrest Warrant for Israeli PM Netanyahu",
-    "summary": "Multi-topic programme discusses ICC warrants and Israeli objections.",
-    "url": "https://prod.transcripts.cnn.com/show/cnr/date/2024-11-21/segment/23",
-    "notes": "Abbreviated topic label from indexed rush transcript; full programme and playback not audited.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I188-010",
-    "event_date": "2024-11-21",
-    "publication_date": "2024-11-21",
-    "source": "Reuters",
-    "kind": "Contemporary reporting",
-    "title": "ICC issues arrest warrants for Israel’s Netanyahu, Gallant and Hamas leader",
-    "summary": "Reports warrants for Netanyahu, Gallant and Mohammed Deif and conflicting reactions.",
-    "url": "https://www.reuters.com/world/icc-issues-arrest-warrants-israels-netanyahu-gallant-hamas-leader-2024-11-21/",
-    "notes": "Indexed report; Deif’s death was not confirmed by Hamas at that time. Warrant is not conviction.",
+    "id": "I188-011",
+    "event_date": "2024-11-26",
+    "publication_date": "2024-11-26",
+    "source": "US Government Publishing Office",
+    "kind": "Archived presidential remarks",
+    "title": "Remarks Announcing a Cessation of Hostilities Between Israel and Hizballah in Lebanon and an Exchange With Reporters",
+    "summary": "Biden announces acceptance of US-mediated Lebanon cessation proposal, with French participation.",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202401033/html/DCPD-202401033.htm",
+    "notes": "Official archived transcript; distinct from Gaza ceasefire and from agreement implementation.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -4340,19 +4353,6 @@
     "notes": "Archived speech transcript; statements by the president are attributed. Publication field uses speech date; original posting date not separately established.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I188-011",
-    "event_date": "2024-11-26",
-    "publication_date": "2024-11-26",
-    "source": "US Government Publishing Office",
-    "kind": "Archived presidential remarks",
-    "title": "Remarks Announcing a Cessation of Hostilities Between Israel and Hizballah in Lebanon and an Exchange With Reporters",
-    "summary": "Biden announces acceptance of US-mediated Lebanon cessation proposal, with French participation.",
-    "url": "https://www.govinfo.gov/content/pkg/DCPD-202401033/html/DCPD-202401033.htm",
-    "notes": "Official archived transcript; distinct from Gaza ceasefire and from agreement implementation.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I188-013",
@@ -4459,6 +4459,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I189-001",
+    "event_date": "2024-12-05",
+    "publication_date": "2024-12-05",
+    "source": "Amnesty International",
+    "kind": "Original press release",
+    "title": "Amnesty International investigation concludes Israel is committing genocide against Palestinians in Gaza",
+    "summary": "Amnesty asserts prohibited acts and specific intent, drawing on interviews, official statements and visual evidence.",
+    "url": "https://www.amnesty.org/en/latest/news/2024/12/amnesty-international-concludes-israel-is-committing-genocide-against-palestinians-in-gaza/",
+    "notes": "NGO conclusion, not a court judgment; underlying interviews, incidents and legal reasoning not independently audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-002",
+    "event_date": "2024-12-05",
+    "publication_date": "2024-12-05",
+    "source": "Times of Israel",
+    "kind": "Live-blog report",
+    "title": "Amnesty Israel rejects parent group’s report accusing Israel of genocide in Gaza",
+    "summary": "Local chapter reportedly disputes the genocide conclusion while acknowledging grave destruction.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/amnesty-israel-rejects-parent-groups-report-accusing-israel-of-genocide-in-gaza/",
+    "notes": "Secondary report of branch statement; original branch release not recovered.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I32-005",
     "event_date": "2024-12-05",
     "publication_date": "2024-12-05",
@@ -4498,6 +4524,97 @@
     "status": "Indexed article summary checked"
   },
   {
+    "id": "I189-003",
+    "event_date": "2024-12-08",
+    "publication_date": "2024-12-08",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "Israeli forces cross into Syria buffer zone, IDF says",
+    "summary": "ABC reports Israeli deployment following Assad’s fall, citing Israeli security rationale.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-lebanon-live-updates-idf-confirms-lebanon?entryId=116569073&id=116364007",
+    "notes": "Entry heading, not the live-blog title; publisher text checked.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-004",
+    "event_date": "2024-12-09",
+    "publication_date": "2024-12-09",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Israel launches strikes and ground incursion into Syria after Assad downfall",
+    "summary": "NBC describes the incursion and Israeli rationale after the Syrian government collapsed.",
+    "url": "https://www.youtube.com/watch?v=LUHP_8y2Gts",
+    "notes": "Verified channel catalogue, not playback.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-005",
+    "event_date": "2024-12-09",
+    "publication_date": "2024-12-09",
+    "source": "CNN",
+    "kind": "Broadcast index",
+    "title": "CNN Newsroom — December 9, 2024 (program index)",
+    "summary": "Index lists reporting on Assad’s fall and Israeli deployment in the separation area.",
+    "url": "https://transcripts.cnn.com/show/cnr?start_fileid=cnr_2024-12-09_22",
+    "notes": "Indexed catalogue only; full transcript and playback not established.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-006",
+    "event_date": "2024-12-09",
+    "publication_date": "2024-12-09",
+    "source": "Israel / United Nations",
+    "kind": "Official diplomatic letter",
+    "title": "Identical letters dated 9 December 2024 from the Permanent Representative of Israel to the United Nations addressed to the Secretary-General and the President of the Security Council",
+    "summary": "Israel presents measures as limited and temporary while affirming commitment to the 1974 framework.",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2024%2F887&t=pdf",
+    "notes": "S/2024/887 original English PDF visually checked; government claims not independently established.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-007",
+    "event_date": "2024-12-10",
+    "publication_date": "2024-12-10",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel's UN ambassador insists nation is 'not getting involved' in Syrian regime change",
+    "summary": "Danon says Israel is concerned with border security rather than Syrian domestic politics.",
+    "url": "https://www.foxnews.com/politics/israel-un-ambassador-syria",
+    "notes": "Attributed interview; independent compliance audit outstanding.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-008",
+    "event_date": "2024-12-10",
+    "publication_date": "2024-12-10",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Israel moves into Syrian territory after assault on buffer zone",
+    "summary": "NBC reports acknowledgment of Israeli presence beyond the separation area.",
+    "url": "https://www.youtube.com/watch?v=5aHovPQBz7s",
+    "notes": "Verified channel catalogue, not playback.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-009",
+    "event_date": "2024-12-10",
+    "publication_date": "2024-12-10",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported Impact Snapshot | Gaza Strip — 10 December 2024",
+    "summary": "OCHA reports 80% of Gaza subject to active evacuation orders; water production and supply below one quarter of prewar volume for the stated period.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_10_December_2024.pdf",
+    "notes": "Original PDF visually checked; snapshot combines differently dated sources; IPC 345,000 is a projection for Nov 2024–Apr 2025.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I32-008",
     "event_date": "2024-12-11",
     "publication_date": "2024-12-11",
@@ -4524,6 +4641,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I189-010",
+    "event_date": "2024-12-11",
+    "publication_date": "2024-12-16",
+    "source": "United Nations",
+    "kind": "General Assembly resolution",
+    "title": "Support for the mandate of the United Nations Relief and Works Agency for Palestine Refugees in the Near East",
+    "summary": "ES-10/25 adopted 159–9 with 11 abstentions.",
+    "url": "https://digitallibrary.un.org/record/4070092?ln=en",
+    "notes": "Adoption 11 Dec; official document dated 16 Dec. Distinct from ES-10/26 ceasefire resolution.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-011",
+    "event_date": "2024-12-12",
+    "publication_date": "2024-12-12",
+    "source": "United Nations",
+    "kind": "Secretary-General statement",
+    "title": "Note to Correspondents: Syria",
+    "summary": "Secretary-General maintains the 1974 agreement remains in force and calls for respect for Syrian territorial integrity.",
+    "url": "https://www.un.org/sg/en/content/sg/notes-correspondents/2024-12-12/note-correspondents-syria",
+    "notes": "Official statement, not an adjudication.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I32-010",
     "event_date": "2024-12-12",
     "publication_date": "2024-12-12",
@@ -4548,6 +4691,19 @@
     "notes": "Indexed rush transcript; program label, not a verbatim standalone headline. Direct access restricted; no playback audit.",
     "language": "English",
     "status": "Indexed rush transcript checked"
+  },
+  {
+    "id": "I189-012",
+    "event_date": "2024-12-13",
+    "publication_date": "2024-12-13",
+    "source": "UNDOF",
+    "kind": "Official press statement",
+    "title": "UNDOF Press Statement",
+    "summary": "UNDOF characterizes Israeli presence in the separation area as a violation of the disengagement agreement.",
+    "url": "https://undof.unmissions.org/en/node/76902",
+    "notes": "Institutional observation and legal position; separate from Israel’s security argument.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I32-012",
@@ -4602,6 +4758,32 @@
     "status": "Indexed transcript checked"
   },
   {
+    "id": "I189-013",
+    "event_date": "2024-12-19",
+    "publication_date": "2024-12-19",
+    "source": "Human Rights Watch",
+    "kind": "Original news release",
+    "title": "Israel’s Crime of Extermination, Acts of Genocide in Gaza",
+    "summary": "HRW distinguishes its finding of extermination and genocidal acts from the question of specific genocidal intent.",
+    "url": "https://www.hrw.org/news/2024/12/19/israels-crime-extermination-acts-genocide-gaza",
+    "notes": "Companion release to inherited I32-016, not an independent investigation.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I189-014",
+    "event_date": "2024-12-19",
+    "publication_date": "2024-12-19",
+    "source": "Doctors Without Borders",
+    "kind": "Original report summary",
+    "title": "Life in the death trap that is Gaza",
+    "summary": "MSF describes extensive damage to civilian healthcare and restrictions on aid.",
+    "url": "https://www.doctorswithoutborders.org/latest/life-death-trap-gaza",
+    "notes": "Medical humanitarian organization account; no independent legal adjudication or patient-level audit.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I32-016",
     "event_date": "2024-12-19",
     "publication_date": "2024-12-19",
@@ -4641,6 +4823,19 @@
     "status": "Video metadata checked; playback pending"
   },
   {
+    "id": "I189-015",
+    "event_date": "2024-12-27",
+    "publication_date": "2024-12-27",
+    "source": "IDF / ISA",
+    "kind": "Official military statement",
+    "title": "The IDF and ISA Completed a Targeted Operation Against a Hamas Command Center in the Kamal Adwan Hospital in Jabaliya",
+    "summary": "Israeli military alleges military use of the hospital and reports evacuation and aid arrangements.",
+    "url": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/december24-pr/the-idf-and-isa-completed-a-targeted-operation-against-a-hamas-command-center-in-the-kamal-adwan-hospital-in-jabaliya/",
+    "notes": "English page dated 27 Dec; Hebrew counterpart dated 28 Dec. Allegations not independently established; WHO describes facility as nonfunctional.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I32-019",
     "event_date": "2024-12-27",
     "publication_date": "2024-12-27",
@@ -4678,6 +4873,19 @@
     "notes": "CNN Newsource republication; referenced audio not independently heard.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I189-016",
+    "event_date": "2024-12-28",
+    "publication_date": "2024-12-28",
+    "source": "IDF",
+    "kind": "Official military statement (Hebrew)",
+    "title": "הכוחות עצרו יותר מ-240 מחבלים בביה״ח כאמל עדואן",
+    "summary": "Hebrew military account of operation; headline characterizes those detained as militants.",
+    "url": "https://www.idf.il/260605/",
+    "notes": "Hebrew page dated 28 Dec; detention is not a conviction, and affiliation claims require evidence. English counterpart dated 27 Dec.",
+    "language": "Hebrew",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I32-022",
