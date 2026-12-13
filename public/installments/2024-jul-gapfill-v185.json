@@ -1,0 +1,355 @@
+{
+  "edition": "1.85",
+  "period": "2024-07",
+  "records": [
+    {
+      "id": "I184-001",
+      "event_date": "2024-07-05",
+      "publication_date": "2024-07-05",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Israel says potential ceasefire talks 'could last for several weeks'",
+      "summary": "NBC correspondent discusses reported diplomatic progress.",
+      "url": "https://www.youtube.com/watch?v=nYj4Pv5cfrs",
+      "notes": "Verified channel metadata; playback and original attributed statement not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-002",
+      "event_date": "2024-07-08",
+      "publication_date": "2024-07-08",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Israel continues attacking Gaza in a 'broad military formation' as cease-fire talks resume",
+      "summary": "NBC describes resumed mediator engagement alongside continuing hostilities.",
+      "url": "https://www.youtube.com/watch?v=iyPKOwkhAyc",
+      "notes": "Publisher catalogue; no actual playback or independent event audit.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-003",
+      "event_date": "2024-07-10",
+      "publication_date": "2024-07-10",
+      "source": "UN OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Humanitarian Response Update – (Reporting period: 24 June-7 July 2024) – OCHA",
+      "summary": "Cluster update describes health service disruption and relief provision.",
+      "url": "https://www.un.org/unispal/document/gaza-humanitarian-response-update-ocha-10jul24/",
+      "notes": "Reporting interval and July 10 publication distinct; beneficiary counts not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-004",
+      "event_date": "2024-07-17",
+      "publication_date": "2024-07-17",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot",
+      "title": "Reported impact snapshot | Gaza Strip (17 July 2024)",
+      "summary": "The map and charts document reported humanitarian conditions. The 495,000 IPC figure is a projection; the two footnotes specify different starting dates.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_17_July_2024%20final1.pdf",
+      "notes": "Single-page PDF screenshot checked; underlying datasets unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-005",
+      "event_date": "2024-07-19",
+      "publication_date": "2024-07-19",
+      "source": "ICJ / UN",
+      "kind": "Official press release",
+      "title": "The Court gives its Advisory Opinion and responds to the questions posed by the General Assembly",
+      "summary": "Court explains its conclusion that continued Israeli presence in the occupied territory is unlawful.",
+      "url": "https://www.un.org/unispal/en/document/icj-pressrelease-19jul24",
+      "notes": "Case 186, not genocide case 192. Registry press release is informational; operative opinion takes precedence.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-006",
+      "event_date": "2024-07-19",
+      "publication_date": "2024-07-19",
+      "source": "ICJ / UN",
+      "kind": "Official summary",
+      "title": "Summary of the ICJ Advisory Opinion- Legal Consequences arising from the Policies and Practices of Israel in the Occupied Palestinian Territory, including East Jerusalem",
+      "summary": "Summary and appended summaries document majority reasoning and judicial disagreement.",
+      "url": "https://www.un.org/unispal/en/document/summary-of-the-icj-order-icj-19jul24",
+      "notes": "Advisory opinion is nonbinding as such; obligations identified may independently bind. Full separate opinions not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-007",
+      "event_date": "2024-07-19",
+      "publication_date": "2024-07-19",
+      "source": "CNN",
+      "kind": "Indexed rush transcript",
+      "title": "CNN Newsroom, July 19, 2024 (ICJ advisory opinion segment)",
+      "summary": "Correspondent describes Israeli rejection and the nonbinding legal character of the opinion.",
+      "url": "https://prod.transcripts.cnn.com/show/cnc/date/2024-07-19/segment/10",
+      "notes": "Editorial catalogue label; indexed excerpt only, not full transcript or verified playback. Netanyahu statement attributed.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-008",
+      "event_date": "2024-07-19",
+      "publication_date": "2024-07-19",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Netanyahu, Israel blast UN court decision over illegal settlements ruling: 'Fundamentally wrong'",
+      "summary": "Report records Israeli objections to the advisory opinion.",
+      "url": "https://www.foxnews.com/world/netanyahu-israel-blast-un-court-decision-illegal-settlements-ruling-fundamentally-wrong.amp",
+      "notes": "Headline as displayed; wording on timing of withdrawal should be checked against operative text, which calls for ending presence as rapidly as possible.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-009",
+      "event_date": "2024-07-19",
+      "publication_date": "2024-07-19",
+      "source": "UN News",
+      "kind": "Video catalogue and article",
+      "title": "Watch: Israel’s continued occupation of Palestinian territory ‘unlawful’: UN world court",
+      "summary": "UN coverage links a recording and reports Israeli rejection of the opinion.",
+      "url": "https://www.un.org/unispal/document/israels-continued-occupation-unlawful-19jul24/",
+      "notes": "Recording length and completeness unverified; Israeli response attributed to media reports.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-010",
+      "event_date": "2024-07-25",
+      "publication_date": "2024-07-25",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Harris pushes cease-fire after Netanyahu meets with her, Biden separately",
+      "summary": "ABC reports separate meetings and public comments on civilian protection, ceasefire and hostages.",
+      "url": "https://abcnews.com/Politics/netanyahu-meets-biden-amid-political-tensions-speak-harris/story?id=112274653",
+      "notes": "Publisher page checked; individual family testimony attributed.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-011",
+      "event_date": "2024-07-25",
+      "publication_date": "2024-07-25",
+      "source": "White House / American Presidency Project",
+      "kind": "Official readout",
+      "title": "Readout of President Joe Biden's Meeting with Prime Minister Netanyahu of Israel",
+      "summary": "US readout describes unresolved negotiating gaps and calls for humanitarian relief and civilian protection.",
+      "url": "https://www.presidency.ucsb.edu/documents/readout-president-joe-bidens-meeting-with-prime-minister-netanyahu-israel",
+      "notes": "Official account, not a bilateral transcript or concluded agreement.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-012",
+      "event_date": "2024-07-25",
+      "publication_date": "2024-07-25",
+      "source": "White House / American Presidency Project",
+      "kind": "Official readout",
+      "title": "Readout of Vice President Harris's Meeting with Prime Minister Netanyahu of Israel",
+      "summary": "US readout records security assurances, concern for civilians and objections to extremist settler violence and settlement expansion.",
+      "url": "https://www.presidency.ucsb.edu/documents/readout-vice-president-harriss-meeting-with-prime-minister-netanyahu-israel",
+      "notes": "Official account, not complete private dialogue.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-013",
+      "event_date": "2024-07-25",
+      "publication_date": "2024-07-25",
+      "source": "Roll Call / Factba.se",
+      "kind": "Transcript catalogue",
+      "title": "Remarks: Kamala Harris Holds a Bilat With Benjamin Netanyahu of Israel in Washington - July 25, 2024",
+      "summary": "Transcript reports Harris urging agreement and reaffirming support for Israeli security.",
+      "url": "https://rollcall.com/factbase/harris/transcript/kamala-harris-remarks-bilat-benjamin-netanyahu-israel-white-house-july-25-2024/",
+      "notes": "Heading says July 25; subheading says July 24. Official readout and ABC establish July 25 meeting; actual playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I184-014",
+      "event_date": "2024-07-31",
+      "publication_date": "2024-08-22",
+      "source": "UN OCHA",
+      "kind": "Retrospective humanitarian assessment",
+      "title": "Humanitarian Access Snapshot - Gaza Strip | July 2024",
+      "summary": "OCHA reports 543 coordinated movements, up from 414 in June; facilitated share fell from 64% to 58%, denied share rose from 7% to 15%.",
+      "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-july-2024",
+      "notes": "July month-end reporting period indexed at month end; published August 22. Rounded proportions not exact mission counts; underlying records unaudited.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-176",
+        "title": "OCHA Gaza population, area and humanitarian access map",
+        "period": "2024-07-17",
+        "created": "2024-07-17",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_17_July_2024%20final1.pdf",
+        "classification": "Contemporary thematic map; single-page PDF visually inspected",
+        "summary": "Map illustrates humanitarian access and risk categories; accompanying chart distinguishes mission statuses.",
+        "uncertainty": "Operational depiction only; not a sovereignty, ownership or final-border map. Underlying data unaudited.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-296",
+        "title": "ICJ operative conclusion on continued presence",
+        "date": "2024-07-19",
+        "publication_date": "2024-07-19",
+        "source": "ICJ / UN",
+        "url": "https://www.un.org/unispal/en/document/advisory-opinion-icj-19jul24",
+        "classification": "Official published judicial text; institutional finding",
+        "quote": "the State of Israel’s continued presence in the Occupied Palestinian Territory is unlawful",
+        "language": "English official text; French version available",
+        "summary": "Paragraph 285(3), majority 11–4; advisory opinion, distinct from a contentious judgment.",
+        "uncertainty": "Full separate opinions and recording alignment pending."
+      },
+      {
+        "id": "QUOTE-297",
+        "title": "Kamala Harris — July 25 public remarks",
+        "date": "2024-07-25",
+        "publication_date": "2024-07-25",
+        "source": "Roll Call / Factba.se",
+        "url": "https://rollcall.com/factbase/harris/transcript/kamala-harris-remarks-bilat-benjamin-netanyahu-israel-white-house-july-25-2024/",
+        "classification": "Published secondary transcript; date corroborated by official readout and ABC; audio unverified",
+        "quote": "Israel has a right to defend itself, and how it does so matters.",
+        "language": "English; original-language transcript, playback not checked",
+        "summary": "Remarks after separate meeting with Netanyahu; distinguishes security support from concern about conduct.",
+        "uncertainty": "Transcript subheading says July 24, contrary to heading and contemporaneous official records."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-262",
+        "title": "Israel says potential ceasefire talks could last for several weeks",
+        "date": "2024-07-05",
+        "publication_date": "2024-07-05",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=nYj4Pv5cfrs",
+        "classification": "Catalogue checked; playback unverified",
+        "summary": "Correspondent segment on negotiations.",
+        "duration": "Not verified",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Actual playback, upload date where distinct, completeness and transcript alignment pending."
+      },
+      {
+        "id": "AV-263",
+        "title": "UN News coverage of ICJ advisory opinion",
+        "date": "2024-07-19",
+        "publication_date": "2024-07-19",
+        "source": "UN News",
+        "url": "https://www.un.org/unispal/document/israels-continued-occupation-unlawful-19jul24/",
+        "classification": "Catalogue checked; playback unverified",
+        "summary": "Institutional page links recording; full reading not established.",
+        "duration": "Not verified",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Actual playback, upload date where distinct, completeness and transcript alignment pending."
+      },
+      {
+        "id": "AV-264",
+        "title": "Harris remarks after meeting Netanyahu",
+        "date": "2024-07-25",
+        "publication_date": "2024-07-25",
+        "source": "Roll Call / Factba.se",
+        "url": "https://rollcall.com/factbase/harris/transcript/kamala-harris-remarks-bilat-benjamin-netanyahu-israel-white-house-july-25-2024/",
+        "classification": "Catalogue checked; playback unverified",
+        "summary": "Transcript/video source label; date conflict in catalogue resolved only for meeting date.",
+        "duration": "00:05:53 (catalogue)",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Actual playback, upload date where distinct, completeness and transcript alignment pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-299",
+        "title": "Occupation law, historic attachment and negotiated withdrawal",
+        "url": "https://www.un.org/unispal/en/document/summary-of-the-icj-order-icj-19jul24",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Occupation law, historic attachment and negotiated withdrawal",
+        "support": "Court majority found continued presence unlawful, linking annexation and denial of Palestinian self-determination to legal status.",
+        "counterevidence": "Israeli government rejected the opinion and invoked historic Jewish attachment and negotiations. Judges differed on the role of security and the legal consequences of continued presence. Historic attachment is not by itself a determination of modern sovereignty or individual title.",
+        "uncertainty": "Full dissent and joint opinion, original Israeli statement and Jordanian annexation comparison require audit. Advisory opinion does not decide the genocide case.",
+        "timeline": [
+          {
+            "date": "2024-07-19",
+            "detail": "Advisory opinion",
+            "url": "https://www.un.org/unispal/en/document/advisory-opinion-icj-19jul24"
+          },
+          {
+            "date": "2024-07-19",
+            "detail": "Israeli objections in contemporary reporting",
+            "url": "https://www.foxnews.com/world/netanyahu-israel-blast-un-court-decision-illegal-settlements-ruling-fundamentally-wrong.amp"
+          }
+        ]
+      },
+      {
+        "id": "CASE-300",
+        "title": "Humanitarian coordination counts versus actual access and forecast dates",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_17_July_2024%20final1.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Humanitarian coordination counts versus actual access and forecast dates",
+        "support": "July OCHA reports more planned movements but a lower facilitated percentage; July 17 map and data distinguish status categories.",
+        "counterevidence": "Increasing number of movements may increase absolute facilitated count even as share decreases. Neither count measures unique beneficiaries or aid delivered. The IPC 495,000 estimate is a projection, not observed July outcome.",
+        "uncertainty": "July 17 key-figure caption dates IPC projection May 1–Sept 30; detailed food security footnote says June 16–Sept 30, consistent with June IPC document. Mission-level data and cause attribution outstanding.",
+        "timeline": [
+          {
+            "date": "2024-07-17",
+            "detail": "Visual snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_17_July_2024%20final1.pdf"
+          },
+          {
+            "date": "2024-08-22",
+            "detail": "July monthly report published",
+            "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-july-2024"
+          }
+        ]
+      },
+      {
+        "id": "CASE-301",
+        "title": "Public ceasefire diplomacy versus mutual agreement",
+        "url": "https://www.presidency.ucsb.edu/documents/readout-president-joe-bidens-meeting-with-prime-minister-netanyahu-israel",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Public ceasefire diplomacy versus mutual agreement",
+        "support": "July 25 US readouts both call for resolving outstanding issues and finalizing negotiations. ABC records public remarks and attributed hostage-family optimism.",
+        "counterevidence": "Optimism and stated commitments are not a signed agreement; no original negotiated text or private meeting transcripts recovered.",
+        "uncertainty": "Acceptance conditions, counterproposals and actual responsibility for stalled negotiations not established.",
+        "timeline": [
+          {
+            "date": "2024-07-05",
+            "detail": "NBC negotiation catalogue",
+            "url": "https://www.youtube.com/watch?v=nYj4Pv5cfrs"
+          },
+          {
+            "date": "2024-07-25",
+            "detail": "Biden readout",
+            "url": "https://www.presidency.ucsb.edu/documents/readout-president-joe-bidens-meeting-with-prime-minister-netanyahu-israel"
+          },
+          {
+            "date": "2024-07-25",
+            "detail": "Harris readout",
+            "url": "https://www.presidency.ucsb.edu/documents/readout-vice-president-harriss-meeting-with-prime-minister-netanyahu-israel"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "July targeted gap filling; not comprehensive. All four principal networks represented; NBC catalogue and CNN indexed excerpt only.",
+    "ICJ full PDF and OCHA July 27 map retrieval failed; July 17 OCHA snapshot visually inspected, one page. Full judicial opinions and Israeli original response not audited.",
+    "No recording playback, reuse rights or complete original-language alignment verified.",
+    "Prior 1993-09-13 ledger discrepancy retained."
+  ]
+}
