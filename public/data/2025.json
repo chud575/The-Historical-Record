@@ -3094,6 +3094,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I195-001",
+    "event_date": "2025-06-02",
+    "publication_date": "2025-06-02",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Statement by the Secretary-General on the situation in the Occupied Palestinian Territory (Gaza)",
+    "summary": "Guterres calls for an independent inquiry into reports of harm to aid seekers, humanitarian access, ceasefire and unconditional hostage release.",
+    "url": "https://www.un.org/sg/en/content/sg/statements/2025-06-02/statement-the-secretary-general-the-situation-the-occupied-palestinian-territory-%28gaza%29",
+    "notes": "Published statement checked; incidents require independent investigation.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I38-004",
     "event_date": "2025-06-03",
     "publication_date": "2025-06-03",
@@ -3157,6 +3170,32 @@
     "notes": "Statements attributed to delegates; not a verbatim audiovisual audit.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I195-002",
+    "event_date": "2025-06-04",
+    "publication_date": "2025-06-04",
+    "source": "United Nations",
+    "kind": "Meeting summary",
+    "title": "Security Council fails to adopt resolution calling for permanent ceasefire in Gaza, owing to veto by United States",
+    "summary": "The US vetoed the text; the other 14 members supported it. US objections included lack of condemnation or disarmament demands concerning Hamas; the draft nevertheless called for hostage release.",
+    "url": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-calling-for-permanent-ceasefire-in-gaza-owing-to-veto-by-united-states",
+    "notes": "Official meeting summary, not verbatim delivery; compare S/2025/353 and A/79/938.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I195-003",
+    "event_date": "2025-06-04",
+    "publication_date": "2025-06-09",
+    "source": "United Nations",
+    "kind": "Official voting report",
+    "title": "Special report of the Security Council - Letter from the President of the Security Council addressed to the President of the General Assembly (A/79/938)",
+    "summary": "Formal report confirms 14 votes in favor and US veto on June 4.",
+    "url": "https://www.un.org/unispal/en/document/special-report-of-the-security-council-letter-from-the-president-of-the-security-council-addressed-to-the-president-of-the-general-assembly-a-79-938",
+    "notes": "Event and publication dates distinct; official web text checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I38-009",
@@ -3224,6 +3263,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I195-004",
+    "event_date": "2025-06-05",
+    "publication_date": "2025-06-05",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Aid distribution resumes in Gaza, humanitarian group says",
+    "summary": "ABC reports GHF announced resumption following its suspension; report also documents attributed accounts of civilian harm.",
+    "url": "https://www-cdn.abcnews.com/International/aid-distribution-resumes-gaza-humanitarian-group/story?id=122500854",
+    "notes": "Publisher text checked; announcement not proof of safe receipt.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I38-014",
     "event_date": "2025-06-06",
     "publication_date": "2025-06-06",
@@ -3235,6 +3287,19 @@
     "notes": "Article published June 6; preceding disclosure June 5. The extent and consequences of the arrangement were not established.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I195-005",
+    "event_date": "2025-06-06",
+    "publication_date": "2025-06-06",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Overcrowding forces halt to Gaza aid distribution, Eid holiday marked by violence",
+    "summary": "Reuters reports renewed interruptions and GHF estimates of food distribution.",
+    "url": "https://www.reuters.com/world/middle-east/us-backed-gaza-humanitarian-foundation-says-all-aid-distribution-sites-are-2025-06-06/",
+    "notes": "Indexed report; GHF meal equivalents are estimates, not measured individual consumption.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I38-015",
@@ -3261,6 +3326,32 @@
     "notes": "Original publisher headline as displayed; numbers are attributed and not independently audited.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I195-006",
+    "event_date": "2025-06-11",
+    "publication_date": "2025-06-11",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot",
+    "title": "Reported impact snapshot | Gaza Strip — 11 June 2025",
+    "summary": "Map reports 82% within militarized zones, displacement orders or overlap; chart distinguishes facilitated, impeded, denied and withdrawn humanitarian missions.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_11_June_2025.pdf",
+    "notes": "Page 1 visually inspected; June 4–10 donut charts show 31 facilitated, 5 impeded, 48 denied, 18 withdrawn out of 102; June 1–10 bar differs in period and totals. Map not cadastral title or sovereignty.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I195-007",
+    "event_date": "2025-06-11",
+    "publication_date": "2025-06-11",
+    "source": "UN OCHA",
+    "kind": "Humanitarian update",
+    "title": "Gaza Humanitarian Response Update | 25 May - 7 June 2025",
+    "summary": "As of June 9, partners reported 258,000 meals through 62 kitchens, compared with 1.07 million daily meals at end April.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-25-may-7-june-2025",
+    "notes": "Reporting period ends June 7 but statistics extend beyond it. Food offloaded en route by hungry people and in some cases criminals; categories distinct.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I38-017",
@@ -3302,6 +3393,19 @@
     "status": "Official catalog checked; playback pending"
   },
   {
+    "id": "I195-008",
+    "event_date": "2025-06-12",
+    "publication_date": "2025-06-12",
+    "source": "United Nations",
+    "kind": "Voting record",
+    "title": "Protection of civilians and upholding legal and humanitarian obligations : resolution / adopted by the General Assembly",
+    "summary": "Official vote record for ES-10/27: 149 yes, 12 no, 19 abstaining and 13 non-voting.",
+    "url": "https://digitallibrary.un.org/record/4083529?ln=en",
+    "notes": "Voting catalogue checked; separate from June 4 veto and legal enforcement.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I38-020",
     "event_date": "2025-06-13",
     "publication_date": "2025-06-13",
@@ -3339,6 +3443,19 @@
     "notes": "Agency assessment, not an independent legal conclusion.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I195-009",
+    "event_date": "2025-06-18",
+    "publication_date": "2025-06-18",
+    "source": "France and Saudi Arabia / UN archive",
+    "kind": "Diplomatic statement",
+    "title": "Statement of the Co-Chairs of the United Nations High-Level International Conference on the Peaceful Settlement of the Question of Palestine on the suspension of the conference (Non-UN Document)",
+    "summary": "Co-chairs report suspension amid regional escalation, but reaffirm objectives and continuation of working-group roundtables.",
+    "url": "https://www.un.org/unispal/document/statement-of-the-co-chairs-of-the-united-nations-high-level-international-conference-on-the-peaceful-settlement-of-the-question-of-palestine-and-the-implementation-of-the-two-state-solution-non-un-do/",
+    "notes": "UN reproduction of non-UN statement; postponement not abandonment of two-state objective.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I38-023",
@@ -3393,6 +3510,32 @@
     "status": "Publisher video metadata checked; playback pending"
   },
   {
+    "id": "I195-010",
+    "event_date": "2025-06-24",
+    "publication_date": "2025-06-24",
+    "source": "Qatar Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Qatar Welcomes Ceasefire Agreement between Iran and Israel",
+    "summary": "Qatar welcomes the regional ceasefire while condemning violation of its sovereignty and urging compliance.",
+    "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-welcomes-ceasefire-agreement-between-iran-and-israel",
+    "notes": "Official English version checked; not evidence of Gaza ceasefire or signed instrument.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I195-011",
+    "event_date": "2025-06-24",
+    "publication_date": "2025-06-24",
+    "source": "UN OCHA",
+    "kind": "Humanitarian update",
+    "title": "Gaza Humanitarian Response Update | 8-21 June 2025",
+    "summary": "Partners report 209,000 meals through 45 kitchens as of June 22. Published flour totals state more than 9,500 metric tons and approximately 360,000 bags of 25 kg.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-8-21-june-2025",
+    "notes": "360,000 x 25 kg = 9,000 metric tons, at least 500 below stated tonnage. Approximate figures; reporting cutoffs and conversion require reconciliation, not evidence of intent.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I38-027",
     "event_date": "2025-06-25",
     "publication_date": "2025-06-25",
@@ -3430,6 +3573,58 @@
     "notes": "Agency survey and operational estimates; later corrections noted on publisher page.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I195-012",
+    "event_date": "2025-06-26",
+    "publication_date": "2025-06-26",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "State Department approves $30 million in funding for Gaza Humanitarian Foundation",
+    "summary": "State Department confirms approval of funding, Reuters reports.",
+    "url": "https://www.investing.com/news/world-news/state-department-approves-30-million-for-funding-of-gaza-humanitarian-foundation-4113485",
+    "notes": "Approval distinct from disbursement. June 24 Reuters report claimed partial release; later July retrospective and congressional record lead conflict. Original grants/payment records needed.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I195-013",
+    "event_date": "2025-06-26",
+    "publication_date": "2025-06-26",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Gaza doctors describe aid distribution points as ‘death traps’",
+    "summary": "NBC catalogue describes doctors’ accounts of injuries to food seekers and Israeli military response denying deliberate fire on civilians.",
+    "url": "https://www.youtube.com/watch?v=Sh2Yhgxlfgg",
+    "notes": "Official verified channel metadata; not playback or independent forensic audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I195-014",
+    "event_date": "2025-06-27",
+    "publication_date": "2025-06-27",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Secretary-General’s Press Encounter: Call for ceasefire and end the suffering in Gaza",
+    "summary": "Guterres urges Gaza ceasefire and hostage release, rejecting militarized distribution and advocating a two-state solution.",
+    "url": "https://www.un.org/unispal/document/secretary-generals-press-encounter-call-for-ceasefire-and-end-the-suffering-in-gaza/",
+    "notes": "Published remarks checked; operational and legal claims remain attributed.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I195-015",
+    "event_date": "2025-06-27",
+    "publication_date": "2025-06-27",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "UN Chief on the Middle East and Gaza - Security Council Media Stakeout | United Nations",
+    "summary": "Official channel catalogue of Guterres press encounter.",
+    "url": "https://www.youtube.com/watch?v=LstcV5edPls",
+    "notes": "Catalogue description checked; playback, completeness, duration and rights unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I38-030",
