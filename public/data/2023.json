@@ -793,6 +793,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I174-001",
+    "event_date": "2023-07-04",
+    "publication_date": "2023-07-04",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Israeli forces operation in Jenin | Flash Update #2 as of 16:30, 4 July 2023",
+    "summary": "OCHA estimated more than 3,500 people displaced.",
+    "url": "https://www.ochaopt.org/content/israeli-forces-operation-jenin-flash-update-2",
+    "notes": "Early estimate; compare July 6 and 11; July 4 and 6 reports differ on the number of children killed. Underlying case records unavailable.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I17-027",
     "event_date": "2023-07-05",
     "publication_date": "2023-07-05",
@@ -832,6 +845,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I174-002",
+    "event_date": "2023-07-11",
+    "publication_date": "2023-07-11",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Israeli forces operation in Jenin: 40 per cent of households in Jenin Refugee Camp still lack access to water. as of 17:00 Jerusalem time, 11 July 2023",
+    "summary": "OCHA reported 173 people still displaced and incomplete restoration of water services.",
+    "url": "https://www.ochaopt.org/content/israeli-forces-operation-jenin-40-cent-households-jenin-refugee-camp-still-lack-access-water-1700-jerusalem",
+    "notes": "The July 6 estimate of 20 families still displaced differs from July 11 estimate of 40; changing assessment coverage and returning to uninhabitable homes complicate comparison.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I17-030",
     "event_date": "2023-07-24",
     "publication_date": "2023-07-24",
@@ -856,6 +882,71 @@
     "notes": "Official verified channel; upload date checked. Playback/audio not audited.",
     "language": "English",
     "status": "Video metadata checked; playback unaudited"
+  },
+  {
+    "id": "I174-003",
+    "event_date": "2023-07-24",
+    "publication_date": "2023-07-24",
+    "source": "Knesset",
+    "kind": "Official parliamentary statement",
+    "title": "Reasonableness standard bill approved in final readings in the Knesset Plenum",
+    "summary": "Amendment No. 4 to Basic Law: The Judiciary approved 64–0 after opposition members left. It restricted reasonableness review of decisions by government, prime minister and ministers.",
+    "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press24723r.aspx",
+    "notes": "Official English release; original Hebrew enacted text and subsequent judicial review should be cross-checked.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-004",
+    "event_date": "2023-07-24",
+    "publication_date": "2023-07-24",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel parliament passes Netanyahu's judicial reform bill amid mass protests",
+    "summary": "Fox reported passage of the amendment and opposition withdrawal.",
+    "url": "https://www.foxnews.com/world/israel-parliament-passes-netanyahus-judicial-reform-bill-mass-protests",
+    "notes": "Publisher displays same-day update.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-005",
+    "event_date": "2023-07-24",
+    "publication_date": "2023-07-24",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "Israel approves judicial overhaul despite protests",
+    "summary": "ABC News catalogue describes approval of the judicial measure.",
+    "url": "https://www.youtube.com/watch?v=qg9M1p7KApM",
+    "notes": "Edited report; upload date checked; playback, duration, transcript and rights unverified.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-006",
+    "event_date": "2023-07-25",
+    "publication_date": "2023-07-25",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Netanyahu offers to negotiate judicial reforms through November, issues 'call for peace and mutual respect'",
+    "summary": "Fox reported Netanyahu offered further negotiations on the reform package.",
+    "url": "https://www.foxnews.com/world/netanyahu-offers-negotiate-judicial-reforms-through-november-issues-call-peace-mutual-respect",
+    "notes": "Speech occurred July 24 evening per article; record indexed by publication date; proposal not enacted agreement.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-007",
+    "event_date": "2023-07-26",
+    "publication_date": "2023-07-26",
+    "source": "OCHA",
+    "kind": "Humanitarian assessment",
+    "title": "Humanitarian activities implemented following the Israeli forces’ operation in Jenin",
+    "summary": "OCHA described ongoing humanitarian needs and assistance following the July operation.",
+    "url": "https://www.ochaopt.org/content/humanitarian-activities-implemented-following-israeli-forces-operation-jenin",
+    "notes": "Retrospective July 26 assessment of July 3–4 events; index by publication date.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I17-032",
@@ -962,6 +1053,32 @@
     "status": "Video metadata checked; playback unaudited"
   },
   {
+    "id": "I174-008",
+    "event_date": "2023-09-21",
+    "publication_date": "2023-09-21",
+    "source": "OCHA",
+    "kind": "Humanitarian assessment",
+    "title": "Displacement of Palestinian herders amid increasing settler violence",
+    "summary": "Targeted assessment of 63 vulnerable communities reports 1,105 displaced since 2022 and reported settler violence and loss of grazing access as principal reasons.",
+    "url": "https://www.ochaopt.org/content/displacement-palestinian-herders-amid-increasing-settler-violence",
+    "notes": "Key-informant interviews, not representative random sample. PDF map community-count discrepancy documented in MAP-165.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-009",
+    "event_date": "2023-09-21",
+    "publication_date": "2023-09-21",
+    "source": "UN News",
+    "kind": "Official news summary",
+    "title": "This ‘Hideous Occupation’ Will Not Last, Mahmoud Abbas Tells UN General Assembly",
+    "summary": "Abbas argued that regional peace requires Palestinian national rights and called for accountability.",
+    "url": "https://www.un.org/unispal/document/this-hideous-occupation-will-not-last-abbas-tells-un-general-assembly/",
+    "notes": "Attributed political position; English UN summary of Arabic speech; original speech alignment outstanding.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I17-040",
     "event_date": "2023-09-22",
     "publication_date": "2023-09-22",
@@ -1012,6 +1129,58 @@
     "notes": "Louis Casiano; updated September 22. Attributed political statements, not proof of agreement.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I174-010",
+    "event_date": "2023-09-22",
+    "publication_date": "2023-09-22",
+    "source": "Prime Minister’s Office, Israel",
+    "kind": "Official speech",
+    "title": "PM Netanyahu's Address to the UN General Assembly",
+    "summary": "Netanyahu expressed optimism about Saudi normalization and argued that regional peace could help advance peace with Palestinians.",
+    "url": "https://www.gov.il/en/pages/event-un220923",
+    "notes": "Published September 22, updated September 24. Official English text, not independently aligned to recording.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-011",
+    "event_date": "2023-09-22",
+    "publication_date": "2023-09-22",
+    "source": "CNN / KEYT",
+    "kind": "Syndicated news article",
+    "title": "Netanyahu says Israel nears normalization deal with Saudi Arabia but refuses to outline concessions to Palestinians",
+    "summary": "CNN interview reporting describes optimism about a deal but no specified Palestinian concessions.",
+    "url": "https://keyt.com/news/national-world/cnn-world/2023/09/22/netanyahu-says-israel-is-getting-closer-to-quantum-leap-normalization-deal-with-saudi-arabia-2/",
+    "notes": "CNN byline via local affiliate; not direct CNN publisher retrieval.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-012",
+    "event_date": "2023-09-22",
+    "publication_date": "2023-09-22",
+    "source": "CNN",
+    "kind": "Rush transcript",
+    "title": "CNN Newsroom — Abbas urges full national rights (segment label)",
+    "summary": "CNN reported on Abbas’s speech and noted a difference between the advance text sent to reporters and the spoken opening.",
+    "url": "https://transcripts.cnn.com/show/cnr/date/2023-09-22/segment/17",
+    "notes": "Indexed rush transcript; direct retrieval blocked. Official UN meeting record independently contains the opening statement.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I174-013",
+    "event_date": "2023-09-22",
+    "publication_date": "2023-09-22",
+    "source": "Reuters / KFGO",
+    "kind": "Syndicated news article",
+    "title": "Israel on cusp of region-reshaping peace with Saudi Arabia, Netanyahu says",
+    "summary": "Reuters reported Netanyahu’s address and ongoing US-mediated diplomacy.",
+    "url": "https://kfgo.com/2023/09/22/israel-on-cusp-of-region-reshaping-peace-with-saudi-arabia-netanyahu-says/",
+    "notes": "Wire report, no signed normalization terms identified in these sources.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I17-044",
