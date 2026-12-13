@@ -1,0 +1,491 @@
+{
+  "edition": "1.76",
+  "period": "2023-10-01–2023-10-31",
+  "records": [
+    {
+      "id": "I175-001",
+      "event_date": "2023-10-07",
+      "publication_date": "2023-10-07",
+      "source": "ICRC / UNISPAL",
+      "kind": "Institutional statement",
+      "title": "ICRC Calls for Immediate Protection of Civilians after Horrific Violence",
+      "summary": "ICRC condemned violence against civilians and reiterated the prohibition of hostage-taking.",
+      "url": "https://www.un.org/unispal/document/icrc-calls-for-immediate-protection-of-civilians-after-horrific-violence/",
+      "notes": "Contemporary UN reproduction of ICRC statement; reports of capture were preliminary.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-002",
+      "event_date": "2023-10-10",
+      "publication_date": "2023-10-10",
+      "source": "UN OCHA",
+      "kind": "Institutional statement",
+      "title": "Statement by Martin Griffiths, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, about the situation in Israel and the Occupied Palestinian Territory",
+      "summary": "Griffiths called for hostage release, civilian protection and humanitarian access.",
+      "url": "https://www.ochaopt.org/content/statement-martin-griffiths-10-october-2023",
+      "notes": "Official English text; not a legal adjudication.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-003",
+      "event_date": "2023-10-12",
+      "publication_date": "2023-10-12",
+      "source": "ICRC",
+      "kind": "Institutional statement",
+      "title": "Israel and the Occupied Territories: Hospitals risk turning into morgues without electricity; hostages must be released immediately",
+      "summary": "Fabrizio Carboni described risks to hospital patients from power loss and reiterated demands for immediate hostage release.",
+      "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-hospitals-risk-turning-morgues-without-electricity-hostages-must-be-released",
+      "notes": "ICRC warning, not patient-level data; neutral intermediary role distinguished from custody.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-004",
+      "event_date": "2023-10-13",
+      "publication_date": "2023-10-13",
+      "source": "ICRC",
+      "kind": "Institutional legal assessment",
+      "title": "Israel and the Occupied Territories: Evacuation order of Gaza triggers catastrophic humanitarian consequences",
+      "summary": "ICRC assessed the combination of evacuation instructions and deprivation of essentials as incompatible with humanitarian law.",
+      "url": "https://www.icrc.org/en/document/Israel-and-occupied-territories-evacuation-order-of-gaza-triggers-catastrophic-humanitarian-consequences",
+      "notes": "Attributed legal assessment; actual conduct and individual liability require evidence.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-005",
+      "event_date": "2023-10-18",
+      "publication_date": "2023-10-18",
+      "source": "White House / American Presidency Project",
+      "kind": "Primary statement (archived reproduction)",
+      "title": "White House Press Release - U.S. Announcement of Humanitarian Assistance to the Palestinian People",
+      "summary": "White House announced $100 million in aid for Palestinian civilians in Gaza and the West Bank through humanitarian partners.",
+      "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-us-announcement-humanitarian-assistance-the-palestinian-people",
+      "notes": "Announcement does not establish final disbursement, recipients, or absence/presence of diversion.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-006",
+      "event_date": "2023-10-18",
+      "publication_date": "2023-10-18",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "U.S. to send $100 million in humanitarian aid to Palestinians in Gaza",
+      "summary": "NBC catalogue describes Biden’s announced aid and a report about delivery prospects.",
+      "url": "https://www.youtube.com/watch?v=DyBxRGa7NtQ",
+      "notes": "Catalogue checked; title emphasizes Gaza whereas official statement also includes West Bank. Playback unverified.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-007",
+      "event_date": "2023-10-19",
+      "publication_date": "2023-10-19",
+      "source": "ABC News",
+      "kind": "Live-blog entry",
+      "title": "An estimated 1 million Palestinians are displaced in Gaza: UN",
+      "summary": "ABC attributed its displacement estimate to OCHA.",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/more-humanitarian-aid-trucks-roll-into-gaza-104205258?entryId=104166004&id=104049894",
+      "notes": "Entry timestamp October 19; rolling page headline changed; underlying household records not audited.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-008",
+      "event_date": "2023-10-20",
+      "publication_date": "2023-10-20",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Rafah border remains closed amid mounting calls for Gaza aid: Reporter's notebook",
+      "summary": "Matt Rivers described aid waiting in Egypt and disagreements concerning inspection and access.",
+      "url": "https://abcnews.com/International/rafah-border-remains-closed-amid-mounting-calls-gaza/story?id=104170333",
+      "notes": "Direct article checked; anonymous security source claims remain attributed; distinguish waiting supplies from delivered aid.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-009",
+      "event_date": "2023-10-20",
+      "publication_date": "2023-10-20",
+      "source": "ICRC",
+      "kind": "Institutional statement",
+      "title": "Israel and the occupied territories: ICRC helps in the release of hostages in Gaza",
+      "summary": "ICRC confirmed facilitating the release of two hostages and requested release of those still held.",
+      "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-helps-release-hostages-gaza",
+      "notes": "Primary institutional account of its own role; not evidence of access to remaining captives or negotiation terms.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-010",
+      "event_date": "2023-10-22",
+      "publication_date": "2023-10-22",
+      "source": "CNN",
+      "kind": "Rush transcript index",
+      "title": "CNN This Morning — calls for humanitarian aid following initial deliveries (editorial catalogue label)",
+      "summary": "Indexed rush transcript records discussion of calls for more humanitarian aid.",
+      "url": "https://prod.transcripts.cnn.com/show/ctmo/date/2023-10-22/segment/03",
+      "notes": "Excerpt checked, not full transcript or audio; title is editorial description, not complete broadcast headline.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-011",
+      "event_date": "2023-10-22",
+      "publication_date": "2023-10-22",
+      "source": "Fox News",
+      "kind": "Video catalogue",
+      "title": "If you attack Israel, you are coming for ‘all of us’: Chaim Metz",
+      "summary": "Fox catalogue lists an interview discussing the conflict and initial aid deliveries.",
+      "url": "https://www.foxnews.com/video/6339673012112",
+      "notes": "Catalogue title spelling Metz differs from description Mentz; exact speaker wording not authenticated; 3:56 listed.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-012",
+      "event_date": "2023-10-23",
+      "publication_date": "2023-10-23",
+      "source": "CNN",
+      "kind": "Syndicated news article",
+      "title": "Israel ramps up Gaza strikes as spiraling humanitarian crisis dwarfs trickle of aid",
+      "summary": "CNN reported initial aid deliveries and relief agencies’ warnings about inadequate supplies.",
+      "url": "https://abc17news.com/news/national-world/cnn-world/2023/10/23/trickle-of-aid-enters-gaza-as-israel-ramps-up-airstrikes-and-palestinian-deaths-keep-mounting-2/",
+      "notes": "CNN byline, ABC affiliate host; not national ABC News; revised headline and update date retained separately.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-013",
+      "event_date": "2023-10-23",
+      "publication_date": "2023-10-23",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Biden and Netanyahu discuss humanitarian aid for Gaza during call",
+      "summary": "NBC catalogue describes discussion of humanitarian assistance during a leaders’ phone call.",
+      "url": "https://www.youtube.com/watch?v=iim98RATa30",
+      "notes": "Upload date October 23; exact call date not established here; edited report, not recording of the call.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-014",
+      "event_date": "2023-10-25",
+      "publication_date": "2023-10-25",
+      "source": "WHO",
+      "kind": "Institutional statement",
+      "title": "WHO calls for immediate release, access to, and medical support for hostages taken by Hamas",
+      "summary": "WHO requested immediate release and medical access, reporting concerns raised by hostage families.",
+      "url": "https://www.who.int/news/item/25-10-2023-who-calls-for-immediate-release--access-to--and-medical-support-for-hostages-taken-by-hamas",
+      "notes": "Institutional account of meeting; individual medical records not inspected.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-015",
+      "event_date": "2023-10-26",
+      "publication_date": "2023-10-26",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "General Assembly: Tenth emergency special session (resumed), 39th plenary meeting",
+      "summary": "Institutional recording catalogue of the resumed emergency session.",
+      "url": "https://webtv.un.org/en/asset/k1y/k1yoe0xqge",
+      "notes": "Production date October 26; 2:51:44; original and six official language tracks listed; no playback audit.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-016",
+      "event_date": "2023-10-27",
+      "publication_date": "2023-10-27",
+      "source": "United Nations",
+      "kind": "Voting record",
+      "title": "Protection of civilians and upholding legal and humanitarian obligations : resolution / adopted by the General Assembly",
+      "summary": "UN voting catalogue reports 120 yes, 14 no and 45 abstentions.",
+      "url": "https://digitallibrary.un.org/record/4025240?ln=en",
+      "notes": "Recorded vote differs from subsequently corrected tally of 121 yes, 14 no, 44 abstentions reported by UN Bahrain; separate source below.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-017",
+      "event_date": "2023-10-28",
+      "publication_date": "2023-10-28",
+      "source": "ICRC",
+      "kind": "Institutional statement",
+      "title": "Israel and the occupied territories: Deescalate now to prevent further human suffering",
+      "summary": "ICRC appealed for protection of civilians and restoration of essential services.",
+      "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-deescalate-now-prevent-further-human-suffering",
+      "notes": "Attributed humanitarian assessment, not an independent criminal finding.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-018",
+      "event_date": "2023-10-27",
+      "publication_date": "2023-10-29",
+      "source": "United Nations in Bahrain",
+      "kind": "Institutional reporting",
+      "title": "UN General Assembly adopts Gaza resolution calling for immediate and sustained ‘humanitarian truce’",
+      "summary": "UN report records a correction to the original vote tally following a member’s reported technical difficulty.",
+      "url": "https://bahrain.un.org/en/251048-un-general-assembly-adopts-gaza-resolution-calling-immediate-and-sustained-%E2%80%98humanitarian",
+      "notes": "Original 120–14–45; corrected 121–14–44. Publication October 29, vote October 27.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I175-019",
+      "event_date": "2023-10-27",
+      "publication_date": "2023-10-30",
+      "source": "United Nations",
+      "kind": "Primary resolution",
+      "title": "ES-10/21. Protection of civilians and upholding legal and humanitarian obligations",
+      "summary": "Adopted text requests a sustained truce, humanitarian access and release of civilians held unlawfully; it condemns violence against civilians but does not expressly name Hamas.",
+      "url": "https://www.un.org/unispal/sites/default/files/2023/11/N2332702.pdf#page=1",
+      "notes": "Document distributed October 30; extracted full text checked, screenshot failed. Non-binding General Assembly resolution, not ceasefire implementation.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-166",
+        "title": "OCHA humanitarian access north of Wadi Gaza — October–December 2023 comparative map",
+        "period": "2023-10–2023-12",
+        "created": "2024-01-18",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/Humanitarian%20Access%20-%20North%20of%20Wadi%20Gaza_fn%20%28002%29_0.pdf#page=1",
+        "classification": "Retrospective thematic statistical map; extracted description checked, visual authentication failed",
+        "summary": "Compares humanitarian mission outcomes over October–December 2023 with January 2024. The aggregate text groups 37 of 43 missions as facilitated; map labels 35 fully facilitated, 1 partially facilitated, 1 impeded, 6 denied. Monthly chart differs: October 1, November 23, December 12 fully facilitated (36), plus 1 partial and 6 denied.",
+        "uncertainty": "Reconcile grouped categories and map/chart discrepancy with original mission data. Screenshot failed. Not a map of sovereignty, ownership or final borders; no October-only geographical inference from quarter-wide data.",
+        "rights": "Link only; reproduction rights not independently established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-278",
+        "title": "Fabrizio Carboni — hostage release",
+        "date": "2023-10-12",
+        "source": "ICRC",
+        "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-hospitals-risk-turning-morgues-without-electricity-hostages-must-be-released",
+        "classification": "Official published English text; verified wording",
+        "quote": "The taking of hostages is prohibited under international humanitarian law",
+        "language": "English published text; spoken-language alignment unverified",
+        "summary": "Institutional legal position and call for release; no claim of firsthand access to all hostages.",
+        "uncertainty": "Recording and original spoken delivery not established."
+      },
+      {
+        "id": "QUOTE-279",
+        "title": "Martin Griffiths — laws of war",
+        "date": "2023-10-10",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/content/statement-martin-griffiths-10-october-2023",
+        "classification": "Official published English text; verified wording",
+        "quote": "The laws of war must be upheld.",
+        "language": "English published text; spoken-language alignment unverified",
+        "summary": "Institutional statement addressed to all sides; not an adjudication.",
+        "uncertainty": "Recording and original spoken delivery not established."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-235",
+        "title": "U.S. to send $100 million in humanitarian aid to Palestinians in Gaza",
+        "date": "2023-10-18",
+        "publication_date": "2023-10-18",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=DyBxRGa7NtQ",
+        "classification": "Institutional or broadcaster catalogue checked; playback unverified",
+        "summary": "Edited news coverage or interview; not a complete original event recording.",
+        "duration": "Not established",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights not independently established.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-236",
+        "title": "Fox News Live interview on the conflict and aid",
+        "date": "2023-10-22",
+        "publication_date": "2023-10-22",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/6339673012112",
+        "classification": "Institutional or broadcaster catalogue checked; playback unverified",
+        "summary": "Edited news coverage or interview; not a complete original event recording.",
+        "duration": "3:56",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights not independently established.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified. Speaker spelling differs across catalogue title and description."
+      },
+      {
+        "id": "AV-237",
+        "title": "General Assembly tenth emergency special session, 39th plenary meeting",
+        "date": "2023-10-26",
+        "publication_date": "2023-10-26",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1y/k1yoe0xqge",
+        "classification": "Institutional or broadcaster catalogue checked; playback unverified",
+        "summary": "Official UN meeting catalogue.",
+        "duration": "2:51:44",
+        "language": "Arabic, Chinese, English, French, Russian, Spanish, original",
+        "rights": "Link only; reproduction rights not independently established.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-238",
+        "title": "Biden and Netanyahu discuss humanitarian aid for Gaza during call",
+        "date": "2023-10-23",
+        "publication_date": "2023-10-23",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=iim98RATa30",
+        "classification": "Institutional or broadcaster catalogue checked; playback unverified",
+        "summary": "Edited news coverage or interview; not a complete original event recording.",
+        "duration": "Not established",
+        "language": "English catalogue",
+        "rights": "Link only; reproduction rights not independently established.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-265",
+        "title": "Hostage release — humanitarian intermediary versus access",
+        "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-helps-release-hostages-gaza",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish confirmed release from access to remaining captives.",
+        "support": "ICRC confirmed its role in the October 20 release. WHO called for medical access on October 25.",
+        "counterevidence": "Successful transfers do not establish that ICRC was granted routine visits to remaining hostages; the parties must facilitate access. Hostage-taking is prohibited, independent of other violations.",
+        "uncertainty": "Individual custody records, medical data, private negotiations and complete testimony not obtained.",
+        "timeline": [
+          {
+            "date": "2023-10-07",
+            "detail": "ICRC Calls for Immediate Protection of Civilians after Horrific Violence",
+            "url": "https://www.un.org/unispal/document/icrc-calls-for-immediate-protection-of-civilians-after-horrific-violence/"
+          },
+          {
+            "date": "2023-10-12",
+            "detail": "Israel and the Occupied Territories: Hospitals risk turning into morgues without electricity; hostages must be released immediately",
+            "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-hospitals-risk-turning-morgues-without-electricity-hostages-must-be-released"
+          },
+          {
+            "date": "2023-10-20",
+            "detail": "Israel and the occupied territories: ICRC helps in the release of hostages in Gaza",
+            "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-helps-release-hostages-gaza"
+          },
+          {
+            "date": "2023-10-25",
+            "detail": "WHO calls for immediate release, access to, and medical support for hostages taken by Hamas",
+            "url": "https://www.who.int/news/item/25-10-2023-who-calls-for-immediate-release--access-to--and-medical-support-for-hostages-taken-by-hamas"
+          }
+        ]
+      },
+      {
+        "id": "CASE-266",
+        "title": "Evacuation, civilian protection and essential services",
+        "url": "https://www.icrc.org/en/document/Israel-and-occupied-territories-evacuation-order-of-gaza-triggers-catastrophic-humanitarian-consequences",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test whether displacement warnings were consistent with civilian protection obligations.",
+        "support": "ICRC assessed evacuation instructions combined with deprivation of essentials as incompatible with humanitarian law.",
+        "counterevidence": "Warnings may be intended to reduce civilian harm; they do not discharge obligations regarding feasible safety, necessities and civilians who remain. Hamas attacks do not negate these obligations.",
+        "uncertainty": "Full orders, military rationale, safe destination capacity, individual incidents and independent judicial findings require further research.",
+        "timeline": [
+          {
+            "date": "2023-10-10",
+            "detail": "Statement by Martin Griffiths, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, about the situation in Israel and the Occupied Palestinian Territory",
+            "url": "https://www.ochaopt.org/content/statement-martin-griffiths-10-october-2023"
+          },
+          {
+            "date": "2023-10-12",
+            "detail": "Israel and the Occupied Territories: Hospitals risk turning into morgues without electricity; hostages must be released immediately",
+            "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-hospitals-risk-turning-morgues-without-electricity-hostages-must-be-released"
+          },
+          {
+            "date": "2023-10-13",
+            "detail": "Israel and the Occupied Territories: Evacuation order of Gaza triggers catastrophic humanitarian consequences",
+            "url": "https://www.icrc.org/en/document/Israel-and-occupied-territories-evacuation-order-of-gaza-triggers-catastrophic-humanitarian-consequences"
+          },
+          {
+            "date": "2023-10-28",
+            "detail": "Israel and the occupied territories: Deescalate now to prevent further human suffering",
+            "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-deescalate-now-prevent-further-human-suffering"
+          }
+        ]
+      },
+      {
+        "id": "CASE-267",
+        "title": "Humanitarian funding — announcement, access and accountability",
+        "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-us-announcement-humanitarian-assistance-the-palestinian-people",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Separate announced funding, delivery and final beneficiaries.",
+        "support": "Official statement includes both Gaza and West Bank; ABC reported delays; CNN and NBC reported calls for more aid.",
+        "counterevidence": "Inspection and diversion concerns are relevant but are not proof of actual diversion; initial deliveries do not establish adequacy or complete expenditure.",
+        "uncertainty": "Grant agreements, transaction records, distribution audits and verified diversion evidence outstanding.",
+        "timeline": [
+          {
+            "date": "2023-10-18",
+            "detail": "White House Press Release - U.S. Announcement of Humanitarian Assistance to the Palestinian People",
+            "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-us-announcement-humanitarian-assistance-the-palestinian-people"
+          },
+          {
+            "date": "2023-10-18",
+            "detail": "U.S. to send $100 million in humanitarian aid to Palestinians in Gaza",
+            "url": "https://www.youtube.com/watch?v=DyBxRGa7NtQ"
+          },
+          {
+            "date": "2023-10-20",
+            "detail": "Rafah border remains closed amid mounting calls for Gaza aid: Reporter's notebook",
+            "url": "https://abcnews.com/International/rafah-border-remains-closed-amid-mounting-calls-gaza/story?id=104170333"
+          },
+          {
+            "date": "2023-10-22",
+            "detail": "CNN This Morning — calls for humanitarian aid following initial deliveries (editorial catalogue label)",
+            "url": "https://prod.transcripts.cnn.com/show/ctmo/date/2023-10-22/segment/03"
+          },
+          {
+            "date": "2023-10-23",
+            "detail": "Israel ramps up Gaza strikes as spiraling humanitarian crisis dwarfs trickle of aid",
+            "url": "https://abc17news.com/news/national-world/cnn-world/2023/10/23/trickle-of-aid-enters-gaza-as-israel-ramps-up-airstrikes-and-palestinian-deaths-keep-mounting-2/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-268",
+        "title": "UN emergency session — vote correction, condemnation and legal effect",
+        "url": "https://www.un.org/unispal/sites/default/files/2023/11/N2332702.pdf#page=1",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Read adopted text and procedural vote separately.",
+        "support": "Adopted resolution condemns attacks against civilians and calls for release of illegally held civilians; voting record 120–14–45.",
+        "counterevidence": "Resolution does not explicitly name Hamas; UN reports corrected count of 121–14–44. Objections to omission are distinct from claims that it approves attacks. General Assembly recommendation is not enforceable ceasefire or judicial verdict.",
+        "uncertainty": "Amendment voting record, corrected member identity and complete debate alignment outstanding.",
+        "timeline": [
+          {
+            "date": "2023-10-26",
+            "detail": "General Assembly: Tenth emergency special session (resumed), 39th plenary meeting",
+            "url": "https://webtv.un.org/en/asset/k1y/k1yoe0xqge"
+          },
+          {
+            "date": "2023-10-27",
+            "detail": "Protection of civilians and upholding legal and humanitarian obligations : resolution / adopted by the General Assembly",
+            "url": "https://digitallibrary.un.org/record/4025240?ln=en"
+          },
+          {
+            "date": "2023-10-27",
+            "detail": "UN General Assembly adopts Gaza resolution calling for immediate and sustained ‘humanitarian truce’",
+            "url": "https://bahrain.un.org/en/251048-un-general-assembly-adopts-gaza-resolution-calling-immediate-and-sustained-%E2%80%98humanitarian"
+          },
+          {
+            "date": "2023-10-27",
+            "detail": "ES-10/21. Protection of civilians and upholding legal and humanitarian obligations",
+            "url": "https://www.un.org/unispal/sites/default/files/2023/11/N2332702.pdf#page=1"
+          }
+        ]
+      }
+    ]
+  },
+  "research_notes": [
+    "October 2023 targeted gapfill; ICRC, WHO, UN and US sources distinguish access from release and commitments from delivery. New principal-network catalogues/ABC article/CNN affiliate syndication checked; full media playback, original languages, independently verified casualty data and individual evidence outstanding. Map and resolution PDF screenshots failed. OCHA retrospective map/chart category mismatch unresolved. Recorded UN vote and later corrected tally distinguished."
+  ]
+}
