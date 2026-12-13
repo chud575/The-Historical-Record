@@ -1,0 +1,383 @@
+{
+  "edition": "1.83",
+  "period": "2024-05-01–2024-05-31",
+  "records": [
+    {
+      "id": "I182-001",
+      "event_date": "2024-05-05",
+      "publication_date": "2024-05-05",
+      "source": "ABC News",
+      "kind": "Live-blog entry",
+      "title": "Israel shuts Kerem Shalom crossing to humanitarian aid after rockets fired from Rafah, IDF says",
+      "summary": "ABC attributes closure to Israeli military account following an attack.",
+      "url": "https://abcnews.com/International/live-updates/israel-hamas-cease-fire-talks/netanyahu-says-israel-has-no-other-choice-but-to-conduct-rafah-operation-109789018?entryId=109937642&id=109734705",
+      "notes": "Claim attributed; entry timestamp differs from live-blog headline.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-002",
+      "event_date": "2024-05-07",
+      "publication_date": "2024-05-07",
+      "source": "ABC News",
+      "kind": "Live-blog entry",
+      "title": "White House expects Kerem Shalom crossing to open, fuel to be delivered through Rafah Wednesday",
+      "summary": "US spokesperson described anticipated reopening and fuel delivery.",
+      "url": "https://abcnews.com/amp/International/live-updates/israel-hamas-war/white-house-expects-kerem-shalom-crossing-to-open-fuel-to-be-delivered-through-rafah-wednesday-110004892?id=109948593&offset=40",
+      "notes": "Forecast, not confirmation of delivery.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-003",
+      "event_date": "2024-05-08",
+      "publication_date": "2024-05-08",
+      "source": "ABC News",
+      "kind": "Live-blog entry",
+      "title": "Aid blocked at Kerem Shalom due to 'security concerns,' no fuel allowed through, US says",
+      "summary": "US State Department reported that reopening did not yet translate into aid passage or fuel delivery.",
+      "url": "https://abcnews.com/International/live-updates/israel-hamas-war/delegations-leave-cairo-without-ceasefire-deal-110074635?entryId=110072182&id=109948593&userab=abcnl_wire_video-564%2Awire_2nd-2418%2Cabcnl_lead_video-543%2Aarticle_4th-2289",
+      "notes": "Entry timestamp May 8; underlying logistics not independently checked.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-004",
+      "event_date": "2024-05-16",
+      "publication_date": "2024-05-16",
+      "source": "US Central Command",
+      "kind": "Official statement",
+      "title": "U.S. Central Command personnel anchored a temporary pier to the beach in Gaza",
+      "summary": "CENTCOM announced installation of a humanitarian pier; deliveries were expected later.",
+      "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/3776919/us-central-command-personnel-anchored-a-temporary-pier-to-the-beach-in-gaza/",
+      "notes": "Official account, not independent logistics audit.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-005",
+      "event_date": "2024-05-17",
+      "publication_date": "2024-05-17",
+      "source": "US Central Command",
+      "kind": "Official statement",
+      "title": "Trucks carrying humanitarian assistance begin moving ashore via a temporary pier in Gaza May 17",
+      "summary": "CENTCOM announced commencement of aid movement ashore.",
+      "url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/Press-Release-View/Article/3778584/trucks-carrying-humanitarian-assistance-begin-moving-ashore-via-a-temporary-pie/",
+      "notes": "Receipt by civilians not established.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-006",
+      "event_date": "2024-05-20",
+      "publication_date": "2024-05-20",
+      "source": "CNN",
+      "kind": "Video catalogue",
+      "title": "EXCLUSIVE: ICC prosecutor seeks arrest warrants against Sinwar and Netanyahu for war crimes",
+      "summary": "Amanpour interviews prosecutor Karim Khan about applications for warrants.",
+      "url": "https://www.youtube.com/watch?v=6BquEw4kNNE",
+      "notes": "Verified broadcaster catalogue; playback unverified. Applications not issued warrants.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-007",
+      "event_date": "2024-05-20",
+      "publication_date": "2024-05-20",
+      "source": "Fox News",
+      "kind": "News report",
+      "title": "Netanyahu compares ICC arrest warrant request to anti-Israel protests: ‘What the new antisemitism looks like’",
+      "summary": "Reports Netanyahu’s allegation of antisemitic bias in the prosecutor’s action.",
+      "url": "https://www.foxnews.com/world/netanyahu-compares-icc-arrest-warrant-request-anti-israel-protests-what-new-antisemitism-looks-like",
+      "notes": "Allegation attributed, not independently established.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-008",
+      "event_date": "2024-05-20",
+      "publication_date": "2024-05-20",
+      "source": "US President / American Presidency Project",
+      "kind": "Archived official statement",
+      "title": "Statement on the International Criminal Court Arrest Warrant Applications for Senior Israeli Officials",
+      "summary": "Biden rejected the applications against Israeli leaders and rejected equivalence between Israel and Hamas.",
+      "url": "https://www.presidency.ucsb.edu/documents/statement-the-international-criminal-court-arrest-warrant-applications-for-senior-israeli",
+      "notes": "Policy statement, not legal judgment.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-009",
+      "event_date": "2024-05-24",
+      "publication_date": "2024-05-24",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "International Court of Justice orders Israel to halt military offensive in Rafah",
+      "summary": "Broadcaster reports the order; consult paragraph 57 for the precise scope.",
+      "url": "https://www.youtube.com/watch?v=pzwMWacYXFg",
+      "notes": "Catalogue label is not full operative text; playback unverified.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-010",
+      "event_date": "2024-05-24",
+      "publication_date": "2024-05-24",
+      "source": "Times of Israel",
+      "kind": "Live-blog report",
+      "title": "After ICJ ruling, Israel says it ‘has not and will not’ carry out Rafah operations that could destroy civilian population",
+      "summary": "Reports joint Israeli NSC and Foreign Ministry response rejecting genocide allegations and asserting compliance with the qualification in the order.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/aligning-with-icj-ruling-israel-says-it-wont-carry-out-rafah-operations-that-could-destroy-civilian-population/",
+      "notes": "Official response reproduced by news outlet; compliance not independently established.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-011",
+      "event_date": "2024-05-28",
+      "publication_date": "2024-05-28",
+      "source": "Norway Ministry of Foreign Affairs",
+      "kind": "Official statement",
+      "title": "Norway recognises Palestine today",
+      "summary": "Formal recognition effective May 28; document presented on May 26.",
+      "url": "https://www.regjeringen.no/en/whats-new/norway-recognises-palestine-today/id3040890/",
+      "notes": "Recognition does not determine all borders or effective control.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-012",
+      "event_date": "2024-05-28",
+      "publication_date": "2024-05-28",
+      "source": "Spain / La Moncloa",
+      "kind": "Official transcript",
+      "title": "Institutional declaration by the President of the Government of Spain on the recognition of the State of Palestine",
+      "summary": "Sánchez announces recognition as part of a two-state policy, rejects Hamas and requests release of hostages.",
+      "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2024/20240528-declaration-palestine.aspx",
+      "notes": "Edited official English transcript of Spanish/English speech; spoken alignment pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-013",
+      "event_date": "2024-05-31",
+      "publication_date": "2024-05-31",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Biden addresses Trump guilty verdict and outlines new Gaza cease-fire proposal",
+      "summary": "NBC catalogue describes Biden’s announcement of a three-stage proposal.",
+      "url": "https://www.youtube.com/watch?v=COTt2M1MMDw",
+      "notes": "Proposal not implemented agreement; playback unverified.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I182-014",
+      "event_date": "2024-05-31",
+      "publication_date": "2024-06-10",
+      "source": "OCHA",
+      "kind": "Retrospective monthly assessment",
+      "title": "Humanitarian Access Snapshot - Gaza Strip | 1-31 May 2024",
+      "summary": "OCHA reports 174 of 349 coordinated missions facilitated; 79 impeded, 38 denied and 58 cancelled.",
+      "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-1-31-may-2024",
+      "notes": "Event date is reporting cutoff; published June 10. Counts do not establish civilian receipt.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-173",
+        "title": "Gaza Strip: access constraints on humanitarian aid, June 2024 inset accompanying May assessment",
+        "period": "2024-05 reporting period; inset links to 9 June map",
+        "created": "2024-06-10 report creation; inset linked full map 2024-06-09",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Humanitarian_Access_Snapshot-May_2024_0.pdf#page=2",
+        "classification": "Contemporary thematic humanitarian map; both report pages visually inspected",
+        "summary": "Access categories are not sovereign boundaries, ownership or final political borders. Map date differs from statistical reporting period.",
+        "uncertainty": "Underlying geospatial records unverified. Page 1 uses withdrawn while page 2 uses cancelled; totals reconcile but category equivalence is not independently established.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-292",
+        "title": "Joseph Biden — ICC applications",
+        "date": "2024-05-20",
+        "publication_date": "2024-05-20",
+        "source": "American Presidency Project",
+        "url": "https://www.presidency.ucsb.edu/documents/statement-the-international-criminal-court-arrest-warrant-applications-for-senior-israeli",
+        "classification": "Official published wording verified; attributed position",
+        "quote": "The ICC Prosecutor’s application for arrest warrants against Israeli leaders is outrageous.",
+        "language": "English published wording; spoken alignment pending",
+        "summary": "US opposition to applications, not a judgment on their merits.",
+        "uncertainty": "Not independent corroboration of underlying allegations; recording alignment pending."
+      },
+      {
+        "id": "QUOTE-293",
+        "title": "Pedro Sánchez — Palestinian recognition",
+        "date": "2024-05-28",
+        "publication_date": "2024-05-28",
+        "source": "La Moncloa",
+        "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2024/20240528-declaration-palestine.aspx",
+        "classification": "Official published wording verified; attributed position",
+        "quote": "The recognition of the State of Palestine",
+        "language": "Official English edited transcript; speech delivered in Spanish and English, exact spoken language for fragment unverified.",
+        "summary": "Official policy declaration advocating a two-state solution; quoted fragment appears in the published text.",
+        "uncertainty": "Not independent corroboration of underlying allegations; recording alignment pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-257",
+        "title": "EXCLUSIVE: ICC prosecutor seeks arrest warrants against Sinwar and Netanyahu for war crimes",
+        "date": "2024-05-20",
+        "publication_date": "2024-05-20",
+        "source": "CNN",
+        "url": "https://www.youtube.com/watch?v=6BquEw4kNNE",
+        "classification": "Verified broadcaster catalogue; playback unverified",
+        "summary": "Amanpour interviews prosecutor Karim Khan about applications for warrants.",
+        "duration": "Not verified",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-258",
+        "title": "International Court of Justice orders Israel to halt military offensive in Rafah",
+        "date": "2024-05-24",
+        "publication_date": "2024-05-24",
+        "source": "ABC News",
+        "url": "https://www.youtube.com/watch?v=pzwMWacYXFg",
+        "classification": "Verified broadcaster catalogue; playback unverified",
+        "summary": "Broadcaster reports the order; consult paragraph 57 for the precise scope.",
+        "duration": "Not verified",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-259",
+        "title": "Biden addresses Trump guilty verdict and outlines new Gaza cease-fire proposal",
+        "date": "2024-05-31",
+        "publication_date": "2024-05-31",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=COTt2M1MMDw",
+        "classification": "Verified broadcaster catalogue; playback unverified",
+        "summary": "NBC catalogue describes Biden’s announcement of a three-stage proposal.",
+        "duration": "Not verified",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-292",
+        "title": "ICC individual liability versus political equivalence",
+        "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-karim-aa-khan-kc-applications-arrest-warrants-situation-state",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "ICC individual liability versus political equivalence",
+        "support": "Prosecutor applied for warrants for five individuals on distinct alleged crimes.",
+        "counterevidence": "Biden and Netanyahu reject equivalence; parallel applications do not establish identical conduct or convictions.",
+        "uncertainty": "Underlying evidence, jurisdiction and complementarity arguments and defense submissions require separate audit.",
+        "timeline": [
+          {
+            "date": "2024-05-20",
+            "detail": "Prosecutor applications",
+            "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-karim-aa-khan-kc-applications-arrest-warrants-situation-state"
+          },
+          {
+            "date": "2024-05-20",
+            "detail": "US response",
+            "url": "https://www.presidency.ucsb.edu/documents/statement-the-international-criminal-court-arrest-warrant-applications-for-senior-israeli"
+          }
+        ]
+      },
+      {
+        "id": "CASE-293",
+        "title": "Rafah order: operative language versus headline shorthand",
+        "url": "https://www.un.org/unispal/document/icj-order-24may24/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Rafah order: operative language versus headline shorthand",
+        "support": "Paragraph 57 imposes binding provisional measures including restrictions on military action in Rafah, access for aid and investigators.",
+        "counterevidence": "Israeli response emphasizes the qualification concerning destructive conditions of life; news headlines may omit that clause.",
+        "uncertainty": "Scope interpretation requires separate judicial declarations, compliance evidence and original government statement; not a merits judgment.",
+        "timeline": [
+          {
+            "date": "2024-05-24",
+            "detail": "Order",
+            "url": "https://www.un.org/unispal/document/icj-order-24may24/"
+          },
+          {
+            "date": "2024-05-24",
+            "detail": "Israeli response reported",
+            "url": "https://www.timesofisrael.com/liveblog_entry/aligning-with-icj-ruling-israel-says-it-wont-carry-out-rafah-operations-that-could-destroy-civilian-population/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-294",
+        "title": "Recognition versus effective sovereignty",
+        "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2024/20240528-declaration-palestine.aspx",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Recognition versus effective sovereignty",
+        "support": "Norway and Spain formally announce recognition; Ireland recognition already in archive.",
+        "counterevidence": "Recognition neither resolves territorial boundaries nor establishes effective administration.",
+        "uncertainty": "Need original instruments, Israeli response and comparative recognition practice.",
+        "timeline": [
+          {
+            "date": "2024-05-28",
+            "detail": "Norway recognition",
+            "url": "https://www.regjeringen.no/en/whats-new/norway-recognises-palestine-today/id3040890/"
+          },
+          {
+            "date": "2024-05-28",
+            "detail": "Spanish declaration",
+            "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2024/20240528-declaration-palestine.aspx"
+          }
+        ]
+      },
+      {
+        "id": "CASE-295",
+        "title": "Aid entry versus distribution and access metrics",
+        "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-1-31-may-2024",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Aid entry versus distribution and access metrics",
+        "support": "OCHA May mission totals reconcile across regions: 349 planned, 174 facilitated, 79 impeded, 38 denied and 58 withdrawn/cancelled.",
+        "counterevidence": "A reopened crossing or pier does not demonstrate beneficiary receipt; security and coordination constraints persist.",
+        "uncertainty": "Underlying mission records needed; withdrawn/cancelled terminology and distinct cutoff dates for aid-worker figures require reconciliation.",
+        "timeline": [
+          {
+            "date": "2024-05-07",
+            "detail": "Expected opening",
+            "url": "https://abcnews.com/amp/International/live-updates/israel-hamas-war/white-house-expects-kerem-shalom-crossing-to-open-fuel-to-be-delivered-through-rafah-wednesday-110004892?id=109948593&offset=40"
+          },
+          {
+            "date": "2024-05-08",
+            "detail": "US reports continued obstacles",
+            "url": "https://abcnews.com/International/live-updates/israel-hamas-war/delegations-leave-cairo-without-ceasefire-deal-110074635?entryId=110072182&id=109948593&userab=abcnl_wire_video-564%2Awire_2nd-2418%2Cabcnl_lead_video-543%2Aarticle_4th-2289"
+          },
+          {
+            "date": "2024-05-17",
+            "detail": "Pier deliveries begin",
+            "url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/Press-Release-View/Article/3778584/trucks-carrying-humanitarian-assistance-begin-moving-ashore-via-a-temporary-pie/"
+          },
+          {
+            "date": "2024-06-10",
+            "detail": "OCHA report for May",
+            "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-1-31-may-2024"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted May gap filling, not exhaustive. Existing May 20 Fox and ICC records, May 24 ICJ order and May 31 Biden speech rechecked without duplication.",
+    "OCHA both pages visually inspected; June map linked from May report; 35/78 north and 139/271 south facilitated. Regional totals match narrative totals. Withdrawn/cancelled classification and different cutoff dates in figure/narrative need clarification.",
+    "All four networks represented by new entries; video playback, direct NBC article access, independent underlying factual audit, original-language alignment and reproduction rights outstanding.",
+    "ICJ source excerpt and official summary checked; full PDF and separate judicial opinions not audited.",
+    "No claim that recognition determines final borders or that ICC applications constitute issued warrants."
+  ]
+}
