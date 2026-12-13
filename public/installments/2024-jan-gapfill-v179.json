@@ -1,0 +1,323 @@
+{
+  "edition": "1.79",
+  "period": "2024-01-01–2024-01-31",
+  "records": [
+    {
+      "id": "I178-001",
+      "event_date": "2024-01-09",
+      "publication_date": "2024-01-09",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Blinken announces deal to launch UN assessment mission in northern Gaza",
+      "summary": "Blinken described an agreed assessment intended to enable safe returns by displaced residents; implementation was not established.",
+      "url": "https://abcnews.com/amp/International/blinken-announces-deal-launch-assessment-mission-northern-gaza/story?id=106234557",
+      "notes": "",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-002",
+      "event_date": "2024-01-11",
+      "publication_date": "2024-01-11",
+      "source": "ICJ / UN Web TV",
+      "kind": "Recording catalogue",
+      "title": "Oral argument of South Africa",
+      "summary": "Institutional catalogue identifies the applicant hearing on provisional measures.",
+      "url": "https://webtv.un.org/en/asset/k11/k11gf661b3?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+      "notes": "Catalogue duration 03:18:03; English/French; playback not checked; verbatim record CR 2024/1 indexed at https://icj-web.leman.un-icc.cloud/case/192/oral-proceedings",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-003",
+      "event_date": "2024-01-12",
+      "publication_date": "2024-01-12",
+      "source": "United Nations",
+      "kind": "Recording catalogue",
+      "title": "Israel’s Oral Argument: South Africa v. Israel at UN Int’l Court of Justice Public Hearings",
+      "summary": "Israel disputed jurisdiction, allegations of genocidal intent and the necessity of the requested measures.",
+      "url": "https://www.youtube.com/watch?v=imn9daDE2dQ",
+      "notes": "Official UN channel metadata; CR 2024/2 indexed; playback and duration not established.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-004",
+      "event_date": "2024-01-19",
+      "publication_date": "2024-01-19",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Humanitarian Access Snapshot - North of Wadi Gaza | Mid-January 2024",
+      "summary": "OCHA reported 20 denials and seven fully or partially facilitated missions out of 29 planned.",
+      "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-north-wadi-gaza-mid-january-2024",
+      "notes": "Reporting period first half of January; not all aid movements.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-005",
+      "event_date": "2024-01-26",
+      "publication_date": "2024-01-26",
+      "source": "ICJ / UN",
+      "kind": "Court order excerpt",
+      "title": "Order of 26 January 2024 — paragraphs 58–62",
+      "summary": "Court distinguished plausibility of rights and urgency from determination of Convention violations.",
+      "url": "https://www.un.org/unispal/sites/default/files/2024/01/192-20240126-ord-01-00-en-1.pdf#page=21",
+      "notes": "Indexed PDF text; direct full retrieval and screenshot failed; not a merits ruling.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-006",
+      "event_date": "2024-01-26",
+      "publication_date": "2024-01-26",
+      "source": "US State Department",
+      "kind": "Official statement",
+      "title": "Statement on UNRWA Allegations",
+      "summary": "US temporarily paused additional funding pending review of allegations and UN response.",
+      "url": "https://2021-2025.state.gov/statement-on-unrwa-allegations/",
+      "notes": "Original published statement; allegations not findings.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-007",
+      "event_date": "2024-01-26",
+      "publication_date": "2024-01-26",
+      "source": "UNRWA / UN",
+      "kind": "Official statement",
+      "title": "Serious allegations against UNRWA staff in the Gaza Strip",
+      "summary": "Commissioner-General announced contract terminations and an investigation following Israeli allegations.",
+      "url": "https://www.un.org/unispal/document/serious-allegations-against-unrwa-staff-in-the-gaza-strip-26jan-2024/",
+      "notes": "Original published statement reproduced by UN; no individual finding of guilt.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-008",
+      "event_date": "2024-01-26",
+      "publication_date": "2024-01-26",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "State Dept. pauses funding for UN agency amid allegations employees involved in Israel attack",
+      "summary": "ABC reported temporary suspension of new funding and UN investigation.",
+      "url": "https://abcnews.com/amp/International/state-department-temporarily-pauses-funding-unrwa-reviewing-allegations/story?id=106708513",
+      "notes": "Embedded video caption says 12 fired; Jan 28 UN update specifies nine terminations.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-009",
+      "event_date": "2024-01-27",
+      "publication_date": "2024-01-27",
+      "source": "UNRWA",
+      "kind": "Official statement",
+      "title": "UNRWA’s lifesaving aid may end due to funding suspension",
+      "summary": "Lazzarini warned that nine donors had suspended contributions and that humanitarian operations were threatened.",
+      "url": "https://www.unrwa.org/news-reports/official-statements/unrwas-lifesaving-aid-may-end-due-funding-suspension",
+      "notes": "Agency assessment; not audited funding receipts.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-010",
+      "event_date": "2024-01-28",
+      "publication_date": "2024-01-28",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Statement by the Secretary-General – on UNRWA",
+      "summary": "UN reported nine contracts terminated among twelve implicated persons, one deceased and two identities being clarified.",
+      "url": "https://www.un.org/unispal/document/statement-by-the-secretary-general-on-unrwa-28jan-2024/",
+      "notes": "Investigation ongoing as of statement.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-011",
+      "event_date": "2024-01-28",
+      "publication_date": "2024-01-28",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "UN calls on countries to resume UNRWA funding despite report employees participated in Oct 7 massacre",
+      "summary": "Fox reported Guterres’s appeal and donor suspensions following Israeli allegations.",
+      "url": "https://www.foxnews.com/world/un-calls-countries-resume-unrwa-funding-report-employees-participated-oct-7-massacre",
+      "notes": "Published headline and available excerpt checked; full article access limited.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I178-012",
+      "event_date": "2024-01-31",
+      "publication_date": "2024-02-06",
+      "source": "OCHA",
+      "kind": "Retrospective humanitarian report",
+      "title": "Humanitarian Access Snapshot - Gaza Strip | End-January 2024",
+      "summary": "January coordination records show 10 of 61 northern missions and 65 of 114 southern missions fully facilitated.",
+      "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-end-january-2024",
+      "notes": "Reporting cutoff January 31; map created February 5; web publication February 6. Excludes areas not requiring coordination.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-169",
+        "title": "OCHA end-January 2024 humanitarian access maps",
+        "period": "2023-10–2024-01",
+        "created": "2024-02-05 (published 2024-02-06)",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Humanitarian-Access-Gaza-Strip-January-2024.pdf",
+        "classification": "Retrospective thematic map; PDF page 1 visually verified",
+        "summary": "Compares humanitarian coordination outcomes north and south of Wadi Gaza. January northern 61 and southern 114 planned missions. Not a sovereignty, ownership or border map.",
+        "uncertainty": "Earlier mid-January report used 43 Oct–Dec northern missions; this map uses 44. Changed denominator and classifications require mission-level reconciliation. No explicit scale or projection identified; no underlying GIS audit.",
+        "rights": "Link only; map reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-284",
+        "title": "Matthew Miller — UNRWA funding pause",
+        "date": "2024-01-26",
+        "source": "US State Department",
+        "url": "https://2021-2025.state.gov/statement-on-unrwa-allegations/",
+        "classification": "Official published English statement",
+        "quote": "temporarily paused additional funding for UNRWA",
+        "language": "English published original",
+        "summary": "Policy announcement pending review, not determination of criminal liability.",
+        "uncertainty": "Spoken recording and other language versions not audited."
+      },
+      {
+        "id": "QUOTE-285",
+        "title": "António Guterres — accountability and humanitarian continuity",
+        "date": "2024-01-28",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/document/statement-by-the-secretary-general-on-unrwa-28jan-2024/",
+        "classification": "Official published English statement",
+        "quote": "Any UN employee involved in acts of terror will be held accountable",
+        "language": "English published original",
+        "summary": "Conditional accountability statement; no finding of guilt.",
+        "uncertainty": "Spoken recording and other language versions not audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-246",
+        "title": "South Africa oral argument — provisional measures",
+        "date": "2024-01-11",
+        "publication_date": "2024-01-11",
+        "source": "ICJ / UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k11/k11gf661b3?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+        "classification": "Official recording catalogue; playback unverified",
+        "summary": "Official recording of party arguments; not court findings. Written record index: https://icj-web.leman.un-icc.cloud/case/192/oral-proceedings",
+        "duration": "03:18:03 (catalogue)",
+        "language": "English/French or multilingual tracks listed",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Completeness, playback and transcript synchronization not checked."
+      },
+      {
+        "id": "AV-247",
+        "title": "Israel oral argument — provisional measures",
+        "date": "2024-01-12",
+        "publication_date": "2024-01-12",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=imn9daDE2dQ",
+        "classification": "Official recording catalogue; playback unverified",
+        "summary": "Official recording of party arguments; not court findings. Written record index: https://icj-web.leman.un-icc.cloud/case/192/oral-proceedings",
+        "duration": "Not established in original catalogue",
+        "language": "English/French or multilingual tracks listed",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Completeness, playback and transcript synchronization not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-277",
+        "title": "ICJ interim protection versus genocide merits",
+        "url": "https://www.un.org/unispal/sites/default/files/2024/01/192-20240126-ord-01-00-en-1.pdf#page=21",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "ICJ interim protection versus genocide merits",
+        "support": "Paragraphs 58–62 distinguish plausible Convention rights and imminent risk from final findings.",
+        "counterevidence": "South Africa sought suspension; Israel disputed jurisdiction, intent and necessity. January order did not grant a general cessation requirement, but imposed binding interim obligations.",
+        "uncertainty": "Full order and separate opinions need audit; not a finding of plausible genocide as such or exoneration.",
+        "timeline": [
+          {
+            "date": "2024-01-11",
+            "detail": "Applicant oral arguments",
+            "url": "https://webtv.un.org/en/asset/k11/k11gf661b3?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+          },
+          {
+            "date": "2024-01-12",
+            "detail": "Respondent oral arguments",
+            "url": "https://www.youtube.com/watch?v=imn9daDE2dQ"
+          },
+          {
+            "date": "2024-01-26",
+            "detail": "Order",
+            "url": "https://www.un.org/unispal/sites/default/files/2024/01/192-20240126-ord-01-00-en-1.pdf#page=21"
+          }
+        ]
+      },
+      {
+        "id": "CASE-278",
+        "title": "UNRWA staff allegations versus institutional responsibility",
+        "url": "https://2021-2025.state.gov/statement-on-unrwa-allegations/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UNRWA staff allegations versus institutional responsibility",
+        "support": "Israel supplied allegations; US paused additional funding; UN initiated investigation and terminated contracts.",
+        "counterevidence": "UNRWA and Secretary-General warned of humanitarian consequences and requested continuity of funding. Individual allegations do not establish agency-wide complicity; humanitarian importance does not disprove wrongdoing.",
+        "uncertainty": "Underlying intelligence, individual evidence, OIOS outcome and separate neutrality review need independent verification.",
+        "timeline": [
+          {
+            "date": "2024-01-26",
+            "detail": "Funding pause",
+            "url": "https://2021-2025.state.gov/statement-on-unrwa-allegations/"
+          },
+          {
+            "date": "2024-01-27",
+            "detail": "UNRWA warning",
+            "url": "https://www.unrwa.org/news-reports/official-statements/unrwas-lifesaving-aid-may-end-due-funding-suspension"
+          },
+          {
+            "date": "2024-01-28",
+            "detail": "UN update",
+            "url": "https://www.un.org/unispal/document/statement-by-the-secretary-general-on-unrwa-28jan-2024/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-279",
+        "title": "Aid coordination versus actual delivery and civilian access",
+        "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-end-january-2024",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Aid coordination versus actual delivery and civilian access",
+        "support": "OCHA reports 34 of 61 northern January missions denied and nine impeded; 65 of 114 southern missions facilitated.",
+        "counterevidence": "Six northern and twelve southern missions postponed by aid agencies; dataset excludes movements not requiring coordination. Security rationale requires original Israeli explanations and mission-level evidence.",
+        "uncertainty": "Earlier denominator 43 versus later 44 needs reconciliation; neither count measures individual beneficiaries or proves intent.",
+        "timeline": [
+          {
+            "date": "2024-01-09",
+            "detail": "Assessment plan",
+            "url": "https://abcnews.com/amp/International/blinken-announces-deal-launch-assessment-mission-northern-gaza/story?id=106234557"
+          },
+          {
+            "date": "2024-01-19",
+            "detail": "Mid-month report",
+            "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-north-wadi-gaza-mid-january-2024"
+          },
+          {
+            "date": "2024-01-31",
+            "detail": "End-month reporting cutoff; published Feb 6",
+            "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-end-january-2024"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "January 2024 targeted gapfill; inherited NBC and CNN entries retained, not newly authenticated. ABC and Fox added; no new direct NBC/CNN item authenticated.",
+    "OCHA map visually checked; ICJ order indexed excerpts only, direct PDF screenshot failed. Earlier OCHA denominator 43 versus 44 unresolved.",
+    "Official recordings catalogue checked, no playback, original-language alignment or reproduction rights audit.",
+    "Dropbox retrieval failed; prior local cumulative files verified by SHA-256."
+  ]
+}
