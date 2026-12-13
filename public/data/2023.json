@@ -1963,6 +1963,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I176-001",
+    "event_date": "2023-11-01",
+    "publication_date": "2023-11-01",
+    "source": "Shelter Cluster / OCHA",
+    "kind": "Thematic map",
+    "title": "oPt - GAZA STRIP: Damage affected areas - As of 31 October 2023",
+    "summary": "Map produced November 1 from imagery dated October 31. Relative damage density is not a count of damaged buildings.",
+    "url": "https://www.ochaopt.org/sites/default/files/gsc-opt-gaza-strip-damage-affected-areas-31-october-2023.pdf#page=1",
+    "notes": "Visual screenshot checked; no ground validation per legend; rights not cleared; date indexes production, not damage onset.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-003",
     "event_date": "2023-11-04",
     "publication_date": "2023-11-05",
@@ -2026,6 +2039,19 @@
     "notes": "Contemporary situation report; attributed estimates not final audited figures.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I176-002",
+    "event_date": "2023-11-08",
+    "publication_date": "2023-11-08",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #33",
+    "summary": "OCHA reported mass displacement, deteriorating water access and suspended hospital services amid fuel scarcity.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-33",
+    "notes": "Institutional reporting; population estimates and attribution not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I19-008",
@@ -2210,6 +2236,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I176-003",
+    "event_date": "2023-11-15",
+    "publication_date": "2023-11-15",
+    "source": "UN Web TV",
+    "kind": "Audiovisual catalogue",
+    "title": "Linda Thomas-Greenfield (United States) on the situation in the Middle East, including the Palestinian question - Security Council Media Stakeout",
+    "summary": "Catalogue identifies US representative speaking after the Security Council meeting.",
+    "url": "https://webtv.un.org/en/asset/k1m/k1mmmr0d7h",
+    "notes": "Institutional metadata: 8:24; English original. Playback and transcript unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-004",
+    "event_date": "2023-11-15",
+    "publication_date": "2023-11-15",
+    "source": "UN Web TV",
+    "kind": "Audiovisual catalogue",
+    "title": "Vanessa Frazier (Malta) on the situation in the Middle East, including the Palestinian question - Security Council Media Stakeout",
+    "summary": "Catalogue identifies Maltese representative speaking after the Security Council meeting.",
+    "url": "https://webtv.un.org/en/asset/k1o/k1okzwx8an",
+    "notes": "Institutional metadata: 7:54; English original. Playback and transcript unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-022",
     "event_date": "2023-11-17",
     "publication_date": "2023-11-17",
@@ -2221,6 +2273,19 @@
     "notes": "Contemporary report; conditions changed over subsequent days.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I176-005",
+    "event_date": "2023-11-18",
+    "publication_date": "2023-11-18",
+    "source": "WHO",
+    "kind": "Primary institutional statement",
+    "title": "WHO leads very high-risk joint humanitarian mission to Al-Shifa Hospital in Gaza",
+    "summary": "WHO documented loss of hospital functionality and 291 patients remaining, including 32 critically ill infants.",
+    "url": "https://www.who.int/news/item/18-11-2023-who-leads-very-high-risk-joint-humanitarian-mission-to-al-shifa-hospital-in-gaza",
+    "notes": "Direct mission account; later WHO report cites 33 infants based on health ministry update. Counts may reflect differing census or reporting scope; no independent individual audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I19-023",
@@ -2262,6 +2327,19 @@
     "status": "Publisher listing checked; playback pending"
   },
   {
+    "id": "I176-006",
+    "event_date": "2023-11-21",
+    "publication_date": "2023-11-21",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Dozens of premature infants were evacuated from Gaza. Here's the care doctors say they will need",
+    "summary": "ABC reported that 28 of 31 infants evacuated within Gaza on November 19 subsequently entered Egypt on November 20; three remained in Gaza.",
+    "url": "https://abcnews.com/Health/dozens-premature-infants-evacuated-gaza-egypt-care-doctors/story?id=105032358",
+    "notes": "Publisher article dated November 21; medical prognosis attributed to interviewed experts; patient outcomes not inferred.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-026",
     "event_date": "2023-11-22",
     "publication_date": "2023-11-21",
@@ -2301,6 +2379,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I176-007",
+    "event_date": "2023-11-22",
+    "publication_date": "2023-11-24",
+    "source": "WHO",
+    "kind": "Primary institutional statement",
+    "title": "Joint UN mission transfers critical patients from Al-Shifa Hospital in Gaza, under intense fighting",
+    "summary": "WHO reported transferring 73 patients with 78 accompanying relatives and health workers on November 22.",
+    "url": "https://www.who.int/news/item/24-11-2023-joint-un-mission-transfers-critical-patients-from-al-shifa-hospital-in-gaza--under-intense-fighting",
+    "notes": "Published November 24; distinguishes 151 people transferred from 73 patients. Security screening and detentions reported by WHO; Israeli records outstanding.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-029",
     "event_date": "2023-11-23",
     "publication_date": "2023-11-23",
@@ -2312,6 +2403,32 @@
     "notes": "Report-date anchor; planned implementation not yet completed.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I176-008",
+    "event_date": "2023-11-23",
+    "publication_date": "2023-11-23",
+    "source": "WHO / UNISPAL",
+    "kind": "Situation report",
+    "title": "oPt Emergency Situation Update – Issue 14 (7 October – 23 November 2023) – WHO",
+    "summary": "Retrospective update records the November 18 hospital assessment and the subsequent infant evacuation, using 33 rather than 32 for the original infant count.",
+    "url": "https://www.un.org/unispal/en/document/who-opt-emergency-situation-update-14-gaza",
+    "notes": "Institutional update; date of underlying census and inclusion criteria need reconciliation.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-009",
+    "event_date": "2023-11-23",
+    "publication_date": "2023-11-23",
+    "source": "Qatar Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Official Spokesperson for Ministry of Foreign Affairs: Humanitarian Pause in Gaza Starts on Friday Morning",
+    "summary": "Mediator announced prospective November 24 implementation and anticipated release of around 50 Israeli hostages over four days.",
+    "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/09/official-spokesperson-for-ministry-of-foreign-affairs-humanitarian-pause-in-gaza-starts-on-friday-morning",
+    "notes": "English government publication; announcement not a completed transfer; Arabic version separately identified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I19-030",
@@ -2390,6 +2507,84 @@
     "notes": "Contemporary situation report.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I176-010",
+    "event_date": "2023-11-25",
+    "publication_date": "2023-11-25",
+    "source": "Qatar Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Ministry of Foreign Affairs Official Spokesperson: Release of Palestinian, Israeli Prisoners as well as Foreign Civilians to Take Place Tonight",
+    "summary": "Mediator reported resolving a delay and announced anticipated release of 13 Israeli hostages, 39 Palestinian detainees and seven additional foreign civilians.",
+    "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/11/ministry-of-foreign-affairs-official-spokesperson-release-of-palestinian-israeli-prisoners-as-well-as-foreign-civilians-to-take-place-tonight",
+    "notes": "Prospective counts, not actual transfer confirmation; original spoken language unverified. Publisher terminology retained only in title.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-011",
+    "event_date": "2023-11-25",
+    "publication_date": "2023-11-25",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #50",
+    "summary": "OCHA reported release of 13 Israeli hostages, four foreign nationals and 39 Palestinian detainees. It distinguished 200 aid trucks dispatched from 187 recorded entering Gaza by the reporting cutoff.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-50",
+    "notes": "Qatar announcement anticipated seven foreign civilians; actual report describes four. The discrepancy does not alone identify reasons or responsibility.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-012",
+    "event_date": "2023-11-25",
+    "publication_date": "2023-11-25",
+    "source": "NBC News",
+    "kind": "Audiovisual catalogue",
+    "title": "Hostages emerge from Gaza after delay threatened cease-fire agreement",
+    "summary": "NBC catalogue describes resumption of hostage releases following a delay.",
+    "url": "https://www.youtube.com/watch?v=YGe72a6Irt8",
+    "notes": "Verified broadcaster channel; video playback and runtime not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-013",
+    "event_date": "2023-11-25",
+    "publication_date": "2023-11-25",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel-Hamas war: Identities of 13 recently-released Israeli hostages revealed",
+    "summary": "Fox reported that 13 Israeli and four Thai hostages were freed, consistent with OCHA’s reported aggregate release count.",
+    "url": "https://www.foxnews.com/world/israel-hamas-war-identities-recently-released-israeli-hostages-revealed",
+    "notes": "Publisher date checked; identities and individual records not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-014",
+    "event_date": "2023-11-25",
+    "publication_date": "2023-11-25",
+    "source": "Fox News",
+    "kind": "Audiovisual catalogue",
+    "title": "Hamas delays second hostage release over claims Israel is not holding up cease-fire terms: Reuters",
+    "summary": "Catalogue describes disputed compliance allegations in reporting on the delay.",
+    "url": "https://www.foxnews.com/video/6341767479112",
+    "notes": "Catalogue duration 5:06; allegations attributed, not independently established; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-015",
+    "event_date": "2023-11-25",
+    "publication_date": "2023-11-25",
+    "source": "CNN",
+    "kind": "Broadcast index",
+    "title": "CNN Transcripts for November 25, 2023",
+    "summary": "Programme index lists coverage of delay, disputed aid delivery, families and eventual resumption.",
+    "url": "https://transcripts.cnn.com/date/2023-11-25",
+    "notes": "Search-index excerpt, not full transcript or on-air headline. Direct CNN access blocked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I19-036",
@@ -2496,6 +2691,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I176-016",
+    "event_date": "2023-11-29",
+    "publication_date": "2023-11-29",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #54",
+    "summary": "OCHA reported increased assistance and partial hospital recovery during the pause but little improvement in northern Gaza water access; funding disbursement and pledges were separately reported.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-54",
+    "notes": "Situation report, not independent beneficiary audit; supplies delivered do not establish needs met.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-044",
     "event_date": "2023-11-30",
     "publication_date": "2023-11-30",
@@ -2533,6 +2741,19 @@
     "notes": "Contemporary report; figures are agency estimates.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I176-017",
+    "event_date": "2023-11-30",
+    "publication_date": "2023-11-30",
+    "source": "Qatar Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Qatar announces agreement between Palestinian, Israeli side to extend the humanitarian pause for an additional day",
+    "summary": "Mediator confirmed one-day extension under existing conditions and ongoing efforts to reach a permanent ceasefire.",
+    "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/16/qatar-announces-agreement-between-palestinian-israeli-side-to-extend-the-humanitarian-pause-for-an-additional-day",
+    "notes": "English official statement; distinct from lasting agreement or independently established implementation.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-001",
