@@ -1287,6 +1287,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I182-001",
+    "event_date": "2024-05-05",
+    "publication_date": "2024-05-05",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "Israel shuts Kerem Shalom crossing to humanitarian aid after rockets fired from Rafah, IDF says",
+    "summary": "ABC attributes closure to Israeli military account following an attack.",
+    "url": "https://abcnews.com/International/live-updates/israel-hamas-cease-fire-talks/netanyahu-says-israel-has-no-other-choice-but-to-conduct-rafah-operation-109789018?entryId=109937642&id=109734705",
+    "notes": "Claim attributed; entry timestamp differs from live-blog headline.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I25-001",
     "event_date": "2024-05-06",
     "publication_date": "2024-05-06",
@@ -1313,6 +1326,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I182-002",
+    "event_date": "2024-05-07",
+    "publication_date": "2024-05-07",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "White House expects Kerem Shalom crossing to open, fuel to be delivered through Rafah Wednesday",
+    "summary": "US spokesperson described anticipated reopening and fuel delivery.",
+    "url": "https://abcnews.com/amp/International/live-updates/israel-hamas-war/white-house-expects-kerem-shalom-crossing-to-open-fuel-to-be-delivered-through-rafah-wednesday-110004892?id=109948593&offset=40",
+    "notes": "Forecast, not confirmation of delivery.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I25-003",
     "event_date": "2024-05-08",
     "publication_date": "2024-05-08",
@@ -1324,6 +1350,19 @@
     "notes": "Verified publisher channel; title, posting date and description checked; playback unaudited.",
     "language": "English",
     "status": "Source metadata checked"
+  },
+  {
+    "id": "I182-003",
+    "event_date": "2024-05-08",
+    "publication_date": "2024-05-08",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "Aid blocked at Kerem Shalom due to 'security concerns,' no fuel allowed through, US says",
+    "summary": "US State Department reported that reopening did not yet translate into aid passage or fuel delivery.",
+    "url": "https://abcnews.com/International/live-updates/israel-hamas-war/delegations-leave-cairo-without-ceasefire-deal-110074635?entryId=110072182&id=109948593&userab=abcnl_wire_video-564%2Awire_2nd-2418%2Cabcnl_lead_video-543%2Aarticle_4th-2289",
+    "notes": "Entry timestamp May 8; underlying logistics not independently checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I25-004",
@@ -1365,6 +1404,32 @@
     "status": "Source page checked"
   },
   {
+    "id": "I182-004",
+    "event_date": "2024-05-16",
+    "publication_date": "2024-05-16",
+    "source": "US Central Command",
+    "kind": "Official statement",
+    "title": "U.S. Central Command personnel anchored a temporary pier to the beach in Gaza",
+    "summary": "CENTCOM announced installation of a humanitarian pier; deliveries were expected later.",
+    "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/3776919/us-central-command-personnel-anchored-a-temporary-pier-to-the-beach-in-gaza/",
+    "notes": "Official account, not independent logistics audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-005",
+    "event_date": "2024-05-17",
+    "publication_date": "2024-05-17",
+    "source": "US Central Command",
+    "kind": "Official statement",
+    "title": "Trucks carrying humanitarian assistance begin moving ashore via a temporary pier in Gaza May 17",
+    "summary": "CENTCOM announced commencement of aid movement ashore.",
+    "url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/Press-Release-View/Article/3778584/trucks-carrying-humanitarian-assistance-begin-moving-ashore-via-a-temporary-pie/",
+    "notes": "Receipt by civilians not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I25-007",
     "event_date": "2024-05-20",
     "publication_date": "2024-05-20",
@@ -1391,6 +1456,45 @@
     "status": "Source page checked"
   },
   {
+    "id": "I182-006",
+    "event_date": "2024-05-20",
+    "publication_date": "2024-05-20",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "EXCLUSIVE: ICC prosecutor seeks arrest warrants against Sinwar and Netanyahu for war crimes",
+    "summary": "Amanpour interviews prosecutor Karim Khan about applications for warrants.",
+    "url": "https://www.youtube.com/watch?v=6BquEw4kNNE",
+    "notes": "Verified broadcaster catalogue; playback unverified. Applications not issued warrants.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-007",
+    "event_date": "2024-05-20",
+    "publication_date": "2024-05-20",
+    "source": "Fox News",
+    "kind": "News report",
+    "title": "Netanyahu compares ICC arrest warrant request to anti-Israel protests: ‘What the new antisemitism looks like’",
+    "summary": "Reports Netanyahu’s allegation of antisemitic bias in the prosecutor’s action.",
+    "url": "https://www.foxnews.com/world/netanyahu-compares-icc-arrest-warrant-request-anti-israel-protests-what-new-antisemitism-looks-like",
+    "notes": "Allegation attributed, not independently established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-008",
+    "event_date": "2024-05-20",
+    "publication_date": "2024-05-20",
+    "source": "US President / American Presidency Project",
+    "kind": "Archived official statement",
+    "title": "Statement on the International Criminal Court Arrest Warrant Applications for Senior Israeli Officials",
+    "summary": "Biden rejected the applications against Israeli leaders and rejected equivalence between Israel and Hamas.",
+    "url": "https://www.presidency.ucsb.edu/documents/statement-the-international-criminal-court-arrest-warrant-applications-for-senior-israeli",
+    "notes": "Policy statement, not legal judgment.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I25-009",
     "event_date": "2024-05-22",
     "publication_date": "2024-05-22",
@@ -1415,6 +1519,32 @@
     "notes": "Official text reproduced by UN. See paragraph 57 for exact wording and separate judicial opinions; scope of the halt was interpreted differently by judges. Provisional order, not a merits judgment.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I182-009",
+    "event_date": "2024-05-24",
+    "publication_date": "2024-05-24",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "International Court of Justice orders Israel to halt military offensive in Rafah",
+    "summary": "Broadcaster reports the order; consult paragraph 57 for the precise scope.",
+    "url": "https://www.youtube.com/watch?v=pzwMWacYXFg",
+    "notes": "Catalogue label is not full operative text; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-010",
+    "event_date": "2024-05-24",
+    "publication_date": "2024-05-24",
+    "source": "Times of Israel",
+    "kind": "Live-blog report",
+    "title": "After ICJ ruling, Israel says it ‘has not and will not’ carry out Rafah operations that could destroy civilian population",
+    "summary": "Reports joint Israeli NSC and Foreign Ministry response rejecting genocide allegations and asserting compliance with the qualification in the order.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/aligning-with-icj-ruling-israel-says-it-wont-carry-out-rafah-operations-that-could-destroy-civilian-population/",
+    "notes": "Official response reproduced by news outlet; compliance not independently established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I25-011",
@@ -1469,6 +1599,32 @@
     "status": "Source metadata checked"
   },
   {
+    "id": "I182-011",
+    "event_date": "2024-05-28",
+    "publication_date": "2024-05-28",
+    "source": "Norway Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Norway recognises Palestine today",
+    "summary": "Formal recognition effective May 28; document presented on May 26.",
+    "url": "https://www.regjeringen.no/en/whats-new/norway-recognises-palestine-today/id3040890/",
+    "notes": "Recognition does not determine all borders or effective control.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-012",
+    "event_date": "2024-05-28",
+    "publication_date": "2024-05-28",
+    "source": "Spain / La Moncloa",
+    "kind": "Official transcript",
+    "title": "Institutional declaration by the President of the Government of Spain on the recognition of the State of Palestine",
+    "summary": "Sánchez announces recognition as part of a two-state policy, rejects Hamas and requests release of hostages.",
+    "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2024/20240528-declaration-palestine.aspx",
+    "notes": "Edited official English transcript of Spanish/English speech; spoken alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I25-015",
     "event_date": "2024-05-31",
     "publication_date": "2024-05-31",
@@ -1506,6 +1662,32 @@
     "notes": "Video ID 925752; date taken and posted May 31; catalog metadata checked, playback unaudited.",
     "language": "English",
     "status": "Source metadata checked"
+  },
+  {
+    "id": "I182-013",
+    "event_date": "2024-05-31",
+    "publication_date": "2024-05-31",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Biden addresses Trump guilty verdict and outlines new Gaza cease-fire proposal",
+    "summary": "NBC catalogue describes Biden’s announcement of a three-stage proposal.",
+    "url": "https://www.youtube.com/watch?v=COTt2M1MMDw",
+    "notes": "Proposal not implemented agreement; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-014",
+    "event_date": "2024-05-31",
+    "publication_date": "2024-06-10",
+    "source": "OCHA",
+    "kind": "Retrospective monthly assessment",
+    "title": "Humanitarian Access Snapshot - Gaza Strip | 1-31 May 2024",
+    "summary": "OCHA reports 174 of 349 coordinated missions facilitated; 79 impeded, 38 denied and 58 cancelled.",
+    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-1-31-may-2024",
+    "notes": "Event date is reporting cutoff; published June 10. Counts do not establish civilian receipt.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I26-001",
