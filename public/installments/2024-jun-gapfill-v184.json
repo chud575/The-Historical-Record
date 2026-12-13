@@ -1,0 +1,368 @@
+{
+  "edition": "1.84",
+  "period": "2024-06-01–2024-06-30",
+  "records": [
+    {
+      "id": "I183-001",
+      "event_date": "2024-06-01",
+      "publication_date": "2024-06-01",
+      "source": "ABC News",
+      "kind": "Live-blog entry",
+      "title": "US, Qatar and Egypt urge Israel and Hamas to accept deal",
+      "summary": "Mediators called for finalizing the framework announced by Biden.",
+      "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war-updates/us-qatar-and-egypt-urge-israel-and-hamas-to-accept-deal-110744607?id=110580308",
+      "notes": "Entry date, not agreement date.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-002",
+      "event_date": "2024-06-03",
+      "publication_date": "2024-06-03",
+      "source": "ABC News",
+      "kind": "Live-blog entry",
+      "title": "Egypt, Qatar, Jordan, Saudi Arabia, UAE support cease-fire deal",
+      "summary": "Five foreign ministers backed the negotiating effort.",
+      "url": "https://abcnews.com/US/live-updates/israel-hamas-war-gaza-cease-fire-talks/?entryId=110791234&id=110759922",
+      "notes": "Entry heading verified; endorsement does not establish agreement.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-003",
+      "event_date": "2024-06-10",
+      "publication_date": "2024-06-10",
+      "source": "United Nations",
+      "kind": "Provisional meeting record",
+      "title": "Security Council: 9650th meeting (S/PV.9650)",
+      "summary": "The Council adopted resolution 2735 with 14 votes in favor and Russia abstaining; delegates differed on clarity of Israeli acceptance.",
+      "url": "https://digitallibrary.un.org/record/4051918/files/S_PV.9650-EN.pdf#page=4",
+      "notes": "Extracted text checked; screenshot failed; provisional record.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-004",
+      "event_date": "2024-06-11",
+      "publication_date": "2024-06-11",
+      "source": "ABC News",
+      "kind": "Live-blog entry",
+      "title": "Hamas submits its response to cease-fire proposal",
+      "summary": "US and Israeli officials gave different characterizations of the reply; mediators confirmed receipt.",
+      "url": "https://abcnews.com/International/live-updates/israel-hamas-war-in-gaza/hamas-submits-its-response-to-ceasefire-proposal-111031603?id=110972861",
+      "notes": "Anonymous-source accounts, not verified text of reply.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-005",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Hamas says US ceasefire proposal created a 'wide pathway' to reach deal in Gaza",
+      "summary": "Reported Hamas position and Israeli characterization of the reply as a rejection.",
+      "url": "https://www.foxnews.com/world/hamas-says-us-ceasefire-proposal-created-wide-pathway-reach-deal-gaza",
+      "notes": "Attributed descriptions; full negotiating texts unavailable.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-006",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Secretary Blinken says Hamas is responsible for prolonging war with Israel",
+      "summary": "Broadcaster catalogue describes Blinken’s public comments in Doha.",
+      "url": "https://www.youtube.com/watch?v=i7MROqK4xXk",
+      "notes": "Metadata only; playback and duration unchecked.",
+      "language": "English (published text or catalogue)",
+      "status": "Verified broadcaster catalogue; playback unverified"
+    },
+    {
+      "id": "I183-007",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source": "CNN",
+      "kind": "Syndicated article",
+      "title": "Blinken expresses frustration at changes to Gaza ceasefire deal requested by Hamas",
+      "summary": "CNN report via KRDO distinguishes Blinken’s criticism from an outright characterization of rejection.",
+      "url": "https://krdo.com/news/2024/06/12/blinken-expresses-frustration-at-changes-to-gaza-ceasefire-deal-requested-by-hamas/",
+      "notes": "Syndicated CNN copy; original article not checked.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-008",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source": "US Department of State",
+      "kind": "Official transcript",
+      "title": "Secretary Antony J. Blinken And Qatari Prime Minister and Minister of Foreign Affairs Mohammed bin Abdulrahman Al Thani At a Joint Press Availability",
+      "summary": "Blinken described proposed changes as partly workable; Qatar reaffirmed mediation.",
+      "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-qatari-prime-minister-and-minister-of-foreign-affairs-mohammed-bin-abdulrahman-al-thani-at-a-joint-press-availability-3/",
+      "notes": "Qatari remarks rendered via interpreter; underlying offer and reply not retrieved.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-009",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source": "Qatar Ministry of Foreign Affairs",
+      "kind": "Official statement",
+      "title": "Prime Minister and Minister of Foreign Affairs: Qatar Committed to Bridging Gap to Reach Ceasefire in Gaza",
+      "summary": "Qatar confirmed receiving the response the previous day and expressed commitment to continued mediation.",
+      "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2024/06/12/prime-minister-and-minister-of-foreign-affairs--qatar-committed-to-bridging-gap-to-reach-ceasefire-in-gaza",
+      "notes": "Official English version; Arabic alignment pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-010",
+      "event_date": "2024-06-14",
+      "publication_date": "2024-06-14",
+      "source": "US Department of State",
+      "kind": "Official statement",
+      "title": "Sanctioning Israeli Group for Disrupting and Destroying Humanitarian Aid to Civilians",
+      "summary": "US announced designation of Tzav 9 over alleged obstruction and damage to humanitarian shipments.",
+      "url": "https://2021-2025.state.gov/sanctioning-israeli-group-for-disrupting-and-destroying-humanitarian-aid-to-civilians/",
+      "notes": "Executive designation and stated grounds, not criminal conviction; independent evidence pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-011",
+      "event_date": "2024-06-23",
+      "publication_date": "2024-06-23",
+      "source": "Fox News",
+      "kind": "Article",
+      "title": "Data used for Gaza famine claims changing as expert cautions 'no one seems to be trying to explain why'",
+      "summary": "Reporting questioned prior famine forecasts and cited improvements in northern food availability.",
+      "url": "https://www.foxnews.com/world/data-used-gaza-famine-claims-changing-expert-cautions-no-one-seems-trying-explain-why",
+      "notes": "Expert opinions attributed; June 25 IPC report postdates this article.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-012",
+      "event_date": "2024-06-25",
+      "publication_date": "2024-06-25",
+      "source": "OCHA",
+      "kind": "Map catalogue",
+      "title": "Gaza Strip: Humanitarian access constraints | 24 June 2024",
+      "summary": "Catalogue labels map June 24 but actual PDF masthead reads June 25.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-humanitarian-access-constraints-24-june-2024",
+      "notes": "Publication June 25; map dating conflict, not silently harmonized.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-013",
+      "event_date": "2024-06-25",
+      "publication_date": "2024-06-25",
+      "source": "IPC",
+      "kind": "Primary assessment",
+      "title": "GAZA STRIP: IPC Acute Food Insecurity Special Snapshot | 1 May - 30 September 2024",
+      "summary": "Assessment estimated 343,000 people in household Phase 5 through June 15; projected 495,000 for June 16–September 30. Area Phase 4 classifications and famine risk were distinguished.",
+      "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_MaySept2024_Special_Snapshot.pdf",
+      "notes": "Both pages visually checked. Data cutoff June 4; projections not observed outcomes.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I183-014",
+      "event_date": "2024-06-26",
+      "publication_date": "2024-06-26",
+      "source": "WFP",
+      "kind": "Situation report",
+      "title": "WFP Palestine Emergency Response External Situation Report #24",
+      "summary": "WFP reported continuing distribution difficulties in southern and central Gaza and improved food access earlier in the north.",
+      "url": "https://www.un.org/unispal/document/wfp-palestine-emergency-report-24-260624/",
+      "notes": "UN reproduction of WFP report; underlying logistics not independently verified.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-174",
+        "title": "Gaza Strip humanitarian access constraints",
+        "period": "June 2024",
+        "created": "2024-06-25 masthead; catalogue 2024-06-24",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Access-constraints-map-24-June-2024.pdf",
+        "classification": "Contemporary thematic map; PDF visually inspected",
+        "summary": "Humanitarian access and risk categories; not boundaries of sovereignty or ownership.",
+        "uncertainty": "Catalogue and map masthead differ by a day; some inset imagery dates to May; underlying data not audited. Imagery credit Maxar where labeled.",
+        "rights": "Link only; reproduction rights unverified."
+      },
+      {
+        "id": "MAP-175",
+        "title": "IPC Gaza food insecurity: assessed and projected phases",
+        "period": "2024-05-01–2024-09-30",
+        "created": "Published 2024-06-25; evidence cutoff 2024-06-04",
+        "source": "IPC",
+        "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_MaySept2024_Special_Snapshot.pdf",
+        "classification": "Contemporary thematic map; PDF visually inspected",
+        "summary": "Two thematic maps compare assessed and projected area Phase 4 with separate household Phase 5 and risk markers.",
+        "uncertainty": "Medium evidence level; remotely conducted analysis, telephone survey and nutrition screening; projection conditional; no boundary endorsement.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-294",
+        "title": "Antony Blinken — negotiating changes",
+        "date": "2024-06-12",
+        "publication_date": "2024-06-12",
+        "source": "US Department of State",
+        "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-qatari-prime-minister-and-minister-of-foreign-affairs-mohammed-bin-abdulrahman-al-thani-at-a-joint-press-availability-3/",
+        "classification": "Official published wording checked; attributed position",
+        "quote": "Some of the changes are workable, some are not.",
+        "language": "English; original published transcript",
+        "summary": "Diplomatic evaluation of Hamas reply, not the actual text of the reply.",
+        "uncertainty": "Underlying claims and audiovisual alignment not independently established."
+      },
+      {
+        "id": "QUOTE-295",
+        "title": "Linda Thomas-Greenfield — Security Council ceasefire discussion",
+        "date": "2024-06-10",
+        "publication_date": "2024-06-10",
+        "source": "United Nations",
+        "url": "https://digitallibrary.un.org/record/4051918/files/S_PV.9650-EN.pdf#page=4",
+        "classification": "Official published wording checked; attributed position",
+        "quote": "Israel has already agreed to this deal",
+        "language": "English; provisional verbatim record and UN recording catalogue",
+        "summary": "US assertion of acceptance; Russia questioned whether Israeli agreement was clear. No signed agreement retrieved.",
+        "uncertainty": "Underlying claims and audiovisual alignment not independently established."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-260",
+        "title": "Secretary Blinken says Hamas is responsible for prolonging war with Israel",
+        "date": "2024-06-12",
+        "publication_date": "2024-06-12",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=i7MROqK4xXk",
+        "classification": "Verified broadcaster catalogue; playback unverified",
+        "summary": "Doha remarks; official State Department transcript separately catalogued.",
+        "duration": "Not verified",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Actual playback, completeness and transcript alignment pending."
+      },
+      {
+        "id": "AV-261",
+        "title": "Meet the Press NOW - June 12",
+        "date": "2024-06-12",
+        "publication_date": "2024-06-12",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=3-99WUXXC8A",
+        "classification": "Verified broadcaster catalogue; playback unverified",
+        "summary": "Multi-topic program including ceasefire negotiations; catalogue checked, not a complete dedicated interview.",
+        "duration": "Not verified",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Actual playback, completeness and transcript alignment pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-296",
+        "title": "Ceasefire endorsement versus mutual agreement",
+        "url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Ceasefire endorsement versus mutual agreement",
+        "support": "Resolution 2735 endorsed a phased proposal and US representatives asserted Israeli acceptance.",
+        "counterevidence": "Russian delegate questioned clarity of Israeli acceptance; subsequent reply contained changes, whose characterization differed among parties. Qatar continued mediation.",
+        "uncertainty": "Original offer, reply, amendments and agreed guarantees missing; cannot establish responsibility for all negotiation failures from public statements alone.",
+        "timeline": [
+          {
+            "date": "2024-06-01",
+            "detail": "Mediators urge finalization",
+            "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war-updates/us-qatar-and-egypt-urge-israel-and-hamas-to-accept-deal-110744607?id=110580308"
+          },
+          {
+            "date": "2024-06-10",
+            "detail": "Council debate",
+            "url": "https://digitallibrary.un.org/record/4051918/files/S_PV.9650-EN.pdf#page=4"
+          },
+          {
+            "date": "2024-06-11",
+            "detail": "Reply reported",
+            "url": "https://abcnews.com/International/live-updates/israel-hamas-war-in-gaza/hamas-submits-its-response-to-ceasefire-proposal-111031603?id=110972861"
+          },
+          {
+            "date": "2024-06-12",
+            "detail": "Joint briefing",
+            "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-qatari-prime-minister-and-minister-of-foreign-affairs-mohammed-bin-abdulrahman-al-thani-at-a-joint-press-availability-3/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-297",
+        "title": "Famine projections versus contemporaneous evidence",
+        "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_MaySept2024_Special_Snapshot.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Famine projections versus contemporaneous evidence",
+        "support": "June FRC did not find evidence of area-level Famine at that time and noted better northern access compared with March assumptions.",
+        "counterevidence": "Severe household food insecurity persisted; June snapshot projected deterioration, with Phase 5 household estimate increasing from 343,000 to 495,000. Fox June 23 criticism preceded the June 25 report.",
+        "uncertainty": "No independent raw nutrition, mortality or food availability audit. Conditional forecast not evidence of intentional fabrication; absence of area famine classification does not exclude catastrophic hunger.",
+        "timeline": [
+          {
+            "date": "2024-06-23",
+            "detail": "Fox expert criticism",
+            "url": "https://www.foxnews.com/world/data-used-gaza-famine-claims-changing-expert-cautions-no-one-seems-trying-explain-why"
+          },
+          {
+            "date": "2024-06-25",
+            "detail": "IPC snapshot",
+            "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_MaySept2024_Special_Snapshot.pdf"
+          },
+          {
+            "date": "2024-06-25",
+            "detail": "FRC review",
+            "url": "https://www.un.org/unispal/document/ipc-famine-third-review-report-25jun24/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-298",
+        "title": "Aid obstruction versus delivery and individual accountability",
+        "url": "https://2021-2025.state.gov/sanctioning-israeli-group-for-disrupting-and-destroying-humanitarian-aid-to-civilians/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Aid obstruction versus delivery and individual accountability",
+        "support": "US designated Tzav 9 based on stated allegations of obstruction and destruction of aid. OCHA and WFP reported constraints on relief.",
+        "counterevidence": "An administrative designation is distinct from criminal adjudication; humanitarian supply, distribution and coordination involve multiple actors and obstacles.",
+        "uncertainty": "Designation evidence, Israeli enforcement records, and mission-level delivery data remain outstanding. No collective attribution.",
+        "timeline": [
+          {
+            "date": "2024-06-14",
+            "detail": "US designation",
+            "url": "https://2021-2025.state.gov/sanctioning-israeli-group-for-disrupting-and-destroying-humanitarian-aid-to-civilians/"
+          },
+          {
+            "date": "2024-06-25",
+            "detail": "OCHA map",
+            "url": "https://www.ochaopt.org/content/gaza-strip-humanitarian-access-constraints-24-june-2024"
+          },
+          {
+            "date": "2024-06-26",
+            "detail": "WFP assessment",
+            "url": "https://www.un.org/unispal/document/wfp-palestine-emergency-report-24-260624/"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted June gap filling; inherited June 10 resolution, June 12 inquiry and June 25 FRC records retained. All four networks added. NBC metadata only; CNN syndication distinct from direct original.",
+    "IPC two pages visually checked; 343,000 assessed vs 495,000 projected; narrative uses present tense for projected figures. FRC and analysis team differed on combining southern areas; analysis team accepted population adjustments but retained separate Rafah classification.",
+    "OCHA map masthead June 25 versus catalogue June 24; dates retained; no reproduction rights established. UN meeting PDF screenshot failed; extracted provisional text checked.",
+    "Negotiating text, original-language alignment, complete audiovisual playback, legal evidence and underlying humanitarian records remain pending."
+  ]
+}
