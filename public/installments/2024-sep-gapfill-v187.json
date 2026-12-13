@@ -1,0 +1,342 @@
+{
+  "edition": "1.87",
+  "period": "2024-09",
+  "records": [
+    {
+      "id": "I186-001",
+      "event_date": "2024-09-01",
+      "publication_date": "2024-09-01",
+      "source": "BBC News",
+      "kind": "Video catalogue",
+      "title": "Pause in fighting holds as Gaza children get polio vaccine | BBC News",
+      "summary": "BBC reports vaccination rollout and a local pause, attributed to a Gaza health official.",
+      "url": "https://www.youtube.com/watch?v=QeF_8iedJ78",
+      "notes": "Broadcaster metadata only; target of 640,000 was an estimate.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-002",
+      "event_date": "2024-09-02",
+      "publication_date": "2024-09-02",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "Polio vaccination campaign starts in Gaza",
+      "summary": "ABC reports vaccination plans for children under ten.",
+      "url": "https://abcnews.com/video/113327171/",
+      "notes": "Catalogue date is September 2; campaign started September 1.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-003",
+      "event_date": "2024-09-05",
+      "publication_date": "2024-09-05",
+      "source": "CNN (syndicated)",
+      "kind": "News article",
+      "title": "US official lays out new details on Gaza ceasefire talks, says Netanyahu comments on Philadelphi Corridor not constructive",
+      "summary": "An attributed US assessment describes negotiations as 90% complete but key disputes remain.",
+      "url": "https://www.yahoo.com/news/us-official-lays-details-gaza-224341837.html",
+      "notes": "Syndicated CNN copy; unnamed sources; no agreed text.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-004",
+      "event_date": "2024-09-11",
+      "publication_date": "2024-09-11",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot",
+      "title": "Reported impact snapshot | Gaza Strip",
+      "summary": "Humanitarian conditions and evacuation-order map; IPC projection date differs between key figures and detailed section.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_11_September_2024.pdf",
+      "notes": "Original single-page PDF visually checked. 495,000 is a forecast, not an observed September count.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-005",
+      "event_date": "2024-09-12",
+      "publication_date": "2024-09-13",
+      "source": "WHO",
+      "kind": "Official statement",
+      "title": "Around 560 000 children vaccinated in first round of polio campaign in Gaza",
+      "summary": "WHO reports 558,963 children vaccinated in the September 1–12 first round.",
+      "url": "https://www.who.int/news/item/13-09-2024-around-560-000-children-vaccinated-in-first-round-of-polio-campaign-in-gaza",
+      "notes": "Target of 640,000 estimated; distinct from independently measured coverage. Similar joint UNICEF release already archived.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-006",
+      "event_date": "2024-09-18",
+      "publication_date": "2024-09-18",
+      "source": "United Nations",
+      "kind": "Meeting summary",
+      "title": "General Assembly Overwhelmingly Adopts Historic Text Demanding Israel End Its Unlawful Presence, Policies in Occupied Palestinian Territory within 1 Year",
+      "summary": "Adoption by 124 votes to 14 with 43 abstentions; debate summary includes competing positions.",
+      "url": "https://www.un.org/unispal/en/document/un-ga-press-release-18sep24",
+      "notes": "Meeting summary, not verbatim record. Resolution catalogue already archived; nonbinding Assembly demand distinct from underlying legal obligations.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-007",
+      "event_date": "2024-09-19",
+      "publication_date": "2024-09-19",
+      "source": "WHO Health Cluster",
+      "kind": "Official report",
+      "title": "Polio vaccination campaign in Gaza: first round concludes amidst challenging conditions",
+      "summary": "Health Cluster reports 559,161 children vaccinated, 198 more than earlier joint release.",
+      "url": "https://healthcluster.who.int/newsroom/news/item/19-09-2024-polio-vaccination-campaign-in-gaza-first-round-concludes-amidst-challenging-conditions",
+      "notes": "Later figure; reconciliation and monitoring results not examined.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-008",
+      "event_date": "2024-09-20",
+      "publication_date": "2024-09-20",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "Prospects for a Gaza ceasefire dim even as US keeps hope",
+      "summary": "Reuters reports persistent disputes over military presence and prisoner/hostage exchanges; US officials remain engaged.",
+      "url": "https://www.reuters.com/world/middle-east/prospects-gaza-ceasefire-dim-even-us-keeps-hope-2024-09-20/",
+      "notes": "Indexed report; anonymous assessments are not verified negotiating positions.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-009",
+      "event_date": "2024-09-24",
+      "publication_date": "2024-09-24",
+      "source": "United Nations",
+      "kind": "Speech excerpt",
+      "title": "UN Secretary-General remarks at the opening of the 79th General Debate",
+      "summary": "Guterres condemns Hamas attacks and hostage-taking, rejects collective punishment and calls for ceasefire and unconditional hostage release.",
+      "url": "https://www.un.org/unispal/document/un-secretary-general-plestine-unga79-general-debate-24sep2024/",
+      "notes": "Editorial title; official published excerpt rather than complete speech.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-010",
+      "event_date": "2024-09-26",
+      "publication_date": "2024-09-26",
+      "source": "WAFA",
+      "kind": "Speech reporting",
+      "title": "President Abbas at UN General Assembly: We demand suspension of Israel’s UN membership",
+      "summary": "Palestinian official news agency reports Abbas’s demand for suspension, withdrawal and Palestinian governance of Gaza.",
+      "url": "https://english.wafa.ps/Pages/Details/149670",
+      "notes": "Attributed official agency report in English; Arabic alignment pending.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-011",
+      "event_date": "2024-09-27",
+      "publication_date": "2024-09-27",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Netanyahu calls Mideast conflicts choice between 'blessing or a curse,' warns about Israel's 'long arm'",
+      "summary": "Fox reports Netanyahu’s address and criticism of UN bias.",
+      "url": "https://www.foxnews.com/world/netanyahu-calls-mid-east-conflicts-choice-blessing-curse-warns-israels-long-arm",
+      "notes": "Headline and indexed excerpt checked; full article access limited.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-012",
+      "event_date": "2024-09-27",
+      "publication_date": "2024-09-27",
+      "source": "CNN",
+      "kind": "Video catalogue",
+      "title": "Netanyahu's UNGA speech 'one of the lowest points of Israeli propaganda' says former PM advisor",
+      "summary": "CNN panel discusses the prime minister’s speech; evaluative language is attributed to a participant.",
+      "url": "https://www.youtube.com/watch?v=sF2yl4jOuM0",
+      "notes": "Verified channel metadata, not transcript or playback audit.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I186-013",
+      "event_date": "2024-09-30",
+      "publication_date": "2024-10-29",
+      "source": "UN OCHA",
+      "kind": "Retrospective humanitarian report",
+      "title": "Humanitarian Access Snapshot - Gaza Strip | September 2024",
+      "summary": "OCHA reports 667 coordinated movements, of which 138 denied; WFP reports 11,334 of 27,904 planned metric tons delivered.",
+      "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-september-2024",
+      "notes": "September reporting period indexed at month end, published October 29. Not all aid movements or civilian receipt.",
+      "language": "English (publisher text or translation)",
+      "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-178",
+        "title": "OCHA 11 September 2024 reported impact map",
+        "period": "2024-09-11",
+        "created": "11 September 2024; evacuation-order estimate as of 9 September",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_11_September_2024.pdf",
+        "classification": "Contemporary thematic map; original PDF visually checked",
+        "summary": "Operational constraints and evacuation-order areas; the headline food insecurity forecast is assigned a different period from the detailed panel.",
+        "uncertainty": "Not sovereignty, property boundaries or negotiated borders. Source geospatial files and verification of estimates pending.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-300",
+        "title": "Mahmoud Abbas — international protection and coexistence",
+        "date": "2024-09-26",
+        "publication_date": "2024-09-26",
+        "source": "UN News / UNISPAL",
+        "url": "https://www.un.org/unispal/document/abbas-remarks-unga79-26sep24/",
+        "classification": "Attributed translated excerpt; original Arabic linked, not aligned",
+        "quote": "we cannot fight Israel, and we don’t want to fight, we want protection",
+        "language": "Arabic speech; UN English rendering",
+        "summary": "Abbas called for international protection, Palestinian governance and a two-state outcome; also alleged genocide and demanded withdrawal.",
+        "uncertainty": "Arabic text and spoken wording not independently aligned; allegations not adjudicated by speech."
+      },
+      {
+        "id": "QUOTE-301",
+        "title": "Benjamin Netanyahu — stated peace and security aims",
+        "date": "2024-09-27",
+        "publication_date": "2024-09-27",
+        "source": "Israel Ministry of Foreign Affairs",
+        "url": "https://www.gov.il/en/pages/pm-netanyahu-s-speech-at-unga-27-sep-2024",
+        "classification": "Official published English speech; corroborating UN text located",
+        "quote": "Israel seeks peace. Israel yearns for peace.",
+        "language": "English; playback not checked",
+        "summary": "Netanyahu defended the war as self-defense, rejected genocide allegations and accused UN of bias.",
+        "uncertainty": "Stated aims do not establish compliance or the accuracy of military and aid claims."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-268",
+        "title": "General Assembly: 55th plenary meeting, Tenth emergency special session (resumed)",
+        "date": "2024-09-18",
+        "publication_date": "2024-09-18",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1e/k1edf4b03v",
+        "classification": "Catalogue checked; playback unverified",
+        "summary": "Institutional recording of debate or leader address; not independently confirmed complete.",
+        "duration": "02:59:55 (asset catalogue; session index says 3h16m)",
+        "language": "Original and six UN languages",
+        "rights": "Link only; reproduction rights not established.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified; separate upload date not established for Web TV."
+      },
+      {
+        "id": "AV-269",
+        "title": "State of Palestine - President Addresses United Nations General Debate, 79th Session",
+        "date": "2024-09-26",
+        "publication_date": "2024-09-26",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=C0ZUAamWPWg",
+        "classification": "Catalogue checked; playback unverified",
+        "summary": "Institutional recording of debate or leader address; not independently confirmed complete.",
+        "duration": "Not established",
+        "language": "Arabic; track availability unverified",
+        "rights": "Link only; reproduction rights not established.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified; separate upload date not established for Web TV."
+      },
+      {
+        "id": "AV-270",
+        "title": "Israel - Prime Minister Addresses United Nations General Debate, 79th Session",
+        "date": "2024-09-27",
+        "publication_date": "2024-09-27",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=AkZREiWcrpQ",
+        "classification": "Catalogue checked; playback unverified",
+        "summary": "Institutional recording of debate or leader address; not independently confirmed complete.",
+        "duration": "Not established",
+        "language": "English; track availability unverified",
+        "rights": "Link only; reproduction rights not established.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified; separate upload date not established for Web TV."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-306",
+        "title": "UN withdrawal demand versus negotiated settlement",
+        "url": "https://www.un.org/unispal/en/document/un-ga-press-release-18sep24",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UN withdrawal demand versus negotiated settlement",
+        "support": "The Assembly adopted the 12-month demand after the July ICJ advisory opinion, 124–14–43. Palestinian self-determination and prohibition of territorial acquisition by force support withdrawal.",
+        "counterevidence": "Israel rejected the draft and argued that it undermined negotiations and security; dissent does not itself negate applicable legal obligations. Assembly resolutions generally are not binding judicial orders.",
+        "uncertainty": "Full verbatim debate, implementation and comparator cases including Jordanian annexation require audit.",
+        "timeline": [
+          {
+            "date": "2024-07-19",
+            "detail": "ICJ advisory opinion",
+            "url": "https://www.un.org/unispal/en/document/advisory-opinion-icj-19jul24"
+          },
+          {
+            "date": "2024-09-18",
+            "detail": "Assembly adoption",
+            "url": "https://digitallibrary.un.org/record/4062853?v=%5B%27pdf%27%5D"
+          }
+        ]
+      },
+      {
+        "id": "CASE-307",
+        "title": "Polio coverage versus counts and estimated targets",
+        "url": "https://www.who.int/news/item/13-09-2024-around-560-000-children-vaccinated-in-first-round-of-polio-campaign-in-gaza",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Polio coverage versus counts and estimated targets",
+        "support": "WHO reported 558,963 vaccinations over 1–12 September; localized pauses facilitated access.",
+        "counterevidence": "Later Health Cluster report gives 559,161 (198 additional); original 640,000 denominator was estimated. 87.34% of that target does not establish true population coverage.",
+        "uncertainty": "Individual records, revised eligible population, independent monitoring and second-dose outcomes pending.",
+        "timeline": [
+          {
+            "date": "2024-09-13",
+            "detail": "WHO release",
+            "url": "https://www.who.int/news/item/13-09-2024-around-560-000-children-vaccinated-in-first-round-of-polio-campaign-in-gaza"
+          },
+          {
+            "date": "2024-09-19",
+            "detail": "Health Cluster update",
+            "url": "https://healthcluster.who.int/newsroom/news/item/19-09-2024-polio-vaccination-campaign-in-gaza-first-round-concludes-amidst-challenging-conditions"
+          }
+        ]
+      },
+      {
+        "id": "CASE-308",
+        "title": "Competing UNGA claims and measurable humanitarian conditions",
+        "url": "https://english.wafa.ps/Pages/Details/149670",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Competing UNGA claims and measurable humanitarian conditions",
+        "support": "Abbas alleged genocide and called for Palestinian governance; OCHA documented humanitarian constraints and WFP delivery shortfalls.",
+        "counterevidence": "Netanyahu denied genocide and argued self-defense and aid provision. Aggregate entry does not establish actual access; stated military aims do not settle legal intent.",
+        "uncertainty": "Original-language audit, independent aid distribution data and comparative UN voting methodology outstanding.",
+        "timeline": [
+          {
+            "date": "2024-09-26",
+            "detail": "Abbas address",
+            "url": "https://www.un.org/unispal/document/abbas-remarks-unga79-26sep24/"
+          },
+          {
+            "date": "2024-09-27",
+            "detail": "Netanyahu address",
+            "url": "https://www.gov.il/en/pages/pm-netanyahu-s-speech-at-unga-27-sep-2024"
+          },
+          {
+            "date": "2024-10-29",
+            "detail": "September access report",
+            "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-september-2024"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Selected supplementation; no exhaustive daily claim.",
+    "September 11 OCHA single-page PDF visually verified; extra page request failed because no additional page was available.",
+    "Polio first-round count discrepancy and UN video duration discrepancy documented.",
+    "Direct NBC article access unsuccessful; existing NBC records retained."
+  ]
+}
