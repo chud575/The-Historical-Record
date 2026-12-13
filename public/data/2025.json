@@ -2431,6 +2431,45 @@
     "status": "Publisher text checked; underlying factual claims not independently audited"
   },
   {
+    "id": "I194-001",
+    "event_date": "2025-05-01",
+    "publication_date": "2025-05-01",
+    "source": "UN OCHA",
+    "kind": "Official statement",
+    "title": "Statement on Gaza by Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator",
+    "summary": "Fletcher condemned the aid halt and affirmed the obligation to release hostages.",
+    "url": "https://www.un.org/unispal/en/document/statement-on-gaza-by-tom-fletcher-under-secretary-general-for-humanitarian-affairs-and-emergency-relief-coordinator",
+    "notes": "Legal and humanitarian position of a UN official; not a judicial finding.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-002",
+    "event_date": "2025-05-02",
+    "publication_date": "2025-05-02",
+    "source": "ICJ / UN",
+    "kind": "Official announcement",
+    "title": "Conclusion of the public hearings – Obligations of Israel in relation to the Presence and Activities of the United Nations, Other International Organizations and Third States in and in relation to the Occupied Palestinian Territory (Request for Advisory Opinion)",
+    "summary": "The court announced conclusion of oral proceedings after presentations by 39 states, the UN and three other organizations.",
+    "url": "https://www.un.org/unispal/document/conclusion-of-the-public-hearings-obligations-of-israel-in-relation-to-the-presence-and-activities-of-the-united-nations-other-international-organizations-and-third-states-in-and-in-relation-to-the/",
+    "notes": "Advisory opinion pending at this date; written and oral submissions are arguments.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-003",
+    "event_date": "2025-05-02",
+    "publication_date": "2025-05-02",
+    "source": "UN Web TV",
+    "kind": "Audiovisual catalogue",
+    "title": "THE HAGUE – The International Court of Justice (ICJ) holds public hearings in the advisory proceedings on the Obligations of Israel – Tunisia; Vanuatu; League of Arab States; Organisation of Islamic Cooperation; African Union",
+    "summary": "Catalogue identifies the final oral session and English/French audio, length 02:57:58.",
+    "url": "https://webtv.un.org/en/asset/k1c/k1c9t6gba3",
+    "notes": "Playback, completeness and separate upload date unverified.",
+    "language": "English/French",
+    "status": "Catalogue checked; playback unverified"
+  },
+  {
     "id": "I37-001",
     "event_date": "2025-05-05",
     "publication_date": "2025-05-05",
@@ -2561,6 +2600,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I194-004",
+    "event_date": "2025-05-12",
+    "publication_date": "2025-05-12",
+    "source": "IPC",
+    "kind": "Original PDF",
+    "title": "GAZA STRIP: IPC Acute Food Insecurity and Acute Malnutrition Special Snapshot | April - September 2025",
+    "summary": "April 1–May 10 assessment: 244,000 in Phase 5; May 11–September 30 projection: 469,500. Area-level Phase 4 is distinct from household Phase 5.",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Apr_Sept2025_Special_Snapshot.pdf",
+    "notes": "Pages 1–2 visually inspected. Overview 1.95M Phase 3+ vs p2 1.94M; annual malnutrition caseload 70,500, not observed May cases. Data cutoff May 6; rights unverified.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-005",
+    "event_date": "2025-05-12",
+    "publication_date": "2025-05-12",
+    "source": "UNICEF / WFP",
+    "kind": "Press release",
+    "title": "Risk of famine for children across Gaza, new report says",
+    "summary": "Agencies warn of extreme food insecurity and estimate future treatment needs.",
+    "url": "https://www.unicef.org/sop/press-releases/risk-famine-children-across-gaza-new-report-says",
+    "notes": "Opening language uses present tense for approximately 470,000; underlying IPC figure is projection. Not a new measurement.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I37-011",
     "event_date": "2025-05-13",
     "publication_date": "2025-05-13",
@@ -2600,6 +2665,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I194-006",
+    "event_date": "2025-05-14",
+    "publication_date": "2025-05-14",
+    "source": "WFP / UN",
+    "kind": "Situation report",
+    "title": "WFP State of Palestine Emergency Response External Situation Report #53",
+    "summary": "WFP reports exhausted stocks and more than 130,000 metric tons positioned in the region.",
+    "url": "https://www.un.org/unispal/en/document/wfp-state-of-palestine-emergency-response-external-situation-report-53",
+    "notes": "Inventory outside Gaza is not delivery; estimated future food insecurity remains projection.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I37-014",
     "event_date": "2025-05-16",
     "publication_date": "2025-05-16",
@@ -2611,6 +2689,19 @@
     "notes": "UN proposal and capacity claims, not actual delivered supplies.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I194-007",
+    "event_date": "2025-05-16",
+    "publication_date": "2025-05-16",
+    "source": "UN OCHA",
+    "kind": "Official statement",
+    "title": "UN Relief Chief demands rapid, safe, unimpeded aid delivery in Gaza",
+    "summary": "Fletcher advocated the existing UN distribution network and reported 160,000 pallets ready to move.",
+    "url": "https://www.ochaopt.org/content/un-relief-chief-demands-rapid-safe-unimpeded-aid-delivery-gaza",
+    "notes": "Institutional assertion; diversion prevention and delivery performance require independent audit.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
   },
   {
     "id": "I37-015",
@@ -2637,6 +2728,32 @@
     "notes": "Official diplomatic position; warning not an implemented sanction.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I194-008",
+    "event_date": "2025-05-20",
+    "publication_date": "2025-05-20",
+    "source": "UN Geneva",
+    "kind": "Briefing transcript",
+    "title": "UN Geneva Press Briefing - 20 May 2025",
+    "summary": "OCHA spokesperson said nine trucks were cleared May 19 but only five entered, with four prevented by logistics.",
+    "url": "https://www.unognewsroom.org/story/en/2651/un-geneva-press-briefing-20-may-2025",
+    "notes": "Briefing text checked; clearance, entry, collection and distribution are distinct stages.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-009",
+    "event_date": "2025-05-20",
+    "publication_date": "2025-05-20",
+    "source": "NBC News",
+    "kind": "Audiovisual catalogue",
+    "title": "Israeli PM Netanyahu faces political pressure from ‘right flank’ over handling of Gaza aid",
+    "summary": "NBC correspondent discusses humanitarian aid and Israeli domestic political pressure.",
+    "url": "https://www.youtube.com/watch?v=9DPPaTUxx2k",
+    "notes": "Verified channel catalogue upload; event date separately unspecified, playback not checked.",
+    "language": "English (published)",
+    "status": "Catalogue checked; playback unverified"
   },
   {
     "id": "I37-017",
@@ -2743,6 +2860,45 @@
     "status": "Video catalogue checked; playback pending"
   },
   {
+    "id": "I194-010",
+    "event_date": "2025-05-27",
+    "publication_date": "2025-05-27",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "Chaos erupts on first day of US-backed aid distribution in Gaza after weeks of hunger",
+    "summary": "CNN reports crowding and disruption at a GHF distribution site.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2025/05/27/chaos-erupts-on-first-day-of-us-backed-aid-distribution-in-gaza-after-weeks-of-hunger/",
+    "notes": "Syndicated publisher text checked; eyewitness and video claims not independently audited.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-011",
+    "event_date": "2025-05-27",
+    "publication_date": "2025-05-27",
+    "source": "CBS News / AP",
+    "kind": "News report",
+    "title": "Controversial new U.S. and Israel-backed Gaza aid effort gets off to a slow, tumultuous start",
+    "summary": "GHF reported 8,000 boxes, equivalent to 462,000 meals using its stated household and duration assumptions.",
+    "url": "https://www.cbsnews.com/news/us-israel-backed-gaza-humanitarian-foundation-aid-effort-tumultuous-start/",
+    "notes": "Organization-reported estimates, not independently verified meals consumed.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-012",
+    "event_date": "2025-05-27",
+    "publication_date": "2025-05-27",
+    "source": "Israel Hayom",
+    "kind": "Hebrew news report",
+    "title": "הקבינט אישר בחשאיות בשבוע שעבר 22 ישובים חדשים ביהודה ושומרון",
+    "summary": "Hebrew report said a cabinet decision on 22 settlements had been made the prior week.",
+    "url": "https://www.israelhayom.co.il/news/local/article/18059450",
+    "notes": "Publication date used; exact decision date not authenticated. Title translation: Cabinet secretly approved 22 new communities in Judea and Samaria last week.",
+    "language": "Hebrew",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I37-025",
     "event_date": "2025-05-28",
     "publication_date": "2025-05-28",
@@ -2793,6 +2949,58 @@
     "notes": "CBS/AP byline; authorization does not imply all settlements were newly built.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I194-013",
+    "event_date": "2025-05-29",
+    "publication_date": "2025-05-29",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "Israel approves biggest expansion of West Bank settlements in decades",
+    "summary": "CNN reports joint ministerial statement approving 22 settlements and Peace Now characterization.",
+    "url": "https://kvia.com/news/us-world/cnn-world/2025/05/29/israel-approves-biggest-expansion-of-west-bank-settlements-in-decades/",
+    "notes": "Publication date; approval does not prove construction or ownership; original cabinet decision unavailable.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-014",
+    "event_date": "2025-05-29",
+    "publication_date": "2025-05-29",
+    "source": "Peace Now",
+    "kind": "Hebrew NGO statement",
+    "title": "הקבינט החליט להקים 22 התנחלויות חדשות",
+    "summary": "NGO reports decision and links coordinates and detailed report.",
+    "url": "https://peacenow.org.il/cabinet-decision-22-settlements",
+    "notes": "Advocacy source; says cabinet text not publicly released. Translation: Cabinet decided to establish 22 new settlements.",
+    "language": "Hebrew",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-015",
+    "event_date": "2025-05-29",
+    "publication_date": "2025-05-29",
+    "source": "Jerusalem Post",
+    "kind": "News report",
+    "title": "Gov’t approves establishment of 22 new West Bank settlements",
+    "summary": "Reports ministerial announcement and identifies a map reproduced from X.",
+    "url": "https://www.jpost.com/israel-news/article-855842",
+    "notes": "Map source provenance and visual details unverified; approval not a cadastral determination.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-016",
+    "event_date": "2025-05-30",
+    "publication_date": "2025-05-30",
+    "source": "UN Geneva",
+    "kind": "Audiovisual catalogue",
+    "title": "Gaza aid update - OCHA 30 May 2025",
+    "summary": "OCHA edited package reports fewer than 600 truckloads offloaded from nearly 900 approved.",
+    "url": "https://www.unognewsroom.org/story/en/2660/gaza-aid-update-ocha-30-may-2025/8058",
+    "notes": "Catalogue and shotlist checked; playback and duration unverified.",
+    "language": "English (published)",
+    "status": "Catalogue checked; playback unverified"
   },
   {
     "id": "I37-029",
