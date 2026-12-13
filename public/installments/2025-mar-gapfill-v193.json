@@ -1,0 +1,698 @@
+{
+  "edition": "1.93",
+  "period": "2025-03",
+  "records": [
+    {
+      "id": "I192-001",
+      "event_date": "2025-03-02",
+      "publication_date": "2025-03-02",
+      "source": "IsraeliPM / Government Press Office",
+      "kind": "Official video catalogue",
+      "title": "דברי ראש הממשלה בנימין נתניהו בפתח ישיבת הממשלה - 02/03/2025",
+      "summary": "Netanyahu announced a halt to incoming supplies and endorsed a temporary extension proposal, attributing the impasse and diversion of aid to Hamas.",
+      "url": "https://www.youtube.com/watch?v=4FC0chfLAdk",
+      "notes": "Original Hebrew description checked; allegations attributed, signed agreement and side letter not recovered; playback not reviewed.",
+      "language": "Hebrew",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-002",
+      "event_date": "2025-03-02",
+      "publication_date": "2025-03-02",
+      "source": "Associated Press",
+      "kind": "News article",
+      "title": "Israel supports a US proposal to extend Gaza ceasefire's first phase. But Hamas wants Phase 2",
+      "summary": "AP reported competing demands: Israel backed extension of the first phase; Hamas sought implementation of phase two, aimed at ending hostilities.",
+      "url": "https://apnews.com/article/943564ec594b1246c7690d2560a65498",
+      "notes": "Original negotiating instruments not checked; indexed article text.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-003",
+      "event_date": "2025-03-04",
+      "publication_date": "2025-03-04",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Pressured by Trump’s Gaza plan, Arab countries meet in Egypt to discuss alternative proposal",
+      "summary": "Reports Cairo summit and Egyptian reconstruction proposal, with questions regarding future governance and security.",
+      "url": "https://www.foxnews.com/world/pressured-trumps-gaza-plan-arab-countries-meet-egypt-discuss-alternative-proposal",
+      "notes": "Contemporary reporting during summit; separate adoption documentation below.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-004",
+      "event_date": "2025-03-04",
+      "publication_date": "2025-03-04",
+      "source": "CNN",
+      "kind": "Rush transcript",
+      "title": "Connect the World — March 4, 2025, segment 02",
+      "summary": "CNN discussed a draft Egyptian plan for interim Palestinian technocratic administration and eventual Palestinian Authority governance.",
+      "url": "https://transcripts.cnn.com/show/ctw/date/2025-03-04/segment/02",
+      "notes": "Programme label, not a standalone article headline; draft contents not equivalent to final agreement; no playback.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-005",
+      "event_date": "2025-03-04",
+      "publication_date": "2025-03-11",
+      "source": "Arab League / Bahrain / United Nations",
+      "kind": "Official document catalogue",
+      "title": "Cairo Statement and Arab Plan Adopted at the League of Arab States Summit for Early Recovery, Reconstruction and Development in Gaza",
+      "summary": "Bahrain transmitted the summit statement and Egyptian reconstruction plan in A/79/820–S/2025/151.",
+      "url": "https://www.un.org/unispal/en/document/cairo-statement-and-arab-plan-adopted-at-the-league-of-arab-states-summit-for-early-recovery-reconstruction-and-development-in-gaza-letter-from-bahrain-a-79-820-s-2025-151",
+      "notes": "March 4 adoption; March 11 diplomatic transmission; indexed English enclosure marked unofficial translation. Direct PDF and full page retrieval failed; complete technical plan not audited.",
+      "language": "English (unofficial translation as labelled)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-006",
+      "event_date": "2025-03-05",
+      "publication_date": "2025-03-05",
+      "source": "BBC News",
+      "kind": "Video catalogue",
+      "title": "US and Israel reject Arab alternative to Donald Trump's Gaza plan | BBC News",
+      "summary": "BBC catalogue describes rejection by US and Israel of an Arab-backed reconstruction proposal that envisaged residents remaining in Gaza.",
+      "url": "https://www.youtube.com/watch?v=2LGAiLxdQCo",
+      "notes": "Broadcaster metadata only; playback and duration unverified.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-007",
+      "event_date": "2025-03-10",
+      "publication_date": "2025-03-10",
+      "source": "UN OCHA",
+      "kind": "Official statement",
+      "title": "Statement by the Humanitarian Coordinator, Mr. Muhannad Hadi, on the halt to the entry of humanitarian supplies into Gaza",
+      "summary": "Hadi reported nine consecutive days without incoming aid and urged hostage release, humanitarian access and continued ceasefire.",
+      "url": "https://www.ochaopt.org/content/statement-humanitarian-coordinator-mr-muhannad-hadi-halt-entry-humanitarian-supplies-gaza",
+      "notes": "Attributed institutional statement; cargo registers not audited.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-008",
+      "event_date": "2025-03-12",
+      "publication_date": "2025-03-12",
+      "source": "Qatar Ministry of Foreign Affairs",
+      "kind": "Joint communiqué",
+      "title": "Joint Communique of the Five-Member Ministerial Committee on Gaza’s Meeting with the US President's envoy to the Middle East",
+      "summary": "Arab ministers presented the reconstruction plan to Steve Witkoff; consultations were to continue.",
+      "url": "https://mofa.gov.qa/en/latest-articles/statements/joint-communique-of-the-five-member-ministerial-committee-on-gaza-s-meeting-with-the-us-president%27s-envoy-to-the-middle-east",
+      "notes": "A consultation commitment does not establish US adoption or funding.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-009",
+      "event_date": "2025-03-14",
+      "publication_date": "2025-03-14",
+      "source": "World Food Programme",
+      "kind": "Official update",
+      "title": "Earlier food security gains in Gaza at risk; food insecurity concerns grow in West Bank",
+      "summary": "WFP reported delivering over 40,000 tonnes during the ceasefire, no new food entry since March 2, and expected remaining bakery and kitchen stocks to last up to a month.",
+      "url": "https://www.wfp.org/news/earlier-food-security-gains-gaza-risk-food-insecurity-concerns-grow-west-bank",
+      "notes": "Forecast conditional on use, access and operational conditions; independent stock audit outstanding.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-010",
+      "event_date": "2025-03-18",
+      "publication_date": "2025-03-18",
+      "source": "Israeli Prime Minister’s Office",
+      "kind": "Official statement",
+      "title": "Statement by PM Netanyahu",
+      "summary": "Netanyahu defended resumed military action and attributed the negotiation failure to Hamas.",
+      "url": "https://www.gov.il/en/pages/event-statement180325",
+      "notes": "Official published English statement checked; assertions about responsibility and targeting require independent evidence.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-011",
+      "event_date": "2025-03-18",
+      "publication_date": "2025-03-18",
+      "source": "UN Security Council / UN press",
+      "kind": "Meeting summary",
+      "title": "Resumed Hostilities, Blocked Aid Destroying Ceasefire Gains in Gaza, Security Council Hears",
+      "summary": "Tom Fletcher warned that the closure of supplies and renewed hostilities reversed ceasefire gains.",
+      "url": "https://www.un.org/unispal/document/resumed-hostilities-blocked-aid-destroying-ceasefire-gains-in-gaza-security-council-hears-press-release/",
+      "notes": "SC/16023 meeting 9881 summary, not verbatim minutes.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-012",
+      "event_date": "2025-03-24",
+      "publication_date": "2025-03-24",
+      "source": "ICRC",
+      "kind": "Official statement",
+      "title": "Israel and the occupied territories: ICRC office in Gaza damaged, civilians and humanitarian workers must be protected",
+      "summary": "ICRC reported damage to its marked Rafah office and no staff injuries there; highlighted risk to aid operations.",
+      "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-office-gaza-damaged",
+      "notes": "Direct institutional report; responsibility and legal findings require further investigation.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-013",
+      "event_date": "2025-03-25",
+      "publication_date": "2025-03-25",
+      "source": "UN OCHA",
+      "kind": "Humanitarian update",
+      "title": "Humanitarian Situation Update #275 | Gaza Strip",
+      "summary": "OCHA reported 49 coordinated movements on March 18–24, of which 7 were facilitated, 2 impeded and 40 denied.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-275-gaza-strip",
+      "notes": "Regional southern subsection lists 23 planned, 3 facilitated, 22 denied and 2 impeded, which totals 27; aggregate implies 18 southern denials, but no correction assumed. Underlying data required.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-014",
+      "event_date": "2025-03-25",
+      "publication_date": "2025-03-25",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot / map",
+      "title": "Reported impact snapshot | Gaza Strip (25 March 2025)",
+      "summary": "Snapshot reports 130,027 cubic metres daily water production/supply for March 14–20 and 22 of 35 hospitals partially functional.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_March_2025.pdf",
+      "notes": "Original PDF page 1 visually inspected: heading 2025, footer 2024. Figures from named clusters, not independent observations; IPC projection remains a forecast.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-015",
+      "event_date": "2025-03-31",
+      "publication_date": "2025-04-03",
+      "source": "UN OCHA",
+      "kind": "Retrospective humanitarian report",
+      "title": "Gaza Humanitarian Response Update | 16 - 29 March 2025",
+      "summary": "April 3 report dates the closure of ten remaining central/southern supported bakeries to March 31 and nine northern bakeries to April 1.",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-16-29-march-2025",
+      "notes": "Event date differs from publication and reporting period; later WFP account assigns all 25 closures to March 31; underlying closure logs needed.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I192-016",
+      "event_date": "2025-03-31",
+      "publication_date": "2025-04-25",
+      "source": "World Food Programme / UN archive",
+      "kind": "Retrospective institutional statement",
+      "title": "WFP runs out of food stocks in Gaza as border crossings remain closed",
+      "summary": "April 25 WFP statement retrospectively assigns the closure of all 25 supported bakeries to March 31.",
+      "url": "https://www.un.org/unispal/document/wfp-runs-out-of-food-stocks-in-gaza-as-border-crossings-remain-closed/",
+      "notes": "Compare OCHA April 3 report: 10 closed March 31 and 9 April 1; separate closure reporting dates and scope pending verification.",
+      "language": "English (published)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-186",
+        "title": "Gaza humanitarian access map — March 25, 2025",
+        "period": "2025-03-25",
+        "created": "Heading March 25, 2025; footer March 25, 2024",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_March_2025.pdf",
+        "classification": "Contemporary operational map; PDF page 1 visually inspected",
+        "summary": "Map depicts displacement orders and humanitarian access restrictions, not a sovereign boundary determination or cadastral ownership record.",
+        "uncertainty": "Footer conflicts with heading; underlying GIS and effective access unaudited.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-313",
+        "title": "Benjamin Netanyahu — halt to entry of supplies",
+        "date": "2025-03-02",
+        "publication_date": "2025-03-02",
+        "source": "IsraeliPM / Government Press Office",
+        "url": "https://www.youtube.com/watch?v=4FC0chfLAdk",
+        "classification": "Official Hebrew video description; delivery not verified",
+        "quote": "החלטנו למנוע כל כניסה של סחורות ואספקה לעזה",
+        "language": "Hebrew; English translation in summary (researcher translation)",
+        "summary": "Translation: We decided to prevent all entry of goods and supplies into Gaza. The speaker cited Hamas rejection of a proposed extension.",
+        "uncertainty": "Independent translation and playback not completed; reason given is an attributed claim."
+      },
+      {
+        "id": "QUOTE-314",
+        "title": "Muhannad Hadi — ceasefire and humanitarian access",
+        "date": "2025-03-10",
+        "publication_date": "2025-03-10",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/content/statement-humanitarian-coordinator-mr-muhannad-hadi-halt-entry-humanitarian-supplies-gaza",
+        "classification": "Official published English statement",
+        "quote": "Hostages must be released. Humanitarian assistance must be allowed in.",
+        "language": "English (published)",
+        "summary": "Humanitarian coordinator called for both obligations to be fulfilled.",
+        "uncertainty": "Normative institutional statement; no judicial finding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-286",
+        "title": "דברי ראש הממשלה בנימין נתניהו בפתח ישיבת הממשלה - 02/03/2025",
+        "date": "2025-03-02",
+        "publication_date": "2025-03-02",
+        "source": "IsraeliPM / Government Press Office",
+        "url": "https://www.youtube.com/watch?v=4FC0chfLAdk",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "Official cabinet-opening remarks; Hebrew description includes published wording.",
+        "duration": "Not verified",
+        "language": "Hebrew",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback, completeness and transcript synchronization unverified."
+      },
+      {
+        "id": "AV-287",
+        "title": "US and Israel reject Arab alternative to Donald Trump's Gaza plan | BBC News",
+        "date": "2025-03-05",
+        "publication_date": "2025-03-05",
+        "source": "BBC News",
+        "url": "https://www.youtube.com/watch?v=2LGAiLxdQCo",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "BBC report catalogue on reactions to the Cairo reconstruction plan.",
+        "duration": "Not verified",
+        "language": "English",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback, completeness and transcript synchronization unverified."
+      },
+      {
+        "id": "AV-288",
+        "title": "Gaza: To remain an integral part of Palestinian State - Un Chief at Arab Summit | United Nations",
+        "date": "2025-03-04",
+        "publication_date": "2025-03-04",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=URq17EMBJUo",
+        "classification": "Publisher catalogue; playback unverified",
+        "summary": "UN recording catalogue with remarks attributed to Guterres; published description checked.",
+        "duration": "Not verified",
+        "language": "English",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback, completeness and transcript synchronization unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-330",
+        "title": "Ceasefire extension versus phase-two implementation",
+        "url": "https://www.youtube.com/watch?v=4FC0chfLAdk",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare competing readings of ceasefire obligations and the distinction between ceasefire bargaining and humanitarian duties.",
+        "support": "Netanyahu endorsed temporary extension and asserted Hamas rejected it; hostage release remained unresolved.",
+        "counterevidence": "AP reported Hamas sought implementation of phase two; OCHA documented supply interruption and warned against withholding essential civilian assistance.",
+        "uncertainty": "Signed annexes, side letter, negotiating texts and cargo logs outstanding; no final breach or criminal liability adjudication.",
+        "timeline": [
+          {
+            "date": "2025-03-02",
+            "detail": "דברי ראש הממשלה בנימין נתניהו בפתח ישיבת הממשלה - 02/03/2025",
+            "url": "https://www.youtube.com/watch?v=4FC0chfLAdk"
+          },
+          {
+            "date": "2025-03-02",
+            "detail": "Israel supports a US proposal to extend Gaza ceasefire's first phase. But Hamas wants Phase 2",
+            "url": "https://apnews.com/article/943564ec594b1246c7690d2560a65498"
+          },
+          {
+            "date": "2025-03-10",
+            "detail": "Statement by the Humanitarian Coordinator, Mr. Muhannad Hadi, on the halt to the entry of humanitarian supplies into Gaza",
+            "url": "https://www.ochaopt.org/content/statement-humanitarian-coordinator-mr-muhannad-hadi-halt-entry-humanitarian-supplies-gaza"
+          },
+          {
+            "date": "2025-03-18",
+            "detail": "Statement by PM Netanyahu",
+            "url": "https://www.gov.il/en/pages/event-statement180325"
+          },
+          {
+            "date": "2025-03-18",
+            "detail": "Resumed Hostilities, Blocked Aid Destroying Ceasefire Gains in Gaza, Security Council Hears",
+            "url": "https://www.un.org/unispal/document/resumed-hostilities-blocked-aid-destroying-ceasefire-gains-in-gaza-security-council-hears-press-release/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-331",
+        "title": "Arab reconstruction plan versus territorial displacement",
+        "url": "https://www.foxnews.com/world/pressured-trumps-gaza-plan-arab-countries-meet-egypt-discuss-alternative-proposal",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare February US redevelopment proposal with March Arab plan and subsequent consultations.",
+        "support": "Arab plan was adopted March 4 and submitted to UN; it envisaged reconstruction without displacement and Palestinian governance.",
+        "counterevidence": "US and Israeli objections concerning governance/security reported by BBC; March 12 communiqué records continued talks, not acceptance.",
+        "uncertainty": "Full technical plan, original Arabic alignment, financing commitments and implementation outstanding.",
+        "timeline": [
+          {
+            "date": "2025-03-04",
+            "detail": "Pressured by Trump’s Gaza plan, Arab countries meet in Egypt to discuss alternative proposal",
+            "url": "https://www.foxnews.com/world/pressured-trumps-gaza-plan-arab-countries-meet-egypt-discuss-alternative-proposal"
+          },
+          {
+            "date": "2025-03-04",
+            "detail": "Connect the World — March 4, 2025, segment 02",
+            "url": "https://transcripts.cnn.com/show/ctw/date/2025-03-04/segment/02"
+          },
+          {
+            "date": "2025-03-04",
+            "detail": "Cairo Statement and Arab Plan Adopted at the League of Arab States Summit for Early Recovery, Reconstruction and Development in Gaza",
+            "url": "https://www.un.org/unispal/en/document/cairo-statement-and-arab-plan-adopted-at-the-league-of-arab-states-summit-for-early-recovery-reconstruction-and-development-in-gaza-letter-from-bahrain-a-79-820-s-2025-151"
+          },
+          {
+            "date": "2025-03-05",
+            "detail": "US and Israel reject Arab alternative to Donald Trump's Gaza plan | BBC News",
+            "url": "https://www.youtube.com/watch?v=2LGAiLxdQCo"
+          },
+          {
+            "date": "2025-03-12",
+            "detail": "Joint Communique of the Five-Member Ministerial Committee on Gaza’s Meeting with the US President's envoy to the Middle East",
+            "url": "https://mofa.gov.qa/en/latest-articles/statements/joint-communique-of-the-five-member-ministerial-committee-on-gaza-s-meeting-with-the-us-president%27s-envoy-to-the-middle-east"
+          }
+        ]
+      },
+      {
+        "id": "CASE-332",
+        "title": "Humanitarian movement figures and bakery closure dates",
+        "url": "https://www.wfp.org/news/earlier-food-security-gains-gaza-risk-food-insecurity-concerns-grow-west-bank",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Distinguish supply entry, internal coordination and service continuity; flag inconsistent counts.",
+        "support": "OCHA aggregate 49 requests = 7 facilitated + 2 impeded + 40 denied; 26 northern = 4 + 22.",
+        "counterevidence": "Southern passage says 23 planned but lists 3 + 22 + 2 = 27. Aggregate implies 18 southern denials, not a verified correction. OCHA and WFP also disagree on final bakery closure dates.",
+        "uncertainty": "Mission-level records and bakery logs required; no inference of intent from arithmetic error.",
+        "timeline": [
+          {
+            "date": "2025-03-14",
+            "detail": "Earlier food security gains in Gaza at risk; food insecurity concerns grow in West Bank",
+            "url": "https://www.wfp.org/news/earlier-food-security-gains-gaza-risk-food-insecurity-concerns-grow-west-bank"
+          },
+          {
+            "date": "2025-03-25",
+            "detail": "Humanitarian Situation Update #275 | Gaza Strip",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-update-275-gaza-strip"
+          },
+          {
+            "date": "2025-03-25",
+            "detail": "Reported impact snapshot | Gaza Strip (25 March 2025)",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_March_2025.pdf"
+          },
+          {
+            "date": "2025-03-31",
+            "detail": "Gaza Humanitarian Response Update | 16 - 29 March 2025",
+            "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-16-29-march-2025"
+          },
+          {
+            "date": "2025-03-31",
+            "detail": "WFP runs out of food stocks in Gaza as border crossings remain closed",
+            "url": "https://www.un.org/unispal/document/wfp-runs-out-of-food-stocks-in-gaza-as-border-crossings-remain-closed/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-333",
+        "title": "Protection of humanitarian facilities and civilian access",
+        "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-office-gaza-damaged",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Evaluate reported damage to marked humanitarian premises alongside access restrictions.",
+        "support": "ICRC reported damage to its marked office on March 24; OCHA reports substantial access restrictions.",
+        "counterevidence": "Responsibility for individual incidents and military justification require independent evidence; protection duties remain applicable.",
+        "uncertainty": "Investigation files, notification records and verified circumstances remain outstanding.",
+        "timeline": [
+          {
+            "date": "2025-03-24",
+            "detail": "Israel and the occupied territories: ICRC office in Gaza damaged, civilians and humanitarian workers must be protected",
+            "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-office-gaza-damaged"
+          },
+          {
+            "date": "2025-03-25",
+            "detail": "Humanitarian Situation Update #275 | Gaza Strip",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-update-275-gaza-strip"
+          },
+          {
+            "date": "2025-03-25",
+            "detail": "Reported impact snapshot | Gaza Strip (25 March 2025)",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_March_2025.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "March 2025 targeted gap-filling; no exhaustive daily audit.",
+    "OCHA March 25 PDF visually checked; footer year inconsistent. OCHA internal movement totals and OCHA/WFP bakery closure dates conflict.",
+    "Arab plan direct PDF failed; indexed UN diplomatic transmission only. Signed ceasefire instruments, independent translation review, playback and rights outstanding.",
+    "Existing NBC and ABC records rechecked; no additional unique NBC or ABC records added."
+  ],
+  "coverage": [
+    {
+      "date": "2025-03-01",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-02",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2025-03-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-04",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "2 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 7
+    },
+    {
+      "date": "2025-03-05",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-03-06",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-07",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-08",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-09",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-11",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-12",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-03-15",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-16",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-18",
+      "ABC News": "2 collected record(s); further research pending",
+      "NBC News": "2 collected record(s); further research pending",
+      "CNN": "2 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 10
+    },
+    {
+      "date": "2025-03-19",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-20",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-03-21",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-22",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-24",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-25",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2025-03-26",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-03-27",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-28",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-03-29",
+      "ABC News": "1 collected record(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-03-30",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-03-31",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    }
+  ]
+}
