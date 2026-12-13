@@ -2899,6 +2899,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I177-001",
+    "event_date": "2023-12-06",
+    "publication_date": "2023-12-06",
+    "source": "United Nations",
+    "kind": "Official letter",
+    "title": "Secretary-General letter invoking Article 99 of the United Nations Charter",
+    "summary": "Guterres warned of collapse of humanitarian services and urged a ceasefire.",
+    "url": "https://www.un.org/unispal/en/document/antonio-guterres-urges-security-council-to-act-over-israel-palestine-crisis-as-threat-to-international-peace-and-security",
+    "notes": "Official text; catalogue S/2023/962. Article 99 referral is not a Council decision.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I177-002",
+    "event_date": "2023-12-06",
+    "publication_date": "2023-12-06",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "UN secretary-general invokes rarely used power to demand cease-fire in Gaza",
+    "summary": "Reports Article 99 invocation.",
+    "url": "https://www.foxnews.com/world/un-secretary-general-invokes-rarely-used-power-demand-cease-fire-gaza",
+    "notes": "Publisher indexed excerpt only.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I177-003",
+    "event_date": "2023-12-06",
+    "publication_date": "2023-12-06",
+    "source": "Fox News",
+    "kind": "Live blog entry",
+    "title": "UN Secretary-General, Israel official battle over invocation of Article 99: 'Danger to world peace'",
+    "summary": "Reports Israeli foreign minister Eli Cohen rejecting the intervention.",
+    "url": "https://noticias.foxnews.com/live-news/december-6-israel-hamas-war.amp",
+    "notes": "English liveblog entry; Cohen social post not independently retrieved; wording attributed.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I20-012",
     "event_date": "2023-12-08",
     "publication_date": "2023-12-08",
@@ -2988,6 +3027,19 @@
     "notes": "Personal testimony published by employer WFP; individual experience, not a representative survey.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I177-004",
+    "event_date": "2023-12-12",
+    "publication_date": "2023-12-12",
+    "source": "United Nations",
+    "kind": "Audiovisual catalogue",
+    "title": "East Jerusalem & Palestinian Territories | Emergency UN General Assembly | United Nations (full)",
+    "summary": "UN catalogue describes emergency session and 153–10–23 vote.",
+    "url": "https://www.youtube.com/watch?v=rG6zSsWNPWE",
+    "notes": "Full recording per publisher label, playback not checked; official session index lists 45th plenary as 2h30m.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-019",
@@ -3094,6 +3146,19 @@
     "status": "Video listing checked"
   },
   {
+    "id": "I177-005",
+    "event_date": "2023-12-17",
+    "publication_date": "2023-12-18",
+    "source": "ABC News",
+    "kind": "Live blog entry",
+    "title": "24 aid trucks cross through Israel's Kerem Shalom crossing into Gaza",
+    "summary": "ABC reports 24 trucks via Kerem Shalom and 150 via Rafah on December 17, attributed to Palestinian crossing spokesperson.",
+    "url": "https://abcnews.com/US/live-updates/israel-hamas-war-december-tunnels?entryId=105748908&id=105728765",
+    "notes": "Entry timestamp December 18; counts do not measure distribution.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I20-027",
     "event_date": "2023-12-18",
     "publication_date": "2023-12-18",
@@ -3105,6 +3170,19 @@
     "notes": "Contemporary source; summary is an editorial paraphrase.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I177-006",
+    "event_date": "2023-12-18",
+    "publication_date": "2023-12-18",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Department Press Briefing – December 18, 2023",
+    "summary": "Miller confirmed aid crossing reopened December 17 and commercial goods entry December 16.",
+    "url": "https://2021-2025.state.gov/briefings/department-press-briefing-december-18-2023/",
+    "notes": "Official account; does not establish sustained volumes or final distribution.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-028",
@@ -3144,6 +3222,19 @@
     "notes": "Rush transcript; program/date label is editorial, not an on-air headline.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I177-007",
+    "event_date": "2023-12-21",
+    "publication_date": "2023-12-21",
+    "source": "IPC",
+    "kind": "Food security assessment",
+    "title": "Gaza Strip: Acute Food Insecurity Situation for 24 November - 7 December 2023 and Projection for 8 December 2023 - 7 February 2024",
+    "summary": "IPC estimated about 2.08 million people faced Crisis or worse during assessment period; forecast a deterioration.",
+    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1156749/",
+    "notes": "Household Catastrophe differs from area Famine; forecast is not an observed outcome.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-031",
@@ -3224,6 +3315,19 @@
     "status": "Video listing checked"
   },
   {
+    "id": "I177-008",
+    "event_date": "2023-12-22",
+    "publication_date": "2023-12-22",
+    "source": "UN Web TV",
+    "kind": "Audiovisual catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9520th meeting",
+    "summary": "Council meeting at which Resolution 2720 was adopted.",
+    "url": "https://webtv.un.org/en/asset/k17/k17mayr7pw",
+    "notes": "Catalogue duration 1:49:16; multiple audio tracks; playback not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I20-037",
     "event_date": "2023-12-24",
     "publication_date": "2023-12-24",
@@ -3235,6 +3339,71 @@
     "notes": "December 24 entry listing; page later includes rolling background updates; no later data imported.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I177-009",
+    "event_date": "2023-12-24",
+    "publication_date": "2023-12-24",
+    "source": "NBC News",
+    "kind": "Audiovisual catalogue",
+    "title": "Christmas celebrations canceled in Bethlehem in solidarity with people in Gaza",
+    "summary": "NBC description reports cancellation of celebrations by mayor and churches in solidarity with Gaza.",
+    "url": "https://www.youtube.com/watch?v=99-eqhCkKiU",
+    "notes": "Verified broadcaster channel; no playback, duration not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I177-010",
+    "event_date": "2023-12-25",
+    "publication_date": "2023-12-25",
+    "source": "CNN",
+    "kind": "Broadcast index",
+    "title": "CNN Newsroom — December 25, 2023 (catalogue excerpt)",
+    "summary": "Index lists Bethlehem Christmas celebrations cancelled in solidarity with Gaza.",
+    "url": "https://transcripts.cnn.com/show/cnr?start_fileid=cnr_2023-12-25_18",
+    "notes": "Indexed programme label paraphrased; not original on-air title or full transcript.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I177-011",
+    "event_date": "2023-12-26",
+    "publication_date": "2023-12-26",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "UN Secretary-General appoints Sigrid Kaag of the Netherlands as Senior Humanitarian and Reconstruction Coordinator for Gaza pursuant to Security Council Resolution 2720 (2023)",
+    "summary": "Appointment announced; expected start January 8, 2024. Mandate includes monitoring and facilitating relief.",
+    "url": "https://www.un.org/unispal/document/sigrid-kaag-appointment-26december2023/",
+    "notes": "Appointment does not establish actual aid delivered.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I177-012",
+    "event_date": "2023-12-26",
+    "publication_date": "2023-12-26",
+    "source": "US State Department",
+    "kind": "Official statement",
+    "title": "Appointment of Sigrid Kaag",
+    "summary": "US welcomed appointment and reported assistance for Gaza and West Bank.",
+    "url": "https://2021-2025.state.gov/appointment-of-sigrid-kaag/",
+    "notes": "Attributed government statement; spending audit outstanding.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I177-013",
+    "event_date": "2023-12-27",
+    "publication_date": "2023-12-27",
+    "source": "CNN",
+    "kind": "Broadcast index",
+    "title": "Connect the World — December 27, 2023 (catalogue excerpt)",
+    "summary": "Index lists reporting on Gazan civilians seeking shelter and Israeli army chief projecting continued war.",
+    "url": "https://transcripts.cnn.com/show/ctw?start_fileid=ctw_2023-12-28_01",
+    "notes": "Indexed label paraphrased; full transcript and playback not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-038",
