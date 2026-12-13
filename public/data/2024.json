@@ -585,6 +585,45 @@
     "status": "Source page checked"
   },
   {
+    "id": "I180-001",
+    "event_date": "2024-03-04",
+    "publication_date": "2024-03-04",
+    "source": "UN SRSG on Sexual Violence in Conflict",
+    "kind": "Official mission report",
+    "title": "Official visit of the Special Representative of the Secretary-General on Sexual Violence in Conflict to Israel and the occupied West Bank – 29 January – 14 February 2024 – Mission report",
+    "summary": "Mission found reasonable grounds for sexual violence during October 7 attacks and clear and convincing information concerning hostages. Some allegations were unsubstantiated or found unfounded; Palestinian detention-related allegations were also received.",
+    "url": "https://www.un.org/unispal/document/mission-report-official-visit-of-the-office-of-the-srsg-svc-4mar24/",
+    "notes": "Public report edited to protect confidentiality; mission was not a criminal investigation. No independent audit of underlying evidence.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I180-002",
+    "event_date": "2024-03-04",
+    "publication_date": "2024-03-04",
+    "source": "United Nations",
+    "kind": "Official press release",
+    "title": "Following visit to Israel and the occupied West Bank, UN Special Representative of the Secretary-General on Sexual Violence in Conflict, Ms. Pramila Patten, finds sexual violence occurred on 7 October, and against hostages and calls for a fully-fledged investigation",
+    "summary": "Mission requested further independent investigations and protection of hostages. No visit to Gaza was requested during the mission.",
+    "url": "https://www.un.org/sexualviolenceinconflict/press-release/israel-west-bank-mission/",
+    "notes": "Publisher text; distinguish mandate and evidentiary thresholds.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I180-003",
+    "event_date": "2024-03-06",
+    "publication_date": "2024-03-28",
+    "source": "International Court of Justice",
+    "kind": "Retrospective procedural reference",
+    "title": "South Africa requests additional provisional measures (descriptive label)",
+    "summary": "Court press release confirms March 6 request and March 15 Israeli observations; March 28 decision followed.",
+    "url": "https://www.un.org/unispal/en/document/the-court-indicates-additional-provisional-measure-press-release-28mar24",
+    "notes": "Original March 6 submission not retrieved; date derived from March 28 court release.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I23-002",
     "event_date": "2024-03-07",
     "publication_date": "2024-03-07",
@@ -676,6 +715,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I180-004",
+    "event_date": "2024-03-22",
+    "publication_date": "2024-03-22",
+    "source": "CNN",
+    "kind": "Indexed rush transcript",
+    "title": "U.N. Sec Council Fails To Pass U.S. Resolution Calling For Immediate Ceasefire In Gaza (segment topic)",
+    "summary": "CNN reported Russian and Chinese vetoes of US draft and continuing Doha negotiations.",
+    "url": "https://transcripts.cnn.com/show/cnc/date/2024-03-22/segment/06",
+    "notes": "Indexed excerpt; original direct retrieval restricted; rush transcript may be revised.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I23-009",
     "event_date": "2024-03-25",
     "publication_date": "2024-03-25",
@@ -741,6 +793,71 @@
     "status": "Source page checked"
   },
   {
+    "id": "I180-005",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "United Nations Security Council",
+    "kind": "Official voting catalogue",
+    "title": "Security Council resolution 2728 (2024) [on ceasefire in the Gaza Strip during Ramadan]",
+    "summary": "Recorded 14 in favor, none opposed, US abstention. Vote is distinct from ceasefire implementation.",
+    "url": "https://digitallibrary.un.org/record/4042188?ln=en",
+    "notes": "Official voting data; separate from previously collected resolution text.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I180-006",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "US State Department",
+    "kind": "Official statement",
+    "title": "U.S. Abstention from UN Security Council Resolution on Gaza",
+    "summary": "Blinken described US policy as linking a ceasefire to hostage release and said the abstention was consistent with that policy.",
+    "url": "https://2021-2025.state.gov/u-s-abstention-from-un-security-council-resolution-on-gaza/",
+    "notes": "Published English statement; policy characterization attributed.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I180-007",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "CNN",
+    "kind": "Syndicated news article",
+    "title": "Israel cancels Washington visit after US allows UN Gaza ceasefire resolution to pass",
+    "summary": "CNN Newsource reported cancellation of a planned visit by two Israeli advisers following the US abstention.",
+    "url": "https://keyt.com/news/national-world/cnn-world/2024/03/25/un-security-council-passes-resolution-calling-for-immediate-ceasefire-in-gaza/",
+    "notes": "Syndicated CNN copy, not direct CNN original.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I180-008",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Meet the Press NOW - March 25",
+    "summary": "Broadcaster description includes cancellation of Israeli delegation and discussion of war and US politics.",
+    "url": "https://www.youtube.com/watch?v=jiFNs3SvsSU",
+    "notes": "Catalogue only; full episode covers multiple topics; playback and relevant segment duration unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I180-009",
+    "event_date": "2024-03-25",
+    "publication_date": "2024-03-25",
+    "source": "PBS",
+    "kind": "Broadcast clip and transcript",
+    "title": "Rift between U.S., Israel widens over cease-fire resolution",
+    "summary": "Report discusses Israeli objections and cancellation of a planned visit. Transcript and 4:46 catalogue duration available.",
+    "url": "https://www.pbs.org/video/war-in-the-holy-land-1711402244/",
+    "notes": "Playback not tested.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I23-014",
     "event_date": "2024-03-28",
     "publication_date": "2024-03-28",
@@ -752,6 +869,32 @@
     "notes": "Editorial short title; official order reproduced by UN; provisional measures, not a judgment on genocide merits.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I180-010",
+    "event_date": "2024-03-28",
+    "publication_date": "2024-03-28",
+    "source": "Fox News",
+    "kind": "AP syndicated news article",
+    "title": "UN top court orders Israel to open more land crossings for aid into Gaza",
+    "summary": "AP reports additional binding interim measures and Israel’s denial of genocide allegations.",
+    "url": "https://www.foxnews.com/world/un-top-court-orders-israel-open-more-land-crossings-aid-gaza",
+    "notes": "Syndicated AP report; not a final merits judgment.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I180-011",
+    "event_date": "2024-03-31",
+    "publication_date": "2024-04-06",
+    "source": "OCHA",
+    "kind": "Retrospective humanitarian report",
+    "title": "Humanitarian Access Snapshot - Gaza Strip (1-31 March 2024) - OCHA Situation Report",
+    "summary": "March coordinated missions: 263 planned; northern and southern outcomes reported separately. OCHA describes access restrictions, insecurity and infrastructure damage.",
+    "url": "https://www.un.org/unispal/en/document/humanitarian-access-snapshot-gaza-strip-1-31-march-2024-ocha-situation-report",
+    "notes": "Reporting period ends March 31; map created April 5, UN publication April 6. February denominator revised from 224 to 189; reconcile underlying data.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I24-001",
