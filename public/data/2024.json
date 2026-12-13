@@ -975,6 +975,45 @@
     "status": "Source page checked"
   },
   {
+    "id": "I181-001",
+    "event_date": "2024-04-04",
+    "publication_date": "2024-04-04",
+    "source": "White House / American Presidency Project",
+    "kind": "Official readout (archived)",
+    "title": "Readout of President Joe Biden’s Call with Prime Minister Netanyahu of Israel",
+    "summary": "Biden tied US policy to Israel’s immediate steps on civilian harm, humanitarian assistance and aid-worker protection, while supporting Israeli security.",
+    "url": "https://www.presidency.ucsb.edu/documents/readout-president-joe-bidens-call-with-prime-minister-netanyahu-israel-1",
+    "notes": "Readout is not a verbatim transcript; implementation not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I181-002",
+    "event_date": "2024-04-04",
+    "publication_date": "2024-04-04",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Biden takes tougher tone in phone call with Israel’s Netanyahu",
+    "summary": "NBC reports on US pressure for humanitarian assistance and civilian protection.",
+    "url": "https://www.youtube.com/watch?v=zdk9gnmjHdA",
+    "notes": "Verified broadcaster catalogue; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I181-003",
+    "event_date": "2024-04-04",
+    "publication_date": "2024-04-04",
+    "source": "CNN",
+    "kind": "Rush transcript index",
+    "title": "CNN Newsroom — Biden, Netanyahu Speak After IDF Strike Kills 7 Aid Workers",
+    "summary": "Indexed broadcast discusses the leaders’ phone call following the World Central Kitchen incident.",
+    "url": "https://transcripts.cnn.com/show/cnr/date/2024-04-04/segment/29",
+    "notes": "Rush transcript excerpt only; full direct access restricted.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I24-007",
     "event_date": "2024-04-05",
     "publication_date": "2024-04-05",
@@ -999,6 +1038,19 @@
     "notes": "Publisher headline as displayed, including apparent typo; AP byline, not original Fox reporting.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I181-004",
+    "event_date": "2024-04-13",
+    "publication_date": "2024-04-13",
+    "source": "US President / GovInfo",
+    "kind": "Official statement",
+    "title": "Statement on Iran’s Missile and Drone Attack Against Israel",
+    "summary": "Biden condemned Iran’s attack and reaffirmed US support for Israeli security.",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202400294/html/DCPD-202400294.htm",
+    "notes": "US government account; military claims not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I24-009",
@@ -1027,6 +1079,32 @@
     "status": "Source metadata checked"
   },
   {
+    "id": "I181-005",
+    "event_date": "2024-04-14",
+    "publication_date": "2024-04-14",
+    "source": "G7 / UK Government",
+    "kind": "Joint statement",
+    "title": "G7 statement on Iran’s attack against Israel - 14 April 2024",
+    "summary": "G7 condemned Iran’s attack, urged restraint, and reaffirmed efforts toward a Gaza ceasefire, hostage release and humanitarian assistance.",
+    "url": "https://www.gov.uk/government/news/g7-statement-on-irans-attack-against-israel-14-april-2024",
+    "notes": "",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I181-006",
+    "event_date": "2024-04-17",
+    "publication_date": "2024-04-17",
+    "source": "UN Security Council committee",
+    "kind": "Official catalogue",
+    "title": "Report of the Security Council Committee on the Admission of New Members concerning the application of the State of Palestine for admission to membership in the United Nations",
+    "summary": "Committee report S/2024/313 precedes the Council vote.",
+    "url": "https://www.un.org/unispal/document/report-of-the-security-council-committee-on-the-admission-of-new-members-concerning-the-application-of-the-state-of-palestine-for-admission-to-membership-in-the-united-nations/",
+    "notes": "Catalogue checked; full report not reviewed.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I24-011",
     "event_date": "2024-04-18",
     "publication_date": "2024-04-23",
@@ -1040,6 +1118,45 @@
     "status": "Source page checked"
   },
   {
+    "id": "I181-007",
+    "event_date": "2024-04-18",
+    "publication_date": "2024-04-18",
+    "source": "United Nations",
+    "kind": "Official recording catalogue",
+    "title": "Admission of new members - Security Council, 9609th meeting",
+    "summary": "The Algerian draft recommendation received 12 affirmative votes, one US veto and two abstentions.",
+    "url": "https://webtv.un.org/en/asset/k1f/k1fiku4smv",
+    "notes": "Catalogue duration 1:21:52, English. Playback unverified; verbatim record S/PV.9609.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I181-008",
+    "event_date": "2024-04-18",
+    "publication_date": "2024-04-18",
+    "source": "US State Department",
+    "kind": "Official briefing",
+    "title": "Department Press Briefing – April 18, 2024",
+    "summary": "Vedant Patel argued that bilateral negotiations, Palestinian institutional reform and security arrangements were preferable to immediate UN admission.",
+    "url": "https://2021-2025.state.gov/briefings/department-press-briefing-april-18-2024/",
+    "notes": "US policy position, not a judicial determination of statehood.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I181-009",
+    "event_date": "2024-04-18",
+    "publication_date": "2024-04-18",
+    "source": "Associated Press",
+    "kind": "News report",
+    "title": "US vetoes widely supported resolution backing full UN membership for Palestine",
+    "summary": "AP reports US veto, Palestinian objections and Israeli objections to the recommendation.",
+    "url": "https://apnews.com/article/8d8ad60d8576b5ab9e70d2f8bf7e2881",
+    "notes": "Indexed report; not a legal adjudication.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I24-012",
     "event_date": "2024-04-20",
     "publication_date": "2024-04-22",
@@ -1051,6 +1168,45 @@
     "notes": "Submitted April 20, posted April 22. Executive summary checked; separate OIOS investigation of individual October 7 allegations was outside this review.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I181-010",
+    "event_date": "2024-04-22",
+    "publication_date": "2024-07-15",
+    "source": "UNRWA / Catherine Colonna",
+    "kind": "Official transcript",
+    "title": "Transcript – Ms. Catherine Colonna’s remarks to the press on the Independent Review of Mechanisms and Procedures to Ensure Adherence by UNRWA to the Humanitarian Principle of Neutrality",
+    "summary": "Colonna expressly separated her institutional review from the OIOS investigation of individual allegations.",
+    "url": "https://www.unrwa.org/transcript-%E2%80%93-ms-catherine-colonna%E2%80%99s-remarks-press-independent-review-mechanisms",
+    "notes": "Speech April 22; transcript published July 15. Original recording alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I181-011",
+    "event_date": "2024-04-22",
+    "publication_date": "2024-04-22",
+    "source": "Reuters",
+    "kind": "News report",
+    "title": "UNRWA has robust neutrality steps, Israel yet to back up claims, review says",
+    "summary": "Reuters summarizes the review’s finding of established safeguards alongside persistent implementation gaps and evidentiary concerns.",
+    "url": "https://www.reuters.com/world/middle-east/review-says-unrwa-has-robust-neutrality-steps-issues-persist-2024-04-22/",
+    "notes": "Indexed reporting; absence of evidence supplied to review is not proof of absence.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I181-012",
+    "event_date": "2024-04-22",
+    "publication_date": "2024-04-22",
+    "source": "Times of Israel",
+    "kind": "Live report",
+    "title": "‘Impossible to say where UNRWA ends and Hamas begins’: Foreign Ministry reacts to review",
+    "summary": "Israeli Foreign Ministry rejected the review as inadequate and alleged extensive militant affiliation among staff.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/impossible-to-say-where-unrwa-ends-and-hamas-begins-foreign-ministry-reacts-to-review/",
+    "notes": "Attributed allegation; underlying evidence and original ministry statement not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I24-013",
@@ -1079,6 +1235,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I181-013",
+    "event_date": "2024-04-28",
+    "publication_date": "2024-04-28",
+    "source": "World Central Kitchen",
+    "kind": "Organizational statement",
+    "title": "World Central Kitchen Resuming Gaza Operations",
+    "summary": "WCK announced restart of food assistance and described supplies awaiting entry.",
+    "url": "https://wck.org/news/chefs-for-gaza/",
+    "notes": "Announcement does not establish completed deliveries; WCK self-reported figures.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I24-015",
     "event_date": "2024-04-29",
     "publication_date": "2024-04-29",
@@ -1103,6 +1272,19 @@
     "notes": "Publisher metadata checked; interviewee opinions are not independent findings; playback unaudited.",
     "language": "English",
     "status": "Source metadata checked"
+  },
+  {
+    "id": "I181-014",
+    "event_date": "2024-04-30",
+    "publication_date": "2024-05-10",
+    "source": "OCHA",
+    "kind": "Retrospective assessment",
+    "title": "Humanitarian Access Snapshot - Gaza Strip | 1-30 April 2024",
+    "summary": "OCHA describes denials, delays, cancellations, infrastructure damage and insecurity limiting humanitarian missions.",
+    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-1-30-april-2024",
+    "notes": "Reporting cutoff April 30; published May 10. Map depicts May 10 conditions, not April 30.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I25-001",
