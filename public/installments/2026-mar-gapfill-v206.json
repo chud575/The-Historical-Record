@@ -1,0 +1,569 @@
+{
+  "edition": "2.06",
+  "period": "March 2026 targeted supplement",
+  "records": [
+    {
+      "id": "I206-001",
+      "event_date": "2026-03-01",
+      "publication_date": "2026-03-01",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "U.S., Israel and Iran trade new strikes as conflict escalates",
+      "summary": "NBC regional coverage from Tel Aviv contextualizes the escalation that coincided with Gaza crossing closures.",
+      "url": "https://www.youtube.com/watch?v=t7uos9Dlo3o",
+      "notes": "Catalogue checked; playback and duration unknown.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-002",
+      "event_date": "2026-03-03",
+      "publication_date": "2026-03-03",
+      "source": "OCHA",
+      "kind": "Institutional briefing",
+      "title": "Karem Shalom crossing re-opens for aid, fuel amid stepped up regional tensions",
+      "summary": "UN reports resumption of cargo and fuel entry following closure on February 28; Rafah and Zikim remained shut.",
+      "url": "https://www.un.org/unispal/en/document/karem-shalom-crossing-re-opens-for-aid-fuel-amid-stepped-up-regional-tensions",
+      "notes": "Headline uses Karem; body uses Kerem. Entry not equivalent to distribution.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-003",
+      "event_date": "2026-03-18",
+      "publication_date": "2026-03-18",
+      "source": "OCHA",
+      "kind": "Institutional briefing",
+      "title": "OCHA on Gaza: Aid workers deliver amid tightening restrictions",
+      "summary": "UN reported the announced Rafah reopening had not yet been implemented.",
+      "url": "https://www.un.org/unispal/document/ocha-on-gaza-aid-workers-deliver-amid-tightening-restrictions/",
+      "notes": "Contrasts with WHO retrospective date of March 18; exact operational timing unresolved.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-004",
+      "event_date": "2026-03-19",
+      "publication_date": "2026-03-19",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "Israel reopens key Gaza crossing amid new truce push",
+      "summary": "Reuters reports planned passage of eight patients and 17 accompanying relatives, attributed to the Red Crescent; diplomatic contacts attributed to unnamed sources.",
+      "url": "https://www.reuters.com/world/middle-east/israel-reopens-key-gaza-crossing-amid-new-truce-push-2026-03-19/",
+      "notes": "Planned cohort differs from WHO actual count of nine patients and 16 companions; neither implies extra travelers.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-005",
+      "event_date": "2026-03-19",
+      "publication_date": "2026-03-19",
+      "source": "OCHA",
+      "kind": "Institutional report",
+      "title": "Humanitarian Situation Report | 19 March 2026",
+      "summary": "From March 6–16, OCHA counted 53 coordinated missions: 22 facilitated, five impeded, 14 denied and 12 cancelled.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-19-march-2026",
+      "notes": "Operational categories do not establish civilian receipt; West Bank displacement also covered.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-006",
+      "event_date": "2026-03-19",
+      "publication_date": "2026-03-24",
+      "source": "AP Archive",
+      "kind": "Video catalogue",
+      "title": "Gaza's Rafah crossing reopens following almost three-week closure",
+      "summary": "PRCS spokesperson Raed al-Nims described restarting medical evacuations and expressed hope for expanded capacity.",
+      "url": "https://www.youtube.com/watch?v=HtNeJWUVZoY",
+      "notes": "Recorded March 19, uploaded March 24; translated catalogue only; planned eight patients.",
+      "language": "Arabic speech; English catalogue translation",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-007",
+      "event_date": "2026-03-19",
+      "publication_date": "2026-03-19",
+      "source": "Reuters Connect",
+      "kind": "Video catalogue",
+      "title": "Rafah crossing reopens as 18,000 in Gaza still need treatment, UN says",
+      "summary": "Catalogue includes Arabic PRCS spokesperson interview and expected combined passenger count.",
+      "url": "https://www.reutersconnect.com/item/rafah-crossing-reopens-as-18000-in-gaza-still-need-treatment-un-says/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNTcyMDE5MDMyMDI2UlAx",
+      "notes": "Original date checked; catalogue duration 2:20; upload date not established; licensing applies.",
+      "language": "Arabic speech; English catalogue translation",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-008",
+      "event_date": "2026-03-25",
+      "publication_date": "2026-03-27",
+      "source": "OCHA",
+      "kind": "Map and statistical snapshot",
+      "title": "Reported impact snapshot | Gaza Strip (25 March 2026)",
+      "summary": "Map depicts military presence and crossing status. Medical evacuation tally for March 19 and 22 is 16 patients and 30 companions.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_Mar_2026.pdf",
+      "notes": "Original PDF page 1 visually inspected; date on document March 25, catalogue publication March 27; December IPC projection is not a new assessment.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-009",
+      "event_date": "2026-03-26",
+      "publication_date": "2026-03-26",
+      "source": "WHO",
+      "kind": "Institutional report",
+      "title": "WHO Flash Update — 5–26 March 2026",
+      "summary": "WHO reports 16 patients and 30 companions evacuated March 19 and 22 combined; 17 patients and 30 companions on March 26.",
+      "url": "https://www.emro.who.int/images/stories/palestine/hip_pics/Flash_Update_26_Mar_26.pdf",
+      "notes": "Pages 1–2 visually checked; publication date inferred from dated report endpoint. WHO gives March 18 reopening, unlike EU/OCHA March 19. Reported infection counts 19,700 to 24,700 imply 25.38% growth, not stated 20%.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-010",
+      "event_date": "2026-03-30",
+      "publication_date": "2026-03-30",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel Defense Forces suspends battalion from deployment over ‘inappropriate’ incident with CNN crew",
+      "summary": "Fox reports IDF acknowledged failures and suspended a reserve battalion after the March 26 detention of CNN journalists.",
+      "url": "https://www.foxnews.com/media/israel-defense-forces-suspends-battalion-from-deployment-over-inappropriate-incident-cnn-crew.amp",
+      "notes": "Disciplinary action distinct from criminal adjudication; full official inquiry not obtained.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I206-011",
+      "event_date": "2026-03-30",
+      "publication_date": "2026-03-30",
+      "source": "CNN (syndicated)",
+      "kind": "News article",
+      "title": "Israeli military suspends battalion involved in assaulting, detaining CNN crew in West Bank",
+      "summary": "CNN reports suspension and dismissal of one soldier following its crew’s detention.",
+      "url": "https://krdo.com/news/2026/03/30/israeli-military-suspends-battalion-involved-in-assaulting-detaining-cnn-crew-in-west-bank/",
+      "notes": "Syndicated page has March 29 metadata and March 30 publication line; incident March 26; source is participant in incident.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-201",
+        "title": "Gaza military presence and crossing status — March 25, 2026",
+        "period": "2026-03-25",
+        "created": "2026-03-25",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_Mar_2026.pdf",
+        "classification": "Contemporary operational map; original PDF page 1 visually inspected",
+        "summary": "Crossing categories distinguish limited passenger and cargo movements; map legend identifies military presence.",
+        "uncertainty": "Snapshot does not determine legal sovereignty, cadastral ownership or permanent boundaries. Actual daily crossing operation may differ from classification.",
+        "rights": "Link only; reuse not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-336",
+        "title": "Raed al-Nims on medical evacuations",
+        "date": "2026-03-19",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=HtNeJWUVZoY",
+        "classification": "Attributed interview paraphrase; translated catalogue checked, no audio verification",
+        "quote": "",
+        "language": "Arabic; English catalogue translation",
+        "summary": "PRCS spokesperson described resumption of evacuation and hoped more patients could be transferred. Reuters Connect independently catalogues similar remarks.",
+        "uncertainty": "Original Arabic wording, transcript alignment and translation not checked; no verbatim quote asserted."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-321",
+        "title": "Gaza’s Rafah crossing reopens following almost three-week closure",
+        "date": "2026-03-19",
+        "publication_date": "2026-03-24",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=HtNeJWUVZoY",
+        "classification": "Publisher catalogue checked; no playback",
+        "summary": "Gaza’s Rafah crossing reopens following almost three-week closure",
+        "duration": "Unknown",
+        "language": "Arabic; English catalogue translation",
+        "rights": "Link only; publisher licensing applies; reuse not cleared.",
+        "uncertainty": "Recording completeness, original audio and transcript synchronization not verified."
+      },
+      {
+        "id": "AV-322",
+        "title": "Rafah crossing reopens as 18,000 in Gaza still need treatment, UN says",
+        "date": "2026-03-19",
+        "publication_date": "Unknown",
+        "source": "Reuters Connect",
+        "url": "https://www.reutersconnect.com/item/rafah-crossing-reopens-as-18000-in-gaza-still-need-treatment-un-says/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNTcyMDE5MDMyMDI2UlAx",
+        "classification": "Publisher catalogue checked; no playback",
+        "summary": "Rafah crossing reopens as 18,000 in Gaza still need treatment, UN says",
+        "duration": "2:20",
+        "language": "Arabic; English catalogue translation",
+        "rights": "Link only; publisher licensing applies; reuse not cleared.",
+        "uncertainty": "Recording completeness, original audio and transcript synchronization not verified."
+      },
+      {
+        "id": "AV-323",
+        "title": "U.S., Israel and Iran trade new strikes as conflict escalates",
+        "date": "2026-03-01",
+        "publication_date": "2026-03-01",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=t7uos9Dlo3o",
+        "classification": "Publisher catalogue checked; no playback",
+        "summary": "U.S., Israel and Iran trade new strikes as conflict escalates",
+        "duration": "Unknown",
+        "language": "English (catalogue)",
+        "rights": "Link only; publisher licensing applies; reuse not cleared.",
+        "uncertainty": "Recording completeness, original audio and transcript synchronization not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-380",
+        "title": "Rafah reopening date and planned versus actual medical evacuation",
+        "url": "https://www.emro.who.int/images/stories/palestine/hip_pics/Flash_Update_26_Mar_26.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Rafah reopening date and planned versus actual medical evacuation",
+        "support": "WHO states March 18 reopening and March 19 first evacuations; EU and OCHA identify March 19 reopening. Reuters reports 8 planned patients and 17 companions; UN reports 9 actual patients and 16 companions.",
+        "counterevidence": "An administrative opening and passenger movements may be distinct; exact cause of conflicting date unverified. EU cumulative total 1,719 differs from sum of stated 869 entries and 875 exits (1,744).",
+        "uncertainty": "Obtain dated operating logs, corrected EU totals and passenger manifests; do not infer misconduct.",
+        "timeline": [
+          {
+            "date": "2026-03-18",
+            "detail": "Announced opening not yet implemented per OCHA",
+            "url": "https://www.un.org/unispal/document/ocha-on-gaza-aid-workers-deliver-amid-tightening-restrictions/"
+          },
+          {
+            "date": "2026-03-19",
+            "detail": "EU crossing announcement",
+            "url": "https://www.eeas.europa.eu/eu-border-assistance-mission-rafah/eubam-rafah-redeployed-rafah-border-crossing_en"
+          },
+          {
+            "date": "2026-03-26",
+            "detail": "WHO medical evacuation summary",
+            "url": "https://www.emro.who.int/images/stories/palestine/hip_pics/Flash_Update_26_Mar_26.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-381",
+        "title": "Medical reporting arithmetic and denominators",
+        "url": "https://www.emro.who.int/images/stories/palestine/hip_pics/Flash_Update_26_Mar_26.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Medical reporting arithmetic and denominators",
+        "support": "WHO lists 19,700 January and 24,700 February ectoparasitic infection cases and describes 20% growth. Calculated growth from January baseline is 25.38%.",
+        "counterevidence": "Counts may be rounded or revised; stated 20% is close to difference divided by February total, not standard growth from January. Neither establishes population prevalence.",
+        "uncertainty": "Underlying surveillance counts, screening coverage and correction history needed.",
+        "timeline": [
+          {
+            "date": "2026-03-26",
+            "detail": "WHO report pages 1–2 checked",
+            "url": "https://www.emro.who.int/images/stories/palestine/hip_pics/Flash_Update_26_Mar_26.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-382",
+        "title": "Humanitarian mission facilitation versus actual delivery",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-19-march-2026",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Humanitarian mission facilitation versus actual delivery",
+        "support": "OCHA reports 22 facilitated of 53 missions March 6–16 (41.51%); 5 impeded, 14 denied, 12 cancelled.",
+        "counterevidence": "Security and logistical constraints differ; categories do not quantify supplies consumed or determine legal responsibility.",
+        "uncertainty": "Mission-level records and reasons for denial or cancellation needed.",
+        "timeline": [
+          {
+            "date": "2026-03-03",
+            "detail": "Cargo reopening",
+            "url": "https://www.un.org/unispal/en/document/karem-shalom-crossing-re-opens-for-aid-fuel-amid-stepped-up-regional-tensions"
+          },
+          {
+            "date": "2026-03-19",
+            "detail": "OCHA operational report",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-19-march-2026"
+          }
+        ]
+      },
+      {
+        "id": "CASE-383",
+        "title": "Military disciplinary action versus accountability for press restrictions",
+        "url": "https://krdo.com/news/2026/03/30/israeli-military-suspends-battalion-involved-in-assaulting-detaining-cnn-crew-in-west-bank/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Military disciplinary action versus accountability for press restrictions",
+        "support": "CNN and Fox report reserve battalion suspension after March 26 detention; IDF acknowledged failures via public statements reported by both.",
+        "counterevidence": "Disciplinary suspension and individual dismissal are not criminal verdicts; one case does not establish accountability across all incidents.",
+        "uncertainty": "Original inquiry, military police records and comparative cases involving Palestinian journalists required.",
+        "timeline": [
+          {
+            "date": "2026-03-26",
+            "detail": "Detention reported",
+            "url": "https://cpj.org/2026/03/cnn-crew-assaulted-and-briefly-detained-while-covering-israeli-outpost-in-west-bank/"
+          },
+          {
+            "date": "2026-03-30",
+            "detail": "Disciplinary response",
+            "url": "https://www.foxnews.com/media/israel-defense-forces-suspends-battalion-from-deployment-over-inappropriate-incident-cnn-crew.amp"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Parent edition 2.05 seven checksums verified; all inherited records retained; targeted March supplement, not exhaustive.",
+    "Dropbox v18 materialization failed; no write to read-only mount.",
+    "WHO pages 1–2 and OCHA map page 1 visually inspected. Exact crossing dates, EU count discrepancy and WHO growth figure remain unresolved.",
+    "No interactive browser or media playback testing."
+  ],
+  "coverage": [
+    {
+      "date": "2026-03-01",
+      "NBC News": "1 collected record(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-03-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-13",
+      "NBC News": "1 collected record(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-03-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 6
+    },
+    {
+      "date": "2026-03-20",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-21",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-22",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-23",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-03-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-03-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 collected record(s); further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2026-03-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-03-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-03-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "CNN": "1 collected record(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2026-03-30",
+      "NBC News": "Pending research",
+      "ABC News": "2 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "CNN": "3 collected record(s); further research pending",
+      "new_records": 8
+    },
+    {
+      "date": "2026-03-31",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    }
+  ]
+}
