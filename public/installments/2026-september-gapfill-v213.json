@@ -1,0 +1,558 @@
+{
+  "edition": "2.13",
+  "period": "September 2026 supplemental research",
+  "records": [
+    {
+      "id": "I213-001",
+      "event_date": "2026-09-10",
+      "publication_date": "2026-09-10",
+      "source": "WAFA",
+      "kind": "Institutional reporting",
+      "title": "President Abbas: Protecting Palestinians and thwarting displacement and annexation plans are our first responsibility",
+      "summary": "Abbas addressed the Fatah Revolutionary Council on Palestinian institutions, territorial unity and settlement policy.",
+      "url": "https://english.wafa.ps/Pages/Details/174603",
+      "notes": "WAFA is the Palestinian official news agency; statements and future commitments are not independent confirmation of outcomes.",
+      "language": "English",
+      "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+    },
+    {
+      "id": "I213-002",
+      "event_date": "2026-09-17",
+      "publication_date": "2026-09-21",
+      "source": "UN General Assembly",
+      "kind": "Resolution",
+      "title": "Participation by the State of Palestine during the eighty-first session",
+      "summary": "A/RES/81/1 authorizes specified remote participation arrangements for the 81st session only.",
+      "url": "https://digitallibrary.un.org/record/4129234",
+      "notes": "Official catalogue checked; official PDF direct retrieval failed. Both pages of a copy hosted by UN Watch visually inspected: https://unwatch.org/wp-content/uploads/n2623171.pdf. Adoption 17 Sep; document distribution 21 Sep. Not a grant of UN membership.",
+      "language": "English",
+      "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+    },
+    {
+      "id": "I213-003",
+      "event_date": "2026-09-17",
+      "publication_date": "",
+      "source": "UN Digital Library",
+      "kind": "Voting record",
+      "title": "Participation by the State of Palestine during the 81st session : resolution / adopted by the General Assembly",
+      "summary": "Recorded vote: 152 yes, 3 no, 4 abstentions and 34 non-voting, total 193.",
+      "url": "https://digitallibrary.un.org/record/4128222?ln=en",
+      "notes": "Official vote catalogue; adoption date verified, publication date not established. Separate from 2025 vote.",
+      "language": "English",
+      "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+    },
+    {
+      "id": "I213-004",
+      "event_date": "2026-09-23",
+      "publication_date": "2026-09-28",
+      "source": "OCHA",
+      "kind": "Operational map and statistical snapshot",
+      "title": "Reported impact snapshot | Gaza Strip (23 September 2026)",
+      "summary": "Visual map distinguishes military presence and coordination areas. The 1–22 September mission chart records 62 facilitated, 23 impeded, 4 denied and 4 withdrawn out of 93.",
+      "url": "https://container.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_23_September_2026.pdf",
+      "notes": "Original one-page PDF visually inspected. Catalogue 28 Sep. The food-security panel refers to July IPC projections and August market survey; WASH survey nonrepresentative. Use graphic legend, not extracted chart ordering.",
+      "language": "English",
+      "status": "PDF text and page image checked; underlying data not audited"
+    },
+    {
+      "id": "I213-005",
+      "event_date": "2026-09-24",
+      "publication_date": "2026-09-24",
+      "source": "WAFA",
+      "kind": "Published speech text",
+      "title": "President Abbas affirms Palestinian people will remain on their land, not accept displacement",
+      "summary": "Published English rendering: Abbas rejects displacement, advocates a demilitarized Palestinian state alongside Israel, calls for implementation of the roadmap and condemns Israeli conduct.",
+      "url": "https://english.wafa.ps/Pages/Details/175112",
+      "notes": "Opening narrative calls the day Wednesday, but 24 September 2026 was Thursday; speech date corroborated by official UN catalogue. Translation not compared to original Arabic recording. Political/legal assertions are attributed.",
+      "language": "English",
+      "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+    },
+    {
+      "id": "I213-006",
+      "event_date": "2026-09-24",
+      "publication_date": "2026-09-24",
+      "source": "Israeli Prime Minister’s Office",
+      "kind": "Published speech text",
+      "title": "נאום ראש הממשלה נתניהו בעצרת הכללית של האו״ם 2026",
+      "summary": "Government Hebrew version of Netanyahu’s UN address, which defended Israeli military policy and rejected genocide accusations.",
+      "url": "https://www.gov.il/he/pages/event-un240926",
+      "notes": "Publisher date 24 Sep, updated 25 Sep. Hebrew is a rendering of an English speech; English PMO text reproduced by JNS: https://www.jns.org/news/israel-news/full-text-netanyahus-address-at-the-u-n-general-assembly. Direct English government page unavailable. Recording not audited.",
+      "language": "Hebrew rendering; original English text reproduced separately",
+      "status": "Publisher indexed text checked; speech claims not independently established"
+    },
+    {
+      "id": "I213-007",
+      "event_date": "2026-09-24",
+      "publication_date": "2026-09-24",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "Israeli PM Benjamin Netanyahu speaks at U.N.",
+      "summary": "Network coverage of Netanyahu’s address at the General Assembly.",
+      "url": "https://www.youtube.com/watch?v=W-Hn_e1Usgc",
+      "notes": "Verified channel catalogue checked; full duration, playback and transcript not verified.",
+      "language": "English",
+      "status": "Catalogue checked; playback pending"
+    },
+    {
+      "id": "I213-008",
+      "event_date": "2026-09-24",
+      "publication_date": "2026-09-24",
+      "source": "Fox News",
+      "kind": "Video catalogue",
+      "title": "Netanyahu: 'We're going to win, we have no other choice'",
+      "summary": "Network catalogue describes coverage of Netanyahu’s address.",
+      "url": "https://www.youtube.com/watch?v=I5g6IhwAcP8",
+      "notes": "Headline is publisher label; speech excerpt/full extent and audio not verified.",
+      "language": "English",
+      "status": "Catalogue checked; playback pending"
+    },
+    {
+      "id": "I213-009",
+      "event_date": "2026-09-24",
+      "publication_date": "2026-09-24",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "State of Palestine - President Addresses United Nations General Debate, 81st Session | #UNGA",
+      "summary": "UN recording catalogue identifies Abbas’s remote address with chapter markers extending beyond 21:44.",
+      "url": "https://www.youtube.com/watch?v=6Rj3JRysFr0",
+      "notes": "Original Arabic audio is authoritative; English interpretation and automated captions are not equivalent. Exact duration and playback not verified.",
+      "language": "Arabic original; interpreted English catalogue",
+      "status": "Catalogue checked; playback pending"
+    },
+    {
+      "id": "I213-010",
+      "event_date": "2026-09-24",
+      "publication_date": "2026-09-24",
+      "source": "UNSCO",
+      "kind": "Institutional report",
+      "title": "UNSCO Report to the Ad Hoc Liaison Committee - September 2026",
+      "summary": "UNSCO distinguishes the hostage releases and reduction in large-scale hostilities from unimplemented disarmament, transitional institutions not operating in Gaza, and inadequate recovery financing.",
+      "url": "https://www.un.org/unispal/en/document/unsco-report-to-the-ad-hoc-liaison-committee-september-2026",
+      "notes": "HTML version omits footnotes; underlying fiscal figures and full report attachment not independently audited. Institutional assessments are attributed.",
+      "language": "English",
+      "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-207",
+        "title": "Gaza military presence and access — 23 September 2026",
+        "period": "2026-09-23",
+        "created": "Map heading 23 September 2026; catalogue 28 September",
+        "source": "OCHA",
+        "url": "https://container.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_23_September_2026.pdf",
+        "classification": "Contemporary operational map; original PDF page visually checked",
+        "summary": "Legend differentiates October 2025 agreed military-presence area, humanitarian movement coordination area and limited crossing categories.",
+        "uncertainty": "No sovereignty, title, permanent border or independently calculated area; GIS layers not retrieved.",
+        "rights": "Link only; reproduction terms not independently audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-347",
+        "title": "Abbas on a demilitarized Palestinian state",
+        "date": "2026-09-24",
+        "source": "WAFA",
+        "url": "https://english.wafa.ps/Pages/Details/175112",
+        "classification": "Official English translation; original Arabic delivery not verified",
+        "quote": "a demilitarized State living in security and peace alongside the State of Israel.",
+        "language": "English official rendering of Arabic",
+        "summary": "A stated policy goal, not independently demonstrated compliance or an agreement by Hamas.",
+        "uncertainty": "Audio and original Arabic transcript require comparison; check subsequent electoral and governance developments."
+      },
+      {
+        "id": "QUOTE-348",
+        "title": "Netanyahu rejects the genocide allegation",
+        "date": "2026-09-24",
+        "source": "JNS (PMO transcript reproduction)",
+        "url": "https://www.jns.org/news/israel-news/full-text-netanyahus-address-at-the-u-n-general-assembly",
+        "classification": "Attributed published English transcript; speech claim, not adjudicated finding",
+        "quote": "",
+        "language": "English; Hebrew government rendering separately linked",
+        "summary": "Netanyahu rejected the genocide allegation in his UN address. AP and CBS coverage independently corroborate the subject of his remarks.",
+        "uncertainty": "Original recording and precise delivery not checked; legal finding requires separate evidentiary analysis."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-340",
+        "title": "Abbas — UN General Debate address",
+        "date": "2026-09-24",
+        "publication_date": "2026-09-24",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=6Rj3JRysFr0",
+        "classification": "Institutional or verified network catalogue; playback unverified",
+        "summary": "General Assembly speech coverage; source descriptions checked. UN session transcript also catalogued at https://transcripts.un.org/en/asset/k18/k18iyhzwip.",
+        "duration": "Exact duration unverified; last chapter starts 21:44",
+        "language": "Arabic original; English interpreted track",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Full playback, duration, delivery and transcript synchronization pending."
+      },
+      {
+        "id": "AV-341",
+        "title": "Netanyahu — ABC News coverage",
+        "date": "2026-09-24",
+        "publication_date": "2026-09-24",
+        "source": "ABC News",
+        "url": "https://www.youtube.com/watch?v=W-Hn_e1Usgc",
+        "classification": "Institutional or verified network catalogue; playback unverified",
+        "summary": "General Assembly speech coverage; source descriptions checked. UN session transcript also catalogued at https://transcripts.un.org/en/asset/k18/k18iyhzwip.",
+        "duration": "Not verified",
+        "language": "English catalogue",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Full playback, duration, delivery and transcript synchronization pending."
+      },
+      {
+        "id": "AV-342",
+        "title": "Netanyahu — Fox News coverage",
+        "date": "2026-09-24",
+        "publication_date": "2026-09-24",
+        "source": "Fox News",
+        "url": "https://www.youtube.com/watch?v=I5g6IhwAcP8",
+        "classification": "Institutional or verified network catalogue; playback unverified",
+        "summary": "General Assembly speech coverage; source descriptions checked. UN session transcript also catalogued at https://transcripts.un.org/en/asset/k18/k18iyhzwip.",
+        "duration": "Not verified",
+        "language": "English catalogue",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Full playback, duration, delivery and transcript synchronization pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-405",
+        "title": "UN participation versus recognition and host-country visa powers",
+        "url": "https://digitallibrary.un.org/record/4129234",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "The vote authorizes limited remote participation during session 81, not full UN membership.",
+        "support": "Vote record confirms 152/3/4 with 34 non-voting; both pages of a mirrored resolution checked; paragraph 3 limits procedure to the session.",
+        "counterevidence": "US says visa restrictions relate to security and foreign policy; UN resolution objects to restrictions under the headquarters agreement. These competing legal positions do not resolve membership or sovereignty.",
+        "uncertainty": "Official PDF unavailable; compare treaty, host country committee record and US legal explanation.",
+        "timeline": [
+          {
+            "date": "2026-09-17",
+            "detail": "Recorded vote",
+            "url": "https://digitallibrary.un.org/record/4128222?ln=en"
+          },
+          {
+            "date": "2026-09-21",
+            "detail": "Distributed text (mirror)",
+            "url": "https://unwatch.org/wp-content/uploads/n2623171.pdf"
+          },
+          {
+            "date": "2026-09-24",
+            "detail": "Actual remote speech",
+            "url": "https://www.youtube.com/watch?v=6Rj3JRysFr0"
+          }
+        ]
+      },
+      {
+        "id": "CASE-406",
+        "title": "Opposing genocide allegations and denials at UNGA",
+        "url": "https://english.wafa.ps/Pages/Details/175112",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Abbas alleges genocide; Netanyahu rejects the allegation. Neither political speech establishes the legal result.",
+        "support": "Published Palestinian speech and Israeli PMO rendering document positions; independent reporting records the disagreement.",
+        "counterevidence": "The Genocide Convention requires assessment of prohibited acts and specific intent; Commission findings and Israeli objections must be evaluated using the same evidence standard, rather than counting speeches.",
+        "uncertainty": "Original delivery and case records outstanding; distinguish ICJ provisional measures and merits, commission conclusions and criminal adjudications.",
+        "timeline": [
+          {
+            "date": "2026-09-24",
+            "detail": "Abbas statement",
+            "url": "https://english.wafa.ps/Pages/Details/175112"
+          },
+          {
+            "date": "2026-09-24",
+            "detail": "Netanyahu government rendering",
+            "url": "https://www.gov.il/he/pages/event-un240926"
+          }
+        ]
+      },
+      {
+        "id": "CASE-407",
+        "title": "Ceasefire achievement versus transitional governance and recovery",
+        "url": "https://www.un.org/unispal/en/document/unsco-report-to-the-ad-hoc-liaison-committee-september-2026",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UNSCO says hostage returns and reduced large-scale hostilities coexist with unimplemented disarmament and non-operational transitional arrangements.",
+        "support": "24 Sep report and Abbas’s stated roadmap position support separating commitments from observable milestones.",
+        "counterevidence": "Israel cites security and disarmament prerequisites; Palestinian leadership calls for a time-limited transition and unified authority. Neither confirms the implementation of reciprocal obligations.",
+        "uncertainty": "Original verification reports, financial disbursement and negotiation documents pending.",
+        "timeline": [
+          {
+            "date": "2026-09-24",
+            "detail": "UNSCO report",
+            "url": "https://www.un.org/unispal/en/document/unsco-report-to-the-ad-hoc-liaison-committee-september-2026"
+          },
+          {
+            "date": "2026-09-24",
+            "detail": "Abbas address",
+            "url": "https://english.wafa.ps/Pages/Details/175112"
+          }
+        ]
+      },
+      {
+        "id": "CASE-408",
+        "title": "Humanitarian access chart versus extraction-order error",
+        "url": "https://container.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_23_September_2026.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Visual chart gives 62/93 facilitated in 1–22 September (66.67%). August is 91/151 (60.26%).",
+        "support": "Read the actual colors: August 16 denied and 4 withdrawn, matching previous edition, not the reversed numbers in machine-extracted chart. September shows 4 and 4.",
+        "counterevidence": "Partial September interval differs from full August; mission counts do not measure civilian receipt. Survey dates differ by sector.",
+        "uncertainty": "Underlying consignment, mission and household data require independent audit.",
+        "timeline": [
+          {
+            "date": "2026-09-23",
+            "detail": "Operational snapshot",
+            "url": "https://container.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_23_September_2026.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "September 2026 supplemental research: official vote and mirrored resolution, both leaders’ published positions, verified network catalogues and original OCHA page image; no original audio or full legal/financial audit. September coverage remains selective. Existing 1993 ledger discrepancy remains. Official UN resolution PDF and English PMO page inaccessible.",
+    "No prior version overwritten; repository collections page inherited mismatch of displayed edition and JSON fetch target identified separately."
+  ],
+  "coverage": [
+    {
+      "date": "2026-09-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 collected record(s); further research pending",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-09-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-16",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s); further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-09-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2026-09-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-20",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-21",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-22",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-23",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-24",
+      "NBC News": "1 collected record(s); further research pending",
+      "ABC News": "1 collected record(s); further research pending",
+      "Fox News": "1 collected record(s); further research pending",
+      "CNN": "2 collected record(s); further research pending",
+      "new_records": 11
+    },
+    {
+      "date": "2026-09-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-09-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-09-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-09-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    }
+  ]
+}
