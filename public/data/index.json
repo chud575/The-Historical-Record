@@ -30,9 +30,24 @@
     "path": "data/1919.json"
   },
   {
+    "year": "1920",
+    "count": 1,
+    "path": "data/1920.json"
+  },
+  {
+    "year": "1921",
+    "count": 4,
+    "path": "data/1921.json"
+  },
+  {
     "year": "1922",
-    "count": 5,
+    "count": 7,
     "path": "data/1922.json"
+  },
+  {
+    "year": "1923",
+    "count": 1,
+    "path": "data/1923.json"
   },
   {
     "year": "1936",
