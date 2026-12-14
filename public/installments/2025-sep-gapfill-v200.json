@@ -1,0 +1,557 @@
+{
+  "edition": "2.00",
+  "period": "September 2025 targeted gap fill",
+  "records": [
+    {
+      "id": "I200-001",
+      "event_date": "2025-09-03",
+      "publication_date": "2025-09-03",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot catalogue",
+      "title": "Reported impact snapshot | Gaza Strip (3 September 2025)",
+      "summary": "Indexed map reports 86.5% in areas subject to military restrictions, displacement orders, or both.",
+      "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-3-september-2025",
+      "notes": "PDF direct retrieval failed; map value from indexed excerpt, not visual inspection.",
+      "language": "English",
+      "status": "Catalogue and indexed PDF excerpt checked"
+    },
+    {
+      "id": "I200-002",
+      "event_date": "2025-09-10",
+      "publication_date": "2025-09-10",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot",
+      "title": "Reported impact snapshot | Gaza Strip — 10 September 2025",
+      "summary": "Map reports 82% within combined restriction or displacement categories. Property documentation and damage figures cite earlier assessments; food-security projections are from August IPC.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_10_September_2025%20final.pdf",
+      "notes": "Page visually inspected. Heading and creation footer agree; 77 northern and 43 southern coordinated missions for September 3–9, with 35 and 15 facilitated respectively. Do not equate access classification with sovereignty or ownership.",
+      "language": "English",
+      "status": "PDF page 1 visually checked"
+    },
+    {
+      "id": "I200-003",
+      "event_date": "2025-09-12",
+      "publication_date": "2025-09-12",
+      "source": "United Nations Digital Library",
+      "kind": "Official voting record",
+      "title": "Endorsement of the New York Declaration on the Peaceful Settlement of the Question of Palestine and the Implementation of the Two-State Solution",
+      "summary": "Decision A/DEC/80/506 adopted 142–10 with 12 abstentions.",
+      "url": "https://digitallibrary.un.org/record/4088073",
+      "notes": "Formal vote record complements inherited meeting summary; not bilateral treaty or UN membership admission.",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked"
+    },
+    {
+      "id": "I200-004",
+      "event_date": "2025-09-16",
+      "publication_date": "2025-09-16",
+      "source": "UN Commission of Inquiry",
+      "kind": "Official press release",
+      "title": "Israel has committed genocide in the Gaza Strip, UN Commission of Inquiry finds",
+      "summary": "Commission concludes that four convention-prohibited categories of acts and specific intent were established in its assessment; evidence period ends July 31, 2025.",
+      "url": "https://www.un.org/unispal/en/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25",
+      "notes": "Attributed commission finding, not final ICJ merits judgment. Israel rejects mandate, methods and conclusions; independent underlying evidence audit pending.",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked"
+    },
+    {
+      "id": "I200-005",
+      "event_date": "2025-09-16",
+      "publication_date": "2025-09-16",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "UN report alleges Israel committing genocide in Gaza",
+      "summary": "US ABC News catalogue describes commission finding and Israeli rejection.",
+      "url": "https://www.youtube.com/watch?v=DJzbfcvHYzQ",
+      "notes": "Not Australian ABC; catalogue only, not playback.",
+      "language": "English",
+      "status": "Catalogue metadata checked"
+    },
+    {
+      "id": "I200-006",
+      "event_date": "2025-09-21",
+      "publication_date": "2025-09-21",
+      "source": "UK Prime Minister’s Office",
+      "kind": "Official speech",
+      "title": "PM statement on the recognition of Palestine: 21 September 2025",
+      "summary": "Starmer announces formal recognition, framing it as support for two states and hostage release.",
+      "url": "https://www.gov.uk/government/speeches/pm-statement-on-the-recognition-of-palestine-21-september-2025",
+      "notes": "Official English transcript labels itself as delivered; audio not checked.",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked"
+    },
+    {
+      "id": "I200-007",
+      "event_date": "2025-09-21",
+      "publication_date": "2025-09-21",
+      "source": "Australian Prime Minister",
+      "kind": "Official statement",
+      "title": "Australia recognises the state of Palestine",
+      "summary": "Formal recognition effective September 21; subsequent diplomatic relations and embassies to be considered in light of reform commitments.",
+      "url": "https://www.pm.gov.au/media/australia-recognises-state-palestine",
+      "notes": "Recognition and diplomatic implementation are distinct.",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked"
+    },
+    {
+      "id": "I200-008",
+      "event_date": "2025-09-21",
+      "publication_date": "2025-09-21",
+      "source": "Government of Canada / UN reproduction",
+      "kind": "Official statement reproduction",
+      "title": "Statement by Prime Minister Carney on Canada’s recognition of the State of Palestine",
+      "summary": "Canada announces recognition while supporting Israeli security and Palestinian governance reforms.",
+      "url": "https://www.un.org/unispal/en/document/statement-pm-canada-21sep25",
+      "notes": "UN hosts non-UN document without endorsing its contents.",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked"
+    },
+    {
+      "id": "I200-009",
+      "event_date": "2025-09-29",
+      "publication_date": "2025-09-29",
+      "source": "White House / American Presidency Project",
+      "kind": "Primary document reproduction",
+      "title": "White House Press Release - President Donald J. Trump’s Comprehensive Plan to End the Gaza Conflict",
+      "summary": "Published proposal sets out a conditional cessation of hostilities, exchange arrangements, staged withdrawal and transitional governance.",
+      "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-president-donald-j-trumps-comprehensive-plan-end-the-gaza",
+      "notes": "Proposal is not signed bilateral agreement; compare later implementation separately.",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked"
+    },
+    {
+      "id": "I200-010",
+      "event_date": "2025-09-29",
+      "publication_date": "2025-09-29",
+      "source": "CNN (syndicated)",
+      "kind": "News report",
+      "title": "What’s in the White House’s latest peace plan to end the war in Gaza",
+      "summary": "CNN describes publicly released twenty-point proposal and Netanyahu support; Hamas acceptance had not yet been established.",
+      "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/09/29/whats-in-the-white-houses-latest-peace-plan-to-end-the-war-in-gaza/",
+      "notes": "Syndicated CNN byline, not ABC News despite host domain.",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked"
+    },
+    {
+      "id": "I200-011",
+      "event_date": "2025-09-30",
+      "publication_date": "2025-09-30",
+      "source": "Fox News",
+      "kind": "News report",
+      "title": "Trump gives Hamas 'three to four days' to accept plan or meet a 'a very sad end'",
+      "summary": "Reports deadline and competing political reactions to proposed agreement.",
+      "url": "https://www.foxnews.com/world/trump-gives-hamas-three-four-days-accept-plan-meet-a-very-sad-end",
+      "notes": "Search-index report checked; exact original publication timestamp not recovered. Event date based on report context.",
+      "language": "English",
+      "status": "Indexed report; publication date provisional"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-195",
+        "title": "Gaza operational restrictions — 10 September 2025",
+        "period": "2025-09-10",
+        "created": "2025-09-10",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_10_September_2025%20final.pdf",
+        "classification": "Contemporary operational map; PDF visually inspected",
+        "summary": "82% in military-zone and/or displacement-order categories; tactical pauses excluded from map. The September 3 indexed map gives 86.5%; different dates and restrictions can change without altering sovereignty.",
+        "uncertainty": "Underlying geographic layers, survey boundaries and independent field verification not acquired. No ownership inference.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-327",
+        "title": "Keir Starmer — recognition announcement",
+        "date": "2025-09-21",
+        "source": "UK Prime Minister’s Office",
+        "url": "https://www.gov.uk/government/speeches/pm-statement-on-the-recognition-of-palestine-21-september-2025",
+        "classification": "Official English transcript; delivery not independently played",
+        "quote": "Formally recognises the State of Palestine.",
+        "language": "English (original published wording)",
+        "summary": "Recognition announcement in address supporting two-state diplomacy and hostage release; corroborated by Australia and Canada announcements as coordinated action.",
+        "uncertainty": "Excerpt begins mid-sentence; recording and delivery not audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-307",
+        "title": "Q&A: Israel has committed genocide in Gaza, UN Commission finds | Press Conference, 16 Sept. 2025",
+        "date": "2025-09-16",
+        "publication_date": "2025-09-16",
+        "source": "UN Human Rights Council",
+        "url": "https://www.youtube.com/watch?v=trUcK8hHaIA",
+        "classification": "Institutional recording catalogue",
+        "summary": "Commission press conference associated with its genocide analysis; compare official report and Israeli rebuttal.",
+        "duration": "Not verified",
+        "language": "Catalogue description English; audio languages unverified",
+        "rights": "Link only; reproduction license unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not verified."
+      },
+      {
+        "id": "AV-308",
+        "title": "UN report alleges Israel committing genocide in Gaza",
+        "date": "2025-09-16",
+        "publication_date": "2025-09-16",
+        "source": "ABC News (US)",
+        "url": "https://www.youtube.com/watch?v=DJzbfcvHYzQ",
+        "classification": "Network video catalogue",
+        "summary": "Contemporary report on commission conclusions and Israeli rejection.",
+        "duration": "Not verified",
+        "language": "English catalogue description",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback and wording beyond description not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-356",
+        "title": "Commission genocide finding versus court adjudication",
+        "url": "https://www.un.org/unispal/en/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Test the specific-intent and prohibited-act reasoning independently of institutional identity.",
+        "support": "Commission reports four prohibited act categories and infers specific intent from statements and conduct.",
+        "counterevidence": "Israel disputes commission impartiality, scope and evidentiary selection; these objections do not by themselves refute the specific evidence. A commission finding is not an ICJ judgment.",
+        "uncertainty": "Underlying witness materials, original language statements, alternative explanations and entire report require audit.",
+        "timeline": [
+          {
+            "date": "2025-09-16",
+            "detail": "Commission release",
+            "url": "https://www.un.org/unispal/en/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25"
+          },
+          {
+            "date": "2025-09-16",
+            "detail": "Israeli rejection",
+            "url": "https://embassies.gov.il/ungeneva/en/news/16-09-2025"
+          }
+        ]
+      },
+      {
+        "id": "CASE-357",
+        "title": "Recognition versus statehood implementation and UN membership",
+        "url": "https://digitallibrary.un.org/record/4088073",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare official acts of recognition with diplomatic relations and territorial arrangements.",
+        "support": "UK, Australia and Canada announced recognition September 21; UN declaration endorsement September 12.",
+        "counterevidence": "Recognition does not alone settle borders, effective administration, private ownership, security arrangements or UN membership.",
+        "uncertainty": "Full diplomatic instruments and subsequent implementation records pending.",
+        "timeline": [
+          {
+            "date": "2025-09-12",
+            "detail": "UN vote",
+            "url": "https://digitallibrary.un.org/record/4088073"
+          },
+          {
+            "date": "2025-09-21",
+            "detail": "UK speech",
+            "url": "https://www.gov.uk/government/speeches/pm-statement-on-the-recognition-of-palestine-21-september-2025"
+          },
+          {
+            "date": "2025-09-21",
+            "detail": "Australian statement",
+            "url": "https://www.pm.gov.au/media/australia-recognises-state-palestine"
+          },
+          {
+            "date": "2025-09-21",
+            "detail": "Canadian statement",
+            "url": "https://www.un.org/unispal/en/document/statement-pm-canada-21sep25"
+          }
+        ]
+      },
+      {
+        "id": "CASE-358",
+        "title": "September peace proposal versus agreed ceasefire",
+        "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-president-donald-j-trumps-comprehensive-plan-end-the-gaza",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Track publicly released plan separately from earlier reported 21-point draft.",
+        "support": "September 29 published 20-point proposal and Israeli support; CNN reporting describes acceptance still outstanding from Hamas.",
+        "counterevidence": "An announcement of support by one party is not mutual agreement or evidence of actual implementation.",
+        "uncertainty": "Original earlier draft, negotiating annexes and subsequent agreements remain acquisition targets.",
+        "timeline": [
+          {
+            "date": "2025-09-29",
+            "detail": "Published proposal",
+            "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-president-donald-j-trumps-comprehensive-plan-end-the-gaza"
+          },
+          {
+            "date": "2025-09-29",
+            "detail": "CNN account",
+            "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/09/29/whats-in-the-white-houses-latest-peace-plan-to-end-the-war-in-gaza/"
+          },
+          {
+            "date": "2025-09-30",
+            "detail": "Fox deadline report",
+            "url": "https://www.foxnews.com/world/trump-gives-hamas-three-four-days-accept-plan-meet-a-very-sad-end"
+          }
+        ]
+      },
+      {
+        "id": "CASE-359",
+        "title": "Operational access and documentation versus ownership",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_10_September_2025%20final.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Examine OCHA access maps and inherited property-document statistics without confusing them with title records.",
+        "support": "September 10 operational map reports 82%; OCHA cites February assessment that 62% lack access to ownership documentation.",
+        "counterevidence": "Lack of access to documentation is not lack of ownership. Operational map changes need not indicate changes in sovereignty.",
+        "uncertainty": "Underlying cadastral, land registry and GIS records not acquired.",
+        "timeline": [
+          {
+            "date": "2025-09-10",
+            "detail": "OCHA map and snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_10_September_2025%20final.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted September supplement. No exhaustive daily or source audit.",
+    "OCHA September 10 PDF page 1 visually inspected; September 3 PDF direct access failed.",
+    "Network and institutional video playback not checked; direct UN general debate and NBC/CNN article access restricted.",
+    "Historical foundations preserved without modification."
+  ],
+  "coverage": [
+    {
+      "date": "2025-09-01",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-04",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-05",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-06",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-07",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-08",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-09",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2025-09-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-11",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-12",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-09-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-15",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-16",
+      "ABC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 7
+    },
+    {
+      "date": "2025-09-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-18",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-19",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-20",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-21",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2025-09-22",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-24",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-25",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-09-26",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-27",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-09-28",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-09-29",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "2 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 7
+    },
+    {
+      "date": "2025-09-30",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 2
+    }
+  ]
+}
