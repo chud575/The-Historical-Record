@@ -5993,6 +5993,19 @@
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
+    "id": "I202-001",
+    "event_date": "2025-11-04",
+    "publication_date": "2025-11-04",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 13",
+    "summary": "Reported food parcels distributed to 13,200 households since November began, two per household.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-13",
+    "notes": "Households served are not unique individual recipients; underlying distribution logs not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I43-003",
     "event_date": "2025-11-05",
     "publication_date": "2025-11-05",
@@ -6017,6 +6030,19 @@
     "notes": "Report date.",
     "language": "English",
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
+    "id": "I202-002",
+    "event_date": "2025-11-06",
+    "publication_date": "2025-11-06",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Humanitarian Situation Update #337 | West Bank",
+    "summary": "OCHA recorded 150 harvest-related settler attacks from October 1 to November 3 and damage to more than 4,200 trees and saplings.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-337-west-bank",
+    "notes": "October all-category settler attacks and harvest-specific incidents have different denominators. OCHA attributes injuries to both settlers and Israeli forces.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
   },
   {
     "id": "I43-005",
@@ -6045,6 +6071,19 @@
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
+    "id": "I202-003",
+    "event_date": "2025-11-10",
+    "publication_date": "2025-11-10",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 18",
+    "summary": "Reported six new primary healthcare centres since the ceasefire and approximately 160,000 daily bread bundles at 19 supported bakeries as of November 9.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-18",
+    "notes": "Production is not individual consumption; resumed operation does not mean full functionality.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I43-007",
     "event_date": "2025-11-11",
     "publication_date": "2025-11-11",
@@ -6056,6 +6095,45 @@
     "notes": "IDF classification and breach claim not independently established.",
     "language": "English",
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
+    "id": "I202-004",
+    "event_date": "2025-11-12",
+    "publication_date": "2025-11-12",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 19",
+    "summary": "Reported more than 1.2 million hot meals delivered on November 10 through 194 kitchens.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-19",
+    "notes": "Event-date field represents report date; activity dates recorded here.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I202-005",
+    "event_date": "2025-11-13",
+    "publication_date": "2025-11-13",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 20",
+    "summary": "Reported treatment of 9,200 acute malnutrition cases in October versus 11,700 in September and 14,400 in August; 110,000 children screened in October.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-20",
+    "notes": "Treatment counts depend on access and screening, not a population-wide prevalence series.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I202-006",
+    "event_date": "2025-11-14",
+    "publication_date": "2025-11-14",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 21",
+    "summary": "Reported over 1.3 million meals delivered on November 12 and emergency shelter distributions November 13.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-21",
+    "notes": "Meal totals are operational reports, not a measurement of nutritional adequacy.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
   },
   {
     "id": "I43-008",
@@ -6136,6 +6214,84 @@
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
+    "id": "I202-007",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 23",
+    "summary": "Reported that November 14 flooding affected more than 13,000 families; health service points reached 219 as of November 16.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-23",
+    "notes": "Flood impacts and response figures attributed to OCHA; report date distinct from rainfall date.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I202-008",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "United Nations",
+    "kind": "Original legal document",
+    "title": "Resolution 2803 (2025)",
+    "summary": "Operative paragraphs authorize transitional governance and a temporary stabilization force through December 31, 2027, subject to further Council action; written progress reports requested every six months.",
+    "url": "https://digitallibrary.un.org/record/4093207/files/S_RES_2803_%282025%29-EN.pdf",
+    "notes": "Original PDF text retrieved; screenshots failed. Annex and operative paragraphs distinguish conditional statehood pathway and withdrawal from implementation. Existing vote and HTML records retained.",
+    "language": "English (published text or catalogue)",
+    "status": "Original PDF text checked; visual inspection failed"
+  },
+  {
+    "id": "I202-009",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "United Nations",
+    "kind": "Verbatim record catalogue",
+    "title": "Security Council, 80th year :: 10046th meeting, Monday, 17 November 2025, New York",
+    "summary": "Official 20-page meeting record catalogued under S/PV.10046 in six UN languages.",
+    "url": "https://digitallibrary.un.org/record/4093696?ln=en",
+    "notes": "Catalogue checked, full verbatim record not audited. Distinguish from automatic transcript.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I202-010",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "United Nations",
+    "kind": "Audiovisual transcript catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10046th meeting",
+    "summary": "UN speech-recognition transcript catalogue reports duration 01:37:45.",
+    "url": "https://transcripts.un.org/en/sc/10046",
+    "notes": "Automatically generated transcript explicitly not an official UN record; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I202-011",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "CNN (syndicated)",
+    "kind": "News analysis",
+    "title": "A US plan for Gaza with big ambition and scant detail faces crucial UN vote",
+    "summary": "Pre-vote analysis considered governance and security arrangements and possible objections.",
+    "url": "https://www.egyptindependent.com/a-us-plan-for-gaza-with-big-ambition-and-scant-detail-faces-crucial-un-vote/",
+    "notes": "Prospective analysis published before adoption; not proof of implementation.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I202-012",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "The Security Council resolution on Gaza is an important step in the consolidation of the ceasefire, says UN Secretary-General",
+    "summary": "Spokesperson welcomed adoption and urged implementation and progression to a two-state political process.",
+    "url": "https://www.un.org/unispal/en/document/sg-note-to-correspondents-17nov25",
+    "notes": "Institutional published statement, not proof of compliance.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I43-014",
     "event_date": "2025-11-19",
     "publication_date": "2025-11-19",
@@ -6201,6 +6357,19 @@
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
+    "id": "I202-013",
+    "event_date": "2025-11-24",
+    "publication_date": "2025-11-24",
+    "source": "The Times of Israel",
+    "kind": "News article",
+    "title": "Gaza Humanitarian Foundation announces end of operations in Strip after 5 months",
+    "summary": "Reported closure announcement and executive director John Acree’s claim that the new coordination mechanism would take up its approach.",
+    "url": "https://www.timesofisrael.com/gaza-humanitarian-foundation-announces-end-of-operations-in-strip-after-5-months/",
+    "notes": "Attributed claim; independent proof of adoption, recipient outcomes and final financial audit absent.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I43-019",
     "event_date": "2025-11-25",
     "publication_date": "2025-11-25",
@@ -6225,6 +6394,19 @@
     "notes": "Military characterization attributed.",
     "language": "English",
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
+    "id": "I202-014",
+    "event_date": "2025-11-26",
+    "publication_date": "2025-11-26",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported Impact Snapshot | Gaza Strip — 26 November 2025",
+    "summary": "Visual check of operational map and coordination chart: four intervals total 113 facilitated, 62 impeded, 26 denied and 19 withdrawn out of 220 missions.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_26_November_2025.pdf",
+    "notes": "Map distinguishes military presence and crossing classifications; not a legal boundary. Food survey dates November 1–10; no raw survey or mission audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Original PDF and page image checked; underlying data unaudited"
   },
   {
     "id": "I43-021",
