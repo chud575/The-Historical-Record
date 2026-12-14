@@ -1,0 +1,636 @@
+{
+  "edition": "2.08",
+  "period": "May 2026 targeted supplement",
+  "records": [
+    {
+      "id": "I208-001",
+      "event_date": "2026-05-02",
+      "publication_date": "2026-05-02",
+      "source": "OCHA / UN",
+      "kind": "Institutional statement reproduction",
+      "title": "OCHA: Six months into the ceasefire, humanitarian aid has saved lives in Gaza, but risks remain",
+      "summary": "Tom Fletcher credited scaled-up assistance with saving lives and called for sustained access and civilian protection. OCHA described continued displacement and medical referral constraints.",
+      "url": "https://www.un.org/unispal/en/document/ocha-six-months-into-the-ceasefire-humanitarian-aid-has-saved-lives-in-gaza-but-risks-remain",
+      "notes": "UN reproduction of X posts; original social media timestamp and linked data not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-002",
+      "event_date": "2026-05-04",
+      "publication_date": "2026-05-05",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "IDF claims to have taken out Hamas commander who participated in Oct 7",
+      "summary": "Fox reports the Israeli military announced a strike against a Hamas commander, whom it accused of involvement in the October 2023 attack.",
+      "url": "https://www.foxnews.com/world/idf-claims-taken-hamas-commander-participated-oct-7/",
+      "notes": "Indexed publisher excerpt only; direct opening failed. Military identification and alleged role remain attributed; event date differs from report date.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-003",
+      "event_date": "2026-05-06",
+      "publication_date": "2026-05-06",
+      "source": "Reuters Connect",
+      "kind": "Video catalogue",
+      "title": "Gaza rally backs detained flotilla activists, as Israeli court rejects appeal",
+      "summary": "Catalogue describes a Gaza rally supporting detained activists and includes a translated Arabic interview.",
+      "url": "https://www.reutersconnect.com/item/gaza-rally-backs-detained-flotilla-activists-as-israeli-court-rejects-appeal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBODI5ODA2MDUyMDI2UlAx",
+      "notes": "Shot list checked; audio, court order and translation not independently checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-004",
+      "event_date": "2026-05-08",
+      "publication_date": "2026-05-08",
+      "source": "UN human rights experts",
+      "kind": "Institutional statement",
+      "title": "Israel must immediately release Gaza-bound Flotilla activists, say UN experts",
+      "summary": "Independent UN experts challenged the legality of interceptions and detention and raised mistreatment allegations.",
+      "url": "https://www.un.org/unispal/en/document/israel-must-immediately-release-un-experts-8may26",
+      "notes": "Indexed institutional statement; legal characterization and allegations are attributed, not a judicial determination.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-005",
+      "event_date": "2026-05-10",
+      "publication_date": "2026-05-10",
+      "source": "The Times of Israel / AFP",
+      "kind": "News article",
+      "title": "Israel says two Gaza flotilla activists deported after weeklong detention",
+      "summary": "Israel announced deportation of two activists following detention and questioning; the report says they were released without charge.",
+      "url": "https://www.timesofisrael.com/israel-says-two-gaza-flotilla-activists-deported-after-weeklong-detention/",
+      "notes": "Publisher excerpt; Israeli affiliation allegations not a conviction, complete case records unavailable.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-006",
+      "event_date": "2026-05-13",
+      "publication_date": "2026-05-14",
+      "source": "CNN (syndicated)",
+      "kind": "News article",
+      "title": "Gaza risks becoming permanently divided, top official warns",
+      "summary": "Mladenov warned at a Wednesday briefing that a prolonged stalemate could cement division and obstruct civilian recovery.",
+      "url": "https://ktvz.com/news/national-world/cnn-world/2026/05/14/gaza-risks-becoming-permanently-divided-top-official-warns/",
+      "notes": "CNN Newsource byline and publication date checked on affiliate. Wednesday inferred as May 13; original briefing not played.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-007",
+      "event_date": "2026-05-13",
+      "publication_date": "2026-05-13",
+      "source": "UNRWA / UN",
+      "kind": "Situation report",
+      "title": "UNRWA Situation Report #221 on the Humanitarian Crisis in the Gaza Strip and the Occupied West Bank, including East Jerusalem",
+      "summary": "UNRWA reports movement of the military demarcation line and increased proximity of its facilities to militarized areas.",
+      "url": "https://www.un.org/unispal/en/document/unrwa-situation-report-221-on-the-humanitarian-crisis-in-the-gaza-strip-and-the-occupied-west-bank-including-east-jerusalem",
+      "notes": "Reporting interval May 6–12; underlying geospatial observations unverified; institutional account.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-008",
+      "event_date": "2026-05-18",
+      "publication_date": "2026-05-18",
+      "source": "The Times of Israel",
+      "kind": "News article",
+      "title": "Israeli Navy intercepts vessels in Gaza-bound flotilla off Cyprus coast",
+      "summary": "Reports renewed interceptions; cites Israeli authorities and organizers offering conflicting characterizations of the mission.",
+      "url": "https://www.timesofisrael.com/israeli-navy-begins-to-intercept-vessels-in-gaza-bound-flotilla-off-cyprus-coast/",
+      "notes": "Publisher shows May 19 update. Legal jurisdiction and aid inventories not independently established.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-009",
+      "event_date": "2026-05-20",
+      "publication_date": "2026-05-25",
+      "source": "OCHA / UN",
+      "kind": "Map and statistical snapshot",
+      "title": "Reported impact snapshot - Gaza Strip (20 May 2026)",
+      "summary": "Operational map and chart show military presence and crossing categories; the mission chart records 67 facilitated of 109 coordinated missions May 1–19.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_20_May_2026.pdf",
+      "notes": "One-page PDF visually checked; heading/footer May 20; UN catalogue May 25. Food survey is April 1–15 and WASH telephone survey not population-representative.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-010",
+      "event_date": "2026-05-21",
+      "publication_date": "2026-05-21",
+      "source": "Associated Press",
+      "kind": "News article",
+      "title": "Israel deports hundreds of Gaza flotilla activists after international backlash",
+      "summary": "AP reports about 420 departures to Turkey; detainees alleged abuse, denied by Israeli prison officials; Netanyahu rebuked the security minister while defending the blockade.",
+      "url": "https://apnews.com/article/israel-flotilla-gaza-sumud-deportations-f1101fc45ecf0d384c43e3562c3a1c61",
+      "notes": "Article body checked; event date confirmed by photo captions and weekday, display update timestamp did not render. Allegations not independently adjudicated.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-011",
+      "event_date": "2026-05-21",
+      "publication_date": "2026-05-21",
+      "source": "Associated Press",
+      "kind": "News article",
+      "title": "UN council urged to use every means at its disposal to press Hamas to disarm",
+      "summary": "Mladenov urged Hamas to accept the roadmap and Israel to meet ceasefire obligations; Hamas disputed the Board report’s treatment of Israeli compliance.",
+      "url": "https://apnews.com/article/un-israel-palestinians-gaza-board-peace-hamas-2d4c4a8e57aa6bbfa07a25c6cb4bbd23",
+      "notes": "Headline checked in search index; body checked; event date from UN meeting; AP display update timestamp did not render. No independent enforcement audit.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-012",
+      "event_date": "2026-05-21",
+      "publication_date": "2026-05-21",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10155th meeting",
+      "summary": "UN catalogue lists Mladenov, UN humanitarian officials, a Palestine Red Crescent representative and Council/state speakers; 3:03:10.",
+      "url": "https://webtv.un.org/en/asset/k15/k156kn2gyp",
+      "notes": "Official production date May 21; separate upload timestamp unknown; no playback. Provisional verbatim record catalogued separately.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-013",
+      "event_date": "2026-05-21",
+      "publication_date": "2026-05-22",
+      "source": "Reuters Connect",
+      "kind": "Video catalogue",
+      "title": "RECENT: Outrage grows as Gaza-bound flotilla activists detained in Israel arrive home",
+      "summary": "Catalogue includes an English interview with a Norwegian delegation activist alleging abuse during detention.",
+      "url": "https://www.reutersconnect.com/item/recent-outrage-grows-as-gaza-bound-flotilla-activists-detained-in-israel-arrive-home/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMjc4MTIyMDUyMDI2UlAx/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQzI3ODEyMjA1MjAyNlJQMQ",
+      "notes": "May 21 recording date; May 22 catalogue context; exact separate upload time not displayed for this item. 1:13 catalogue length; testimony not adjudicated.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-014",
+      "event_date": "2026-05-25",
+      "publication_date": "2026-05-25",
+      "source": "ABC News (Australia; not US ABC)",
+      "kind": "Video transcript",
+      "title": "Flotilla detainee alleges abuse",
+      "summary": "Australian broadcaster publishes an interview with Neve O’Connor describing her treatment during interception and detention.",
+      "url": "https://www.abc.net.au/news/2026-05-25/flotilla-detainee-alleges-abuse-/106719762",
+      "notes": "Transcript checked; video duration 8:57; audio not played. Firsthand allegations, not adjudicated findings.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I208-015",
+      "event_date": "2026-05-25",
+      "publication_date": "Unknown (after 2026-06-12 reporting cutoff)",
+      "source": "UN Secretary-General",
+      "kind": "Retrospective report excerpt",
+      "title": "Implementation of Security Council resolution 2334 (2016)",
+      "summary": "A later quarterly UN report says an online platform for Area C land registration applications was launched May 25.",
+      "url": "https://digitallibrary.un.org/record/4121185/files/S_2026_513-EN.pdf#page=1",
+      "notes": "Indexed first-page PDF excerpt only; direct PDF opening failed; no visual verification; publication month June inferred from report coverage through June 12; exact date unknown. Platform operation not independently checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-203",
+        "title": "Gaza military presence and crossing status — May 20, 2026",
+        "period": "2026-05-20",
+        "created": "2026-05-20 (printed footer)",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_20_May_2026.pdf",
+        "classification": "Contemporary operational map; original PDF visually inspected",
+        "summary": "Legend separates military presence, closed crossings, limited cargo and limited passenger access. Date on map and footer agree; separate UN catalogue dated May 25.",
+        "uncertainty": "No sovereignty, title or permanent border conclusion; exact geographic data layers not independently audited.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-338",
+        "title": "Tom Fletcher on humanitarian progress and remaining needs",
+        "date": "2026-05-02",
+        "source": "OCHA / UN",
+        "url": "https://www.un.org/unispal/en/document/ocha-six-months-into-the-ceasefire-humanitarian-aid-has-saved-lives-in-gaza-but-risks-remain",
+        "classification": "Published institutional statement reproduced by UN; original post not independently opened",
+        "quote": "Many lives have been saved in Gaza",
+        "language": "English (published statement)",
+        "summary": "Fletcher attributes humanitarian gains to increased relief operations and urges continued access and civilian protection.",
+        "uncertainty": "Independent causal assessment and original post metadata outstanding."
+      },
+      {
+        "id": "QUOTE-339",
+        "title": "Richard Anderson describes treatment in Israeli detention",
+        "date": "2026-05-21",
+        "source": "Reuters Connect",
+        "url": "https://www.reutersconnect.com/item/recent-outrage-grows-as-gaza-bound-flotilla-activists-detained-in-israel-arrive-home/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMjc4MTIyMDUyMDI2UlAx/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQzI3ODEyMjA1MjAyNlJQMQ",
+        "classification": "Attributed firsthand interview; English shot-list transcription checked; allegation disputed",
+        "quote": "",
+        "language": "English (catalogue transcription)",
+        "summary": "The activist alleged physical mistreatment and degrading treatment. AP separately reports Israeli prison officials denied other detainees’ abuse allegations.",
+        "uncertainty": "No independent medical records, full recording or court findings; no inference to every detainee."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-327",
+        "title": "Security Council, 10155th meeting",
+        "date": "2026-05-21",
+        "publication_date": "Unknown (production 2026-05-21)",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k15/k156kn2gyp",
+        "classification": "Official catalogue checked; no playback",
+        "summary": "Briefing on Board of Peace first report; separate provisional verbatim record: https://www.un.org/unispal/en/document/security-council-meeting-on-21-may-2026-on-the-middle-east-peace-process-verbatim-record-s-pv-10155",
+        "duration": "3:03:10 (catalogue)",
+        "language": "Original audio and Arabic, Chinese, English, French, Russian, Spanish tracks listed",
+        "rights": "Link only; reproduction terms not cleared.",
+        "uncertainty": "Completeness and transcript synchronization unverified."
+      },
+      {
+        "id": "AV-328",
+        "title": "Reuters Connect interview with Richard Anderson",
+        "date": "2026-05-21",
+        "publication_date": "Unknown (May 22 compilation context)",
+        "source": "Reuters Connect",
+        "url": "https://www.reutersconnect.com/item/recent-outrage-grows-as-gaza-bound-flotilla-activists-detained-in-israel-arrive-home/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMjc4MTIyMDUyMDI2UlAx/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQzI3ODEyMjA1MjAyNlJQMQ",
+        "classification": "Licensable video catalogue and shot list checked; no playback",
+        "summary": "English firsthand testimony by returned flotilla participant; allegations remain attributed.",
+        "duration": "1:13 (catalogue)",
+        "language": "English interview listed",
+        "rights": "Reuters copyright; licensing account required; no reproduction.",
+        "uncertainty": "Raw footage and medical corroboration unavailable."
+      },
+      {
+        "id": "AV-329",
+        "title": "Flotilla detainee alleges abuse",
+        "date": "2026-05-25",
+        "publication_date": "2026-05-25",
+        "source": "ABC News (Australia)",
+        "url": "https://www.abc.net.au/news/2026-05-25/flotilla-detainee-alleges-abuse-/106719762",
+        "classification": "Publisher transcript and catalogue checked; no playback",
+        "summary": "Sarah Ferguson interviews returned activist Neve O’Connor; distinguishes Australian ABC from US ABC.",
+        "duration": "8:57 (publisher)",
+        "language": "English transcript",
+        "rights": "Link only; reuse not cleared.",
+        "uncertainty": "Full footage and independent corroboration not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-388",
+        "title": "Board of Peace first report: disarmament and reciprocal ceasefire obligations",
+        "url": "https://www.un.org/unispal/document/implementation-of-united-nations-security-council-resolution-2803-2025-report-of-the-board-of-peace-through-the-office-of-the-high-representative-for-gaza-s-2026-418/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Compare the Board’s May 15 attribution of stalled implementation to Hamas with the May 21 briefing and competing claims.",
+        "support": "Board identifies refusal of verified decommissioning and civilian transition as principal obstacle; Mladenov calls for a roadmap.",
+        "counterevidence": "Mladenov also calls on Israel to fulfill obligations; Hamas disputes the Board’s accounting and links demilitarization to Israeli withdrawal, according to AP. Neither position independently establishes compliance.",
+        "uncertainty": "Full primary report direct access failed; indexed excerpt only. Need detailed implementation metrics, Israeli and Hamas primary statements and independent monitoring.",
+        "timeline": [
+          {
+            "date": "2026-05-15",
+            "detail": "First report S/2026/418",
+            "url": "https://www.un.org/unispal/document/implementation-of-united-nations-security-council-resolution-2803-2025-report-of-the-board-of-peace-through-the-office-of-the-high-representative-for-gaza-s-2026-418/"
+          },
+          {
+            "date": "2026-05-21",
+            "detail": "AP report on Security Council briefing",
+            "url": "https://apnews.com/article/un-israel-palestinians-gaza-board-peace-hamas-2d4c4a8e57aa6bbfa07a25c6cb4bbd23"
+          }
+        ]
+      },
+      {
+        "id": "CASE-389",
+        "title": "Flotilla detention: sanctions, maritime legality and individual treatment",
+        "url": "https://apnews.com/article/israel-flotilla-gaza-sumud-deportations-f1101fc45ecf0d384c43e3562c3a1c61",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Examine distinct propositions about the flotilla’s purpose, sanctions, lawful interception and treatment in detention.",
+        "support": "Israeli authorities assert a security rationale; US Treasury sanctions specified organizers, not every participant. Israeli prison officials deny abuse allegations.",
+        "counterevidence": "Returned detainees allege mistreatment, and Netanyahu rebuked the security minister’s conduct; UN experts dispute legality of the interceptions. Evidence of one proposition cannot settle the others.",
+        "uncertainty": "Need original sanctions evidence, maritime legal analysis, detention logs, medical evaluations and investigations; testimony is not a verdict.",
+        "timeline": [
+          {
+            "date": "2026-05-08",
+            "detail": "UN experts statement",
+            "url": "https://www.un.org/unispal/en/document/israel-must-immediately-release-un-experts-8may26"
+          },
+          {
+            "date": "2026-05-19",
+            "detail": "US Treasury sanctions (inherited record)",
+            "url": "https://home.treasury.gov/news/press-releases/sb0501"
+          },
+          {
+            "date": "2026-05-21",
+            "detail": "AP report and competing claims",
+            "url": "https://apnews.com/article/israel-flotilla-gaza-sumud-deportations-f1101fc45ecf0d384c43e3562c3a1c61"
+          }
+        ]
+      },
+      {
+        "id": "CASE-390",
+        "title": "Humanitarian mission reporting intervals and survey representativeness",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_20_May_2026.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "May snapshot lists May 1–19 67/109 facilitated (61.47%); full April 91/145 (62.76%). April 29 snapshot used April 1–28 84/130 (64.62%).",
+        "support": "Published categories permit comparison of rates when periods are labelled; May snapshot reports April full-month totals and an April food survey.",
+        "counterevidence": "Partial months differ in duration; facilitation is not delivered tonnage or consumption. WASH phone survey is explicitly nonrepresentative; older data cannot be relabelled May outcomes.",
+        "uncertainty": "Mission logs, revisions, consignment outcomes and sampling methodology not audited.",
+        "timeline": [
+          {
+            "date": "2026-04-29",
+            "detail": "April partial-month snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_April_2026.pdf"
+          },
+          {
+            "date": "2026-05-20",
+            "detail": "May snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_20_May_2026.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-391",
+        "title": "Area C land registration platform versus transfer of ownership",
+        "url": "https://digitallibrary.un.org/record/4121185/files/S_2026_513-EN.pdf#page=1",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "A retrospective UN report identifies the May 25 platform launch as an implementation step for the February government decision.",
+        "support": "Online application processing may facilitate registration and adjudication; launch is a reported administrative development.",
+        "counterevidence": "Registration can affect competing title claims; administrative mechanisms do not themselves establish sovereignty or the validity of individual title transfers.",
+        "uncertainty": "Need primary platform announcement, application rules, parcel adjudications, objections, court cases and original government decision; PDF indexed excerpt only.",
+        "timeline": [
+          {
+            "date": "2026-02-15",
+            "detail": "Government Decision 3882 (Hebrew reproduction)",
+            "url": "https://next.obudget.org/i/gov_decisions/aeabb627-6ee5-46a8-b5a1-97498bd50f9f"
+          },
+          {
+            "date": "2026-05-25",
+            "detail": "Platform launch reported retrospectively",
+            "url": "https://digitallibrary.un.org/record/4121185/files/S_2026_513-EN.pdf#page=1"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "May 2026 targeted gap filling; inherited records retained. UN Board report indexed excerpt only, direct open failed. May 20 OCHA map visually checked; separate publication dates recorded. AP timestamps did not render; May 21 event verified by meeting and captions. NBC existing catalogue and US ABC existing article rechecked but not duplicated; Australian ABC separate. No AV playback; no ancient map expansion. June UN land-registration report date unverified; indexed PDF excerpt only. No exhaustive daily audit.",
+    "Existing US ABC story event May 20, publisher update May 21 confirmed; inherited record left unchanged."
+  ],
+  "coverage": [
+    {
+      "date": "2026-05-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 record(s) indexed; further research pending",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-05-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-05-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 record(s) indexed; further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2026-05-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-05-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 record(s) indexed; further research pending",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-05-20",
+      "NBC News": "Pending research",
+      "ABC News": "1 record(s) indexed; further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-05-21",
+      "NBC News": "1 record(s) indexed; further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 6
+    },
+    {
+      "date": "2026-05-22",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-23",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-05-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "2 record(s) indexed; further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2026-05-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-05-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-05-31",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    }
+  ]
+}
