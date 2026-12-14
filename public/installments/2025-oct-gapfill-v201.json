@@ -1,0 +1,554 @@
+{
+  "edition": "2.01",
+  "period": "October 2025 targeted supplement",
+  "records": [
+    {
+      "id": "I201-001",
+      "event_date": "2025-10-12",
+      "publication_date": "2025-10-12",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Humanitarian aid begins moving into Gaza as ceasefire holds",
+      "summary": "NBC catalogue describes aid groups moving into Gaza and returning displaced Palestinians.",
+      "url": "https://www.youtube.com/watch?v=TxVCA-LW6K0",
+      "notes": "Published October 12; playback and duration unchecked.",
+      "language": "English (published text or catalogue)",
+      "status": "Catalogue metadata checked; playback unverified"
+    },
+    {
+      "id": "I201-002",
+      "event_date": "2025-10-13",
+      "publication_date": "2025-10-13",
+      "source": "ICRC Iran",
+      "kind": "Institutional mirror",
+      "title": "Israel and the occupied territories: ICRC facilitates the return of 20 hostages and 1,809 detainees as part of ceasefire agreement",
+      "summary": "Regional mirror retains original title with 1,809, but body gives corrected 1,808 direct transfers and 1,968 overall releases.",
+      "url": "https://ir.icrc.org/en/2025/10/israel-and-the-occupied-territories-icrc-facilitates-the-return-of-20-hostages-and-1-809-detainees-as-part-of-ceasefire-agreement/",
+      "notes": "Primary ICRC page explicitly explains administrative correction; exact correction date unknown. https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-20-hostages-and-1809-detainees",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I201-003",
+      "event_date": "2025-10-13",
+      "publication_date": "2025-10-13",
+      "source": "United Nations in Egypt",
+      "kind": "Official statement",
+      "title": "Statement attributable to the Spokesperson for the Secretary-General - on Gaza",
+      "summary": "Welcomes implementation of ceasefire, credits mediation and calls for durable two-state political process.",
+      "url": "https://egypt.un.org/en/303154-statement-attributable-spokesperson-secretary-general-gaza",
+      "notes": "Published statement attributed to spokesperson Stéphane Dujarric, not independently verified oral delivery.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I201-004",
+      "event_date": "2025-10-13",
+      "publication_date": "2025-10-13",
+      "source": "Egyptian Presidency",
+      "kind": "Video catalogue",
+      "title": "Sharm El-Sheikh Summit for Peace on the Agreement to End the War in Gaza",
+      "summary": "Official presidency catalogue records summit on agreement to end Gaza war.",
+      "url": "https://www.youtube.com/watch?v=JsCfRf1hkaw",
+      "notes": "Event and upload October 13; duration, completeness and oral contents not checked.",
+      "language": "English (published text or catalogue)",
+      "status": "Catalogue metadata checked; playback unverified"
+    },
+    {
+      "id": "I201-005",
+      "event_date": "2025-10-22",
+      "publication_date": "2025-10-22",
+      "source": "International Court of Justice / UN",
+      "kind": "Official legal summary",
+      "title": "Summary of the ICJ Advisory Opinion of 22 October 2025",
+      "summary": "Court found aid obligations unanimous; relief schemes including UNRWA supported 10–1. Court considered institutional neutrality allegations insufficiently substantiated; recognizes in principle choice of providers subject to adequate supply.",
+      "url": "https://www.un.org/unispal/en/document/summary-advisory-opinion-icj-22oct25",
+      "notes": "Advisory proceeding No. 196, not genocide merits judgment; separate opinions not fully audited.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I201-006",
+      "event_date": "2025-10-22",
+      "publication_date": "2025-10-22",
+      "source": "Israel Ministry of Foreign Affairs / IsraelFM",
+      "kind": "Official statement republished",
+      "title": "Israel categorically rejects the ICJ’s “advisory opinion”",
+      "summary": "MFA rejects opinion, alleges infiltration of UNRWA and asserts compliance with international law.",
+      "url": "https://israel.fm/breaking-only/israel-categorically-rejects-the-icjs-advisory-opinion/",
+      "notes": "MFA-attributed text; claimed membership figures and supporting evidence not independently authenticated.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I201-007",
+      "event_date": "2025-10-22",
+      "publication_date": "2025-10-22",
+      "source": "UN Web TV / ICJ",
+      "kind": "Video catalogue",
+      "title": "THE HAGUE – The International Court of Justice (ICJ) delivers its Advisory Opinion on the Obligations of Israel",
+      "summary": "Institutional catalogue for reading of advisory opinion.",
+      "url": "https://webtv.un.org/en/asset/k1w/k1wxfveu86",
+      "notes": "Production date October 22; duration 02:06:41, English/French/original; actual playback unverified.",
+      "language": "English (published text or catalogue)",
+      "status": "Catalogue metadata checked; playback unverified"
+    },
+    {
+      "id": "I201-008",
+      "event_date": "2025-10-26",
+      "publication_date": "2025-10-26",
+      "source": "UNRWA / UN",
+      "kind": "Institutional analysis",
+      "title": "The ICJ Advisory Opinion on Israel’s obligations - key conclusions relating to UNRWA",
+      "summary": "UNRWA summarizes opinion and distinguishes identification of duties from legal consequences of conduct.",
+      "url": "https://www.un.org/unispal/en/document/unrwa-press-release-26oct25",
+      "notes": "Agency interpretation; refer to original ICJ text for operative provisions.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I201-009",
+      "event_date": "2025-10-29",
+      "publication_date": "2025-10-29",
+      "source": "UN OCHA",
+      "kind": "Statistical snapshot and map",
+      "title": "Reported Impact Snapshot | Gaza Strip — 29 October 2025",
+      "summary": "Visual check of map and access chart: facilitated missions 42/112 October 1–7 and 42/64 October 22–28.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_October_2025.pdf",
+      "notes": "Operational map, not sovereign boundary; multiple statistics refer to earlier dates; mission records not audited.",
+      "language": "English (published text or catalogue)",
+      "status": "Original PDF and page image checked; underlying data unaudited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-196",
+        "title": "Gaza military presence and crossing status — 29 October 2025",
+        "period": "2025-10-29",
+        "created": "2025-10-29",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_October_2025.pdf",
+        "classification": "Contemporary operational map; original PDF visually inspected",
+        "summary": "Legend marks military presence, roads and crossing status; heading and footer agree on date. Not equivalent to previous combined displacement-order and military-zone map category.",
+        "uncertainty": "No independent GIS validation or cadastral evidence. Not a sovereign boundary.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-328",
+        "title": "Stéphane Dujarric — statement on Gaza",
+        "date": "2025-10-13",
+        "source": "United Nations in Egypt",
+        "url": "https://egypt.un.org/en/303154-statement-attributable-spokesperson-secretary-general-gaza",
+        "classification": "Official English published statement; delivery unverified",
+        "quote": "consolidate the ceasefire and transform it into lasting peace",
+        "language": "English published wording; original spoken language unverified",
+        "summary": "Appeal from Secretary-General through spokesperson at Sharm el-Sheikh.",
+        "uncertainty": "Not evidence of implementation or agreement by all parties."
+      },
+      {
+        "id": "QUOTE-329",
+        "title": "Israeli MFA — rejection of advisory opinion",
+        "date": "2025-10-22",
+        "source": "Israel MFA / IsraelFM",
+        "url": "https://israel.fm/breaking-only/israel-categorically-rejects-the-icjs-advisory-opinion/",
+        "classification": "Official attributed English statement, republished",
+        "quote": "Israel categorically rejects the ICJ’s “advisory opinion”",
+        "language": "English published wording; Hebrew counterpart not checked",
+        "summary": "Rejection based on claimed political bias and UNRWA infiltration; not an adjudicated finding.",
+        "uncertainty": "Original evidence underlying allegations not independently assessed."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-309",
+        "title": "Humanitarian aid begins moving into Gaza as ceasefire holds",
+        "date": "2025-10-12",
+        "publication_date": "2025-10-12",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=TxVCA-LW6K0",
+        "classification": "Institutional or network video catalogue",
+        "summary": "Contemporary recording catalogue; date checked.",
+        "duration": "Not verified",
+        "language": "Original audio language not checked",
+        "rights": "Link only",
+        "uncertainty": "Playback, completeness and synchronization not verified."
+      },
+      {
+        "id": "AV-310",
+        "title": "Sharm El-Sheikh Summit for Peace on the Agreement to End the War in Gaza",
+        "date": "2025-10-13",
+        "publication_date": "2025-10-13",
+        "source": "Egyptian Presidency",
+        "url": "https://www.youtube.com/watch?v=JsCfRf1hkaw",
+        "classification": "Institutional or network video catalogue",
+        "summary": "Contemporary recording catalogue; date checked.",
+        "duration": "Not verified",
+        "language": "Original audio language not checked",
+        "rights": "Link only",
+        "uncertainty": "Playback, completeness and synchronization not verified."
+      },
+      {
+        "id": "AV-311",
+        "title": "ICJ reading of advisory opinion",
+        "date": "2025-10-22",
+        "publication_date": "2025-10-22",
+        "source": "UN Web TV / ICJ",
+        "url": "https://webtv.un.org/en/asset/k1w/k1wxfveu86",
+        "classification": "Institutional or network video catalogue",
+        "summary": "Contemporary recording catalogue; date checked.",
+        "duration": "02:06:41",
+        "language": "English/French/original per catalogue",
+        "rights": "ICJ catalogue states all rights reserved: https://icj-web.leman.un-icc.cloud/multimedia/205914",
+        "uncertainty": "Playback, completeness and synchronization not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-360",
+        "title": "ICJ relief obligations versus agency-specific security objections",
+        "url": "https://www.un.org/unispal/en/document/summary-advisory-opinion-icj-22oct25",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "ICJ relief obligations versus agency-specific security objections",
+        "support": "Court held adequate supply duty unanimous and relief including UNRWA 10–1; provider choice in principle subject to adequate supply.",
+        "counterevidence": "Israel alleges institutional infiltration and rejects opinion; court found evidence insufficient to establish institutional non-neutrality. Individual misconduct and organizational impartiality distinct.",
+        "uncertainty": "Separate opinions, security evidence, post-opinion operational outcomes not fully audited; advisory opinion not genocide judgment.",
+        "timeline": [
+          {
+            "date": "2025-10-22",
+            "detail": "ICJ summary",
+            "url": "https://www.un.org/unispal/en/document/summary-advisory-opinion-icj-22oct25"
+          },
+          {
+            "date": "2025-10-22",
+            "detail": "MFA rebuttal",
+            "url": "https://israel.fm/breaking-only/israel-categorically-rejects-the-icjs-advisory-opinion/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-361",
+        "title": "Direct ICRC transfer versus total releases and correction",
+        "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-20-hostages-and-1809-detainees",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Direct ICRC transfer versus total releases and correction",
+        "support": "Corrected direct transfer figure 1,808 and total releases 1,968.",
+        "counterevidence": "Regional mirror still has 1,809 in headline; administrative error explicitly acknowledged by primary ICRC statement.",
+        "uncertainty": "Exact correction timestamp and original release register not acquired.",
+        "timeline": [
+          {
+            "date": "2025-10-13",
+            "detail": "ICRC correction notice",
+            "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-20-hostages-and-1809-detainees"
+          },
+          {
+            "date": "2025-10-13",
+            "detail": "Regional mirror",
+            "url": "https://ir.icrc.org/en/2025/10/israel-and-the-occupied-territories-icrc-facilitates-the-return-of-20-hostages-and-1-809-detainees-as-part-of-ceasefire-agreement/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-362",
+        "title": "Ceasefire access improvement versus adequacy of relief",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_October_2025.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Ceasefire access improvement versus adequacy of relief",
+        "support": "OCHA access chart records 37.5% facilitated October 1–7 and 65.625% October 22–28.",
+        "counterevidence": "Same absolute facilitated count (42); denominator changed from 112 to 64. Not equivalent to volume or civilian consumption.",
+        "uncertainty": "Individual mission logs and comparable delivery volumes absent; intervals differ in security conditions.",
+        "timeline": [
+          {
+            "date": "2025-10-12",
+            "detail": "NBC catalogue",
+            "url": "https://www.youtube.com/watch?v=TxVCA-LW6K0"
+          },
+          {
+            "date": "2025-10-29",
+            "detail": "OCHA snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_October_2025.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-363",
+        "title": "Summit declaration versus implemented peace",
+        "url": "https://egypt.un.org/en/303154-statement-attributable-spokesperson-secretary-general-gaza",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Summit declaration versus implemented peace",
+        "support": "UN spokesperson welcomes ceasefire and calls for renewed two-state political process.",
+        "counterevidence": "Summit and mediator statements do not themselves establish final borders or mutually accepted final-status settlement.",
+        "uncertainty": "Negotiating instruments and subsequent compliance need independent review.",
+        "timeline": [
+          {
+            "date": "2025-10-13",
+            "detail": "Summit catalogue",
+            "url": "https://www.youtube.com/watch?v=JsCfRf1hkaw"
+          },
+          {
+            "date": "2025-10-13",
+            "detail": "UN statement",
+            "url": "https://egypt.un.org/en/303154-statement-attributable-spokesperson-secretary-general-gaza"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Prior records preserved; primary ICRC correction was already in archive; regional mirror added to document headline discrepancy.",
+    "PDF visually inspected; no media playback.",
+    "Direct NBC and CNN text access blocked."
+  ],
+  "coverage": [
+    {
+      "date": "2025-10-01",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-04",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-05",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-10-06",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-07",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-08",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-10-09",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-10-10",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-10-11",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-12",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-10-13",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 9
+    },
+    {
+      "date": "2025-10-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-15",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-16",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-10-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-18",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-19",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-10-20",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-21",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-10-22",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-10-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-24",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-25",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-26",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-10-27",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-28",
+      "ABC News": "Pending research",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2025-10-29",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2025-10-30",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-10-31",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    }
+  ]
+}
