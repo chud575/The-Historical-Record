@@ -1,0 +1,281 @@
+{
+  "edition": "2.20",
+  "parent": "2.19.1",
+  "period": "1930–1935 historical foundations gap-fill",
+  "records": [
+    {
+      "id": "I220-001",
+      "event_date": "1930-08-22",
+      "publication_date": "1930-10",
+      "source": "John Hope Simpson / Britain Palestine Project",
+      "kind": "Government inquiry (transcription)",
+      "title": "Report on Immigration, Land Settlement and Development (Cmd. 3686)",
+      "summary": "Report signed August 22 and presented to Parliament in October. It found little additional agricultural land under prevailing cultivation methods except undeveloped land held by Jewish agencies.",
+      "url": "https://britainpalestineproject.org/hope-simpson-report/",
+      "notes": "Conclusion excerpt: https://www.palquest.org/en/node/21809 . Conditional finding, not immutable physical capacity. Maps identified as a separate appendix; original scans and land measurements pending.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-002",
+      "event_date": "1930-10-21",
+      "publication_date": "1930-10",
+      "source": "British government / PalQuest",
+      "kind": "Policy statement (transcription)",
+      "title": "Passfield White Paper: Palestine, Statement of Policy (Cmd. 3692)",
+      "summary": "British government reviewed immigration, land and development after the Shaw and Hope Simpson inquiries and set out its proposed policy in light of competing communal interests.",
+      "url": "https://www.palquest.org/en/historictext/6716/passfield-white-paper",
+      "notes": "Exact October 21 date in 1930 mandatory report https://www.un.org/unispal/en/document/auto-insert-193812; UN catalogue gives October 1 (month-level cataloguing may be involved). Original printed copy not audited.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-003",
+      "event_date": "1931-02-13",
+      "publication_date": "1931-02-13",
+      "source": "Ramsay MacDonald / UNISPAL",
+      "kind": "Diplomatic letter (reproduction)",
+      "title": "MacDonald letter to Chaim Weizmann",
+      "summary": "Prime minister supplied an authoritative interpretation of the 1930 policy, reaffirming the national-home obligation and protections for existing non-Jewish communities.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-207187",
+      "notes": "Compare Passfield statement and mandatory report. Direct opening failed; indexed text checked. Distinguish authoritative interpretation from actual land and immigration administration.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-004",
+      "event_date": "1931-11-18",
+      "publication_date": "1932–1933",
+      "source": "Mandatory government / ECF",
+      "kind": "Census (catalogue and retrospective table)",
+      "title": "1931 Census of Palestine",
+      "summary": "ECF reports 1,035,821 people: 759,712 Muslim, 174,610 Jewish, 91,398 Christian and 10,101 other. These are religious categories, not ethnic or ancestry classifications.",
+      "url": "https://database.ecf.org.il/issues/issue/1091",
+      "notes": "Corroborated by 1936 Statistical Abstract table 6 (printed in 1937): https://www.palestineremembered.com/images/pdf/Statistical_Abstract_of_Palestine-1936-edition-google-version.pdf#page=25 . PDF text obtained but screenshot failed; census volumes not visually audited. 66,553 Bedouin estimated according to census summary https://cojs.org/wp-content/uploads/Census_1931.pdf#page=1 .",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-005",
+      "event_date": "1932-03-28",
+      "publication_date": "1932",
+      "source": "Israel Film Archive / Steven Spielberg Jewish Film Archive",
+      "kind": "Silent film catalogue",
+      "title": "Palestine Journal",
+      "summary": "Aleksander Ford documentary catalogue describes footage of the first Maccabiah, celebrations and civic events in 1932.",
+      "url": "https://jfc.org.il/en/news_journal/67512-2/",
+      "notes": "First Maccabiah opening date from institutional retrospective https://jfc.org.il/en/collection/the-story-of-hebrew-sport/ . Film spans several events; event date does not date all footage. Czech intertitles described; playback not verified.",
+      "language": "Silent; Czech intertitles described",
+      "status": "Institutional indexed catalogue checked"
+    },
+    {
+      "id": "I220-006",
+      "event_date": "1933-08",
+      "publication_date": "",
+      "source": "British mandatory administration / UNISPAL",
+      "kind": "Legislation (official annual report)",
+      "title": "Protection of Cultivators legislation",
+      "summary": "The 1933 report describes statutory tenancy and restrictions on eviction unless a qualifying tenant has access to a suitable subsistence area, subject to exceptions.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-197873",
+      "notes": "Month given in annual report paragraph 27; original ordinance and court implementation not checked. Official assertion of adequate protection is not proof of actual outcomes.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-007",
+      "event_date": "1933-10-13",
+      "publication_date": "",
+      "source": "Murison Commission / PalQuest",
+      "kind": "Official inquiry (transcription)",
+      "title": "Murison Commission report on the October–November 1933 disturbances",
+      "summary": "Commission investigated disturbances of October 13–November 3 in several cities, in the context of opposition to immigration and land transfers. British police conduct and protest activity require independent source comparison.",
+      "url": "https://www.palquest.org/en/node/16353",
+      "notes": "Event date is first day of inquiry period, not publication date. Direct retrieval failed. Mandatory 1933 report corroborates period https://www.un.org/unispal/en/document/auto-insert-197873 . Hansard transcription https://hansard.parliament.uk/Commons/1933-07-11/debates/02a431d1-894e-4a4f-8462-4848635ea431/Palestine is indexed under July 11 despite discussing subsequent October and November events; date unresolved.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-008",
+      "event_date": "1933-11-23",
+      "publication_date": "1933-11-23",
+      "source": "UK Parliament / Hansard",
+      "kind": "Parliamentary debate",
+      "title": "Palestine",
+      "summary": "Colonial secretary denied that the proposed legislative council would constitute responsible government, and cited a census-based estimate of migration from Syrian rural districts and Transjordan for 1922–1931.",
+      "url": "https://hansard.parliament.uk/Commons/1933-11-23/debates/a9f3c498-7478-484c-a733-722b78ac691c/Palestine?highlight=palestinian",
+      "notes": "Questions 43–44. Estimate did not exceed 4,000; minister acknowledged unrestricted movement and no recent figures. Not a count of all Arab migration or a measure of ancestry.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-009",
+      "event_date": "1934",
+      "publication_date": "",
+      "source": "British mandatory administration / UNISPAL",
+      "kind": "Annual report",
+      "title": "Administration of Palestine and Trans-Jordan for the Year 1934",
+      "summary": "Mandatory report describes peaceful January protest processions within government-imposed limits as well as continuing Arab political opposition to immigration and land sales.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-193586",
+      "notes": "Reporting year only; government characterizations not independently verified. Original Arabic and Hebrew press pending.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    },
+    {
+      "id": "I220-010",
+      "event_date": "1935-04",
+      "publication_date": "1935",
+      "source": "Israel Film Archive / Nathan Axelrod Newsreel Collection",
+      "kind": "Film catalogue",
+      "title": "The Second Maccabiah",
+      "summary": "Film catalogue describes delegations and sporting events in the second Maccabiah.",
+      "url": "https://jfc.org.il/en/news_journal/27111-2/105428-2/",
+      "notes": "April month corroborated by separate 8-minute catalogue https://jfc.org.il/en/news_journal/27111-2/92883-2/ . This record is the 4-minute version; playback, audio and intertitle language unverified.",
+      "language": "Audio/intertitle language unverified",
+      "status": "Institutional indexed catalogue checked"
+    },
+    {
+      "id": "I220-011",
+      "event_date": "1935-12-21",
+      "publication_date": "",
+      "source": "British mandatory administration / UNISPAL",
+      "kind": "Government proposal (annual report)",
+      "title": "Legislative Council proposals presented to Arab and Jewish leaders",
+      "summary": "High Commissioner presented proposals on December 21 and 22 respectively. Arab leaders said they would consider the proposal; Jewish leaders rejected it. The proposal retained extensive mandatory powers.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-204438",
+      "notes": "Paragraphs 22–23; exact publication day not established. UN catalogue dates report December 31, 1935, but introduction mentions New Year 1936, so date is reporting year rather than confirmed publication. Minutes and party responses pending.",
+      "language": "English (original or identified reproduction)",
+      "status": "Indexed source text checked; direct access not established"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-219",
+        "title": "Survey of Palestine, Palestine 02-south",
+        "period": "1930–1932",
+        "created": "Corrections to March 1930; boundaries to February 1932 (catalogue)",
+        "source": "Survey of Palestine / Eran Laor Cartographic Collection / Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Palestine%2C_Palestine_02-south_%28FL27932958_2369489%29.jpg",
+        "classification": "Contemporary survey map, catalogue lead",
+        "summary": "Southern sheet of two-sheet 1:250,000 map. Catalogue separately dates corrections and boundaries.",
+        "uncertainty": "No visual audit of legend or boundary line; creation date and rights outside catalogue attribution not established. Survey boundary is not private title.",
+        "rights": "Credit Eran Laor collection; specific license not verified, link only."
+      },
+      {
+        "id": "MAP-220",
+        "title": "Palestine compiled, drawn & printed by Survey of Palestine, 1934; revised January 1937",
+        "period": "1934–1937",
+        "created": "1934 compilation; January 1937 revision",
+        "source": "Survey of Palestine / National Library of Israel, Eran Laor Cartographic Collection",
+        "url": "https://www.nli.org.il/en/maps/NNL_ALEPH990023679370205171/NLI",
+        "classification": "Contemporary map, revised edition; catalogue checked",
+        "summary": "Catalogue distinguishes compilation and revision. Not a map fixed to 1934 alone.",
+        "uncertainty": "No image/legend audit; revision content and administrative line interpretation pending.",
+        "rights": "NLI marks public domain in Israel and requests credit; other jurisdictional restrictions not assessed."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-362",
+        "title": "Hope Simpson on agricultural settlement capacity",
+        "date": "1930-08-22",
+        "source": "John Hope Simpson, Cmd. 3686, conclusion (PalQuest excerpt)",
+        "url": "https://www.palquest.org/en/node/21809",
+        "classification": "Indexed reproduction of contemporary official finding; original print pending",
+        "quote": "with the present methods of Arab cultivation",
+        "language": "English original",
+        "summary": "Important qualification on the assessment of available agricultural land; exceptions include undeveloped reserve land held by Jewish agencies.",
+        "uncertainty": "Historical methodology and actual improvements in cultivation require independent review."
+      },
+      {
+        "id": "QUOTE-363",
+        "title": "Cunliffe-Lister on the scale of migration from Transjordan and Syrian rural districts",
+        "date": "1933-11-23",
+        "source": "Sir Philip Cunliffe-Lister, UK Parliament, Hansard question 44",
+        "url": "https://hansard.parliament.uk/Commons/1933-11-23/debates/a9f3c498-7478-484c-a733-722b78ac691c/Palestine?highlight=palestinian",
+        "classification": "Indexed official parliamentary transcript; attributed census estimate",
+        "quote": "the addition to the population of Palestine due to migration from Syrian country districts and Transjordan did not exceed 4,000",
+        "language": "English original",
+        "summary": "Estimate specifically applies to 1922–1931 and two source regions. Minister noted unrestricted movement and lack of more recent counts.",
+        "uncertainty": "Original census calculation and gross movements unverified; cannot generalize to other periods, places, or ancestry."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-357",
+        "title": "Palestine Journal",
+        "date": "1932",
+        "publication_date": "",
+        "source": "Israel Film Archive / Steven Spielberg Jewish Film Archive; director Aleksander Ford",
+        "url": "https://jfc.org.il/en/news_journal/67512-2/",
+        "classification": "Indexed institutional catalogue, silent documentary",
+        "summary": "Civic, sporting, religious and diplomatic events, including first Maccabiah; catalogue descriptions rather than verified scenes.",
+        "duration": "15 minutes (catalogue)",
+        "language": "Silent; Czech intertitles described",
+        "rights": "Archive terms restrict protected material; link only, reproduction rights unestablished.",
+        "uncertainty": "Playback, original intertitles and filming dates for individual sequences unverified; upload date unknown."
+      },
+      {
+        "id": "AV-358",
+        "title": "The Second Maccabiah (four-minute catalogue item)",
+        "date": "1935-04",
+        "publication_date": "",
+        "source": "Israel Film Archive / Nathan Axelrod Newsreel Collection",
+        "url": "https://jfc.org.il/en/news_journal/27111-2/105428-2/",
+        "classification": "Indexed institutional catalogue",
+        "summary": "Delegations, stadium and sporting events. Separate eight-minute catalogue item exists; no assumption of identical footage.",
+        "duration": "4 minutes (catalogue)",
+        "language": "Unverified",
+        "rights": "Link only; reproduction rights not established.",
+        "uncertainty": "Playback and upload date unknown. Separate catalogue: https://jfc.org.il/en/news_journal/27111-2/92883-2/ ."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-429",
+        "title": "1930–1931 immigration policy: agricultural capacity and administrative interpretation",
+        "url": "https://britainpalestineproject.org/hope-simpson-report/",
+        "classification": "Preliminary documentary comparison",
+        "summary": "Distinguish Hope Simpson conditional agricultural capacity assessment, Passfield policy, MacDonald interpretation and actual immigration or employment outcomes.",
+        "support": "Hope Simpson conclusion https://www.palquest.org/en/node/21809 ; Passfield https://www.palquest.org/en/historictext/6716/passfield-white-paper ; MacDonald https://www.un.org/unispal/en/document/auto-insert-207187",
+        "counterevidence": "Land capacity depends on cultivation methods, investment and sector; agricultural settlement capacity is not identical to total economic absorptive capacity. Official national-home commitments do not independently settle individual tenant rights.",
+        "uncertainty": "Original survey maps, underlying data, Jewish Agency criticism, Arab delegation records and implementation need further audit."
+      },
+      {
+        "id": "CASE-430",
+        "title": "1931 census and the claim of large-scale recent Arab migration",
+        "url": "https://hansard.parliament.uk/Commons/1933-11-23/debates/a9f3c498-7478-484c-a733-722b78ac691c/Palestine?highlight=palestinian",
+        "classification": "Preliminary comparison of census summaries and parliamentary statement",
+        "summary": "1931 total 1,035,821; the 1933 colonial secretary gave an estimate of no more than 4,000 net population addition from Syrian rural districts and Transjordan during 1922–1931.",
+        "support": "Hansard question 44 and census catalogue https://database.ecf.org.il/issues/issue/1091 . The 1936 Statistical Abstract table 6 reproduces religious totals https://www.palestineremembered.com/images/pdf/Statistical_Abstract_of_Palestine-1936-edition-google-version.pdf#page=25",
+        "counterevidence": "Free movement was acknowledged, and no recent figures were available. Estimate covers specified places and years, not all migrants; population growth combines natural increase and migration. No modern land title or indigeneity conclusion follows from religion or migration estimates.",
+        "uncertainty": "Census methods, birthplace tables, military and nomadic adjustments, gross vs net migration and boundary changes need audit. Screenshot of abstract failed."
+      },
+      {
+        "id": "CASE-431",
+        "title": "Landless register and cultivator protection: eligibility versus displacement",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-197873",
+        "classification": "Preliminary administrative-data audit",
+        "summary": "Paragraph 23 gives 3,225 applications, 652 admitted heads of families, 2,541 disallowed claims and 532 pending. The categories sum to 3,725, exceeding the stated applications by 500 if treated as mutually exclusive.",
+        "support": "1933 mandatory report paragraphs 23 and 27 describe register and statutory tenancy protections.",
+        "counterevidence": "Categories may use different units, overlap, dates or transcription error. A rejected administrative claim is not proof of absence of displacement; an admitted claim is not a finding of unlawful title transfer.",
+        "uncertainty": "Original printed report, register definition, claims files and ordinance pending. Do not compute acceptance rate or silently repair totals."
+      },
+      {
+        "id": "CASE-432",
+        "title": "Legislative Council proposals: representation versus sovereign self-government",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-204438",
+        "classification": "Preliminary official-document comparison",
+        "summary": "1933 parliamentary statement denied that responsible government was proposed; December 1935 scheme retained the High Commissioner’s authority while offering limited representation.",
+        "support": "Hansard 1933 question 43 https://hansard.parliament.uk/Commons/1933-11-23/debates/a9f3c498-7478-484c-a733-722b78ac691c/Palestine?highlight=palestinian ; 1935 mandatory report paragraphs 22–23.",
+        "counterevidence": "Representation without full sovereignty could offer participation; Arab leaders expressed concerns over limits and Jewish leaders rejected the proposal. Their positions as described by colonial officials are not independently validated.",
+        "uncertainty": "Full proposed seat allocations, original party minutes, local press and subsequent negotiations remain pending."
+      }
+    ]
+  },
+  "limitations": [
+    "1930–1935 first gap-fill; indexed texts/cat­alogues used, direct retrieval of some sources failed; screenshot of Statistical Abstract failed. No map images or audiovisual playback visually/audibly verified.",
+    "British colonial reports are attributed official accounts. Hansard July 11 URL describing October/November is date-inconsistent; 1933 landless-register counts cannot be reconciled; original scans and data needed.",
+    "No claim of exhaustive coverage; historical records predate daily ledger. Original Arabic/Hebrew press, ancient maps and final printable edition outstanding."
+  ]
+}
