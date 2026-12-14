@@ -1,0 +1,676 @@
+{
+  "edition": "1.97",
+  "period": "July 2025",
+  "records": [
+    {
+      "id": "I196-001",
+      "event_date": "2025-07-23",
+      "publication_date": "2025-07-23",
+      "source": "Fox News",
+      "kind": "Video catalogue",
+      "title": "Gaza hunger crisis deepens as UN and Israel remain divided over aid distribution",
+      "summary": "Network report on distribution dispute.",
+      "url": "https://www.foxnews.com/video/6376033811112",
+      "notes": "Duration 1:47; playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-002",
+      "event_date": "2025-07-25",
+      "publication_date": "2025-07-25",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "USAID analysis found no evidence of massive Hamas theft of Gaza aid",
+      "summary": "Reports a review of 156 reported loss or theft incidents involving US-funded supplies through May 2025; State Department disputed the findings.",
+      "url": "https://www.reuters.com/world/middle-east/usaid-analysis-found-no-evidence-massive-hamas-theft-gaza-aid-2025-07-25/",
+      "notes": "Original internal study not acquired; no finding of universal absence of diversion.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-003",
+      "event_date": "2025-07-25",
+      "publication_date": "2025-07-25",
+      "source": "CNN (syndicated)",
+      "kind": "News article",
+      "title": "US government review found no evidence of widespread Hamas theft of Gaza aid",
+      "summary": "CNN reports reviewing presentation and finding no identified sanctioned-group affiliations in reported incidents.",
+      "url": "https://ktvz.com/politics/cnn-us-politics/2025/07/25/us-government-review-found-no-evidence-of-widespread-hamas-theft-of-gaza-aid/",
+      "notes": "Syndicated publisher; original review and sampling completeness unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-004",
+      "event_date": "2025-07-26",
+      "publication_date": "2025-07-26",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "USAID analysis finds no evidence of widespread aid diversion by Hamas in Gaza",
+      "summary": "ABC reports reviewing the internal presentation and distinguishes the findings from administration assertions.",
+      "url": "https://latency.ingest.abcnews.com/International/usaid-analysis-finds-evidence-widespread-aid-diversion-hamas/story?id=124092822",
+      "notes": "Publisher subdomain; original USAID file not obtained.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-005",
+      "event_date": "2025-07-27",
+      "publication_date": "2025-07-27",
+      "source": "Israel MFA (reproduction)",
+      "kind": "Official statement reproduction",
+      "title": "IDF to initiate tactical pause for humanitarian efforts in Gaza",
+      "summary": "COGAT announces limited humanitarian pauses and measures to facilitate aid.",
+      "url": "https://www.globalsecurity.org/military/library/news/2025/07/mil-250727-israel-mfa01.htm",
+      "notes": "Third-party reproduction; implementation and adequacy not established.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-006",
+      "event_date": "2025-07-28",
+      "publication_date": "2025-07-28",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "United Nations High-Level International Conference — Ministerial meeting and wrap-up session",
+      "summary": "Working-group outcomes and discussion of political, security and reconstruction proposals.",
+      "url": "https://webtv.un.org/en/asset/k1v/k1va8rn5a5",
+      "notes": "Catalogue title abbreviated; duration 02:34:35; multiple audio tracks; playback unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-007",
+      "event_date": "2025-07-28",
+      "publication_date": "2025-07-28",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "António Guterres at the United Nations High-Level International Conference",
+      "summary": "Secretary-General conference remarks.",
+      "url": "https://webtv.un.org/en/asset/k15/k15wdeyta1",
+      "notes": "Catalogue title abbreviated; duration 00:05:24; multilingual tracks; playback unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-008",
+      "event_date": "2025-07-29",
+      "publication_date": "2025-07-29",
+      "source": "IPC Global Initiative",
+      "kind": "Primary document",
+      "title": "IPC ALERT: Worst-case scenario of Famine unfolding in the Gaza Strip",
+      "summary": "Evidence through July 25 indicates severe food-consumption and malnutrition thresholds reached in parts of Gaza; alert is not a new formal area classification.",
+      "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_GazaStrip_Alert_July2025.pdf",
+      "notes": "Pages 1 and 4 visually inspected. Some underlying data not public.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-009",
+      "event_date": "2025-07-29",
+      "publication_date": "2025-07-29",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "New warning about famine conditions developing in Gaza",
+      "summary": "NBC distinguishes warning from formal famine classification.",
+      "url": "https://www.youtube.com/watch?v=XvLXnQ1xGYc",
+      "notes": "Verified channel catalogue; duration and playback unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-010",
+      "event_date": "2025-07-29",
+      "publication_date": "2025-07-29",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "'Worst-case scenario of famine' unfolding in Gaza, IPC says",
+      "summary": "Reports IPC alert and acute malnutrition concerns.",
+      "url": "https://abcnews.com/amp/International/worst-case-scenario-famine-unfolding-gaza-ipc/story?id=124163859",
+      "notes": "Publisher AMP text checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-011",
+      "event_date": "2025-07-29",
+      "publication_date": "2025-07-29",
+      "source": "United Nations",
+      "kind": "Briefing",
+      "title": "Noon briefing of 29 July 2025",
+      "summary": "UN briefing describes two famine indicators breached in parts of Gaza and calls for access.",
+      "url": "https://www.un.org/sg/en/content/highlight/2025-07-29.html",
+      "notes": "Published English text; not independent confirmation of IPC underlying data.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-012",
+      "event_date": "2025-07-29",
+      "publication_date": "2025-07-29",
+      "source": "World Food Programme",
+      "kind": "Institutional statement",
+      "title": "UN agencies warn key food and nutrition indicators exceed famine thresholds in Gaza",
+      "summary": "Joint agency statement warns of catastrophic food insecurity.",
+      "url": "https://www.wfp.org/news/un-agencies-warn-key-food-and-nutrition-indicators-exceed-famine-thresholds-gaza",
+      "notes": "Separate communication of shared IPC evidence, not independent dataset.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-013",
+      "event_date": "2025-07-30",
+      "publication_date": "2025-07-30",
+      "source": "CARE (CNN interview catalogue)",
+      "kind": "Video acquisition lead",
+      "title": "CNN: Starvation in Gaza worsens",
+      "summary": "CARE identifies interview of its Gaza response director concerning clinical observations.",
+      "url": "https://www.care.org/media-and-press/cnn-starvation-in-gaza-worsens/",
+      "notes": "Interviewee organization catalogue; original CNN broadcast and playback unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-014",
+      "event_date": "2025-07-31",
+      "publication_date": "2025-07-31",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "UNICEF official says Gaza malnutrition reaches 'famine levels' as humanitarian aid trickles in",
+      "summary": "Interview with Ted Chaiban on severe humanitarian conditions.",
+      "url": "https://www.foxnews.com/politics/unicef-official-says-gaza-malnutrition-reaches-famine-levels-humanitarian-aid-trickles",
+      "notes": "Interview attribution; original full video not reviewed.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I196-015",
+      "event_date": "2025-07-31",
+      "publication_date": "2025-07-31",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Trump: Hamas surrender, hostage release is ‘fastest way’ to end Gaza war",
+      "summary": "Reports Trump urging Hamas surrender and release of hostages while acknowledging starvation.",
+      "url": "https://www.foxnews.com/world/trump-hamas-surrender-hostage-release-fastest-way-end-gaza-war",
+      "notes": "Social media original and complete remarks not independently retrieved.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-191",
+        "title": "Gaza movement restrictions and displacement, July 2025",
+        "period": "2025-07-23 to 2025-07-25",
+        "created": "2025-07-29 (IPC publication); underlying maps July 23/25",
+        "source": "IPC / OCHA / Site Management Cluster",
+        "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_GazaStrip_Alert_July2025.pdf#page=1",
+        "classification": "Contemporary thematic maps; original PDF page 1 visually inspected",
+        "summary": "Operational restriction map reports 87.8% affected, rounded to 88% in the report; separate population movement map. Not sovereign boundaries or cadastral ownership.",
+        "uncertainty": "Underlying spatial and displacement data not acquired; movement counts may include repeat displacement.",
+        "rights": "Link only; reproduction rights not established."
+      },
+      {
+        "id": "MAP-192",
+        "title": "May IPC projections reproduced in July alert",
+        "period": "2025-05-11 to 2025-09-30",
+        "created": "2025-05 (original); 2025-07-29 (reproduction)",
+        "source": "IPC",
+        "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_GazaStrip_Alert_July2025.pdf#page=4",
+        "classification": "Contemporary forecast maps reproduced later; PDF page 4 visually inspected",
+        "summary": "Food insecurity and acute malnutrition maps reproduce the May forecast, not an updated July classification.",
+        "uncertainty": "Model inputs and full forecast validation outstanding.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-322",
+        "title": "IPC — scope of July alert",
+        "date": "2025-07-29",
+        "source": "IPC",
+        "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_GazaStrip_Alert_July2025.pdf",
+        "classification": "Published direct quotation; original English text checked",
+        "quote": "an Alert does not classify areas or provide population estimates and does not constitute a Famine classification",
+        "language": "English",
+        "summary": "Protocol caveat in introduction; severe deterioration documented despite no new formal classification.",
+        "uncertainty": "New classification and underlying evidence require separate review."
+      },
+      {
+        "id": "QUOTE-323",
+        "title": "Ted Chaiban — conditions in Gaza",
+        "date": "2025-07-31",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/politics/unicef-official-says-gaza-malnutrition-reaches-famine-levels-humanitarian-aid-trickles",
+        "classification": "Direct quotation as published by interview outlet; oral delivery unverified",
+        "quote": "The situation is catastrophic on the ground in Gaza.",
+        "language": "English as published",
+        "summary": "UNICEF official interviewed following visit; attributed assessment.",
+        "uncertainty": "Full interview and clinical records not reviewed."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-297",
+        "title": "UN ministerial meeting and wrap-up session",
+        "date": "2025-07-28",
+        "publication_date": "2025-07-28",
+        "source": "United Nations",
+        "url": "https://webtv.un.org/en/asset/k1v/k1va8rn5a5",
+        "classification": "Institutional or publisher recording catalogue; playback unverified",
+        "summary": "UN ministerial meeting and wrap-up session",
+        "duration": "02:34:35",
+        "language": "Arabic, Chinese, English, French, Russian, Spanish, original",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Completeness, playback and transcript synchronization unverified; UN production date used, upload date not established."
+      },
+      {
+        "id": "AV-298",
+        "title": "Guterres conference remarks",
+        "date": "2025-07-28",
+        "publication_date": "2025-07-28",
+        "source": "United Nations",
+        "url": "https://webtv.un.org/en/asset/k15/k15wdeyta1",
+        "classification": "Institutional or publisher recording catalogue; playback unverified",
+        "summary": "Guterres conference remarks",
+        "duration": "00:05:24",
+        "language": "Arabic, Chinese, English, French, Russian, Spanish, original",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Completeness, playback and transcript synchronization unverified; UN production date used, upload date not established."
+      },
+      {
+        "id": "AV-299",
+        "title": "New warning about famine conditions developing in Gaza",
+        "date": "2025-07-29",
+        "publication_date": "2025-07-29",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=XvLXnQ1xGYc",
+        "classification": "Institutional or publisher recording catalogue; playback unverified",
+        "summary": "New warning about famine conditions developing in Gaza",
+        "duration": "Unknown",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Completeness, playback and transcript synchronization unverified; UN production date used, upload date not established."
+      },
+      {
+        "id": "AV-300",
+        "title": "Gaza hunger crisis deepens as UN and Israel remain divided over aid distribution",
+        "date": "2025-07-23",
+        "publication_date": "2025-07-23",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/6376033811112",
+        "classification": "Institutional or publisher recording catalogue; playback unverified",
+        "summary": "Gaza hunger crisis deepens as UN and Israel remain divided over aid distribution",
+        "duration": "01:47",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse rights unverified.",
+        "uncertainty": "Completeness, playback and transcript synchronization unverified; UN production date used, upload date not established."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-347",
+        "title": "Aid diversion: reported incident sample versus system-wide allegations",
+        "url": "https://www.reuters.com/world/middle-east/usaid-analysis-found-no-evidence-massive-hamas-theft-gaza-aid-2025-07-25/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Aid diversion: reported incident sample versus system-wide allegations",
+        "support": "Reuters, ABC and CNN separately report reviewing an internal USAID analysis; reported incidents did not identify Hamas.",
+        "counterevidence": "US State Department disputed the analysis; unreported diversion and non-US-funded supplies are outside the sample.",
+        "uncertainty": "Original presentation, incident records, sampling and independent diversion audit needed.",
+        "timeline": [
+          {
+            "date": "2025-07-25",
+            "detail": "Reuters reports internal analysis",
+            "url": "https://www.reuters.com/world/middle-east/usaid-analysis-found-no-evidence-massive-hamas-theft-gaza-aid-2025-07-25/"
+          },
+          {
+            "date": "2025-07-25",
+            "detail": "CNN reports analysis",
+            "url": "https://ktvz.com/politics/cnn-us-politics/2025/07/25/us-government-review-found-no-evidence-of-widespread-hamas-theft-of-gaza-aid/"
+          },
+          {
+            "date": "2025-07-26",
+            "detail": "ABC reports analysis",
+            "url": "https://latency.ingest.abcnews.com/International/usaid-analysis-finds-evidence-widespread-aid-diversion-hamas/story?id=124092822"
+          }
+        ]
+      },
+      {
+        "id": "CASE-348",
+        "title": "July IPC alert versus formal famine classification",
+        "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_GazaStrip_Alert_July2025.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "July IPC alert versus formal famine classification",
+        "support": "IPC identifies threshold breaches and alarming deterioration; agency and network reports corroborate publication.",
+        "counterevidence": "Alert expressly disclaims formal area classification; incomplete mortality and nutrition evidence limits inference. This caveat does not negate hunger.",
+        "uncertainty": "Underlying nonpublic datasets, subsequent classification and competing methodology objections require review.",
+        "timeline": [
+          {
+            "date": "2025-07-29",
+            "detail": "IPC alert",
+            "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_GazaStrip_Alert_July2025.pdf"
+          },
+          {
+            "date": "2025-07-29",
+            "detail": "UN briefing",
+            "url": "https://www.un.org/sg/en/content/highlight/2025-07-29.html"
+          },
+          {
+            "date": "2025-07-29",
+            "detail": "NBC coverage",
+            "url": "https://www.youtube.com/watch?v=XvLXnQ1xGYc"
+          }
+        ]
+      },
+      {
+        "id": "CASE-349",
+        "title": "Humanitarian pauses versus effective access",
+        "url": "https://www.globalsecurity.org/military/library/news/2025/07/mil-250727-israel-mfa01.htm",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Humanitarian pauses versus effective access",
+        "support": "Israel announces measures intended to facilitate deliveries.",
+        "counterevidence": "IPC and humanitarian agencies report serious barriers and unmet needs; limited pauses do not establish adequate distribution.",
+        "uncertainty": "Shipment-level and recipient-level data; implementation audit needed.",
+        "timeline": [
+          {
+            "date": "2025-07-27",
+            "detail": "COGAT announcement reproduction",
+            "url": "https://www.globalsecurity.org/military/library/news/2025/07/mil-250727-israel-mfa01.htm"
+          },
+          {
+            "date": "2025-07-29",
+            "detail": "IPC alert",
+            "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_GazaStrip_Alert_July2025.pdf"
+          },
+          {
+            "date": "2025-07-31",
+            "detail": "UNICEF interview",
+            "url": "https://www.foxnews.com/politics/unicef-official-says-gaza-malnutrition-reaches-famine-levels-humanitarian-aid-trickles"
+          }
+        ]
+      },
+      {
+        "id": "CASE-350",
+        "title": "New York Declaration versus negotiated settlement",
+        "url": "https://www.un.org/unispal/en/document/un-high-level-international-conference-new-york-declaration-29jul2025",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "New York Declaration versus negotiated settlement",
+        "support": "Conference text endorses two-state settlement, condemns attacks against civilians and calls for hostage release and Palestinian governance.",
+        "counterevidence": "Conference declaration is not a bilateral signed peace agreement; the US opposed the conference (inherited I39-025).",
+        "uncertainty": "Implementation, recognition, final borders and security arrangements unresolved; final UN endorsement belongs to September.",
+        "timeline": [
+          {
+            "date": "2025-07-28",
+            "detail": "Ministerial conference",
+            "url": "https://webtv.un.org/en/asset/k1v/k1va8rn5a5"
+          },
+          {
+            "date": "2025-07-29",
+            "detail": "Declaration dated",
+            "url": "https://www.un.org/unispal/en/document/un-high-level-international-conference-new-york-declaration-29jul2025"
+          },
+          {
+            "date": "2025-07-30",
+            "detail": "General debate concludes",
+            "url": "https://www.un.org/unispal/en/high-level-conference-two-state-solution-july2025"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted gap filling; not exhaustive. USAID internal slides not acquired. Media playback and rights unverified."
+  ],
+  "coverage": [
+    {
+      "date": "2025-07-01",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-04",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-05",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-06",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-07",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "2 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 7
+    },
+    {
+      "date": "2025-07-08",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2025-07-09",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-07-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-11",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-12",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-15",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-16",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-17",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-18",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-19",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-20",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-21",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-22",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2025-07-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 1
+    },
+    {
+      "date": "2025-07-24",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2025-07-25",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2025-07-26",
+      "ABC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2025-07-27",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "2 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2025-07-28",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 6
+    },
+    {
+      "date": "2025-07-29",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 7
+    },
+    {
+      "date": "2025-07-30",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2025-07-31",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 3
+    }
+  ]
+}
