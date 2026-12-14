@@ -1,0 +1,606 @@
+{
+  "edition": "2.04",
+  "period": "January 2026 targeted supplement",
+  "records": [
+    {
+      "id": "I204-001",
+      "event_date": "2026-01-07",
+      "publication_date": "2026-01-07",
+      "source": "OCHA",
+      "kind": "Situation report",
+      "title": "Humanitarian Situation Update #352 | West Bank",
+      "summary": "UN officials urged reversal of plans to suspend operations of international NGOs.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-352-west-bank",
+      "notes": "Institutional position; NGO-by-NGO registration records and security determinations not audited.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-002",
+      "event_date": "2026-01-14",
+      "publication_date": "2026-01-14",
+      "source": "CNN (syndicated)",
+      "kind": "News article",
+      "title": "US announces next phase of Gaza ceasefire plan as committee is formed to run battered enclave",
+      "summary": "CNN reported the US announcement of phase two, while the final hostage remains had not yet been returned and Hamas disarmament was unresolved.",
+      "url": "https://keyt.com/politics/cnn-us-politics/2026/01/14/us-announces-next-phase-of-gaza-ceasefire-plan-as-committee-is-formed-to-run-battered-enclave/",
+      "notes": "Announcement does not establish operational transfer of authority; syndicated by KEYT.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-003",
+      "event_date": "2026-01-16",
+      "publication_date": "Unknown (document signed 2026-01-16)",
+      "source": "Board of Peace",
+      "kind": "Founding charter",
+      "title": "The Charter",
+      "summary": "The charter establishes an international peacebuilding body with a global mission and broad chair powers. Article 2.2(c) exempts states contributing more than USD 1 billion in cash within the first year from the three-year membership term.",
+      "url": "https://boardofpeace.org/charter",
+      "notes": "Signed January 16; the January 22 ceremony is distinct. Article 11 requires consent of three states for entry into force. Date of online publication unknown.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-004",
+      "event_date": "2026-01-16",
+      "publication_date": "2026-01-22",
+      "source": "US Government Publishing Office",
+      "kind": "Executive order",
+      "title": "Designating the Board of Peace as a Public International Organization Entitled To Enjoy Certain Privileges, Exemptions, and Immunities",
+      "summary": "Executive Order 14375 grants the designation under US domestic law.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-22/html/2026-01271.htm",
+      "notes": "Federal Register publication January 22; domestic designation does not independently establish universal recognition or territorial sovereignty.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-005",
+      "event_date": "2026-01-20",
+      "publication_date": "2026-01-20",
+      "source": "OCHA",
+      "kind": "Situation report",
+      "title": "Gaza Humanitarian Response | Situation Report No. 63",
+      "summary": "Food Security partners reported 1,672,000 hot meals daily as of January 17, with 512,000 in the north and 1,160,000 in the south.",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-63",
+      "notes": "Reported meal distribution does not establish unique beneficiaries or nutritional adequacy.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-006",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "OCHA",
+      "kind": "Situation report",
+      "title": "Humanitarian Situation Update #354 | West Bank",
+      "summary": "OCHA reported displacement of more than 100 Bedouin and herding households across five communities following reported intimidation and attacks; it also reported movement restrictions in Hebron H2.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-354-west-bank",
+      "notes": "Original police investigations, individual incidents, and land records not independently audited.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-007",
+      "event_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "source": "White House",
+      "kind": "Video catalogue",
+      "title": "President Trump Participates in the Board of Peace Charter Announcement",
+      "summary": "Official White House video catalogue identifies the Davos ceremony.",
+      "url": "https://www.youtube.com/watch?v=S0uSK9MaCdA",
+      "notes": "Duration, completeness, audio and transcript synchronization unverified.",
+      "language": "English (published text or catalogue)",
+      "status": "Catalogue metadata checked; no playback"
+    },
+    {
+      "id": "I204-008",
+      "event_date": "2026-01-23",
+      "publication_date": "2026-01-23",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "EU concerned about Trump 'concentration of powers' over 'Board of Peace', document says",
+      "summary": "Reuters reported an EU diplomatic analysis dated January 19 expressing concern about governance and the broader global remit.",
+      "url": "https://www.reuters.com/world/eu-concerned-about-trump-concentration-powers-over-board-peace-document-says-2026-01-23/",
+      "notes": "Underlying confidential analysis not retrieved; reported objections are not a judicial determination.",
+      "language": "English (published text or catalogue)",
+      "status": "Indexed Reuters report checked; underlying confidential document not retrieved"
+    },
+    {
+      "id": "I204-009",
+      "event_date": "2026-01-23",
+      "publication_date": "2026-01-23",
+      "source": "OCHA",
+      "kind": "Situation report",
+      "title": "Gaza Humanitarian Response | Situation Report No. 64",
+      "summary": "OCHA reports at least 256,874 pallets offloaded and 244,938 collected since October 10 through January 22; 1,532 were intercepted in transit.",
+      "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-64",
+      "notes": "Figures exclude commercial and bilateral supplies. Difference is not evidence of diversion; intercepted does not identify a perpetrator or establish final fate.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-010",
+      "event_date": "2026-01-27",
+      "publication_date": "2026-02-01",
+      "source": "AP Archive",
+      "kind": "Video catalogue",
+      "title": "Wait for reopening of Rafah crossing into Gaza continues as trucks depart for Israeli inspection",
+      "summary": "AP catalogue records Egyptian truck drivers discussing aid delivery while awaiting reopening to passengers.",
+      "url": "https://www.youtube.com/watch?v=Z-BhNfhe2u8",
+      "notes": "Event Jan 27, upload Feb 1; Arabic soundbites described with English translations; licensing required; playback not verified.",
+      "language": "English (published text or catalogue)",
+      "status": "Catalogue metadata checked; no playback"
+    },
+    {
+      "id": "I204-011",
+      "event_date": "2026-01-28",
+      "publication_date": "2026-01-28",
+      "source": "OCHA",
+      "kind": "Situation report",
+      "title": "Humanitarian Situation Update #355 | Gaza Strip",
+      "summary": "OCHA reported over 100,000 tents entering since October through UN coordination and bilateral donations, while shelter needs persisted.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-355-gaza-strip",
+      "notes": "Tent counts are not counts of distinct households sheltered; no independent inventory audit.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I204-012",
+      "event_date": "2026-01-28",
+      "publication_date": "2026-01-28",
+      "source": "OCHA",
+      "kind": "Statistical snapshot and map",
+      "title": "Reported impact snapshot | Gaza Strip (28 January 2026)",
+      "summary": "January 1–27 coordination chart records 101 facilitated, 25 impeded, 25 denied and 12 withdrawn movements, total 163. Map describes military presence and crossing status.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_January_2026.pdf",
+      "notes": "PDF page 1 visually inspected. December 2025 IPC projection reproduced, not a new January assessment. Military presence is not title or sovereignty.",
+      "language": "English (published text or catalogue)",
+      "status": "Original PDF page 1 text and visual checked; underlying data unaudited"
+    },
+    {
+      "id": "I204-013",
+      "event_date": "2026-01-30",
+      "publication_date": "2026-01-30",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel set to reopen Gaza’s Rafah border crossing with Egypt for first time since May 2024",
+      "summary": "Fox reported COGAT’s announced limited reopening to people in both directions from February 1, subject to security clearance.",
+      "url": "https://www.foxnews.com/world/israel-set-reopen-gazas-rafah-border-crossing-egypt-first-time-since-may-2024",
+      "notes": "Announcement differs from trial and actual passenger movement. Not unrestricted cargo opening.",
+      "language": "English (published text or catalogue)",
+      "status": "Published source text checked; underlying evidence not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-199",
+        "title": "Gaza military presence and crossing-status map — January 28, 2026",
+        "period": "2026-01-28",
+        "created": "2026-01-28",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_January_2026.pdf",
+        "classification": "Contemporary operational map; original PDF page 1 visually inspected",
+        "summary": "Legend distinguishes military presence and crossing categories. Map and creation footer agree on date.",
+        "uncertainty": "No independent geospatial validation; military presence, access, title, administration and sovereignty distinct. Other indicators use earlier source dates.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-333",
+        "title": "Adel al-Said — Egyptian aid driver testimony",
+        "date": "2026-01-27",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=Z-BhNfhe2u8",
+        "classification": "Attributed testimony; English catalogue translation checked, original Arabic audio unverified",
+        "quote": "",
+        "language": "Arabic (original audio per catalogue); English translation supplied by AP",
+        "summary": "Driver said he had been working to deliver aid since October 20, 2023 and intended to remain until conditions stabilized.",
+        "uncertainty": "No playback or original-language transcription; duration and personal history not independently corroborated; no verbatim quote asserted."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-316",
+        "title": "President Trump Participates in the Board of Peace Charter Announcement",
+        "date": "2026-01-22",
+        "publication_date": "2026-01-22",
+        "source": "White House",
+        "url": "https://www.youtube.com/watch?v=S0uSK9MaCdA",
+        "classification": "Catalogue metadata checked; no playback",
+        "summary": "Official Davos ceremony catalogue.",
+        "duration": "Unknown",
+        "language": "English (catalogue context)",
+        "rights": "Link only; item rights not audited.",
+        "uncertainty": "No playback, media download or transcript synchronization; completeness unverified."
+      },
+      {
+        "id": "AV-317",
+        "title": "Wait for reopening of Rafah crossing into Gaza continues as trucks depart for Israeli inspection",
+        "date": "2026-01-27",
+        "publication_date": "2026-02-01",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=Z-BhNfhe2u8",
+        "classification": "Catalogue metadata checked; no playback",
+        "summary": "AP catalogue identifies Arabic interviews with aid drivers.",
+        "duration": "Unknown",
+        "language": "Arabic soundbites, English catalogue translation",
+        "rights": "AP Archive licence restrictions; link only.",
+        "uncertainty": "No playback, media download or transcript synchronization; completeness unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-372",
+        "title": "Board of Peace global charter versus Gaza-specific Security Council authorization",
+        "url": "https://boardofpeace.org/charter",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Board of Peace global charter versus Gaza-specific Security Council authorization",
+        "support": "Articles 1 and 3 establish broad mission and chair powers; US EO 14375 establishes domestic designation.",
+        "counterevidence": "Resolution 2803 addresses Gaza; Reuters reports EU objections to broader remit. Membership is not consent to every mission; Article 2.2(b) requires consent for jurisdiction within member territory.",
+        "uncertainty": "Original confidential EU analysis, deposited instruments and actual operations require review.",
+        "timeline": [
+          {
+            "date": "2025-11-17",
+            "detail": "Resolution 2803",
+            "url": "https://digitallibrary.un.org/record/4093209?ln=en"
+          },
+          {
+            "date": "2026-01-16",
+            "detail": "Charter signed",
+            "url": "https://boardofpeace.org/charter"
+          },
+          {
+            "date": "2026-01-16",
+            "detail": "Executive order",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-22/html/2026-01271.htm"
+          },
+          {
+            "date": "2026-01-23",
+            "detail": "Reported EU objections",
+            "url": "https://www.reuters.com/world/eu-concerned-about-trump-concentration-powers-over-board-peace-document-says-2026-01-23/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-373",
+        "title": "Aid offloaded versus collected versus intercepted",
+        "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-64",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Aid offloaded versus collected versus intercepted",
+        "support": "OCHA reports 256,874 pallets offloaded, 244,938 collected, 1,532 intercepted; calculated collection/offload ratio 95.35%, intercepted/collected 0.63%.",
+        "counterevidence": "These are cumulative reported lower-bound counts, not paired consignment-level measurements; bilateral and commercial supplies excluded. Interception does not identify perpetrator or final fate.",
+        "uncertainty": "Obtain consignment-level records, inventory and recipient data; no claim of total aid diversion rate.",
+        "timeline": [
+          {
+            "date": "2026-01-20",
+            "detail": "Reported hot meals",
+            "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-63"
+          },
+          {
+            "date": "2026-01-23",
+            "detail": "Pallet statistics",
+            "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-64"
+          }
+        ]
+      },
+      {
+        "id": "CASE-374",
+        "title": "Rafah reopening announcement versus operational passenger access",
+        "url": "https://www.foxnews.com/world/israel-set-reopen-gazas-rafah-border-crossing-egypt-first-time-since-may-2024",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Rafah reopening announcement versus operational passenger access",
+        "support": "January 30 announcement proposed limited passage beginning February 1.",
+        "counterevidence": "OCHA January 28 map described Rafah as closed; AP footage catalogue describes prior aid logistics, not unrestricted passenger access. The February 1 CNN report describes a trial, while February 2 reporting describes limited passenger access.",
+        "uncertainty": "Actual crossing manifests, medical evacuation outcomes and screening procedures require audit.",
+        "timeline": [
+          {
+            "date": "2026-01-27",
+            "detail": "AP catalogue event",
+            "url": "https://www.youtube.com/watch?v=Z-BhNfhe2u8"
+          },
+          {
+            "date": "2026-01-28",
+            "detail": "Map",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_January_2026.pdf"
+          },
+          {
+            "date": "2026-01-30",
+            "detail": "Announcement",
+            "url": "https://www.foxnews.com/world/israel-set-reopen-gazas-rafah-border-crossing-egypt-first-time-since-may-2024"
+          },
+          {
+            "date": "2026-02-01",
+            "detail": "CNN trial report",
+            "url": "https://keyt.com/news/national-world/cnn-world/2026/02/01/gazas-rafah-crossing-partially-reopens-after-nearly-2-years-of-closure/"
+          },
+          {
+            "date": "2026-02-02",
+            "detail": "CNN limited passenger access report",
+            "url": "https://kvia.com/news/us-world/cnn-world/2026/02/02/israel-authorizes-reopening-of-gazas-rafah-crossing-after-nearly-two-years-of-closure-official-says/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-375",
+        "title": "Temporary displacement versus permanent territorial or ownership change",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-update-354-west-bank",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Temporary displacement versus permanent territorial or ownership change",
+        "support": "OCHA reported more than 100 herding households displaced across five communities and temporary movement restrictions in H2.",
+        "counterevidence": "Displacement establishes neither permanent change in title nor intent in every individual incident; legal remedies and investigations need separate examination.",
+        "uncertainty": "Underlying incident reports, cadastral records, Israeli responses and household-level evidence pending.",
+        "timeline": [
+          {
+            "date": "2026-01-07",
+            "detail": "NGO operational concerns",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-update-352-west-bank"
+          },
+          {
+            "date": "2026-01-22",
+            "detail": "Reported displacement",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-update-354-west-bank"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Targeted January 2026 supplement, not exhaustive. Parent checksums verified.",
+    "Direct NBC article access blocked; no new unique NBC or ABC entries.",
+    "PDF page visually inspected; original Arabic audio and EU document not independently verified.",
+    "Date of charter webpage upload is unknown; event date is signed date."
+  ],
+  "coverage": [
+    {
+      "date": "2026-01-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-14",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 4
+    },
+    {
+      "date": "2026-01-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-01-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-19",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-01-20",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2026-01-21",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-01-22",
+      "NBC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "ABC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "new_records": 8
+    },
+    {
+      "date": "2026-01-23",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-01-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-01-26",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 3
+    },
+    {
+      "date": "2026-01-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2026-01-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-01-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-01-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-01-31",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    }
+  ]
+}
