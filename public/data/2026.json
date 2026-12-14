@@ -1612,19 +1612,6 @@
     "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
   },
   {
-    "id": "I48-004",
-    "event_date": "2026-04-10",
-    "publication_date": "2026-04-13",
-    "source": "OCHA",
-    "kind": "Report",
-    "title": "Humanitarian Situation Report | 10 April 2026",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026",
-    "summary": "Report dated April 10, page dated April 13; aid constraints and West Bank displacement.",
-    "notes": "Selective source record; claims attributed.",
-    "language": "English",
-    "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
-  },
-  {
     "id": "I207-001",
     "event_date": "2026-04-10",
     "publication_date": "2026-04-10",
@@ -1649,6 +1636,19 @@
     "notes": "Event date inferred from six-month milestone and Friday reference; publisher display timestamp did not render. Anonymous diplomatic claims remain attributed.",
     "language": "English",
     "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I48-004",
+    "event_date": "2026-04-10",
+    "publication_date": "2026-04-13",
+    "source": "OCHA",
+    "kind": "Report",
+    "title": "Humanitarian Situation Report | 10 April 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-april-2026",
+    "summary": "Report dated April 10, page dated April 13; aid constraints and West Bank displacement.",
+    "notes": "Selective source record; claims attributed.",
+    "language": "English",
+    "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
   },
   {
     "id": "I48-005",
@@ -1716,6 +1716,19 @@
     "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
   },
   {
+    "id": "I207-003",
+    "event_date": "2026-04-20",
+    "publication_date": "2026-04-20",
+    "source": "World Bank / UN / EU",
+    "kind": "Report catalogue",
+    "title": "Rapid Damage and Needs Assessment, Gaza Strip, April 2026",
+    "summary": "Joint reconstruction needs estimate covers damage through October 2025, not through April 2026. The catalogue says implementation arrangements are outside scope.",
+    "url": "https://thedocs.worldbank.org/en/doc/e539cbf23b348c3d4fc69b8a7e9c9d7d-0280062026/",
+    "notes": "Catalogue and executive summary checked; full technical report not independently audited.",
+    "language": "English",
+    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I48-010",
     "event_date": "2026-04-20",
     "publication_date": "2026-04-20",
@@ -1742,19 +1755,6 @@
     "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
   },
   {
-    "id": "I207-003",
-    "event_date": "2026-04-20",
-    "publication_date": "2026-04-20",
-    "source": "World Bank / UN / EU",
-    "kind": "Report catalogue",
-    "title": "Rapid Damage and Needs Assessment, Gaza Strip, April 2026",
-    "summary": "Joint reconstruction needs estimate covers damage through October 2025, not through April 2026. The catalogue says implementation arrangements are outside scope.",
-    "url": "https://thedocs.worldbank.org/en/doc/e539cbf23b348c3d4fc69b8a7e9c9d7d-0280062026/",
-    "notes": "Catalogue and executive summary checked; full technical report not independently audited.",
-    "language": "English",
-    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I48-012",
     "event_date": "2026-04-22",
     "publication_date": "2026-04-22",
@@ -1779,6 +1779,45 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
+  },
+  {
+    "id": "I207-004",
+    "event_date": "2026-04-25",
+    "publication_date": "2026-04-25",
+    "source": "Central Elections Commission – Palestine",
+    "kind": "Official statement",
+    "title": "الدكتور الحمد الله يعلن نجاح إجراء الانتخابات في دير البلح بالتزامن مع الضفة",
+    "summary": "Commission chair described local polling underway in 183 authorities across West Bank and Deir al-Balah; 1,029,550 eligible voters across the combined election.",
+    "url": "https://www.elections.ps/tabid/146/ArtMID/9115/ArticleID/5288/language/en-US/Default.aspx",
+    "notes": "Original Arabic published statement checked; not independent observer certification.",
+    "language": "Arabic",
+    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I207-005",
+    "event_date": "2026-04-25",
+    "publication_date": "2026-04-25",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Gaza holds municipal elections for the first time in twenty years",
+    "summary": "CNN catalogue specifies one city, not a territory-wide vote.",
+    "url": "https://www.youtube.com/watch?v=DxvWkpYqOtM",
+    "notes": "Publisher video catalogue only; no playback.",
+    "language": "English",
+    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I207-006",
+    "event_date": "2026-04-25",
+    "publication_date": "Unknown (filename 7 May 2026)",
+    "source": "Central Elections Commission – Palestine",
+    "kind": "Official results PDF",
+    "title": "نتائج الانتخابات المحلية 2026 — دير البلح (document label and locality)",
+    "summary": "Page 90 records 70,449 eligible voters, 16,081 voters and 22.83% turnout; 15 council seats allocated 2, 2, 5 and 6 across four independent lists.",
+    "url": "https://www.elections.ps/Portals/0/RES_ELECTED_LISTS_2026_7_5_2026.pdf",
+    "notes": "Page 90 visually checked on official domain and WAFA copy. Filename suggests May 7 version, actual upload date unverified; event date on page April 25. Closing announcement was 15,962; difference 119. Votes across lists sum to 15,173, 908 below voter count; ballot reconciliation needed.",
+    "language": "Arabic",
+    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
   },
   {
     "id": "I48-014",
@@ -1833,58 +1872,6 @@
     "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
   },
   {
-    "id": "I207-004",
-    "event_date": "2026-04-25",
-    "publication_date": "2026-04-25",
-    "source": "Central Elections Commission – Palestine",
-    "kind": "Official statement",
-    "title": "الدكتور الحمد الله يعلن نجاح إجراء الانتخابات في دير البلح بالتزامن مع الضفة",
-    "summary": "Commission chair described local polling underway in 183 authorities across West Bank and Deir al-Balah; 1,029,550 eligible voters across the combined election.",
-    "url": "https://www.elections.ps/tabid/146/ArtMID/9115/ArticleID/5288/language/en-US/Default.aspx",
-    "notes": "Original Arabic published statement checked; not independent observer certification.",
-    "language": "Arabic",
-    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I207-005",
-    "event_date": "2026-04-25",
-    "publication_date": "2026-04-25",
-    "source": "CNN",
-    "kind": "Video catalogue",
-    "title": "Gaza holds municipal elections for the first time in twenty years",
-    "summary": "CNN catalogue specifies one city, not a territory-wide vote.",
-    "url": "https://www.youtube.com/watch?v=DxvWkpYqOtM",
-    "notes": "Publisher video catalogue only; no playback.",
-    "language": "English",
-    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I207-006",
-    "event_date": "2026-04-25",
-    "publication_date": "Unknown (filename 7 May 2026)",
-    "source": "Central Elections Commission – Palestine",
-    "kind": "Official results PDF",
-    "title": "نتائج الانتخابات المحلية 2026 — دير البلح (document label and locality)",
-    "summary": "Page 90 records 70,449 eligible voters, 16,081 voters and 22.83% turnout; 15 council seats allocated 2, 2, 5 and 6 across four independent lists.",
-    "url": "https://www.elections.ps/Portals/0/RES_ELECTED_LISTS_2026_7_5_2026.pdf",
-    "notes": "Page 90 visually checked on official domain and WAFA copy. Filename suggests May 7 version, actual upload date unverified; event date on page April 25. Closing announcement was 15,962; difference 119. Votes across lists sum to 15,173, 908 below voter count; ballot reconciliation needed.",
-    "language": "Arabic",
-    "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I48-018",
-    "event_date": "2026-04-28",
-    "publication_date": "2026-04-28",
-    "source": "United Nations",
-    "kind": "Briefing",
-    "title": "The situation in Gaza and the West Bank, including East Jerusalem, is steadily worsening",
-    "url": "https://www.un.org/unispal/document/security-council-briefing-delivered-by-asg-khiari-28apr26/",
-    "summary": "Khiari briefs Security Council on continued violence and stalled diplomacy.",
-    "notes": "Selective source record; claims attributed.",
-    "language": "English",
-    "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
-  },
-  {
     "id": "I207-007",
     "event_date": "2026-04-28",
     "publication_date": "2026-04-28",
@@ -1922,6 +1909,19 @@
     "notes": "Catalogue checked; full PDF not reviewed.",
     "language": "English",
     "status": "Publisher text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I48-018",
+    "event_date": "2026-04-28",
+    "publication_date": "2026-04-28",
+    "source": "United Nations",
+    "kind": "Briefing",
+    "title": "The situation in Gaza and the West Bank, including East Jerusalem, is steadily worsening",
+    "url": "https://www.un.org/unispal/document/security-council-briefing-delivered-by-asg-khiari-28apr26/",
+    "summary": "Khiari briefs Security Council on continued violence and stalled diplomacy.",
+    "notes": "Selective source record; claims attributed.",
+    "language": "English",
+    "status": "Publisher page or indexed excerpt checked; playback and original-version audit pending"
   },
   {
     "id": "I207-010",
@@ -2015,19 +2015,6 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I49-003",
-    "event_date": "2026-05-08",
-    "publication_date": "2026-05-08",
-    "source": "UNICEF",
-    "kind": "Report",
-    "title": "UNICEF: State of Palestine Humanitarian Situation Report No. 47 – Reporting Period: 1 January to 31 March 2026",
-    "url": "https://www.un.org/unispal/document/unicef-state-of-palestine-humanitarian-situation-report-no-47-reporting-period-1-january-to-31-march-2026/",
-    "summary": "Quarterly child displacement and service assessment.",
-    "notes": "May publication of January–March data; HTML summary only.",
-    "language": "English",
-    "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
-  },
-  {
     "id": "I208-004",
     "event_date": "2026-05-08",
     "publication_date": "2026-05-08",
@@ -2041,15 +2028,15 @@
     "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
   },
   {
-    "id": "I49-004",
-    "event_date": "2026-05-10",
-    "publication_date": "2026-05-10",
-    "source": "Reuters (syndicated)",
-    "kind": "Article",
-    "title": "Israeli strikes kill three people in Gaza, medics say, testing fragile ceasefire",
-    "url": "https://www.investing.com/news/world-news/israeli-strikes-in-gaza-kill-three-medics-say-testing-fragile-ceasefire-4674772",
-    "summary": "Renewed strikes; characterization of those targeted disputed.",
-    "notes": "Selective source record; claims attributed; report date where applicable.",
+    "id": "I49-003",
+    "event_date": "2026-05-08",
+    "publication_date": "2026-05-08",
+    "source": "UNICEF",
+    "kind": "Report",
+    "title": "UNICEF: State of Palestine Humanitarian Situation Report No. 47 – Reporting Period: 1 January to 31 March 2026",
+    "url": "https://www.un.org/unispal/document/unicef-state-of-palestine-humanitarian-situation-report-no-47-reporting-period-1-january-to-31-march-2026/",
+    "summary": "Quarterly child displacement and service assessment.",
+    "notes": "May publication of January–March data; HTML summary only.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
@@ -2067,14 +2054,14 @@
     "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
   },
   {
-    "id": "I49-005",
-    "event_date": "2026-05-13",
-    "publication_date": "2026-05-13",
+    "id": "I49-004",
+    "event_date": "2026-05-10",
+    "publication_date": "2026-05-10",
     "source": "Reuters (syndicated)",
     "kind": "Article",
-    "title": "Israel steps up attacks on Gaza since Iran truce, as military says Hamas rearming",
-    "url": "https://www.investing.com/news/world-news/israel-steps-up-attacks-on-gaza-since-iran-truce-as-military-says-hamas-rearming-4683739",
-    "summary": "Reports increased attacks and Israeli military allegation of Hamas rearming.",
+    "title": "Israeli strikes kill three people in Gaza, medics say, testing fragile ceasefire",
+    "url": "https://www.investing.com/news/world-news/israeli-strikes-in-gaza-kill-three-medics-say-testing-fragile-ceasefire-4674772",
+    "summary": "Renewed strikes; characterization of those targeted disputed.",
     "notes": "Selective source record; claims attributed; report date where applicable.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
@@ -2104,6 +2091,19 @@
     "notes": "Reporting interval May 6–12; underlying geospatial observations unverified; institutional account.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I49-005",
+    "event_date": "2026-05-13",
+    "publication_date": "2026-05-13",
+    "source": "Reuters (syndicated)",
+    "kind": "Article",
+    "title": "Israel steps up attacks on Gaza since Iran truce, as military says Hamas rearming",
+    "url": "https://www.investing.com/news/world-news/israel-steps-up-attacks-on-gaza-since-iran-truce-as-military-says-hamas-rearming-4683739",
+    "summary": "Reports increased attacks and Israeli military allegation of Hamas rearming.",
+    "notes": "Selective source record; claims attributed; report date where applicable.",
+    "language": "English",
+    "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
     "id": "I49-006",
@@ -2210,19 +2210,6 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I49-013",
-    "event_date": "2026-05-20",
-    "publication_date": "2026-05-21",
-    "source": "ABC News",
-    "kind": "Article",
-    "title": "Global outcry after Israel's national security minister posts video appearing to flaunt harsh treatment of detained activists",
-    "url": "https://abcnews.com/International/global-outcry-after-israel-security-minister-posts-video/story?id=133179165",
-    "summary": "International and Israeli political condemnation of Ben-Gvir’s video.",
-    "notes": "Video posted May 20; reporting May 21; footage not audited.",
-    "language": "English",
-    "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
-  },
-  {
     "id": "I208-009",
     "event_date": "2026-05-20",
     "publication_date": "2026-05-25",
@@ -2236,28 +2223,15 @@
     "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
   },
   {
-    "id": "I49-014",
-    "event_date": "2026-05-21",
+    "id": "I49-013",
+    "event_date": "2026-05-20",
     "publication_date": "2026-05-21",
-    "source": "NBC News",
-    "kind": "Video",
-    "title": "Deported Gaza flotilla activists allege abuse while detained in Israel",
-    "url": "https://www.youtube.com/watch?v=ili9V0eqi_o",
-    "summary": "NBC channel upload reports activists’ allegations.",
-    "notes": "Metadata only; allegations not independently corroborated.",
-    "language": "English",
-    "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
-  },
-  {
-    "id": "I49-015",
-    "event_date": "2026-05-21",
-    "publication_date": "2026-05-21",
-    "source": "United Nations",
-    "kind": "Meeting coverage",
-    "title": "Ceasefire, ‘Far from Perfect’, Remains Basis for Gaza Recovery, Speakers Tell Security Council amid Calls for Urgent, Full Implementation",
-    "url": "https://www.un.org/unispal/document/meeting-coverage-unsc-21may26/",
-    "summary": "Security Council hears ceasefire and reconstruction assessments.",
-    "notes": "Official summary, not verbatim.",
+    "source": "ABC News",
+    "kind": "Article",
+    "title": "Global outcry after Israel's national security minister posts video appearing to flaunt harsh treatment of detained activists",
+    "url": "https://abcnews.com/International/global-outcry-after-israel-security-minister-posts-video/story?id=133179165",
+    "summary": "International and Israeli political condemnation of Ben-Gvir’s video.",
+    "notes": "Video posted May 20; reporting May 21; footage not audited.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
@@ -2314,15 +2288,28 @@
     "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
   },
   {
-    "id": "I49-016",
-    "event_date": "2026-05-25",
-    "publication_date": "2026-05-25",
-    "source": "OCHA",
-    "kind": "Report",
-    "title": "Humanitarian Situation Report | 25 May 2026",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-25-may-2026",
-    "summary": "Displacement, service constraints and insecurity.",
-    "notes": "Selective source record; claims attributed; report date where applicable.",
+    "id": "I49-014",
+    "event_date": "2026-05-21",
+    "publication_date": "2026-05-21",
+    "source": "NBC News",
+    "kind": "Video",
+    "title": "Deported Gaza flotilla activists allege abuse while detained in Israel",
+    "url": "https://www.youtube.com/watch?v=ili9V0eqi_o",
+    "summary": "NBC channel upload reports activists’ allegations.",
+    "notes": "Metadata only; allegations not independently corroborated.",
+    "language": "English",
+    "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I49-015",
+    "event_date": "2026-05-21",
+    "publication_date": "2026-05-21",
+    "source": "United Nations",
+    "kind": "Meeting coverage",
+    "title": "Ceasefire, ‘Far from Perfect’, Remains Basis for Gaza Recovery, Speakers Tell Security Council amid Calls for Urgent, Full Implementation",
+    "url": "https://www.un.org/unispal/document/meeting-coverage-unsc-21may26/",
+    "summary": "Security Council hears ceasefire and reconstruction assessments.",
+    "notes": "Official summary, not verbatim.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
@@ -2351,6 +2338,19 @@
     "notes": "Indexed first-page PDF excerpt only; direct PDF opening failed; no visual verification; publication month June inferred from report coverage through June 12; exact date unknown. Platform operation not independently checked.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I49-016",
+    "event_date": "2026-05-25",
+    "publication_date": "2026-05-25",
+    "source": "OCHA",
+    "kind": "Report",
+    "title": "Humanitarian Situation Report | 25 May 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-25-may-2026",
+    "summary": "Displacement, service constraints and insecurity.",
+    "notes": "Selective source record; claims attributed; report date where applicable.",
+    "language": "English",
+    "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
     "id": "I49-017",
@@ -2405,19 +2405,6 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I50-001",
-    "event_date": "2026-06-03",
-    "publication_date": "2026-06-03",
-    "source": "Reuters",
-    "kind": "Article",
-    "title": "Israeli strikes kill three people in Gaza, as truce talks stall",
-    "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-three-people-gaza-medics-say-2026-06-03/",
-    "summary": "Health officials report fatalities; negotiations on disarmament and withdrawal stall.",
-    "notes": "Accounts attributed.",
-    "language": "English",
-    "status": "Indexed source text checked; original-version audit pending"
-  },
-  {
     "id": "I209-001",
     "event_date": "2026-06-03",
     "publication_date": "2026-06-03",
@@ -2429,6 +2416,19 @@
     "notes": "Reporting interval May 26–June 2. Estimated operational control, not a sovereignty determination.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I50-001",
+    "event_date": "2026-06-03",
+    "publication_date": "2026-06-03",
+    "source": "Reuters",
+    "kind": "Article",
+    "title": "Israeli strikes kill three people in Gaza, as truce talks stall",
+    "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-three-people-gaza-medics-say-2026-06-03/",
+    "summary": "Health officials report fatalities; negotiations on disarmament and withdrawal stall.",
+    "notes": "Accounts attributed.",
+    "language": "English",
+    "status": "Indexed source text checked; original-version audit pending"
   },
   {
     "id": "I50-002",
@@ -2509,6 +2509,19 @@
     "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
+    "id": "I209-004",
+    "event_date": "2026-06-11",
+    "publication_date": "2026-06-13",
+    "source": "Times of Israel",
+    "kind": "News liveblog",
+    "title": "UNRWA fires 70 Gaza staffers amid Israeli accusations agency staff riddled with Hamas operatives",
+    "summary": "Reports termination of 70 employees and quotes the agency distinguishing its safety decision from a disciplinary finding.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/unrwa-fires-70-gaza-staffers-amid-israeli-accusations-agency-staff-riddled-with-hamas-operatives/",
+    "notes": "Event date from UNRWA original statement; headline reports Israeli allegations, not established membership.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I50-006",
     "event_date": "2026-06-11",
     "publication_date": "2026-06-11",
@@ -2546,19 +2559,6 @@
     "notes": "Fox dates statement Friday; primary page dated Thursday June 11.",
     "language": "English",
     "status": "Indexed source text checked; original-version audit pending"
-  },
-  {
-    "id": "I209-004",
-    "event_date": "2026-06-11",
-    "publication_date": "2026-06-13",
-    "source": "Times of Israel",
-    "kind": "News liveblog",
-    "title": "UNRWA fires 70 Gaza staffers amid Israeli accusations agency staff riddled with Hamas operatives",
-    "summary": "Reports termination of 70 employees and quotes the agency distinguishing its safety decision from a disciplinary finding.",
-    "url": "https://www.timesofisrael.com/liveblog_entry/unrwa-fires-70-gaza-staffers-amid-israeli-accusations-agency-staff-riddled-with-hamas-operatives/",
-    "notes": "Event date from UNRWA original statement; headline reports Israeli allegations, not established membership.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I50-008",
@@ -2691,32 +2691,6 @@
     "status": "Publisher metadata only; playback pending"
   },
   {
-    "id": "I50-017",
-    "event_date": "2026-06-23",
-    "publication_date": "2026-06-23",
-    "source": "UN Commission of Inquiry",
-    "kind": "Press release",
-    "title": "Israel continues to commit genocide and other atrocity crimes by deliberately targeting Palestinian children, UN Commission of Inquiry Press release",
-    "url": "https://www.un.org/unispal/document/uncoi-press-release-23jun26/",
-    "summary": "Announces findings; Israel rejects them.",
-    "notes": "Same investigation as June 18, not independent corroboration.",
-    "language": "English",
-    "status": "Indexed source text checked; original-version audit pending"
-  },
-  {
-    "id": "I50-018",
-    "event_date": "2026-06-23",
-    "publication_date": "2026-06-23",
-    "source": "United Nations",
-    "kind": "Press conference",
-    "title": "HRC Press Conference: COI on OPT 23 June 2026",
-    "url": "https://www.unognewsroom.org/teleprompter/en/3173/hrc-press-conference-coi-on-opt-23-june-2026",
-    "summary": "Commission presents findings and methodology.",
-    "notes": "Automatic transcript; playback pending.",
-    "language": "English",
-    "status": "Indexed source text checked; original-version audit pending"
-  },
-  {
     "id": "I209-007",
     "event_date": "2026-06-23",
     "publication_date": "2026-06-23",
@@ -2756,15 +2730,28 @@
     "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
-    "id": "I50-019",
-    "event_date": "2026-06-24",
-    "publication_date": "2026-06-24",
-    "source": "ABC News (Australia)",
-    "kind": "Article",
-    "title": "UN inquiry accuses Israel of deliberately targeting and killing Palestinian children",
-    "url": "https://www.abc.net.au/news/2026-06-24/un-report-israel-accused-of-targeting-killing-children/106834452",
-    "summary": "Reports commission findings and Israeli rejection.",
-    "notes": "Australian ABC, not US ABC; original Israeli statement pending.",
+    "id": "I50-017",
+    "event_date": "2026-06-23",
+    "publication_date": "2026-06-23",
+    "source": "UN Commission of Inquiry",
+    "kind": "Press release",
+    "title": "Israel continues to commit genocide and other atrocity crimes by deliberately targeting Palestinian children, UN Commission of Inquiry Press release",
+    "url": "https://www.un.org/unispal/document/uncoi-press-release-23jun26/",
+    "summary": "Announces findings; Israel rejects them.",
+    "notes": "Same investigation as June 18, not independent corroboration.",
+    "language": "English",
+    "status": "Indexed source text checked; original-version audit pending"
+  },
+  {
+    "id": "I50-018",
+    "event_date": "2026-06-23",
+    "publication_date": "2026-06-23",
+    "source": "United Nations",
+    "kind": "Press conference",
+    "title": "HRC Press Conference: COI on OPT 23 June 2026",
+    "url": "https://www.unognewsroom.org/teleprompter/en/3173/hrc-press-conference-coi-on-opt-23-june-2026",
+    "summary": "Commission presents findings and methodology.",
+    "notes": "Automatic transcript; playback pending.",
     "language": "English",
     "status": "Indexed source text checked; original-version audit pending"
   },
@@ -2793,6 +2780,19 @@
     "notes": "Original one-page PDF visually checked. Heading and creation footer June 24; health functionality panel dated June 26. Some indicators are from earlier surveys.",
     "language": "English (publisher text or translation)",
     "status": "Original PDF and visual layout checked; underlying measurements not audited"
+  },
+  {
+    "id": "I50-019",
+    "event_date": "2026-06-24",
+    "publication_date": "2026-06-24",
+    "source": "ABC News (Australia)",
+    "kind": "Article",
+    "title": "UN inquiry accuses Israel of deliberately targeting and killing Palestinian children",
+    "url": "https://www.abc.net.au/news/2026-06-24/un-report-israel-accused-of-targeting-killing-children/106834452",
+    "summary": "Reports commission findings and Israeli rejection.",
+    "notes": "Australian ABC, not US ABC; original Israeli statement pending.",
+    "language": "English",
+    "status": "Indexed source text checked; original-version audit pending"
   },
   {
     "id": "I50-020",
@@ -2925,6 +2925,32 @@
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
   },
   {
+    "id": "I210-001",
+    "event_date": "2026-07-13",
+    "publication_date": "2026-07-13",
+    "source": "European Commission",
+    "kind": "Official press release",
+    "title": "EU steps up international support for Palestinians with major initiative for Gaza’s early recovery and stronger international coordination",
+    "summary": "Team Gaza initiative announced €883.6 million in contributions for early recovery; new PEGASE contribution agreements total €41.7 million.",
+    "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-steps-international-support-palestinians-major-initiative-gazas-early-recovery-and-stronger-2026-07-13_en?prefLang=de",
+    "notes": "The two funding categories differ; announcements and agreements are not payment or audited expenditure records.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-002",
+    "event_date": "2026-07-13",
+    "publication_date": "2026-07-13",
+    "source": "Board of Peace / UNISPAL",
+    "kind": "Published remarks",
+    "title": "Board of Peace High Representative for Gaza: Remarks at the Palestine Donor Group’s Ministerial Meeting in Brussels",
+    "summary": "Mladenov invokes the 20-point plan and resolution 2803 as the framework for governance and recovery.",
+    "url": "https://www.un.org/unispal/en/document/remarks-by-bop-13jul26",
+    "notes": "Marked as delivered by publisher; independent audio verification pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I51-008",
     "event_date": "2026-07-13",
     "publication_date": "2026-07-13",
@@ -2975,6 +3001,32 @@
     "notes": "Not a court finding.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I210-003",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "IPC",
+    "kind": "Technical assessment / map",
+    "title": "GAZA STRIP: Humanitarian assistance drives food security and nutrition gains, but conditions remain highly fragile",
+    "summary": "All five governorates classified in food insecurity Crisis; 59% of population in Phase 3 or worse during assessment period and 67% projected July–December.",
+    "url": "https://www.foodsecurityportal.org/_assets/sites/default/files/2026-07/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Apr_Dec2026_Special_Snapshot.pdf",
+    "notes": "PDF pages 1–2 visually inspected on Food Security Portal mirror; evidence cutoff June 15; Rafah not classified for acute malnutrition. Original UN mirror screenshot failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-004",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "WFP / FAO / UNICEF",
+    "kind": "Joint institutional statement",
+    "title": "Food security and child nutrition crises persist in Gaza despite fragile gains due to increased humanitarian assistance and commercial traffic",
+    "summary": "Agencies attribute improvements to increased assistance and commercial traffic, warning that recovery remains precarious.",
+    "url": "https://www.wfp.org/news/food-security-and-child-nutrition-crises-persist-gaza-despite-fragile-gains-due-increased",
+    "notes": "Same joint statement on UNICEF dated July 24 in page header but July 23 in dateline; WFP publication July 23.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
   },
   {
     "id": "I51-012",
@@ -3029,6 +3081,19 @@
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
   },
   {
+    "id": "I210-005",
+    "event_date": "2026-07-28",
+    "publication_date": "2026-07-28",
+    "source": "UN Web TV",
+    "kind": "Video catalogue",
+    "title": "(Resumed) The situation in the Middle East, including the Palestinian question - Security Council, 10203rd meeting",
+    "summary": "Afternoon session recording catalogue lists original audio and six UN languages.",
+    "url": "https://webtv.un.org/en/asset/k1p/k1pejzc7u9",
+    "notes": "Catalogue duration 3:04:22; not full meeting, morning session separate; playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Institutional catalogue checked; playback pending"
+  },
+  {
     "id": "I51-016",
     "event_date": "2026-07-28",
     "publication_date": "2026-07-28",
@@ -3053,6 +3118,45 @@
     "notes": "Catalogue only.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I210-006",
+    "event_date": "2026-07-30",
+    "publication_date": "2026-07-30",
+    "source": "Board of Peace",
+    "kind": "Official roadmap",
+    "title": "A Roadmap for Completing the Implementation of President Trump’s Comprehensive Peace Plan in Gaza — July 30, 2026",
+    "summary": "Fifteen articles set a conditional implementation sequence, reciprocal ceasefire obligations, transitional governance and international verification.",
+    "url": "https://boardofpeace.org/gaza-roadmap?tpcc=world_brief",
+    "notes": "14 days for developing timetable after approval by all parties, extendable; not a deadline for disarmament or withdrawal. Annex and signed approvals not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-007",
+    "event_date": "2026-07-30",
+    "publication_date": "2026-07-30",
+    "source": "US Government Publishing Office",
+    "kind": "Presidential statement reproduction",
+    "title": "Statement on a Board of Peace Agreement Toward the Disarmament of Hamas",
+    "summary": "Trump announces phased implementation and withdrawal linked to disarmament.",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202600506/pdf/DCPD-202600506.pdf",
+    "notes": "One-page PDF visually checked; government compilers expressly note original unavailable for verification; statement date, not verified archive publication date.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-008",
+    "event_date": "2026-07-30",
+    "publication_date": "2026-07-30",
+    "source": "BBC News",
+    "kind": "Video catalogue",
+    "title": "Hamas agrees to disarm in Gaza after Trump announces Board of Peace plan | BBC News",
+    "summary": "BBC description reports a Hamas official confirming acceptance; Israel had not yet commented.",
+    "url": "https://www.youtube.com/watch?v=AglQ02Vy4nU",
+    "notes": "Upload date shown; video playback, original interview and duration not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher catalogue checked; playback pending"
   },
   {
     "id": "I51-018",
@@ -3092,6 +3196,32 @@
     "notes": "Claim attributed to Trump.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I210-009",
+    "event_date": "2026-07-31",
+    "publication_date": "2026-07-31",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Hamas agrees to give up arms but uncertainty remains",
+    "summary": "CNN description attributes acceptance to a senior Hamas official conditional on Israeli compliance.",
+    "url": "https://www.youtube.com/watch?v=ClZxs6wYE40",
+    "notes": "Upload date July 31; interview and duration not independently checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher catalogue checked; playback pending"
+  },
+  {
+    "id": "I210-010",
+    "event_date": "2026-07-31",
+    "publication_date": "2026-08-05",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Hamas says it’s reached an agreement to disarm, a significant move that will face major challenges",
+    "summary": "AP correspondent describes conditional roadmap and remaining obstacles.",
+    "url": "https://www.youtube.com/watch?v=dq42e3Liit0",
+    "notes": "Recorded July 31; uploaded August 5; English catalogue soundbite; playback and original interviews not audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher catalogue checked; playback pending"
   },
   {
     "id": "I51-021",
