@@ -5590,6 +5590,19 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
+    "id": "I201-001",
+    "event_date": "2025-10-12",
+    "publication_date": "2025-10-12",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Humanitarian aid begins moving into Gaza as ceasefire holds",
+    "summary": "NBC catalogue describes aid groups moving into Gaza and returning displaced Palestinians.",
+    "url": "https://www.youtube.com/watch?v=TxVCA-LW6K0",
+    "notes": "Published October 12; playback and duration unchecked.",
+    "language": "English (published text or catalogue)",
+    "status": "Catalogue metadata checked; playback unverified"
+  },
+  {
     "id": "I42-008",
     "event_date": "2025-10-13",
     "publication_date": "2025-10-13",
@@ -5666,6 +5679,45 @@
     "notes": "Separate from an Israel–Hamas signed operational agreement; aspirations are not outcomes.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
+    "id": "I201-002",
+    "event_date": "2025-10-13",
+    "publication_date": "2025-10-13",
+    "source": "ICRC Iran",
+    "kind": "Institutional mirror",
+    "title": "Israel and the occupied territories: ICRC facilitates the return of 20 hostages and 1,809 detainees as part of ceasefire agreement",
+    "summary": "Regional mirror retains original title with 1,809, but body gives corrected 1,808 direct transfers and 1,968 overall releases.",
+    "url": "https://ir.icrc.org/en/2025/10/israel-and-the-occupied-territories-icrc-facilitates-the-return-of-20-hostages-and-1-809-detainees-as-part-of-ceasefire-agreement/",
+    "notes": "Primary ICRC page explicitly explains administrative correction; exact correction date unknown. https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-20-hostages-and-1809-detainees",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I201-003",
+    "event_date": "2025-10-13",
+    "publication_date": "2025-10-13",
+    "source": "United Nations in Egypt",
+    "kind": "Official statement",
+    "title": "Statement attributable to the Spokesperson for the Secretary-General - on Gaza",
+    "summary": "Welcomes implementation of ceasefire, credits mediation and calls for durable two-state political process.",
+    "url": "https://egypt.un.org/en/303154-statement-attributable-spokesperson-secretary-general-gaza",
+    "notes": "Published statement attributed to spokesperson Stéphane Dujarric, not independently verified oral delivery.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I201-004",
+    "event_date": "2025-10-13",
+    "publication_date": "2025-10-13",
+    "source": "Egyptian Presidency",
+    "kind": "Video catalogue",
+    "title": "Sharm El-Sheikh Summit for Peace on the Agreement to End the War in Gaza",
+    "summary": "Official presidency catalogue records summit on agreement to end Gaza war.",
+    "url": "https://www.youtube.com/watch?v=JsCfRf1hkaw",
+    "notes": "Event and upload October 13; duration, completeness and oral contents not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Catalogue metadata checked; playback unverified"
   },
   {
     "id": "I42-014",
@@ -5772,6 +5824,58 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
+    "id": "I201-005",
+    "event_date": "2025-10-22",
+    "publication_date": "2025-10-22",
+    "source": "International Court of Justice / UN",
+    "kind": "Official legal summary",
+    "title": "Summary of the ICJ Advisory Opinion of 22 October 2025",
+    "summary": "Court found aid obligations unanimous; relief schemes including UNRWA supported 10–1. Court considered institutional neutrality allegations insufficiently substantiated; recognizes in principle choice of providers subject to adequate supply.",
+    "url": "https://www.un.org/unispal/en/document/summary-advisory-opinion-icj-22oct25",
+    "notes": "Advisory proceeding No. 196, not genocide merits judgment; separate opinions not fully audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I201-006",
+    "event_date": "2025-10-22",
+    "publication_date": "2025-10-22",
+    "source": "Israel Ministry of Foreign Affairs / IsraelFM",
+    "kind": "Official statement republished",
+    "title": "Israel categorically rejects the ICJ’s “advisory opinion”",
+    "summary": "MFA rejects opinion, alleges infiltration of UNRWA and asserts compliance with international law.",
+    "url": "https://israel.fm/breaking-only/israel-categorically-rejects-the-icjs-advisory-opinion/",
+    "notes": "MFA-attributed text; claimed membership figures and supporting evidence not independently authenticated.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I201-007",
+    "event_date": "2025-10-22",
+    "publication_date": "2025-10-22",
+    "source": "UN Web TV / ICJ",
+    "kind": "Video catalogue",
+    "title": "THE HAGUE – The International Court of Justice (ICJ) delivers its Advisory Opinion on the Obligations of Israel",
+    "summary": "Institutional catalogue for reading of advisory opinion.",
+    "url": "https://webtv.un.org/en/asset/k1w/k1wxfveu86",
+    "notes": "Production date October 22; duration 02:06:41, English/French/original; actual playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Catalogue metadata checked; playback unverified"
+  },
+  {
+    "id": "I201-008",
+    "event_date": "2025-10-26",
+    "publication_date": "2025-10-26",
+    "source": "UNRWA / UN",
+    "kind": "Institutional analysis",
+    "title": "The ICJ Advisory Opinion on Israel’s obligations - key conclusions relating to UNRWA",
+    "summary": "UNRWA summarizes opinion and distinguishes identification of duties from legal consequences of conduct.",
+    "url": "https://www.un.org/unispal/en/document/unrwa-press-release-26oct25",
+    "notes": "Agency interpretation; refer to original ICJ text for operative provisions.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I42-022",
     "event_date": "2025-10-28",
     "publication_date": "2025-10-28",
@@ -5848,6 +5952,19 @@
     "notes": "Preliminary agency data excludes bilateral and commercial supplies.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
+    "id": "I201-009",
+    "event_date": "2025-10-29",
+    "publication_date": "2025-10-29",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported Impact Snapshot | Gaza Strip — 29 October 2025",
+    "summary": "Visual check of map and access chart: facilitated missions 42/112 October 1–7 and 42/64 October 22–28.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_October_2025.pdf",
+    "notes": "Operational map, not sovereign boundary; multiple statistics refer to earlier dates; mission records not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Original PDF and page image checked; underlying data unaudited"
   },
   {
     "id": "I43-001",
