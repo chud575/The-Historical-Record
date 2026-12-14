@@ -1,0 +1,45 @@
+{
+  "edition": "2.21",
+  "period": "1936–1939",
+  "years": [
+    {
+      "year": "1936",
+      "added_records": 2,
+      "source_dates": [
+        "1936",
+        "1936-09-08"
+      ],
+      "status": "Selective; not exhaustive; pre-1993"
+    },
+    {
+      "year": "1937",
+      "added_records": 3,
+      "source_dates": [
+        "1937",
+        "1937-11-30",
+        "1937-12-31"
+      ],
+      "status": "Selective; not exhaustive; pre-1993"
+    },
+    {
+      "year": "1938",
+      "added_records": 2,
+      "source_dates": [
+        "1938-10",
+        "1938-11-09"
+      ],
+      "status": "Selective; not exhaustive; pre-1993"
+    },
+    {
+      "year": "1939",
+      "added_records": 4,
+      "source_dates": [
+        "1939-03-16",
+        "1939-05-15",
+        "1939-05-23",
+        "1939-05-25"
+      ],
+      "status": "Selective; not exhaustive; pre-1993"
+    }
+  ]
+}
