@@ -1,0 +1,620 @@
+{
+  "edition": "2.15",
+  "period": "November 2026 supplemental research",
+  "records": [
+    {
+      "id": "I215-001",
+      "event_date": "2026-11-05",
+      "publication_date": "2026-11-05",
+      "source": "Israeli Presidency",
+      "kind": "Official statement",
+      "title": "Joint List Faction Recommends Gadi Eisenkot to Form a Government in Consultations at the President’s Residence",
+      "summary": "Official account records the Joint List recommendation.",
+      "url": "https://www.president.gov.il/en/joint-list-faction-recommends-gadi-eisenkot-to-form-a-government-in-consultations-at-the-presidents-residence/",
+      "notes": "Recommendation is not a coalition agreement or confidence vote.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-002",
+      "event_date": "2026-11-05",
+      "publication_date": "2026-11-05",
+      "source": "Israeli Presidency",
+      "kind": "Official statement",
+      "title": "United Arab List (Ra’am) Faction Recommends Gadi Eisenkot to Form a Government in Consultations at the President’s Residence",
+      "summary": "Official account records Ra’am recommendation.",
+      "url": "https://www.president.gov.il/en/united-arab-list-raam-faction-recommends-gadi-eisenkot-to-form-a-government-in-consultations-at-the-presidents-residence/",
+      "notes": "Recommendation is not a coalition agreement or confidence vote.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-003",
+      "event_date": "2026-11-08",
+      "publication_date": "2026-11-08",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Netanyahu challenger Eisenkot tasked with forming new Israeli government",
+      "summary": "ABC reports that Herzog assigned Eisenkot the mandate following inconclusive elections.",
+      "url": "https://abcnews.com/amp/International/netanyahu-challenger-eisenkot-tasked-forming-new-government/story?id=137945429",
+      "notes": "Original publisher text; 28-day period, possible extension of 14 days per presidency.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-004",
+      "event_date": "2026-11-08",
+      "publication_date": "2026-11-13",
+      "source": "AP Archive",
+      "kind": "Recording catalogue",
+      "title": "Israel’s president gives Eisenkot first chance at government",
+      "summary": "AP describes the mandate ceremony and correspondent analysis of coalition difficulties.",
+      "url": "https://www.youtube.com/watch?v=gZg0cqBmfaA",
+      "notes": "Event and upload dates differ. Catalogue restriction summary; playback not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-005",
+      "event_date": "2026-11-16",
+      "publication_date": "2026-11-16",
+      "source": "OCHA",
+      "kind": "Map acquisition lead",
+      "title": "Gaza Strip access and movement | November 2026",
+      "summary": "Indexed map depicts humanitarian access, restrictions and infrastructure.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_A0_2026_draft_Nov_16_2026.pdf#page=1",
+      "notes": "OCHA map catalogue dates release 16 November; direct PDF open failed. No visual verification; draft in filename.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-006",
+      "event_date": "2026-11-18",
+      "publication_date": "2026-11-19",
+      "source": "OCHA",
+      "kind": "Statistical snapshot and operational map",
+      "title": "Reported impact snapshot | Gaza Strip (18 November 2026)",
+      "summary": "Original graphic inspected: completed October 74 facilitated of 119 missions; 1–17 November 53 of 70. Food-security forecast is the July IPC projection.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_18_November_2026.pdf",
+      "notes": "PDF heading 18 November, catalogue 19 November; WASH telephone survey nonrepresentative. Medical evacuation bar chart labels checked visually; no individual records audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-007",
+      "event_date": "2026-11-24",
+      "publication_date": "2026-11-24",
+      "source": "Reuters (syndicated)",
+      "kind": "News article",
+      "title": "Israel’s Eisenkot faces new coalition challenge as left-wing faction suspends talks",
+      "summary": "Coalition negotiations encounter new obstacles as one faction halts talks and another reportedly agrees terms.",
+      "url": "https://www.investing.com/news/world-news/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government-5049253",
+      "notes": "Syndicated Reuters text; updated November 25; title is updated version; original dispatch timestamp not separately obtained.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-008",
+      "event_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+      "summary": "Fox reports Israeli approval of an initial stabilization-force deployment and reported signing of status-of-forces agreement.",
+      "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+      "notes": "Publisher date 29 November 9:06 pm EST; agreement text not retrieved. Approval is not completed deployment.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-009",
+      "event_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "source": "ABC News",
+      "kind": "AP syndicated news article",
+      "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+      "summary": "AP reports unsuccessful unity talks, while coalition negotiations remain open.",
+      "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807",
+      "notes": "AP byline, not independent ABC reporting. Article deadline language differs from Reuters Nov 24; consult presidency statutory period.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-010",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "source": "Reuters (syndicated)",
+      "kind": "News analysis",
+      "title": "Explainer-Is Israel’s Eisenkot close to forming a government?",
+      "summary": "Reuters describes coalition negotiations, including agreements and outstanding partners.",
+      "url": "https://www.investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264",
+      "notes": "Syndicated Reuters text; political bloc groupings are analytical. No completed government inferred by archive cutoff.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-011",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "source": "UN Security Council",
+      "kind": "Official meeting coverage",
+      "title": "Security Council Hears Cautious Optimism as Hamas Pledges to Disarm, Israel Agrees to Accept Foreign Force in Gaza",
+      "summary": "Meeting summary describes conditional commitments, continued obstacles and uncertainty concerning compliance by both parties.",
+      "url": "https://www.un.org/unispal/en/security-council-hears-cautious-optimism-hamas-pledges-disarm-israel-agrees-accept-foreign-force",
+      "notes": "Indexed official summary SC/16520; direct page open failed; not a verbatim transcript.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-012",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "source": "UN DPPA",
+      "kind": "Official statement",
+      "title": "UN Under-Secretary-General's remarks to the Security Council on the Middle East [as delivered]",
+      "summary": "DiCarlo describes continued armed faction presence, ongoing Israeli military operations and humanitarian concerns.",
+      "url": "https://www.un.org/unispal/en/un-under-secretary-generals-remarks-security-council-middle-east-delivered",
+      "notes": "Indexed UNISPAL statement; direct open failed; original recording not played. Institutional assessment, not judicial finding.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-013",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "source": "UN OCHA",
+      "kind": "Official statement",
+      "title": "UN Relief Coordinator's briefing to the Security Council on the Middle East situation",
+      "summary": "Fletcher addresses humanitarian conditions and the mandates concerning Israel’s security and Palestinian statehood.",
+      "url": "https://www.un.org/unispal/en/ocha-statement-30nov26",
+      "notes": "Official indexed as-delivered text; playback not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    },
+    {
+      "id": "I215-014",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "source": "UN Web TV",
+      "kind": "Official recording catalogue",
+      "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10279th meeting",
+      "summary": "Catalogue lists briefers and statements by Council members, Israel and the Palestinian observer.",
+      "url": "https://webtv.un.org/en/asset/k1t/k1tfqydfx3",
+      "notes": "Production date 30 November; duration 03:06:34; six UN languages plus original; upload date and playback unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-210",
+        "title": "Gaza Strip access and movement | November 2026",
+        "period": "2026-11-16",
+        "created": "16 November 2026 catalogue date",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_A0_2026_draft_Nov_16_2026.pdf#page=1",
+        "classification": "Contemporary operational map acquisition lead",
+        "summary": "Indexed access and movement map; full visual verification pending.",
+        "uncertainty": "Direct PDF retrieval failed; map legend not visually checked. Operational restrictions are not boundaries of sovereignty or land title.",
+        "rights": "Link only; reproduction rights not audited."
+      },
+      {
+        "id": "MAP-211",
+        "title": "Gaza Strip reported impact snapshot — November 18",
+        "period": "2026-11-18",
+        "created": "Heading 18 November; catalogue 19 November 2026",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_18_November_2026.pdf",
+        "classification": "Contemporary operational map; original PDF visually inspected",
+        "summary": "Map legend distinguishes military presence under October 2025 agreement, humanitarian coordination zones and crossing access.",
+        "uncertainty": "No independent geospatial validation or cadastral/legal title inference; chart data have varying reference dates.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-351",
+        "title": "Nickolay Mladenov on the July disarmament commitment",
+        "date": "2026-11-30",
+        "source": "UN Security Council meeting coverage SC/16520",
+        "url": "https://www.un.org/unispal/en/security-council-hears-cautious-optimism-hamas-pledges-disarm-israel-agrees-accept-foreign-force",
+        "classification": "Attributed short quotation in official summary; verbatim recording unverified",
+        "quote": "still needs to be tested in reality",
+        "language": "English published quotation; original spoken language unverified",
+        "summary": "Mladenov distinguishes public commitments from implemented disarmament.",
+        "uncertainty": "Original recording not played; direct UN summary retrieval failed; indexed excerpt checked."
+      },
+      {
+        "id": "QUOTE-352",
+        "title": "Rosemary DiCarlo on continuing armed presence",
+        "date": "2026-11-30",
+        "source": "UN DPPA",
+        "url": "https://www.un.org/unispal/en/un-under-secretary-generals-remarks-security-council-middle-east-delivered",
+        "classification": "Attributed official as-delivered text; indexed excerpt",
+        "quote": "Hamas and other Palestinian factions retain an armed presence in Gaza.",
+        "language": "English published text; playback unverified",
+        "summary": "Statement contextualizes armed presence alongside ongoing Israeli attacks.",
+        "uncertainty": "Underlying operational data and recording not independently checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-347",
+        "title": "AP Archive — Israel’s president gives Eisenkot first chance at government",
+        "date": "2026-11-08",
+        "publication_date": "2026-11-13",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=gZg0cqBmfaA",
+        "classification": "Official archive catalogue; playback unverified",
+        "summary": "Mandate ceremony with correspondent analysis.",
+        "duration": "Not verified",
+        "language": "English catalogue and correspondent excerpts; other audio not audited",
+        "rights": "AP licensing required for reuse; link only.",
+        "uncertainty": "Event date and upload date independently distinguished from catalogue; recording completeness unverified."
+      },
+      {
+        "id": "AV-348",
+        "title": "UN Security Council meeting 10279",
+        "date": "2026-11-30",
+        "publication_date": "Upload date unverified",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1t/k1tfqydfx3",
+        "classification": "Official institutional catalogue; playback unverified",
+        "summary": "DiCarlo, Fletcher, Mladenov, council members, Israel and Palestinian observer statements.",
+        "duration": "03:06:34 (catalogue)",
+        "language": "Arabic, Chinese, English, French, Russian, Spanish, original",
+        "rights": "Link only; reuse not checked.",
+        "uncertainty": "Production date 30 November; no playback, completeness or transcript synchronization audit."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-413",
+        "title": "Presidential recommendations versus coalition majority",
+        "url": "https://www.president.gov.il/en/president-herzog-concludes-consultations-and-announces-he-will-task-gadi-eisenkot-with-forming-a-government/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Presidential recommendations versus coalition majority",
+        "support": "Presidency reports 67 recommendations for Eisenkot, 46 for Netanyahu, seven for neither; 28 days plus possible 14-day extension.",
+        "counterevidence": "Recommending a candidate is not a binding coalition deal; November 29 AP reports unity talks failed.",
+        "uncertainty": "Certified parliamentary votes and coalition contracts as of archive cutoff remain targets; distinguish a future confidence vote from recommendations.",
+        "timeline": [
+          {
+            "date": "2026-11-05",
+            "detail": "Joint List recommendation",
+            "url": "https://www.president.gov.il/en/joint-list-faction-recommends-gadi-eisenkot-to-form-a-government-in-consultations-at-the-presidents-residence/"
+          },
+          {
+            "date": "2026-11-05",
+            "detail": "Ra’am recommendation",
+            "url": "https://www.president.gov.il/en/united-arab-list-raam-faction-recommends-gadi-eisenkot-to-form-a-government-in-consultations-at-the-presidents-residence/"
+          },
+          {
+            "date": "2026-11-08",
+            "detail": "ABC mandate report",
+            "url": "https://abcnews.com/amp/International/netanyahu-challenger-eisenkot-tasked-forming-new-government/story?id=137945429"
+          },
+          {
+            "date": "2026-11-29",
+            "detail": "AP on failed unity talks",
+            "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807"
+          },
+          {
+            "date": "2026-11-30",
+            "detail": "Reuters coalition explainer",
+            "url": "https://www.investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264"
+          }
+        ]
+      },
+      {
+        "id": "CASE-414",
+        "title": "Stabilization force authorization versus verified deployment",
+        "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Stabilization force authorization versus verified deployment",
+        "support": "Fox reports Israeli approval and signing of a status-of-forces agreement; UN summary reports cautious optimism.",
+        "counterevidence": "UN summary and briefers identify remaining disagreements, continuing armed presence and military operations; approval does not establish troop arrival, disarmament or withdrawal.",
+        "uncertainty": "Signed agreement and operational verification records not recovered; no future developments after December 4 incorporated.",
+        "timeline": [
+          {
+            "date": "2026-11-29",
+            "detail": "Fox report",
+            "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan"
+          },
+          {
+            "date": "2026-11-30",
+            "detail": "Council summary",
+            "url": "https://www.un.org/unispal/en/security-council-hears-cautious-optimism-hamas-pledges-disarm-israel-agrees-accept-foreign-force"
+          },
+          {
+            "date": "2026-11-30",
+            "detail": "DiCarlo statement",
+            "url": "https://www.un.org/unispal/en/un-under-secretary-generals-remarks-security-council-middle-east-delivered"
+          }
+        ]
+      },
+      {
+        "id": "CASE-415",
+        "title": "Humanitarian mission reporting intervals and chart categories",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_18_November_2026.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Humanitarian mission reporting intervals and chart categories",
+        "support": "Original chart shows October 74 facilitated, 39 impeded, 2 denied, 4 withdrawn =119 (62.18%); Nov 1–17: 53,12,5,0 =70 (75.71%). August 4 denied and 16 withdrawn reconfirmed.",
+        "counterevidence": "Intervals are unequal; no measure of actual civilian receipt. October WASH telephone survey explicitly nonrepresentative.",
+        "uncertainty": "No mission-level records; November partial-month figures not extrapolated. Original PDF image inspected.",
+        "timeline": [
+          {
+            "date": "2026-11-18",
+            "detail": "OCHA snapshot heading",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_18_November_2026.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-416",
+        "title": "Disease surveillance versus laboratory-confirmed meningitis",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Disease surveillance versus laboratory-confirmed meningitis",
+        "support": "OCHA cites WHO: 692 suspected cases from Oct 1–Nov 23, 476 suspected viral and 216 suspected bacterial; about 4% laboratory confirmed.",
+        "counterevidence": "Surveillance classifications not equivalent to confirmed diagnoses or population prevalence. OCHA attributes environmental risk assessment to health authorities.",
+        "uncertainty": "Underlying laboratory and surveillance data, sampling completeness and causality not independently audited.",
+        "timeline": [
+          {
+            "date": "2026-11-26",
+            "detail": "OCHA situation report",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "November targeted gap-fill. NBC and CNN direct domains restricted; Fox and ABC publisher text and AP/Reuters syndications checked. No new independently verified NBC or CNN record.",
+    "November 16 map PDF direct retrieval failed; November 18 snapshot visually inspected. Official UN SC summary and DPPA direct links failed but indexed excerpts retained. Recording playback and rights remain unverified.",
+    "No event after December 4 added; no full daily or historical collection audit."
+  ],
+  "coverage": [
+    {
+      "date": "2026-11-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 5
+    },
+    {
+      "date": "2026-11-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-08",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2026-11-09",
+      "NBC News": "2 collected record(s) or acquisition lead(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-11-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-11-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-11-12",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2026-11-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-15",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-11-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-11-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-20",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-21",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-22",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-23",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-25",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 record(s) located; further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2026-11-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-11-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-11-29",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-11-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 8
+    }
+  ],
+  "corrections": []
+}
