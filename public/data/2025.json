@@ -5005,6 +5005,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I200-001",
+    "event_date": "2025-09-03",
+    "publication_date": "2025-09-03",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot catalogue",
+    "title": "Reported impact snapshot | Gaza Strip (3 September 2025)",
+    "summary": "Indexed map reports 86.5% in areas subject to military restrictions, displacement orders, or both.",
+    "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-3-september-2025",
+    "notes": "PDF direct retrieval failed; map value from indexed excerpt, not visual inspection.",
+    "language": "English",
+    "status": "Catalogue and indexed PDF excerpt checked"
+  },
+  {
     "id": "I41-001",
     "event_date": "2025-09-05",
     "publication_date": "2025-09-05",
@@ -5083,6 +5096,19 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
+    "id": "I200-002",
+    "event_date": "2025-09-10",
+    "publication_date": "2025-09-10",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot",
+    "title": "Reported impact snapshot | Gaza Strip — 10 September 2025",
+    "summary": "Map reports 82% within combined restriction or displacement categories. Property documentation and damage figures cite earlier assessments; food-security projections are from August IPC.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_10_September_2025%20final.pdf",
+    "notes": "Page visually inspected. Heading and creation footer agree; 77 northern and 43 southern coordinated missions for September 3–9, with 35 and 15 facilitated respectively. Do not equate access classification with sovereignty or ownership.",
+    "language": "English",
+    "status": "PDF page 1 visually checked"
+  },
+  {
     "id": "I41-007",
     "event_date": "2025-09-12",
     "publication_date": "2025-09-12",
@@ -5107,6 +5133,19 @@
     "notes": "Agency account includes conflicting local and military claims; Arabic version listed, not audited.",
     "language": "English",
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
+  },
+  {
+    "id": "I200-003",
+    "event_date": "2025-09-12",
+    "publication_date": "2025-09-12",
+    "source": "United Nations Digital Library",
+    "kind": "Official voting record",
+    "title": "Endorsement of the New York Declaration on the Peaceful Settlement of the Question of Palestine and the Implementation of the Two-State Solution",
+    "summary": "Decision A/DEC/80/506 adopted 142–10 with 12 abstentions.",
+    "url": "https://digitallibrary.un.org/record/4088073",
+    "notes": "Formal vote record complements inherited meeting summary; not bilateral treaty or UN membership admission.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
   },
   {
     "id": "I41-009",
@@ -5174,6 +5213,32 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
+    "id": "I200-004",
+    "event_date": "2025-09-16",
+    "publication_date": "2025-09-16",
+    "source": "UN Commission of Inquiry",
+    "kind": "Official press release",
+    "title": "Israel has committed genocide in the Gaza Strip, UN Commission of Inquiry finds",
+    "summary": "Commission concludes that four convention-prohibited categories of acts and specific intent were established in its assessment; evidence period ends July 31, 2025.",
+    "url": "https://www.un.org/unispal/en/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25",
+    "notes": "Attributed commission finding, not final ICJ merits judgment. Israel rejects mandate, methods and conclusions; independent underlying evidence audit pending.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
+    "id": "I200-005",
+    "event_date": "2025-09-16",
+    "publication_date": "2025-09-16",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "UN report alleges Israel committing genocide in Gaza",
+    "summary": "US ABC News catalogue describes commission finding and Israeli rejection.",
+    "url": "https://www.youtube.com/watch?v=DJzbfcvHYzQ",
+    "notes": "Not Australian ABC; catalogue only, not playback.",
+    "language": "English",
+    "status": "Catalogue metadata checked"
+  },
+  {
     "id": "I41-014",
     "event_date": "2025-09-18",
     "publication_date": "2025-09-18",
@@ -5211,6 +5276,45 @@
     "notes": "AP contributed; Fox byline.",
     "language": "English",
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
+  },
+  {
+    "id": "I200-006",
+    "event_date": "2025-09-21",
+    "publication_date": "2025-09-21",
+    "source": "UK Prime Minister’s Office",
+    "kind": "Official speech",
+    "title": "PM statement on the recognition of Palestine: 21 September 2025",
+    "summary": "Starmer announces formal recognition, framing it as support for two states and hostage release.",
+    "url": "https://www.gov.uk/government/speeches/pm-statement-on-the-recognition-of-palestine-21-september-2025",
+    "notes": "Official English transcript labels itself as delivered; audio not checked.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
+    "id": "I200-007",
+    "event_date": "2025-09-21",
+    "publication_date": "2025-09-21",
+    "source": "Australian Prime Minister",
+    "kind": "Official statement",
+    "title": "Australia recognises the state of Palestine",
+    "summary": "Formal recognition effective September 21; subsequent diplomatic relations and embassies to be considered in light of reform commitments.",
+    "url": "https://www.pm.gov.au/media/australia-recognises-state-palestine",
+    "notes": "Recognition and diplomatic implementation are distinct.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
+    "id": "I200-008",
+    "event_date": "2025-09-21",
+    "publication_date": "2025-09-21",
+    "source": "Government of Canada / UN reproduction",
+    "kind": "Official statement reproduction",
+    "title": "Statement by Prime Minister Carney on Canada’s recognition of the State of Palestine",
+    "summary": "Canada announces recognition while supporting Israeli security and Palestinian governance reforms.",
+    "url": "https://www.un.org/unispal/en/document/statement-pm-canada-21sep25",
+    "notes": "UN hosts non-UN document without endorsing its contents.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
   },
   {
     "id": "I41-017",
@@ -5343,6 +5447,32 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
+    "id": "I200-009",
+    "event_date": "2025-09-29",
+    "publication_date": "2025-09-29",
+    "source": "White House / American Presidency Project",
+    "kind": "Primary document reproduction",
+    "title": "White House Press Release - President Donald J. Trump’s Comprehensive Plan to End the Gaza Conflict",
+    "summary": "Published proposal sets out a conditional cessation of hostilities, exchange arrangements, staged withdrawal and transitional governance.",
+    "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-president-donald-j-trumps-comprehensive-plan-end-the-gaza",
+    "notes": "Proposal is not signed bilateral agreement; compare later implementation separately.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
+    "id": "I200-010",
+    "event_date": "2025-09-29",
+    "publication_date": "2025-09-29",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "What’s in the White House’s latest peace plan to end the war in Gaza",
+    "summary": "CNN describes publicly released twenty-point proposal and Netanyahu support; Hamas acceptance had not yet been established.",
+    "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/09/29/whats-in-the-white-houses-latest-peace-plan-to-end-the-war-in-gaza/",
+    "notes": "Syndicated CNN byline, not ABC News despite host domain.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
     "id": "I41-027",
     "event_date": "2025-09-30",
     "publication_date": "2025-09-30",
@@ -5354,6 +5484,19 @@
     "notes": "Syndicated Reuters; conditional proposal, not final agreement; updated September 30.",
     "language": "English",
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
+  },
+  {
+    "id": "I200-011",
+    "event_date": "2025-09-30",
+    "publication_date": "2025-09-30",
+    "source": "Fox News",
+    "kind": "News report",
+    "title": "Trump gives Hamas 'three to four days' to accept plan or meet a 'a very sad end'",
+    "summary": "Reports deadline and competing political reactions to proposed agreement.",
+    "url": "https://www.foxnews.com/world/trump-gives-hamas-three-four-days-accept-plan-meet-a-very-sad-end",
+    "notes": "Search-index report checked; exact original publication timestamp not recovered. Event date based on report context.",
+    "language": "English",
+    "status": "Indexed report; publication date provisional"
   },
   {
     "id": "I42-001",
