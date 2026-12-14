@@ -5375,6 +5375,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I216-001",
+    "event_date": "2026-12-02",
+    "publication_date": "2026-12-02",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Heavy rain floods tents and hospital wards in Gaza",
+    "summary": "NBC channel description reports extensive winter flooding of makeshift shelters and health facilities.",
+    "url": "https://www.youtube.com/watch?v=Lcqtn9qN7Ek",
+    "notes": "Official verified channel; upload date shown; duration and footage not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue checked; playback pending"
+  },
+  {
     "id": "I56-008",
     "event_date": "2026-12-03",
     "publication_date": "2026-12-03",
@@ -5414,6 +5427,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I216-002",
+    "event_date": "2026-12-03",
+    "publication_date": "2026-12-03",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+    "summary": "Commander Jasper Jeffers described an initial international deployment capacity of up to 500 within 60 days, contingent on compliance.",
+    "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+    "notes": "Publisher byline Emma Bussey; December 3 timestamp. Forecast, not completed deployment.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I216-003",
+    "event_date": "2026-12-03",
+    "publication_date": "2026-12-03",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "US-backed peacekeeping force to enter Gaza within 60 days, commander says",
+    "summary": "Reuters contrasts the Israeli government’s stated disarmament priority with the wider UN-authorized mandate.",
+    "url": "https://www.investing.com/news/world-news/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says-5065003",
+    "notes": "Syndicated Reuters dispatch by Alexander Cornwell; publication and update both December 3.",
+    "language": "English (publisher text or translation)",
+    "status": "Syndicated text checked; original dispatch acquisition pending"
+  },
+  {
     "id": "I56-011",
     "event_date": "2026-12-04",
     "publication_date": "2026-12-04",
@@ -5438,5 +5477,18 @@
     "notes": "Updated Dec 4; environmental assessment pending.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I216-004",
+    "event_date": "2026-12-04",
+    "publication_date": "2026-12-04",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "International force could enter Gaza in a month, Board of Peace head tells the AP",
+    "summary": "Mladenov predicted an initial deployment within 30–60 days, with delayed police training and a phased administrative transition.",
+    "url": "https://www.local10.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/",
+    "notes": "Syndicated AP interview dated Dec 4; projected milestones, not verified outcomes.",
+    "language": "English (publisher text or translation)",
+    "status": "Syndicated publisher text checked; full recording pending"
   }
 ]
