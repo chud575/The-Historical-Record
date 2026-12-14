@@ -1963,6 +1963,45 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I208-001",
+    "event_date": "2026-05-02",
+    "publication_date": "2026-05-02",
+    "source": "OCHA / UN",
+    "kind": "Institutional statement reproduction",
+    "title": "OCHA: Six months into the ceasefire, humanitarian aid has saved lives in Gaza, but risks remain",
+    "summary": "Tom Fletcher credited scaled-up assistance with saving lives and called for sustained access and civilian protection. OCHA described continued displacement and medical referral constraints.",
+    "url": "https://www.un.org/unispal/en/document/ocha-six-months-into-the-ceasefire-humanitarian-aid-has-saved-lives-in-gaza-but-risks-remain",
+    "notes": "UN reproduction of X posts; original social media timestamp and linked data not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I208-002",
+    "event_date": "2026-05-04",
+    "publication_date": "2026-05-05",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "IDF claims to have taken out Hamas commander who participated in Oct 7",
+    "summary": "Fox reports the Israeli military announced a strike against a Hamas commander, whom it accused of involvement in the October 2023 attack.",
+    "url": "https://www.foxnews.com/world/idf-claims-taken-hamas-commander-participated-oct-7/",
+    "notes": "Indexed publisher excerpt only; direct opening failed. Military identification and alleged role remain attributed; event date differs from report date.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I208-003",
+    "event_date": "2026-05-06",
+    "publication_date": "2026-05-06",
+    "source": "Reuters Connect",
+    "kind": "Video catalogue",
+    "title": "Gaza rally backs detained flotilla activists, as Israeli court rejects appeal",
+    "summary": "Catalogue describes a Gaza rally supporting detained activists and includes a translated Arabic interview.",
+    "url": "https://www.reutersconnect.com/item/gaza-rally-backs-detained-flotilla-activists-as-israeli-court-rejects-appeal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBODI5ODA2MDUyMDI2UlAx",
+    "notes": "Shot list checked; audio, court order and translation not independently checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I49-002",
     "event_date": "2026-05-07",
     "publication_date": "2026-05-07",
@@ -1989,6 +2028,19 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I208-004",
+    "event_date": "2026-05-08",
+    "publication_date": "2026-05-08",
+    "source": "UN human rights experts",
+    "kind": "Institutional statement",
+    "title": "Israel must immediately release Gaza-bound Flotilla activists, say UN experts",
+    "summary": "Independent UN experts challenged the legality of interceptions and detention and raised mistreatment allegations.",
+    "url": "https://www.un.org/unispal/en/document/israel-must-immediately-release-un-experts-8may26",
+    "notes": "Indexed institutional statement; legal characterization and allegations are attributed, not a judicial determination.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I49-004",
     "event_date": "2026-05-10",
     "publication_date": "2026-05-10",
@@ -2002,6 +2054,19 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I208-005",
+    "event_date": "2026-05-10",
+    "publication_date": "2026-05-10",
+    "source": "The Times of Israel / AFP",
+    "kind": "News article",
+    "title": "Israel says two Gaza flotilla activists deported after weeklong detention",
+    "summary": "Israel announced deportation of two activists following detention and questioning; the report says they were released without charge.",
+    "url": "https://www.timesofisrael.com/israel-says-two-gaza-flotilla-activists-deported-after-weeklong-detention/",
+    "notes": "Publisher excerpt; Israeli affiliation allegations not a conviction, complete case records unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I49-005",
     "event_date": "2026-05-13",
     "publication_date": "2026-05-13",
@@ -2013,6 +2078,32 @@
     "notes": "Selective source record; claims attributed; report date where applicable.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I208-006",
+    "event_date": "2026-05-13",
+    "publication_date": "2026-05-14",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "Gaza risks becoming permanently divided, top official warns",
+    "summary": "Mladenov warned at a Wednesday briefing that a prolonged stalemate could cement division and obstruct civilian recovery.",
+    "url": "https://ktvz.com/news/national-world/cnn-world/2026/05/14/gaza-risks-becoming-permanently-divided-top-official-warns/",
+    "notes": "CNN Newsource byline and publication date checked on affiliate. Wednesday inferred as May 13; original briefing not played.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I208-007",
+    "event_date": "2026-05-13",
+    "publication_date": "2026-05-13",
+    "source": "UNRWA / UN",
+    "kind": "Situation report",
+    "title": "UNRWA Situation Report #221 on the Humanitarian Crisis in the Gaza Strip and the Occupied West Bank, including East Jerusalem",
+    "summary": "UNRWA reports movement of the military demarcation line and increased proximity of its facilities to militarized areas.",
+    "url": "https://www.un.org/unispal/en/document/unrwa-situation-report-221-on-the-humanitarian-crisis-in-the-gaza-strip-and-the-occupied-west-bank-including-east-jerusalem",
+    "notes": "Reporting interval May 6–12; underlying geospatial observations unverified; institutional account.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
   },
   {
     "id": "I49-006",
@@ -2080,6 +2171,19 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I208-008",
+    "event_date": "2026-05-18",
+    "publication_date": "2026-05-18",
+    "source": "The Times of Israel",
+    "kind": "News article",
+    "title": "Israeli Navy intercepts vessels in Gaza-bound flotilla off Cyprus coast",
+    "summary": "Reports renewed interceptions; cites Israeli authorities and organizers offering conflicting characterizations of the mission.",
+    "url": "https://www.timesofisrael.com/israeli-navy-begins-to-intercept-vessels-in-gaza-bound-flotilla-off-cyprus-coast/",
+    "notes": "Publisher shows May 19 update. Legal jurisdiction and aid inventories not independently established.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I49-011",
     "event_date": "2026-05-19",
     "publication_date": "2026-05-19",
@@ -2119,6 +2223,19 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I208-009",
+    "event_date": "2026-05-20",
+    "publication_date": "2026-05-25",
+    "source": "OCHA / UN",
+    "kind": "Map and statistical snapshot",
+    "title": "Reported impact snapshot - Gaza Strip (20 May 2026)",
+    "summary": "Operational map and chart show military presence and crossing categories; the mission chart records 67 facilitated of 109 coordinated missions May 1–19.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_20_May_2026.pdf",
+    "notes": "One-page PDF visually checked; heading/footer May 20; UN catalogue May 25. Food survey is April 1–15 and WASH telephone survey not population-representative.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I49-014",
     "event_date": "2026-05-21",
     "publication_date": "2026-05-21",
@@ -2145,6 +2262,58 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I208-010",
+    "event_date": "2026-05-21",
+    "publication_date": "2026-05-21",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Israel deports hundreds of Gaza flotilla activists after international backlash",
+    "summary": "AP reports about 420 departures to Turkey; detainees alleged abuse, denied by Israeli prison officials; Netanyahu rebuked the security minister while defending the blockade.",
+    "url": "https://apnews.com/article/israel-flotilla-gaza-sumud-deportations-f1101fc45ecf0d384c43e3562c3a1c61",
+    "notes": "Article body checked; event date confirmed by photo captions and weekday, display update timestamp did not render. Allegations not independently adjudicated.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I208-011",
+    "event_date": "2026-05-21",
+    "publication_date": "2026-05-21",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "UN council urged to use every means at its disposal to press Hamas to disarm",
+    "summary": "Mladenov urged Hamas to accept the roadmap and Israel to meet ceasefire obligations; Hamas disputed the Board report’s treatment of Israeli compliance.",
+    "url": "https://apnews.com/article/un-israel-palestinians-gaza-board-peace-hamas-2d4c4a8e57aa6bbfa07a25c6cb4bbd23",
+    "notes": "Headline checked in search index; body checked; event date from UN meeting; AP display update timestamp did not render. No independent enforcement audit.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I208-012",
+    "event_date": "2026-05-21",
+    "publication_date": "2026-05-21",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10155th meeting",
+    "summary": "UN catalogue lists Mladenov, UN humanitarian officials, a Palestine Red Crescent representative and Council/state speakers; 3:03:10.",
+    "url": "https://webtv.un.org/en/asset/k15/k156kn2gyp",
+    "notes": "Official production date May 21; separate upload timestamp unknown; no playback. Provisional verbatim record catalogued separately.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I208-013",
+    "event_date": "2026-05-21",
+    "publication_date": "2026-05-22",
+    "source": "Reuters Connect",
+    "kind": "Video catalogue",
+    "title": "RECENT: Outrage grows as Gaza-bound flotilla activists detained in Israel arrive home",
+    "summary": "Catalogue includes an English interview with a Norwegian delegation activist alleging abuse during detention.",
+    "url": "https://www.reutersconnect.com/item/recent-outrage-grows-as-gaza-bound-flotilla-activists-detained-in-israel-arrive-home/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMjc4MTIyMDUyMDI2UlAx/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQzI3ODEyMjA1MjAyNlJQMQ",
+    "notes": "May 21 recording date; May 22 catalogue context; exact separate upload time not displayed for this item. 1:13 catalogue length; testimony not adjudicated.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I49-016",
     "event_date": "2026-05-25",
     "publication_date": "2026-05-25",
@@ -2156,6 +2325,32 @@
     "notes": "Selective source record; claims attributed; report date where applicable.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I208-014",
+    "event_date": "2026-05-25",
+    "publication_date": "2026-05-25",
+    "source": "ABC News (Australia; not US ABC)",
+    "kind": "Video transcript",
+    "title": "Flotilla detainee alleges abuse",
+    "summary": "Australian broadcaster publishes an interview with Neve O’Connor describing her treatment during interception and detention.",
+    "url": "https://www.abc.net.au/news/2026-05-25/flotilla-detainee-alleges-abuse-/106719762",
+    "notes": "Transcript checked; video duration 8:57; audio not played. Firsthand allegations, not adjudicated findings.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I208-015",
+    "event_date": "2026-05-25",
+    "publication_date": "Unknown (after 2026-06-12 reporting cutoff)",
+    "source": "UN Secretary-General",
+    "kind": "Retrospective report excerpt",
+    "title": "Implementation of Security Council resolution 2334 (2016)",
+    "summary": "A later quarterly UN report says an online platform for Area C land registration applications was launched May 25.",
+    "url": "https://digitallibrary.un.org/record/4121185/files/S_2026_513-EN.pdf#page=1",
+    "notes": "Indexed first-page PDF excerpt only; direct PDF opening failed; no visual verification; publication month June inferred from report coverage through June 12; exact date unknown. Platform operation not independently checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
   },
   {
     "id": "I49-017",
