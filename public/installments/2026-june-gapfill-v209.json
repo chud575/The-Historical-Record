@@ -1,0 +1,578 @@
+{
+  "edition": "2.09",
+  "period": "June 2026 targeted supplement",
+  "records": [
+    {
+      "id": "I209-001",
+      "event_date": "2026-06-03",
+      "publication_date": "2026-06-03",
+      "source": "UNRWA",
+      "kind": "Institutional situation report",
+      "title": "UNRWA Situation Report #224 on the Humanitarian Crisis in the Gaza Strip and the Occupied West Bank, including East Jerusalem",
+      "summary": "UNRWA estimates military control at roughly 65% including the Orange Area, and reports instructions to expand it to up to 70%.",
+      "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-224-humanitarian-crisis-gaza-strip-and-occupied-west",
+      "notes": "Reporting interval May 26–June 2. Estimated operational control, not a sovereignty determination.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-002",
+      "event_date": "2026-06-07",
+      "publication_date": "2026-06-07",
+      "source": "Fox News",
+      "kind": "Video catalogue",
+      "title": "Security incident in West Bank results in death of 7-month-old Palestinian",
+      "summary": "Publisher describes the death of a Palestinian infant following an incident involving Israeli forces in Hebron and reports an IDF expression of sorrow.",
+      "url": "https://www.foxnews.com/video/6397825849112",
+      "notes": "Catalogue duration 1:32; event date not independently established, use posting date; footage and original military statement not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher catalogue checked; playback pending"
+    },
+    {
+      "id": "I209-003",
+      "event_date": "2026-06-10",
+      "publication_date": "2026-06-12",
+      "source": "OCHA",
+      "kind": "Statistical snapshot catalogue",
+      "title": "OCHA Reported impact snapshot - Gaza Strip (10 June 2026)",
+      "summary": "UNISPAL catalogue describes a June 10 snapshot with attributed figures and a December 31, 2025 identification cutoff.",
+      "url": "https://www.un.org/unispal/en/document/ocha-reported-impact-snapshot-gaza-strip-10-june-2026",
+      "notes": "PDF retrieval failed; catalogue only, no visual authentication.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-004",
+      "event_date": "2026-06-11",
+      "publication_date": "2026-06-13",
+      "source": "Times of Israel",
+      "kind": "News liveblog",
+      "title": "UNRWA fires 70 Gaza staffers amid Israeli accusations agency staff riddled with Hamas operatives",
+      "summary": "Reports termination of 70 employees and quotes the agency distinguishing its safety decision from a disciplinary finding.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/unrwa-fires-70-gaza-staffers-amid-israeli-accusations-agency-staff-riddled-with-hamas-operatives/",
+      "notes": "Event date from UNRWA original statement; headline reports Israeli allegations, not established membership.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-005",
+      "event_date": "2026-06-14",
+      "publication_date": "2026-06-14",
+      "source": "Reuters (syndicated)",
+      "kind": "News article",
+      "title": "Israeli fire kills six in Gaza despite new effort to salvage truce",
+      "summary": "Reuters reports continued violence and renewed mediation by Egypt, Qatar and Turkey on disarmament and withdrawal.",
+      "url": "https://ca.marketscreener.com/news/israeli-fire-kills-six-in-gaza-despite-new-effort-to-salvage-truce-ce7f5cd9d089fe2d",
+      "notes": "Syndicated publisher timestamp June 14 EDT. Underlying incident reports and negotiating text not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-006",
+      "event_date": "2026-06-21",
+      "publication_date": "2026-06-21",
+      "source": "Israel Ministry of Foreign Affairs",
+      "kind": "Official response catalogue",
+      "title": "Israel’s response to the COI report regarding Palestinian children since October 7, 2023",
+      "summary": "Israeli government challenges the inquiry’s mandate, composition, methodology and factual account.",
+      "url": "https://www.gov.il/en/pages/israel-s-response-to-the-coi-report-regarding-palestinian-children-since-october-7-2023?ftag=MSF0951a18",
+      "notes": "Indexed official page; links to response dated June 14, but attachment not recovered. Direct page rendered no text. Distinguish publication date from attachment date.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-007",
+      "event_date": "2026-06-23",
+      "publication_date": "2026-06-23",
+      "source": "Israel Ministry of Foreign Affairs",
+      "kind": "Official statement",
+      "title": "Israel utterly rejects COI’s libelous and defamatory report",
+      "summary": "The ministry disputes the commission’s findings and argues that its treatment of Hamas conduct and Israeli child victims is inadequate.",
+      "url": "https://www.gov.il/en/pages/israel-utterly-rejects-coi-s-libelous-and-defamatory-report-23-jun-2026",
+      "notes": "Official English text indexed. COI paragraphs 4–5 explicitly refer to its earlier findings on Israeli child victims; this does not settle the broader methodological objections.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-008",
+      "event_date": "2026-06-23",
+      "publication_date": "2026-06-23",
+      "source": "Reuters (syndicated)",
+      "kind": "News article",
+      "title": "Israel targeted Gaza children resulting in genocide, UN inquiry says",
+      "summary": "Reuters reports the commission’s conclusions and Israel’s rejection; the finding is not a court judgment.",
+      "url": "https://www.investing.com/news/world-news/israel-targeted-gaza-children-resulting-in-genocide-un-inquiry-says-4754768",
+      "notes": "Publisher dates June 23; separate report date June 18, coverage through March 31. Independent audit of evidence and intent not completed.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-009",
+      "event_date": "2026-06-23",
+      "publication_date": "2026-06-23",
+      "source": "UN Geneva Multimedia Newsroom",
+      "kind": "Video/audio catalogue",
+      "title": "HRC Press Conference: COI on OPT 23 June 2026",
+      "summary": "Catalogue lists the three commissioners and separate video and audio resources.",
+      "url": "https://www.unognewsroom.org/story/en/3173/hrc-press-conference-coi-on-opt-23-june-2026/0",
+      "notes": "Duration 44:40; video listed as MP4 2.8 GB; no playback, completeness or rights audit. Separate URL from inherited teleprompter entry.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-010",
+      "event_date": "2026-06-24",
+      "publication_date": "2026-06-24",
+      "source": "UN Secretary-General",
+      "kind": "Quarterly report catalogue",
+      "title": "Implementation of Security Council resolution 2334 (2016) - Report of the Secretary-General",
+      "summary": "The 38th quarterly report covers March 14–June 12, 2026, including land registration and settlement developments.",
+      "url": "https://www.un.org/unispal/en/document/sg-report-24jun26",
+      "notes": "Official catalogue dates June 24; indexed PDF header agrees. Security Council annual report list incorrectly shows June 23, 2025. Direct PDF failed. Prior May retrospective acquisition lead retained.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I209-011",
+      "event_date": "2026-06-24",
+      "publication_date": "2026-06-26",
+      "source": "OCHA",
+      "kind": "Operational map and statistical snapshot",
+      "title": "Reported impact snapshot | Gaza Strip (24 June 2026)",
+      "summary": "Snapshot separates areas of military presence under the October agreement from areas where coordination is requested, and reports medical evacuation and access figures.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_24_June_2026.pdf",
+      "notes": "Original one-page PDF visually checked. Heading and creation footer June 24; health functionality panel dated June 26. Some indicators are from earlier surveys.",
+      "language": "English (publisher text or translation)",
+      "status": "Original PDF and visual layout checked; underlying measurements not audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-204",
+        "title": "Gaza military presence and humanitarian coordination areas — June 24, 2026",
+        "period": "2026-06-24",
+        "created": "2026-06-24 (heading and footer)",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_24_June_2026.pdf",
+        "classification": "Contemporary operational map; original PDF visually inspected",
+        "summary": "Legend separates October agreement military-presence areas from additional coordination areas, cargo and passenger crossing categories. The health-functionality panel has a June 26 date; publication June 26.",
+        "uncertainty": "No parcel-level ownership or sovereignty determination; geographic area estimates depend on definition and reference date.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-340",
+        "title": "Christian Saunders on the June UNRWA dismissals",
+        "date": "2026-06-11",
+        "source": "UNRWA",
+        "url": "https://www.unrwa.org/newsroom/official-statements/statement-commissioner-general-ad-interim-unrwa-christian-saunders",
+        "classification": "Original published institutional statement; excerpt checked",
+        "quote": "The dismissal of the staff is not part of a disciplinary process",
+        "language": "English published statement; original spoken delivery not established",
+        "summary": "UNRWA says 70 employees were terminated for operational security, not as validation of allegations. Israeli allegations remain separate.",
+        "uncertainty": "Personnel files, evidence and individual decisions unavailable; neither guilt nor innocence established by termination alone."
+      },
+      {
+        "id": "QUOTE-341",
+        "title": "Israeli Foreign Ministry rejects commission findings on children",
+        "date": "2026-06-23",
+        "source": "Israel Ministry of Foreign Affairs",
+        "url": "https://www.gov.il/en/pages/israel-utterly-rejects-coi-s-libelous-and-defamatory-report-23-jun-2026",
+        "classification": "Official English statement indexed; attributed government position",
+        "quote": "",
+        "language": "English published version; Hebrew counterpart not checked",
+        "summary": "The ministry argues the inquiry excludes or minimizes the suffering of Israeli children and Hamas conduct and lacks credible verification.",
+        "uncertainty": "COI explicitly references earlier findings in paragraphs 4–5; broader objections require review of full response, methodology and incident-level records."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-330",
+        "title": "Security incident in West Bank results in death of 7-month-old Palestinian",
+        "date": "2026-06-07",
+        "publication_date": "2026-06-07",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/6397825849112",
+        "classification": "Publisher video catalogue checked; playback pending",
+        "summary": "Hebron incident described by publisher; original IDF statement and independent evidence not checked.",
+        "duration": "1:32 (publisher)",
+        "language": "Not independently established",
+        "rights": "Link only; no reuse permission verified.",
+        "uncertainty": "Event date may precede posting; no playback or completeness audit."
+      },
+      {
+        "id": "AV-331",
+        "title": "HRC Press Conference: COI on OPT 23 June 2026",
+        "date": "2026-06-23",
+        "publication_date": "2026-06-23",
+        "source": "UN Geneva Multimedia Newsroom",
+        "url": "https://www.unognewsroom.org/story/en/3173/hrc-press-conference-coi-on-opt-23-june-2026/0",
+        "classification": "Original institutional video/audio catalogue checked; playback pending",
+        "summary": "Speakers Srinivasan Muralidhar, Florence Mumba and Chris Sidoti; moderator Todd Pitman; separate teleprompter text and audio offered.",
+        "duration": "44:40 (publisher)",
+        "language": "English/French catalogue options; original tracks not auditioned",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Storyline download marked expired; video/audio retrieval and transcript synchronization untested."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-392",
+        "title": "UNRWA employee termination versus proven misconduct",
+        "url": "https://www.unrwa.org/newsroom/official-statements/statement-commissioner-general-ad-interim-unrwa-christian-saunders",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UNRWA announced 70 dismissals June 11, citing operational security.",
+        "support": "Israeli allegations warrant investigation; safety risks can justify administrative measures.",
+        "counterevidence": "UNRWA expressly says termination is not disciplinary adjudication or validation of accusations; the agency says requested supporting evidence was not supplied.",
+        "uncertainty": "Need individual files, Israeli evidence and independent investigation; no generalization to all employees.",
+        "timeline": [
+          {
+            "date": "2026-06-11",
+            "detail": "UNRWA statement",
+            "url": "https://www.unrwa.org/newsroom/official-statements/statement-commissioner-general-ad-interim-unrwa-christian-saunders"
+          },
+          {
+            "date": "2026-06-13",
+            "detail": "Independent outlet reports competing positions",
+            "url": "https://www.timesofisrael.com/liveblog_entry/unrwa-fires-70-gaza-staffers-amid-israeli-accusations-agency-staff-riddled-with-hamas-operatives/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-393",
+        "title": "Commission findings on Palestinian children versus Israeli objections and earlier findings on Israeli children",
+        "url": "https://www.un.org/unispal/en/document/coi-report-23jun26",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "COI report dated June 18, launched June 23, examines October 2023–March 31, 2026 and concludes deliberate targeting contributed to genocide.",
+        "support": "COI cites patterns of harm and reasonable grounds for its findings; prior reports addressed Israeli children and Palestinian armed group violations.",
+        "counterevidence": "Israel disputes findings, methodology, impartiality and treatment of Hamas conduct; paragraphs 4–5 acknowledge earlier findings on Israeli children, so categorical claims of total omission need qualification.",
+        "uncertainty": "Full PDF and Israeli detailed response attachment not accessible; review incident-level evidence, intent, alternative explanations and prior reports; no final judicial ruling implied.",
+        "timeline": [
+          {
+            "date": "2026-06-18",
+            "detail": "COI report catalogue",
+            "url": "https://www.un.org/unispal/en/document/coi-report-23jun26"
+          },
+          {
+            "date": "2026-06-21",
+            "detail": "Israeli response catalogue",
+            "url": "https://www.gov.il/en/pages/israel-s-response-to-the-coi-report-regarding-palestinian-children-since-october-7-2023?ftag=MSF0951a18"
+          },
+          {
+            "date": "2026-06-23",
+            "detail": "Israeli official rejection",
+            "url": "https://www.gov.il/en/pages/israel-utterly-rejects-coi-s-libelous-and-defamatory-report-23-jun-2026"
+          },
+          {
+            "date": "2026-06-23",
+            "detail": "Reuters report",
+            "url": "https://www.investing.com/news/world-news/israel-targeted-gaza-children-resulting-in-genocide-un-inquiry-says-4754768"
+          }
+        ]
+      },
+      {
+        "id": "CASE-394",
+        "title": "Gaza operational area estimates versus proposed expansion and legal title",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-june-2026",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UNRWA estimates about 65% under control including Orange Area in early June; OCHA reports 64.9% under tighter control June 26; Israeli authorities later report about 70% according to June 29 UN briefing.",
+        "support": "Sources describe expansion and restrictions; map separates agreed military-presence areas from coordination areas.",
+        "counterevidence": "The sources do not necessarily measure the same geographic category or date; 70% target and reported actual share are distinct. Neither implies a transfer of property title or sovereignty.",
+        "uncertainty": "Need dated GIS layers, official Israeli methodology and independent cartographic comparison.",
+        "timeline": [
+          {
+            "date": "2026-06-03",
+            "detail": "UNRWA report #224",
+            "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-224-humanitarian-crisis-gaza-strip-and-occupied-west"
+          },
+          {
+            "date": "2026-06-24",
+            "detail": "OCHA map",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_24_June_2026.pdf"
+          },
+          {
+            "date": "2026-06-26",
+            "detail": "OCHA operational assessment",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-june-2026"
+          },
+          {
+            "date": "2026-06-29",
+            "detail": "UN briefing",
+            "url": "https://unsco.unmissions.org/en/node/136083"
+          }
+        ]
+      },
+      {
+        "id": "CASE-395",
+        "title": "Humanitarian mission facilitation versus full-month totals and household receipt",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_24_June_2026.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "OCHA June snapshot records 152 coordinated missions in full May and 118 in June 1–23; the earlier May snapshot covered only May 1–19.",
+        "support": "Full May total 152; June 1–23 total 118. May 20 snapshot counted 109 through May 19. Different intervals prevent simple comparison.",
+        "counterevidence": "Different interval length; facilitation is not amount delivered or household adequacy. Water survey is explicitly nonrepresentative.",
+        "uncertainty": "Need raw coordination and distribution data; category breakdown not independently transcribed from the small chart.",
+        "timeline": [
+          {
+            "date": "2026-05-20",
+            "detail": "Prior partial-month snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_20_May_2026.pdf"
+          },
+          {
+            "date": "2026-06-24",
+            "detail": "June snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_24_June_2026.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "June 2026 targeted gap-filling; no new US ABC, CNN or NBC items found; inherited NBC retained. New Fox catalogue verified, no playback.",
+    "COI, detailed Israeli response and S/2026/513 full PDFs unavailable; indexed pages and official text used. June 24 OCHA PDF visually inspected. No ancient-map additions.",
+    "No claim of complete daily coverage; inherited September 13, 1993 count mismatch retained."
+  ],
+  "coverage": [
+    {
+      "date": "2026-06-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-02",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-03",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-06-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-05",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-06",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-07",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-08",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-09",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-10",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-11",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "new_records": 4
+    },
+    {
+      "date": "2026-06-12",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-13",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-14",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-15",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-16",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-17",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-18",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-06-19",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-06-20",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-21",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-22",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-23",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 5
+    },
+    {
+      "date": "2026-06-24",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-06-25",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-26",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-27",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-28",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-06-29",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-06-30",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 0
+    }
+  ]
+}
