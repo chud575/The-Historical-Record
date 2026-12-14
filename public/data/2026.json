@@ -611,6 +611,32 @@
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
   },
   {
+    "id": "I205-001",
+    "event_date": "2026-02-02",
+    "publication_date": "2026-02-02",
+    "source": "AP",
+    "kind": "News article",
+    "title": "Palestinians allowed in to Gaza and patients are evacuated to Egypt as the Rafah crossing reopens",
+    "summary": "AP reported limited patient evacuation and returnee movement, below the anticipated daily capacity. Cargo did not pass through Rafah.",
+    "url": "https://apnews.com/article/b78d6a15790148a697634cd303c3b5a9",
+    "notes": "Publisher indexed report; expected throughput differs from actual movement. Patient and companion counts separate.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-002",
+    "event_date": "2026-02-02",
+    "publication_date": "2026-02-07",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Patients prepare for medical evacuations as Gaza's border crossing to Egypt reopens",
+    "summary": "Arabic interviews with patients, relatives and Red Crescent representative; AP catalogue supplies English translations.",
+    "url": "https://www.youtube.com/watch?v=zOApXcD2RJs",
+    "notes": "Recorded February 2, uploaded February 7; playback, exact duration and original audio not checked. AP licensing applies.",
+    "language": "Arabic speech; English catalogue translation",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I46-005",
     "event_date": "2026-02-04",
     "publication_date": "2026-02-04",
@@ -622,6 +648,32 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
+  },
+  {
+    "id": "I205-003",
+    "event_date": "2026-02-04",
+    "publication_date": "2026-02-04",
+    "source": "OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported Impact Snapshot | Gaza Strip — 4 February 2026",
+    "summary": "Operational map marks Rafah open for limited returnees and medical evacuations from February 2. Health section reports 109 patients evacuated since January 1, including 21 via Rafah during January 28–February 3.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_04_February_2026.pdf",
+    "notes": "Page 1 visually inspected; food security reproduces December IPC projections, not a fresh February survey.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-004",
+    "event_date": "2026-02-05",
+    "publication_date": "2026-02-05",
+    "source": "European Union / EUBAM Rafah",
+    "kind": "Official statement",
+    "title": "Rafah crossing reopens with EU Support",
+    "summary": "EU civilian mission confirmed limited passenger movement in both directions from February 2 and its monitoring role.",
+    "url": "https://www.eeas.europa.eu/eu-border-assistance-mission-rafah-crossing-point/rafah-crossing-reopens-eu-support_en",
+    "notes": "February 5 publication describes February 2 opening; event date here refers to release of institutional update.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I46-006",
@@ -780,6 +832,32 @@
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
   },
   {
+    "id": "I205-005",
+    "event_date": "2026-02-15",
+    "publication_date": "2026-02-15",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israeli cabinet approves West Bank land registration, Palestinians condemn 'de-facto annexation'",
+    "summary": "Israeli officials framed land registration as improving transparency and addressing disputes; Palestinian officials described it as consolidating occupation.",
+    "url": "https://www.reuters.com/world/middle-east/israeli-cabinet-approves-west-bank-land-registration-palestinians-condemn-de-2026-02-15/",
+    "notes": "Competing attributed positions, not adjudicated property claims.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-006",
+    "event_date": "2026-02-15",
+    "publication_date": "2026-02-15",
+    "source": "Budget Key / Israeli Government Secretariat reproduction",
+    "kind": "Government decision reproduction",
+    "title": "חידוש ביצוע הסדר מקרקעין בשטחי C באזור יהודה ושומרון ותיקון החלטת ממשלה",
+    "summary": "Decision 3882 directs authorization of the Justice Ministry land registration authority in Area C, targeting registration of at least 15% of unsettled land there by the end of 2030.",
+    "url": "https://next.obudget.org/i/gov_decisions/aeabb627-6ee5-46a8-b5a1-97498bd50f9f",
+    "notes": "Hebrew reproduction; original government URL https://www.gov.il/he/pages/dec3882-2026 inaccessible. English summary is research translation. Target is not ownership transfer or achieved registration.",
+    "language": "Hebrew; English research summary",
+    "status": "Secondary reproduction text checked; original publisher access failed"
+  },
+  {
     "id": "I46-018",
     "event_date": "2026-02-18",
     "publication_date": "2026-02-18",
@@ -895,6 +973,58 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
+  },
+  {
+    "id": "I205-007",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "Board of Peace",
+    "kind": "Official declarations",
+    "title": "Gaza Pledges",
+    "summary": "Founding donor declaration lists eight states; separate declaration lists five intending to contribute personnel to the stabilization force. Both intentions are subject to respective national processes.",
+    "url": "https://boardofpeace.org/gaza-pledges",
+    "notes": "Official HTML text checked; signed PDF copies not authenticated; no amounts specified in displayed donor declaration.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-008",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "Board of Peace",
+    "kind": "Official meeting account",
+    "title": "Board of Peace Convenes Inaugural Meeting",
+    "summary": "Institutional account reports more than $15 billion in announced funding commitments, a reconstruction fund and planned housing development.",
+    "url": "https://boardofpeace.org/blog/inaugural-meeting",
+    "notes": "Interested-party account. Commitments, funds received, contracts and completed construction differ.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-009",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Trump's Board of Peace holds inaugural meeting with focus on Gaza",
+    "summary": "NBC correspondent report covers inaugural meeting and next phase of Gaza ceasefire.",
+    "url": "https://www.youtube.com/watch?v=HvMzlACtrqY",
+    "notes": "Verified channel catalogue; no playback or duration verification.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-010",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "LIVE: Trump hosts first Board of Peace meeting",
+    "summary": "NBC catalogue identifies live meeting coverage.",
+    "url": "https://www.youtube.com/watch?v=G_donoEIJC4",
+    "notes": "Fullness, duration and playback not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I46-027",
