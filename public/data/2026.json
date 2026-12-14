@@ -65,6 +65,19 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I204-002",
+    "event_date": "2026-01-14",
+    "publication_date": "2026-01-14",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "US announces next phase of Gaza ceasefire plan as committee is formed to run battered enclave",
+    "summary": "CNN reported the US announcement of phase two, while the final hostage remains had not yet been returned and Hamas disarmament was unresolved.",
+    "url": "https://keyt.com/politics/cnn-us-politics/2026/01/14/us-announces-next-phase-of-gaza-ceasefire-plan-as-committee-is-formed-to-run-battered-enclave/",
+    "notes": "Announcement does not establish operational transfer of authority; syndicated by KEYT.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I45-005",
     "event_date": "2026-01-14",
     "publication_date": "2026-01-14",
@@ -104,19 +117,6 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I204-002",
-    "event_date": "2026-01-14",
-    "publication_date": "2026-01-14",
-    "source": "CNN (syndicated)",
-    "kind": "News article",
-    "title": "US announces next phase of Gaza ceasefire plan as committee is formed to run battered enclave",
-    "summary": "CNN reported the US announcement of phase two, while the final hostage remains had not yet been returned and Hamas disarmament was unresolved.",
-    "url": "https://keyt.com/politics/cnn-us-politics/2026/01/14/us-announces-next-phase-of-gaza-ceasefire-plan-as-committee-is-formed-to-run-battered-enclave/",
-    "notes": "Announcement does not establish operational transfer of authority; syndicated by KEYT.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I45-008",
     "event_date": "2026-01-15",
     "publication_date": "2026-01-15",
@@ -126,19 +126,6 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600030/html/DCPD-202600030.htm",
     "summary": "Trump endorses technocratic administration and demands disarmament.",
     "notes": "Official statement, not outcome.",
-    "language": "English",
-    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
-  },
-  {
-    "id": "I45-009",
-    "event_date": "2026-01-16",
-    "publication_date": "2026-01-16",
-    "source": "OCHA",
-    "kind": "Report",
-    "title": "Gaza Humanitarian Response | Situation Report No. 62",
-    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-62",
-    "summary": "Storms affect displacement sites and disrupt shelter.",
-    "notes": "Report period Jan 12–15.",
     "language": "English",
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
@@ -169,6 +156,19 @@
     "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
+    "id": "I45-009",
+    "event_date": "2026-01-16",
+    "publication_date": "2026-01-16",
+    "source": "OCHA",
+    "kind": "Report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 62",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-62",
+    "summary": "Storms affect displacement sites and disrupt shelter.",
+    "notes": "Report period Jan 12–15.",
+    "language": "English",
+    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
     "id": "I45-010",
     "event_date": "2026-01-19",
     "publication_date": "2026-01-19",
@@ -193,6 +193,19 @@
     "notes": "Institutional assessment.",
     "language": "English",
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I204-005",
+    "event_date": "2026-01-20",
+    "publication_date": "2026-01-20",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 63",
+    "summary": "Food Security partners reported 1,672,000 hot meals daily as of January 17, with 512,000 in the north and 1,160,000 in the south.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-63",
+    "notes": "Reported meal distribution does not establish unique beneficiaries or nutritional adequacy.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I45-012",
@@ -247,19 +260,6 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I204-005",
-    "event_date": "2026-01-20",
-    "publication_date": "2026-01-20",
-    "source": "OCHA",
-    "kind": "Situation report",
-    "title": "Gaza Humanitarian Response | Situation Report No. 63",
-    "summary": "Food Security partners reported 1,672,000 hot meals daily as of January 17, with 512,000 in the north and 1,160,000 in the south.",
-    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-63",
-    "notes": "Reported meal distribution does not establish unique beneficiaries or nutritional adequacy.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I45-016",
     "event_date": "2026-01-21",
     "publication_date": "2026-01-21",
@@ -284,6 +284,32 @@
     "notes": "Lease and title not inspected.",
     "language": "English",
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I204-006",
+    "event_date": "2026-01-22",
+    "publication_date": "2026-01-22",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #354 | West Bank",
+    "summary": "OCHA reported displacement of more than 100 Bedouin and herding households across five communities following reported intimidation and attacks; it also reported movement restrictions in Hebron H2.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-354-west-bank",
+    "notes": "Original police investigations, individual incidents, and land records not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I204-007",
+    "event_date": "2026-01-22",
+    "publication_date": "2026-01-22",
+    "source": "White House",
+    "kind": "Video catalogue",
+    "title": "President Trump Participates in the Board of Peace Charter Announcement",
+    "summary": "Official White House video catalogue identifies the Davos ceremony.",
+    "url": "https://www.youtube.com/watch?v=S0uSK9MaCdA",
+    "notes": "Duration, completeness, audio and transcript synchronization unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Catalogue metadata checked; no playback"
   },
   {
     "id": "I45-018",
@@ -364,45 +390,6 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I204-006",
-    "event_date": "2026-01-22",
-    "publication_date": "2026-01-22",
-    "source": "OCHA",
-    "kind": "Situation report",
-    "title": "Humanitarian Situation Update #354 | West Bank",
-    "summary": "OCHA reported displacement of more than 100 Bedouin and herding households across five communities following reported intimidation and attacks; it also reported movement restrictions in Hebron H2.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-354-west-bank",
-    "notes": "Original police investigations, individual incidents, and land records not independently audited.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I204-007",
-    "event_date": "2026-01-22",
-    "publication_date": "2026-01-22",
-    "source": "White House",
-    "kind": "Video catalogue",
-    "title": "President Trump Participates in the Board of Peace Charter Announcement",
-    "summary": "Official White House video catalogue identifies the Davos ceremony.",
-    "url": "https://www.youtube.com/watch?v=S0uSK9MaCdA",
-    "notes": "Duration, completeness, audio and transcript synchronization unverified.",
-    "language": "English (published text or catalogue)",
-    "status": "Catalogue metadata checked; no playback"
-  },
-  {
-    "id": "I45-024",
-    "event_date": "2026-01-23",
-    "publication_date": "2026-01-23",
-    "source": "NBC News",
-    "kind": "Video",
-    "title": "NBC News investigates alleged incidents of wrongdoing by the IDF in Gaza",
-    "url": "https://www.youtube.com/watch?v=ub6XnJmTbo4",
-    "summary": "Follow-up on NBC investigation.",
-    "notes": "Related to Jan 21 report, not independent corroboration; description only.",
-    "language": "English",
-    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
-  },
-  {
     "id": "I204-008",
     "event_date": "2026-01-23",
     "publication_date": "2026-01-23",
@@ -427,6 +414,19 @@
     "notes": "Figures exclude commercial and bilateral supplies. Difference is not evidence of diversion; intercepted does not identify a perpetrator or establish final fate.",
     "language": "English (published text or catalogue)",
     "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I45-024",
+    "event_date": "2026-01-23",
+    "publication_date": "2026-01-23",
+    "source": "NBC News",
+    "kind": "Video",
+    "title": "NBC News investigates alleged incidents of wrongdoing by the IDF in Gaza",
+    "url": "https://www.youtube.com/watch?v=ub6XnJmTbo4",
+    "summary": "Follow-up on NBC investigation.",
+    "notes": "Related to Jan 21 report, not independent corroboration; description only.",
+    "language": "English",
+    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
     "id": "I45-025",
@@ -468,19 +468,6 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I45-028",
-    "event_date": "2026-01-27",
-    "publication_date": "2026-01-27",
-    "source": "CNN",
-    "kind": "Broadcast transcript",
-    "title": "CNN.com - Transcripts",
-    "url": "https://transcripts.cnn.com/show/cnr/date/2026-01-27/segment/20",
-    "summary": "CNN Newsroom discusses recovery and Rafah uncertainty.",
-    "notes": "Generic archive title, not on-air headline; excerpt only.",
-    "language": "English",
-    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
-  },
-  {
     "id": "I204-010",
     "event_date": "2026-01-27",
     "publication_date": "2026-02-01",
@@ -492,6 +479,19 @@
     "notes": "Event Jan 27, upload Feb 1; Arabic soundbites described with English translations; licensing required; playback not verified.",
     "language": "English (published text or catalogue)",
     "status": "Catalogue metadata checked; no playback"
+  },
+  {
+    "id": "I45-028",
+    "event_date": "2026-01-27",
+    "publication_date": "2026-01-27",
+    "source": "CNN",
+    "kind": "Broadcast transcript",
+    "title": "CNN.com - Transcripts",
+    "url": "https://transcripts.cnn.com/show/cnr/date/2026-01-27/segment/20",
+    "summary": "CNN Newsroom discusses recovery and Rafah uncertainty.",
+    "notes": "Generic archive title, not on-air headline; excerpt only.",
+    "language": "English",
+    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
     "id": "I204-011",
@@ -533,19 +533,6 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
-    "id": "I45-030",
-    "event_date": "2026-01-30",
-    "publication_date": "2026-01-30",
-    "source": "OCHA",
-    "kind": "Report",
-    "title": "Gaza Humanitarian Response | Situation Report No. 65",
-    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-65",
-    "summary": "Israel announces limited bidirectional Rafah pedestrian movement from Feb 1.",
-    "notes": "Future reopening not verified here.",
-    "language": "English",
-    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
-  },
-  {
     "id": "I204-013",
     "event_date": "2026-01-30",
     "publication_date": "2026-01-30",
@@ -559,6 +546,19 @@
     "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
+    "id": "I45-030",
+    "event_date": "2026-01-30",
+    "publication_date": "2026-01-30",
+    "source": "OCHA",
+    "kind": "Report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 65",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-65",
+    "summary": "Israel announces limited bidirectional Rafah pedestrian movement from Feb 1.",
+    "notes": "Future reopening not verified here.",
+    "language": "English",
+    "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
     "id": "I46-001",
     "event_date": "2026-02-01",
     "publication_date": "2026-02-01",
@@ -570,6 +570,32 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
+  },
+  {
+    "id": "I205-001",
+    "event_date": "2026-02-02",
+    "publication_date": "2026-02-02",
+    "source": "AP",
+    "kind": "News article",
+    "title": "Palestinians allowed in to Gaza and patients are evacuated to Egypt as the Rafah crossing reopens",
+    "summary": "AP reported limited patient evacuation and returnee movement, below the anticipated daily capacity. Cargo did not pass through Rafah.",
+    "url": "https://apnews.com/article/b78d6a15790148a697634cd303c3b5a9",
+    "notes": "Publisher indexed report; expected throughput differs from actual movement. Patient and companion counts separate.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-002",
+    "event_date": "2026-02-02",
+    "publication_date": "2026-02-07",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Patients prepare for medical evacuations as Gaza's border crossing to Egypt reopens",
+    "summary": "Arabic interviews with patients, relatives and Red Crescent representative; AP catalogue supplies English translations.",
+    "url": "https://www.youtube.com/watch?v=zOApXcD2RJs",
+    "notes": "Recorded February 2, uploaded February 7; playback, exact duration and original audio not checked. AP licensing applies.",
+    "language": "Arabic speech; English catalogue translation",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I46-002",
@@ -611,29 +637,16 @@
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
   },
   {
-    "id": "I205-001",
-    "event_date": "2026-02-02",
-    "publication_date": "2026-02-02",
-    "source": "AP",
-    "kind": "News article",
-    "title": "Palestinians allowed in to Gaza and patients are evacuated to Egypt as the Rafah crossing reopens",
-    "summary": "AP reported limited patient evacuation and returnee movement, below the anticipated daily capacity. Cargo did not pass through Rafah.",
-    "url": "https://apnews.com/article/b78d6a15790148a697634cd303c3b5a9",
-    "notes": "Publisher indexed report; expected throughput differs from actual movement. Patient and companion counts separate.",
+    "id": "I205-003",
+    "event_date": "2026-02-04",
+    "publication_date": "2026-02-04",
+    "source": "OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported Impact Snapshot | Gaza Strip — 4 February 2026",
+    "summary": "Operational map marks Rafah open for limited returnees and medical evacuations from February 2. Health section reports 109 patients evacuated since January 1, including 21 via Rafah during January 28–February 3.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_04_February_2026.pdf",
+    "notes": "Page 1 visually inspected; food security reproduces December IPC projections, not a fresh February survey.",
     "language": "English (published text or catalogue)",
-    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I205-002",
-    "event_date": "2026-02-02",
-    "publication_date": "2026-02-07",
-    "source": "AP Archive",
-    "kind": "Video catalogue",
-    "title": "Patients prepare for medical evacuations as Gaza's border crossing to Egypt reopens",
-    "summary": "Arabic interviews with patients, relatives and Red Crescent representative; AP catalogue supplies English translations.",
-    "url": "https://www.youtube.com/watch?v=zOApXcD2RJs",
-    "notes": "Recorded February 2, uploaded February 7; playback, exact duration and original audio not checked. AP licensing applies.",
-    "language": "Arabic speech; English catalogue translation",
     "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
@@ -648,19 +661,6 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
-  },
-  {
-    "id": "I205-003",
-    "event_date": "2026-02-04",
-    "publication_date": "2026-02-04",
-    "source": "OCHA",
-    "kind": "Statistical snapshot and map",
-    "title": "Reported Impact Snapshot | Gaza Strip — 4 February 2026",
-    "summary": "Operational map marks Rafah open for limited returnees and medical evacuations from February 2. Health section reports 109 patients evacuated since January 1, including 21 via Rafah during January 28–February 3.",
-    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_04_February_2026.pdf",
-    "notes": "Page 1 visually inspected; food security reproduces December IPC projections, not a fresh February survey.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I205-004",
@@ -780,6 +780,32 @@
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
   },
   {
+    "id": "I205-005",
+    "event_date": "2026-02-15",
+    "publication_date": "2026-02-15",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israeli cabinet approves West Bank land registration, Palestinians condemn 'de-facto annexation'",
+    "summary": "Israeli officials framed land registration as improving transparency and addressing disputes; Palestinian officials described it as consolidating occupation.",
+    "url": "https://www.reuters.com/world/middle-east/israeli-cabinet-approves-west-bank-land-registration-palestinians-condemn-de-2026-02-15/",
+    "notes": "Competing attributed positions, not adjudicated property claims.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-006",
+    "event_date": "2026-02-15",
+    "publication_date": "2026-02-15",
+    "source": "Budget Key / Israeli Government Secretariat reproduction",
+    "kind": "Government decision reproduction",
+    "title": "חידוש ביצוע הסדר מקרקעין בשטחי C באזור יהודה ושומרון ותיקון החלטת ממשלה",
+    "summary": "Decision 3882 directs authorization of the Justice Ministry land registration authority in Area C, targeting registration of at least 15% of unsettled land there by the end of 2030.",
+    "url": "https://next.obudget.org/i/gov_decisions/aeabb627-6ee5-46a8-b5a1-97498bd50f9f",
+    "notes": "Hebrew reproduction; original government URL https://www.gov.il/he/pages/dec3882-2026 inaccessible. English summary is research translation. Target is not ownership transfer or achieved registration.",
+    "language": "Hebrew; English research summary",
+    "status": "Secondary reproduction text checked; original publisher access failed"
+  },
+  {
     "id": "I46-014",
     "event_date": "2026-02-15",
     "publication_date": "2026-02-15",
@@ -832,32 +858,6 @@
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
   },
   {
-    "id": "I205-005",
-    "event_date": "2026-02-15",
-    "publication_date": "2026-02-15",
-    "source": "Reuters",
-    "kind": "News article",
-    "title": "Israeli cabinet approves West Bank land registration, Palestinians condemn 'de-facto annexation'",
-    "summary": "Israeli officials framed land registration as improving transparency and addressing disputes; Palestinian officials described it as consolidating occupation.",
-    "url": "https://www.reuters.com/world/middle-east/israeli-cabinet-approves-west-bank-land-registration-palestinians-condemn-de-2026-02-15/",
-    "notes": "Competing attributed positions, not adjudicated property claims.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I205-006",
-    "event_date": "2026-02-15",
-    "publication_date": "2026-02-15",
-    "source": "Budget Key / Israeli Government Secretariat reproduction",
-    "kind": "Government decision reproduction",
-    "title": "חידוש ביצוע הסדר מקרקעין בשטחי C באזור יהודה ושומרון ותיקון החלטת ממשלה",
-    "summary": "Decision 3882 directs authorization of the Justice Ministry land registration authority in Area C, targeting registration of at least 15% of unsettled land there by the end of 2030.",
-    "url": "https://next.obudget.org/i/gov_decisions/aeabb627-6ee5-46a8-b5a1-97498bd50f9f",
-    "notes": "Hebrew reproduction; original government URL https://www.gov.il/he/pages/dec3882-2026 inaccessible. English summary is research translation. Target is not ownership transfer or achieved registration.",
-    "language": "Hebrew; English research summary",
-    "status": "Secondary reproduction text checked; original publisher access failed"
-  },
-  {
     "id": "I46-018",
     "event_date": "2026-02-18",
     "publication_date": "2026-02-18",
@@ -895,6 +895,58 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
+  },
+  {
+    "id": "I205-007",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "Board of Peace",
+    "kind": "Official declarations",
+    "title": "Gaza Pledges",
+    "summary": "Founding donor declaration lists eight states; separate declaration lists five intending to contribute personnel to the stabilization force. Both intentions are subject to respective national processes.",
+    "url": "https://boardofpeace.org/gaza-pledges",
+    "notes": "Official HTML text checked; signed PDF copies not authenticated; no amounts specified in displayed donor declaration.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-008",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "Board of Peace",
+    "kind": "Official meeting account",
+    "title": "Board of Peace Convenes Inaugural Meeting",
+    "summary": "Institutional account reports more than $15 billion in announced funding commitments, a reconstruction fund and planned housing development.",
+    "url": "https://boardofpeace.org/blog/inaugural-meeting",
+    "notes": "Interested-party account. Commitments, funds received, contracts and completed construction differ.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-009",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Trump's Board of Peace holds inaugural meeting with focus on Gaza",
+    "summary": "NBC correspondent report covers inaugural meeting and next phase of Gaza ceasefire.",
+    "url": "https://www.youtube.com/watch?v=HvMzlACtrqY",
+    "notes": "Verified channel catalogue; no playback or duration verification.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I205-010",
+    "event_date": "2026-02-19",
+    "publication_date": "2026-02-19",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "LIVE: Trump hosts first Board of Peace meeting",
+    "summary": "NBC catalogue identifies live meeting coverage.",
+    "url": "https://www.youtube.com/watch?v=G_donoEIJC4",
+    "notes": "Fullness, duration and playback not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I46-021",
@@ -975,58 +1027,6 @@
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
   },
   {
-    "id": "I205-007",
-    "event_date": "2026-02-19",
-    "publication_date": "2026-02-19",
-    "source": "Board of Peace",
-    "kind": "Official declarations",
-    "title": "Gaza Pledges",
-    "summary": "Founding donor declaration lists eight states; separate declaration lists five intending to contribute personnel to the stabilization force. Both intentions are subject to respective national processes.",
-    "url": "https://boardofpeace.org/gaza-pledges",
-    "notes": "Official HTML text checked; signed PDF copies not authenticated; no amounts specified in displayed donor declaration.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I205-008",
-    "event_date": "2026-02-19",
-    "publication_date": "2026-02-19",
-    "source": "Board of Peace",
-    "kind": "Official meeting account",
-    "title": "Board of Peace Convenes Inaugural Meeting",
-    "summary": "Institutional account reports more than $15 billion in announced funding commitments, a reconstruction fund and planned housing development.",
-    "url": "https://boardofpeace.org/blog/inaugural-meeting",
-    "notes": "Interested-party account. Commitments, funds received, contracts and completed construction differ.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I205-009",
-    "event_date": "2026-02-19",
-    "publication_date": "2026-02-19",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "Trump's Board of Peace holds inaugural meeting with focus on Gaza",
-    "summary": "NBC correspondent report covers inaugural meeting and next phase of Gaza ceasefire.",
-    "url": "https://www.youtube.com/watch?v=HvMzlACtrqY",
-    "notes": "Verified channel catalogue; no playback or duration verification.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I205-010",
-    "event_date": "2026-02-19",
-    "publication_date": "2026-02-19",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "LIVE: Trump hosts first Board of Peace meeting",
-    "summary": "NBC catalogue identifies live meeting coverage.",
-    "url": "https://www.youtube.com/watch?v=G_donoEIJC4",
-    "notes": "Fullness, duration and playback not established.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I46-027",
     "event_date": "2026-02-20",
     "publication_date": "2026-02-20",
@@ -1079,6 +1079,19 @@
     "status": "Displayed text, indexed excerpt or catalogue metadata checked; first-version and playback audits pending"
   },
   {
+    "id": "I206-001",
+    "event_date": "2026-03-01",
+    "publication_date": "2026-03-01",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "U.S., Israel and Iran trade new strikes as conflict escalates",
+    "summary": "NBC regional coverage from Tel Aviv contextualizes the escalation that coincided with Gaza crossing closures.",
+    "url": "https://www.youtube.com/watch?v=t7uos9Dlo3o",
+    "notes": "Catalogue checked; playback and duration unknown.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I47-001",
     "event_date": "2026-03-02",
     "publication_date": "2026-03-02",
@@ -1090,6 +1103,19 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue checked; first-version and playback audits pending"
+  },
+  {
+    "id": "I206-002",
+    "event_date": "2026-03-03",
+    "publication_date": "2026-03-03",
+    "source": "OCHA",
+    "kind": "Institutional briefing",
+    "title": "Karem Shalom crossing re-opens for aid, fuel amid stepped up regional tensions",
+    "summary": "UN reports resumption of cargo and fuel entry following closure on February 28; Rafah and Zikim remained shut.",
+    "url": "https://www.un.org/unispal/en/document/karem-shalom-crossing-re-opens-for-aid-fuel-amid-stepped-up-regional-tensions",
+    "notes": "Headline uses Karem; body uses Kerem. Entry not equivalent to distribution.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I47-002",
@@ -1170,6 +1196,71 @@
     "status": "Third-party lead only; original unverified"
   },
   {
+    "id": "I206-003",
+    "event_date": "2026-03-18",
+    "publication_date": "2026-03-18",
+    "source": "OCHA",
+    "kind": "Institutional briefing",
+    "title": "OCHA on Gaza: Aid workers deliver amid tightening restrictions",
+    "summary": "UN reported the announced Rafah reopening had not yet been implemented.",
+    "url": "https://www.un.org/unispal/document/ocha-on-gaza-aid-workers-deliver-amid-tightening-restrictions/",
+    "notes": "Contrasts with WHO retrospective date of March 18; exact operational timing unresolved.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I206-004",
+    "event_date": "2026-03-19",
+    "publication_date": "2026-03-19",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israel reopens key Gaza crossing amid new truce push",
+    "summary": "Reuters reports planned passage of eight patients and 17 accompanying relatives, attributed to the Red Crescent; diplomatic contacts attributed to unnamed sources.",
+    "url": "https://www.reuters.com/world/middle-east/israel-reopens-key-gaza-crossing-amid-new-truce-push-2026-03-19/",
+    "notes": "Planned cohort differs from WHO actual count of nine patients and 16 companions; neither implies extra travelers.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I206-005",
+    "event_date": "2026-03-19",
+    "publication_date": "2026-03-19",
+    "source": "OCHA",
+    "kind": "Institutional report",
+    "title": "Humanitarian Situation Report | 19 March 2026",
+    "summary": "From March 6–16, OCHA counted 53 coordinated missions: 22 facilitated, five impeded, 14 denied and 12 cancelled.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-19-march-2026",
+    "notes": "Operational categories do not establish civilian receipt; West Bank displacement also covered.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I206-006",
+    "event_date": "2026-03-19",
+    "publication_date": "2026-03-24",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Gaza's Rafah crossing reopens following almost three-week closure",
+    "summary": "PRCS spokesperson Raed al-Nims described restarting medical evacuations and expressed hope for expanded capacity.",
+    "url": "https://www.youtube.com/watch?v=HtNeJWUVZoY",
+    "notes": "Recorded March 19, uploaded March 24; translated catalogue only; planned eight patients.",
+    "language": "Arabic speech; English catalogue translation",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I206-007",
+    "event_date": "2026-03-19",
+    "publication_date": "2026-03-19",
+    "source": "Reuters Connect",
+    "kind": "Video catalogue",
+    "title": "Rafah crossing reopens as 18,000 in Gaza still need treatment, UN says",
+    "summary": "Catalogue includes Arabic PRCS spokesperson interview and expected combined passenger count.",
+    "url": "https://www.reutersconnect.com/item/rafah-crossing-reopens-as-18000-in-gaza-still-need-treatment-un-says/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNTcyMDE5MDMyMDI2UlAx",
+    "notes": "Original date checked; catalogue duration 2:20; upload date not established; licensing applies.",
+    "language": "Arabic speech; English catalogue translation",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I47-008",
     "event_date": "2026-03-19",
     "publication_date": "2026-03-19",
@@ -1233,6 +1324,32 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue checked; first-version and playback audits pending"
+  },
+  {
+    "id": "I206-008",
+    "event_date": "2026-03-25",
+    "publication_date": "2026-03-27",
+    "source": "OCHA",
+    "kind": "Map and statistical snapshot",
+    "title": "Reported impact snapshot | Gaza Strip (25 March 2026)",
+    "summary": "Map depicts military presence and crossing status. Medical evacuation tally for March 19 and 22 is 16 patients and 30 companions.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_Mar_2026.pdf",
+    "notes": "Original PDF page 1 visually inspected; date on document March 25, catalogue publication March 27; December IPC projection is not a new assessment.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I206-009",
+    "event_date": "2026-03-26",
+    "publication_date": "2026-03-26",
+    "source": "WHO",
+    "kind": "Institutional report",
+    "title": "WHO Flash Update — 5–26 March 2026",
+    "summary": "WHO reports 16 patients and 30 companions evacuated March 19 and 22 combined; 17 patients and 30 companions on March 26.",
+    "url": "https://www.emro.who.int/images/stories/palestine/hip_pics/Flash_Update_26_Mar_26.pdf",
+    "notes": "Pages 1–2 visually checked; publication date inferred from dated report endpoint. WHO gives March 18 reopening, unlike EU/OCHA March 19. Reported infection counts 19,700 to 24,700 imply 25.38% growth, not stated 20%.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I47-013",
@@ -1324,6 +1441,32 @@
     "notes": "Selective source record; claims attributed.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue checked; first-version and playback audits pending"
+  },
+  {
+    "id": "I206-010",
+    "event_date": "2026-03-30",
+    "publication_date": "2026-03-30",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel Defense Forces suspends battalion from deployment over ‘inappropriate’ incident with CNN crew",
+    "summary": "Fox reports IDF acknowledged failures and suspended a reserve battalion after the March 26 detention of CNN journalists.",
+    "url": "https://www.foxnews.com/media/israel-defense-forces-suspends-battalion-from-deployment-over-inappropriate-incident-cnn-crew.amp",
+    "notes": "Disciplinary action distinct from criminal adjudication; full official inquiry not obtained.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I206-011",
+    "event_date": "2026-03-30",
+    "publication_date": "2026-03-30",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "Israeli military suspends battalion involved in assaulting, detaining CNN crew in West Bank",
+    "summary": "CNN reports suspension and dismissal of one soldier following its crew’s detention.",
+    "url": "https://krdo.com/news/2026/03/30/israeli-military-suspends-battalion-involved-in-assaulting-detaining-cnn-crew-in-west-bank/",
+    "notes": "Syndicated page has March 29 metadata and March 30 publication line; incident March 26; source is participant in incident.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text or indexed metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I47-019",
