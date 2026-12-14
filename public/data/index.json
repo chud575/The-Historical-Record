@@ -15,9 +15,19 @@
     "path": "data/1899.json"
   },
   {
+    "year": "1915",
+    "count": 1,
+    "path": "data/1915.json"
+  },
+  {
     "year": "1917",
-    "count": 3,
+    "count": 5,
     "path": "data/1917.json"
+  },
+  {
+    "year": "1919",
+    "count": 5,
+    "path": "data/1919.json"
   },
   {
     "year": "1922",
