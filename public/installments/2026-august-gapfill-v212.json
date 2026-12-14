@@ -1,0 +1,564 @@
+{
+  "edition": "2.12",
+  "period": "August 2026 supplemental research",
+  "records": [
+    {
+      "id": "I212A-001",
+      "event_date": "2026-08-03",
+      "publication_date": "2026-08-03",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Iran pledges Hamas support as Trump promotes Gaza disarmament plan",
+      "summary": "Reports Iranian support and objections within the Israeli coalition to the roadmap sequencing.",
+      "url": "https://www.foxnews.com/world/iran-reaffirms-support-hamas-trump-pushes-disarm-terror-group.amp",
+      "notes": "Publisher heading and timestamp checked; underlying statements not independently recovered.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I212A-002",
+      "event_date": "2026-08-10",
+      "publication_date": "2026-08-10",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "Gaza Board of Peace official says plan is still operative",
+      "summary": "An unnamed official describes a verification-based implementation process despite Israeli objections.",
+      "url": "https://www.reuters.com/world/middle-east/gaza-board-peace-official-says-plan-is-still-operative-2026-08-10/",
+      "notes": "Reuters indexed text checked; corroborating syndication dated August 10. Anonymous source, not a signed agreement.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I212A-003",
+      "event_date": "2026-08-16",
+      "publication_date": "2026-08-16",
+      "source": "ABC News",
+      "kind": "Live update",
+      "title": "Jared Kushner traveling in Egypt and Israel this week, official confirms",
+      "summary": "A Board of Peace official confirms talks with Egyptian mediators and preparations for transitional administration.",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-negotiations-us-messages-exchanged-tehran/?entryId=135693027&id=135508900",
+      "notes": "Entry timestamp 20:12 GMT; aggregate liveblog dates differ. Attributed claims.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I212A-004",
+      "event_date": "2026-08-17",
+      "publication_date": "2026-08-17",
+      "source": "CNN",
+      "kind": "Video catalogue",
+      "title": "Kushner meets Netanyahu to encourage Gaza ceasefire",
+      "summary": "CNN describes pressure to advance negotiations and cites an unnamed Israeli source regarding electoral constraints.",
+      "url": "https://www.youtube.com/watch?v=bBbWXdZrCZg",
+      "notes": "Verified channel catalogue checked; source account not independently corroborated; no playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked; playback pending"
+    },
+    {
+      "id": "I212A-005",
+      "event_date": "2026-08-17",
+      "publication_date": "2026-08-17",
+      "source": "Reuters / ThePrint",
+      "kind": "Syndicated news article",
+      "title": "Kushner talks with Israel, Hamas end without breakthrough on Trump Gaza plan",
+      "summary": "Separate meetings with both parties did not resolve sequencing disagreement, according to Reuters.",
+      "url": "https://theprint.in/world/kushner-talks-with-israel-hamas-end-without-breakthrough-on-trump-gaza-plan/3017612/",
+      "notes": "Syndicated publication timestamp 21:00 IST; confidential negotiation minutes not recovered.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I212A-006",
+      "event_date": "2026-08-18",
+      "publication_date": "2026-08-18",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Palestinian American confronts Israeli settlers who besieged his home",
+      "summary": "Loui Ridi describes restrictions around his family home in Qusra. ABC reports verified videos, a military statement about removing unauthorized structures and ongoing restrictions.",
+      "url": "https://ingest.abcnews.com/International/palestinian-american-confronts-israeli-settlers-besieged-home/story?id=135736170",
+      "notes": "Personal testimony distinguished from independently verified title, police investigation and adjudication. ABC ingest host checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I212A-007",
+      "event_date": "2026-08-19",
+      "publication_date": "2026-08-19",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "IDF launching criminal investigations into 2 attacks on Palestinians",
+      "summary": "ABC reports Israeli military announcement of criminal investigations, including the 2024 Hind Rajab case.",
+      "url": "https://ingest.abcnews.com/International/idf-launching-criminal-investigations-2-attacks-palestinians/story?id=135769241",
+      "notes": "Investigation opening is not a finding of guilt or an exoneration. Original military announcement and case files not recovered.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I212A-008",
+      "event_date": "2026-08-26",
+      "publication_date": "",
+      "source": "UN Digital Library",
+      "kind": "Provisional meeting record catalogue",
+      "title": "Security Council, 81st year : 10214th meeting, Wednesday, 26 August 2026, New York",
+      "summary": "Catalogue lists 38-page provisional verbatim record S/PV.10214 in six languages. Indexed excerpts include the Board of Peace and Israeli positions.",
+      "url": "https://digitallibrary.un.org/record/4129394",
+      "notes": "Full PDF retrieval and screenshot failed; indexed pages 2 and 35 only checked. Publication date not established.",
+      "language": "English (publisher text or translation)",
+      "status": "Official catalogue and indexed extracts checked"
+    },
+    {
+      "id": "I212A-009",
+      "event_date": "2026-08-26",
+      "publication_date": "2026-08-26",
+      "source": "UN / UNISPAL",
+      "kind": "Meeting summary",
+      "title": "Gaza at Total Breaking Point, With 2 Million People Still Trapped, Under Attack Despite Ceasefire, New Peace Plan, Speakers Warn Security Council",
+      "summary": "UN press summary reports competing diplomatic and humanitarian assessments at meeting 10214.",
+      "url": "https://www.un.org/unispal/en/document/gaza-at-total-breaking-point-with-2-million-people-still-trapped-under-attack-despite-ceasefire-new-peace-plan-speakers-warn-security-council",
+      "notes": "Press summary is not the verbatim record; speaker claims are attributed.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I212A-010",
+      "event_date": "2026-08-26",
+      "publication_date": "2026-08-28",
+      "source": "OCHA",
+      "kind": "Statistical snapshot catalogue",
+      "title": "Reported impact snapshot | Gaza Strip (26 August 2026)",
+      "summary": "Official catalogue dates snapshot August 26 and publication August 28.",
+      "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-26-august-2026",
+      "notes": "Underlying August map PDF not retrieved; do not infer cartographic content from catalogue.",
+      "language": "English (publisher text or translation)",
+      "status": "Official catalogue checked; map acquisition pending"
+    },
+    {
+      "id": "I212A-011",
+      "event_date": "2026-08-31",
+      "publication_date": "2026-09-04",
+      "source": "OCHA",
+      "kind": "Retrospective statistical snapshot",
+      "title": "REPORTED IMPACT SNAPSHOT | GAZA STRIP — 2 September 2026",
+      "summary": "Full August mission outcomes: 91 facilitated, 40 impeded, 16 denied, 4 withdrawn, total 151; July total 156, 125 facilitated. August medical evacuations: 444 patients, 574 companions.",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_September_2026_0.pdf",
+      "notes": "September 2 snapshot, catalogue September 4; indexed as August month-end retrospective, not contemporary August publication. Visual page inspection completed; survey footer gives July 2027, inconsistent with 2026 heading and August report. Underlying data not audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying evidence not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-206",
+        "title": "Gaza military presence and access — 2 September 2026 (August month-end comparison)",
+        "period": "2026-09-02",
+        "created": "Snapshot 2026-09-02; catalogue 2026-09-04",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_September_2026_0.pdf",
+        "classification": "Contemporary operational map; original PDF visually inspected",
+        "summary": "Legend separates agreed military-presence area, coordination restrictions, and crossing access categories.",
+        "uncertainty": "Not cadastral or sovereign boundaries; no GIS layers or independent territorial area calculations. August 26 map remains acquisition lead.",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-345",
+        "title": "Loui Ridi on returning to his family home in Qusra",
+        "date": "2026-08-18",
+        "source": "ABC News",
+        "url": "https://ingest.abcnews.com/International/palestinian-american-confronts-israeli-settlers-besieged-home/story?id=135736170",
+        "classification": "Attributed interview testimony; published English text",
+        "quote": "",
+        "language": "English as published; original audio unchecked",
+        "summary": "Ridi describes watching events remotely and choosing to return to his brother.",
+        "uncertainty": "Individual testimony and ABC verification of videos are not an independent land-title adjudication; no original audio or police files."
+      },
+      {
+        "id": "QUOTE-346",
+        "title": "Board of Peace official on roadmap implementation",
+        "date": "2026-08-10",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/gaza-board-peace-official-says-plan-is-still-operative-2026-08-10/",
+        "classification": "Anonymous attributed source; paraphrase, not verified agreement",
+        "quote": "",
+        "language": "English as reported",
+        "summary": "Official claims implementation remains active and progression depends on verification.",
+        "uncertainty": "Identity and original recording not available; no evidence by itself of mutual implementation."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-338",
+        "title": "Questions grow about Gaza’s future after Trump announces deal to disarm Hamas",
+        "date": "2026-08-01",
+        "publication_date": "2026-08-01",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=dtWKRjeil2U",
+        "classification": "Network catalogue; playback unverified",
+        "summary": "NBC channel description checked; existing timeline item cross-referenced.",
+        "duration": "Not verified",
+        "language": "English catalogue; audio unchecked",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Full playback, duration and transcript synchronization pending."
+      },
+      {
+        "id": "AV-339",
+        "title": "Kushner meets Netanyahu to encourage Gaza ceasefire",
+        "date": "2026-08-17",
+        "publication_date": "2026-08-17",
+        "source": "CNN",
+        "url": "https://www.youtube.com/watch?v=bBbWXdZrCZg",
+        "classification": "Network catalogue; playback unverified",
+        "summary": "Verified channel description and chapters checked; anonymous source.",
+        "duration": "Not verified; chapter list extends to 7:49",
+        "language": "English catalogue; audio unchecked",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Full playback, duration and transcript synchronization pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-401",
+        "title": "Roadmap acceptance versus reciprocal implementation",
+        "url": "https://www.reuters.com/world/middle-east/gaza-board-peace-official-says-plan-is-still-operative-2026-08-10/",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "August negotiations continued without a demonstrated breakthrough.",
+        "support": "Board of Peace claims verified sequencing; ABC and Reuters report continuing talks.",
+        "counterevidence": "Israel insists on disarmament first; Hamas insists on Israeli obligations first. Official and anonymous claims are not independently completed actions.",
+        "uncertainty": "Need signed text accepted by all parties, verification records and milestones.",
+        "timeline": [
+          {
+            "date": "2026-08-10",
+            "detail": "Reuters official account",
+            "url": "https://www.reuters.com/world/middle-east/gaza-board-peace-official-says-plan-is-still-operative-2026-08-10/"
+          },
+          {
+            "date": "2026-08-17",
+            "detail": "Reuters meeting report",
+            "url": "https://theprint.in/world/kushner-talks-with-israel-hamas-end-without-breakthrough-on-trump-gaza-plan/3017612/"
+          },
+          {
+            "date": "2026-08-26",
+            "detail": "Provisional UN record",
+            "url": "https://digitallibrary.un.org/record/4129394"
+          }
+        ]
+      },
+      {
+        "id": "CASE-402",
+        "title": "Qusra access restrictions versus adjudicated property title",
+        "url": "https://ingest.abcnews.com/International/palestinian-american-confronts-israeli-settlers-besieged-home/story?id=135736170",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "ABC reports a family home surrounded by settlers; OCHA documents isolation of three families after an outpost in Area B.",
+        "support": "Reporter describes verified videos and witness accounts; OCHA reports humanitarian intervention.",
+        "counterevidence": "IDF says unauthorized structures were removed; ongoing restrictions reported. Neither statement establishes parcel title or criminal judgment.",
+        "uncertainty": "Need cadastral maps, police files, orders, property records and local testimony.",
+        "timeline": [
+          {
+            "date": "2026-08-18",
+            "detail": "ABC report",
+            "url": "https://ingest.abcnews.com/International/palestinian-american-confronts-israeli-settlers-besieged-home/story?id=135736170"
+          },
+          {
+            "date": "2026-08-28",
+            "detail": "OCHA report",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-28-august-2026"
+          }
+        ]
+      },
+      {
+        "id": "CASE-403",
+        "title": "Opening a criminal investigation versus legal accountability",
+        "url": "https://ingest.abcnews.com/International/idf-launching-criminal-investigations-2-attacks-palestinians/story?id=135769241",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Military investigation announcements are procedural milestones.",
+        "support": "ABC reports announcement including Hind Rajab case.",
+        "counterevidence": "Opening is neither conviction nor exoneration; need evidentiary findings and outcomes.",
+        "uncertainty": "Original IDF statement, legal case files and independent evidence remain outstanding.",
+        "timeline": [
+          {
+            "date": "2026-08-19",
+            "detail": "ABC report",
+            "url": "https://ingest.abcnews.com/International/idf-launching-criminal-investigations-2-attacks-palestinians/story?id=135769241"
+          }
+        ]
+      },
+      {
+        "id": "CASE-404",
+        "title": "Humanitarian coordination outcomes versus distribution and survey quality",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-14-august-2026",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "July facilitation 125/156 (80.13%); August 91/151 (60.26%).",
+        "support": "September 2 original chart visually checked; 444 patients evacuated in August.",
+        "counterevidence": "Coordination is not delivered tonnage or household receipt. WASH telephone survey explicitly nonrepresentative; footer says July 2027, inconsistent with 2026 publication.",
+        "uncertainty": "Need raw data, correction of apparent survey-year error and independent audit.",
+        "timeline": [
+          {
+            "date": "2026-08-14",
+            "detail": "OCHA water reporting",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-14-august-2026"
+          },
+          {
+            "date": "2026-09-02",
+            "detail": "August month-end snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_September_2026_0.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "August 2026 targeted gap-fill; September 2 snapshot retrospectively reports August outcomes; WASH survey footer gives July 2027, inconsistent with the heading. Full August 26 map and UN meeting PDF not recovered; no playback. No exhaustive daily or legal audit."
+  ],
+  "coverage": [
+    {
+      "date": "2026-08-01",
+      "ABC News": "Pending research",
+      "NBC News": "1 record(s) located; further research pending",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-08-02",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-03",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 record(s) located; further research pending",
+      "Fox News": "1 record(s) located; further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2026-08-04",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-08-05",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-06",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-07",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-08-08",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-09",
+      "ABC News": "1 record(s) located; further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "1 record(s) located; further research pending",
+      "new_records": 2
+    },
+    {
+      "date": "2026-08-10",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "1 record(s) located; further research pending",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-08-11",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-12",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-13",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-14",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-08-15",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-16",
+      "ABC News": "1 record(s) located; further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-08-17",
+      "ABC News": "Pending research",
+      "NBC News": "1 record(s) located; further research pending",
+      "CNN": "1 record(s) located; further research pending",
+      "Fox News": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-08-18",
+      "ABC News": "1 record(s) located; further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-08-19",
+      "ABC News": "1 record(s) located; further research pending",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-08-20",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-08-21",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-22",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-23",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-24",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-25",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 2
+    },
+    {
+      "date": "2026-08-26",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 5
+    },
+    {
+      "date": "2026-08-27",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-28",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    },
+    {
+      "date": "2026-08-29",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-30",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 0
+    },
+    {
+      "date": "2026-08-31",
+      "ABC News": "Pending research",
+      "NBC News": "Pending research",
+      "CNN": "Pending research",
+      "Fox News": "Pending research",
+      "new_records": 1
+    }
+  ]
+}
