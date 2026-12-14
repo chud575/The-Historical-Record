@@ -1,0 +1,260 @@
+{
+  "edition": "2.16",
+  "period": "2026-12-01–2026-12-04",
+  "records": [
+    {
+      "id": "I216-001",
+      "event_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Heavy rain floods tents and hospital wards in Gaza",
+      "summary": "NBC channel description reports extensive winter flooding of makeshift shelters and health facilities.",
+      "url": "https://www.youtube.com/watch?v=Lcqtn9qN7Ek",
+      "notes": "Official verified channel; upload date shown; duration and footage not inspected.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked; playback pending"
+    },
+    {
+      "id": "I216-002",
+      "event_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+      "summary": "Commander Jasper Jeffers described an initial international deployment capacity of up to 500 within 60 days, contingent on compliance.",
+      "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+      "notes": "Publisher byline Emma Bussey; December 3 timestamp. Forecast, not completed deployment.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I216-003",
+      "event_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "source": "Reuters",
+      "kind": "News article",
+      "title": "US-backed peacekeeping force to enter Gaza within 60 days, commander says",
+      "summary": "Reuters contrasts the Israeli government’s stated disarmament priority with the wider UN-authorized mandate.",
+      "url": "https://www.investing.com/news/world-news/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says-5065003",
+      "notes": "Syndicated Reuters dispatch by Alexander Cornwell; publication and update both December 3.",
+      "language": "English (publisher text or translation)",
+      "status": "Syndicated text checked; original dispatch acquisition pending"
+    },
+    {
+      "id": "I216-004",
+      "event_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "source": "Associated Press",
+      "kind": "News article",
+      "title": "International force could enter Gaza in a month, Board of Peace head tells the AP",
+      "summary": "Mladenov predicted an initial deployment within 30–60 days, with delayed police training and a phased administrative transition.",
+      "url": "https://www.local10.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/",
+      "notes": "Syndicated AP interview dated Dec 4; projected milestones, not verified outcomes.",
+      "language": "English (publisher text or translation)",
+      "status": "Syndicated publisher text checked; full recording pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-212",
+        "title": "Gaza Strip reported impact snapshot — December 2",
+        "period": "2026-12-02",
+        "created": "Heading December 2; catalogue December 3, 2026",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_December_2026.pdf",
+        "classification": "Contemporary operational map; original PDF page 1 visually inspected",
+        "summary": "Operational legend distinguishes Israeli military presence under the October 2025 agreement, humanitarian coordination zones and crossing access.",
+        "uncertainty": "No independent geographic audit; operational control is not legal sovereignty or parcel ownership. Food-security figures reproduce July projection; October WASH survey nonrepresentative.",
+        "rights": "Link only; reproduction rights not audited."
+      },
+      {
+        "id": "MAP-213",
+        "title": "AP Newsfeatures proposed UN division of Palestine — October 1947",
+        "period": "1947-10-05",
+        "created": "October 5, 1947 newspaper issue; map creator AP Newsfeatures as indexed",
+        "source": "The Sunday Star / Library of Congress",
+        "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_2delaunay_ver01/data/sn83045462/00280604288/1947100501/0258.pdf#page=1",
+        "classification": "Contemporary newspaper map acquisition lead; indexed description only",
+        "summary": "Newspaper inset depicts proposed Jewish and Arab areas and labels Trans-Jordan. Proposal is not implemented sovereignty, ownership or final armistice line.",
+        "uncertainty": "Direct PDF retrieval failed; exact legend, boundaries, newspaper page and comparison with UNSCOP recommendation and Resolution 181 still require visual review.",
+        "rights": "Link only; AP and newspaper reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-353",
+        "title": "Jasper Jeffers on planned deployment capacity",
+        "date": "2026-12-03",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+        "classification": "Attributed direct quotation in publisher article; no original audio audit",
+        "quote": "We can receive up to 500 troops within the next 60 days",
+        "language": "English as reported; original recording unchecked",
+        "summary": "Statement describes capacity and a projected time window, not a binding deadline or verified presence.",
+        "uncertainty": "Reuters and AP describe the same briefing; original press conference recording and signed agreement outstanding."
+      },
+      {
+        "id": "QUOTE-354",
+        "title": "Nickolay Mladenov on the ISF role",
+        "date": "2026-12-04",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=FaHrod3kSYg",
+        "classification": "Publisher-provided soundbite transcription; playback unverified",
+        "quote": "Their role is to support the vetted Palestinian police",
+        "language": "English catalogue transcription; no translation needed",
+        "summary": "Mladenov distinguishes international support from routine policing. Interview Dec 4; archive upload Dec 9.",
+        "uncertainty": "Excerpt from edited recording; broader context and original continuous interview not verified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-349",
+        "title": "Heavy rain floods tents and hospital wards in Gaza",
+        "date": "2026-12-02",
+        "publication_date": "2026-12-02",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=Lcqtn9qN7Ek",
+        "classification": "Official channel catalogue; playback unverified",
+        "summary": "News coverage of Gaza flooding; catalogue and channel identity checked.",
+        "duration": "Not established",
+        "language": "Not independently established",
+        "rights": "Link only; reuse not checked.",
+        "uncertainty": "No playback or original full report verification."
+      },
+      {
+        "id": "AV-350",
+        "title": "International force could enter Gaza in a month, Board of Peace head says",
+        "date": "2026-12-04",
+        "publication_date": "2026-12-09",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=FaHrod3kSYg",
+        "classification": "Official archive shotlist and English soundbite catalogue; playback pending",
+        "summary": "Edited excerpts from Mladenov interview conducted December 4; includes earlier illustrative footage. Post-cutoff upload, in-scope interview.",
+        "duration": "Not established",
+        "language": "English interview; catalogue checked",
+        "rights": "AP licensing and restrictions apply; link only.",
+        "uncertainty": "Not the full continuous interview. No playback or synchronization audit."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-417",
+        "title": "ISF authorization, mandate and projected deployment versus implementation",
+        "url": "https://mandates.un.org/mandate/S/RES/2803%282025%29",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "ISF authorization, mandate and projected deployment versus implementation",
+        "support": "Resolution 2803 paragraph 7 includes demilitarization, civilian and humanitarian protection, border security and police support. Reuters and Fox record December 3 projected initial capacity; AP records December 4 conditional timeline.",
+        "counterevidence": "Israeli stated disarmament priority does not exhaust the UN mandate. The political agreement and planned contingent do not prove weapons surrendered, troops deployed, or administrative transfer.",
+        "uncertainty": "Signed status-of-forces agreement, verified troop presence and disarmament metrics outstanding. No post-cutoff outcome inferred.",
+        "timeline": [
+          {
+            "date": "2025-11-17",
+            "detail": "Security Council mandate",
+            "url": "https://mandates.un.org/mandate/S/RES/2803%282025%29"
+          },
+          {
+            "date": "2026-12-03",
+            "detail": "Commander briefing coverage",
+            "url": "https://www.investing.com/news/world-news/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says-5065003"
+          },
+          {
+            "date": "2026-12-04",
+            "detail": "Mladenov interview",
+            "url": "https://www.local10.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-418",
+        "title": "November coordination and aid truck counts measure different outcomes",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_December_2026.pdf",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "November coordination and aid truck counts measure different outcomes",
+        "support": "Visually inspected December 2 snapshot reports 104 facilitated, 23 impeded, 5 denied and 8 withdrawn missions (140 total); 74.29% facilitated versus 74/119 (62.18%) in October. December 4 OCHA report records 1,419 November offloaded humanitarian trucks versus 2,198 in October (35.44% decline).",
+        "counterevidence": "Mission facilitation increased while reported humanitarian truck offloading declined. Different denominators, logistics systems and cargo types; no inference about all commercial deliveries or household consumption.",
+        "uncertainty": "Raw mission, consignment, funding and civilian receipt data not audited.",
+        "timeline": [
+          {
+            "date": "2026-12-02",
+            "detail": "Operational chart",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_December_2026.pdf"
+          },
+          {
+            "date": "2026-12-04",
+            "detail": "OCHA situation report",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+          }
+        ]
+      },
+      {
+        "id": "CASE-419",
+        "title": "Winter shelter funding versus delivery and health-system functionality",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Winter shelter funding versus delivery and health-system functionality",
+        "support": "OCHA estimates winter support needed by about 295,000 households; 10% of $283m requirements covered by delivered assistance. December 2 snapshot counts 45 fully functional, 271 partially functional and 354 nonfunctional facilities (670 total).",
+        "counterevidence": "Projected $144m shortfall assumes anticipated supplies enter; this is not an audited cash balance. Facility status differs from service capacity, access and individual patient outcomes. ABC interviews establish attributed experiences, not population-wide estimates.",
+        "uncertainty": "Underlying cost model, inventories, fuel allocations and facility assessment data not independently audited.",
+        "timeline": [
+          {
+            "date": "2026-12-02",
+            "detail": "Health snapshot",
+            "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_December_2026.pdf"
+          },
+          {
+            "date": "2026-12-03",
+            "detail": "ABC civilian interviews",
+            "url": "https://abcnews.com/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
+          },
+          {
+            "date": "2026-12-04",
+            "detail": "OCHA shelter needs",
+            "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "December 1–4 targeted gap-fill; NBC official video catalogue and Fox article, Reuters/AP syndicated reports checked. Existing ABC and CNN records retained. No post-cutoff event; AP interview upload Dec 9 explicitly distinguished.",
+    "December 2 OCHA original PDF page visually checked; October 1947 newspaper map indexed only, direct PDF retrieval failed. No original video/audio playback or rights clearance.",
+    "Prior cumulative records retained without modification. Daily coverage is representation, not exhaustive verification. Final printable edition outstanding."
+  ],
+  "coverage": [
+    {
+      "date": "2026-12-01",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    },
+    {
+      "date": "2026-12-02",
+      "NBC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "1 collected record(s) or acquisition lead(s); further research pending",
+      "new_records": 5
+    },
+    {
+      "date": "2026-12-03",
+      "NBC News": "Pending research",
+      "ABC News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "Fox News": "1 collected record(s) or acquisition lead(s); further research pending",
+      "CNN": "Pending research",
+      "new_records": 5
+    },
+    {
+      "date": "2026-12-04",
+      "NBC News": "Pending research",
+      "ABC News": "Pending research",
+      "Fox News": "Pending research",
+      "CNN": "Pending research",
+      "new_records": 3
+    }
+  ],
+  "corrections": []
+}
