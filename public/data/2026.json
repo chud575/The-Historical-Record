@@ -4309,6 +4309,19 @@
     "status": "Third-party attribution only"
   },
   {
+    "id": "I214-001",
+    "event_date": "2026-10-10",
+    "publication_date": "2026-10-10",
+    "source": "AP",
+    "kind": "Retrospective news analysis",
+    "title": "A US-brokered ceasefire was supposed to end the war in Gaza. A year later, progress has stalled",
+    "summary": "AP describes completed hostage returns and reduced large-scale combat alongside unresolved withdrawal, disarmament and administration.",
+    "url": "https://apnews.com/article/f6c105e8f72d8b478d78312142d888ed",
+    "notes": "Direct AP text checked; syndication dated October 9 in Mountain Time and October 10 elsewhere. Original AP timestamp did not render.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I54-014",
     "event_date": "2026-10-14",
     "publication_date": "2026-10-14",
@@ -4385,6 +4398,32 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher metadata checked; no playback audit"
+  },
+  {
+    "id": "I214-002",
+    "event_date": "2026-10-15",
+    "publication_date": "2026-10-15",
+    "source": "UN Security Council",
+    "kind": "Official record catalogue",
+    "title": "Security Council, 81st year : 10243rd meeting, Thursday, 15 October 2026, New York",
+    "summary": "Official 43-page morning-session verbatim-record catalogue, with six UN-language versions.",
+    "url": "https://digitallibrary.un.org/record/4132721?ln=en",
+    "notes": "Full PDF not retrieved; afternoon resumption separately catalogued at https://digitallibrary.un.org/record/4132724.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I214-003",
+    "event_date": "2026-10-16",
+    "publication_date": "2026-10-16",
+    "source": "UN Web TV",
+    "kind": "Video catalogue",
+    "title": "(Resumed) The situation in the Middle East, including the Palestinian question - Security Council, 10243rd meeting",
+    "summary": "Continuation of October 15 open debate; catalogue lists eight speakers and adjournment.",
+    "url": "https://webtv.un.org/en/asset/k1u/k1umihv08u",
+    "notes": "Production date October 16; 50:17, six languages plus original; upload date and playback unverified.",
+    "language": "English",
+    "status": "Institutional catalogue checked; playback pending"
   },
   {
     "id": "I54-020",
@@ -4504,6 +4543,19 @@
     "status": "Publisher metadata checked; no playback audit"
   },
   {
+    "id": "I214-010",
+    "event_date": "2026-10-27",
+    "publication_date": "",
+    "source": "Knesset",
+    "kind": "Official election results catalogue",
+    "title": "Elections Results for the 26th Knesset",
+    "summary": "All 11 seat allocations agree in indexed English and Arabic versions; valid-vote totals differ between language pages (5,691,396 and 5,691,426).",
+    "url": "https://main.knesset.gov.il/en/mk/pages/electionsresults26.aspx",
+    "notes": "Retrospective official catalogue; publication date unknown. Direct page has no readable text. Alternative English https://main.knesset.gov.il/EN/mk/Pages/ElectionsResults26.aspx; Arabic https://main.knesset.gov.il/AR/mk/Pages/ElectionsResults26.aspx. Exact vote-level discrepancy unresolved.",
+    "language": "English",
+    "status": "Official indexed text checked; direct page unreadable"
+  },
+  {
     "id": "I54-029",
     "event_date": "2026-10-28",
     "publication_date": "2026-10-27",
@@ -4515,6 +4567,71 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I214-004",
+    "event_date": "2026-10-28",
+    "publication_date": "2026-10-28",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "Benjamin Netanyahu faces political battle as Israel election results roll in",
+    "summary": "Fox & Friends First report and analysis of still-unresolved vote.",
+    "url": "https://www.foxnews.com/video/6407519434112",
+    "notes": "Duration 5:48; not final results.",
+    "language": "English",
+    "status": "Network catalogue checked; playback pending"
+  },
+  {
+    "id": "I214-005",
+    "event_date": "2026-10-28",
+    "publication_date": "2026-10-28",
+    "source": "ABC News (syndicated video catalogue)",
+    "kind": "Video catalogue",
+    "title": "Israeli election uncertain for Netanyahu amid massive voter turnout",
+    "summary": "ABC clip catalogue describes preliminary election result as setback for Netanyahu.",
+    "url": "https://www.yahoo.com/news/videos/israeli-election-uncertain-netanyahu-amid-080359569.html",
+    "notes": "Yahoo syndication, attributed ABC News Videos; direct original not recovered.",
+    "language": "English",
+    "status": "Syndicated catalogue checked; playback pending"
+  },
+  {
+    "id": "I214-006",
+    "event_date": "2026-10-28",
+    "publication_date": "2026-10-28",
+    "source": "CNN",
+    "kind": "Transcript index",
+    "title": "CNN Transcripts for October 28, 2026",
+    "summary": "Index lists several election-related programs covering preliminary counts and exit polls.",
+    "url": "https://transcripts.cnn.com/date/2026-10-28",
+    "notes": "Search-index text only; direct access blocked. Index labels not on-air headlines.",
+    "language": "English",
+    "status": "Indexed catalogue only"
+  },
+  {
+    "id": "I214-008",
+    "event_date": "2026-10-28",
+    "publication_date": "2026-10-30",
+    "source": "OCHA",
+    "kind": "Statistical snapshot",
+    "title": "Reported impact snapshot | Gaza Strip (28 October 2026)",
+    "summary": "Original chart gives 63 of 105 coordinated missions facilitated through October 27; full September 94 of 130. Operational map distinguishes military presence and access zones.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_October_2026.pdf",
+    "notes": "Original PDF visually checked. September and October charts both show August 4 denied and 16 withdrawn; prior editions inverted these. October partial-month interval; no civilian receipt inference.",
+    "language": "English",
+    "status": "Original PDF page visually checked"
+  },
+  {
+    "id": "I214-011",
+    "event_date": "2026-10-28",
+    "publication_date": "2026-10-28",
+    "source": "Israeli Central Elections Committee",
+    "kind": "Official document catalogue",
+    "title": "Results of the 26th Knesset Elections - Calculation of Knesset Seat Allocation",
+    "summary": "Lists Hebrew memorandum and seat-allocation appendix; page updated November 4.",
+    "url": "https://www.gov.il/en/pages/mandates",
+    "notes": "Direct page and appendix retrieval failed; indexed metadata only. Publication date is catalogue date, not certification date.",
+    "language": "English",
+    "status": "Official indexed catalogue only"
   },
   {
     "id": "I54-030",
@@ -4556,6 +4673,19 @@
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I214-007",
+    "event_date": "2026-10-29",
+    "publication_date": "2026-10-29",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Netanyahu officially loses his majority in Israeli election: What’s next",
+    "summary": "CNN reports neither principal bloc has 61 seats, with coalition formation unresolved.",
+    "url": "https://www.youtube.com/watch?v=Lc_tz-za0U4",
+    "notes": "Official channel metadata; chapter labels reach 7:18 but total duration unknown.",
+    "language": "English",
+    "status": "Network catalogue checked; playback pending"
+  },
+  {
     "id": "I54-033",
     "event_date": "2026-10-30",
     "publication_date": "2026-10-30",
@@ -4567,6 +4697,19 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher metadata checked; no playback audit"
+  },
+  {
+    "id": "I214-009",
+    "event_date": "2026-10-30",
+    "publication_date": "2026-10-30",
+    "source": "Times of Israel",
+    "kind": "News article",
+    "title": "Central Elections Committee publishes final election results, Knesset to be sworn in Nov. 10",
+    "summary": "Reports unchanged seat distribution; Netanyahu-aligned grouping 53, opposition grouping 48, Arab parties 19; formal submission scheduled November 4.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/central-elections-committee-publishes-final-election-results-knesset-to-be-sworn-in-nov-10/",
+    "notes": "Bloc grouping not official party classification; turnout 77.9% reported. No coalition yet established.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I55-001",
