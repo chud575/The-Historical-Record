@@ -6487,6 +6487,19 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
+    "id": "I203-001",
+    "event_date": "2025-12-03",
+    "publication_date": "2025-12-03",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 37",
+    "summary": "OCHA reported that November food assistance reached 65% of the population and recorded the Israeli announcement of a planned exit-only Rafah reopening.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-37",
+    "notes": "Announcement does not establish that the crossing opened or that return was allowed.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I44-003",
     "event_date": "2025-12-04",
     "publication_date": "2025-12-04",
@@ -6552,6 +6565,19 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
+    "id": "I203-002",
+    "event_date": "2025-12-09",
+    "publication_date": "2025-12-09",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 42",
+    "summary": "OCHA estimated 850,000 people in 761 flood-prone displacement sites before the forecast storm.",
+    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-42",
+    "notes": "Exposure estimate, not the number actually flooded.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I44-008",
     "event_date": "2025-12-11",
     "publication_date": "2025-12-11",
@@ -6578,6 +6604,19 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
+    "id": "I203-003",
+    "event_date": "2025-12-12",
+    "publication_date": "2025-12-12",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 45",
+    "summary": "Community alerts indicated that flooding on December 11 affected more than 1,800 people in 18 sites. At least 16 community kitchens closed temporarily.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-45",
+    "notes": "Alert-based count is not a census. Bani Suhaila water pipeline still nonfunctional, according to OCHA.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I44-010",
     "event_date": "2025-12-13",
     "publication_date": "2025-12-13",
@@ -6589,6 +6628,45 @@
     "notes": "Role in October 7 attributed to Israeli officials.",
     "language": "English",
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+  },
+  {
+    "id": "I203-004",
+    "event_date": "2025-12-15",
+    "publication_date": "2025-12-15",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 47",
+    "summary": "OCHA reported repair of the Bani Suhaila water pipeline after access was granted; food ration sizes were reduced because of stock limitations.",
+    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-47",
+    "notes": "Repair does not establish adequate water service; compare December 12 report.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I203-005",
+    "event_date": "2025-12-16",
+    "publication_date": "2025-12-16",
+    "source": "UNSCO",
+    "kind": "Security Council briefing",
+    "title": "Deputy Special Coordinator briefing on implementation of resolution 2334",
+    "summary": "The briefing addresses fragile ceasefire, humanitarian needs, settlement expansion and detention concerns.",
+    "url": "https://www.un.org/unispal/document/secretary-generals-quarterly-report-on-the-implementation-of-unscr-2334/",
+    "notes": "Title is a descriptive archive label; positions and incident claims attributed to UN officials.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I203-006",
+    "event_date": "2025-12-16",
+    "publication_date": "2025-12-16",
+    "source": "UN Web TV",
+    "kind": "Recording catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10068th meeting",
+    "summary": "Institutional catalogue identifies a 2:33:15 recording with original and six UN-language audio tracks.",
+    "url": "https://webtv.un.org/en/asset/k1s/k1shborgpk",
+    "notes": "Production date 16 December; upload date not established. Playback and transcript sync unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Institutional catalogue metadata checked; no playback"
   },
   {
     "id": "I44-011",
@@ -6641,6 +6719,58 @@
     "notes": "Official text; playback unaudited.",
     "language": "English",
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+  },
+  {
+    "id": "I203-007",
+    "event_date": "2025-12-19",
+    "publication_date": "2025-12-19",
+    "source": "IPC",
+    "kind": "Original assessment and maps",
+    "title": "GAZA STRIP: Famine conditions offset, but situation remains critical",
+    "summary": "IPC assessed 104,000 people in household Phase 5 during Oct 16–Nov 30 and projected 1,900 for Dec 1–Apr 15. About 1.6 million remained Phase 3 or worse.",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Oct2025_Apr2026_Special_Snapshot.pdf",
+    "notes": "Pages 1–2 visually checked; data cutoff Nov 21, Rafah excluded from food security assessment; North Gaza insufficient data for acute malnutrition classification. Same-day amendment noted; earlier version not recovered.",
+    "language": "English (published text or catalogue)",
+    "status": "Original PDF text and pages 1–2 visually checked; underlying data unaudited"
+  },
+  {
+    "id": "I203-008",
+    "event_date": "2025-12-19",
+    "publication_date": "2025-12-19",
+    "source": "WHO / FAO / UNICEF / WFP",
+    "kind": "Joint release",
+    "title": "UN agencies welcome news that famine has been pushed back in the Gaza Strip, but warn fragile gains could be reversed without increased and sustained support",
+    "summary": "Joint release welcomes improved food access but warns of continuing acute hunger and possible reversal.",
+    "url": "https://www.who.int/news/item/19-12-2025-un-agencies-welcome-news-that-famine-has-been-pushed-back-in-the-gaza-strip-but-warn-fragile-gains-could-be-reversed-without-increased-and-sustained-support",
+    "notes": "Institutional interpretation, not an independent replication of IPC.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I203-009",
+    "event_date": "2025-12-21",
+    "publication_date": "2025-12-21",
+    "source": "ABC News",
+    "kind": "Liveblog entry",
+    "title": "Israel approves 19 new West Bank settlements, Smotrich says",
+    "summary": "ABC reports the finance minister’s announcement of approval of 19 settlements.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates-idf-claims-killing-3?entryId=128511874&id=128407548",
+    "notes": "Cabinet decision reportedly December 11; public announcement December 21. Original cabinet decision not recovered.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I203-010",
+    "event_date": "2025-12-21",
+    "publication_date": "2025-12-21",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Israel’s Cabinet approves 19 new settlements in West Bank, finance minister says",
+    "summary": "AP reports the announcement, including plans involving two sites evacuated in 2005.",
+    "url": "https://www.cbsnews.com/news/west-bank-settlements-israel-cabinet/?intcid=CNR-02-0623",
+    "notes": "Counts and legal status attributed; original planning and cadastral records pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I44-015",
@@ -6708,6 +6838,32 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
+    "id": "I203-011",
+    "event_date": "2025-12-29",
+    "publication_date": "2025-12-29",
+    "source": "NBC News",
+    "kind": "Recording catalogue",
+    "title": "Meet the Press NOW - December 29",
+    "summary": "Network catalogue describes a segment about the Trump–Netanyahu meeting and ceasefire plan.",
+    "url": "https://www.youtube.com/watch?v=ztmIspmHSMQ",
+    "notes": "Program also covers unrelated topics; duration and segment boundaries not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Original network catalogue metadata checked; no playback"
+  },
+  {
+    "id": "I203-012",
+    "event_date": "2025-12-29",
+    "publication_date": "2025-12-29",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 56",
+    "summary": "OCHA reported rain affecting over 56,000 families since December 11 and emergency aid to 14,000 families.",
+    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-56",
+    "notes": "Figures are operational estimates; assistance categories and unique recipients not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I44-020",
     "event_date": "2025-12-30",
     "publication_date": "2025-12-30",
@@ -6745,6 +6901,32 @@
     "notes": "Conditional warning; shared mutable liveblog.",
     "language": "English",
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+  },
+  {
+    "id": "I203-013",
+    "event_date": "2025-12-30",
+    "publication_date": "2025-12-30",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Benjamin Netanyahu pushes back on ‘fake spins’ suggesting tension between him and Trump",
+    "summary": "Netanyahu denied reports of disagreements with Trump and discussed obstacles to phase two.",
+    "url": "https://www.foxnews.com/media/benjamin-netanyahu-pushes-back-fake-spins-suggesting-tension-between-him-trump.amp",
+    "notes": "Interview statement does not independently establish absence of disagreements; no full playback.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I203-014",
+    "event_date": "2025-12-30",
+    "publication_date": "2025-12-30",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 57",
+    "summary": "Shelter partners reported assistance to over 7,400 families December 28–29, amid continued rain and health risks.",
+    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-57",
+    "notes": "Do not sum with other reports without recipient deduplication.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I44-023",
