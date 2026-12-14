@@ -26,6 +26,19 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I204-001",
+    "event_date": "2026-01-07",
+    "publication_date": "2026-01-07",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #352 | West Bank",
+    "summary": "UN officials urged reversal of plans to suspend operations of international NGOs.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-352-west-bank",
+    "notes": "Institutional position; NGO-by-NGO registration records and security determinations not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I45-003",
     "event_date": "2026-01-09",
     "publication_date": "2026-01-09",
@@ -91,6 +104,19 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I204-002",
+    "event_date": "2026-01-14",
+    "publication_date": "2026-01-14",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "US announces next phase of Gaza ceasefire plan as committee is formed to run battered enclave",
+    "summary": "CNN reported the US announcement of phase two, while the final hostage remains had not yet been returned and Hamas disarmament was unresolved.",
+    "url": "https://keyt.com/politics/cnn-us-politics/2026/01/14/us-announces-next-phase-of-gaza-ceasefire-plan-as-committee-is-formed-to-run-battered-enclave/",
+    "notes": "Announcement does not establish operational transfer of authority; syndicated by KEYT.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I45-008",
     "event_date": "2026-01-15",
     "publication_date": "2026-01-15",
@@ -115,6 +141,32 @@
     "notes": "Report period Jan 12–15.",
     "language": "English",
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I204-003",
+    "event_date": "2026-01-16",
+    "publication_date": "Unknown (document signed 2026-01-16)",
+    "source": "Board of Peace",
+    "kind": "Founding charter",
+    "title": "The Charter",
+    "summary": "The charter establishes an international peacebuilding body with a global mission and broad chair powers. Article 2.2(c) exempts states contributing more than USD 1 billion in cash within the first year from the three-year membership term.",
+    "url": "https://boardofpeace.org/charter",
+    "notes": "Signed January 16; the January 22 ceremony is distinct. Article 11 requires consent of three states for entry into force. Date of online publication unknown.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I204-004",
+    "event_date": "2026-01-16",
+    "publication_date": "2026-01-22",
+    "source": "US Government Publishing Office",
+    "kind": "Executive order",
+    "title": "Designating the Board of Peace as a Public International Organization Entitled To Enjoy Certain Privileges, Exemptions, and Immunities",
+    "summary": "Executive Order 14375 grants the designation under US domestic law.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-22/html/2026-01271.htm",
+    "notes": "Federal Register publication January 22; domestic designation does not independently establish universal recognition or territorial sovereignty.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I45-010",
@@ -193,6 +245,19 @@
     "notes": "Australian ABC, not US network; updated Jan 21.",
     "language": "English",
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I204-005",
+    "event_date": "2026-01-20",
+    "publication_date": "2026-01-20",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 63",
+    "summary": "Food Security partners reported 1,672,000 hot meals daily as of January 17, with 512,000 in the north and 1,160,000 in the south.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-63",
+    "notes": "Reported meal distribution does not establish unique beneficiaries or nutritional adequacy.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I45-016",
@@ -299,6 +364,32 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I204-006",
+    "event_date": "2026-01-22",
+    "publication_date": "2026-01-22",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #354 | West Bank",
+    "summary": "OCHA reported displacement of more than 100 Bedouin and herding households across five communities following reported intimidation and attacks; it also reported movement restrictions in Hebron H2.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-354-west-bank",
+    "notes": "Original police investigations, individual incidents, and land records not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I204-007",
+    "event_date": "2026-01-22",
+    "publication_date": "2026-01-22",
+    "source": "White House",
+    "kind": "Video catalogue",
+    "title": "President Trump Participates in the Board of Peace Charter Announcement",
+    "summary": "Official White House video catalogue identifies the Davos ceremony.",
+    "url": "https://www.youtube.com/watch?v=S0uSK9MaCdA",
+    "notes": "Duration, completeness, audio and transcript synchronization unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Catalogue metadata checked; no playback"
+  },
+  {
     "id": "I45-024",
     "event_date": "2026-01-23",
     "publication_date": "2026-01-23",
@@ -310,6 +401,32 @@
     "notes": "Related to Jan 21 report, not independent corroboration; description only.",
     "language": "English",
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I204-008",
+    "event_date": "2026-01-23",
+    "publication_date": "2026-01-23",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "EU concerned about Trump 'concentration of powers' over 'Board of Peace', document says",
+    "summary": "Reuters reported an EU diplomatic analysis dated January 19 expressing concern about governance and the broader global remit.",
+    "url": "https://www.reuters.com/world/eu-concerned-about-trump-concentration-powers-over-board-peace-document-says-2026-01-23/",
+    "notes": "Underlying confidential analysis not retrieved; reported objections are not a judicial determination.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed Reuters report checked; underlying confidential document not retrieved"
+  },
+  {
+    "id": "I204-009",
+    "event_date": "2026-01-23",
+    "publication_date": "2026-01-23",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 64",
+    "summary": "OCHA reports at least 256,874 pallets offloaded and 244,938 collected since October 10 through January 22; 1,532 were intercepted in transit.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-64",
+    "notes": "Figures exclude commercial and bilateral supplies. Difference is not evidence of diversion; intercepted does not identify a perpetrator or establish final fate.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I45-025",
@@ -364,6 +481,45 @@
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I204-010",
+    "event_date": "2026-01-27",
+    "publication_date": "2026-02-01",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Wait for reopening of Rafah crossing into Gaza continues as trucks depart for Israeli inspection",
+    "summary": "AP catalogue records Egyptian truck drivers discussing aid delivery while awaiting reopening to passengers.",
+    "url": "https://www.youtube.com/watch?v=Z-BhNfhe2u8",
+    "notes": "Event Jan 27, upload Feb 1; Arabic soundbites described with English translations; licensing required; playback not verified.",
+    "language": "English (published text or catalogue)",
+    "status": "Catalogue metadata checked; no playback"
+  },
+  {
+    "id": "I204-011",
+    "event_date": "2026-01-28",
+    "publication_date": "2026-01-28",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #355 | Gaza Strip",
+    "summary": "OCHA reported over 100,000 tents entering since October through UN coordination and bilateral donations, while shelter needs persisted.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-355-gaza-strip",
+    "notes": "Tent counts are not counts of distinct households sheltered; no independent inventory audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I204-012",
+    "event_date": "2026-01-28",
+    "publication_date": "2026-01-28",
+    "source": "OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported impact snapshot | Gaza Strip (28 January 2026)",
+    "summary": "January 1–27 coordination chart records 101 facilitated, 25 impeded, 25 denied and 12 withdrawn movements, total 163. Map describes military presence and crossing status.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_January_2026.pdf",
+    "notes": "PDF page 1 visually inspected. December 2025 IPC projection reproduced, not a new January assessment. Military presence is not title or sovereignty.",
+    "language": "English (published text or catalogue)",
+    "status": "Original PDF page 1 text and visual checked; underlying data unaudited"
+  },
+  {
     "id": "I45-029",
     "event_date": "2026-01-29",
     "publication_date": "2026-01-29",
@@ -388,6 +544,19 @@
     "notes": "Future reopening not verified here.",
     "language": "English",
     "status": "Publisher display text / metadata or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I204-013",
+    "event_date": "2026-01-30",
+    "publication_date": "2026-01-30",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel set to reopen Gaza’s Rafah border crossing with Egypt for first time since May 2024",
+    "summary": "Fox reported COGAT’s announced limited reopening to people in both directions from February 1, subject to security clearance.",
+    "url": "https://www.foxnews.com/world/israel-set-reopen-gazas-rafah-border-crossing-egypt-first-time-since-may-2024",
+    "notes": "Announcement differs from trial and actual passenger movement. Not unrestricted cargo opening.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I46-001",
