@@ -3830,6 +3830,19 @@
     "status": "Publisher page, retrieved excerpt or metadata checked; no full playback or independent factual audit"
   },
   {
+    "id": "I213-001",
+    "event_date": "2026-09-10",
+    "publication_date": "2026-09-10",
+    "source": "WAFA",
+    "kind": "Institutional reporting",
+    "title": "President Abbas: Protecting Palestinians and thwarting displacement and annexation plans are our first responsibility",
+    "summary": "Abbas addressed the Fatah Revolutionary Council on Palestinian institutions, territorial unity and settlement policy.",
+    "url": "https://english.wafa.ps/Pages/Details/174603",
+    "notes": "WAFA is the Palestinian official news agency; statements and future commitments are not independent confirmation of outcomes.",
+    "language": "English",
+    "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+  },
+  {
     "id": "I53-006",
     "event_date": "2026-09-11",
     "publication_date": "2026-09-12",
@@ -3902,6 +3915,32 @@
     "status": "Publisher page, retrieved excerpt or metadata checked; no full playback or independent factual audit"
   },
   {
+    "id": "I213-002",
+    "event_date": "2026-09-17",
+    "publication_date": "2026-09-21",
+    "source": "UN General Assembly",
+    "kind": "Resolution",
+    "title": "Participation by the State of Palestine during the eighty-first session",
+    "summary": "A/RES/81/1 authorizes specified remote participation arrangements for the 81st session only.",
+    "url": "https://digitallibrary.un.org/record/4129234",
+    "notes": "Official catalogue checked; official PDF direct retrieval failed. Both pages of a copy hosted by UN Watch visually inspected: https://unwatch.org/wp-content/uploads/n2623171.pdf. Adoption 17 Sep; document distribution 21 Sep. Not a grant of UN membership.",
+    "language": "English",
+    "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+  },
+  {
+    "id": "I213-003",
+    "event_date": "2026-09-17",
+    "publication_date": "",
+    "source": "UN Digital Library",
+    "kind": "Voting record",
+    "title": "Participation by the State of Palestine during the 81st session : resolution / adopted by the General Assembly",
+    "summary": "Recorded vote: 152 yes, 3 no, 4 abstentions and 34 non-voting, total 193.",
+    "url": "https://digitallibrary.un.org/record/4128222?ln=en",
+    "notes": "Official vote catalogue; adoption date verified, publication date not established. Separate from 2025 vote.",
+    "language": "English",
+    "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+  },
+  {
     "id": "I53-012",
     "event_date": "2026-09-22",
     "publication_date": "2026-09-22",
@@ -3912,6 +3951,19 @@
     "url": "https://www.un.org/unispal/document/sg-address-unga-81-22sep26/",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher page, retrieved excerpt or metadata checked; no full playback or independent factual audit"
+  },
+  {
+    "id": "I213-004",
+    "event_date": "2026-09-23",
+    "publication_date": "2026-09-28",
+    "source": "OCHA",
+    "kind": "Operational map and statistical snapshot",
+    "title": "Reported impact snapshot | Gaza Strip (23 September 2026)",
+    "summary": "Visual map distinguishes military presence and coordination areas. The 1–22 September mission chart records 62 facilitated, 23 impeded, 4 denied and 4 withdrawn out of 93.",
+    "url": "https://container.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_23_September_2026.pdf",
+    "notes": "Original one-page PDF visually inspected. Catalogue 28 Sep. The food-security panel refers to July IPC projections and August market survey; WASH survey nonrepresentative. Use graphic legend, not extracted chart ordering.",
+    "language": "English",
+    "status": "PDF text and page image checked; underlying data not audited"
   },
   {
     "id": "I53-013",
@@ -3972,6 +4024,84 @@
     "url": "https://transcripts.un.org/en/asset/k18/k18iyhzwip",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher page, retrieved excerpt or metadata checked; no full playback or independent factual audit"
+  },
+  {
+    "id": "I213-005",
+    "event_date": "2026-09-24",
+    "publication_date": "2026-09-24",
+    "source": "WAFA",
+    "kind": "Published speech text",
+    "title": "President Abbas affirms Palestinian people will remain on their land, not accept displacement",
+    "summary": "Published English rendering: Abbas rejects displacement, advocates a demilitarized Palestinian state alongside Israel, calls for implementation of the roadmap and condemns Israeli conduct.",
+    "url": "https://english.wafa.ps/Pages/Details/175112",
+    "notes": "Opening narrative calls the day Wednesday, but 24 September 2026 was Thursday; speech date corroborated by official UN catalogue. Translation not compared to original Arabic recording. Political/legal assertions are attributed.",
+    "language": "English",
+    "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
+  },
+  {
+    "id": "I213-006",
+    "event_date": "2026-09-24",
+    "publication_date": "2026-09-24",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Published speech text",
+    "title": "נאום ראש הממשלה נתניהו בעצרת הכללית של האו״ם 2026",
+    "summary": "Government Hebrew version of Netanyahu’s UN address, which defended Israeli military policy and rejected genocide accusations.",
+    "url": "https://www.gov.il/he/pages/event-un240926",
+    "notes": "Publisher date 24 Sep, updated 25 Sep. Hebrew is a rendering of an English speech; English PMO text reproduced by JNS: https://www.jns.org/news/israel-news/full-text-netanyahus-address-at-the-u-n-general-assembly. Direct English government page unavailable. Recording not audited.",
+    "language": "Hebrew rendering; original English text reproduced separately",
+    "status": "Publisher indexed text checked; speech claims not independently established"
+  },
+  {
+    "id": "I213-007",
+    "event_date": "2026-09-24",
+    "publication_date": "2026-09-24",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "Israeli PM Benjamin Netanyahu speaks at U.N.",
+    "summary": "Network coverage of Netanyahu’s address at the General Assembly.",
+    "url": "https://www.youtube.com/watch?v=W-Hn_e1Usgc",
+    "notes": "Verified channel catalogue checked; full duration, playback and transcript not verified.",
+    "language": "English",
+    "status": "Catalogue checked; playback pending"
+  },
+  {
+    "id": "I213-008",
+    "event_date": "2026-09-24",
+    "publication_date": "2026-09-24",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "Netanyahu: 'We're going to win, we have no other choice'",
+    "summary": "Network catalogue describes coverage of Netanyahu’s address.",
+    "url": "https://www.youtube.com/watch?v=I5g6IhwAcP8",
+    "notes": "Headline is publisher label; speech excerpt/full extent and audio not verified.",
+    "language": "English",
+    "status": "Catalogue checked; playback pending"
+  },
+  {
+    "id": "I213-009",
+    "event_date": "2026-09-24",
+    "publication_date": "2026-09-24",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "State of Palestine - President Addresses United Nations General Debate, 81st Session | #UNGA",
+    "summary": "UN recording catalogue identifies Abbas’s remote address with chapter markers extending beyond 21:44.",
+    "url": "https://www.youtube.com/watch?v=6Rj3JRysFr0",
+    "notes": "Original Arabic audio is authoritative; English interpretation and automated captions are not equivalent. Exact duration and playback not verified.",
+    "language": "Arabic original; interpreted English catalogue",
+    "status": "Catalogue checked; playback pending"
+  },
+  {
+    "id": "I213-010",
+    "event_date": "2026-09-24",
+    "publication_date": "2026-09-24",
+    "source": "UNSCO",
+    "kind": "Institutional report",
+    "title": "UNSCO Report to the Ad Hoc Liaison Committee - September 2026",
+    "summary": "UNSCO distinguishes the hostage releases and reduction in large-scale hostilities from unimplemented disarmament, transitional institutions not operating in Gaza, and inadequate recovery financing.",
+    "url": "https://www.un.org/unispal/en/document/unsco-report-to-the-ad-hoc-liaison-committee-september-2026",
+    "notes": "HTML version omits footnotes; underlying fiscal figures and full report attachment not independently audited. Institutional assessments are attributed.",
+    "language": "English",
+    "status": "Published source text or indexed excerpt checked; factual claims not independently audited"
   },
   {
     "id": "I53-018",
