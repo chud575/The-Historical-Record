@@ -130,13 +130,28 @@
     "path": "data/1939.json"
   },
   {
-    "year": "1946",
+    "year": "1940",
     "count": 1,
+    "path": "data/1940.json"
+  },
+  {
+    "year": "1942",
+    "count": 1,
+    "path": "data/1942.json"
+  },
+  {
+    "year": "1945",
+    "count": 4,
+    "path": "data/1945.json"
+  },
+  {
+    "year": "1946",
+    "count": 6,
     "path": "data/1946.json"
   },
   {
     "year": "1947",
-    "count": 13,
+    "count": 16,
     "path": "data/1947.json"
   },
   {
