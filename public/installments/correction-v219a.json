@@ -1,0 +1,24 @@
+{
+  "edition": "2.19.1",
+  "parent": "2.19",
+  "type": "catalogue-link correction",
+  "record_id": "AV-356",
+  "old_url": "https://n2t.net/ark:/65665/pc9e4f16962-d316-441a-a009-6db22da992c3",
+  "new_url": "https://n2t.net/ark:/65665/pc9b665268f-b06e-430b-8a41-e34d6a3251a4",
+  "source_catalogue": "https://collections.si.edu/search/results.htm?q=%22Higbee%2C+Edward+Converse%22&start=0",
+  "explanation": "The earlier identifier belongs to preceding search result (ref10); ref11 is listed immediately after Jerusalem, local number HSFA 1990.10.7. The search result supports the corrected association; direct retrieval remains pending.",
+  "replacement_record": {
+    "id": "AV-356",
+    "title": "Jerusalem — Edward Higbee films",
+    "date": "1929",
+    "publication_date": "",
+    "source": "Smithsonian Human Studies Film Archives, HSFA 1990.10.7",
+    "url": "https://n2t.net/ark:/65665/pc9b665268f-b06e-430b-8a41-e34d6a3251a4",
+    "classification": "Institutional finding aid; silent documentary views",
+    "summary": "Catalogue describes city and religious sites including Western Wall and street scenes; not a recording of the 1929 disturbances.",
+    "duration": "8 minutes (catalogue)",
+    "language": "Silent",
+    "rights": "Archive states collection open for research; access copies by inquiry. Reproduction rights not established.",
+    "uncertainty": "Original material may not be played; exact filming day, upload date and playback unavailable. Corrected identifier from indexed Smithsonian search result for HSFA 1990.10.7 (ref11); direct link retrieval not established. Catalogue search: https://collections.si.edu/search/results.htm?q=%22Higbee%2C+Edward+Converse%22&start=0"
+  }
+}
