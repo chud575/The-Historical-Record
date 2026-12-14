@@ -4777,6 +4777,32 @@
     "status": "Source or indexed text checked; underlying evidence and playback pending"
   },
   {
+    "id": "I215-001",
+    "event_date": "2026-11-05",
+    "publication_date": "2026-11-05",
+    "source": "Israeli Presidency",
+    "kind": "Official statement",
+    "title": "Joint List Faction Recommends Gadi Eisenkot to Form a Government in Consultations at the President’s Residence",
+    "summary": "Official account records the Joint List recommendation.",
+    "url": "https://www.president.gov.il/en/joint-list-faction-recommends-gadi-eisenkot-to-form-a-government-in-consultations-at-the-presidents-residence/",
+    "notes": "Recommendation is not a coalition agreement or confidence vote.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-002",
+    "event_date": "2026-11-05",
+    "publication_date": "2026-11-05",
+    "source": "Israeli Presidency",
+    "kind": "Official statement",
+    "title": "United Arab List (Ra’am) Faction Recommends Gadi Eisenkot to Form a Government in Consultations at the President’s Residence",
+    "summary": "Official account records Ra’am recommendation.",
+    "url": "https://www.president.gov.il/en/united-arab-list-raam-faction-recommends-gadi-eisenkot-to-form-a-government-in-consultations-at-the-presidents-residence/",
+    "notes": "Recommendation is not a coalition agreement or confidence vote.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I55-008",
     "event_date": "2026-11-06",
     "publication_date": "2026-11-09",
@@ -4827,6 +4853,32 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I215-003",
+    "event_date": "2026-11-08",
+    "publication_date": "2026-11-08",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Netanyahu challenger Eisenkot tasked with forming new Israeli government",
+    "summary": "ABC reports that Herzog assigned Eisenkot the mandate following inconclusive elections.",
+    "url": "https://abcnews.com/amp/International/netanyahu-challenger-eisenkot-tasked-forming-new-government/story?id=137945429",
+    "notes": "Original publisher text; 28-day period, possible extension of 14 days per presidency.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-004",
+    "event_date": "2026-11-08",
+    "publication_date": "2026-11-13",
+    "source": "AP Archive",
+    "kind": "Recording catalogue",
+    "title": "Israel’s president gives Eisenkot first chance at government",
+    "summary": "AP describes the mandate ceremony and correspondent analysis of coalition difficulties.",
+    "url": "https://www.youtube.com/watch?v=gZg0cqBmfaA",
+    "notes": "Event and upload dates differ. Catalogue restriction summary; playback not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I55-009",
@@ -5011,6 +5063,19 @@
     "status": "Publisher metadata checked; no playback audit"
   },
   {
+    "id": "I215-005",
+    "event_date": "2026-11-16",
+    "publication_date": "2026-11-16",
+    "source": "OCHA",
+    "kind": "Map acquisition lead",
+    "title": "Gaza Strip access and movement | November 2026",
+    "summary": "Indexed map depicts humanitarian access, restrictions and infrastructure.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_A0_2026_draft_Nov_16_2026.pdf#page=1",
+    "notes": "OCHA map catalogue dates release 16 November; direct PDF open failed. No visual verification; draft in filename.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I55-023",
     "event_date": "2026-11-18",
     "publication_date": "2026-11-20",
@@ -5022,6 +5087,32 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I215-006",
+    "event_date": "2026-11-18",
+    "publication_date": "2026-11-19",
+    "source": "OCHA",
+    "kind": "Statistical snapshot and operational map",
+    "title": "Reported impact snapshot | Gaza Strip (18 November 2026)",
+    "summary": "Original graphic inspected: completed October 74 facilitated of 119 missions; 1–17 November 53 of 70. Food-security forecast is the July IPC projection.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_18_November_2026.pdf",
+    "notes": "PDF heading 18 November, catalogue 19 November; WASH telephone survey nonrepresentative. Medical evacuation bar chart labels checked visually; no individual records audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-007",
+    "event_date": "2026-11-24",
+    "publication_date": "2026-11-24",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "Israel’s Eisenkot faces new coalition challenge as left-wing faction suspends talks",
+    "summary": "Coalition negotiations encounter new obstacles as one faction halts talks and another reportedly agrees terms.",
+    "url": "https://www.investing.com/news/world-news/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government-5049253",
+    "notes": "Syndicated Reuters text; updated November 25; title is updated version; original dispatch timestamp not separately obtained.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I55-024",
@@ -5063,6 +5154,32 @@
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I215-008",
+    "event_date": "2026-11-29",
+    "publication_date": "2026-11-29",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+    "summary": "Fox reports Israeli approval of an initial stabilization-force deployment and reported signing of status-of-forces agreement.",
+    "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+    "notes": "Publisher date 29 November 9:06 pm EST; agreement text not retrieved. Approval is not completed deployment.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-009",
+    "event_date": "2026-11-29",
+    "publication_date": "2026-11-29",
+    "source": "ABC News",
+    "kind": "AP syndicated news article",
+    "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+    "summary": "AP reports unsuccessful unity talks, while coalition negotiations remain open.",
+    "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807",
+    "notes": "AP byline, not independent ABC reporting. Article deadline language differs from Reuters Nov 24; consult presidency statutory period.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I55-027",
     "event_date": "2026-11-30",
     "publication_date": "2026-11-30",
@@ -5100,6 +5217,71 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher metadata checked; no playback audit"
+  },
+  {
+    "id": "I215-010",
+    "event_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "source": "Reuters (syndicated)",
+    "kind": "News analysis",
+    "title": "Explainer-Is Israel’s Eisenkot close to forming a government?",
+    "summary": "Reuters describes coalition negotiations, including agreements and outstanding partners.",
+    "url": "https://www.investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264",
+    "notes": "Syndicated Reuters text; political bloc groupings are analytical. No completed government inferred by archive cutoff.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-011",
+    "event_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "source": "UN Security Council",
+    "kind": "Official meeting coverage",
+    "title": "Security Council Hears Cautious Optimism as Hamas Pledges to Disarm, Israel Agrees to Accept Foreign Force in Gaza",
+    "summary": "Meeting summary describes conditional commitments, continued obstacles and uncertainty concerning compliance by both parties.",
+    "url": "https://www.un.org/unispal/en/security-council-hears-cautious-optimism-hamas-pledges-disarm-israel-agrees-accept-foreign-force",
+    "notes": "Indexed official summary SC/16520; direct page open failed; not a verbatim transcript.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-012",
+    "event_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "source": "UN DPPA",
+    "kind": "Official statement",
+    "title": "UN Under-Secretary-General's remarks to the Security Council on the Middle East [as delivered]",
+    "summary": "DiCarlo describes continued armed faction presence, ongoing Israeli military operations and humanitarian concerns.",
+    "url": "https://www.un.org/unispal/en/un-under-secretary-generals-remarks-security-council-middle-east-delivered",
+    "notes": "Indexed UNISPAL statement; direct open failed; original recording not played. Institutional assessment, not judicial finding.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-013",
+    "event_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "source": "UN OCHA",
+    "kind": "Official statement",
+    "title": "UN Relief Coordinator's briefing to the Security Council on the Middle East situation",
+    "summary": "Fletcher addresses humanitarian conditions and the mandates concerning Israel’s security and Palestinian statehood.",
+    "url": "https://www.un.org/unispal/en/ocha-statement-30nov26",
+    "notes": "Official indexed as-delivered text; playback not audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I215-014",
+    "event_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "source": "UN Web TV",
+    "kind": "Official recording catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10279th meeting",
+    "summary": "Catalogue lists briefers and statements by Council members, Israel and the Palestinian observer.",
+    "url": "https://webtv.un.org/en/asset/k1t/k1tfqydfx3",
+    "notes": "Production date 30 November; duration 03:06:34; six UN languages plus original; upload date and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I56-001",
