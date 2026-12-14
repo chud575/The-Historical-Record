@@ -2847,6 +2847,19 @@
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
   },
   {
+    "id": "I211-001",
+    "event_date": "2026-07-05",
+    "publication_date": "2026-07-05",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "Bodies lie unclaimed and rats run rampant as months on Gaza’s ceasefire remains unfulfilled",
+    "summary": "CNN reports accounts of displaced residents and persistent poor living conditions amid stalled diplomacy.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2026/07/05/bodies-lie-unclaimed-and-rats-run-rampant-as-months-on-gazas-ceasefire-remains-unfulfilled/",
+    "notes": "Syndicated publisher dated July 5; individual interview dates and original Arabic audio not established.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I51-002",
     "event_date": "2026-07-06",
     "publication_date": "2026-07-06",
@@ -2897,6 +2910,19 @@
     "notes": "Original NBC URL and article unverified; not authenticated NBC coverage.",
     "language": "English",
     "status": "Unverified third-party lead"
+  },
+  {
+    "id": "I211-002",
+    "event_date": "2026-07-09",
+    "publication_date": "2026-07-09",
+    "source": "COGAT",
+    "kind": "Government report",
+    "title": "Humanitarian Situation Report During the Ceasefire October 2025 – June 2026",
+    "summary": "COGAT estimates 1,778,363 metric tons of food entered between October 10 and June 7, split into 891,637 humanitarian and 886,726 private-sector tons.",
+    "url": "https://gaza-aid-data.gov.il/media/e2gjueei/humanitarian-situation-report-during-the-ceasefire-cogat-july-2026.pdf",
+    "notes": "Original 22-page PDF; page 7 visually checked. Footnote says tonnage is self-declared rather than individually weighed. Aggregate inflow is not household consumption.",
+    "language": "English (publisher text or translation)",
+    "status": "Original PDF retrieved; page 7 visually checked; underlying dataset unaudited"
   },
   {
     "id": "I51-006",
@@ -2951,6 +2977,32 @@
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
   },
   {
+    "id": "I210-001",
+    "event_date": "2026-07-13",
+    "publication_date": "2026-07-13",
+    "source": "European Commission",
+    "kind": "Official press release",
+    "title": "EU steps up international support for Palestinians with major initiative for Gaza’s early recovery and stronger international coordination",
+    "summary": "Team Gaza initiative announced €883.6 million in contributions for early recovery; new PEGASE contribution agreements total €41.7 million.",
+    "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-steps-international-support-palestinians-major-initiative-gazas-early-recovery-and-stronger-2026-07-13_en?prefLang=de",
+    "notes": "The two funding categories differ; announcements and agreements are not payment or audited expenditure records.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-002",
+    "event_date": "2026-07-13",
+    "publication_date": "2026-07-13",
+    "source": "Board of Peace / UNISPAL",
+    "kind": "Published remarks",
+    "title": "Board of Peace High Representative for Gaza: Remarks at the Palestine Donor Group’s Ministerial Meeting in Brussels",
+    "summary": "Mladenov invokes the 20-point plan and resolution 2803 as the framework for governance and recovery.",
+    "url": "https://www.un.org/unispal/en/document/remarks-by-bop-13jul26",
+    "notes": "Marked as delivered by publisher; independent audio verification pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I51-010",
     "event_date": "2026-07-16",
     "publication_date": "2026-07-17",
@@ -3001,6 +3053,84 @@
     "notes": "Title July 23; published July 25.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I210-003",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "IPC",
+    "kind": "Technical assessment / map",
+    "title": "GAZA STRIP: Humanitarian assistance drives food security and nutrition gains, but conditions remain highly fragile",
+    "summary": "All five governorates classified in food insecurity Crisis; 59% of population in Phase 3 or worse during assessment period and 67% projected July–December.",
+    "url": "https://www.foodsecurityportal.org/_assets/sites/default/files/2026-07/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Apr_Dec2026_Special_Snapshot.pdf",
+    "notes": "PDF pages 1–2 visually inspected on Food Security Portal mirror; evidence cutoff June 15; Rafah not classified for acute malnutrition. Original UN mirror screenshot failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-004",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "WFP / FAO / UNICEF",
+    "kind": "Joint institutional statement",
+    "title": "Food security and child nutrition crises persist in Gaza despite fragile gains due to increased humanitarian assistance and commercial traffic",
+    "summary": "Agencies attribute improvements to increased assistance and commercial traffic, warning that recovery remains precarious.",
+    "url": "https://www.wfp.org/news/food-security-and-child-nutrition-crises-persist-gaza-despite-fragile-gains-due-increased",
+    "notes": "Same joint statement on UNICEF dated July 24 in page header but July 23 in dateline; WFP publication July 23.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I211-003",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "IPC",
+    "kind": "Technical report",
+    "title": "GAZA STRIP: Humanitarian assistance drives food security and nutrition gains, but conditions remain highly fragile",
+    "summary": "Page 4 estimates 1,239,657 people in Phase 3+ for April 16–June 30; projects 1,412,421 for July–December. Phase 4 is 211,821 in both; Phase 5 is zero in both tables.",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Apr_Dec2026_Special_Snapshot.pdf",
+    "notes": "Data cutoff June 15; forecast conditional. SMART nutrition sampling frame excludes about 17% near restricted areas; Rafah not classified for malnutrition. Alternate official publisher copy of the technical document already catalogued as I210-003; not a distinct assessment.",
+    "language": "English (publisher text or translation)",
+    "status": "Original four-page PDF retrieved; pages 1, 2 and 4 visually inspected"
+  },
+  {
+    "id": "I211-004",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "Israel government",
+    "kind": "Official response",
+    "title": "The IPC’s failed defense of its false famine declaration",
+    "summary": "Government website disputes IPC methodology and attributes access and affordability problems principally to internal distribution and market conditions.",
+    "url": "https://govextra.gov.il/mda/ipc/gaza",
+    "notes": "July 23 update on a rolling page; not an independently established finding. COGAT report and IPC report use different metrics.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official text checked; underlying evidence not audited"
+  },
+  {
+    "id": "I211-005",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Famine has ended in Gaza. But the gains are fragile and it could get worse",
+    "summary": "AP compares IPC findings, Israeli rejection and aid-worker and resident accounts of household food access.",
+    "url": "https://apnews.com/article/6570d65b767c7018e3929416ea475778",
+    "notes": "July 23 inferred from Thursday report and dated photographs; exact article timestamp did not render. Headline verified in article body.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher article checked; exact timestamp unverified"
+  },
+  {
+    "id": "I211-006",
+    "event_date": "2026-07-23",
+    "publication_date": "2026-07-23",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Why the Gaza ceasefire failed to materialize",
+    "summary": "CNN catalogue describes Jeremy Diamond’s analysis of stalled implementation, competing obligations and conditions in Gaza.",
+    "url": "https://www.youtube.com/watch?v=tREdFFUpdsE",
+    "notes": "July 23 upload date; footage, original spoken text and duration not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher video catalogue checked; playback pending"
   },
   {
     "id": "I51-014",
@@ -3055,6 +3185,32 @@
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
   },
   {
+    "id": "I210-005",
+    "event_date": "2026-07-28",
+    "publication_date": "2026-07-28",
+    "source": "UN Web TV",
+    "kind": "Video catalogue",
+    "title": "(Resumed) The situation in the Middle East, including the Palestinian question - Security Council, 10203rd meeting",
+    "summary": "Afternoon session recording catalogue lists original audio and six UN languages.",
+    "url": "https://webtv.un.org/en/asset/k1p/k1pejzc7u9",
+    "notes": "Catalogue duration 3:04:22; not full meeting, morning session separate; playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Institutional catalogue checked; playback pending"
+  },
+  {
+    "id": "I211-007",
+    "event_date": "2026-07-28",
+    "publication_date": "2026-07-28",
+    "source": "UN / UNSCO",
+    "kind": "Official briefing",
+    "title": "“The situation in the West Bank is rapidly deteriorating”: UN Deputy Special Coordinator briefs the Security Council",
+    "summary": "Ramiz Alakbarov calls for full implementation of Resolution 2803, including disarmament, Israeli withdrawal, stabilization force deployment and transition to NCAG.",
+    "url": "https://www.un.org/unispal/en/document/the-situation-in-the-west-bank-is-rapidly-deteriorating-un-deputy-special-coordinator-briefs-the-security-council",
+    "notes": "Publisher labels statement as delivered; audio not checked. July 28 meeting 10203; existing catalogue entry retained.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I51-018",
     "event_date": "2026-07-30",
     "publication_date": "2026-07-30",
@@ -3092,6 +3248,45 @@
     "notes": "Claim attributed to Trump.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I210-006",
+    "event_date": "2026-07-30",
+    "publication_date": "2026-07-30",
+    "source": "Board of Peace",
+    "kind": "Official roadmap",
+    "title": "A Roadmap for Completing the Implementation of President Trump’s Comprehensive Peace Plan in Gaza — July 30, 2026",
+    "summary": "Fifteen articles set a conditional implementation sequence, reciprocal ceasefire obligations, transitional governance and international verification.",
+    "url": "https://boardofpeace.org/gaza-roadmap?tpcc=world_brief",
+    "notes": "14 days for developing timetable after approval by all parties, extendable; not a deadline for disarmament or withdrawal. Annex and signed approvals not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-007",
+    "event_date": "2026-07-30",
+    "publication_date": "2026-07-30",
+    "source": "US Government Publishing Office",
+    "kind": "Presidential statement reproduction",
+    "title": "Statement on a Board of Peace Agreement Toward the Disarmament of Hamas",
+    "summary": "Trump announces phased implementation and withdrawal linked to disarmament.",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202600506/pdf/DCPD-202600506.pdf",
+    "notes": "One-page PDF visually checked; government compilers expressly note original unavailable for verification; statement date, not verified archive publication date.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I210-008",
+    "event_date": "2026-07-30",
+    "publication_date": "2026-07-30",
+    "source": "BBC News",
+    "kind": "Video catalogue",
+    "title": "Hamas agrees to disarm in Gaza after Trump announces Board of Peace plan | BBC News",
+    "summary": "BBC description reports a Hamas official confirming acceptance; Israel had not yet commented.",
+    "url": "https://www.youtube.com/watch?v=AglQ02Vy4nU",
+    "notes": "Upload date shown; video playback, original interview and duration not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher catalogue checked; playback pending"
   },
   {
     "id": "I51-021",
@@ -3157,6 +3352,32 @@
     "notes": "Repeats IPC; not independent corroboration.",
     "language": "English",
     "status": "Publisher text, indexed excerpt or catalogue metadata checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I210-009",
+    "event_date": "2026-07-31",
+    "publication_date": "2026-07-31",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Hamas agrees to give up arms but uncertainty remains",
+    "summary": "CNN description attributes acceptance to a senior Hamas official conditional on Israeli compliance.",
+    "url": "https://www.youtube.com/watch?v=ClZxs6wYE40",
+    "notes": "Upload date July 31; interview and duration not independently checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher catalogue checked; playback pending"
+  },
+  {
+    "id": "I210-010",
+    "event_date": "2026-07-31",
+    "publication_date": "2026-08-05",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Hamas says it’s reached an agreement to disarm, a significant move that will face major challenges",
+    "summary": "AP correspondent describes conditional roadmap and remaining obstacles.",
+    "url": "https://www.youtube.com/watch?v=dq42e3Liit0",
+    "notes": "Recorded July 31; uploaded August 5; English catalogue soundbite; playback and original interviews not audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher catalogue checked; playback pending"
   },
   {
     "id": "I52-001",
