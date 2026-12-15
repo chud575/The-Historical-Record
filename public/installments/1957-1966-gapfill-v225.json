@@ -1,0 +1,266 @@
+{
+  "edition": "2.25",
+  "parent": "2.24",
+  "scope": "1957–1966 selective gap-filling",
+  "records": [
+    {
+      "id": "I225-001",
+      "event_date": "1957-02-28",
+      "publication_date": "1957-02-28",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic document",
+      "title": "Circular Telegram From the Department of State to Certain Diplomatic Missions",
+      "summary": "US instructions anticipate Israeli withdrawal from Gaza and Sharm el-Sheikh; expectations about the UN role are distinguished from an executed handover.",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v17/d170",
+      "notes": "Document date, not modern archival publication date.",
+      "language": "English",
+      "status": "Indexed official transcription checked"
+    },
+    {
+      "id": "I225-002",
+      "event_date": "1957-03-03",
+      "publication_date": "1957-03-03",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic document",
+      "title": "March 3, 1957 communication on Israeli withdrawal and navigation (descriptive label)",
+      "summary": "The communication records the March 1 withdrawal announcement and US support for free passage and continuity of the UN role in Gaza. These are policy positions, not permanent guarantees.",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v17/d187",
+      "notes": "Descriptive label; official text excerpt.",
+      "language": "English",
+      "status": "Indexed official transcription checked"
+    },
+    {
+      "id": "I225-003",
+      "event_date": "1958-04-24",
+      "publication_date": "1958-04-24",
+      "source": "UNCCP",
+      "kind": "Meeting summary",
+      "title": "Identification of Arab-owned property, Release and tarnsfer of banking funds, Lebanese property claims – UNCCP 334th meeting – Summary record",
+      "summary": "Closed meeting agenda separates identification of property, blocked deposits and Lebanese claims.",
+      "url": "https://www.un.org/unispal/document/auto-insert-210407/",
+      "notes": "Catalogue spelling retained; meeting date, modern upload date unknown; not a verbatim transcript.",
+      "language": "English",
+      "status": "Indexed official excerpt; direct retrieval failed"
+    },
+    {
+      "id": "I225-004",
+      "event_date": "1960-11-14",
+      "publication_date": "1960-11-14",
+      "source": "United Nations",
+      "kind": "Official report",
+      "title": "Eighteenth progress report of the United Nations Conciliation Commission for Palestine",
+      "summary": "Report describes continuing work on identifying and valuing refugee property and releasing blocked accounts. Identification was nearly complete and valuation was under way.",
+      "url": "https://www.un.org/unispal/document/auto-insert-188625/",
+      "notes": "Report covers September 1959–November 1960; date corroborated by 1960 UN Yearbook; not evidence of comprehensive compensation.",
+      "language": "English",
+      "status": "Indexed official excerpts checked"
+    },
+    {
+      "id": "I225-005",
+      "event_date": "1962-08-07",
+      "publication_date": "1962-08-07",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic document",
+      "title": "Memorandum From Secretary of State Rusk to President Kennedy",
+      "summary": "Rusk seeks support for Johnson’s refugee initiative, proposing confidential individual preferences followed by consultations and possible implementation. US humanitarian, diplomatic and financial motives are recorded.",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v18/d15",
+      "notes": "Draft plan and US policy analysis, not a binding agreement. Document date, not modern publication date.",
+      "language": "English",
+      "status": "Official transcription retrieved"
+    },
+    {
+      "id": "I225-006",
+      "event_date": "1962-08-31",
+      "publication_date": "1962-09-05",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic document",
+      "title": "Circular Telegram From the Department of State to Certain Posts",
+      "summary": "Johnson presented his proposal on August 31; the Commission deferred final approval while allowing consultations with governments.",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v18/d34",
+      "notes": "Event date and telegram date separated; consultation is not adoption.",
+      "language": "English",
+      "status": "Indexed official transcription checked"
+    },
+    {
+      "id": "I225-007",
+      "event_date": "1962-09-21",
+      "publication_date": "",
+      "source": "US State Department / FRUS",
+      "kind": "Archival editorial note",
+      "title": "Editorial Note (Johnson Plan reactions)",
+      "summary": "FRUS editors summarize September 20–21 meetings: Meir rejected the plan, arguing that it compromised Israeli sovereignty and favored Arab positions.",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v18/d50",
+      "notes": "Retrospective archival editorial synthesis of cited diplomatic records, not original speech or verbatim recording. Publication date not established.",
+      "language": "English",
+      "status": "Official editorial text retrieved"
+    },
+    {
+      "id": "I225-008",
+      "event_date": "1962-10-18",
+      "publication_date": "1962-10-18",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "News article",
+      "title": "Arabs, Israel Reject New, Secret Johnson Plan on Arab Refugees",
+      "summary": "JTA reports objections from Israel and three Arab governments (Syria, Lebanon, Jordan), differing over admission authority and resettlement options.",
+      "url": "https://www.jta.org/archive/arabs-israel-reject-new-secret-johnson-plan-on-arab-refugees",
+      "notes": "Contemporary reporting, not direct Arab diplomatic records; original bulletin scan and complete government replies remain pending. Report date used.",
+      "language": "English",
+      "status": "Publisher archive text indexed"
+    },
+    {
+      "id": "I225-009",
+      "event_date": "1964-05-11",
+      "publication_date": "1964-05-11",
+      "source": "United Nations / UNCCP",
+      "kind": "Official report",
+      "title": "Twenty-second progress report of the United Nations Conciliation Commission for Palestine (A/5700)",
+      "summary": "Commission reports completion of its property identification and valuation programme; technical details assigned to W.84. Completion does not mean payment or resolution of refugee claims.",
+      "url": "https://digitallibrary.un.org/record/808450/files/A_19_Annexes_Vol._II-EN.pdf#page=28",
+      "notes": "Reprinted in 1966 General Assembly annexes. Original report date May 11, 1964; screenshot attempt failed.",
+      "language": "English",
+      "status": "Official PDF extracted text checked; visual verification failed"
+    },
+    {
+      "id": "I225-010",
+      "event_date": "1966-02-27",
+      "publication_date": "",
+      "source": "Akevot Institute / Israel State Archives",
+      "kind": "Archival research lead",
+      "title": "File GL-17005/6: the reordering of control over Palestinian citizens of Israel at the late stages of the Military Rule",
+      "summary": "Archival analysis describes a February 27 meeting preparing abolition of the military government apparatus while retaining emergency regulations and reallocating enforcement responsibilities.",
+      "url": "https://www.akevot.org.il/en/article/aims-and-means-3-file-gl-17005-6-the-reordering-of-control-over-palestinian-citizens-of-israel-at-the-late-stages-of-the-military-government/",
+      "notes": "Later analysis of archival minutes; original Hebrew file not independently read, publication date not established. Distinguish citizens inside Israel from post-1967 occupied territories.",
+      "language": "English analysis; Hebrew originals pending",
+      "status": "Archival analysis page retrieved"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-230",
+        "title": "UNEF I deployment as of August 1957 (Map No. 3329, June 1965)",
+        "period": "August 1957",
+        "created": "June 1965; reproduced in 1985 UN review",
+        "source": "UN Department of Public Information / UN Cartography",
+        "url": "https://digitallibrary.un.org/record/118480/files/%5EST_%5EDPI_850--DPI_850-EN.pdf#page=360",
+        "classification": "Retrospective operational map; not sovereignty",
+        "summary": "Legend differentiates armistice demarcation, international boundary and former Mandate boundary; map depicts an earlier operational snapshot.",
+        "uncertainty": "Indexed map transcription only; screenshot failed. Map number and date require visual confirmation.",
+        "rights": "Reproduction terms unverified; link only"
+      },
+      {
+        "id": "MAP-231",
+        "title": "UNEF I deployment as of August 1957 (1996 edition)",
+        "period": "August 1957",
+        "created": "September 1996",
+        "source": "UN Geospatial Information Section",
+        "url": "https://digitallibrary.un.org/record/730326",
+        "classification": "Later cartographic edition, not a contemporary 1957 map",
+        "summary": "Catalogue describes map E141.4/0/1996, scale approximately 1:2,000,000, with Gaza inset.",
+        "uncertainty": "No visual audit or comparison with 1965 edition; not an independent territorial survey.",
+        "rights": "Reproduction terms unverified; link only"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-373",
+        "title": "Joseph Johnson — state admission authority",
+        "date": "1962-08-14",
+        "source": "US State Department / FRUS conference notes",
+        "url": "https://history.state.gov/historicaldocuments/frus1961-63v18/d19",
+        "classification": "Attributed conference notes, not verbatim audio",
+        "quote": "The countries as sovereign powers have the final decision on entry.",
+        "language": "English published conference notes",
+        "summary": "Johnson distinguishes expression of refugee wishes from the admission decisions of governments.",
+        "uncertainty": "No recording checked; notes may paraphrase."
+      },
+      {
+        "id": "QUOTE-374",
+        "title": "1964 Palestinian National Charter — Article 24",
+        "date": "1964-05-28",
+        "source": "Yasser Arafat Foundation English reproduction",
+        "url": "https://yaf.ps/page-1513-en.html",
+        "classification": "Institutional English reproduction; partial quotation of organizational declaration",
+        "quote": "This Organization does not exercise any territorial sovereignty over the West Bank",
+        "language": "Arabic original; institutional English translation",
+        "summary": "Article also covers Gaza and Himmah; Article 2 claims the former Mandate as a territorial unit. Organizational jurisdiction is distinct from national claims.",
+        "uncertainty": "Original Arabic and exact ratification date not verified; date follows inherited charter record."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-368",
+        "title": "Government Discusses American Compromise at End of Suez Crisis",
+        "date": "1957 (catalogue year)",
+        "publication_date": "Upload date unknown",
+        "source": "Jerusalem Film Center / Israeli Film Archive",
+        "url": "https://jfc.org.il/en/news_journal/61682-2/102848-2/",
+        "classification": "Institutional catalogue; newsreel excerpt",
+        "summary": "Catalogue describes ministers discussing Gaza withdrawal and an address by Ben-Gurion.",
+        "duration": "Not established",
+        "language": "English and Hebrew subtitles listed; original audio unchecked",
+        "rights": "Unknown; link only",
+        "uncertainty": "Playback and precise event date not verified; not a complete cabinet recording."
+      },
+      {
+        "id": "AV-369",
+        "title": "Israel Ambassador to the US Briefs Government on American Proposal for Compromise With Egypt",
+        "date": "1957 (catalogue year)",
+        "publication_date": "Upload date unknown",
+        "source": "Jerusalem Film Center / Israeli Film Archive",
+        "url": "https://jfc.org.il/en/news_journal/61682-2/102306-2/",
+        "classification": "Institutional catalogue; newsreel excerpt",
+        "summary": "Catalogue describes Eban’s briefing, opposition to withdrawal and Ben-Gurion’s Knesset statement.",
+        "duration": "1 minute (catalogue)",
+        "language": "English and Hebrew subtitles listed; original audio unchecked",
+        "rights": "Unknown; link only",
+        "uncertainty": "Playback, original filming dates and completeness not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-447",
+        "title": "Johnson Plan: individual refugee preferences versus state admission powers",
+        "url": "https://history.state.gov/historicaldocuments/frus1961-63v18/d15",
+        "classification": "Preliminary documentary comparison",
+        "summary": "The plan contemplated confidential expressions of preference, consultations and implementation where possible. It did not confer automatic admission. The Commission deferred approval; Israeli rejection is documented in US diplomatic summaries.",
+        "support": "https://history.state.gov/historicaldocuments/frus1961-63v18/d34; https://history.state.gov/historicaldocuments/frus1961-63v18/d50; https://history.state.gov/historicaldocuments/frus1961-63v18/d19",
+        "counterevidence": "JTA reported Arab government opposition to including resettlement and Israeli opposition to international involvement in admissions. Refugee preferences themselves were not measured by an implemented plan. https://www.jta.org/archive/arabs-israel-reject-new-secret-johnson-plan-on-arab-refugees",
+        "uncertainty": "Obtain original Arab government replies, full Commission documentation and refugee testimony; no final legal finding."
+      },
+      {
+        "id": "CASE-448",
+        "title": "Refugee property identification versus compensation actually delivered",
+        "url": "https://digitallibrary.un.org/record/808450/files/A_19_Annexes_Vol._II-EN.pdf#page=28",
+        "classification": "Preliminary UN documentary comparison",
+        "summary": "The May 1964 report states that property identification and valuation work was complete; technical methods were documented in W.84. Release of bank deposits was a separate operation.",
+        "support": "https://www.un.org/unispal/document/auto-insert-188625/; https://digitallibrary.un.org/record/729864",
+        "counterevidence": "The completion of a technical database does not establish a settlement or actual compensation. The 1960 report and earlier valuation documents describe intermediate administrative stages.",
+        "uncertainty": "W.84 full text, individual claims, actual payments and separate Jewish refugee property claims need further work."
+      },
+      {
+        "id": "CASE-449",
+        "title": "1964 PLO charter: territorial claim versus exercise of jurisdiction",
+        "url": "https://yaf.ps/page-1513-en.html",
+        "classification": "Preliminary comparison of organizational texts",
+        "summary": "Article 2 asserted an indivisible Mandate territory, while Article 24 disclaimed PLO exercise of territorial sovereignty over areas then governed by Jordan, Egypt and Syria. Article 17 rejected partition and Israel. These are political positions rather than independent legal title.",
+        "support": "https://www.palquest.org/en/overallchronology?nid=9753; https://www.un.org/unispal/en/document/auto-insert-203580",
+        "counterevidence": "Article 24 does not negate Palestinian identity or all future territorial claims; 1968 revision replaced it with a statement of general principles. Jordanian and Egyptian administrative arrangements require separate legal analysis.",
+        "uncertainty": "Arabic original, congress proceedings, voting records and historical context require additional research."
+      },
+      {
+        "id": "CASE-450",
+        "title": "1966 abolition of military administration versus continuity of emergency powers",
+        "url": "https://www.akevot.org.il/en/article/aims-and-means-3-file-gl-17005-6-the-reordering-of-control-over-palestinian-citizens-of-israel-at-the-late-stages-of-the-military-government/",
+        "classification": "Preliminary archival analysis comparison",
+        "summary": "Akevot’s archival analysis reports the December 1966 institutional abolition but retention of emergency regulations and redistribution of authority. Formal administrative change and practical restrictions are distinct.",
+        "support": "https://www.akevot.org.il/en/article/preparing-for-abolition-of-the-military-rule/",
+        "counterevidence": "Abolition ended a specific military-government structure and some movement restrictions had eased. Neither continuation of laws nor abolition alone proves their subsequent enforcement patterns or settles modern apartheid allegations.",
+        "uncertainty": "Original Hebrew archival file, Knesset debate, official regulations, implementation and civilian testimony require verification."
+      }
+    ]
+  },
+  "limitations": [
+    "1957–1966 gap-filling selective: Johnson Plan, refugee property valuation and military-rule transition. NBC/ABC conflict records not established; NBC domain blocked; visual PDF attempts failed. Original Arabic and Hebrew files and audiovisual playback pending."
+  ]
+}
