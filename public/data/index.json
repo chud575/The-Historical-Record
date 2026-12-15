@@ -196,22 +196,32 @@
   },
   {
     "year": "1957",
-    "count": 1,
+    "count": 3,
     "path": "data/1957.json"
   },
   {
     "year": "1958",
-    "count": 2,
+    "count": 3,
     "path": "data/1958.json"
   },
   {
+    "year": "1960",
+    "count": 1,
+    "path": "data/1960.json"
+  },
+  {
+    "year": "1962",
+    "count": 4,
+    "path": "data/1962.json"
+  },
+  {
     "year": "1964",
-    "count": 3,
+    "count": 4,
     "path": "data/1964.json"
   },
   {
     "year": "1966",
-    "count": 5,
+    "count": 6,
     "path": "data/1966.json"
   },
   {
