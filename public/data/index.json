@@ -166,13 +166,18 @@
   },
   {
     "year": "1950",
-    "count": 2,
+    "count": 3,
     "path": "data/1950.json"
   },
   {
     "year": "1951",
-    "count": 2,
+    "count": 3,
     "path": "data/1951.json"
+  },
+  {
+    "year": "1952",
+    "count": 1,
+    "path": "data/1952.json"
   },
   {
     "year": "1953",
@@ -186,7 +191,7 @@
   },
   {
     "year": "1956",
-    "count": 11,
+    "count": 17,
     "path": "data/1956.json"
   },
   {
