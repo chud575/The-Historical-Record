@@ -78,6 +78,19 @@
     "status": "Indexed source / publisher catalogue checked; underlying evidence audit pending"
   },
   {
+    "id": "I230-001",
+    "event_date": "1993-01-14",
+    "publication_date": "1993-01-25",
+    "source": "United Nations",
+    "kind": "Official report",
+    "title": "Secretary-General contacts Rabin on implementation of resolution 799",
+    "summary": "The Secretary-General reported two telephone conversations with Rabin and agreement to dispatch his envoy again.",
+    "url": "https://www.un.org/unispal/document/auto-insert-180990/",
+    "notes": "Report dated Jan 25; official account, not verbatim call transcripts.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
     "id": "I57-007",
     "event_date": "1993-01-19",
     "publication_date": "1993-01-20",
@@ -156,6 +169,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I230-002",
+    "event_date": "1993-01-28",
+    "publication_date": "1993-01-29",
+    "source": "The Washington Post",
+    "kind": "News article",
+    "title": "U.S. PRESSES ISRAEL'S RABIN TO ACT ON DEPORTEES CRISIS",
+    "summary": "The newspaper reported US pressure on Rabin over deportees, citing unnamed informed sources.",
+    "url": "https://www.washingtonpost.com/archive/politics/1993/01/30/us-presses-israels-rabin-to-act-on-deportees-crisis/1a73877c-9047-4568-b3d7-6f913ef24605/",
+    "notes": "Publisher displays Jan 29; URL Jan 30; call reported as previous day. Anonymous sourcing not independently corroborated.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
     "id": "I57-012",
     "event_date": "1993-02-01",
     "publication_date": "1993-02-09",
@@ -182,6 +208,123 @@
     "status": "Source page checked"
   },
   {
+    "id": "I230-003",
+    "event_date": "1993-02-01",
+    "publication_date": "1993-02-02",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "Syndicated news article",
+    "title": "ISRAEL U.S. mediates on expulsions",
+    "summary": "AP reported American mediation aimed at averting a confrontation at the Security Council.",
+    "url": "https://www.caymancompass.com/1993/02/02/israel-us-mediates-on-expulsions",
+    "notes": "Publication Feb 2; event date inferred from contemporaneous Feb 1 reporting; digitized print archive, dispatch date unverified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-004",
+    "event_date": "1993-02-01",
+    "publication_date": "1993-02-01",
+    "source": "The Washington Post",
+    "kind": "News article",
+    "title": "ISRAEL TO LET SOME DEPORTEES RETURN",
+    "summary": "US officials supported the compromise; report rounded the proposed initial return to 100.",
+    "url": "https://www.washingtonpost.com/archive/politics/1993/02/02/israel-to-let-some-deportees-return/d0e7ed8c-f090-4bd5-a3dd-c82f1d1cd32e/",
+    "notes": "Publisher displays Feb 1; URL Feb 2. Official Israeli letter specifies 101; do not treat proposed numbers as actual returns.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-005",
+    "event_date": "1993-02-03",
+    "publication_date": "1993-02",
+    "source": "United Nations / Yitzhak Rabin",
+    "kind": "Speech excerpts catalogue",
+    "title": "Rabin address to Knesset on deportees",
+    "summary": "UN monthly documentary review identifies excerpts of Rabin’s address amid negotiations on deportees.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204550/",
+    "notes": "Table of contents checked; full speech and Hebrew original not inspected.",
+    "language": "English (published text or translation)",
+    "status": "Catalogue indexed; original text pending"
+  },
+  {
+    "id": "I230-006",
+    "event_date": "1993-02-04",
+    "publication_date": "1993-02-04",
+    "source": "Human Rights Watch / Middle East Watch",
+    "kind": "Open letter",
+    "title": "Letter to Warren Christopher",
+    "summary": "Rights monitors urged immediate repatriation of all deportees and disputed US characterization of the compromise.",
+    "url": "https://www.hrw.org/reports/LEBANON938.PDF#page=5",
+    "notes": "Attributed advocacy and reported field observations; original PDF visual inspection not completed.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-007",
+    "event_date": "1993-02-07",
+    "publication_date": "1993-12-21",
+    "source": "Permanent Representative of Israel",
+    "kind": "Official letter / retrospective account",
+    "title": "S/26907: returns on February 7",
+    "summary": "Israel later reported five returns on this date.",
+    "url": "https://digitallibrary.un.org/nanna/record/178530/files/S_26907-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+    "notes": "Letter dated Dec 20; issued Dec 21. Individual return records not checked.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-008",
+    "event_date": "1993-02-09",
+    "publication_date": "1993-02-09",
+    "source": "Permanent Representative of Israel",
+    "kind": "Official letter",
+    "title": "Israeli cabinet decision transmitted to Security Council",
+    "summary": "Israel communicated the Feb 1 cabinet decision permitting 101 returns subject to individual consideration.",
+    "url": "https://www.un.org/unispal/document/auto-insert-176205/",
+    "notes": "Transmission event distinct from Feb 1 cabinet decision already in archive.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-009",
+    "event_date": "1993-02-16",
+    "publication_date": "1993-02-16",
+    "source": "Permanent Observer of Palestine",
+    "kind": "Official letter",
+    "title": "Palestinian response to Security Council consultations",
+    "summary": "Palestinian observer disputed interpretations that the Council had changed its position on Resolution 799.",
+    "url": "https://www.un.org/unispal/document/auto-insert-176939/",
+    "notes": "Attributed diplomatic argument; consultation record not independently recovered.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-010",
+    "event_date": "1993-02-24",
+    "publication_date": "1993-02",
+    "source": "United Nations / US Information Service",
+    "kind": "Joint press conference excerpts",
+    "title": "Rabin and Christopher on resuming negotiations",
+    "summary": "UN review reproduces opening statements about US efforts to restart negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204550/",
+    "notes": "Published English excerpt; recording and Hebrew remarks not checked.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-011",
+    "event_date": "1993-02-25",
+    "publication_date": "1993-02",
+    "source": "United Nations",
+    "kind": "Diplomatic statement catalogue",
+    "title": "US–Russian joint statement on Middle East",
+    "summary": "UN monthly review identifies a joint statement issued in Geneva.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204550/",
+    "notes": "Contents listing only; full original text not retrieved.",
+    "language": "English (published text or translation)",
+    "status": "Catalogue indexed; original text pending"
+  },
+  {
     "id": "I57-013",
     "event_date": "1993-03-01",
     "publication_date": "1993-03-01",
@@ -193,6 +336,19 @@
     "notes": "Indexed catalogue only.",
     "language": "English (archive text or translation)",
     "status": "Indexed source / publisher catalogue checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I230-012",
+    "event_date": "1993-03-15",
+    "publication_date": "1993-03-15",
+    "source": "American Presidency Project",
+    "kind": "Press conference transcript",
+    "title": "The President’s News Conference With Prime Minister Yitzhak Rabin of Israel",
+    "summary": "Clinton reaffirmed the bilateral relationship and his administration’s interest in regional peace.",
+    "url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-yitzhak-rabin-israel",
+    "notes": "Published transcript excerpt checked; distinct from pre-meeting exchange.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence audit pending"
   },
   {
     "id": "I57-014",
