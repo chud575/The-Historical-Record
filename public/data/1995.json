@@ -39,6 +39,32 @@
     "status": "Catalog checked"
   },
   {
+    "id": "GF241-001",
+    "event_date": "1995-01-03",
+    "publication_date": "1995-01-31",
+    "source": "AFP via UN DPR",
+    "kind": "Press digest lead",
+    "title": "Reported settlement construction authorization near Efrat",
+    "summary": "Digest attributes approval of additional housing to the Israeli government; property title and construction completion not established.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195582/",
+    "notes": "Date is digest entry; original dispatch and publication date not independently verified.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-002",
+    "event_date": "1995-01-04",
+    "publication_date": "1995-01-31",
+    "source": "UPI via UN DPR",
+    "kind": "Press digest lead",
+    "title": "Israeli army confirms reported incursion into Palestinian-administered Gaza",
+    "summary": "Digest reports confirmation after an earlier denial, following a false report of a kidnapping; original military statement pending.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195582/",
+    "notes": "Date is digest entry; original dispatch and publication date not independently verified.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
     "id": "R07-023",
     "event_date": "1995-01-08",
     "publication_date": "1995-01-08",
@@ -91,6 +117,45 @@
     "status": "Catalog checked"
   },
   {
+    "id": "GF241-003",
+    "event_date": "1995-01-15",
+    "publication_date": "1995-01-15",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Lebanon in Middle East news coverage",
+    "summary": "Indexed evening news topic concerns Lebanon; content not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1995-1",
+    "notes": "Editorial paraphrase of Vanderbilt catalogue; relevance and exact content require playback; not an on-air headline.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-004",
+    "event_date": "1995-01-15",
+    "publication_date": "1995-01-15",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Lebanon in Middle East news coverage",
+    "summary": "Indexed evening news topic concerns Lebanon; content not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1995-1",
+    "notes": "Editorial paraphrase of Vanderbilt catalogue; relevance and exact content require playback; not an on-air headline.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-005",
+    "event_date": "1995-01-15",
+    "publication_date": "1995-01-31",
+    "source": "AFP via UN DPR",
+    "kind": "Press digest lead",
+    "title": "Israel and Jordan reportedly agree in principle on railway cooperation",
+    "summary": "Proposed Haifa–Irbid link and additional regional infrastructure; agreement in principle does not establish construction.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195582/",
+    "notes": "Date is digest entry; original dispatch and publication date not independently verified.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
     "id": "R07-025",
     "event_date": "1995-01-17",
     "publication_date": "1995-01-17",
@@ -102,6 +167,19 @@
     "notes": "Vanderbilt evening news item 14; editorial topic paraphrase, not on-air wording. Playback not checked.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "GF241-006",
+    "event_date": "1995-01-17",
+    "publication_date": "1995-01-31",
+    "source": "AFP via UN DPR",
+    "kind": "Press digest lead",
+    "title": "US State Department rejects proposed Jerusalem embassy move",
+    "summary": "Digest reports an administration objection based on the risk to negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195582/",
+    "notes": "Date is digest entry; original dispatch and publication date not independently verified.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
   },
   {
     "id": "I63-001",
@@ -130,6 +208,71 @@
     "status": "Catalog checked"
   },
   {
+    "id": "GF241-007",
+    "event_date": "1995-01-23",
+    "publication_date": "1995-01-23",
+    "source": "UN Secretary-General",
+    "kind": "Official report",
+    "title": "Report on UNIFIL, S/1995/66",
+    "summary": "Reports continued Israeli control of parts of southern Lebanon and unresolved mandate implementation; annex map referenced.",
+    "url": "https://www.un.org/unispal/document/auto-insert-176581/",
+    "notes": "UN institutional assessment; underlying field reports and map image not audited.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-008",
+    "event_date": "1995-01-30",
+    "publication_date": "1995-01-30",
+    "source": "US Department of State via UNHCR Refworld",
+    "kind": "Official annual report",
+    "title": "U.S. Department of State Country Report on Human Rights Practices 1994 - Palestine",
+    "summary": "Identifies reduced large-scale confrontations after partial withdrawal, alongside reported Israeli and Palestinian Authority rights abuses.",
+    "url": "https://www.refworld.org/reference/annualreport/usdos/1995/en/23969",
+    "notes": "Refworld dates report January 30; UN press digest describes it February 1. Distinguish report release from reporting date.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-009",
+    "event_date": "1995-01-30",
+    "publication_date": "1995-01-30",
+    "source": "UN Security Council",
+    "kind": "Resolution",
+    "title": "Resolution 974 (1995)",
+    "summary": "Extends UNIFIL mandate until July 31 and reaffirms Lebanese sovereignty.",
+    "url": "https://www.un.org/unispal/document/auto-insert-182094/",
+    "notes": "Mandate extension does not establish successful implementation.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-010",
+    "event_date": "1995-01-31",
+    "publication_date": "1995-01-31",
+    "source": "AFP via UN DPR",
+    "kind": "Press digest lead",
+    "title": "Gaza donor meeting reportedly prioritizes employment projects",
+    "summary": "Digest attributes a planned $600 million portfolio to donors, UN and World Bank; commitment, expenditure and results not established.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195582/",
+    "notes": "Date is digest entry; original dispatch and publication date not independently verified.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-011",
+    "event_date": "1995-02-01",
+    "publication_date": "1995-02-01",
+    "source": "Human Rights Watch",
+    "kind": "Human rights report",
+    "title": "The Gaza Strip & Jericho: Human Rights Under Palestinian Partial Self-Rule",
+    "summary": "Reports violations by both Israeli and Palestinian authorities, and recommends greater rights oversight of the peace process.",
+    "url": "https://www.hrw.org/report/1995/02/01/gaza-strip-jericho-human-rights-under-palestinian-partial-self-rule",
+    "notes": "Publisher report dated February 1; individual allegations and responses require further audit.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
     "id": "I63-012",
     "event_date": "1995-02-02",
     "publication_date": "1995-02-28",
@@ -143,6 +286,45 @@
     "status": "Indexed press digest checked; underlying reporting pending"
   },
   {
+    "id": "GF241-012",
+    "event_date": "1995-02-02",
+    "publication_date": "1995-02-03",
+    "source": "Associated Press via Cayman Compass",
+    "kind": "News article",
+    "title": "Mideast peace summit opens in Egypt",
+    "summary": "Contemporary reporting on four-party talks and obstacles to renewed implementation.",
+    "url": "https://www.caymancompass.com/1995/02/03/mideast-peace-summit-opens-in-egypt",
+    "notes": "Digitized newspaper transcription, not print scan; separate source from existing Reuters digest summit entry.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-013",
+    "event_date": "1995-02-04",
+    "publication_date": "1995-02-05",
+    "source": "Associated Press via Spokesman-Review",
+    "kind": "News article",
+    "title": "Arafat’s Officials Blast Israel For Delaying Talks",
+    "summary": "Reports Palestinian criticism of delayed redeployment and Israeli officials’ stated security concerns.",
+    "url": "https://www.spokesman.com/stories/1995/feb/05/arafats-officials-blast-israel-for-delaying-talks/",
+    "notes": "Event date inferred from Saturday reference; Israeli TV description of private disagreement is secondhand.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "GF241-014",
+    "event_date": "1995-02-07",
+    "publication_date": "Unknown (later State Department review)",
+    "source": "US Department of State",
+    "kind": "Retrospective official account",
+    "title": "Taba regional trade meeting, February 7–8",
+    "summary": "US account describes multilateral economic talks and a statement supporting efforts to end the boycott of Israel.",
+    "url": "https://1997-2001.state.gov/current/middle_east/ispeace.html",
+    "notes": "Event spans two days; exact original communiqué and implementation not verified.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
     "id": "I63-019",
     "event_date": "1995-02-12",
     "publication_date": "1995-10",
@@ -154,6 +336,19 @@
     "notes": "Contemporary UN reproduction; signed original not inspected.",
     "language": "English (published text or catalogue)",
     "status": "Indexed documentary text checked"
+  },
+  {
+    "id": "GF241-015",
+    "event_date": "1995-02-12",
+    "publication_date": "1995-02-12",
+    "source": "White House / Warren Christopher",
+    "kind": "Official transcript",
+    "title": "Christopher briefing on Middle East ministerial meeting",
+    "summary": "Describes renewed commitments to security cooperation, Palestinian political and economic needs and negotiation of redeployment and elections.",
+    "url": "https://clintonwhitehouse6.archives.gov/1995/02/1995-02-12-christopher-on-mideast-foreign-ministers-meeting.html",
+    "notes": "Separate press briefing from existing Blair House joint communiqué; official account, not independent proof of compliance.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying audit pending"
   },
   {
     "id": "I63-020",
