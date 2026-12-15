@@ -1,1 +1,54 @@
-[{"id":"F010","event_date":"1964","publication_date":"","source":"United Nations","kind":"Foundation summary","title":"PLO founded","summary":"Palestine Liberation Organization established.","url":"https://www.un.org/unispal/historical-timeline/","notes":"Imported from edition 0.1; broad chronology link, not individual source verification.","language":"English","status":"Preliminary"},{"id":"R03-042","event_date":"1964-05-28","publication_date":"1964-05-28","source":"Palestine Liberation Organization","kind":"Primary document","title":"Palestine National (qawmi) Charter","summary":"Founding charter sets out Palestinian national identity, opposition to Zionism and claims to Palestine.","url":"https://www.palquest.org/en/historictext/9613/palestine-national-qawmi-charter","notes":"1964 text, not the revised 1968 charter. English translation.","language":"English","status":"Source page checked"},{"id":"R03-043","event_date":"1964-06-02","publication_date":"1964-06-02","source":"Palestine Liberation Organization","kind":"Primary document","title":"Basic Law of the PLO","summary":"Defines the organization and its principles and leadership structure.","url":"https://www.palquest.org/en/node/9704","notes":"English translation of founding institutional document.","language":"English","status":"Source page checked"}]
+[
+  {
+    "id": "F010",
+    "event_date": "1964",
+    "publication_date": "",
+    "source": "United Nations",
+    "kind": "Foundation summary",
+    "title": "PLO founded",
+    "summary": "Palestine Liberation Organization established.",
+    "url": "https://www.un.org/unispal/historical-timeline/",
+    "notes": "Imported from edition 0.1; broad chronology link, not individual source verification.",
+    "language": "English",
+    "status": "Preliminary"
+  },
+  {
+    "id": "I225-009",
+    "event_date": "1964-05-11",
+    "publication_date": "1964-05-11",
+    "source": "United Nations / UNCCP",
+    "kind": "Official report",
+    "title": "Twenty-second progress report of the United Nations Conciliation Commission for Palestine (A/5700)",
+    "summary": "Commission reports completion of its property identification and valuation programme; technical details assigned to W.84. Completion does not mean payment or resolution of refugee claims.",
+    "url": "https://digitallibrary.un.org/record/808450/files/A_19_Annexes_Vol._II-EN.pdf#page=28",
+    "notes": "Reprinted in 1966 General Assembly annexes. Original report date May 11, 1964; screenshot attempt failed.",
+    "language": "English",
+    "status": "Official PDF extracted text checked; visual verification failed"
+  },
+  {
+    "id": "R03-042",
+    "event_date": "1964-05-28",
+    "publication_date": "1964-05-28",
+    "source": "Palestine Liberation Organization",
+    "kind": "Primary document",
+    "title": "Palestine National (qawmi) Charter",
+    "summary": "Founding charter sets out Palestinian national identity, opposition to Zionism and claims to Palestine.",
+    "url": "https://www.palquest.org/en/historictext/9613/palestine-national-qawmi-charter",
+    "notes": "1964 text, not the revised 1968 charter. English translation.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "R03-043",
+    "event_date": "1964-06-02",
+    "publication_date": "1964-06-02",
+    "source": "Palestine Liberation Organization",
+    "kind": "Primary document",
+    "title": "Basic Law of the PLO",
+    "summary": "Defines the organization and its principles and leadership structure.",
+    "url": "https://www.palquest.org/en/node/9704",
+    "notes": "English translation of founding institutional document.",
+    "language": "English",
+    "status": "Source page checked"
+  }
+]
