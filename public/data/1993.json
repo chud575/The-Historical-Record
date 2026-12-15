@@ -2236,6 +2236,32 @@
     "status": "Source page checked"
   },
   {
+    "id": "I234-001",
+    "event_date": "1993-11-12",
+    "publication_date": "1993-11-12",
+    "source": "White House / NARA",
+    "kind": "Official transcript",
+    "title": "Clinton and Rabin joint press conference",
+    "summary": "Clinton promised to work with Congress on continued assistance; Rabin stressed mutual compliance and expressed confidence in implementation.",
+    "url": "https://clintonwhitehouse6.archives.gov/1993/11/1993-11-12-press-conference-by-president-and-prime-minister-rabin.html",
+    "notes": "East Room press conference; distinct from earlier Oval Office exchange. Published English transcript; recording not audited.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
+  },
+  {
+    "id": "I234-002",
+    "event_date": "1993-11-12",
+    "publication_date": "1993-11-12",
+    "source": "White House / NARA",
+    "kind": "Official transcript",
+    "title": "Clinton and Rabin exchange with reporters",
+    "summary": "Rabin characterized reported Fatah involvement in a killing as a violation of the PLO commitments and demanded condemnation and discipline.",
+    "url": "https://clintonwhitehouse6.archives.gov/1993/11/1993-11-12-remarks-by-the-president-and-prime-minister-rabin-of-israel.html",
+    "notes": "Attributed position, not independent finding of organizational responsibility. Public Papers note that no tape was available for verification of this exchange.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
+  },
+  {
     "id": "R06-073",
     "event_date": "1993-11-13",
     "publication_date": "1993-11-30",
@@ -2247,6 +2273,19 @@
     "notes": "UN monthly digest attributes this to New York Times; original article not checked.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I234-003",
+    "event_date": "1993-11-15",
+    "publication_date": "1993-11-15",
+    "source": "United Nations / press monitoring",
+    "kind": "Press digest",
+    "title": "Paris economic negotiations and Cairo implementation talks",
+    "summary": "UN digest attributes Paris economic talks to Financial Times and resumption of Cairo negotiations to New York Times.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205467/",
+    "notes": "Event date from indexed UN digest; exact original article dates and titles unknown. Publication date field is a digest entry date proxy. Direct page retrieval failed.",
+    "language": "English (published text or translation)",
+    "status": "Indexed secondary source; original reporting pending"
   },
   {
     "id": "I60-007",
@@ -2286,6 +2325,19 @@
     "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
     "language": "English (catalogue or reproduced text; original language not verified where translated)",
     "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I234-004",
+    "event_date": "1993-12-03",
+    "publication_date": "1993-12-03",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "Contemporary news",
+    "title": "Gaza deadlines in doubt",
+    "summary": "AP relayed an Israeli newspaper claim of agreement on a delay, explicitly noting that confirmation was unavailable.",
+    "url": "https://www.caymancompass.com/1993/12/03/gaza-deadlines-in-doubt",
+    "notes": "Reporting date; alleged meeting and understanding not treated as verified fact.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
   },
   {
     "id": "R06-037",
@@ -2353,6 +2405,19 @@
     "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   },
   {
+    "id": "I234-005",
+    "event_date": "1993-12-06",
+    "publication_date": "1993-12-07",
+    "source": "The Washington Post",
+    "kind": "Contemporary news",
+    "title": "Christopher rejects Arafat’s plea to press Israel",
+    "summary": "David Hoffman reported Christopher declining Arafat’s request for pressure on Israel and conflicting views on the withdrawal timetable.",
+    "url": "https://www.washingtonpost.com/archive/politics/1993/12/07/christopher-rejects-arafats-plea-to-press-israel/a3d4226f-fee4-43b1-9f0f-a29c9c774fa0/",
+    "notes": "Event date from dateline; publication date from archive display; original print scan not inspected.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
+  },
+  {
     "id": "I60-013",
     "event_date": "1993-12-07",
     "publication_date": "1993-12-07",
@@ -2403,6 +2468,19 @@
     "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
     "language": "English (catalogue or reproduced text; original language not verified where translated)",
     "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I234-006",
+    "event_date": "1993-12-12",
+    "publication_date": "1993-12-12",
+    "source": "United Nations / press monitoring",
+    "kind": "Press digest",
+    "title": "Cairo summit acknowledges implementation delay",
+    "summary": "UN digest attributes to New York Times a report that Rabin and Arafat acknowledged a postponement of the planned start of self-rule.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201165/",
+    "notes": "Event date from digest; publication date is entry date proxy, original article unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Indexed secondary source; original reporting pending"
   },
   {
     "id": "R06-038",
@@ -2470,6 +2548,32 @@
     "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   },
   {
+    "id": "I234-007",
+    "event_date": "1993-12-17",
+    "publication_date": "1993-12-17",
+    "source": "The Washington Post",
+    "kind": "Contemporary news",
+    "title": "Rabin hints at delays in Israeli withdrawal",
+    "summary": "Rabin reportedly suggested further delay and wanted sufficient progress before another meeting with Arafat.",
+    "url": "https://www.washingtonpost.com/archive/politics/1993/12/18/rabin-hints-at-delays-in-israeli-withdrawal/be2bcca1-54e7-49aa-b075-93bb2147d3e5/",
+    "notes": "Archive display and dateline December 17; URL December 18. Print date unresolved; TV2 interview not acquired.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
+  },
+  {
+    "id": "I234-008",
+    "event_date": "1993-12-20",
+    "publication_date": "1993-12-20",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news",
+    "title": "A New Round of Talks in Oslo Fails to Break Impasse over Pact",
+    "summary": "Contemporary report described weekend talks with no announced breakthrough.",
+    "url": "https://www.jta.org/archive/a-new-round-of-talks-in-oslo-fails-to-break-impasse-over-pact",
+    "notes": "Reporting date, not start of talks; attributed to reporting and statements.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
+  },
+  {
     "id": "I60-019",
     "event_date": "1993-12-21",
     "publication_date": "1993-12-21",
@@ -2496,6 +2600,19 @@
     "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
   },
   {
+    "id": "I234-009",
+    "event_date": "1993-12-23",
+    "publication_date": "1993-12-23",
+    "source": "UPI",
+    "kind": "Contemporary news",
+    "title": "Israeli-Palestinian talks suspended until Monday",
+    "summary": "UPI reported suspension following Paris negotiations, with unresolved border and Jericho questions and some progress reported by a French spokesman.",
+    "url": "https://www.upi.com/Archives/1993/12/23/Israeli-Palestinian-talks-suspended-until-Monday/4376756622800/",
+    "notes": "Report date; diplomatic claims attributed, not proof of final agreement.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
+  },
+  {
     "id": "R06-075",
     "event_date": "1993-12-24",
     "publication_date": "1993-12-24",
@@ -2520,6 +2637,32 @@
     "notes": "Indexed monthly rundown, not verified on-air headline. No playback, individual segment ID or duration established.",
     "language": "English (catalogue or reproduced text; original language not verified where translated)",
     "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I234-010",
+    "event_date": "1993-12-26",
+    "publication_date": "1993-12-26",
+    "source": "UPI",
+    "kind": "Contemporary news",
+    "title": "Israel, PLO to continue talks in Cairo this week",
+    "summary": "Cabinet members told UPI that Rabin would temporarily defer pressing for PLO charter revision and would offer a larger Jericho area.",
+    "url": "https://www.upi.com/Archives/1993/12/26/UPI-Spotlight-Israel-PLO-to-continue-talks-in-Cairo-this-week/5706756882000/",
+    "notes": "Reported intentions from Cabinet members, not agreed boundaries or a completed charter amendment.",
+    "language": "English (published text or translation)",
+    "status": "Published archival text checked"
+  },
+  {
+    "id": "I234-011",
+    "event_date": "1993-12-27",
+    "publication_date": "1993-12-27",
+    "source": "United Nations / press monitoring",
+    "kind": "Press digest",
+    "title": "Cairo negotiations resume",
+    "summary": "UN digest attributes resumption of implementation negotiations to New York Times reporting.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201165/",
+    "notes": "Event date from digest; publication date is entry date proxy; original article unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Indexed secondary source; original reporting pending"
   },
   {
     "id": "R06-076",
@@ -2559,5 +2702,18 @@
     "notes": "Signed December 30; entry into force March 10, 1994 per Vatican ratification note; English and Hebrew authentic; English prevails on divergence.",
     "language": "English (catalogue or reproduced text; original language not verified where translated)",
     "status": "Indexed catalogue or source text checked; underlying factual and playback audit pending"
+  },
+  {
+    "id": "I234-012",
+    "event_date": "1993-12-30",
+    "publication_date": "1993-12-30",
+    "source": "United Nations / press monitoring",
+    "kind": "Press digest",
+    "title": "Arafat rejects plan and offers counterproposal",
+    "summary": "UN digest attributes to Washington Post a report of Arafat rejecting an Israeli proposal and presenting a counterproposal.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201165/",
+    "notes": "Digest date; original proposal and article not retrieved. Publication date is entry date proxy.",
+    "language": "English (published text or translation)",
+    "status": "Indexed secondary source; original reporting pending"
   }
 ]
