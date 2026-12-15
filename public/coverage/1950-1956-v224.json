@@ -1,0 +1,61 @@
+{
+  "edition": "2.24",
+  "scope": "New installment only; partial dates retained; no inference of absence",
+  "rows": [
+    {
+      "year": "1950",
+      "new_records": 1,
+      "dates": [
+        "1950-04-24"
+      ],
+      "status": "Selective foundation gap-fill; not exhaustive."
+    },
+    {
+      "year": "1951",
+      "new_records": 1,
+      "dates": [
+        "1951-02-26"
+      ],
+      "status": "Selective foundation gap-fill; not exhaustive."
+    },
+    {
+      "year": "1952",
+      "new_records": 1,
+      "dates": [
+        "1952-08"
+      ],
+      "status": "Selective foundation gap-fill; not exhaustive."
+    },
+    {
+      "year": "1953",
+      "new_records": 0,
+      "dates": [],
+      "status": "Selective foundation gap-fill; not exhaustive."
+    },
+    {
+      "year": "1954",
+      "new_records": 0,
+      "dates": [],
+      "status": "Selective foundation gap-fill; not exhaustive."
+    },
+    {
+      "year": "1955",
+      "new_records": 0,
+      "dates": [],
+      "status": "Selective foundation gap-fill; not exhaustive."
+    },
+    {
+      "year": "1956",
+      "new_records": 6,
+      "dates": [
+        "1956-11-07",
+        "1956-11-08",
+        "1956-11-09",
+        "1956-11-09",
+        "1956-11-14",
+        "1956-11-30"
+      ],
+      "status": "Selective foundation gap-fill; not exhaustive."
+    }
+  ]
+}
