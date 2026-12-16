@@ -182,6 +182,19 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I252-001",
+    "event_date": "1997-01-16",
+    "publication_date": "1997-01",
+    "source": "Israeli government via UN DPR",
+    "kind": "Documentary record",
+    "title": "Netanyahu addresses Knesset on Hebron",
+    "summary": "Netanyahu distinguished the written agreements inherited from the preceding government from its political objectives, affirming the former while criticizing their security provisions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-209157",
+    "notes": "English reproduction; Hebrew transcript and recording pending.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
     "id": "R08-056",
     "event_date": "1997-01-17",
     "publication_date": "1997-01-17",
@@ -206,6 +219,19 @@
     "notes": "Vanderbilt evening news item(s) 7; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I252-002",
+    "event_date": "1997-01-20",
+    "publication_date": "1997-01",
+    "source": "Council of the European Union via UN DPR",
+    "kind": "Documentary record",
+    "title": "EU statement following Hebron agreement",
+    "summary": "The institutional bulletin identifies a Council statement on the peace process following the agreement.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-209157",
+    "notes": "Statement indexed in contents; acquisition lead for complete original EU text.",
+    "language": "English (published text or translation)",
+    "status": "Institutional bulletin contents checked; original statement pending"
   },
   {
     "event_date": "1997-01-21",
@@ -234,6 +260,19 @@
     "id": "I70-004"
   },
   {
+    "id": "I252-003",
+    "event_date": "1997-01-28",
+    "publication_date": "1997-01-31",
+    "source": "AFP via UN DPR",
+    "kind": "Documentary record",
+    "title": "Belgian assistance agreement",
+    "summary": "Belgium and Palestinian officials reportedly signed an agreement covering hospital construction in Gaza and electricity extension near Nablus.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194732/",
+    "notes": "Reported commitments; disbursement and original AFP dispatch unverified.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
     "event_date": "1997-01-30",
     "publication_date": "1997-01-30",
     "source": "TIPH participating countries",
@@ -260,6 +299,136 @@
     "id": "I70-006"
   },
   {
+    "id": "I252-004",
+    "event_date": "1997-02-02",
+    "publication_date": "1997-02-28",
+    "source": "Reuters via UN DPR",
+    "kind": "Documentary record",
+    "title": "Arafat criticizes implementation at Davos",
+    "summary": "Arafat attributed economic losses and negotiating delays to Israeli restrictions and policies.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200405/",
+    "notes": "Attributed claims, not independently established economic estimate.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
+    "id": "I252-013",
+    "event_date": "1997-02-02",
+    "publication_date": "1997-02-02",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Netanyahu–Arafat meeting",
+    "summary": "Vanderbilt broadcast index identifies this topic or special.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-2",
+    "notes": "Editorial paraphrase of indexed catalogue label; original footage, on-air wording and individual segment ID pending.",
+    "language": "English (published text or translation)",
+    "status": "Search-index catalogue excerpt checked; playback unverified"
+  },
+  {
+    "id": "I252-005",
+    "event_date": "1997-02-04",
+    "publication_date": "1997-02-28",
+    "source": "AFP / Reuters via UN DPR",
+    "kind": "Documentary record",
+    "title": "Settlement housing advertised",
+    "summary": "Israeli housing ministry reportedly offered existing homes and proposed additional residential plots.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200405/",
+    "notes": "Advertisements and plans not completed construction; original advertisement pending.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
+    "id": "I252-006",
+    "event_date": "1997-02-11",
+    "publication_date": "1997-02-28",
+    "source": "AP / CNN / Reuters and others via UN DPR",
+    "kind": "Documentary record",
+    "title": "Palestinian women prisoners released",
+    "summary": "The digest reports release of 30 women after a court rejected a challenge; Arafat greeted released prisoners in Ramallah.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200405/",
+    "notes": "Original judgment, individual case records and wire dispatches pending.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
+    "id": "I252-014",
+    "event_date": "1997-02-11",
+    "publication_date": "1997-02-11",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Palestinian prisoners",
+    "summary": "Vanderbilt broadcast index identifies this topic or special.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-2",
+    "notes": "Editorial paraphrase of indexed catalogue label; original footage, on-air wording and individual segment ID pending.",
+    "language": "English (published text or translation)",
+    "status": "Search-index catalogue excerpt checked; playback unverified"
+  },
+  {
+    "id": "I252-007",
+    "event_date": "1997-02-12",
+    "publication_date": "1997-02-28",
+    "source": "AFP / Reuters via UN DPR",
+    "kind": "Documentary record",
+    "title": "Reciprocal debt repayment agreement",
+    "summary": "Joint economic committee reportedly agreed on repayment of tax revenues and Palestinian debts for services.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200405/",
+    "notes": "Agreement is not proof of actual repayment.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
+    "id": "I252-008",
+    "event_date": "1997-02-13",
+    "publication_date": "1997-02-13",
+    "source": "US Government Publishing Office",
+    "kind": "Documentary record",
+    "title": "Clinton and Netanyahu joint news conference",
+    "summary": "Clinton welcomed Hebron redeployment and described the agreement as a framework for subsequent negotiations.",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-1997-book1/html/PPP-1997-book1-doc-pg151.htm",
+    "notes": "Official English transcript; recording alignment outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
+    "id": "I252-015",
+    "event_date": "1997-02-13",
+    "publication_date": "1997-02-13",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Clinton–Netanyahu meeting and peace",
+    "summary": "Vanderbilt broadcast index identifies this topic or special.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-2",
+    "notes": "Editorial paraphrase of indexed catalogue label; original footage, on-air wording and individual segment ID pending.",
+    "language": "English (published text or translation)",
+    "status": "Search-index catalogue excerpt checked; playback unverified"
+  },
+  {
+    "id": "I252-016",
+    "event_date": "1997-02-13",
+    "publication_date": "1997-02-13",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Nightline conversation with Benjamin Netanyahu",
+    "summary": "Vanderbilt broadcast index identifies this topic or special.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-2",
+    "notes": "Editorial paraphrase of indexed catalogue label; original footage, on-air wording and individual segment ID pending.",
+    "language": "English (published text or translation)",
+    "status": "Search-index catalogue excerpt checked; playback unverified"
+  },
+  {
+    "id": "I252-017",
+    "event_date": "1997-02-13",
+    "publication_date": "1997-02-13",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Clinton and Netanyahu press conference special",
+    "summary": "Vanderbilt broadcast index identifies this topic or special.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-2",
+    "notes": "Editorial paraphrase of indexed catalogue label; original footage, on-air wording and individual segment ID pending.",
+    "language": "English (published text or translation)",
+    "status": "Search-index catalogue excerpt checked; playback unverified"
+  },
+  {
     "event_date": "1997-02-16",
     "publication_date": "1997-02-28",
     "source": "UN DPR / media monitoring",
@@ -273,6 +442,45 @@
     "id": "I70-007"
   },
   {
+    "id": "I252-009",
+    "event_date": "1997-02-18",
+    "publication_date": "1997-02-19",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "News article",
+    "title": "Palestinians launch stock exchange",
+    "summary": "AP reported that trading began in Nablus with 23 companies approved for listing.",
+    "url": "https://www.caymancompass.com/1997/02/19/palestinians-launch-stock-exchange",
+    "notes": "Digital newspaper transcription; original scan not inspected. Publication following day.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
+    "id": "I252-010",
+    "event_date": "1997-02-23",
+    "publication_date": "1997-02-25",
+    "source": "League of Arab States via UN",
+    "kind": "Documentary record",
+    "title": "Arab League communiqué on Jerusalem",
+    "summary": "The League criticized proposed construction and alleged restrictions on Palestinian residency and movement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185235/",
+    "notes": "Diplomatic claims attributed; document transmitted February 25. Its 600-unit figure differs from later reported 6,500-unit project.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
+    "id": "I252-011",
+    "event_date": "1997-02-24",
+    "publication_date": "1997-02-24",
+    "source": "Council of the European Union",
+    "kind": "Documentary record",
+    "title": "EC–PLO interim trade agreement signed",
+    "summary": "Agreement signed in Brussels for the benefit of the Palestinian Authority; effective July 1, 1997.",
+    "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=1997014",
+    "notes": "Signature, notification and entry into force distinct; not sovereign recognition or cash aid.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
+  },
+  {
     "event_date": "1997-02-25",
     "publication_date": "1997-02-25",
     "source": "CNN",
@@ -284,6 +492,19 @@
     "language": "English",
     "status": "Catalog checked",
     "id": "I70-014"
+  },
+  {
+    "id": "I252-012",
+    "event_date": "1997-02-25",
+    "publication_date": "1997-02-25",
+    "source": "Palestinian Permanent Observer to UN",
+    "kind": "Documentary record",
+    "title": "Arab League communiqué transmitted to UN",
+    "summary": "Nasser Al-Kidwa transmitted February 23 communiqué for circulation as A/51/808–S/1997/157.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185235/",
+    "notes": "Diplomatic submission; allegations not findings.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
   },
   {
     "event_date": "1997-02-26",
@@ -310,6 +531,19 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I70-009"
+  },
+  {
+    "id": "I252-018",
+    "event_date": "1997-02-27",
+    "publication_date": "1997-02-27",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "East Jerusalem and West Bank",
+    "summary": "Vanderbilt broadcast index identifies this topic or special.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-2",
+    "notes": "Editorial paraphrase of indexed catalogue label; original footage, on-air wording and individual segment ID pending.",
+    "language": "English (published text or translation)",
+    "status": "Search-index catalogue excerpt checked; playback unverified"
   },
   {
     "event_date": "1997-03-05",
