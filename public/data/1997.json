@@ -1118,6 +1118,97 @@
     "status": "Catalogue lead; playback pending"
   },
   {
+    "id": "I254-001",
+    "event_date": "1997-05-05",
+    "publication_date": "1997-05-05",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Palestinians and Jerusalem in the peace process",
+    "summary": "Evening news topic located in Vanderbilt index.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-5",
+    "notes": "Editorial paraphrase, not authenticated headline; original broadcast and duration not verified.",
+    "language": "English",
+    "status": "Catalogue lead; playback pending"
+  },
+  {
+    "id": "I254-006",
+    "event_date": "1997-05-05",
+    "publication_date": "1997-05-21",
+    "source": "Amnesty International",
+    "kind": "Human rights report",
+    "title": "PA justice minister announces threatened capital punishment for land sales",
+    "summary": "Amnesty reports the minister announced intended use of Jordanian legislation against sales to Jews.",
+    "url": "https://www.amnesty.org/en/documents/mde15/024/1997/en/",
+    "notes": "Original Arabic statement and statute not recovered; announcement is not proof of a valid law or sentence.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I254-002",
+    "event_date": "1997-05-06",
+    "publication_date": "1997-05-06",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Difficulties in the peace process",
+    "summary": "Evening news topic located in Vanderbilt index.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-5",
+    "notes": "Editorial paraphrase, not authenticated headline; original broadcast and duration not verified.",
+    "language": "English",
+    "status": "Catalogue lead; playback pending"
+  },
+  {
+    "id": "I254-007",
+    "event_date": "1997-05-06",
+    "publication_date": "1997-05-07",
+    "source": "Associated Press / Washington Post",
+    "kind": "Wire article",
+    "title": "Weizman and Arafat discuss security cooperation",
+    "summary": "AP reports the two leaders met; Weizman described planned restoration of security contacts, while Arafat gave a more general commitment.",
+    "url": "https://www.washingtonpost.com/archive/national/1997/05/07/weizman-arafat-discuss-security-issues/85bcf2c6-884c-4e91-8cc3-e60b3a59348e/",
+    "notes": "Publication follows event by one day; no signed agreement or implementation established.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I254-008",
+    "event_date": "1997-05-07",
+    "publication_date": "1997-05-31",
+    "source": "UN DPR / press digest",
+    "kind": "Press digest",
+    "title": "German foreign minister rejects settlement policy",
+    "summary": "Klaus Kinkel reportedly reaffirmed support for the peace process while opposing settlement policy.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207726/",
+    "notes": "Indexed excerpt; original dispatch not retrieved.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I254-003",
+    "event_date": "1997-05-10",
+    "publication_date": "1997-05-10",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Arafat and Mubarak",
+    "summary": "Evening news topic located in Vanderbilt index.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-5",
+    "notes": "Editorial paraphrase, not authenticated headline; original broadcast and duration not verified.",
+    "language": "English",
+    "status": "Catalogue lead; playback pending"
+  },
+  {
+    "id": "I254-004",
+    "event_date": "1997-05-13",
+    "publication_date": "1997-05-13",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "American role in peace negotiations",
+    "summary": "Evening news topic located in Vanderbilt index.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-5",
+    "notes": "Editorial paraphrase, not authenticated headline; original broadcast and duration not verified.",
+    "language": "English",
+    "status": "Catalogue lead; playback pending"
+  },
+  {
     "event_date": "1997-05-14",
     "publication_date": "1997-06-26",
     "source": "UN Secretary-General",
@@ -1129,6 +1220,19 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I71-005"
+  },
+  {
+    "id": "I254-005",
+    "event_date": "1997-05-16",
+    "publication_date": "1997-05-16",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East peace talks",
+    "summary": "Evening news topic located in Vanderbilt index.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-5",
+    "notes": "Editorial paraphrase, not authenticated headline; original broadcast and duration not verified.",
+    "language": "English",
+    "status": "Catalogue lead; playback pending"
   },
   {
     "event_date": "1997-05-21",
@@ -1157,6 +1261,19 @@
     "id": "I71-021"
   },
   {
+    "id": "I254-009",
+    "event_date": "1997-05-21",
+    "publication_date": "1997-05-21",
+    "source": "Amnesty International",
+    "kind": "Human rights alert",
+    "title": "Amnesty raises concern over suspected land-sale reprisals",
+    "summary": "Amnesty records killings and a disappearance after the ministerial announcement, noting security service denials.",
+    "url": "https://www.amnesty.org/en/documents/mde15/024/1997/en/",
+    "notes": "Responsibility not independently established; separate index lists May 22: https://www.amnesty.org/ar/wp-content/uploads/2021/06/doc340061997en.pdf#page=22.",
+    "language": "English",
+    "status": "Contemporary NGO alert; allegations and denials distinguished"
+  },
+  {
     "event_date": "1997-05-27",
     "publication_date": "1997-05-27",
     "source": "ABC News",
@@ -1168,6 +1285,19 @@
     "language": "English",
     "status": "Catalogue excerpt checked",
     "id": "I71-022"
+  },
+  {
+    "id": "I254-010",
+    "event_date": "1997-05-30",
+    "publication_date": "1997-05-31",
+    "source": "Reuters via UN DPR",
+    "kind": "Press digest",
+    "title": "Kahalani criticizes Oslo agreement",
+    "summary": "Public security minister reportedly described the agreement as a fundamental error and questioned implementation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207726/",
+    "notes": "Original Israel Radio recording and Hebrew text pending.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
     "event_date": "1997-06-04",
@@ -1183,6 +1313,19 @@
     "id": "I71-006"
   },
   {
+    "id": "I254-011",
+    "event_date": "1997-06-05",
+    "publication_date": "1997-06-05",
+    "source": "US Congress",
+    "kind": "Introduced resolution",
+    "title": "H.Con.Res.93 introduced concerning Palestinian land sales",
+    "summary": "House concurrent resolution introduced and referred to International Relations Committee.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-105hconres93ih/html/BILLS-105hconres93ih.htm",
+    "notes": "Introduced text is not enacted law or an independent criminal finding.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
     "event_date": "1997-06-08",
     "publication_date": "1997-06-30",
     "source": "AFP, AP and Reuters via UN DPR",
@@ -1194,6 +1337,32 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I71-007"
+  },
+  {
+    "id": "I254-012",
+    "event_date": "1997-06-11",
+    "publication_date": "1997-06-11",
+    "source": "US Congress",
+    "kind": "Legislative proceedings",
+    "title": "House debates condemnation of threatened death penalty for land sales",
+    "summary": "Congressional Record reproduces Paxon amendment with attributed statements and proposed policy; related language appears in subsequent Senate-referred H.R.1757.",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-1997-06-11/pdf/CREC-1997-06-11-pt1-PgH3670.pdf#page=36",
+    "notes": "PDF indexed text checked, screenshot failed; bill version: https://www.govinfo.gov/content/pkg/BILLS-105hr1757rfs/html/BILLS-105hr1757rfs.htm; legislative allegations not judicial findings.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I254-013",
+    "event_date": "1997-06-16",
+    "publication_date": "1997-06-30",
+    "source": "UN Secretary-General / DPR",
+    "kind": "Official statement reproduction",
+    "title": "UN special envoy mission called off",
+    "summary": "UN bulletin reproduces announcement concerning proposed Prendergast mission and cancellation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196242/",
+    "notes": "Report A/ES-10/6 explains limits on mission scope; verify original SG/SM/6260 separately.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
     "event_date": "1997-06-17",
@@ -1209,6 +1378,19 @@
     "id": "I71-008"
   },
   {
+    "id": "I254-014",
+    "event_date": "1997-06-20",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Jerusalem peace protests and Hebron unrest",
+    "summary": "AP metadata describes contemporary footage and English remarks by Ahmad Qrei.",
+    "url": "https://www.youtube.com/watch?v=suxRwAFty1o",
+    "notes": "Edited footage; duration 2:38 per description; playback not verified.",
+    "language": "English",
+    "status": "Catalogue lead; playback pending"
+  },
+  {
     "event_date": "1997-06-26",
     "publication_date": "1997-06-26",
     "source": "UN Secretary-General",
@@ -1220,6 +1402,32 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I71-009"
+  },
+  {
+    "id": "I254-015",
+    "event_date": "1997-06-29",
+    "publication_date": "1997-06-30",
+    "source": "Reuters and Haaretz via UN DPR",
+    "kind": "Press digest",
+    "title": "Israel criticizes Secretary-General report",
+    "summary": "Israeli Foreign Ministry reportedly rejected the approach and urged direct negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209362/",
+    "notes": "Original government release and wire dispatch not recovered.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I254-016",
+    "event_date": "1997-06-30",
+    "publication_date": "1997-06-30",
+    "source": "Reuters via UN DPR",
+    "kind": "Press digest",
+    "title": "Cairo gathering on Jerusalem",
+    "summary": "Arab and Muslim officials criticized Israeli Jerusalem policy at a gathering organized by regional organizations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209362/",
+    "notes": "Attributed statements; original communique and attendance list pending.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
     "event_date": "1997-07-09",
