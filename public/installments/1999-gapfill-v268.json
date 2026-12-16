@@ -1,0 +1,264 @@
+{
+  "edition": "2.68",
+  "parent": "2.67",
+  "scope": "July–August 1999 selective gap fill",
+  "records": [
+    {
+      "id": "I267-001",
+      "event_date": "1999-07-01",
+      "publication_date": "1999-07-01",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Clinton and Mubarak press conference",
+      "summary": "CNN special listed with a 45-minute catalogue interval.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-7",
+      "notes": "Conflict relevance requires checking the actual discussion; not an authenticated on-air headline. Playback unverified; acquisition lead.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-002",
+      "event_date": "1999-07-02",
+      "publication_date": "1999-07-31",
+      "source": "UN DPR via AFP",
+      "kind": "Secondary press digest",
+      "title": "Palestinian committee appeals to Thailand on settlement labour",
+      "summary": "The committee asked Thailand to intervene concerning its nationals employed in settlement construction.",
+      "url": "https://www.un.org/unispal/document/auto-insert-198679/",
+      "notes": "Attributed advocacy; original letter and AFP dispatch not recovered. Digest date month-end convention.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-003",
+      "event_date": "1999-07-04",
+      "publication_date": "1999-07-31",
+      "source": "UN DPR via AFP",
+      "kind": "Secondary press digest",
+      "title": "Ras al-Amud construction reported",
+      "summary": "AFP reported the start of work on a planned housing development.",
+      "url": "https://www.un.org/unispal/document/auto-insert-198679/",
+      "notes": "Original planning authorization and land registry outstanding. Digest date month-end convention.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-004",
+      "event_date": "1999-07-05",
+      "publication_date": "1999-07-31",
+      "source": "UN DPR via AFP",
+      "kind": "Secondary press digest",
+      "title": "Cairo Arab–Israeli civil society meeting",
+      "summary": "A peace alliance convened activists and urged renewed negotiations.",
+      "url": "https://www.un.org/unispal/document/auto-insert-198679/",
+      "notes": "Organizational statement, original communique outstanding. Digest date month-end convention.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-005",
+      "event_date": "1999-07-09",
+      "publication_date": "1999-07-31",
+      "source": "UN DPR via AFP / AP / Reuters / Jerusalem Post",
+      "kind": "Secondary press digest",
+      "title": "Barak and Mubarak discuss Wye timetable",
+      "summary": "Barak explored linking redeployments to permanent-status negotiations; Erekat rejected changes to Wye.",
+      "url": "https://www.un.org/unispal/document/auto-insert-198679/",
+      "notes": "Positions attributed to participants and an aide; not agreed terms. Digest date month-end convention.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-006",
+      "event_date": "1999-07-15",
+      "publication_date": "1999-07-15",
+      "source": "Conference of High Contracting Parties / Switzerland",
+      "kind": "Official statement",
+      "title": "Fourth Geneva Convention conference in Geneva",
+      "summary": "Participating states reaffirmed applicability to occupied Palestinian territory including East Jerusalem, and adjourned subject to further consultation.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194091/",
+      "notes": "Statement of participating states, not unanimous treaty-party vote or individual violation adjudication. Contemporary Swiss reporting: https://www.swissinfo.ch/eng/history/geneva-conference-approves-resolution-on-israeli-occupied-territories/1343438; Israeli objection reported in February: https://www.jta.org/1999/02/10/lifestyle/israel-vowing-to-boycott-geneva-convention-meeting",
+      "language": "English (published text or translation)",
+      "status": "Indexed official statement checked"
+    },
+    {
+      "id": "I267-007",
+      "event_date": "1999-07-16",
+      "publication_date": "1999-07-16",
+      "source": "US State Department",
+      "kind": "Official catalogue",
+      "title": "Albright and Barak press availability",
+      "summary": "State Department index lists remarks at Albright’s home in Washington.",
+      "url": "https://1997-2001.state.gov/regions/nea/99peace.html",
+      "notes": "Full transcript and original recording not recovered; catalogue lead only.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-008",
+      "event_date": "1999-07-20",
+      "publication_date": "1999-07-20",
+      "source": "US State Department",
+      "kind": "Official catalogue",
+      "title": "Albright remarks on Barak visit",
+      "summary": "State Department index lists remarks on the visit.",
+      "url": "https://1997-2001.state.gov/regions/nea/99peace.html",
+      "notes": "Full text not recovered; catalogue lead only.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-009",
+      "event_date": "1999-07-27",
+      "publication_date": "1999-07-27",
+      "source": "Washington Post",
+      "kind": "News article",
+      "title": "Still Smiling, Arafat, Barak Face Differences",
+      "summary": "Contemporary reporting describes disagreement on when West Bank redeployment should occur and Palestinian demands to implement other Wye commitments.",
+      "url": "https://www.washingtonpost.com/archive/politics/1999/07/28/still-smiling-arafat-barak-face-differences/618b842b-a562-469e-9081-b78a2f9872b0/",
+      "notes": "Publisher display date July 27; URL July 28. Original print date unverified. Barak statement reproduced at https://jewishvirtuallibrary.org/jsource/Peace/barak_72799.html",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher text checked"
+    },
+    {
+      "id": "I267-010",
+      "event_date": "1999-08-08",
+      "publication_date": "1999-08-09",
+      "source": "The Irish Times",
+      "kind": "News article",
+      "title": "Arafat agrees to Wye delay, but disputes over timetable remain",
+      "summary": "Arafat reportedly accepted a short delay while insisting on the substance of the agreement.",
+      "url": "https://www.irishtimes.com/news/arafat-agrees-to-wye-delay-but-disputes-over-timetable-remain-1.214837",
+      "notes": "Publication August 9; reported remarks previous day. No mutual revised schedule established.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher text checked"
+    },
+    {
+      "id": "I267-011",
+      "event_date": "1999-08-11",
+      "publication_date": "1999-08-12",
+      "source": "UPI",
+      "kind": "Wire report",
+      "title": "Israelis: Arafat, Barak meet next week",
+      "summary": "UPI described an inconclusive negotiator meeting and conflicting expectations for a summit.",
+      "url": "https://www.upi.com/Archives/1999/08/12/Israelis-Arafat-Barak-meet-next-week/7758934430400/",
+      "notes": "Summit forecast, not proof it occurred; headline dated August 12; meeting previous evening.",
+      "language": "English (published text or translation)",
+      "status": "Indexed publisher text checked"
+    },
+    {
+      "id": "I267-012",
+      "event_date": "1999-08-11",
+      "publication_date": "1999-08-31",
+      "source": "UN DPR via AFP / AP / Jerusalem Post",
+      "kind": "Secondary press digest",
+      "title": "Wye subsidiary issues discussed",
+      "summary": "Reports described movement on passage arrangements and port planning, but a dispute over redeployment persisted.",
+      "url": "https://www.un.org/unispal/document/auto-insert-195026/",
+      "notes": "Reported negotiating progress, not operational opening or construction. Original dispatches not recovered.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-013",
+      "event_date": "1999-08-16",
+      "publication_date": "1999-08-16",
+      "source": "US State Department",
+      "kind": "Official catalogue",
+      "title": "Albright and Pickering address Seeds of Peace",
+      "summary": "Official index lists two remarks to the youth peace initiative on this date.",
+      "url": "https://1997-2001.state.gov/regions/nea/99peace.html",
+      "notes": "Grouped acquisition lead; original wording and recording pending.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I267-014",
+      "event_date": "1999-08-27",
+      "publication_date": "1999-08-27",
+      "source": "US State Department",
+      "kind": "Official catalogue",
+      "title": "Albright and Abu Mazen meeting in Washington",
+      "summary": "Official archive indexes remarks following their meeting.",
+      "url": "https://1997-2001.state.gov/regions/nea/99peace.html",
+      "notes": "Abu Mazen is Mahmoud Abbas; no transcript or playback recovered here.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-278",
+        "title": "The journeys, and deeds of Jesus, and scriptoral index on a new map of Palestine",
+        "period": "Ancient geography as reconstructed in 1881",
+        "created": "1881",
+        "source": "Andrew Pearce Stout / Strobridge Lithographing Co / Library of Congress",
+        "url": "https://www.loc.gov/item/2009579464/",
+        "classification": "Retrospective religious-historical cartography; indexed catalogue",
+        "summary": "A nineteenth-century map with religious-historical subject indexing. Its depicted journeys are a reconstruction, not contemporary evidence of ancient borders.",
+        "uncertainty": "Map image and legend not inspected; compare against archaeology and historical texts, not a sovereignty or ownership record.",
+        "rights": "LOC Geography and Map Division general free-use statement unless item-specific advisory; credit LOC; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-424",
+        "title": "Barak on proposed negotiating timeframe",
+        "date": "1999-07-19",
+        "source": "White House",
+        "url": "https://clintonwhitehouse6.archives.gov/1999/07/1999-07-19-press-conference-of-president-clinton-and-pm-barak-of-israel.html",
+        "classification": "Published original English transcript checked",
+        "quote": "I would suggest a kind of framework of about 15 months",
+        "language": "English",
+        "summary": "Barak offered a time horizon for assessing progress across regional negotiations, not a binding deadline.",
+        "uncertainty": "Recording alignment not checked; not evidence of mutual acceptance or implementation."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-428",
+        "title": "Audio Recording of President Clinton’s Remarks at a Dinner for Prime Minister Ehud Barak of Israel",
+        "date": "1999-07-18",
+        "publication_date": "Digital release date not established",
+        "source": "WHCA / Clinton Presidential Library",
+        "url": "https://clinton.presidentiallibraries.us/items/show/117565",
+        "classification": "Indexed item catalogue checked; original cassette digitized",
+        "summary": "Official recording of the dinner remarks. Not a recording of private negotiations.",
+        "language": "English catalogue; recording language alignment pending",
+        "duration": "17 minutes (catalogue)",
+        "rights": "Item-level reuse terms not verified; link only",
+        "uncertainty": "Playback and completeness not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-543",
+        "title": "Fourth Geneva Convention applicability versus objection to the conference",
+        "date": "1999-07-15",
+        "url": "https://www.un.org/unispal/document/auto-insert-194091/",
+        "classification": "Preliminary comparative study",
+        "summary": "The participating states reaffirmed treaty applicability. The statement addresses humanitarian law, not sovereign title or individual adjudication.",
+        "support": "https://www.un.org/unispal/document/auto-insert-194091/ ; https://www.swissinfo.ch/eng/history/geneva-conference-approves-resolution-on-israeli-occupied-territories/1343438",
+        "counterevidence": "Israel’s government had objected to the conference as politically motivated (reported by JTA): https://www.jta.org/1999/02/10/lifestyle/israel-vowing-to-boycott-geneva-convention-meeting . Procedural objections do not themselves rebut treaty applicability. Compare the treaty text, relevant jurisprudence and Israel’s legal position separately.",
+        "uncertainty": "Original Israeli diplomatic note, participant list, voting procedures and detailed application to individual incidents pending."
+      },
+      {
+        "id": "CASE-544",
+        "title": "Proposed Wye rescheduling versus accepted implementation terms",
+        "date": "1999-08-12",
+        "url": "https://www.irishtimes.com/news/arafat-agrees-to-wye-delay-but-disputes-over-timetable-remain-1.214837",
+        "classification": "Preliminary comparative study",
+        "summary": "Distinguish political willingness to delay from agreement on specific dates, scope and actual transfer.",
+        "support": "https://jewishvirtuallibrary.org/jsource/Peace/barak_72799.html ; https://clintonwhitehouse6.archives.gov/1999/07/1999-07-19-press-conference-of-president-clinton-and-pm-barak-of-israel.html",
+        "counterevidence": "https://www.irishtimes.com/news/arafat-agrees-to-wye-delay-but-disputes-over-timetable-remain-1.214837 ; https://www.upi.com/Archives/1999/08/12/Israelis-Arafat-Barak-meet-next-week/7758934430400/ . Palestinian insistence on exact implementation and unresolved schedule challenge any claim that a new timetable had already been agreed.",
+        "uncertainty": "Original negotiating minutes, later signed memorandum and implementation maps require comparison."
+      }
+    ]
+  },
+  "limitations": [
+    "Selective July–August 1999 gap fill. UN monthly digest and July Vanderbilt direct retrieval failed; indexed excerpts used. July 1 CNN special is an acquisition lead, not verified conflict coverage. August index retrieved in excerpt but no new conflict-specific ABC/NBC/Fox entry established.",
+    "Original wires, Arabic/Hebrew texts, AV playback and map image remain outstanding. July digest publication dates use month-end convention; dates for catalogue entries denote event/broadcast dates, not modern digitization.",
+    "New map selected outside main chronological scope; final printable edition and complete daily audit pending."
+  ]
+}
