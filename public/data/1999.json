@@ -988,6 +988,19 @@
     "status": "Headline checked"
   },
   {
+    "id": "I266-004",
+    "event_date": "1999-05-17",
+    "publication_date": "1999-05-17",
+    "source": "White House",
+    "kind": "Official statement",
+    "title": "Statement by the President on Israeli elections",
+    "summary": "Clinton congratulated Barak and reaffirmed US support for Israel and efforts toward regional peace.",
+    "url": "https://clintonwhitehouse6.archives.gov/1999/05/1999-05-17-statement-by-the-president-on-israeli-elections.html",
+    "notes": "Original release dated May 17; political assessment, not evidence of subsequent implementation.",
+    "language": "English (published text or translation)",
+    "status": "Original published text checked"
+  },
+  {
     "id": "I77-006",
     "event_date": "1999-05-17",
     "publication_date": "1999",
@@ -1053,45 +1066,6 @@
     "status": "Headline checked"
   },
   {
-    "id": "I266-004",
-    "event_date": "1999-05-17",
-    "publication_date": "1999-05-17",
-    "source": "White House",
-    "kind": "Official statement",
-    "title": "Statement by the President on Israeli elections",
-    "summary": "Clinton congratulated Barak and reaffirmed US support for Israel and efforts toward regional peace.",
-    "url": "https://clintonwhitehouse6.archives.gov/1999/05/1999-05-17-statement-by-the-president-on-israeli-elections.html",
-    "notes": "Original release dated May 17; political assessment, not evidence of subsequent implementation.",
-    "language": "English (published text or translation)",
-    "status": "Original published text checked"
-  },
-  {
-    "id": "I77-007",
-    "event_date": "1999-05-18",
-    "publication_date": "1999-05-18",
-    "source": "NBC News",
-    "kind": "Broadcast catalogue",
-    "title": "Israel / Barak",
-    "summary": "Vanderbilt programme catalogue entry; no independent account of underlying event.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-5",
-    "notes": "Indexed catalogue label; item 9; not authenticated on-air headline; playback unverified.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending"
-  },
-  {
-    "id": "R08-035",
-    "event_date": "1999-05-18",
-    "publication_date": "1999-05-18",
-    "source": "CNN",
-    "kind": "Broadcast catalog",
-    "title": "Israeli election follow-up",
-    "summary": "Archive lists coverage of this topic.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-5",
-    "notes": "Vanderbilt evening news item(s) 2; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
-    "language": "English",
-    "status": "Catalog checked"
-  },
-  {
     "id": "I266-005",
     "event_date": "1999-05-18",
     "publication_date": "1999-05-18",
@@ -1129,6 +1103,32 @@
     "notes": "Digitized print archive cautions about transcription errors.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I77-007",
+    "event_date": "1999-05-18",
+    "publication_date": "1999-05-18",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Barak",
+    "summary": "Vanderbilt programme catalogue entry; no independent account of underlying event.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-5",
+    "notes": "Indexed catalogue label; item 9; not authenticated on-air headline; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "R08-035",
+    "event_date": "1999-05-18",
+    "publication_date": "1999-05-18",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Israeli election follow-up",
+    "summary": "Archive lists coverage of this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-5",
+    "notes": "Vanderbilt evening news item(s) 2; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
+    "language": "English",
+    "status": "Catalog checked"
   },
   {
     "id": "I266-008",
@@ -1300,19 +1300,6 @@
     "status": "Indexed source text/metadata checked; underlying audit pending"
   },
   {
-    "id": "I77-013",
-    "event_date": "1999-07-01",
-    "publication_date": "1999-07-31",
-    "source": "UN DPR via Reuters",
-    "kind": "Press digest",
-    "title": "Portugal announces planned diplomatic mission",
-    "summary": "Portuguese foreign minister announced prospective mission and restoration assistance agreement.",
-    "url": "https://www.un.org/unispal/document/auto-insert-198679/",
-    "notes": "Contemporary secondary reproduction; original dispatch not retrieved.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending"
-  },
-  {
     "id": "I267-001",
     "event_date": "1999-07-01",
     "publication_date": "1999-07-01",
@@ -1324,6 +1311,19 @@
     "notes": "Conflict relevance requires checking the actual discussion; not an authenticated on-air headline. Playback unverified; acquisition lead.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I77-013",
+    "event_date": "1999-07-01",
+    "publication_date": "1999-07-31",
+    "source": "UN DPR via Reuters",
+    "kind": "Press digest",
+    "title": "Portugal announces planned diplomatic mission",
+    "summary": "Portuguese foreign minister announced prospective mission and restoration assistance agreement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198679/",
+    "notes": "Contemporary secondary reproduction; original dispatch not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending"
   },
   {
     "id": "I267-002",
@@ -1443,6 +1443,19 @@
     "status": "Indexed source text/metadata checked; underlying audit pending"
   },
   {
+    "id": "I267-006",
+    "event_date": "1999-07-15",
+    "publication_date": "1999-07-15",
+    "source": "Conference of High Contracting Parties / Switzerland",
+    "kind": "Official statement",
+    "title": "Fourth Geneva Convention conference in Geneva",
+    "summary": "Participating states reaffirmed applicability to occupied Palestinian territory including East Jerusalem, and adjourned subject to further consultation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194091/",
+    "notes": "Statement of participating states, not unanimous treaty-party vote or individual violation adjudication. Contemporary Swiss reporting: https://www.swissinfo.ch/eng/history/geneva-conference-approves-resolution-on-israeli-occupied-territories/1343438; Israeli objection reported in February: https://www.jta.org/1999/02/10/lifestyle/israel-vowing-to-boycott-geneva-convention-meeting",
+    "language": "English (published text or translation)",
+    "status": "Indexed official statement checked"
+  },
+  {
     "id": "I77-019",
     "event_date": "1999-07-15",
     "publication_date": "1999-07-15",
@@ -1493,19 +1506,6 @@
     "notes": "Indexed special listing; not on-air headline; playback unverified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
-  },
-  {
-    "id": "I267-006",
-    "event_date": "1999-07-15",
-    "publication_date": "1999-07-15",
-    "source": "Conference of High Contracting Parties / Switzerland",
-    "kind": "Official statement",
-    "title": "Fourth Geneva Convention conference in Geneva",
-    "summary": "Participating states reaffirmed applicability to occupied Palestinian territory including East Jerusalem, and adjourned subject to further consultation.",
-    "url": "https://www.un.org/unispal/document/auto-insert-194091/",
-    "notes": "Statement of participating states, not unanimous treaty-party vote or individual violation adjudication. Contemporary Swiss reporting: https://www.swissinfo.ch/eng/history/geneva-conference-approves-resolution-on-israeli-occupied-territories/1343438; Israeli objection reported in February: https://www.jta.org/1999/02/10/lifestyle/israel-vowing-to-boycott-geneva-convention-meeting",
-    "language": "English (published text or translation)",
-    "status": "Indexed official statement checked"
   },
   {
     "id": "I267-007",
@@ -1586,19 +1586,6 @@
     "status": "Indexed source text or catalogue checked; underlying audit pending"
   },
   {
-    "id": "I77-027",
-    "event_date": "1999-07-27",
-    "publication_date": "2015-07-21",
-    "source": "AP Archive",
-    "kind": "Edited news footage",
-    "title": "ISRAEL: EREZ: PM BARAK MEETS ARAFAT FOR SECOND TIME",
-    "summary": "Publisher description reports a second meeting and continuing disagreement over Wye timing.",
-    "url": "https://www.youtube.com/watch?v=U0bzfxB9rm8",
-    "notes": "Publisher description only; duration and playback unverified.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending"
-  },
-  {
     "id": "I267-009",
     "event_date": "1999-07-27",
     "publication_date": "1999-07-27",
@@ -1610,6 +1597,19 @@
     "notes": "Publisher display date July 27; URL July 28. Original print date unverified. Barak statement reproduced at https://jewishvirtuallibrary.org/jsource/Peace/barak_72799.html",
     "language": "English (published text or translation)",
     "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "I77-027",
+    "event_date": "1999-07-27",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Edited news footage",
+    "title": "ISRAEL: EREZ: PM BARAK MEETS ARAFAT FOR SECOND TIME",
+    "summary": "Publisher description reports a second meeting and continuing disagreement over Wye timing.",
+    "url": "https://www.youtube.com/watch?v=U0bzfxB9rm8",
+    "notes": "Publisher description only; duration and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending"
   },
   {
     "id": "I77-028",
@@ -1664,19 +1664,6 @@
     "status": "Source evidence as described; underlying factual audit pending"
   },
   {
-    "id": "I78-003",
-    "event_date": "1999-08-11",
-    "publication_date": "1999-08-31",
-    "source": "UN DPR via Arab Press, Haaretz, Jerusalem Post",
-    "kind": "Press digest",
-    "title": "Home demolitions reported in Walajeh",
-    "summary": "Digest describes home demolitions and protests; orders and ownership documents not acquired.",
-    "url": "https://www.un.org/unispal/document/auto-insert-195026/",
-    "notes": "Contemporary secondary reproduction; original dispatch not retrieved; indexed excerpt checked.",
-    "language": "English (publisher text or translation)",
-    "status": "Source evidence as described; underlying factual audit pending"
-  },
-  {
     "id": "I267-011",
     "event_date": "1999-08-11",
     "publication_date": "1999-08-12",
@@ -1701,6 +1688,19 @@
     "notes": "Reported negotiating progress, not operational opening or construction. Original dispatches not recovered.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I78-003",
+    "event_date": "1999-08-11",
+    "publication_date": "1999-08-31",
+    "source": "UN DPR via Arab Press, Haaretz, Jerusalem Post",
+    "kind": "Press digest",
+    "title": "Home demolitions reported in Walajeh",
+    "summary": "Digest describes home demolitions and protests; orders and ownership documents not acquired.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195026/",
+    "notes": "Contemporary secondary reproduction; original dispatch not retrieved; indexed excerpt checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Source evidence as described; underlying factual audit pending"
   },
   {
     "id": "I267-013",
@@ -1792,6 +1792,19 @@
     "notes": "Vanderbilt evening news item(s) 5; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I268-001",
+    "event_date": "1999-09-04",
+    "publication_date": "1999-09-04",
+    "source": "US Department of State",
+    "kind": "Published official transcript",
+    "title": "Albright and Arafat press statements in Gaza",
+    "summary": "Both announce agreement to implement Wye and anticipate signing in Egypt.",
+    "url": "https://1997-2001.state.gov/statements/1999/990904.html",
+    "notes": "Indexed transcript date is September 4 but both speakers refer to signing tomorrow; signed memorandum establishes September 4. Actual press-event date unresolved.",
+    "language": "English; Arafat in Arabic with published English translation",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
   },
   {
     "id": "I78-005",
@@ -1911,6 +1924,32 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I268-002",
+    "event_date": "1999-09-08",
+    "publication_date": "1999-09-08",
+    "source": "CNN",
+    "kind": "Interview transcript",
+    "title": "Albright interview with Andrea Koppel",
+    "summary": "Albright describes the renewed Israeli-Palestinian negotiating relationship and outstanding permanent-status issues; Koppel challenges whether the agreement will be implemented.",
+    "url": "https://1997-2001.state.gov/statements/1999/990908.html",
+    "notes": "State Department transcript indexed; direct retrieval returned forbidden. Assessment attributed to Albright; broadcast playback unverified.",
+    "language": "English",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I268-003",
+    "event_date": "1999-09-09",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "GAZA: YASSER ARAFAT RETURNS FROM LIBYA TRIP",
+    "summary": "AP describes Arafat welcoming prisoner release and calling for adherence to the revised schedule.",
+    "url": "https://www.youtube.com/watch?v=5Yo3qa8gqdA",
+    "notes": "Catalogue reports 199 releases versus the planned 200; independent roster not recovered. Edited footage, not full statement; playback unverified.",
+    "language": "Arabic with AP English translation",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I78-006",
     "event_date": "1999-09-09",
     "publication_date": "unknown (page displays 1999-09-04)",
@@ -2002,6 +2041,58 @@
     "status": "Source evidence as described; underlying factual audit pending"
   },
   {
+    "id": "I268-004",
+    "event_date": "1999-09-18",
+    "publication_date": "1999-09-18",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Pope / Middle East Pilgrimage",
+    "summary": "Catalogue lists a segment on a prospective papal pilgrimage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-9",
+    "notes": "Indexed catalogue label; specific Israel/Palestine content not established; contextual acquisition lead only.",
+    "language": "English catalogue",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I268-005",
+    "event_date": "1999-09-22",
+    "publication_date": "1999-09-22",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Jordan / Hamas Crackdown",
+    "summary": "Evening news catalogue includes a segment on Jordanian action against Hamas.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-9",
+    "notes": "Indexed catalogue label; full segment and details not verified.",
+    "language": "English catalogue",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I268-006",
+    "event_date": "1999-09-22",
+    "publication_date": "1999-09-22",
+    "source": "ILO / UN",
+    "kind": "Institutional report excerpt",
+    "title": "Situation of Arab workers of the occupied Arab territories",
+    "summary": "ILO memorandum describes employment challenges related to closures despite indicators of improvement.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-187476",
+    "notes": "Document E/CN.4/Sub.2/1999/24; indexed excerpt only; source includes Israeli and Palestinian institutions and labour organizations. Findings attributed to ILO.",
+    "language": "English published text",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I268-007",
+    "event_date": "1999-09-23",
+    "publication_date": "1999-09-23",
+    "source": "United Nations General Assembly",
+    "kind": "Official meeting record excerpt",
+    "title": "Arafat statement in the General Assembly general debate",
+    "summary": "Official meeting record identifies Arafat as PLO Executive Committee chairman and Palestinian Authority president and records his address.",
+    "url": "https://www.un.org/unispal/document/auto-insert-188874/",
+    "notes": "A/54/PV.10; indexed excerpts confirm address, not complete speech or original language recording.",
+    "language": "English published record",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I78-009",
     "event_date": "1999-09-23",
     "publication_date": "1999-09-23",
@@ -2041,6 +2132,19 @@
     "status": "Source evidence as described; underlying factual audit pending"
   },
   {
+    "id": "I268-008",
+    "event_date": "1999-10-01",
+    "publication_date": "1999-09-04",
+    "source": "Israel and PLO / US State Department",
+    "kind": "Agreement milestone (scheduled)",
+    "title": "Scheduled start of southern safe passage",
+    "summary": "The agreement specified October 1 as the intended start; actual opening October 25.",
+    "url": "https://2001-2009.state.gov/p/nea/rls/22696.htm",
+    "notes": "This is a scheduled milestone, not proof of implementation. State Department copy posted July 2003.",
+    "language": "English agreement reproduction",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R08-069",
     "event_date": "1999-10-05",
     "publication_date": "",
@@ -2065,6 +2169,19 @@
     "notes": "Later event described on page dated September 4; actual update date unknown.",
     "language": "English (publisher text or translation)",
     "status": "Source evidence as described; underlying factual audit pending"
+  },
+  {
+    "id": "I268-009",
+    "event_date": "1999-10-18",
+    "publication_date": "1999-10-31",
+    "source": "UN DPR via AFP and Reuters",
+    "kind": "Secondary press digest",
+    "title": "Deir Balut land seizure protest",
+    "summary": "Digest reports Palestinian protest over military land requisition and an Israeli explanation that the installation was temporary.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202025/",
+    "notes": "Original wire dispatches, requisition order and land records not recovered; competing accounts attributed.",
+    "language": "English digest",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
   },
   {
     "id": "I78-013",
@@ -2156,6 +2273,19 @@
     "notes": "Vanderbilt indexed programme item 12; direct monthly index failed; not authenticated on-air headline or playback.",
     "language": "English (publisher text or translation)",
     "status": "Source evidence as described; underlying factual audit pending"
+  },
+  {
+    "id": "I268-010",
+    "event_date": "1999-10-31",
+    "publication_date": "2013",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Retrospective implementation chronology",
+    "title": "Reported reopening of Shuhada Street in Hebron",
+    "summary": "Israeli government chronology lists October 31 as reopening date, one day after the scheduled target.",
+    "url": "https://www.gov.il/en/pages/israel-palestinian-negotiations",
+    "notes": "Retrospective official account; extent of access and independent corroboration require checking. Publication day not established; year only should be used.",
+    "language": "English",
+    "status": "Indexed text or catalogue checked; underlying audit pending"
   },
   {
     "id": "I78-017",
