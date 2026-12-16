@@ -2509,6 +2509,19 @@
     "status": "Indexed catalogue checked; original broadcast not viewed"
   },
   {
+    "id": "I263-001",
+    "event_date": "1998-11-02",
+    "publication_date": "1998-10-23",
+    "source": "Israel / PLO agreement",
+    "kind": "Primary document",
+    "title": "Wye memorandum effective date",
+    "summary": "The signed text specifies entry into force ten days after signature; the attached implementation schedule begins on that date.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204357",
+    "notes": "Calculated from October 23 signature; not evidence of actual compliance.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I75-032",
     "event_date": "1998-11-07",
     "publication_date": "1998-11-07",
@@ -2585,6 +2598,19 @@
     "notes": "Vanderbilt indexed programme item 12; label is not an authenticated on-air headline. Segment identifier, duration and playback pending.",
     "language": "English (source text or translation)",
     "status": "Indexed catalog metadata checked; playback pending"
+  },
+  {
+    "id": "I263-002",
+    "event_date": "1998-11-16",
+    "publication_date": "1998-11-30",
+    "source": "AFP / AP / Reuters / Xinhua via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "Netanyahu announces delay in redeployment",
+    "summary": "Netanyahu tied the planned withdrawal to a public retraction of Arafat’s reported remarks. This was an announced position, not a finding of breach.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193262/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I75-007",
@@ -2743,6 +2769,45 @@
     "status": "Indexed catalog metadata checked; playback pending"
   },
   {
+    "id": "I263-003",
+    "event_date": "1998-11-30",
+    "publication_date": "1998-11-30",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Arafat–Clinton meeting and Palestinian donor conference",
+    "summary": "Archive listing identifies coverage of Palestinian assistance or diplomacy.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Evening news item 19; editorial paraphrase of catalogue label; original playback and on-air wording unverified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed catalogue metadata checked; playback pending"
+  },
+  {
+    "id": "I263-004",
+    "event_date": "1998-11-30",
+    "publication_date": "1998-11-30",
+    "source": "CBS News",
+    "kind": "Broadcast catalog",
+    "title": "Palestinian aid and Bush visit",
+    "summary": "Archive listing identifies coverage of Palestinian assistance or diplomacy.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Evening news item 14; editorial paraphrase of catalogue label; original playback and on-air wording unverified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed catalogue metadata checked; playback pending"
+  },
+  {
+    "id": "I263-005",
+    "event_date": "1998-11-30",
+    "publication_date": "1998-11-30",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Clinton speech on Palestinian assistance",
+    "summary": "Archive listing identifies coverage of Palestinian assistance or diplomacy.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Special programme; catalogue interval 09:47:20–09:59:00, duration 11m40s; editorial paraphrase of catalogue label; original playback and on-air wording unverified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed catalogue metadata checked; playback pending"
+  },
+  {
     "id": "I75-015",
     "event_date": "1998-12-02",
     "publication_date": "1998-12-02",
@@ -2754,6 +2819,32 @@
     "notes": "Official vote date and record; resolution publication separate.",
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I263-006",
+    "event_date": "1998-12-03",
+    "publication_date": "1998-12-31",
+    "source": "AFP via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "Permanent-status talks delayed",
+    "summary": "The planned December 2 or 3 negotiations were again postponed, according to AFP.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-007",
+    "event_date": "1998-12-09",
+    "publication_date": "1998-12-31",
+    "source": "AFP / DPA / Reuters via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "Prisoner solidarity protests and civilian harm",
+    "summary": "A Palestinian teenager died during West Bank protests, according to the digest; demonstrations were linked to prisoner demands and the anniversary of the intifada.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I75-016",
@@ -2780,6 +2871,84 @@
     "notes": "Contemporary secondary press reproduction; original dispatch not retrieved. Digest month-end metadata (October page also displays December 2 header).",
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I263-008",
+    "event_date": "1998-12-11",
+    "publication_date": "1998-12-11",
+    "source": "US State Department",
+    "kind": "Primary document",
+    "title": "Albright and Berger briefing before Clinton’s visit",
+    "summary": "Albright urged continued Palestinian security measures and Israeli implementation of the next redeployment stage; discussed procedures for Charter reaffirmation.",
+    "url": "https://1997-2001.state.gov/statements/1998/981211.html",
+    "notes": "Official published transcript; American assessment, not an independent compliance finding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-009",
+    "event_date": "1998-12-12",
+    "publication_date": "1998-12-12",
+    "source": "Applied Research Institute – Jerusalem (ARIJ)",
+    "kind": "Contemporary research report",
+    "title": "Redeployment Map After The First Stage of Wye Memorandum",
+    "summary": "ARIJ estimated transfers smaller than the nominal stage-one targets and criticized territorial fragmentation.",
+    "url": "https://poica.org/1998/12/redeployment-map-after-the-first-stage-of-wye-memorandum/",
+    "notes": "Contemporary Palestinian research institute analysis; map link located but image not retrievable; geographic denominator and independent GIS reconciliation pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-010",
+    "event_date": "1998-12-13",
+    "publication_date": "1998-12-13",
+    "source": "CNN",
+    "kind": "Interview transcript",
+    "title": "Albright interview on CNN Late Edition with Wolf Blitzer",
+    "summary": "Albright rejected the suggestion that Clinton’s Gaza visit amounted to US endorsement of statehood and criticized new conditions on Wye.",
+    "url": "https://1997-2001.state.gov/statements/1998/981213.html",
+    "notes": "State Department release of network interview, not network-hosted footage; playback and completeness pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-011",
+    "event_date": "1998-12-13",
+    "publication_date": "1998-12-13",
+    "source": "American Presidency Project / White House",
+    "kind": "Primary document",
+    "title": "Clinton–Netanyahu Jerusalem news conference",
+    "summary": "Netanyahu asserted Israeli completion of initial commitments and tied further progress to Palestinian compliance.",
+    "url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-binyamin-netanyahu-israel-jerusalem",
+    "notes": "Published transcript; claims attributed to speaker, not independent compliance finding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-012",
+    "event_date": "1998-12-13",
+    "publication_date": "1998-12-14",
+    "source": "Associated Press / The Daily Iowan",
+    "kind": "News article",
+    "title": "Gaza split awaits Clinton as tension-filled visit begins",
+    "summary": "Laura King reported divergent expectations among Gaza residents ahead of Clinton’s visit.",
+    "url": "https://dailyiowan.lib.uiowa.edu/DI/1998/di1998-12-14.pdf#page=9",
+    "notes": "December 14 newspaper issue, page 9A; event on preceding Sunday. Indexed transcription checked; screenshot failed. Published headline not visually authenticated.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-013",
+    "event_date": "1998-12-13",
+    "publication_date": "1998-12-13",
+    "source": "Clinton Presidential Library",
+    "kind": "Audio catalog",
+    "title": "Clinton remarks at dinner hosted by Netanyahu",
+    "summary": "WHCA recording of dinner remarks in Jerusalem; catalogue duration 19 minutes.",
+    "url": "https://clinton.presidentiallibraries.us/items/show/117260",
+    "notes": "Original audio cassette, digitized MP3; archive upload date, playback and rights outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Institutional audio catalogue checked; playback pending"
   },
   {
     "id": "I75-018",
@@ -2847,6 +3016,45 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I263-014",
+    "event_date": "1998-12-15",
+    "publication_date": "1998-12-15",
+    "source": "White House",
+    "kind": "Primary document",
+    "title": "Sandy Berger briefing in Bethlehem",
+    "summary": "Berger described the preceding day’s Charter action as important to implementation, while acknowledging further work was needed.",
+    "url": "https://clintonwhitehouse3.archives.gov/WH/New/mideast/19981215-1330.html",
+    "notes": "Official transcript; diplomatic assessment rather than independent verification.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-015",
+    "event_date": "1998-12-16",
+    "publication_date": "1998-12-31",
+    "source": "AFP / AP / DPA / Reuters via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "Further redeployment postponed",
+    "summary": "Netanyahu reportedly informed the Cabinet that the scheduled December 18 redeployment would not take place, citing Palestinian nonperformance.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-016",
+    "event_date": "1998-12-18",
+    "publication_date": "1998-12-31",
+    "source": "Xinhua via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "EU settlement monitoring report",
+    "summary": "The EU reportedly reiterated its legal objections to settlement activity under the Fourth Geneva Convention; original EU report outstanding.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I75-020",
     "event_date": "1998-12-20",
     "publication_date": "2014–2015 (catalog metadata approximate)",
@@ -2858,6 +3066,32 @@
     "notes": "Retrospective analysis; original cabinet announcement outstanding.",
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I263-017",
+    "event_date": "1998-12-21",
+    "publication_date": "1998-12-31",
+    "source": "DPA via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "Palestinian Council speaker rejects conditions",
+    "summary": "Ahmed Qorei criticized the Israeli conditions and warned against using negotiations for domestic political advantage.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-018",
+    "event_date": "1998-12-22",
+    "publication_date": "1998-12-31",
+    "source": "Reuters via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "Russia urges compliance with Wye",
+    "summary": "Russian Foreign Ministry spokesman expressed concern about the Israeli conditions and called for both parties to abide by the agreement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I75-021",
@@ -2884,5 +3118,31 @@
     "notes": "Contemporary secondary press reproduction; original dispatch not retrieved. Digest month-end metadata (October page also displays December 2 header).",
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I263-019",
+    "event_date": "1998-12-30",
+    "publication_date": "1998-12-31",
+    "source": "BBC via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "Gaza airport security dispute",
+    "summary": "The digest reports Israeli aviation officials threatened closure following a disputed security inspection. Original BBC report and airport records outstanding.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I263-020",
+    "event_date": "1998-12-31",
+    "publication_date": "1998-12-31",
+    "source": "AFP via UN DPR",
+    "kind": "Contemporary press digest",
+    "title": "West Bank settlement tenders reported",
+    "summary": "The digest reports tenders for 1,051 units at Betar Elit and Ofarim; tender publication and construction completion are distinct.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193821/",
+    "notes": "Attributed contemporary media digest, not original dispatch; underlying evidence outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   }
 ]
