@@ -2483,6 +2483,19 @@
     "status": "Text or indexed excerpt checked"
   },
   {
+    "id": "GF252-001",
+    "event_date": "1996-11-15",
+    "publication_date": "1996-11-15",
+    "source": "UN CEIRPP",
+    "kind": "Primary institutional report",
+    "title": "A/51/35 committee report transmitted",
+    "summary": "Committee chair transmitted the annual report to the General Assembly.",
+    "url": "https://www.un.org/unispal/document/auto-insert-183131/",
+    "notes": "Date of transmittal; committee perspective, not judicial determination.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
     "id": "I69-003",
     "event_date": "1996-11-18",
     "publication_date": "1996-11-18",
@@ -2496,6 +2509,19 @@
     "status": "Text or indexed excerpt checked"
   },
   {
+    "id": "GF252-002",
+    "event_date": "1996-11-22",
+    "publication_date": "1996-11-22",
+    "source": "UN Fourth Committee",
+    "kind": "Official summary record",
+    "title": "UNRWA debate and report introduction",
+    "summary": "Commissioner-General Peter Hansen introduced the agency report and described its regional relief mandate.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181695/",
+    "notes": "Summary record rather than a verbatim transcript.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
     "id": "I69-004",
     "event_date": "1996-11-28",
     "publication_date": "2015-07-21",
@@ -2507,6 +2533,71 @@
     "notes": "Publisher description and soundbite transcript checked; playback and original Hebrew unverified.",
     "language": "English (published text or catalogue)",
     "status": "Catalogue checked"
+  },
+  {
+    "id": "GF252-003",
+    "event_date": "1996-11-28",
+    "publication_date": "1996-11-28",
+    "source": "UPI",
+    "kind": "News archive",
+    "title": "Netanyahu: Palestinians stalling accord",
+    "summary": "Netanyahu blamed Palestinian negotiators for delays; Arafat sought outside intervention.",
+    "url": "https://www.upi.com/Archives/1996/11/28/Netanyahu-Palestinians-stalling-accord/2275849157200/",
+    "notes": "Attributions, not proof of responsibility for impasse. Digital archive, print scan not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
+    "id": "GF252-004",
+    "event_date": "1996-11-29",
+    "publication_date": "1996-11-30",
+    "source": "UN DPR",
+    "kind": "Institutional bulletin",
+    "title": "International Day of Solidarity meeting",
+    "summary": "Palestinian observer delivered a message from Arafat at the UN commemoration.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210041/",
+    "notes": "Monthly bulletin; delivery by representative, not a direct address by Arafat.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
+    "id": "GF252-005",
+    "event_date": "1996-12-01",
+    "publication_date": "1996-12-31",
+    "source": "UN DPR / dpa",
+    "kind": "Press digest lead",
+    "title": "Arab League special session on settlements",
+    "summary": "Arab League delegates reportedly urged countries to withhold assistance usable for settlement activity.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209930/",
+    "notes": "Original dispatch and adopted statement not recovered.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed digest checked; original dispatch pending"
+  },
+  {
+    "id": "GF252-006",
+    "event_date": "1996-12-02",
+    "publication_date": "1996-12-31",
+    "source": "UN DPR / AFP",
+    "kind": "Press digest lead",
+    "title": "Chirac and Netanyahu meet at Lisbon summit",
+    "summary": "French president reportedly urged measures to ease tensions and revive negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209930/",
+    "notes": "Original dispatch and French transcript pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed digest checked; original dispatch pending"
+  },
+  {
+    "id": "GF252-007",
+    "event_date": "1996-12-03",
+    "publication_date": "1996-12-31",
+    "source": "UN DPR / AFP",
+    "kind": "Press digest lead",
+    "title": "Palestinian ministry land confiscation estimate reported",
+    "summary": "Palestinian information ministry reportedly estimated confiscation of more than half of West Bank and Gaza land since 1967.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209930/",
+    "notes": "Attributed estimate; methodology, categories, original report and cadastral data not checked. Not a verified ownership statistic.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed digest checked; underlying claim unverified"
   },
   {
     "id": "I69-005",
@@ -2587,6 +2678,19 @@
     "status": "Catalogue checked; playback pending"
   },
   {
+    "id": "GF252-008",
+    "event_date": "1996-12-12",
+    "publication_date": "1996-12-12",
+    "source": "UN General Assembly",
+    "kind": "Official vote record",
+    "title": "Resolution 51/82 on Palestinian self-determination",
+    "summary": "Adopted 159–3–12; the resolution reaffirmed Palestinian self-determination.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-176570",
+    "notes": "Vote is not a determination of individual ownership or final borders.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
     "id": "I69-008",
     "event_date": "1996-12-13",
     "publication_date": "1996-12-13",
@@ -2665,6 +2769,58 @@
     "status": "Catalogue checked; playback pending"
   },
   {
+    "id": "GF252-009",
+    "event_date": "1996-12-17",
+    "publication_date": "1996-12-17",
+    "source": "UPI",
+    "kind": "News archive",
+    "title": "New talks disappoint U.S.",
+    "summary": "Christopher reported disappointing progress on Hebron and expressed concern over settlement policy.",
+    "url": "https://www.upi.com/Archives/1996/12/17/New-talks-disappoint-US/8778850798800/",
+    "notes": "Article date and event date match; digital archive only.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
+    "id": "GF252-010",
+    "event_date": "1996-12-17",
+    "publication_date": "1996-12-17",
+    "source": "The Washington Post",
+    "kind": "News archive",
+    "title": "Israeli government reaction to Clinton settlement criticism",
+    "summary": "Report described official reaction and restatement of Israeli territorial claims.",
+    "url": "https://www.washingtonpost.com/archive/politics/1996/12/18/rebuke-by-clinton-draws-dismay-from-israeli-officials/56822a3f-ad01-4a74-bca1-345c92e64378/",
+    "notes": "Dateline and display date December 17; URL December 18. Print issue date unverified. Editorial paraphrase of headline.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
+    "id": "GF252-013",
+    "event_date": "1996-12-21",
+    "publication_date": "1996-12-21",
+    "source": "NBC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Hebron peace negotiations",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-12",
+    "notes": "Editorial paraphrase of catalogue label; indexed excerpt only; playback and original headline not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed broadcast catalogue checked; playback pending"
+  },
+  {
+    "id": "GF252-014",
+    "event_date": "1996-12-23",
+    "publication_date": "1996-12-23",
+    "source": "CNN",
+    "kind": "Broadcast catalog lead",
+    "title": "Hebron peace negotiations",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-12",
+    "notes": "Editorial paraphrase of catalogue label; indexed excerpt only; playback and original headline not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed broadcast catalogue checked; playback pending"
+  },
+  {
     "id": "I69-019",
     "event_date": "1996-12-24",
     "publication_date": "1996-12-24",
@@ -2691,6 +2847,19 @@
     "status": "Catalogue checked; playback pending"
   },
   {
+    "id": "GF252-011",
+    "event_date": "1996-12-24",
+    "publication_date": "1996-12-24",
+    "source": "UPI",
+    "kind": "News archive",
+    "title": "Netanyahu–Arafat meeting reports progress without agreement",
+    "summary": "Officials described progress, but no agreement had been concluded.",
+    "url": "https://www.upi.com/Archives/1996/12/24/Israeli-and-Palestinian-officials-say-Prime-Minister-Binyamin-Netanyahu/8390851403600/",
+    "notes": "Anonymous claims of progress distinguished from signed agreement.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
     "id": "I69-011",
     "event_date": "1996-12-25",
     "publication_date": "2015-07-21",
@@ -2702,6 +2871,71 @@
     "notes": "Footage dates December 24–25; archive description only.",
     "language": "English (published text or catalogue)",
     "status": "Catalogue checked"
+  },
+  {
+    "id": "GF252-015",
+    "event_date": "1996-12-25",
+    "publication_date": "1996-12-25",
+    "source": "CNN",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian peace negotiations in Hebron",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-12",
+    "notes": "Editorial paraphrase of catalogue label; indexed excerpt only; playback and original headline not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed broadcast catalogue checked; playback pending"
+  },
+  {
+    "id": "GF252-016",
+    "event_date": "1996-12-25",
+    "publication_date": "1996-12-25",
+    "source": "CNN",
+    "kind": "Broadcast catalog lead",
+    "title": "Hebron peace and unrest; Barak interview",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-12",
+    "notes": "Editorial paraphrase of catalogue label; indexed excerpt only; playback and original headline not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed broadcast catalogue checked; playback pending"
+  },
+  {
+    "id": "GF252-012",
+    "event_date": "1996-12-26",
+    "publication_date": "1996-12-27",
+    "source": "New York Times / Spokesman-Review",
+    "kind": "Syndicated news archive",
+    "title": "Hebron talks continue amid Israeli coalition concerns",
+    "summary": "Reporting on Thursday described expectations of a deal and political disagreements.",
+    "url": "https://www.spokesman.com/stories/1996/dec/27/netanyahu-tries-to-avoid-split-palestinians/",
+    "notes": "Article dated December 27; event Thursday December 26. Forecast not proof of signature.",
+    "language": "English (published text or catalogue)",
+    "status": "Published document or indexed source checked; independent audit pending"
+  },
+  {
+    "id": "GF252-017",
+    "event_date": "1996-12-26",
+    "publication_date": "1996-12-26",
+    "source": "CBS News",
+    "kind": "Broadcast catalog lead",
+    "title": "Hebron agreement coverage",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-12",
+    "notes": "Editorial paraphrase of catalogue label; indexed excerpt only; playback and original headline not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed broadcast catalogue checked; playback pending"
+  },
+  {
+    "id": "GF252-018",
+    "event_date": "1996-12-29",
+    "publication_date": "1996-12-29",
+    "source": "NBC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Hebron negotiations and Clinton",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-12",
+    "notes": "Editorial paraphrase of catalogue label; indexed excerpt only; playback and original headline not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed broadcast catalogue checked; playback pending"
   },
   {
     "id": "I69-012",
@@ -2754,5 +2988,18 @@
     "notes": "Catalogue item 9; label not on-air headline. Indexed excerpt only; full recording and individual segment URL not checked.",
     "language": "English (published text or catalogue)",
     "status": "Catalogue checked; playback pending"
+  },
+  {
+    "id": "GF252-019",
+    "event_date": "1996-12-31",
+    "publication_date": "1996-12-31",
+    "source": "CNN",
+    "kind": "Broadcast catalog lead",
+    "title": "Hebron agreement coverage",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-12",
+    "notes": "Editorial paraphrase of catalogue label; indexed excerpt only; playback and original headline not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed broadcast catalogue checked; playback pending"
   }
 ]
