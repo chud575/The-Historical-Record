@@ -1,0 +1,15 @@
+{
+  "edition": "2.93",
+  "status": "Erratum; original installment preserved; apply in next cumulative edition",
+  "errata": [
+    {
+      "id": "I292-014",
+      "field": "title",
+      "published": "SC/7895 — Security Council fails to adopt barrier draft resolution",
+      "corrected": "SC/7896 — Security Council fails to adopt barrier draft resolution",
+      "source": "https://research.un.org/en/docs/sc/quick/meetings/2003",
+      "source2": "https://www.un.org/unispal/document/auto-insert-213454/",
+      "explanation": "SC/7895 is the preceding 4841st debate; SC/7896 is the 4842nd vote release. Date, source URL, vote and summary are correct. Preserve immutable release; apply correction to next cumulative version and runtime data."
+    }
+  ]
+}
