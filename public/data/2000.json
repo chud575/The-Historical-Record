@@ -2834,6 +2834,32 @@
     "id": "I82-014"
   },
   {
+    "id": "I275-001",
+    "event_date": "2000-11-10",
+    "publication_date": "2000-11-10",
+    "source": "UN Security Council",
+    "kind": "Official communiqué",
+    "title": "S/PV.4217 — private discussion with Arafat",
+    "summary": "Council met privately with Arafat; communiqué establishes participation, not the contents of the discussion.",
+    "url": "https://www.un.org/unispal/document/auto-insert-183641/",
+    "notes": "Official summary issued instead of verbatim record; direct retrieval failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
+    "id": "I275-002",
+    "event_date": "2000-11-10",
+    "publication_date": "2000-11-10",
+    "source": "UN Security Council",
+    "kind": "Official communiqué",
+    "title": "S/PV.4218 — private discussion with Israeli representative",
+    "summary": "Council separately heard Israel’s representative without voting rights.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185245/",
+    "notes": "Official summary issued instead of verbatim record; direct retrieval failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
     "event_date": "2000-11-14",
     "publication_date": "2000-11-30",
     "source": "UN DPR via AFP",
@@ -2858,6 +2884,19 @@
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; independent factual audit pending",
     "id": "I82-016"
+  },
+  {
+    "id": "I275-003",
+    "event_date": "2000-11-22",
+    "publication_date": "Unknown (retrospective)",
+    "source": "United Nations",
+    "kind": "Retrospective institutional history",
+    "title": "Security Council debate on international protection",
+    "summary": "Palestinian and Non-Aligned representatives advocated protection measures; EU supported exploring an observer mission.",
+    "url": "https://www.un.org/unispal/en/history2/origins-and-evolution-of-the-palestine-problem/part-v-1989-2000",
+    "notes": "Retrospective account cites S/PV.4231; original meeting record still pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
   },
   {
     "event_date": "2000-11-23",
@@ -2897,6 +2936,32 @@
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; independent factual audit pending",
     "id": "I82-019"
+  },
+  {
+    "id": "I275-004",
+    "event_date": "2000-11-27",
+    "publication_date": "2000-11-27",
+    "source": "UN Security Council",
+    "kind": "Official communiqué",
+    "title": "S/PV.4233 — private meeting with OIC ministerial committee",
+    "summary": "Council heard the Organization of the Islamic Conference ministerial committee.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185233/",
+    "notes": "Communiqué rather than transcript.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
+    "id": "I275-005",
+    "event_date": "2000-11-27",
+    "publication_date": "2000-11-27",
+    "source": "UN Security Council",
+    "kind": "Official communiqué",
+    "title": "S/PV.4234 — private meeting with Israeli representative",
+    "summary": "Council separately heard Israel’s representative.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189232/",
+    "notes": "Communiqué rather than transcript.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
   },
   {
     "event_date": "2000-11-28",
@@ -2951,6 +3016,19 @@
     "id": "I82-023"
   },
   {
+    "id": "I275-006",
+    "event_date": "2000-12-04",
+    "publication_date": "2001-02-21",
+    "source": "UN General Assembly",
+    "kind": "Official voting catalogue",
+    "title": "A/RES/55/87 — Palestinian self-determination",
+    "summary": "Resolution adopted 170–2–5; reaffirms Palestinian self-determination including the right to a state.",
+    "url": "https://digitallibrary.un.org/record/428922?v=pdf",
+    "notes": "Action date differs from document issue date; vote is not a determination of final borders.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
     "event_date": "2000-12-09",
     "publication_date": "2000-12-09",
     "source": "NBC News",
@@ -3003,6 +3081,32 @@
     "id": "I82-027"
   },
   {
+    "id": "I275-007",
+    "event_date": "2000-12-11",
+    "publication_date": "2000-12",
+    "source": "UN DPR via AFP / Reuters",
+    "kind": "Media-monitoring digest",
+    "title": "Mitchell Committee begins regional meetings",
+    "summary": "Committee reportedly met Barak in Jerusalem and Arafat in Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206056/",
+    "notes": "Original wire dispatches pending; digest month only.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
+    "id": "I275-008",
+    "event_date": "2000-12-12",
+    "publication_date": "2000-12",
+    "source": "UN DPR via AFP / DPA",
+    "kind": "Media-monitoring digest",
+    "title": "Mitchell Committee consultations in Egypt and Jordan",
+    "summary": "Committee reportedly met Mubarak and Abdullah II; Mitchell emphasized investigating causes and preventing recurrence.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206056/",
+    "notes": "Original wire dispatches pending; digest month only.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
     "event_date": "2000-12-13",
     "publication_date": "2000-12-13",
     "source": "ABC News",
@@ -3053,6 +3157,32 @@
     "language": "Catalogue English; spoken language unverified",
     "status": "Indexed catalogue excerpt checked",
     "id": "I82-031"
+  },
+  {
+    "id": "I275-009",
+    "event_date": "2000-12-18",
+    "publication_date": "2000-12-18",
+    "source": "United Nations Security Council",
+    "kind": "Official meeting index",
+    "title": "Draft observer mission fails to receive required votes",
+    "summary": "Draft S/2000/1171 failed by 8 votes in favour, 0 against, 7 abstentions.",
+    "url": "https://www.un.org/depts/dhl/resguide/scact2000_table_en.htm",
+    "notes": "Not a veto; nine affirmative votes required. Meeting S/PV.4248; press release SC/6976.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
+    "id": "I275-010",
+    "event_date": "2000-12-20",
+    "publication_date": "2000-12-20",
+    "source": "White House / American Presidency Project",
+    "kind": "Press briefing",
+    "title": "Press Briefing on the Middle East Peace Process by Philip J. Crowley",
+    "summary": "Briefing confirms Clinton met negotiating teams and discussed how negotiations should proceed.",
+    "url": "https://www.presidency.ucsb.edu/documents/press-briefing-the-middle-east-peace-process-philip-j-crowley",
+    "notes": "Published transcript reproduction, not private meeting minutes.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
   },
   {
     "event_date": "2000-12-21",
@@ -3146,6 +3276,19 @@
     "id": "I82-038"
   },
   {
+    "id": "I275-011",
+    "event_date": "2000-12-23",
+    "publication_date": "2000-12-23",
+    "source": "White House",
+    "kind": "Press briefing",
+    "title": "Press briefing by PJ Crowley on meetings on Middle East",
+    "summary": "Briefing confirms Clinton met delegations together and advisers continued discussions.",
+    "url": "https://clintonwhitehouse6.archives.gov/2000/12/2000-12-23-press-briefing-by-pj-crowley-on-meetings-on-middle-east.html",
+    "notes": "Direct retrieval failed; indexed official text. Does not itself reproduce parameters.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
     "event_date": "2000-12-24",
     "publication_date": "2000-12-24",
     "source": "ABC News",
@@ -3157,6 +3300,19 @@
     "language": "Catalogue English; spoken language unverified",
     "status": "Indexed catalogue excerpt checked",
     "id": "I82-039"
+  },
+  {
+    "id": "I275-012",
+    "event_date": "2000-12-24",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival video catalogue",
+    "title": "WEST BANK: ARAFAT FLIES TO BETHLEHEM (V)",
+    "summary": "Edited AP package documents muted Christmas observance and reports Arafat’s visit, alongside contemporary negotiating context.",
+    "url": "https://www.youtube.com/watch?v=1IrStaZlDi0",
+    "notes": "Catalogue description, not verified footage or complete remarks; original broadcast date unknown.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
   },
   {
     "event_date": "2000-12-27",
@@ -3224,6 +3380,32 @@
     "id": "I82-044"
   },
   {
+    "id": "I275-013",
+    "event_date": "2000-12-28",
+    "publication_date": "2000-12-28",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Remarks by the President on the Budget — Middle East questions",
+    "summary": "Clinton described conditional Israeli willingness to negotiate within his parameters and ongoing Palestinian consultations; acknowledged unresolved questions.",
+    "url": "https://clintonwhitehouse6.archives.gov/2000/12/2000-12-28-remarks-by-the-president-on-the-budget.html",
+    "notes": "Official transcript opened directly. President’s assessment, not an independent judgment of either party.",
+    "language": "English (publisher text or translation)",
+    "status": "Official published English transcript checked; recording not audited"
+  },
+  {
+    "id": "I275-014",
+    "event_date": "2000-12-28",
+    "publication_date": "Unknown (later reproduction)",
+    "source": "Indiana University Press / Arafat correspondence",
+    "kind": "Reproduced diplomatic correspondence",
+    "title": "Yasir Arafat to Bill Clinton — dating discrepancy",
+    "summary": "Reproduction requests clarification on land ratios, locations and Jerusalem sovereignty while expressing willingness to continue negotiating.",
+    "url": "https://publish.iupress.indiana.edu/read/negotiating-arab-israeli-peace-third-edition-appendices/section/0f63e62f-0251-4058-94d1-3fc76aa4d89c",
+    "notes": "Appendix title says December 28 but inner heading says December 27. Date provisional; original letter and translation provenance pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; further audit pending"
+  },
+  {
     "event_date": "2000-12-29",
     "publication_date": "2000-12-31",
     "source": "UN DPR via AFP / AP / DPA",
@@ -3235,6 +3417,32 @@
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; independent factual audit pending",
     "id": "I82-045"
+  },
+  {
+    "id": "I275-015",
+    "event_date": "2000-12-30",
+    "publication_date": "2000-12-30",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Palestinian Refugees",
+    "summary": "Evening news catalogue lists this topic; content and editorial framing not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-12",
+    "notes": "Indexed catalogue label, not authenticated on-air headline. Individual segment ID and playback pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I275-016",
+    "event_date": "2000-12-30",
+    "publication_date": "2000-12-30",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Process / United States Role / Paris Interview",
+    "summary": "Evening news catalogue lists this topic; content and editorial framing not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-12",
+    "notes": "Indexed catalogue label, not authenticated on-air headline. Individual segment ID and playback pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
   },
   {
     "event_date": "2000-12-31",
