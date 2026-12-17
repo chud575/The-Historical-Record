@@ -689,6 +689,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I290-001",
+    "event_date": "2003-05-13",
+    "publication_date": "",
+    "source": "United Nations",
+    "kind": "Conference final document",
+    "title": "Kyiv international meeting in support of Middle East peace",
+    "summary": "Meeting held May 13–14 to discuss conditions for restarting diplomacy and prospects for the Roadmap.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206232/",
+    "notes": "Meeting dates established; exact online release date unknown.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-002",
+    "event_date": "2003-05-23",
+    "publication_date": "2003-05-23",
+    "source": "White House",
+    "kind": "Official statement",
+    "title": "Statement by Secretary of State Colin L. Powell and National Security Advisor Condoleezza Rice",
+    "summary": "US acknowledges Israeli concerns and undertakes to address them during implementation; statement does not itself amend the Quartet text.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/05/text/20030523.html",
+    "notes": "",
+    "language": "English (published text or catalogue)",
+    "status": "Direct institutional text checked; recording not audited"
+  },
+  {
+    "id": "I290-003",
+    "event_date": "2003-05-23",
+    "publication_date": "2003-05-23",
+    "source": "White House",
+    "kind": "Background briefing",
+    "title": "WH Press Corps Interviews Senior Administration Official",
+    "summary": "Unnamed official explains phased approach, provisional state and responsibilities of multiple parties.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/05/20030523-5.html",
+    "notes": "Speaker not named; indexed transcript; not a binding agreement.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "I09-016",
     "event_date": "2003-05-25",
     "publication_date": "2003-05-23",
@@ -752,6 +791,19 @@
     "notes": "Announcement distinct from occurrence.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I290-004",
+    "event_date": "2003-06-01",
+    "publication_date": "2003-06-01",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East summit and Israeli–Palestinian relations",
+    "summary": "Vanderbilt June 1 evening news index lists a segment on the upcoming summit.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "ABC Evening News item 3; paraphrased catalogue label; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
     "id": "R93-007",
@@ -897,6 +949,45 @@
     "status": "Direct programme page retrieved"
   },
   {
+    "id": "I290-005",
+    "event_date": "2003-06-04",
+    "publication_date": "2003-06-04",
+    "source": "Fox News",
+    "kind": "Associated Press syndicated article",
+    "title": "West Bank Settlements Block 'Road Map'",
+    "summary": "AP reporting documents opposition among some outpost residents to removal and distinguishes outposts from established settlements.",
+    "url": "https://www.foxnews.com/story/west-bank-settlements-block-road-map.amp",
+    "notes": "Publisher shows January 13, 2015 update; not original snapshot. Individual testimony is not representative of all settlers.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-006",
+    "event_date": "2003-06-04",
+    "publication_date": "2003-06-04",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Powell, Rice Discuss Road Map for Peace in the Middle East",
+    "summary": "At Aqaba, Powell and Rice describe renewed contact and stress that subsequent actions determine progress.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/06/20030604.html",
+    "notes": "Indexed transcript; private meeting not independently observed.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-007",
+    "event_date": "2003-06-11",
+    "publication_date": "2003-06-11",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt lists evening news segment on renewed conflict.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "NBC Evening News item 2; catalogue paraphrase; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "R93-012",
     "event_date": "2003-06-13",
     "publication_date": "2003-06-13",
@@ -962,6 +1053,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I290-008",
+    "event_date": "2003-06-14",
+    "publication_date": "2003-06-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian violence and Bush",
+    "summary": "Vanderbilt lists evening news coverage of renewed violence and presidential response.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "ABC Evening News item 5; catalogue paraphrase; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-009",
+    "event_date": "2003-06-14",
+    "publication_date": "2003-06-14",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian violence and peace rally",
+    "summary": "Vanderbilt index lists reporting on violence and a peace rally.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "CNN Evening News item 4; catalogue paraphrase; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-010",
+    "event_date": "2003-06-17",
+    "publication_date": "2003-06-17",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian developments",
+    "summary": "Vanderbilt lists evening news segment concerning the conflict.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "NBC Evening News item 5; catalogue paraphrase; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "R93-017",
     "event_date": "2003-06-22",
     "publication_date": "",
@@ -988,6 +1118,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I290-011",
+    "event_date": "2003-06-27",
+    "publication_date": "2003-06-27",
+    "source": "United Nations",
+    "kind": "Secretary-General statement",
+    "title": "Agreement for Israeli withdrawal from Gaza and Bethlehem",
+    "summary": "Annan welcomes an agreement for phased withdrawal from agreed positions and resumption of Palestinian security responsibility.",
+    "url": "https://www.un.org/unispal/document/auto-insert-213007/",
+    "notes": "Indexed contemporaneous statement SG/SM/8765; full agreement and exact implementation pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "R93-018",
     "event_date": "2003-06-29",
     "publication_date": "2003-09-08",
@@ -999,6 +1142,58 @@
     "notes": "Later AP chronology, not contemporary June reporting; terms and implementation require separate verification.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I290-012",
+    "event_date": "2003-06-29",
+    "publication_date": "2003-06-29",
+    "source": "CNN",
+    "kind": "Rush transcript",
+    "title": "Late Edition with Wolf Blitzer: June 29 broadcast",
+    "summary": "CNN reports a conditional truce and contrasting Israeli and Palestinian ministerial positions on disarmament and reciprocal obligations.",
+    "url": "https://transcripts.cnn.com/show/le/date/2003-06-29/segment/00",
+    "notes": "Multi-topic broadcast; indexed rush transcript, not independently aligned to recording.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-013",
+    "event_date": "2003-06-29",
+    "publication_date": "",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Conditional truce announced by Palestinian factions",
+    "summary": "OCHA records announcements by Hamas, Islamic Jihad and Fatah and notes other factions had not joined at the time of reporting.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199159/",
+    "notes": "Reporting period June 14–30; exact posting date not established. Original faction statements pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-014",
+    "event_date": "2003-06-30",
+    "publication_date": "",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Limited transfer of security responsibility in Gaza",
+    "summary": "OCHA reports that Palestinian police resumed responsibility for a major route; talks about Bethlehem continued.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199159/",
+    "notes": "Not the 2005 disengagement or transfer of sovereignty. Reporting period June 14–30; exact posting date unknown.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I290-015",
+    "event_date": "2003-06-30",
+    "publication_date": "2003-06-30",
+    "source": "United Nations",
+    "kind": "Secretary-General statement",
+    "title": "Ceasefire announcement by Palestinian groups",
+    "summary": "Annan welcomes the truce and Egyptian mediation and urges movement toward implementation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-213358/",
+    "notes": "SG/SM/8764 dates the announcement June 30; OCHA and CNN report announcements June 29. Distinguish event from UN response.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
     "id": "R94-001",
