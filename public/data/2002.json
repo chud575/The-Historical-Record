@@ -1235,19 +1235,6 @@
     "status": "Source page checked"
   },
   {
-    "id": "R89-007",
-    "event_date": "2002-05-01",
-    "publication_date": "2002-05-02",
-    "source": "Fox News",
-    "kind": "News article (AP syndication)",
-    "title": "Annan Calls Off U.N. Mission to Jenin",
-    "summary": "AP reported Annan abandoned the proposed mission after disputes with Israel about its composition and mandate.",
-    "url": "https://www.foxnews.com/story/annan-calls-off-u-n-mission-to-jenin.amp",
-    "notes": "Indexed Fox/AP page; updated January 13, 2015. Decision and formal disbandment date distinguished.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed metadata examined; see notes"
-  },
-  {
     "id": "I284-001",
     "event_date": "2002-05-01",
     "publication_date": "2002-05-01",
@@ -1272,6 +1259,19 @@
     "notes": "Publisher text indexed; conditions attributed to Sharon, not a guarantee of mobility.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R89-007",
+    "event_date": "2002-05-01",
+    "publication_date": "2002-05-02",
+    "source": "Fox News",
+    "kind": "News article (AP syndication)",
+    "title": "Annan Calls Off U.N. Mission to Jenin",
+    "summary": "AP reported Annan abandoned the proposed mission after disputes with Israel about its composition and mandate.",
+    "url": "https://www.foxnews.com/story/annan-calls-off-u-n-mission-to-jenin.amp",
+    "notes": "Indexed Fox/AP page; updated January 13, 2015. Decision and formal disbandment date distinguished.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata examined; see notes"
   },
   {
     "id": "I09-010",
@@ -1326,19 +1326,6 @@
     "status": "Source text or indexed metadata examined; see notes"
   },
   {
-    "id": "R89-009",
-    "event_date": "2002-05-07",
-    "publication_date": "2002-05-07",
-    "source": "UN General Assembly",
-    "kind": "Resolution",
-    "title": "A/RES/ES-10/10: Jenin and situation in other Palestinian cities",
-    "summary": "The Assembly requested a report based on available information following the failed mission. Vote: 74 in favor, 4 against, 54 abstentions.",
-    "url": "https://www.un.org/unispal/document/auto-insert-180409/",
-    "notes": "Official indexed text and voting record; not a court finding.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed metadata examined; see notes"
-  },
-  {
     "id": "I284-004",
     "event_date": "2002-05-07",
     "publication_date": "2002-05-07",
@@ -1350,6 +1337,19 @@
     "notes": "Public remarks only; implementation not established.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R89-009",
+    "event_date": "2002-05-07",
+    "publication_date": "2002-05-07",
+    "source": "UN General Assembly",
+    "kind": "Resolution",
+    "title": "A/RES/ES-10/10: Jenin and situation in other Palestinian cities",
+    "summary": "The Assembly requested a report based on available information following the failed mission. Vote: 74 in favor, 4 against, 54 abstentions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-180409/",
+    "notes": "Official indexed text and voting record; not a court finding.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata examined; see notes"
   },
   {
     "id": "R89-010",
@@ -1417,19 +1417,6 @@
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
-    "id": "R89-011",
-    "event_date": "2002-06-10",
-    "publication_date": "2015-07-21",
-    "source": "AP Archive",
-    "kind": "Edited news footage",
-    "title": "Bush, Sharon meet for talks on Middle East conflict",
-    "summary": "Publisher describes remarks on Palestinian institutions and security during White House meeting.",
-    "url": "https://www.youtube.com/watch?v=nDpte4FTDKc",
-    "notes": "Publisher description and upload date checked; original footage not played.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed metadata examined; see notes"
-  },
-  {
     "id": "I284-009",
     "event_date": "2002-06-10",
     "publication_date": "2002-06-10",
@@ -1443,15 +1430,15 @@
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
-    "id": "R89-012",
-    "event_date": "2002-06-13",
-    "publication_date": "2015-08-04",
+    "id": "R89-011",
+    "event_date": "2002-06-10",
+    "publication_date": "2015-07-21",
     "source": "AP Archive",
     "kind": "Edited news footage",
-    "title": "Australian PM meets US President",
-    "summary": "Publisher describes Bush discussing his forthcoming two-state policy in a meeting with John Howard.",
-    "url": "https://www.youtube.com/watch?v=OCilgwaXWw0",
-    "notes": "Publisher description only; no playback.",
+    "title": "Bush, Sharon meet for talks on Middle East conflict",
+    "summary": "Publisher describes remarks on Palestinian institutions and security during White House meeting.",
+    "url": "https://www.youtube.com/watch?v=nDpte4FTDKc",
+    "notes": "Publisher description and upload date checked; original footage not played.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata examined; see notes"
   },
@@ -1467,6 +1454,19 @@
     "notes": "Page updated January 13, 2015; original version unavailable.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "R89-012",
+    "event_date": "2002-06-13",
+    "publication_date": "2015-08-04",
+    "source": "AP Archive",
+    "kind": "Edited news footage",
+    "title": "Australian PM meets US President",
+    "summary": "Publisher describes Bush discussing his forthcoming two-state policy in a meeting with John Howard.",
+    "url": "https://www.youtube.com/watch?v=OCilgwaXWw0",
+    "notes": "Publisher description only; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata examined; see notes"
   },
   {
     "id": "I284-011",
@@ -1493,6 +1493,32 @@
     "notes": "",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I284-012",
+    "event_date": "2002-06-24",
+    "publication_date": "2002-06-24",
+    "source": "ABC News",
+    "kind": "Published transcript",
+    "title": "Bush Pitches Palestinian State",
+    "summary": "ABC reproduced the presidential speech on leadership, reform and provisional statehood.",
+    "url": "https://abcnews.com/International/story?id=79928&page=1",
+    "notes": "Separate publisher record from inherited news article; published text, not broadcast playback.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-013",
+    "event_date": "2002-06-24",
+    "publication_date": "2002-06-24",
+    "source": "UN Secretary-General",
+    "kind": "Official statement",
+    "title": "Secretary-General welcomes reaffirmation of Palestinian statehood and Israeli security (editorial label)",
+    "summary": "Annan welcomed the stated objective and urged negotiation ending the occupation.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-214048",
+    "notes": "SG/SM/8285; diplomatic reaction, not binding agreement.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "R89-013",
@@ -1534,32 +1560,6 @@
     "status": "Source text or indexed metadata examined; see notes"
   },
   {
-    "id": "I284-012",
-    "event_date": "2002-06-24",
-    "publication_date": "2002-06-24",
-    "source": "ABC News",
-    "kind": "Published transcript",
-    "title": "Bush Pitches Palestinian State",
-    "summary": "ABC reproduced the presidential speech on leadership, reform and provisional statehood.",
-    "url": "https://abcnews.com/International/story?id=79928&page=1",
-    "notes": "Separate publisher record from inherited news article; published text, not broadcast playback.",
-    "language": "English (published text or translation)",
-    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
-  },
-  {
-    "id": "I284-013",
-    "event_date": "2002-06-24",
-    "publication_date": "2002-06-24",
-    "source": "UN Secretary-General",
-    "kind": "Official statement",
-    "title": "Secretary-General welcomes reaffirmation of Palestinian statehood and Israeli security (editorial label)",
-    "summary": "Annan welcomed the stated objective and urged negotiation ending the occupation.",
-    "url": "https://www.un.org/unispal/en/document/auto-insert-214048",
-    "notes": "SG/SM/8285; diplomatic reaction, not binding agreement.",
-    "language": "English (published text or translation)",
-    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
-  },
-  {
     "id": "I284-014",
     "event_date": "2002-06-25",
     "publication_date": "2002-06-25",
@@ -1597,6 +1597,32 @@
     "notes": "Updated January 13, 2015; proposed election timing not evidence of actual election.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-001",
+    "event_date": "2002-07-10",
+    "publication_date": "2002-07-16",
+    "source": "Quartet / US State Department",
+    "kind": "Diplomatic statement (retrospective)",
+    "title": "First meeting of the Task Force on Palestinian Reform",
+    "summary": "The Quartet's July statement identifies the London meeting as the first session of its reform task force.",
+    "url": "https://2001-2009.state.gov/p/nea/rt/15205.htm",
+    "notes": "Meeting date distinguished from statement release; original July 10 minutes not obtained.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-002",
+    "event_date": "2002-07-14",
+    "publication_date": "2002-07-14",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Seeds of Peace and Israeli–Palestinian violence",
+    "summary": "Vanderbilt indexes an NBC Evening News item on Seeds of Peace in its conflict coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-7",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
   },
   {
     "id": "R90-001",
@@ -1638,6 +1664,19 @@
     "status": "Indexed source text checked; original and underlying claims not fully audited"
   },
   {
+    "id": "I285-003",
+    "event_date": "2002-07-17",
+    "publication_date": "2002-07-17",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Reaction to suicide bombings",
+    "summary": "Vanderbilt indexes an evening news segment on reactions to violence.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-7",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
     "id": "R90-004",
     "event_date": "2002-07-18",
     "publication_date": "2002 (committee report; exact publication day not established)",
@@ -1649,6 +1688,32 @@
     "notes": "Date and symbol corroborated by the UN committee report; original statement not independently retrieved.",
     "language": "English (publisher text or translation)",
     "status": "Institutional retrospective reference; original pending"
+  },
+  {
+    "id": "I285-004",
+    "event_date": "2002-07-23",
+    "publication_date": "2002-07-23",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Death of Salah Shehadeh",
+    "summary": "Vanderbilt indexes NBC reporting on the killing of the Hamas military leader.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-7",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
+    "id": "I285-005",
+    "event_date": "2002-07-23",
+    "publication_date": "2002-07-23",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Gaza strike and violence",
+    "summary": "Vanderbilt lists two CNN Evening News topics on Gaza violence; grouped here.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-7",
+    "notes": "Indexed catalogue topics; not on-air headlines; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
   },
   {
     "id": "I09-013",
@@ -1690,6 +1755,19 @@
     "status": "Indexed source text checked; original and underlying claims not fully audited"
   },
   {
+    "id": "I285-006",
+    "event_date": "2002-08-02",
+    "publication_date": "2002-08-02",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Jenin and Israeli–Palestinian violence",
+    "summary": "Vanderbilt indexes a conflict segment following release of the UN report.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
     "id": "R90-007",
     "event_date": "2002-08-02",
     "publication_date": "Unknown; coverage 2002-07-27 to 2002-08-02",
@@ -1701,6 +1779,19 @@
     "notes": "Event date is reporting-period end, not verified publication date; map link referenced but not recovered.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; original and underlying claims not fully audited"
+  },
+  {
+    "id": "I285-007",
+    "event_date": "2002-08-04",
+    "publication_date": "2002-08-04",
+    "source": "Fox News",
+    "kind": "AP syndicated article",
+    "title": "Israelis Destroy Homes of Palestinian Attackers",
+    "summary": "AP reporting describes renewed punitive demolitions, the army's stated deterrence rationale and effects on families.",
+    "url": "https://www.foxnews.com/story/israelis-destroy-homes-of-palestinian-attackers",
+    "notes": "Publisher displays January 13, 2015 update; original version not obtained. Claims attributed.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I09-014",
@@ -1716,6 +1807,149 @@
     "status": "Source page checked"
   },
   {
+    "id": "I285-008",
+    "event_date": "2002-08-07",
+    "publication_date": "2002-08-07",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "Secretary-General appoints Catherine Bertini as humanitarian envoy",
+    "summary": "Annan announces a mission to assess civilian needs and consult both authorities.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197565/",
+    "notes": "SG/A/814; appointment distinct from subsequent field visit.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-009",
+    "event_date": "2002-08-07",
+    "publication_date": "2002-08-07",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Peace talks, Palestinian needs and Erekat interview",
+    "summary": "Vanderbilt lists two evening news segments; grouped as one research record.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Indexed catalogue topics; not on-air headlines; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
+    "id": "I285-010",
+    "event_date": "2002-08-08",
+    "publication_date": "2002-08-08",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East peace talks",
+    "summary": "Vanderbilt indexes an evening news segment on peace talks.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
+    "id": "I285-011",
+    "event_date": "2002-08-12",
+    "publication_date": "2002-08-19",
+    "source": "United Nations / Catherine Bertini",
+    "kind": "Mission report",
+    "title": "Bertini humanitarian field visit begins",
+    "summary": "Report introduction and itinerary identify August 12 as arrival; the cover interval begins August 11.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196666/",
+    "notes": "Cover and field-travel dates differ; no inference of error needed.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-012",
+    "event_date": "2002-08-15",
+    "publication_date": "2002-08-15",
+    "source": "UN News",
+    "kind": "News item",
+    "title": "UN humanitarian envoy visits Palestinian officials in Gaza",
+    "summary": "UN reports meetings with Palestinian officials and discussions with refugee families.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203001/",
+    "notes": "Institutional account; underlying individual testimony not obtained.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-013",
+    "event_date": "2002-08-18",
+    "publication_date": "2002-08-19",
+    "source": "Arab News",
+    "kind": "News article",
+    "title": "Implementation of ‘Gaza First’ plan begins today",
+    "summary": "Reports an Israeli Defense Ministry announcement of a conditional security arrangement involving Gaza and Bethlehem.",
+    "url": "https://www.arabnews.com/archive/223480",
+    "notes": "Agreement date distinguished from planned start and publication; original signed text outstanding.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-014",
+    "event_date": "2002-08-19",
+    "publication_date": "2002-08-19",
+    "source": "CBS News",
+    "kind": "News article",
+    "title": "Palestinian Militants Reject Deal",
+    "summary": "Reports rejection of the limited arrangement by Hamas, Islamic Jihad and PFLP; Peres expresses qualified optimism.",
+    "url": "https://www.cbsnews.com/news/palestinian-militants-reject-deal/",
+    "notes": "Attributed contemporary reporting; not a claim that all Palestinians rejected the arrangement.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-015",
+    "event_date": "2002-08-19",
+    "publication_date": "2002-08-19",
+    "source": "United Nations / Catherine Bertini",
+    "kind": "Mission report",
+    "title": "Humanitarian envoy mission report",
+    "summary": "The envoy identifies serious civilian hardship associated with conflict and movement restrictions imposed in response to attacks.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196666/",
+    "notes": "Institutional findings and recommendations; individual incidents and compliance require separate verification.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-016",
+    "event_date": "2002-08-20",
+    "publication_date": "2002-08-20",
+    "source": "The Guardian",
+    "kind": "News article",
+    "title": "Palestinian police patrol Bethlehem",
+    "summary": "Reports return of Palestinian policing following Israeli withdrawal from the town; wider arrangements remained conditional.",
+    "url": "https://www.theguardian.com/world/2002/aug/20/israel2",
+    "notes": "Distinguish local security transfer from sovereignty, comprehensive withdrawal and durable ceasefire.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-017",
+    "event_date": "2002-08-23",
+    "publication_date": "2002-08-23",
+    "source": "Task Force on Palestinian Reform / UNISPAL",
+    "kind": "Diplomatic statement",
+    "title": "Statement by the Task Force on Palestinian Reform",
+    "summary": "Paris meeting reviews benchmarks, donor support, Palestinian reform and humanitarian impediments.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207494",
+    "notes": "Meeting August 22–23; statement reproduced within compilation; not proof of implementation.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-018",
+    "event_date": "2002-08-24",
+    "publication_date": "2002-08-24",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Injured victims of Israeli–Palestinian violence",
+    "summary": "Vanderbilt indexes an ABC Evening News conflict segment concerning injured victims.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
     "id": "R90-008",
     "event_date": "2002-08-26",
     "publication_date": "Unknown; coverage 2002-08-19 to 2002-08-26",
@@ -1727,6 +1961,45 @@
     "notes": "Period-end indexing; pledges not proof of implementation.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; original and underlying claims not fully audited"
+  },
+  {
+    "id": "I285-019",
+    "event_date": "2002-08-27",
+    "publication_date": "2002-08-27",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian violence and execution",
+    "summary": "Vanderbilt indexes a segment with an execution-related topic; underlying event details not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
+    "id": "I285-020",
+    "event_date": "2002-08-28",
+    "publication_date": "2002-08-28",
+    "source": "UNISPAL / media monitoring",
+    "kind": "Press digest",
+    "title": "Danish EU Presidency proposes three-stage peace plan",
+    "summary": "Digest records a proposed sequence of security arrangements, reforms and final-status negotiations targeting statehood in 2005.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207737/",
+    "notes": "Secondary digest; original Danish statement not retrieved; proposal not agreement.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I285-021",
+    "event_date": "2002-08-31",
+    "publication_date": "2002-08-31",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Palestinian schools amid violence",
+    "summary": "Vanderbilt indexes an NBC Evening News item connecting conflict and Palestinian schools.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
+    "language": "English (published text or catalogue; spoken language not independently verified)",
+    "status": "Indexed catalogue checked; original playback pending"
   },
   {
     "id": "R90-009",
