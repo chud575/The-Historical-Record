@@ -1,0 +1,277 @@
+{
+  "edition": "2.71",
+  "parent": "2.70",
+  "scope": "January–February 2000 selective gap fill",
+  "records": [
+    {
+      "id": "I270-001",
+      "event_date": "2000-01-03",
+      "publication_date": "2000-01-03",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue",
+      "title": "Israel–Syria peace discussions",
+      "summary": "Regional diplomatic context; Palestinian-specific content not established.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+      "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-002",
+      "event_date": "2000-01-04",
+      "publication_date": "2000-01-04",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "Israel–Syria negotiations and Palestinians",
+      "summary": "Catalogue explicitly includes Palestinians.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+      "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-003",
+      "event_date": "2000-01-04",
+      "publication_date": "2000-01-04",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Regional peace talks including Palestinians",
+      "summary": "Catalogue includes Iraq and Palestinian issues.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+      "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-004",
+      "event_date": "2000-01-05",
+      "publication_date": "2000-01-05",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Israeli–Palestinian relations",
+      "summary": "Separate catalogue segment from the Syrian track.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+      "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-005",
+      "event_date": "2000-01-17",
+      "publication_date": "2000-01-17",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue",
+      "title": "Postponement of Israel–Syria negotiations",
+      "summary": "Regional diplomatic context; Palestinian-specific content not established.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+      "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-006",
+      "event_date": "2000-01-19",
+      "publication_date": "2000-01-19",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Retrospective on Arafat returning to Hebron",
+      "summary": "CNN20 retrospective of January 19, 1997; not a new return.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+      "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-007",
+      "event_date": "2000-01-20",
+      "publication_date": "2000-01-20",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Clinton and Israeli–Palestinian peace",
+      "summary": "Catalogue lists a segment on the peace process and Clinton.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+      "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-008",
+      "event_date": "2000-01-20",
+      "publication_date": "2000-01-21",
+      "source": "US State Department Washington File (mirror)",
+      "kind": "Published transcript",
+      "title": "Clinton and Arafat discuss implementation and deadlines",
+      "summary": "Arafat reports receipt of five percentage points and anticipates a further transfer; Clinton stresses compromise.",
+      "url": "https://usinfo.org/wf-archive/2000/000121/epf502.htm",
+      "notes": "GPO catalogue notes tape unavailable for verification: https://www.govinfo.gov/app/details/PPP-2000-book1/PPP-2000-book1-doc-pg92; private agreement and later implementation not established. English transcript; original speech language not independently verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-009",
+      "event_date": "2000-01-31",
+      "publication_date": "2000-01-31",
+      "source": "UN DPR via AFP and DPA",
+      "kind": "Media monitoring digest",
+      "title": "Preparatory multilateral meeting in Moscow",
+      "summary": "American and Russian officials convene international representatives before the February 1 ministerial declaration.",
+      "url": "https://www.un.org/unispal/document/auto-insert-198715/",
+      "notes": "Digest date, not original dispatch date. Distinct from existing February 1 declaration.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-010",
+      "event_date": "2000-02-07",
+      "publication_date": "2000-02-29",
+      "source": "UN DPR via AFP and BBC",
+      "kind": "Media monitoring digest",
+      "title": "Palestinian officials announce freeze in contacts",
+      "summary": "Palestinian officials attribute breakdown to disputes over maps of the delayed territorial transfer.",
+      "url": "https://www.un.org/unispal/document/auto-insert-200795/",
+      "notes": "Attributed position; Israeli response and original maps not retrieved.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-011",
+      "event_date": "2000-02-10",
+      "publication_date": "2000-02-29",
+      "source": "UN DPR via Newsday",
+      "kind": "Media monitoring digest",
+      "title": "Israeli committee approves action on unauthorized outposts",
+      "summary": "Reported committee decision concerns 42 outposts and leaves decisions to Barak; Palestinians dispute legality of settlements generally.",
+      "url": "https://www.un.org/unispal/document/auto-insert-200795/",
+      "notes": "Original decision, outpost list and Newsday article outstanding; approval not implementation.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-012",
+      "event_date": "2000-02-14",
+      "publication_date": "",
+      "source": "EU Council conclusions (Palestinian website reproduction)",
+      "kind": "Diplomatic document reproduction",
+      "title": "EU responds to missed framework agreement target",
+      "summary": "Council urges renewed negotiations and timely fulfillment of agreements.",
+      "url": "https://palestineonline.net/sites/pna.net/peace/conclusions.htm",
+      "notes": "Meeting ran February 14–15; first meeting date used, exact adoption and original EU-hosted text pending.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-013",
+      "event_date": "2000-02-15",
+      "publication_date": "",
+      "source": "Holy See / PLO",
+      "kind": "Primary agreement",
+      "title": "Basic Agreement between the Holy See and the Palestine Liberation Organization",
+      "summary": "Agreement protects religious freedom and Catholic institutions, advocates internationally guaranteed special arrangements for Jerusalem, and enters into force upon signature.",
+      "url": "https://www.vatican.va/roman_curia/secretariat_state/2000/documents/rc_seg-st_20000215_santa-sede-olp_en.html",
+      "notes": "English and Arabic authentic; English prevails on divergence. Arabic text and implementation not checked. Signing date verified; web posting date unknown.",
+      "language": "English (authentic text)",
+      "status": "Official text checked via indexed source"
+    },
+    {
+      "id": "I270-014",
+      "event_date": "2000-02-16",
+      "publication_date": "2000-02-15",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "News archive",
+      "title": "Vatican, PLO team up on Jerusalem",
+      "summary": "JTA reports Israeli protest over the agreement and a Vatican envoy’s response distinguishing religious issues from political status.",
+      "url": "https://www.jta.org/2000/02/15/default/vatican-plo-team-up-on-jerusalem",
+      "notes": "Page display February 15 conflicts with Rome dateline February 16; event indexed by reported day after signing. Original print issue not inspected.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I270-015",
+      "event_date": "2000-02-22",
+      "publication_date": "2000-02-29",
+      "source": "UN DPR via Reuters",
+      "kind": "Media monitoring digest",
+      "title": "Reported reduction in settlement protection budget",
+      "summary": "Israeli government and settler representatives give competing assessments of funding cuts.",
+      "url": "https://www.un.org/unispal/document/auto-insert-200795/",
+      "notes": "Budget law and original Reuters report not recovered.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed source text or catalogue checked; underlying audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-281",
+        "title": "Terra sancta sive promissionis, olim Palestina",
+        "period": "Biblical geography as interpreted in 1659",
+        "created": "1659",
+        "source": "Nicolaes Visscher / Library of Congress",
+        "url": "https://www.loc.gov/item/2006629146/",
+        "classification": "Early modern retrospective biblical cartography; indexed catalogue",
+        "summary": "Amsterdam map with inset depicting the twelve tribes; published in Atlas contractus orbis terrarum.",
+        "uncertainty": "Not a contemporary ancient survey or archaeological consensus; image, legend and competing reconstructions not inspected.",
+        "rights": "Item-level reproduction terms not checked; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-427",
+        "title": "Clinton on negotiating compromises",
+        "date": "2000-01-20",
+        "source": "American Presidency Project / GPO",
+        "url": "https://www.presidency.ucsb.edu/documents/remarks-prior-discussions-with-chairman-yasser-arafat-the-palestinian-authority-and-1",
+        "classification": "Published English remarks; recording unverified",
+        "quote": "No one can get everything that either side wants.",
+        "language": "English (original)",
+        "summary": "Clinton describes the need for compromises before talks with Arafat.",
+        "uncertainty": "GPO notes tape unavailable; not evidence of actual concessions."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-432",
+        "title": "White House Television Middle East peace process videos (FOIA 2017-0234-F)",
+        "date": "2000-01-03",
+        "publication_date": "",
+        "source": "Clinton Presidential Library",
+        "url": "https://www.clintonlibrary.gov/research/archives/finding-aids/white-house-videos-middle-east-peace-process-video",
+        "classification": "Institutional collection-level finding aid; acquisition lead",
+        "summary": "Finding aid includes Shepherdstown material from January 3–10, 2000, plus earlier and later peace diplomacy.",
+        "language": "Not established",
+        "duration": "Approximately 630 minutes across 30 recordings, not individual segment duration",
+        "rights": "Item-level reuse and access terms pending.",
+        "uncertainty": "Not a verified full recording of negotiations; playback and specific item identifiers pending. Older digital-library URL redirects to research portal."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-549",
+        "title": "Holy See–PLO agreement: religious guarantees versus sovereignty",
+        "date": "2000-02-15",
+        "url": "https://www.vatican.va/roman_curia/secretariat_state/2000/documents/rc_seg-st_20000215_santa-sede-olp_en.html",
+        "classification": "Preliminary comparative study",
+        "summary": "The pact binds the parties on religious rights and church legal status and expresses support for special Jerusalem arrangements; it does not itself settle Israeli–Palestinian borders.",
+        "support": "https://www.vatican.va/roman_curia/secretariat_state/2000/documents/rc_seg-st_20000215_santa-sede-olp_en.html",
+        "counterevidence": "https://www.jta.org/2000/02/15/default/vatican-plo-team-up-on-jerusalem — Israeli protest and Vatican distinction between political and religious questions.",
+        "uncertainty": "Original Israeli diplomatic note, Arabic text, implementation and legal interpretation outstanding."
+      },
+      {
+        "id": "CASE-550",
+        "title": "Redeployment promises versus maps and actual transfer",
+        "date": "2000-02-07",
+        "url": "https://www.un.org/unispal/document/auto-insert-200795/",
+        "classification": "Preliminary comparative study",
+        "summary": "Compare the January handover, Arafat’s January 20 account and the February dispute over proposed maps. Delayed interim jurisdictional changes are not permanent borders.",
+        "support": "https://www.un.org/unispal/document/auto-insert-198715/ ; https://usinfo.org/wf-archive/2000/000121/epf502.htm",
+        "counterevidence": "https://www.un.org/unispal/en/history2/origins-and-evolution-of-the-palestine-problem/part-v-1989-2000 — retrospective records later transfers; timing and private negotiating responsibility require independent sources.",
+        "uncertainty": "Original implementation maps, minutes and Israeli and Palestinian records pending."
+      }
+    ]
+  },
+  "limitations": [
+    "January–February 2000 selective; UN digest and Vanderbilt labels indexed only; direct UN and February Vanderbilt retrieval failed. No Fox News record located; NBC regional entries do not establish Palestinian coverage.",
+    "No original recording playback or map image audit. JTA date discrepancy and GPO tape caveat documented. EU conclusions are a reproduction, not original institutional hosting.",
+    "Global coverage is calendar representation, not daily research completion."
+  ]
+}
