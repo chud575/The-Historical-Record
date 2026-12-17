@@ -1,0 +1,290 @@
+{
+  "edition": "2.74",
+  "parent": "2.73",
+  "scope": "July–August 2000 daily archival gap-fill",
+  "records": [
+    {
+      "id": "I273-001",
+      "event_date": "2000-07-09",
+      "publication_date": "2000-07-09",
+      "source": "CNN",
+      "kind": "Interview catalogue",
+      "title": "Dennis Ross interview on Late Edition",
+      "summary": "State Department peace-process index identifies the interview in its Camp David material.",
+      "url": "https://1997-2001.state.gov/regions/nea/peace_process2000.html",
+      "notes": "Editorial title; individual transcript and broadcast playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Institutional index checked; acquisition lead"
+    },
+    {
+      "id": "I273-002",
+      "event_date": "2000-07-09",
+      "publication_date": "2000-07-09",
+      "source": "ABC News",
+      "kind": "Interview catalogue",
+      "title": "Madeleine Albright interview on This Week",
+      "summary": "State Department peace-process index identifies the interview in its Camp David material.",
+      "url": "https://1997-2001.state.gov/regions/nea/peace_process2000.html",
+      "notes": "Editorial title; individual transcript and broadcast playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Institutional index checked; acquisition lead"
+    },
+    {
+      "id": "I273-003",
+      "event_date": "2000-07-10",
+      "publication_date": "2000-07-10",
+      "source": "ABC News",
+      "kind": "Interview catalogue",
+      "title": "Madeleine Albright interview on Good Morning America",
+      "summary": "State Department peace-process index identifies the interview in its Camp David material.",
+      "url": "https://1997-2001.state.gov/regions/nea/peace_process2000.html",
+      "notes": "Editorial title; individual transcript and broadcast playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Institutional index checked; acquisition lead"
+    },
+    {
+      "id": "I273-004",
+      "event_date": "2000-07-17",
+      "publication_date": "2000-07-17",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Camp David Summit",
+      "summary": "Vanderbilt evening news index lists the topic.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-7",
+      "notes": "Indexed excerpt; title is a catalogue label or editorial paraphrase, not authenticated on-air headline.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue only; playback pending"
+    },
+    {
+      "id": "I273-005",
+      "event_date": "2000-07-17",
+      "publication_date": "2000-07-17",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Camp David Summit",
+      "summary": "Vanderbilt evening news index lists the topic.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-7",
+      "notes": "Indexed excerpt; title is a catalogue label or editorial paraphrase, not authenticated on-air headline.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue only; playback pending"
+    },
+    {
+      "id": "I273-006",
+      "event_date": "2000-07-17",
+      "publication_date": "2000-07-17",
+      "source": "NBC News",
+      "kind": "Broadcast catalogue",
+      "title": "Camp David peace talks",
+      "summary": "Vanderbilt evening news index lists the topic.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-7",
+      "notes": "Indexed excerpt; title is a catalogue label or editorial paraphrase, not authenticated on-air headline.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue only; playback pending"
+    },
+    {
+      "id": "I273-007",
+      "event_date": "2000-08-11",
+      "publication_date": "2000-08-11",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East peace process lobbying for talks",
+      "summary": "Vanderbilt evening news index lists the topic.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-8",
+      "notes": "Indexed excerpt; title is a catalogue label or editorial paraphrase, not authenticated on-air headline.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue only; playback pending"
+    },
+    {
+      "id": "I273-008",
+      "event_date": "2000-07-27",
+      "publication_date": "2000-07-27",
+      "source": "US Department of State",
+      "kind": "Speech transcript",
+      "title": "Clinton interview by Israeli television on peace talks",
+      "summary": "Clinton praised Israeli movement, noted Palestinian movement, and described tentative ideas as nonbinding.",
+      "url": "https://1997-2001.state.gov/regions/nea/000727_clinton_tv.html",
+      "notes": "Contemporaneous mediator account; not independent adjudication or signed terms.",
+      "language": "English (publisher text or translation)",
+      "status": "Published transcript checked"
+    },
+    {
+      "id": "I273-009",
+      "event_date": "2000-07-31",
+      "publication_date": "2000-07-31",
+      "source": "US Department of State",
+      "kind": "Press conference catalogue",
+      "title": "Edward Walker press conference on Camp David in Cairo",
+      "summary": "Official index records the ambassador’s press conference and questions.",
+      "url": "https://1997-2001.state.gov/regions/nea/peace_process2000.html",
+      "notes": "Individual transcript not inspected.",
+      "language": "English (publisher text or translation)",
+      "status": "Institutional index checked; acquisition lead"
+    },
+    {
+      "id": "I273-010",
+      "event_date": "2000-08-11",
+      "publication_date": "2000-08-31",
+      "source": "UN DPR via AFP / DPA / Reuters",
+      "kind": "Contemporary media digest",
+      "title": "Spanish proposal for Madrid conference",
+      "summary": "Spanish foreign minister reportedly discussed a possible follow-up conference.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194183/",
+      "notes": "Date is digest event heading, not verified original dispatch date; underlying dispatch and factual audit outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Digest text checked; attributed report"
+    },
+    {
+      "id": "I273-011",
+      "event_date": "2000-08-14",
+      "publication_date": "2000-08-31",
+      "source": "UN DPR via AFP",
+      "kind": "Contemporary media digest",
+      "title": "Reported demolitions in Silwan",
+      "summary": "Digest reports two home demolitions; underlying orders and independent evidence outstanding.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194183/",
+      "notes": "Date is digest event heading, not verified original dispatch date; underlying dispatch and factual audit outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Digest text checked; attributed report"
+    },
+    {
+      "id": "I273-012",
+      "event_date": "2000-08-15",
+      "publication_date": "2000-08-31",
+      "source": "UN DPR via Haaretz",
+      "kind": "Contemporary media digest",
+      "title": "Reported settlement plot sales figures",
+      "summary": "Digest attributes land-marketing figures to an Israeli legislator citing land administration data; original series unverified.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194183/",
+      "notes": "Date is digest event heading, not verified original dispatch date; underlying dispatch and factual audit outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Digest text checked; attributed report"
+    },
+    {
+      "id": "I273-013",
+      "event_date": "2000-08-16",
+      "publication_date": "2000-08-31",
+      "source": "UN DPR via AFP / DPA / Haaretz / Xinhua",
+      "kind": "Contemporary media digest",
+      "title": "Israeli and Palestinian negotiators reportedly resume talks",
+      "summary": "Ben-Ami reportedly met Erekat and Dahlan in renewed efforts toward a preliminary accord.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194183/",
+      "notes": "Date is digest event heading, not verified original dispatch date; underlying dispatch and factual audit outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Digest text checked; attributed report"
+    },
+    {
+      "id": "I273-014",
+      "event_date": "2000-08-17",
+      "publication_date": "2000-08-31",
+      "source": "UN DPR via DPA",
+      "kind": "Contemporary media digest",
+      "title": "Olive tree dispute near Ramallah",
+      "summary": "Residents reportedly opposed removal of trees; their stated explanation for road construction remains attributed.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194183/",
+      "notes": "Date is digest event heading, not verified original dispatch date; underlying dispatch and factual audit outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Digest text checked; attributed report"
+    },
+    {
+      "id": "I273-015",
+      "event_date": "2000-08-19",
+      "publication_date": "2000-08-31",
+      "source": "UN DPR via Newsday",
+      "kind": "Contemporary media digest",
+      "title": "Competing accounts of Hebron clashes",
+      "summary": "Digest records differing Palestinian and Israeli police accounts of what precipitated clashes.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194183/",
+      "notes": "Date is digest event heading, not verified original dispatch date; underlying dispatch and factual audit outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Digest text checked; attributed report"
+    },
+    {
+      "id": "I273-016",
+      "event_date": "2000-08-22",
+      "publication_date": "2000-08-31",
+      "source": "UN DPR via AFP / DPA / Haaretz / Reuters",
+      "kind": "Contemporary media digest",
+      "title": "King Abdullah meets Arafat and Barak",
+      "summary": "Digest reports Jordanian diplomacy concerning East Jerusalem and Palestinian statehood.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194183/",
+      "notes": "Date is digest event heading, not verified original dispatch date; underlying dispatch and factual audit outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Digest text checked; attributed report"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-284",
+        "title": "Camp David Summit – Israeli Proposal – Jerusalem (Hebrew)",
+        "period": "2000-07",
+        "created": "2000 (catalogue attribution; exact production date unknown)",
+        "source": "Shaul Arieli / Economic Cooperation Foundation",
+        "url": "https://ecf.org.il/media_items/940",
+        "classification": "Proposal map catalogue; authenticity as contemporaneous negotiating exhibit not established",
+        "summary": "ECF attributes this map to Arieli and links it to Barak’s Jerusalem proposal; it distinguishes proposed sovereignty and custodianship, not implemented jurisdiction.",
+        "uncertainty": "Catalogue date 1970-01-17 conflicts with title and citation; retrieval cited 2014-08-27. Image not inspected, original negotiator map not authenticated. Compare https://ecf.org.il/issues/issue/942",
+        "rights": "Unknown; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-430",
+        "title": "Clinton on informal negotiating ideas",
+        "date": "2000-07-27",
+        "source": "White House / US Department of State",
+        "url": "https://1997-2001.state.gov/regions/nea/000727_clinton_tv.html",
+        "classification": "Published original English transcript; recording unverified",
+        "quote": "most of the discussion involved ideas embraced not formally by either side.",
+        "language": "English original",
+        "summary": "Clinton discusses Jerusalem and explains the conditional nature of the talks.",
+        "uncertainty": "Mediator’s account; corroborate with negotiating records and full recording. Does not imply no substantive concessions were made."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-435",
+        "title": "Audio Recording of President Clinton's Remarks on the Middle East Peace Summit and an Exchange with Reporters 7/25/2000",
+        "date": "2000-07-25",
+        "publication_date": "Unknown",
+        "source": "WHCA / Clinton Presidential Library",
+        "url": "https://clinton.presidentiallibraries.us/items/show/118131",
+        "classification": "Institutional audio item catalogue checked",
+        "summary": "Official cassette digitized to MP3; accompanying published remarks already present in timeline.",
+        "language": "English (expected from title and companion transcript; playback pending)",
+        "duration": "25 minutes (catalogue)",
+        "rights": "Item-level rights unverified; link only.",
+        "uncertainty": "No playback, completeness or transcript alignment audit; upload date unknown."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-555",
+        "title": "Camp David Jerusalem ideas: formal offers versus exploratory proposals",
+        "date": "2000-07-27",
+        "url": "https://1997-2001.state.gov/regions/nea/000727_clinton_tv.html",
+        "classification": "Preliminary comparative study; supplements CASE-042",
+        "summary": "Test whether reported concessions constituted final binding terms. Clinton describes movement, especially by Israel on Jerusalem, while noting exploratory ideas were not binding. Joint statement confirms no permanent-status agreement.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-193931 | https://1997-2001.state.gov/regions/nea/000727_clinton_tv.html",
+        "counterevidence": "Retrospective participants disagree about responsibility: https://www.nybooks.com/articles/2001/09/20/camp-david-an-exchange/ | https://www.nybooks.com/articles/2002/06/13/camp-david-and-after-an-exchange-2-a-reply-to-ehud/",
+        "uncertainty": "Original dated proposals, precise territorial denominators and Palestinian and Israeli contemporaneous records needed. Do not equate lack of binding terms with absence of serious concessions."
+      },
+      {
+        "id": "CASE-556",
+        "title": "Camp David archival access and the limits of attributing sole responsibility",
+        "date": "2000-07-25",
+        "url": "https://www.clintonlibrary.gov/research/archives/finding-aids/2008-0729-f-middle-east-peace-process",
+        "classification": "Preliminary source-access and competing testimony study",
+        "summary": "The Clinton Library finding aid lists 97 folders, about 4210 pages, and says most are closed for foreign relations or national security. Public narratives cannot substitute for unavailable records.",
+        "support": "https://www.clintonlibrary.gov/research/archives/finding-aids/2008-0729-f-middle-east-peace-process | https://www.nybooks.com/articles/2001/09/20/camp-david-an-exchange/",
+        "counterevidence": "Contemporaneous joint declaration verifies outcome, not sole responsibility; participant accounts contain competing interpretations. https://clintonwhitehouse4.archives.gov/textonly/library/hot_releases/July_25_2000_1.html",
+        "uncertainty": "Access conditions may change; verify individual releases, testimony and archives on all sides."
+      }
+    ]
+  },
+  "limitations": [
+    "July–August 2000 selective; both Vanderbilt monthly direct opens failed, indexed excerpts used. No new Fox News items; original broadcasts and Arabic/Hebrew transcripts not authenticated.",
+    "ECF map date conflict; image, original map and rights pending. WHCA audio not played. UN digest dispatches not independently retrieved.",
+    "Dropbox materialization failed; local cumulative predecessor verified. GitHub publication and Cloudflare status tracked separately."
+  ]
+}
