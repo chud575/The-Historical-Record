@@ -1248,6 +1248,32 @@
     "status": "Source text or indexed metadata examined; see notes"
   },
   {
+    "id": "I284-001",
+    "event_date": "2002-05-01",
+    "publication_date": "2002-05-01",
+    "source": "ABC News",
+    "kind": "Interview transcript",
+    "title": "Transcript: Arafat Speaks to 'Nightline'",
+    "summary": "Arafat described conditions following his confinement and made allegations concerning provisions for people at the Church of the Nativity.",
+    "url": "https://abcnews.com/Nightline/story?id=128578&page=1",
+    "notes": "Publisher marks transcript uncorrected; allegations attributed, not independently verified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-002",
+    "event_date": "2002-05-01",
+    "publication_date": "2002-05-01",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Arafat Can Move, But Might Get Locked Out",
+    "summary": "Sharon told Ted Koppel that Arafat could leave his headquarters but return from abroad could be restricted. Report describes a prisoner transfer to Jericho.",
+    "url": "https://abcnews.com/International/story?id=79998&page=1",
+    "notes": "Publisher text indexed; conditions attributed to Sharon, not a guarantee of mobility.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I09-010",
     "event_date": "2002-05-02",
     "publication_date": "2002-05-02",
@@ -1272,6 +1298,19 @@
     "notes": "Attributed NGO findings; researchers did not obtain requested IDF information; report states its investigation is not comprehensive.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I284-003",
+    "event_date": "2002-05-03",
+    "publication_date": "2002-05-03",
+    "source": "White House",
+    "kind": "Official statement",
+    "title": "Statement by the Press Secretary",
+    "summary": "White House announced a May 7 meeting with Sharon on regional diplomacy.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/05/20020503-9.html",
+    "notes": "Announcement, not evidence that the meeting had yet occurred.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "R89-008",
@@ -1300,6 +1339,19 @@
     "status": "Source text or indexed metadata examined; see notes"
   },
   {
+    "id": "I284-004",
+    "event_date": "2002-05-07",
+    "publication_date": "2002-05-07",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "President Bush Meets with Prime Minister Sharon",
+    "summary": "Bush called for reconstruction of Palestinian security services and institutions supporting possible statehood.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/05/text/20020507-12.html",
+    "notes": "Public remarks only; implementation not established.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "R89-010",
     "event_date": "2002-05-10",
     "publication_date": "2002-05-10",
@@ -1311,6 +1363,58 @@
     "notes": "Indexed Fox article, AP contribution acknowledged; updated January 13, 2015.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata examined; see notes"
+  },
+  {
+    "id": "I284-005",
+    "event_date": "2002-05-12",
+    "publication_date": "2002-06-02",
+    "source": "Adalah",
+    "kind": "Legal advocacy report",
+    "title": "Cabinet Decision 1813 — family unification freeze (editorial label)",
+    "summary": "Adalah identifies the cabinet decision as freezing Palestinian spouses’ applications for status; later Supreme Court judgment confirms date and policy.",
+    "url": "https://www.adalah.org/en/content/view/6156",
+    "notes": "Interested litigant account; corroborating translated judgment: https://versa.cardozo.yu.edu/node/154",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-006",
+    "event_date": "2002-05-22",
+    "publication_date": "2002-05",
+    "source": "UN DPR",
+    "kind": "Press monitoring digest",
+    "title": "Quartet envoys meet Arafat on reform (editorial label)",
+    "summary": "AFP-attributed digest reports Arafat requested technical support for cabinet and security reforms, with UN envoy calling for fewer movement restrictions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204480/",
+    "notes": "Original AFP dispatch and direct digest opening unavailable; indexed excerpt only.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-007",
+    "event_date": "2002-05-30",
+    "publication_date": "2002-06-02",
+    "source": "Adalah",
+    "kind": "Legal advocacy report",
+    "title": "Petition against family unification freeze (editorial label)",
+    "summary": "Adalah reports filing a petition on behalf of affected families challenging the cabinet decision.",
+    "url": "https://www.adalah.org/en/content/view/6156",
+    "notes": "Litigant account; original petition and docket outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-008",
+    "event_date": "2002-05-31",
+    "publication_date": "2002-06-02",
+    "source": "Adalah",
+    "kind": "Legal advocacy report",
+    "title": "Court orders state response (editorial label)",
+    "summary": "Adalah reports a Supreme Court order requiring the state to respond to its petition and interim injunction motion.",
+    "url": "https://www.adalah.org/en/content/view/6156",
+    "notes": "Procedural order not ruling on merits; original order outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "R89-011",
@@ -1326,6 +1430,19 @@
     "status": "Source text or indexed metadata examined; see notes"
   },
   {
+    "id": "I284-009",
+    "event_date": "2002-06-10",
+    "publication_date": "2002-06-10",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "President Bush Meets with Prime Minister Sharon",
+    "summary": "Bush reiterated the two-state goal; Sharon emphasized security and a negotiating partner.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/06/20020610-1.html",
+    "notes": "Public remarks distinct from private meeting and prior AP footage.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "R89-012",
     "event_date": "2002-06-13",
     "publication_date": "2015-08-04",
@@ -1337,6 +1454,32 @@
     "notes": "Publisher description only; no playback.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata examined; see notes"
+  },
+  {
+    "id": "I284-010",
+    "event_date": "2002-06-13",
+    "publication_date": "2002-06-13",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli Forces Exit Ramallah; Powell Suggests Provisional State",
+    "summary": "Publisher reported withdrawal from Ramallah and Powell raising provisional statehood.",
+    "url": "https://www.foxnews.com/story/israeli-forces-exit-ramallah-powell-suggests-provisional-state",
+    "notes": "Page updated January 13, 2015; original version unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-011",
+    "event_date": "2002-06-23",
+    "publication_date": "2004",
+    "source": "World Bank / Palestinian Authority",
+    "kind": "Retrospective policy document",
+    "title": "100 Days Plan issuance date (editorial label)",
+    "summary": "Annex to later World Bank report dates issuance of the Palestinian reform plan June 23, before the June 24 Bush speech.",
+    "url": "https://www.un.org/unispal/sites/default/files/2004/04/a911738383ded702852571080059ad88_28260.pdf#page=27",
+    "notes": "Retrospective policy document; screenshot failed; original 2002 plan and exact release timing not verified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I09-012",
@@ -1389,6 +1532,71 @@
     "notes": "Indexed Fox/AP page; updated 2015; attributed responses, not acceptance of all conditions.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata examined; see notes"
+  },
+  {
+    "id": "I284-012",
+    "event_date": "2002-06-24",
+    "publication_date": "2002-06-24",
+    "source": "ABC News",
+    "kind": "Published transcript",
+    "title": "Bush Pitches Palestinian State",
+    "summary": "ABC reproduced the presidential speech on leadership, reform and provisional statehood.",
+    "url": "https://abcnews.com/International/story?id=79928&page=1",
+    "notes": "Separate publisher record from inherited news article; published text, not broadcast playback.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-013",
+    "event_date": "2002-06-24",
+    "publication_date": "2002-06-24",
+    "source": "UN Secretary-General",
+    "kind": "Official statement",
+    "title": "Secretary-General welcomes reaffirmation of Palestinian statehood and Israeli security (editorial label)",
+    "summary": "Annan welcomed the stated objective and urged negotiation ending the occupation.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-214048",
+    "notes": "SG/SM/8285; diplomatic reaction, not binding agreement.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-014",
+    "event_date": "2002-06-25",
+    "publication_date": "2002-06-25",
+    "source": "UN Secretary-General",
+    "kind": "Unofficial transcript",
+    "title": "Press encounter on Bush proposal (editorial label)",
+    "summary": "Annan noted reforms had begun earlier and expressed concern about making reform a precondition for political progress.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-195184",
+    "notes": "UN labels transcript unofficial; recording not audited.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-015",
+    "event_date": "2002-06-25",
+    "publication_date": "2002-06-25",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Bush Calls for 'New and Different' Palestinian Leadership",
+    "summary": "Publisher reported cautious Palestinian and favorable Israeli responses alongside objections to externally prescribed leadership.",
+    "url": "https://www.foxnews.com/story/bush-calls-for-new-and-different-palestinian-leadership",
+    "notes": "Updated January 13, 2015; describes June 24 speech and subsequent reactions.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I284-016",
+    "event_date": "2002-06-26",
+    "publication_date": "2002-06-26",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Arafat to Seek Re-Election, Aide Says",
+    "summary": "Publisher reported that an aide expected Arafat to stand for election and that reform plans had been announced.",
+    "url": "https://www.foxnews.com/story/arafat-to-seek-re-election-aide-says",
+    "notes": "Updated January 13, 2015; proposed election timing not evidence of actual election.",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "R90-001",
