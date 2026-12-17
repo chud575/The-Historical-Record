@@ -13,19 +13,6 @@
     "status": "Preliminary"
   },
   {
-    "id": "R09-053",
-    "event_date": "2001-01-01",
-    "publication_date": "2001-01-01",
-    "source": "Palestinian negotiating team / PAC archive",
-    "kind": "Primary document",
-    "title": "Questions and remarks on the Clinton proposal",
-    "summary": "Palestinian negotiators express appreciation for US efforts and articulate concerns over the proposed basis for a final settlement.",
-    "url": "https://www.pac-usa.org/clinton_proposal.htm",
-    "notes": "Reproduction of Palestinian negotiating-team statement, not an authenticated original scan.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I83-001",
     "event_date": "2001-01-01",
     "publication_date": "2001-01-31",
@@ -39,15 +26,15 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "R09-054",
-    "event_date": "2001-01-07",
-    "publication_date": "2001-01-07",
-    "source": "White House",
-    "kind": "Speech transcript",
-    "title": "Clinton explains his peace parameters",
-    "summary": "Clinton describes the leaders’ conditional acceptance as a basis for further efforts; outlines territory, refugees, Jerusalem and security.",
-    "url": "https://clintonwhitehouse5.archives.gov/library/hot_releases/January_7_2001_2.html",
-    "notes": "Clinton’s public account; reservations do not equal an agreed final treaty.",
+    "id": "R09-053",
+    "event_date": "2001-01-01",
+    "publication_date": "2001-01-01",
+    "source": "Palestinian negotiating team / PAC archive",
+    "kind": "Primary document",
+    "title": "Questions and remarks on the Clinton proposal",
+    "summary": "Palestinian negotiators express appreciation for US efforts and articulate concerns over the proposed basis for a final settlement.",
+    "url": "https://www.pac-usa.org/clinton_proposal.htm",
+    "notes": "Reproduction of Palestinian negotiating-team statement, not an authenticated original scan.",
     "language": "English",
     "status": "Source page checked"
   },
@@ -91,6 +78,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "R09-054",
+    "event_date": "2001-01-07",
+    "publication_date": "2001-01-07",
+    "source": "White House",
+    "kind": "Speech transcript",
+    "title": "Clinton explains his peace parameters",
+    "summary": "Clinton describes the leaders’ conditional acceptance as a basis for further efforts; outlines territory, refugees, Jerusalem and security.",
+    "url": "https://clintonwhitehouse5.archives.gov/library/hot_releases/January_7_2001_2.html",
+    "notes": "Clinton’s public account; reservations do not equal an agreed final treaty.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
+    "id": "I276-001",
+    "event_date": "2001-01-14",
+    "publication_date": "2001-01-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Talks",
+    "summary": "Evening news catalogue includes this topic. Individual segment content not independently established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-1",
+    "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
     "id": "I83-005",
     "event_date": "2001-01-14",
     "publication_date": "2001-01-14",
@@ -117,19 +130,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I276-001",
-    "event_date": "2001-01-14",
-    "publication_date": "2001-01-14",
-    "source": "ABC News",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Peace Talks",
-    "summary": "Evening news catalogue includes this topic. Individual segment content not independently established.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-1",
-    "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed catalogue checked; playback pending"
-  },
-  {
     "id": "I83-007",
     "event_date": "2001-01-20",
     "publication_date": "2001-01-31",
@@ -139,6 +139,19 @@
     "summary": "AFP and DPA reported approval of a Palestinian proposal for intensive negotiations.",
     "url": "https://www.un.org/unispal/document/auto-insert-209319/",
     "notes": "Underlying wire dispatch not recovered; editorial title; attributed report, not independent verification.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I83-008",
+    "event_date": "2001-01-21",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival video metadata",
+    "title": "MIDDLE EAST: TABA: INTENSIVE PEACE TALKS LATEST",
+    "summary": "Edited package describes preparations and includes English statements by Nabil Shaath and Yossi Beilin.",
+    "url": "https://www.youtube.com/watch?v=Msz0v1u1nRk",
+    "notes": "Publisher description checked; no playback, duration or original broadcast timestamp verified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked"
   },
@@ -154,19 +167,6 @@
     "notes": "Caroline Drees; dateline Jan 21, digital display Jan 22. Digital publisher headline; print or broadcast wording not verified.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I83-008",
-    "event_date": "2001-01-21",
-    "publication_date": "2015-07-21",
-    "source": "AP Archive",
-    "kind": "Archival video metadata",
-    "title": "MIDDLE EAST: TABA: INTENSIVE PEACE TALKS LATEST",
-    "summary": "Edited package describes preparations and includes English statements by Nabil Shaath and Yossi Beilin.",
-    "url": "https://www.youtube.com/watch?v=Msz0v1u1nRk",
-    "notes": "Publisher description checked; no playback, duration or original broadcast timestamp verified.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I83-009",
@@ -191,6 +191,45 @@
     "summary": "Edited package describes refugee and territorial discussions, with cautious statements from both delegations and the EU envoy.",
     "url": "https://www.youtube.com/watch?v=t8eA_ayO5eI",
     "notes": "Publisher description checked; January 26 package is not the final January 27 joint statement. Playback and duration unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I276-006",
+    "event_date": "2001-01-27",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Edited news footage",
+    "title": "MIDDLE EAST: ARAFAT MAY HAVE TALKS WITH BARAK",
+    "summary": "Catalogue describes possible further leadership meeting and unresolved issues following negotiations.",
+    "url": "https://www.youtube.com/watch?v=Z34T5YT5KG0",
+    "notes": "Possibility not confirmation; English soundbites indexed; playback and original transmission date unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue text checked; playback pending"
+  },
+  {
+    "id": "I83-011",
+    "event_date": "2001-01-27",
+    "publication_date": "2001-01-27",
+    "source": "RTÉ News",
+    "kind": "News article",
+    "title": "Middle East negotiators \"never closer\" to agreement - Ben",
+    "summary": "Contemporary reporting describes the joint statement and the approaching election; prospective Stockholm meeting was not a completed event.",
+    "url": "https://www.rte.ie/news/2001/0127/11974-mideast/",
+    "notes": "Indexed publisher headline and update date checked; print/broadcast version unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I83-012",
+    "event_date": "2001-01-27",
+    "publication_date": "2002-02-14",
+    "source": "EU envoy Miguel Angel Moratinos / UN archive",
+    "kind": "Retrospective negotiating account",
+    "title": "Moratinos non-paper on Taba negotiations",
+    "summary": "Unofficial account based on consultations describes convergence and outstanding differences in territorial, refugee, Jerusalem and security negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200101/",
+    "notes": "UN catalogue assigns Jan 27 2001; UN footer identifies Feb 14 2002 Haaretz publication; separate UN compilation says Jan 14 2002. Journal of Palestine Studies dates completion to summer 2001. Not a signed treaty or verbatim minutes.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked"
   },
@@ -221,43 +260,17 @@
     "status": "Source page checked"
   },
   {
-    "id": "I83-011",
-    "event_date": "2001-01-27",
-    "publication_date": "2001-01-27",
-    "source": "RTÉ News",
-    "kind": "News article",
-    "title": "Middle East negotiators \"never closer\" to agreement - Ben",
-    "summary": "Contemporary reporting describes the joint statement and the approaching election; prospective Stockholm meeting was not a completed event.",
-    "url": "https://www.rte.ie/news/2001/0127/11974-mideast/",
-    "notes": "Indexed publisher headline and update date checked; print/broadcast version unverified.",
+    "id": "I276-007",
+    "event_date": "2001-01-28",
+    "publication_date": "2001-01-28",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official document index",
+    "title": "PM Barak: Diplomatic contacts with Palestinians halted until after election",
+    "summary": "Official index lists the announcement of a pause in diplomatic contacts.",
+    "url": "https://www.gov.il/en/pages/israel-palestinian-negotiations-dec-2000-jan-2001",
+    "notes": "Index label only; underlying full text not retrieved.",
     "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I83-012",
-    "event_date": "2001-01-27",
-    "publication_date": "2002-02-14",
-    "source": "EU envoy Miguel Angel Moratinos / UN archive",
-    "kind": "Retrospective negotiating account",
-    "title": "Moratinos non-paper on Taba negotiations",
-    "summary": "Unofficial account based on consultations describes convergence and outstanding differences in territorial, refugee, Jerusalem and security negotiations.",
-    "url": "https://www.un.org/unispal/document/auto-insert-200101/",
-    "notes": "UN catalogue assigns Jan 27 2001; UN footer identifies Feb 14 2002 Haaretz publication; separate UN compilation says Jan 14 2002. Journal of Palestine Studies dates completion to summer 2001. Not a signed treaty or verbatim minutes.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I276-006",
-    "event_date": "2001-01-27",
-    "publication_date": "2015-07-21",
-    "source": "AP Archive",
-    "kind": "Edited news footage",
-    "title": "MIDDLE EAST: ARAFAT MAY HAVE TALKS WITH BARAK",
-    "summary": "Catalogue describes possible further leadership meeting and unresolved issues following negotiations.",
-    "url": "https://www.youtube.com/watch?v=Z34T5YT5KG0",
-    "notes": "Possibility not confirmation; English soundbites indexed; playback and original transmission date unverified.",
-    "language": "English (publisher text or translation)",
-    "status": "Catalogue text checked; playback pending"
+    "status": "Institutional index checked; underlying document pending"
   },
   {
     "id": "R09-035",
@@ -271,19 +284,6 @@
     "notes": "Follow-up to Jan 27 talks; publication date used as event date for report. Digital publisher headline; print or broadcast wording not verified.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I276-007",
-    "event_date": "2001-01-28",
-    "publication_date": "2001-01-28",
-    "source": "Israel Ministry of Foreign Affairs",
-    "kind": "Official document index",
-    "title": "PM Barak: Diplomatic contacts with Palestinians halted until after election",
-    "summary": "Official index lists the announcement of a pause in diplomatic contacts.",
-    "url": "https://www.gov.il/en/pages/israel-palestinian-negotiations-dec-2000-jan-2001",
-    "notes": "Index label only; underlying full text not retrieved.",
-    "language": "English (publisher text or translation)",
-    "status": "Institutional index checked; underlying document pending"
   },
   {
     "id": "I276-008",
@@ -335,6 +335,32 @@
     "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-2",
     "notes": "Indexed catalogue label; not an authenticated on-air headline. Individual link, duration and playback unverified.",
     "language": "Catalogue English; spoken language unverified",
+    "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I83-014",
+    "event_date": "2001-02-06",
+    "publication_date": "2001-02-12",
+    "source": "Israel Central Elections Committee",
+    "kind": "Official archive",
+    "title": "Special election for prime minister: official historical archive",
+    "summary": "Election took place February 6; results gazette dated February 12. Indexed Hebrew results give Sharon 62.39% and Barak 37.61%.",
+    "url": "https://www.gov.il/en/pages/election-committee-history",
+    "notes": "Historical index itself is later; results gazette text extraction has a conflicting date, and PDF opening failed; figures remain provisional pending scan audit.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I83-015",
+    "event_date": "2001-02-06",
+    "publication_date": "2001-04-12",
+    "source": "Fox News / Associated Press",
+    "kind": "Retrospective news article",
+    "title": "Timeline: Barak's Term",
+    "summary": "Later AP chronology identifies Sharon as winner of the February election.",
+    "url": "https://www.foxnews.com/story/timeline-baraks-term",
+    "notes": "Updated January 13, 2015; not same-day election reporting; original snapshot unavailable.",
+    "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked"
   },
   {
@@ -401,32 +427,6 @@
     "notes": "Gillian Findlay; event February 6, digital display February 7. Digital publisher headline; print or broadcast wording not verified.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I83-014",
-    "event_date": "2001-02-06",
-    "publication_date": "2001-02-12",
-    "source": "Israel Central Elections Committee",
-    "kind": "Official archive",
-    "title": "Special election for prime minister: official historical archive",
-    "summary": "Election took place February 6; results gazette dated February 12. Indexed Hebrew results give Sharon 62.39% and Barak 37.61%.",
-    "url": "https://www.gov.il/en/pages/election-committee-history",
-    "notes": "Historical index itself is later; results gazette text extraction has a conflicting date, and PDF opening failed; figures remain provisional pending scan audit.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I83-015",
-    "event_date": "2001-02-06",
-    "publication_date": "2001-04-12",
-    "source": "Fox News / Associated Press",
-    "kind": "Retrospective news article",
-    "title": "Timeline: Barak's Term",
-    "summary": "Later AP chronology identifies Sharon as winner of the February election.",
-    "url": "https://www.foxnews.com/story/timeline-baraks-term",
-    "notes": "Updated January 13, 2015; not same-day election reporting; original snapshot unavailable.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I276-003",
@@ -533,19 +533,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I83-017",
-    "event_date": "2001-02-25",
-    "publication_date": "2001-02-28",
-    "source": "UN DPR / contemporary press digest",
-    "kind": "Contemporary secondary reproduction",
-    "title": "Powell meets Israeli and Palestinian leaders",
-    "summary": "AFP reported Powell discussed economic hardship with Arafat and assessed prospects for renewed talks after meeting Sharon.",
-    "url": "https://www.un.org/unispal/document/auto-insert-204954/",
-    "notes": "Underlying wire dispatch not recovered; editorial title; attributed report, not independent verification.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I276-005",
     "event_date": "2001-02-25",
     "publication_date": "2001-02-25",
@@ -559,13 +546,13 @@
     "status": "Indexed catalogue checked; playback pending"
   },
   {
-    "id": "I83-018",
-    "event_date": "2001-02-26",
+    "id": "I83-017",
+    "event_date": "2001-02-25",
     "publication_date": "2001-02-28",
     "source": "UN DPR / contemporary press digest",
     "kind": "Contemporary secondary reproduction",
-    "title": "Israeli and Palestinian security officials meet",
-    "summary": "DPA, Reuters and Xinhua reported renewed security discussions intended to restore calm.",
+    "title": "Powell meets Israeli and Palestinian leaders",
+    "summary": "AFP reported Powell discussed economic hardship with Arafat and assessed prospects for renewed talks after meeting Sharon.",
     "url": "https://www.un.org/unispal/document/auto-insert-204954/",
     "notes": "Underlying wire dispatch not recovered; editorial title; attributed report, not independent verification.",
     "language": "English (publisher text or translation)",
@@ -583,6 +570,19 @@
     "notes": "Reported policy conditions, not evidence that they were met or closure ended. Original wire dispatch outstanding.",
     "language": "English (publisher text or translation)",
     "status": "Digest text checked; underlying reports pending"
+  },
+  {
+    "id": "I83-018",
+    "event_date": "2001-02-26",
+    "publication_date": "2001-02-28",
+    "source": "UN DPR / contemporary press digest",
+    "kind": "Contemporary secondary reproduction",
+    "title": "Israeli and Palestinian security officials meet",
+    "summary": "DPA, Reuters and Xinhua reported renewed security discussions intended to restore calm.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204954/",
+    "notes": "Underlying wire dispatch not recovered; editorial title; attributed report, not independent verification.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I83-019",
@@ -858,19 +858,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I84-004",
-    "event_date": "2001-04-11",
-    "publication_date": "2001-04-30",
-    "source": "UN DPR / contemporary press digest",
-    "kind": "Contemporary secondary reproduction",
-    "title": "Israeli and Palestinian security coordination meeting reported",
-    "summary": "The digest reports a meeting with US involvement and Palestinian statements about easing restrictions.",
-    "url": "https://www.un.org/unispal/document/auto-insert-195872/",
-    "notes": "Original dispatch not recovered; claims attributed.",
-    "language": "English (published text or catalogue; original speech language not assumed)",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I277-002",
     "event_date": "2001-04-11",
     "publication_date": "2001-04-11",
@@ -884,12 +871,38 @@
     "status": "Indexed catalogue checked; playback pending"
   },
   {
+    "id": "I84-004",
+    "event_date": "2001-04-11",
+    "publication_date": "2001-04-30",
+    "source": "UN DPR / contemporary press digest",
+    "kind": "Contemporary secondary reproduction",
+    "title": "Israeli and Palestinian security coordination meeting reported",
+    "summary": "The digest reports a meeting with US involvement and Palestinian statements about easing restrictions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195872/",
+    "notes": "Original dispatch not recovered; claims attributed.",
+    "language": "English (published text or catalogue; original speech language not assumed)",
+    "status": "Indexed source excerpt checked"
+  },
+  {
     "id": "I277-003",
     "event_date": "2001-04-14",
     "publication_date": "2001-04-14",
     "source": "NBC News",
     "kind": "Broadcast catalogue",
     "title": "Violence and Easter",
+    "summary": "Evening news catalogue includes a relevant topic; individual report contents unverified.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-4",
+    "notes": "Editorial paraphrase of indexed catalogue label, not on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I277-004",
+    "event_date": "2001-04-15",
+    "publication_date": "2001-04-15",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli attacks",
     "summary": "Evening news catalogue includes a relevant topic; individual report contents unverified.",
     "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-4",
     "notes": "Editorial paraphrase of indexed catalogue label, not on-air headline.",
@@ -908,19 +921,6 @@
     "notes": "Indexed catalogue excerpt, not authenticated on-air headline or playback.",
     "language": "English (published text or catalogue; original speech language not assumed)",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I277-004",
-    "event_date": "2001-04-15",
-    "publication_date": "2001-04-15",
-    "source": "CNN",
-    "kind": "Broadcast catalogue",
-    "title": "Israeli attacks",
-    "summary": "Evening news catalogue includes a relevant topic; individual report contents unverified.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-4",
-    "notes": "Editorial paraphrase of indexed catalogue label, not on-air headline.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed catalogue checked; playback pending"
   },
   {
     "id": "I277-005",
@@ -1027,19 +1027,6 @@
     "status": "Indexed digest checked"
   },
   {
-    "id": "R09-056",
-    "event_date": "2001-04-30",
-    "publication_date": "2001-04-30",
-    "source": "Sharm el-Sheikh Fact-Finding Committee / UN archive",
-    "kind": "Primary document",
-    "title": "Mitchell Report",
-    "summary": "Committee finds no persuasive evidence of a planned PA uprising or deliberate Israeli plan to respond lethally; distinguishes the provocative visit from the ensuing events. Calls for an end to violence and confidence-building measures.",
-    "url": "https://www.un.org/unispal/document/auto-insert-200482/",
-    "notes": "Report findings, not definitive proof of absence of planning. HTML excerpts checked; PDF not audited.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I84-006",
     "event_date": "2001-04-30",
     "publication_date": "2001-04-30",
@@ -1051,6 +1038,19 @@
     "notes": "Companion official reproduction of R09-056; not independent event or corroboration. Report dated April 30; public release covered May 21.",
     "language": "English (published text or catalogue; original speech language not assumed)",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "R09-056",
+    "event_date": "2001-04-30",
+    "publication_date": "2001-04-30",
+    "source": "Sharm el-Sheikh Fact-Finding Committee / UN archive",
+    "kind": "Primary document",
+    "title": "Mitchell Report",
+    "summary": "Committee finds no persuasive evidence of a planned PA uprising or deliberate Israeli plan to respond lethally; distinguishes the provocative visit from the ensuing events. Calls for an end to violence and confidence-building measures.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200482/",
+    "notes": "Report findings, not definitive proof of absence of planning. HTML excerpts checked; PDF not audited.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "R09-057",
@@ -1079,19 +1079,6 @@
     "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
   },
   {
-    "id": "R09-023",
-    "event_date": "2001-05-13",
-    "publication_date": "2001-05-13",
-    "source": "ABC News",
-    "kind": "Broadcast catalog",
-    "title": "Israeli–Palestinian violence",
-    "summary": "Evening news contains a conflict segment.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-5",
-    "notes": "Vanderbilt monthly index search excerpt; editorial paraphrase of catalog topic, not on-air wording. Playback unavailable. Multiple related items grouped if indicated.",
-    "language": "English",
-    "status": "Catalog checked"
-  },
-  {
     "id": "I278-002",
     "event_date": "2001-05-13",
     "publication_date": "2001-05-13",
@@ -1103,6 +1090,19 @@
     "notes": "",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
+  },
+  {
+    "id": "R09-023",
+    "event_date": "2001-05-13",
+    "publication_date": "2001-05-13",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Evening news contains a conflict segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-5",
+    "notes": "Vanderbilt monthly index search excerpt; editorial paraphrase of catalog topic, not on-air wording. Playback unavailable. Multiple related items grouped if indicated.",
+    "language": "English",
+    "status": "Catalog checked"
   },
   {
     "id": "R09-024",
@@ -1222,17 +1222,17 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "R09-025",
+    "id": "I278-005",
     "event_date": "2001-06-02",
     "publication_date": "2001-06-02",
-    "source": "ABC News",
-    "kind": "Broadcast catalog",
-    "title": "Israeli–Palestinian violence",
-    "summary": "Evening news includes coverage of a terrorist attack and the conflict.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-6",
-    "notes": "Vanderbilt monthly index search excerpt; editorial paraphrase of catalog topic, not on-air wording. Playback unavailable. Multiple related items grouped if indicated.",
-    "language": "English",
-    "status": "Catalog checked"
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Cabinet communiqué",
+    "title": "Political-Security Cabinet Communique",
+    "summary": "Cabinet reaffirmed its stated support for the Mitchell report and alleged lack of reciprocal PA action.",
+    "url": "https://www.gov.il/en/pages/political-security-cabinet-communique-2-jun-2001",
+    "notes": "Party allegation, not independently established finding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
   },
   {
     "id": "I84-013",
@@ -1248,30 +1248,17 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I278-005",
+    "id": "R09-025",
     "event_date": "2001-06-02",
     "publication_date": "2001-06-02",
-    "source": "Israel Ministry of Foreign Affairs",
-    "kind": "Cabinet communiqué",
-    "title": "Political-Security Cabinet Communique",
-    "summary": "Cabinet reaffirmed its stated support for the Mitchell report and alleged lack of reciprocal PA action.",
-    "url": "https://www.gov.il/en/pages/political-security-cabinet-communique-2-jun-2001",
-    "notes": "Party allegation, not independently established finding.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
-  },
-  {
-    "id": "I84-014",
-    "event_date": "2001-06-03",
-    "publication_date": "2001-06-03",
     "source": "ABC News",
     "kind": "Broadcast catalog",
-    "title": "Middle East / Israelis vs. Palestinians / Violence / Suicide Bombing",
-    "summary": "Vanderbilt evening-news catalogue item 2; topic label only.",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Evening news includes coverage of a terrorist attack and the conflict.",
     "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-6",
-    "notes": "Indexed catalogue excerpt, not authenticated on-air headline or playback.",
-    "language": "English (published text or catalogue; original speech language not assumed)",
-    "status": "Indexed source excerpt checked"
+    "notes": "Vanderbilt monthly index search excerpt; editorial paraphrase of catalog topic, not on-air wording. Playback unavailable. Multiple related items grouped if indicated.",
+    "language": "English",
+    "status": "Catalog checked"
   },
   {
     "id": "I278-006",
@@ -1285,6 +1272,19 @@
     "notes": "Editorial paraphrase of indexed topic; not an on-air headline.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I84-014",
+    "event_date": "2001-06-03",
+    "publication_date": "2001-06-03",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Suicide Bombing",
+    "summary": "Vanderbilt evening-news catalogue item 2; topic label only.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-6",
+    "notes": "Indexed catalogue excerpt, not authenticated on-air headline or playback.",
+    "language": "English (published text or catalogue; original speech language not assumed)",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I84-022",
@@ -1339,6 +1339,19 @@
     "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
   },
   {
+    "id": "I84-016",
+    "event_date": "2001-06-12",
+    "publication_date": "2001-06-12",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Process / Tentative Plan",
+    "summary": "Vanderbilt evening-news catalogue item 7; topic label only.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-6",
+    "notes": "Indexed catalogue excerpt, not authenticated on-air headline or playback.",
+    "language": "English (published text or catalogue; original speech language not assumed)",
+    "status": "Indexed source excerpt checked"
+  },
+  {
     "id": "R09-038",
     "event_date": "2001-06-12",
     "publication_date": "2001-06-12",
@@ -1352,17 +1365,30 @@
     "status": "Source page checked"
   },
   {
-    "id": "I84-016",
-    "event_date": "2001-06-12",
-    "publication_date": "2001-06-12",
-    "source": "NBC News",
-    "kind": "Broadcast catalog",
-    "title": "Middle East / Peace Process / Tentative Plan",
-    "summary": "Vanderbilt evening-news catalogue item 7; topic label only.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-6",
-    "notes": "Indexed catalogue excerpt, not authenticated on-air headline or playback.",
-    "language": "English (published text or catalogue; original speech language not assumed)",
-    "status": "Indexed source excerpt checked"
+    "id": "I278-009",
+    "event_date": "2001-06-13",
+    "publication_date": "2001",
+    "source": "UN Secretary-General",
+    "kind": "Retrospective official report",
+    "title": "Secretary-General dates Tenet-brokered agreement",
+    "summary": "Report dates ceasefire agreement June 13 and describes subsequent regional diplomacy.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-188671",
+    "notes": "Later report, not contemporary dispatch.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
+  },
+  {
+    "id": "I278-015",
+    "event_date": "2001-06-13",
+    "publication_date": "2002-11-05",
+    "source": "Fox News / Associated Press",
+    "kind": "Retrospective news chronology",
+    "title": "Chronology: The Sharon Coalition",
+    "summary": "AP retrospective dates the Tenet framework to June 13 and describes implementation as unsuccessful.",
+    "url": "https://www.foxnews.com/story/chronology-the-sharon-coalition",
+    "notes": "Not a 2001 Fox broadcast; publisher reports update January 13, 2015.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
   },
   {
     "id": "I84-017",
@@ -1402,32 +1428,6 @@
     "notes": "Publisher displays June 13; URL June 14. Print date not independently verified.",
     "language": "English (published text or catalogue; original speech language not assumed)",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I278-009",
-    "event_date": "2001-06-13",
-    "publication_date": "2001",
-    "source": "UN Secretary-General",
-    "kind": "Retrospective official report",
-    "title": "Secretary-General dates Tenet-brokered agreement",
-    "summary": "Report dates ceasefire agreement June 13 and describes subsequent regional diplomacy.",
-    "url": "https://www.un.org/unispal/en/document/auto-insert-188671",
-    "notes": "Later report, not contemporary dispatch.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
-  },
-  {
-    "id": "I278-015",
-    "event_date": "2001-06-13",
-    "publication_date": "2002-11-05",
-    "source": "Fox News / Associated Press",
-    "kind": "Retrospective news chronology",
-    "title": "Chronology: The Sharon Coalition",
-    "summary": "AP retrospective dates the Tenet framework to June 13 and describes implementation as unsuccessful.",
-    "url": "https://www.foxnews.com/story/chronology-the-sharon-coalition",
-    "notes": "Not a 2001 Fox broadcast; publisher reports update January 13, 2015.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
   },
   {
     "id": "R09-059",
@@ -1495,19 +1495,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "R09-039",
-    "event_date": "2001-06-26",
-    "publication_date": "2001-06-26",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "Bush and Israeli PM Meet",
-    "summary": "Reports discussion over conditions for proceeding with confidence-building measures.",
-    "url": "https://abcnews.com/International/story?id=80859&page=1",
-    "notes": "Publisher display checked. Digital publisher headline; print or broadcast wording not verified.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I84-020",
     "event_date": "2001-06-26",
     "publication_date": "2001-06-26",
@@ -1558,6 +1545,19 @@
     "notes": "Anonymous official account, not verbatim minutes of private meeting.",
     "language": "English (published text or catalogue; original speech language not assumed)",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "R09-039",
+    "event_date": "2001-06-26",
+    "publication_date": "2001-06-26",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "Bush and Israeli PM Meet",
+    "summary": "Reports discussion over conditions for proceeding with confidence-building measures.",
+    "url": "https://abcnews.com/International/story?id=80859&page=1",
+    "notes": "Publisher display checked. Digital publisher headline; print or broadcast wording not verified.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "id": "I278-011",
@@ -1612,19 +1612,6 @@
     "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
   },
   {
-    "id": "I85-001",
-    "event_date": "2001-07-02",
-    "publication_date": "2001-07",
-    "source": "UN DPR / Reuters",
-    "kind": "Contemporary press digest",
-    "title": "Arafat calls for international protection",
-    "summary": "Arafat criticized Israeli targeted killings as violating the ceasefire and sought outside protection.",
-    "url": "https://www.un.org/unispal/document/auto-insert-199066/",
-    "notes": "Attributed political claim; original dispatch not recovered.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source text checked; full source and underlying facts not independently audited"
-  },
-  {
     "event_date": "2001-07-02",
     "publication_date": "2001-07",
     "source": "UN DPR / AFP and other wires",
@@ -1636,6 +1623,19 @@
     "id": "I279-001",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
+  },
+  {
+    "id": "I85-001",
+    "event_date": "2001-07-02",
+    "publication_date": "2001-07",
+    "source": "UN DPR / Reuters",
+    "kind": "Contemporary press digest",
+    "title": "Arafat calls for international protection",
+    "summary": "Arafat criticized Israeli targeted killings as violating the ceasefire and sought outside protection.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199066/",
+    "notes": "Attributed political claim; original dispatch not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; full source and underlying facts not independently audited"
   },
   {
     "id": "R09-040",
@@ -1729,32 +1729,6 @@
     "status": "Indexed source text checked; full source and underlying facts not independently audited"
   },
   {
-    "id": "I85-006",
-    "event_date": "2001-08-10",
-    "publication_date": "2001-08-10",
-    "source": "ABC News",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Israelis vs. Palestinians / Violence / Kharmi Interview",
-    "summary": "Evening-news item 2; indexed subject is Kharmi Interview.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
-    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
-    "language": "English (publisher text or translation)",
-    "status": "Catalogue indexed excerpt checked; playback pending"
-  },
-  {
-    "id": "I85-007",
-    "event_date": "2001-08-10",
-    "publication_date": "2001-08-10",
-    "source": "ABC News",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Israelis vs. Palestinians / Violence / Jerusalem Bombing",
-    "summary": "Evening-news item 4; indexed subject is Jerusalem Bombing.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
-    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
-    "language": "English (publisher text or translation)",
-    "status": "Catalogue indexed excerpt checked; playback pending"
-  },
-  {
     "event_date": "2001-08-10",
     "publication_date": "2001-08-10",
     "source": "CNN",
@@ -1794,6 +1768,32 @@
     "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
   },
   {
+    "id": "I85-006",
+    "event_date": "2001-08-10",
+    "publication_date": "2001-08-10",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Kharmi Interview",
+    "summary": "Evening-news item 2; indexed subject is Kharmi Interview.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue indexed excerpt checked; playback pending"
+  },
+  {
+    "id": "I85-007",
+    "event_date": "2001-08-10",
+    "publication_date": "2001-08-10",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Jerusalem Bombing",
+    "summary": "Evening-news item 4; indexed subject is Jerusalem Bombing.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue indexed excerpt checked; playback pending"
+  },
+  {
     "id": "I85-008",
     "event_date": "2001-08-11",
     "publication_date": "2001-08-11",
@@ -1814,32 +1814,6 @@
     "kind": "Broadcast catalogue",
     "title": "Middle East / Israelis vs. Palestinians / Violence",
     "summary": "Evening-news item 8; indexed subject is Israeli-Palestinian violence.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
-    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
-    "language": "English (publisher text or translation)",
-    "status": "Catalogue indexed excerpt checked; playback pending"
-  },
-  {
-    "id": "I85-010",
-    "event_date": "2001-08-12",
-    "publication_date": "2001-08-12",
-    "source": "ABC News",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Israelis vs. Palestinians / Violence / Haifa Suicide Bombing",
-    "summary": "Evening-news item 2; indexed subject is Haifa Suicide Bombing.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
-    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
-    "language": "English (publisher text or translation)",
-    "status": "Catalogue indexed excerpt checked; playback pending"
-  },
-  {
-    "id": "I85-011",
-    "event_date": "2001-08-12",
-    "publication_date": "2001-08-12",
-    "source": "NBC News",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Israelis vs. Palestinians / Violence / Haifa Suicide Bombing",
-    "summary": "Evening-news item 2; indexed subject is Haifa Suicide Bombing.",
     "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
     "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
     "language": "English (publisher text or translation)",
@@ -1870,6 +1844,32 @@
     "id": "I279-009",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source and underlying facts not independently audited"
+  },
+  {
+    "id": "I85-010",
+    "event_date": "2001-08-12",
+    "publication_date": "2001-08-12",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Haifa Suicide Bombing",
+    "summary": "Evening-news item 2; indexed subject is Haifa Suicide Bombing.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue indexed excerpt checked; playback pending"
+  },
+  {
+    "id": "I85-011",
+    "event_date": "2001-08-12",
+    "publication_date": "2001-08-12",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Haifa Suicide Bombing",
+    "summary": "Evening-news item 2; indexed subject is Haifa Suicide Bombing.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-8",
+    "notes": "Vanderbilt catalogue label, not authenticated on-air headline. No playback; August 26 existing generic NBC lead may describe same broadcast; linked acquisition lead, not independent evidence.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue indexed excerpt checked; playback pending"
   },
   {
     "event_date": "2001-08-13",
@@ -2002,6 +2002,32 @@
     "status": "Catalogue indexed excerpt checked; playback pending"
   },
   {
+    "id": "I280-001",
+    "event_date": "2001-09-03",
+    "publication_date": "2001-09-03",
+    "source": "Israeli Foreign Ministry",
+    "kind": "Official transcript",
+    "title": "Press Conference with Foreign Minister Shimon Peres, 3 September, 2001",
+    "summary": "Peres characterized earlier negotiations as an Israeli offer of statehood and territorial withdrawal rejected by the Palestinians.",
+    "url": "https://www.gov.il/en/pages/press-conference-with-foreign-minister-shimon-peres-3-sep-2001",
+    "notes": "Attributed retrospective negotiating account by an interested party; not an authenticated offer text.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official transcript checked; playback and original language pending"
+  },
+  {
+    "id": "I280-002",
+    "event_date": "2001-09-04",
+    "publication_date": "2001-09-04",
+    "source": "Israeli Foreign Ministry",
+    "kind": "Official transcript",
+    "title": "Briefing by FM Shimon Peres and Deputy FM Michael Melchior to the Diplomatic Corps",
+    "summary": "Peres criticized the Durban conference and reaffirmed efforts toward a ceasefire and the Mitchell and Tenet frameworks.",
+    "url": "https://www.gov.il/en/pages/briefing-by-fm-shimon-peres-and-deputy-fm-michael-melchior-to-the-diplomatic-corps-4-sep-2001",
+    "notes": "",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official transcript checked; claims attributed"
+  },
+  {
     "id": "R09-041",
     "event_date": "2001-09-06",
     "publication_date": "2001-09-06",
@@ -2026,6 +2052,19 @@
     "notes": "Original regulation, radio interviews and implementation not authenticated.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; full source and underlying facts not independently audited"
+  },
+  {
+    "id": "I280-003",
+    "event_date": "2001-09-14",
+    "publication_date": "2001-12-06",
+    "source": "Congressional Research Service",
+    "kind": "Retrospective congressional report",
+    "title": "Sharon sets condition for Peres–Arafat meeting",
+    "summary": "CRS retrospectively records Sharon requiring a period of calm before the meeting.",
+    "url": "https://www.everycrsreport.com/files/20011206_IB91137_ff2b18112f7549791c4cd58a9c1e469a5a647be8.html",
+    "notes": "Not a contemporaneous September publication; original announcement pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I85-017",
@@ -2065,6 +2104,19 @@
     "notes": "Provisional publisher transcript; reported prospects, not proof of resumption.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; full source and underlying facts not independently audited"
+  },
+  {
+    "id": "I280-004",
+    "event_date": "2001-09-19",
+    "publication_date": "2001-09",
+    "source": "UN DPR / AFP and Reuters",
+    "kind": "Contemporary secondary reproduction",
+    "title": "Israeli spokesman discusses ceasefire preconditions",
+    "summary": "The digest reports that Avi Pazner acknowledged reduced attacks while saying the required period of calm had not begun.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195901/",
+    "notes": "Underlying wire dispatches and official transcript not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed digest excerpt checked; statement attributed"
   },
   {
     "id": "I85-020",
@@ -2132,6 +2184,123 @@
     "status": "Indexed source text checked; full source and underlying facts not independently audited"
   },
   {
+    "id": "I280-005",
+    "event_date": "2001-09-29",
+    "publication_date": "2001-09-29",
+    "source": "NBC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-9",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-006",
+    "event_date": "2001-09-30",
+    "publication_date": "2001-09-30",
+    "source": "NBC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-9",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-007",
+    "event_date": "2001-09-30",
+    "publication_date": "2001-09-30",
+    "source": "CNN",
+    "kind": "Broadcast catalog lead",
+    "title": "Middle East violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-9",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-008",
+    "event_date": "2001-10-01",
+    "publication_date": "2001-10-01",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-009",
+    "event_date": "2001-10-02",
+    "publication_date": "2001-10-02",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-019",
+    "event_date": "2001-10-02",
+    "publication_date": "2001-10-02",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "President Meets with Congressional Leaders",
+    "summary": "Bush described Palestinian statehood as part of a prospective settlement, conditional on respect for Israel’s existence.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011002-1.html",
+    "notes": "Statement of policy, not diplomatic recognition or a border agreement.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "I280-020",
+    "event_date": "2001-10-02",
+    "publication_date": "2001-10-02",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Press Briefing by Ari Fleischer",
+    "summary": "Fleischer described a negotiated settlement with both populations living securely in their own states.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011002-11.html",
+    "notes": "",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official transcript checked"
+  },
+  {
+    "id": "I280-010",
+    "event_date": "2001-10-03",
+    "publication_date": "2001-10-03",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-011",
+    "event_date": "2001-10-05",
+    "publication_date": "2001-10-05",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "US–Israel relations: Bush and Sharon",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
     "id": "R09-042",
     "event_date": "2001-10-05",
     "publication_date": "2001-10-05",
@@ -2145,6 +2314,84 @@
     "status": "Source page checked"
   },
   {
+    "id": "I280-021",
+    "event_date": "2001-10-11",
+    "publication_date": "2001-10-11",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "President Holds Prime Time News Conference",
+    "summary": "Bush reiterated support for a Palestinian state with negotiated boundaries and peaceful relations with Israel.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011011-7.html",
+    "notes": "Original White House publication retrieved; separate government compilation dated October 15. Recording playback pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "I280-012",
+    "event_date": "2001-10-17",
+    "publication_date": "2001-10-17",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-013",
+    "event_date": "2001-10-17",
+    "publication_date": "2001-10-17",
+    "source": "NBC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Assassination of Israeli minister Zeevi",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-022",
+    "event_date": "2001-10-17",
+    "publication_date": "2001-11",
+    "source": "United Nations Secretary-General",
+    "kind": "Retrospective official report",
+    "title": "Assassination of Rehavam Zeevi disrupts ceasefire progress",
+    "summary": "A later Secretary-General report attributes the assassination to the PFLP and describes the disruption to diplomatic progress.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-188671",
+    "notes": "Retrospective institutional account; no operational details included.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "I280-014",
+    "event_date": "2001-10-18",
+    "publication_date": "2001-10-18",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-015",
+    "event_date": "2001-10-21",
+    "publication_date": "2001-10-21",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
     "id": "R87-001",
     "event_date": "2001-10-21",
     "publication_date": "2001-10-21",
@@ -2156,6 +2403,45 @@
     "notes": "Item 10; indexed excerpt, not an authenticated on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I280-016",
+    "event_date": "2001-10-22",
+    "publication_date": "2001-10-22",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-017",
+    "event_date": "2001-10-23",
+    "publication_date": "2001-10-23",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
+  },
+  {
+    "id": "I280-018",
+    "event_date": "2001-10-24",
+    "publication_date": "2001-10-24",
+    "source": "ABC News",
+    "kind": "Broadcast catalog lead",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Vanderbilt evening news index lists a segment on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-10",
+    "notes": "Editorial description, not verified on-air headline. Individual segment and playback outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed dated catalogue entry checked"
   },
   {
     "id": "R87-010",
