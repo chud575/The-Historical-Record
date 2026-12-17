@@ -923,32 +923,6 @@
     "status": "Indexed transcript excerpt checked"
   },
   {
-    "id": "R93-010",
-    "event_date": "2003-06-04",
-    "publication_date": "",
-    "source": "US Government Publishing Office",
-    "kind": "Official transcript catalogue",
-    "title": "Remarks at the Red Sea Summit in Aqaba, Jordan",
-    "summary": "Public Papers identifies Abbas’s Arabic remarks as interpreted and notes an incomplete tape.",
-    "url": "https://www.govinfo.gov/app/details/PPP-2003-book1-doc-pg590",
-    "notes": "Same event as I09-017, different documentary provenance; not independent speech.",
-    "language": "English",
-    "status": "Direct catalogue retrieved"
-  },
-  {
-    "id": "R93-011",
-    "event_date": "2003-06-04",
-    "publication_date": "2003-06-04",
-    "source": "WBUR",
-    "kind": "Radio programme archive",
-    "title": "Summit in Aqaba: Bush Pushes for Israeli-Palestinian Peace",
-    "summary": "Panel discussed summit with Israeli and Palestinian advisers and other guests.",
-    "url": "https://www.wbur.org/onpoint/2003/06/04/summit-in-aqaba-bush-pushes-for-israeli-palestinian-peace",
-    "notes": "Publisher duration 24:50; playback not tested.",
-    "language": "English",
-    "status": "Direct programme page retrieved"
-  },
-  {
     "id": "I290-005",
     "event_date": "2003-06-04",
     "publication_date": "2003-06-04",
@@ -973,6 +947,32 @@
     "notes": "Indexed transcript; private meeting not independently observed.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "R93-010",
+    "event_date": "2003-06-04",
+    "publication_date": "",
+    "source": "US Government Publishing Office",
+    "kind": "Official transcript catalogue",
+    "title": "Remarks at the Red Sea Summit in Aqaba, Jordan",
+    "summary": "Public Papers identifies Abbas’s Arabic remarks as interpreted and notes an incomplete tape.",
+    "url": "https://www.govinfo.gov/app/details/PPP-2003-book1-doc-pg590",
+    "notes": "Same event as I09-017, different documentary provenance; not independent speech.",
+    "language": "English",
+    "status": "Direct catalogue retrieved"
+  },
+  {
+    "id": "R93-011",
+    "event_date": "2003-06-04",
+    "publication_date": "2003-06-04",
+    "source": "WBUR",
+    "kind": "Radio programme archive",
+    "title": "Summit in Aqaba: Bush Pushes for Israeli-Palestinian Peace",
+    "summary": "Panel discussed summit with Israeli and Palestinian advisers and other guests.",
+    "url": "https://www.wbur.org/onpoint/2003/06/04/summit-in-aqaba-bush-pushes-for-israeli-palestinian-peace",
+    "notes": "Publisher duration 24:50; playback not tested.",
+    "language": "English",
+    "status": "Direct programme page retrieved"
   },
   {
     "id": "I290-007",
@@ -1131,19 +1131,6 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
-    "id": "R93-018",
-    "event_date": "2003-06-29",
-    "publication_date": "2003-09-08",
-    "source": "Fox News",
-    "kind": "Retrospective chronology",
-    "title": "Timeline: Mideast Violence",
-    "summary": "AP chronology records temporary suspensions of attacks by Palestinian factions and Israeli withdrawal measures.",
-    "url": "https://www.foxnews.com/story/timeline-mideast-violence.amp",
-    "notes": "Later AP chronology, not contemporary June reporting; terms and implementation require separate verification.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I290-012",
     "event_date": "2003-06-29",
     "publication_date": "2003-06-29",
@@ -1168,6 +1155,19 @@
     "notes": "Reporting period June 14–30; exact posting date not established. Original faction statements pending.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "R93-018",
+    "event_date": "2003-06-29",
+    "publication_date": "2003-09-08",
+    "source": "Fox News",
+    "kind": "Retrospective chronology",
+    "title": "Timeline: Mideast Violence",
+    "summary": "AP chronology records temporary suspensions of attacks by Palestinian factions and Israeli withdrawal measures.",
+    "url": "https://www.foxnews.com/story/timeline-mideast-violence.amp",
+    "notes": "Later AP chronology, not contemporary June reporting; terms and implementation require separate verification.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I290-014",
@@ -1196,19 +1196,6 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
-    "id": "R94-001",
-    "event_date": "2003-07-01",
-    "publication_date": "2003-07-01",
-    "source": "NBC News",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Israelis vs. Palestinians / Cease-Fire",
-    "summary": "Archive catalogue identifies a conflict-related evening-news segment.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-7",
-    "notes": "Evening news item 4; indexed catalogue wording, not authenticated on-air headline. No playback.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I291-001",
     "event_date": "2003-07-01",
     "publication_date": "",
@@ -1220,6 +1207,19 @@
     "notes": "Monthly digest, not original Reuters dispatch; actual transfer not established by this record.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "R94-001",
+    "event_date": "2003-07-01",
+    "publication_date": "2003-07-01",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Cease-Fire",
+    "summary": "Archive catalogue identifies a conflict-related evening-news segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-7",
+    "notes": "Evening news item 4; indexed catalogue wording, not authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I291-002",
@@ -1404,19 +1404,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "R94-011",
-    "event_date": "2003-08-21",
-    "publication_date": "2003-08-21",
-    "source": "CNN",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Israelis vs. Palestinians / Violence / Reprisal / Cohen Interview",
-    "summary": "Archive catalogue identifies a conflict-related evening-news segment.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-8",
-    "notes": "Evening news item 8; indexed catalogue wording, not authenticated on-air headline. No playback.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I291-007",
     "event_date": "2003-08-21",
     "publication_date": "2003-08-21",
@@ -1456,6 +1443,32 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
+    "id": "R94-011",
+    "event_date": "2003-08-21",
+    "publication_date": "2003-08-21",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Reprisal / Cohen Interview",
+    "summary": "Archive catalogue identifies a conflict-related evening-news segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-8",
+    "notes": "Evening news item 8; indexed catalogue wording, not authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I291-010",
+    "event_date": "2003-08-22",
+    "publication_date": "2003-08-22",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian conflict — Violence / Hamas",
+    "summary": "Vanderbilt evening news index lists a segment on the conflict; catalogue label paraphrased.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-8",
+    "notes": "ABC News evening news item 4; indexed catalogue only; playback and on-air wording pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "R94-012",
     "event_date": "2003-08-22",
     "publication_date": "2003-08-22",
@@ -1480,19 +1493,6 @@
     "notes": "Evening news item 2; indexed catalogue wording, not authenticated on-air headline. No playback.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I291-010",
-    "event_date": "2003-08-22",
-    "publication_date": "2003-08-22",
-    "source": "ABC News",
-    "kind": "Broadcast catalogue",
-    "title": "Israeli–Palestinian conflict — Violence / Hamas",
-    "summary": "Vanderbilt evening news index lists a segment on the conflict; catalogue label paraphrased.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-8",
-    "notes": "ABC News evening news item 4; indexed catalogue only; playback and on-air wording pending.",
-    "language": "English (published text or catalogue)",
-    "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
     "id": "I291-011",
@@ -1556,6 +1556,32 @@
     "summary": "Vanderbilt evening news index lists a segment on the conflict; catalogue label paraphrased.",
     "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-8",
     "notes": "NBC News evening news item 2; indexed catalogue only; playback and on-air wording pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-001",
+    "event_date": "2003-09-04",
+    "publication_date": "",
+    "source": "Fox News",
+    "kind": "Retrospective chronology",
+    "title": "Timeline: Mideast Violence — parliamentary support dispute",
+    "summary": "Chronology describes Abbas asking legislators to support his administration or remove him.",
+    "url": "https://www.foxnews.com/story/timeline-mideast-violence.amp",
+    "notes": "Entry date differs from archive publication; original parliamentary record pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-002",
+    "event_date": "2003-09-06",
+    "publication_date": "2003-09-06",
+    "source": "White House / American Presidency Project",
+    "kind": "Official statement reproduced",
+    "title": "Statement by the Press Secretary: Prime Minister Abbas’ Submission of His Resignation",
+    "summary": "US administration emphasizes empowering the prime minister, political reform and security responsibilities.",
+    "url": "https://www.presidency.ucsb.edu/documents/statement-the-press-secretary-prime-minister-abbas-submission-his-resignation",
+    "notes": "Institutional reproduction; not evidence of actual distribution of powers.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
@@ -1625,6 +1651,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I292-003",
+    "event_date": "2003-09-08",
+    "publication_date": "2003-09-08",
+    "source": "CNN",
+    "kind": "Rush transcript",
+    "title": "What Could be Another Roadblock to Road Map for Peace",
+    "summary": "American Morning interviews former US diplomat Edward Djerejian about Qureia’s nomination and the consequences of Abbas’s resignation.",
+    "url": "https://transcripts.cnn.com/show/ltm/date/2003-09-08/segment/10",
+    "notes": "Indexed transcript header; direct access blocked; original video and final transcript pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-004",
+    "event_date": "2003-09-09",
+    "publication_date": "2003-09-09",
+    "source": "CBS News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Palestinian PM Post A Hot Potato",
+    "summary": "Reports conflicting accounts of Qureia’s acceptance of the nomination and the need for parliamentary confirmation.",
+    "url": "https://www.cbsnews.com/news/palestinian-pm-post-a-hot-potato/",
+    "notes": "Separates anonymous official claim from Qureia’s own reported hesitation; exact formal acceptance document pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "R94-019",
     "event_date": "2003-09-09",
     "publication_date": "2003-09-09",
@@ -1636,6 +1688,19 @@
     "notes": "Evening news item 2; indexed catalogue wording, not authenticated on-air headline. No playback.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I292-005",
+    "event_date": "2003-09-11",
+    "publication_date": "",
+    "source": "United Nations",
+    "kind": "Secretary-General report (retrospective)",
+    "title": "Israeli security cabinet decision in principle concerning Arafat",
+    "summary": "Secretary-General reports a decision in principle to remove Arafat, not an actual expulsion.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-186930",
+    "notes": "Original Israeli cabinet decision pending; report is later than event.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
     "id": "I09-024",
@@ -1664,6 +1729,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I292-006",
+    "event_date": "2003-09-14",
+    "publication_date": "2003-09-14",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Arafat",
+    "summary": "Vanderbilt lists an NBC evening report on Arafat.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-9",
+    "notes": "Catalogue label, item 5; not authenticated on-air headline or viewed recording.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "R94-021",
     "event_date": "2003-09-16",
     "publication_date": "2003-09 (digest; exact date unverified)",
@@ -1675,6 +1753,19 @@
     "notes": "September chronological review reproduces contemporary reports; vote corroborated by CEIRPP report https://www.un.org/unispal/document/auto-insert-187231/. Draft did not become a resolution.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I292-007",
+    "event_date": "2003-09-19",
+    "publication_date": "2003-09-19",
+    "source": "United Nations",
+    "kind": "General Assembly resolution",
+    "title": "A/RES/ES-10/12 — Safety of elected President of the Palestinian Authority",
+    "summary": "Assembly demands that Israel refrain from deporting or threatening the safety of Arafat.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185428/",
+    "notes": "Adoption date; catalogue records document issue on September 25 and vote 133–4–15. Not a judicial finding.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
     "id": "R94-022",
@@ -1703,6 +1794,84 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I292-008",
+    "event_date": "2003-10-01",
+    "publication_date": "",
+    "source": "United Nations / OCHA",
+    "kind": "Retrospective institutional report",
+    "title": "Israeli government approves revised barrier plan",
+    "summary": "OCHA dates approval of a revised plan to October 1 and publication of the map to October 23.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-208591",
+    "notes": "Original cabinet record pending; plan is not evidence that all sections were built.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-009",
+    "event_date": "2003-10-02",
+    "publication_date": "2003-10-02",
+    "source": "Israel / United Nations reproduction",
+    "kind": "Military order (English translation)",
+    "title": "Declaration Concerning the Closure of Area Number s/2/03 (Seam Area)",
+    "summary": "Military commander declares a closed area citing prevention of attacks; order references a signed map.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195380/",
+    "notes": "UN reproduces English translation; Hebrew original and annex map pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-010",
+    "event_date": "2003-10-05",
+    "publication_date": "2003-10-05",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian violence and Israeli retaliation in Syria",
+    "summary": "Vanderbilt lists an ABC evening report on regional escalation.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Catalogue topic paraphrased; original broadcast pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-011",
+    "event_date": "2003-10-07",
+    "publication_date": "",
+    "source": "United Nations / AP / Reuters",
+    "kind": "Media-monitoring digest",
+    "title": "Qureia emergency cabinet sworn in",
+    "summary": "Digest reports Arafat swearing in seven members of the emergency cabinet and disputed authority over security portfolios.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204356/",
+    "notes": "Digest rather than original wire reports; original decree and parliamentary minutes pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-012",
+    "event_date": "2003-10-08",
+    "publication_date": "2003-10-08",
+    "source": "United Nations / OCHA",
+    "kind": "Contemporary map",
+    "title": "The West Bank Wall — October 2003",
+    "summary": "OCHA map differentiates existing and projected barrier sections, the Green Line and built-up areas.",
+    "url": "https://unispal.un.org/pdfs/wall_overview2.pdf",
+    "notes": "PDF screenshot visually inspected; date precedes October 23 official route publication; not an ownership map.",
+    "language": "English (published text or catalogue)",
+    "status": "Map page visually inspected; underlying survey not audited"
+  },
+  {
+    "id": "I292-013",
+    "event_date": "2003-10-09",
+    "publication_date": "",
+    "source": "United Nations / AP / AFP",
+    "kind": "Media-monitoring digest",
+    "title": "Palestinian Legislative Council postpones cabinet confirmation",
+    "summary": "Digest describes disputes over the cabinet’s emergency status and size; reported resignation was denied.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204356/",
+    "notes": "Attributed press reports; no original parliamentary minutes.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
     "id": "R95-001",
     "event_date": "2003-10-12",
     "publication_date": "2003-10-12",
@@ -1714,6 +1883,45 @@
     "notes": "UN catalogue dates October 12; PalQuest lists Amman October 12 and Geneva December 1. Not government adoption.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I292-014",
+    "event_date": "2003-10-14",
+    "publication_date": "2003-10-14",
+    "source": "United Nations",
+    "kind": "Security Council voting record",
+    "title": "SC/7895 — Security Council fails to adopt barrier draft resolution",
+    "summary": "US veto prevents adoption of draft S/2003/980 after 10 votes in favour and four abstentions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-213454/",
+    "notes": "Indexed institutional press release and verbatim records corroborate vote; not an adopted resolution.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-015",
+    "event_date": "2003-10-15",
+    "publication_date": "2003-10-15",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian violence in Gaza",
+    "summary": "Vanderbilt lists an NBC evening report on violence in Gaza.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Catalogue topic paraphrased; item 3; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I292-016",
+    "event_date": "2003-10-15",
+    "publication_date": "2003-10-15",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza",
+    "summary": "Vanderbilt lists a CNN evening segment on violence in Gaza.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Catalogue label, item 8; original on-air wording and playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
     "id": "R95-002",
@@ -1753,6 +1961,19 @@
     "notes": "A/ES-10/PV.22; includes interpretation; audio not checked.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I292-017",
+    "event_date": "2003-10-23",
+    "publication_date": "",
+    "source": "United Nations",
+    "kind": "Secretary-General report (retrospective)",
+    "title": "Official barrier route map published",
+    "summary": "Secretary-General identifies October 23 publication of the Israeli defence ministry’s route map, which included planned and completed sections.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-188747",
+    "notes": "Later report under ES-10/13; original ministry map and implementation data pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
     "id": "R95-005",
