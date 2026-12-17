@@ -39,19 +39,6 @@
     "status": "Indexed source text or catalogue checked; underlying audit pending"
   },
   {
-    "id": "I79-001",
-    "event_date": "2000-01-05",
-    "publication_date": "2000-01-31",
-    "source": "UN DPR via AFP",
-    "kind": "Press digest",
-    "title": "Prisoner release and eligibility dispute",
-    "summary": "Israel announced a Ramadan release; Palestinian prisoners minister disputed whether the released people met the agreement’s security-prisoner criteria.",
-    "url": "https://www.un.org/unispal/document/auto-insert-198715/",
-    "notes": "Contemporary secondary reproduction; original dispatch and direct digest page unavailable; indexed excerpt checked.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked; independent factual audit pending"
-  },
-  {
     "id": "I270-004",
     "event_date": "2000-01-05",
     "publication_date": "2000-01-05",
@@ -63,6 +50,19 @@
     "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I79-001",
+    "event_date": "2000-01-05",
+    "publication_date": "2000-01-31",
+    "source": "UN DPR via AFP",
+    "kind": "Press digest",
+    "title": "Prisoner release and eligibility dispute",
+    "summary": "Israel announced a Ramadan release; Palestinian prisoners minister disputed whether the released people met the agreement’s security-prisoner criteria.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198715/",
+    "notes": "Contemporary secondary reproduction; original dispatch and direct digest page unavailable; indexed excerpt checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked; independent factual audit pending"
   },
   {
     "id": "I79-002",
@@ -104,19 +104,6 @@
     "status": "Indexed source excerpt checked; independent factual audit pending"
   },
   {
-    "id": "R09-001",
-    "event_date": "2000-01-17",
-    "publication_date": "2000-01-17",
-    "source": "CNN",
-    "kind": "Broadcast catalog",
-    "title": "Israel–Syria negotiations postponed",
-    "summary": "Evening news catalog includes stalled talks and a Palestinian-related topic.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
-    "notes": "Vanderbilt monthly index search excerpt; editorial paraphrase of catalog topic, not on-air wording. Playback unavailable. Multiple related items grouped if indicated.",
-    "language": "English",
-    "status": "Catalog checked"
-  },
-  {
     "id": "I270-005",
     "event_date": "2000-01-17",
     "publication_date": "2000-01-17",
@@ -128,6 +115,19 @@
     "notes": "Editorial paraphrase of indexed archival label; playback and original headline not verified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "R09-001",
+    "event_date": "2000-01-17",
+    "publication_date": "2000-01-17",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Israel–Syria negotiations postponed",
+    "summary": "Evening news catalog includes stalled talks and a Palestinian-related topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-1",
+    "notes": "Vanderbilt monthly index search excerpt; editorial paraphrase of catalog topic, not on-air wording. Playback unavailable. Multiple related items grouped if indicated.",
+    "language": "English",
+    "status": "Catalog checked"
   },
   {
     "id": "I270-006",
@@ -325,32 +325,6 @@
     "status": "Indexed catalogue only; playback pending"
   },
   {
-    "id": "I79-008",
-    "event_date": "2000-03-19",
-    "publication_date": "2000-10-09",
-    "source": "UN Special Committee via Haaretz and Jerusalem Post",
-    "kind": "Retrospective institutional report",
-    "title": "Revised redeployment maps approved",
-    "summary": "The report attributes a 16–6 cabinet decision to contemporary press; final abstention count disputed. The agreed transfer split was 5.1 points from B and 1 from C to A.",
-    "url": "https://www.un.org/unispal/document/auto-insert-184265/",
-    "notes": "Report is a secondary account, not original cabinet minutes. Compare March digest and agreement; direct report page not audited.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked; independent factual audit pending"
-  },
-  {
-    "id": "I79-011",
-    "event_date": "2000-03-19",
-    "publication_date": "2000-03-19",
-    "source": "NBC News",
-    "kind": "Broadcast catalog",
-    "title": "Middle East / Israeli-Palestinian Peace Talks",
-    "summary": "Vanderbilt lists this topic in the evening-news rundown; editorial content not independently examined.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-3",
-    "notes": "Indexed catalogue item 9; direct monthly index retrieval failed. Label is not an authenticated on-air headline. No playback.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed broadcast catalogue label checked"
-  },
-  {
     "id": "I271-003",
     "event_date": "2000-03-19",
     "publication_date": "2000-03-19",
@@ -377,15 +351,28 @@
     "status": "Indexed catalogue only; playback pending"
   },
   {
-    "id": "I79-012",
-    "event_date": "2000-03-20",
-    "publication_date": "2000-03-20",
-    "source": "CNN",
+    "id": "I79-008",
+    "event_date": "2000-03-19",
+    "publication_date": "2000-10-09",
+    "source": "UN Special Committee via Haaretz and Jerusalem Post",
+    "kind": "Retrospective institutional report",
+    "title": "Revised redeployment maps approved",
+    "summary": "The report attributes a 16–6 cabinet decision to contemporary press; final abstention count disputed. The agreed transfer split was 5.1 points from B and 1 from C to A.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184265/",
+    "notes": "Report is a secondary account, not original cabinet minutes. Compare March digest and agreement; direct report page not audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I79-011",
+    "event_date": "2000-03-19",
+    "publication_date": "2000-03-19",
+    "source": "NBC News",
     "kind": "Broadcast catalog",
     "title": "Middle East / Israeli-Palestinian Peace Talks",
     "summary": "Vanderbilt lists this topic in the evening-news rundown; editorial content not independently examined.",
     "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-3",
-    "notes": "Indexed catalogue item 4; direct monthly index retrieval failed. Label is not an authenticated on-air headline. No playback.",
+    "notes": "Indexed catalogue item 9; direct monthly index retrieval failed. Label is not an authenticated on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Indexed broadcast catalogue label checked"
   },
@@ -401,6 +388,19 @@
     "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic, not on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I79-012",
+    "event_date": "2000-03-20",
+    "publication_date": "2000-03-20",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Israeli-Palestinian Peace Talks",
+    "summary": "Vanderbilt lists this topic in the evening-news rundown; editorial content not independently examined.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-3",
+    "notes": "Indexed catalogue item 4; direct monthly index retrieval failed. Label is not an authenticated on-air headline. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed broadcast catalogue label checked"
   },
   {
     "id": "I79-009",
@@ -440,6 +440,45 @@
     "notes": "Indexed catalogue item 3; direct monthly index retrieval failed. Label is not an authenticated on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Indexed broadcast catalogue label checked"
+  },
+  {
+    "id": "I271-006",
+    "event_date": "2000-03-22",
+    "publication_date": "2000-03-22",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Papal visit and Palestinians",
+    "summary": "Catalogue identifies coverage of Palestinians during the pilgrimage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-3",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic, not on-air headline. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I271-007",
+    "event_date": "2000-03-22",
+    "publication_date": "2000-03-22",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Peace negotiations",
+    "summary": "Separate segment; precise negotiating track unconfirmed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-3",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic, not on-air headline. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I271-011",
+    "event_date": "2000-03-22",
+    "publication_date": "2000-03-23",
+    "source": "Holy See",
+    "kind": "Official speech correction",
+    "title": "Dheisheh speech corrections published the next day",
+    "summary": "Vatican bulletin identifies additions and wording changes to the earlier prepared refugee-camp speech.",
+    "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/03/23/0187/00680.html",
+    "notes": "Event March 22; bulletin March 23. Separate documentary correction, not a second visit.",
+    "language": "English (original), Italian translations",
+    "status": "Direct official text checked; recording not checked"
   },
   {
     "id": "I79-014",
@@ -533,58 +572,6 @@
     "status": "Catalog checked"
   },
   {
-    "id": "I271-006",
-    "event_date": "2000-03-22",
-    "publication_date": "2000-03-22",
-    "source": "CNN",
-    "kind": "Broadcast catalogue",
-    "title": "Papal visit and Palestinians",
-    "summary": "Catalogue identifies coverage of Palestinians during the pilgrimage.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-3",
-    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic, not on-air headline. No playback.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed catalogue only; playback pending"
-  },
-  {
-    "id": "I271-007",
-    "event_date": "2000-03-22",
-    "publication_date": "2000-03-22",
-    "source": "CNN",
-    "kind": "Broadcast catalogue",
-    "title": "Peace negotiations",
-    "summary": "Separate segment; precise negotiating track unconfirmed.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-3",
-    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic, not on-air headline. No playback.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed catalogue only; playback pending"
-  },
-  {
-    "id": "I271-011",
-    "event_date": "2000-03-22",
-    "publication_date": "2000-03-23",
-    "source": "Holy See",
-    "kind": "Official speech correction",
-    "title": "Dheisheh speech corrections published the next day",
-    "summary": "Vatican bulletin identifies additions and wording changes to the earlier prepared refugee-camp speech.",
-    "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/03/23/0187/00680.html",
-    "notes": "Event March 22; bulletin March 23. Separate documentary correction, not a second visit.",
-    "language": "English (original), Italian translations",
-    "status": "Direct official text checked; recording not checked"
-  },
-  {
-    "id": "I79-020",
-    "event_date": "2000-03-23",
-    "publication_date": "2000-03-23",
-    "source": "Holy See",
-    "kind": "Primary speech",
-    "title": "Papal address at Yad Vashem",
-    "summary": "John Paul II commemorated Holocaust victims, recalled Jewish friends and rejected antisemitism and racism.",
-    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2000/jan-mar/documents/hf_jp-ii_spe_20000323_yad-vashem-mausoleum.html",
-    "notes": "Official written address; original audio alignment not performed.",
-    "language": "English (publisher text or translation)",
-    "status": "Direct official text checked"
-  },
-  {
     "id": "I271-008",
     "event_date": "2000-03-23",
     "publication_date": "2000-03-23",
@@ -609,6 +596,19 @@
     "notes": "Official bulletin includes English address and Italian translation; no recording alignment.",
     "language": "English (publisher text or translation)",
     "status": "Direct official text checked; recording not checked"
+  },
+  {
+    "id": "I79-020",
+    "event_date": "2000-03-23",
+    "publication_date": "2000-03-23",
+    "source": "Holy See",
+    "kind": "Primary speech",
+    "title": "Papal address at Yad Vashem",
+    "summary": "John Paul II commemorated Holocaust victims, recalled Jewish friends and rejected antisemitism and racism.",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2000/jan-mar/documents/hf_jp-ii_spe_20000323_yad-vashem-mausoleum.html",
+    "notes": "Official written address; original audio alignment not performed.",
+    "language": "English (publisher text or translation)",
+    "status": "Direct official text checked"
   },
   {
     "id": "I271-009",
@@ -936,6 +936,19 @@
     "status": "Indexed source excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I272-001",
+    "event_date": "2000-05-15",
+    "publication_date": "2000-05-15",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli–Palestinian fighting",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
     "id": "I80-009",
     "event_date": "2000-05-18",
     "publication_date": "2000-05-31",
@@ -960,6 +973,136 @@
     "notes": "Contemporary secondary reproduction; original dispatch and direct digest page not independently checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I272-002",
+    "event_date": "2000-05-23",
+    "publication_date": "2000-05-23",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli withdrawal from Lebanon",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I272-009",
+    "event_date": "2000-05-23",
+    "publication_date": "2000-05-23",
+    "source": "Reuters via Cayman Compass",
+    "kind": "News article",
+    "title": "Israeli army to quit Lebanon early",
+    "summary": "Contemporary Reuters dispatch reports readiness for an earlier withdrawal, not its completion.",
+    "url": "https://caymancompass.com/2000/05/23/israeli-army-to-quit-lebanon-early",
+    "notes": "Digitized print archive; publisher warns of transcription errors. Anonymous officer account remains attributed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked; print scan not inspected"
+  },
+  {
+    "id": "I272-010",
+    "event_date": "2000-05-24",
+    "publication_date": "2015-07-23",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Barak speaks on Lebanon withdrawal",
+    "summary": "Barak presents withdrawal as changing the basis for future Israeli responses to violence.",
+    "url": "https://www.youtube.com/watch?v=D6p2BEOZ4gM",
+    "notes": "Edited footage; Hebrew soundbite given in approximate English translation by AP. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher catalogue checked"
+  },
+  {
+    "id": "I272-011",
+    "event_date": "2000-05-24",
+    "publication_date": "2000-05-24",
+    "source": "Australian Broadcasting Corporation",
+    "kind": "Radio transcript",
+    "title": "Israelis’ withdrawal sparks betrayal accusations from SLA",
+    "summary": "Reporter Tim Palmer describes flight of Lebanese allies and their families and allegations of abandonment.",
+    "url": "https://www.abc.net.au/am/archive/articles/2000/05/24/s130441.htm",
+    "notes": "Australian ABC, not US ABC News. Attributed allegations; original audio not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher transcript checked"
+  },
+  {
+    "id": "I272-003",
+    "event_date": "2000-05-26",
+    "publication_date": "2000-05-26",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "UN mission and Lahoud interview",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I272-004",
+    "event_date": "2000-05-27",
+    "publication_date": "2000-05-27",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "People along the Israel–Lebanon border",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I272-005",
+    "event_date": "2000-05-27",
+    "publication_date": "2000-05-27",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Israel–Lebanon border tensions",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I272-006",
+    "event_date": "2000-05-27",
+    "publication_date": "2000-05-27",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel–Lebanon border",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I272-007",
+    "event_date": "2000-05-29",
+    "publication_date": "2000-05-29",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Lebanese prisoners",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
+  },
+  {
+    "id": "I272-012",
+    "event_date": "2000-05-31",
+    "publication_date": "2000-06-01",
+    "source": "Permanent Representative of Israel / UN",
+    "kind": "Diplomatic letter",
+    "title": "Israel reports completion of Lebanon withdrawal",
+    "summary": "Israel’s letter identifies May 24 as the date it carried out its withdrawal decision.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-188634",
+    "notes": "Official Israeli account, not independent confirmation of every claim; compare UN report dated June 16.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official document text checked"
   },
   {
     "id": "I80-011",
@@ -1001,6 +1144,19 @@
     "status": "Indexed source excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I272-013",
+    "event_date": "2000-06-05",
+    "publication_date": "2000-06-16",
+    "source": "UN Secretary-General",
+    "kind": "Institutional report",
+    "title": "Withdrawal-line consultations concluded",
+    "summary": "UN report records reservations raised by both governments about segments of the withdrawal line.",
+    "url": "https://digitallibrary.un.org/record/416349/files/S_2000_590-EN.pdf#page=3",
+    "notes": "Report dated June 16; not a formal border demarcation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed report excerpt checked"
+  },
+  {
     "id": "I80-014",
     "event_date": "2000-06-05",
     "publication_date": "2000-06-30",
@@ -1012,6 +1168,32 @@
     "notes": "Contemporary secondary reproduction; original dispatch and direct digest page not independently checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I272-014",
+    "event_date": "2000-06-06",
+    "publication_date": "2000-06-16",
+    "source": "UN Secretary-General",
+    "kind": "Institutional report",
+    "title": "Withdrawal map transmitted to both sides",
+    "summary": "UNIFIL formally transmitted the withdrawal-line map to Lebanese and Israeli counterparts.",
+    "url": "https://digitallibrary.un.org/record/416349/files/S_2000_590-EN.pdf#page=3",
+    "notes": "Report dated June 16; original map subsequently corrected.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed report excerpt checked"
+  },
+  {
+    "id": "I272-015",
+    "event_date": "2000-06-06",
+    "publication_date": "2000-06-06",
+    "source": "US State Department",
+    "kind": "Official press remarks",
+    "title": "Albright and Arafat press remarks",
+    "summary": "Albright announces Arafat’s acceptance of invitation for June 14 and renewed talks the following week.",
+    "url": "https://1997-2001.state.gov/statements/2000/000606a.html",
+    "notes": "June 14 was the announced visit date; actual Oval Office exchange dated June 15. Distinguish plan from event.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official transcript checked"
   },
   {
     "id": "I80-015",
@@ -1040,6 +1222,45 @@
     "status": "Indexed source excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I272-016",
+    "event_date": "2000-06-15",
+    "publication_date": "2000-06-15",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Remarks before Clinton–Arafat discussions",
+    "summary": "Clinton declines to publicly characterize negotiations and expresses desire to finish on schedule.",
+    "url": "https://clintonwhitehouse6.archives.gov/2000/06/2000-06-15-remarks-by-the-president-in-photo-op-with-chairman-arafat.html",
+    "notes": "GPO notes tape unavailable for verification; wording not audio-aligned. Questions are not findings.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official transcript and GPO metadata checked"
+  },
+  {
+    "id": "I272-017",
+    "event_date": "2000-06-15",
+    "publication_date": "2000-06-15",
+    "source": "White House",
+    "kind": "Official briefing",
+    "title": "Briefing by Jake Siewert and P. J. Crowley",
+    "summary": "White House reports more than three hours of talks focused on the Palestinian track, with no announced next steps.",
+    "url": "https://clintonwhitehouse6.archives.gov/2000/06/2000-06-15-press-briefing-by-jake-siewert-and-pj-crowley.html",
+    "notes": "Official account, not private meeting minutes.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official transcript checked"
+  },
+  {
+    "id": "I272-018",
+    "event_date": "2000-06-16",
+    "publication_date": "2000-06-16",
+    "source": "UN Secretary-General",
+    "kind": "Institutional report",
+    "title": "Report S/2000/590 confirms withdrawal",
+    "summary": "Secretary-General confirms withdrawal for purposes of Security Council resolution 425.",
+    "url": "https://digitallibrary.un.org/record/416349",
+    "notes": "Catalogue establishes report date, scope and map correction. Does not determine permanent sovereignty or all subsequent violations.",
+    "language": "English (publisher text or translation)",
+    "status": "Official catalogue checked"
+  },
+  {
     "id": "I80-017",
     "event_date": "2000-06-17",
     "publication_date": "2000-06-30",
@@ -1051,6 +1272,19 @@
     "notes": "Contemporary secondary reproduction; original dispatch and direct digest page not independently checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I272-008",
+    "event_date": "2000-06-24",
+    "publication_date": "2000-06-24",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Protesters at the Israel–Lebanon border",
+    "summary": "Evening news catalogue includes this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+    "notes": "Editorial paraphrase of indexed Vanderbilt catalogue topic; original on-air title and playback unverified. Regional coverage is contextual; Palestinian-specific content not established except May 15 catalogue topic.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue only; playback pending"
   },
   {
     "id": "I80-018",
@@ -1105,19 +1339,6 @@
     "status": "Indexed source excerpt checked; independent factual audit pending"
   },
   {
-    "id": "R09-048",
-    "event_date": "2000-07-05",
-    "publication_date": "2000-07-05",
-    "source": "Clinton Presidential Library",
-    "kind": "Archival audio",
-    "title": "Camp David summit announcement and questions from reporters",
-    "summary": "Original White House audio, 13 minutes.",
-    "url": "https://clinton.presidentiallibraries.us/items/show/118113",
-    "notes": "WHCA recording; catalog checked; playback not verified.",
-    "language": "English",
-    "status": "Catalog checked"
-  },
-  {
     "id": "I80-021",
     "event_date": "2000-07-05",
     "publication_date": "2000-07-05",
@@ -1129,6 +1350,19 @@
     "notes": "Official institutional statement; indexed text checked, not evidence of negotiating positions in private.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "R09-048",
+    "event_date": "2000-07-05",
+    "publication_date": "2000-07-05",
+    "source": "Clinton Presidential Library",
+    "kind": "Archival audio",
+    "title": "Camp David summit announcement and questions from reporters",
+    "summary": "Original White House audio, 13 minutes.",
+    "url": "https://clinton.presidentiallibraries.us/items/show/118113",
+    "notes": "WHCA recording; catalog checked; playback not verified.",
+    "language": "English",
+    "status": "Catalog checked"
   },
   {
     "id": "R09-049",
@@ -1248,6 +1482,19 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I80-022",
+    "event_date": "2000-07-25",
+    "publication_date": "2000-07-25",
+    "source": "United Nations Secretary-General",
+    "kind": "Official statement",
+    "title": "Secretary-General responds to summit outcome",
+    "summary": "Annan expressed disappointment and encouraged further efforts.",
+    "url": "https://www.un.org/unispal/document/auto-insert-214005/",
+    "notes": "Official institutional statement; indexed text checked, not evidence of negotiating positions in private.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked; independent factual audit pending"
+  },
+  {
     "id": "R09-006",
     "event_date": "2000-07-25",
     "publication_date": "2000-07-25",
@@ -1337,19 +1584,6 @@
     "notes": "Contemporaneous presidential account, not neutral adjudication.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I80-022",
-    "event_date": "2000-07-25",
-    "publication_date": "2000-07-25",
-    "source": "United Nations Secretary-General",
-    "kind": "Official statement",
-    "title": "Secretary-General responds to summit outcome",
-    "summary": "Annan expressed disappointment and encouraged further efforts.",
-    "url": "https://www.un.org/unispal/document/auto-insert-214005/",
-    "notes": "Official institutional statement; indexed text checked, not evidence of negotiating positions in private.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked; independent factual audit pending"
   },
   {
     "id": "R09-030",
@@ -1781,6 +2015,19 @@
     "status": "Catalogue excerpt checked; recording not authenticated"
   },
   {
+    "id": "I81-017",
+    "event_date": "2000-09-29",
+    "publication_date": "2000-09-30",
+    "source": "UN DPR via AFP",
+    "kind": "Press digest",
+    "title": "Jerusalem protests and lethal force",
+    "summary": "Reports described lethal police force; authorities and Palestinian officials disputed justification.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205424/",
+    "notes": "Secondary contemporary digest; original wire report not acquired. Month-end publication date provisional.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source excerpt checked; independent factual audit pending"
+  },
+  {
     "id": "R09-011",
     "event_date": "2000-09-29",
     "publication_date": "2000-09-29",
@@ -1833,32 +2080,6 @@
     "status": "Source page checked"
   },
   {
-    "id": "I81-017",
-    "event_date": "2000-09-29",
-    "publication_date": "2000-09-30",
-    "source": "UN DPR via AFP",
-    "kind": "Press digest",
-    "title": "Jerusalem protests and lethal force",
-    "summary": "Reports described lethal police force; authorities and Palestinian officials disputed justification.",
-    "url": "https://www.un.org/unispal/document/auto-insert-205424/",
-    "notes": "Secondary contemporary digest; original wire report not acquired. Month-end publication date provisional.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source excerpt checked; independent factual audit pending"
-  },
-  {
-    "id": "R09-032",
-    "event_date": "2000-09-30",
-    "publication_date": "2000-09-30",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "Violence Flares in Middle East",
-    "summary": "Reports spreading clashes and competing allegations from Israeli and Palestinian officials.",
-    "url": "https://abcnews.com/International/story?id=82504&page=1",
-    "notes": "Allegations attributed, not independently established. Digital publisher headline; print or broadcast wording not verified.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I81-018",
     "event_date": "2000-09-30",
     "publication_date": "2000-09-30",
@@ -1896,6 +2117,19 @@
     "notes": "Evening news item 2; indexed catalogue wording only; online catalog date, segment duration and playback unverified.",
     "language": "Catalogue English; broadcast language not independently verified",
     "status": "Catalogue excerpt checked; recording not authenticated"
+  },
+  {
+    "id": "R09-032",
+    "event_date": "2000-09-30",
+    "publication_date": "2000-09-30",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "Violence Flares in Middle East",
+    "summary": "Reports spreading clashes and competing allegations from Israeli and Palestinian officials.",
+    "url": "https://abcnews.com/International/story?id=82504&page=1",
+    "notes": "Allegations attributed, not independently established. Digital publisher headline; print or broadcast wording not verified.",
+    "language": "English",
+    "status": "Source page checked"
   },
   {
     "event_date": "2000-10-01",
