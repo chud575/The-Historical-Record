@@ -117,6 +117,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I276-001",
+    "event_date": "2001-01-14",
+    "publication_date": "2001-01-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Talks",
+    "summary": "Evening news catalogue includes this topic. Individual segment content not independently established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-1",
+    "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
     "id": "I83-007",
     "event_date": "2001-01-20",
     "publication_date": "2001-01-31",
@@ -234,6 +247,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I276-006",
+    "event_date": "2001-01-27",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Edited news footage",
+    "title": "MIDDLE EAST: ARAFAT MAY HAVE TALKS WITH BARAK",
+    "summary": "Catalogue describes possible further leadership meeting and unresolved issues following negotiations.",
+    "url": "https://www.youtube.com/watch?v=Z34T5YT5KG0",
+    "notes": "Possibility not confirmation; English soundbites indexed; playback and original transmission date unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue text checked; playback pending"
+  },
+  {
     "id": "R09-035",
     "event_date": "2001-01-28",
     "publication_date": "2001-01-28",
@@ -245,6 +271,58 @@
     "notes": "Follow-up to Jan 27 talks; publication date used as event date for report. Digital publisher headline; print or broadcast wording not verified.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I276-007",
+    "event_date": "2001-01-28",
+    "publication_date": "2001-01-28",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official document index",
+    "title": "PM Barak: Diplomatic contacts with Palestinians halted until after election",
+    "summary": "Official index lists the announcement of a pause in diplomatic contacts.",
+    "url": "https://www.gov.il/en/pages/israel-palestinian-negotiations-dec-2000-jan-2001",
+    "notes": "Index label only; underlying full text not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Institutional index checked; underlying document pending"
+  },
+  {
+    "id": "I276-008",
+    "event_date": "2001-01-31",
+    "publication_date": "2001-02-01",
+    "source": "Israeli-Palestinian Joint Water Committee / Jewish Virtual Library",
+    "kind": "Joint declaration reproduction",
+    "title": "Joint Declaration for Keeping the Water Infrastructure out of the Cycle of Violence",
+    "summary": "Both delegations called for protection of shared water infrastructure and maintenance teams, and renewed their commitment to cooperation.",
+    "url": "https://jewishvirtuallibrary.org/joint-israel-palestinian-call-to-protect-water-supply-february-2001",
+    "notes": "Signed at Erez on January 31; reproduction dated February 1. Signatories Noah Kinarty and Nabil El-Sherif. No finding of compliance.",
+    "language": "English (publisher text or translation)",
+    "status": "Reproduced English text checked; original signed copy pending"
+  },
+  {
+    "id": "I276-002",
+    "event_date": "2001-02-02",
+    "publication_date": "2001-02-02",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israeli Elections / Sharon",
+    "summary": "Evening news catalogue includes this topic. Individual segment content not independently established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-2",
+    "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I276-013",
+    "event_date": "2001-02-02",
+    "publication_date": "2001-02-28",
+    "source": "UN DPR / contemporary press digest",
+    "kind": "Media monitoring",
+    "title": "Reported West Bank movement restrictions",
+    "summary": "Digest attributes to DPA, Reuters and the Jerusalem Post reports of proposed restrictions following attacks on Israeli motorists.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204954/",
+    "notes": "Original orders, specific implementation and humanitarian exceptions not independently verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Digest text checked; underlying reports pending"
   },
   {
     "id": "I83-013",
@@ -351,6 +429,58 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I276-003",
+    "event_date": "2001-02-08",
+    "publication_date": "2001-02-08",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Car Bombing",
+    "summary": "Evening news catalogue includes this topic. Individual segment content not independently established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-2",
+    "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I276-004",
+    "event_date": "2001-02-08",
+    "publication_date": "2001-02-08",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace and Violence / Sharon",
+    "summary": "Evening news catalogue includes this topic. Individual segment content not independently established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-2",
+    "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I276-009",
+    "event_date": "2001-02-08",
+    "publication_date": "2001-02-08",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official document index",
+    "title": "Barak to Bush: Sharon is not bound by negotiating ideas",
+    "summary": "Government index records Barak’s communication about the status of negotiating ideas for his successor.",
+    "url": "https://www.gov.il/en/pages/israel-palestinian-negotiations-dec-2000-jan-2001",
+    "notes": "Full letter not retrieved; compare CRS account, https://www.everycrsreport.com/files/20020102_IB91137_1ad5265e5277841ab2a909ee6e4716374bfa1a23.html",
+    "language": "English (publisher text or translation)",
+    "status": "Institutional index checked; underlying document pending"
+  },
+  {
+    "id": "I276-010",
+    "event_date": "2001-02-09",
+    "publication_date": "2002-01-02",
+    "source": "Congressional Research Service",
+    "kind": "Retrospective report",
+    "title": "US administration position on Clinton proposals",
+    "summary": "CRS dates the Bush administration’s statement that Clinton’s proposals were no longer US proposals to February 9.",
+    "url": "https://www.everycrsreport.com/files/20020102_IB91137_1ad5265e5277841ab2a909ee6e4716374bfa1a23.html",
+    "notes": "Retrospective January 2, 2002 report, not a contemporaneous White House transcript.",
+    "language": "English (publisher text or translation)",
+    "status": "Retrospective text checked; original statement pending"
+  },
+  {
     "id": "R09-022",
     "event_date": "2001-02-11",
     "publication_date": "2001-02-11",
@@ -362,6 +492,32 @@
     "notes": "Vanderbilt monthly index search excerpt; editorial paraphrase of catalog topic, not on-air wording. Playback unavailable. Multiple related items grouped if indicated.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I276-011",
+    "event_date": "2001-02-12",
+    "publication_date": "2001-02-12",
+    "source": "Israel Central Elections Committee",
+    "kind": "Official archive index",
+    "title": "Publication of special prime-ministerial election results",
+    "summary": "Official archive identifies publication in booklet 4960, page 1628, dated February 12; election held February 6.",
+    "url": "https://www.gov.il/en/pages/election-committee-history",
+    "notes": "Do not conflate result publication with polling day. Original gazette not visually inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Official index checked"
+  },
+  {
+    "id": "I276-012",
+    "event_date": "2001-02-13",
+    "publication_date": "2001-02-13",
+    "source": "EU Presidency / UN DPR",
+    "kind": "Diplomatic statement reproduction",
+    "title": "Statement of the Presidency of the European Union on extrajudicial killings",
+    "summary": "EU condemned the Israeli policy it described as extrajudicial killings and called on both authorities to prevent further violence.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199694/",
+    "notes": "Statement is a diplomatic/legal position, not an adjudication of individual incidents. Swedish letter transmitted February 14, A/55/795.",
+    "language": "English (publisher text or translation)",
+    "status": "Reproduced statement checked; original dispatch pending"
   },
   {
     "id": "I83-016",
@@ -390,6 +546,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I276-005",
+    "event_date": "2001-02-25",
+    "publication_date": "2001-02-25",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Powell Visit / Israel vs. Palestinians",
+    "summary": "Evening news catalogue includes this topic. Individual segment content not independently established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-2",
+    "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
     "id": "I83-018",
     "event_date": "2001-02-26",
     "publication_date": "2001-02-28",
@@ -401,6 +570,19 @@
     "notes": "Underlying wire dispatch not recovered; editorial title; attributed report, not independent verification.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I276-014",
+    "event_date": "2001-02-26",
+    "publication_date": "2001-02-28",
+    "source": "UN DPR / contemporary press digest",
+    "kind": "Media monitoring",
+    "title": "Sharon sets conditions for lifting closures",
+    "summary": "Digest attributes to Reuters a demand for a public call to end violence, action against incitement and renewed security coordination.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204954/",
+    "notes": "Reported policy conditions, not evidence that they were met or closure ended. Original wire dispatch outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Digest text checked; underlying reports pending"
   },
   {
     "id": "I83-019",
