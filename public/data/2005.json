@@ -2197,6 +2197,32 @@
     "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
   },
   {
+    "id": "I306-001",
+    "event_date": "2005-11-06",
+    "publication_date": "2005-11-06",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Two-Week Target Set to Open Gaza Crossing",
+    "summary": "Unnamed Israeli security officials described efforts to reopen Rafah within two weeks.",
+    "url": "https://www.foxnews.com/story/two-week-target-set-to-open-gaza-crossing",
+    "notes": "Updated Jan 13, 2015. Anonymous attribution; target, not completed opening.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-002",
+    "event_date": "2005-11-13",
+    "publication_date": "2006-01-30 (OCHA catalogue); 2005-12-31 (UN catalogue)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "The Gaza Strip: Access Report — Erez reopening",
+    "summary": "OCHA dates renewed worker and trader passage at Erez to November 13 after prolonged closure.",
+    "url": "https://unispal.un.org/pdfs/GA1205.pdf",
+    "notes": "December report; two catalogue dates differ.",
+    "language": "English (published text or translation)",
+    "status": "Original institutional PDF text retrieved"
+  },
+  {
     "id": "R103-003",
     "event_date": "2005-11-14",
     "publication_date": "2005-11-14",
@@ -2247,6 +2273,32 @@
     "notes": "Separate source from inherited I10-037 agreement record. Direct opening failed; indexed text retrieved.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I306-003",
+    "event_date": "2005-11-15",
+    "publication_date": "2015-07-21 (archive upload)",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Rice announces deal on Gaza border crossings",
+    "summary": "Edited archival report includes Rice announcing the agreement and earlier crossing footage.",
+    "url": "https://www.youtube.com/watch?v=egGOO_FbaE4",
+    "notes": "Event and upload dates distinguished; playback and duration unchecked.",
+    "language": "English (published text or translation)",
+    "status": "Archive title, upload date and shotlist checked"
+  },
+  {
+    "id": "I306-004",
+    "event_date": "2005-11-18",
+    "publication_date": "2005-11-30",
+    "source": "AP / UNISPAL",
+    "kind": "Media digest event extract",
+    "title": "Chronological Review of Events/November 2005 — Fatah primaries postponed",
+    "summary": "UN digest attributes postponement of Fatah primaries to AP reporting on internal disputes and lack of readiness.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197130/",
+    "notes": "Not an original AP headline; reported explanations not independently established.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
   },
   {
     "id": "R103-006",
@@ -2327,6 +2379,19 @@
     "status": "Indexed catalogue entry checked; playback pending"
   },
   {
+    "id": "I306-005",
+    "event_date": "2005-11-25",
+    "publication_date": "Official Journal publication day pending; act dated 2005-11-25",
+    "source": "European Union",
+    "kind": "Legal instrument",
+    "title": "Council Joint Action 2005/889/CFSP on establishing EU BAM Rafah",
+    "summary": "EU established a monitoring and capacity-building mission with an operational start date of November 25.",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32005E0889",
+    "notes": "Original act dated November 25; official publication day not independently verified; direct access blocked by anti-bot page.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
     "id": "R103-012",
     "event_date": "2005-11-26",
     "publication_date": "2005-12-31",
@@ -2338,6 +2403,19 @@
     "notes": "Report covers December; UN catalogue gives December 31; exact original posting date uncertain. Page 2 visually inspected.",
     "language": "English (publisher text or translation)",
     "status": "Source page visually checked; underlying data audit pending"
+  },
+  {
+    "id": "I306-006",
+    "event_date": "2005-11-29",
+    "publication_date": "2005-11-30",
+    "source": "AP / UNISPAL",
+    "kind": "Media digest event extract",
+    "title": "Chronological Review of Events/November 2005 — Fatah primary suspension",
+    "summary": "UN digest attributes to senior Fatah officials a suspension of West Bank primaries over suspected fraud.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197130/",
+    "notes": "AP attribution; underlying ballot records and original report not retrieved.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
   },
   {
     "id": "R103-013",
@@ -2353,6 +2431,45 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I306-007",
+    "event_date": "2005-12-04",
+    "publication_date": "2005-12-04",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Institutional announcement",
+    "title": "The CEC continues to receive nomination applications",
+    "summary": "CEC recorded early district nomination submissions. The English page contains inconsistent totals and an erroneous election-year reference.",
+    "url": "https://www.elections.ps/tabid/146/PgrID/9114/PageID/1/ArtMID/9115/ArticleID/837/language/en-US/Default.aspx",
+    "notes": "44 in table; later paragraph gives 190; January 25, 2005 appears despite December 2005 publication. Do not silently harmonize; compare Dec 18 announcement.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-008",
+    "event_date": "2005-12-06",
+    "publication_date": "2005-12-06",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Institutional announcement",
+    "title": "The CEC met to process nomination applications",
+    "summary": "CEC reported accepting 67 of 68 applications reviewed and planning supplementary voter registration.",
+    "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/838/Default.aspx",
+    "notes": "Interim application processing, not final candidate count.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-009",
+    "event_date": "2005-12-08",
+    "publication_date": "2005-12-31",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Media digest event extract",
+    "title": "Chronological Review of Events/December 2005 — bus convoy negotiations",
+    "summary": "UN review reports Israeli withdrawal from negotiations on planned Gaza–West Bank bus convoys.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196305/",
+    "notes": "Digest wording, not original press headline; Quartet Dec 23 report says discussions continued.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
     "id": "R103-014",
     "event_date": "2005-12-15",
     "publication_date": "2005-12-23",
@@ -2366,6 +2483,32 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I306-010",
+    "event_date": "2005-12-15",
+    "publication_date": "2005-12-15",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Young Fatah Activists Form Own Faction",
+    "summary": "AP reported a competing candidate slate and negotiations to reunite Fatah ahead of legislative elections.",
+    "url": "https://www.foxnews.com/story/young-fatah-activists-form-own-faction",
+    "notes": "Updated Jan 13, 2015; attributed allegations of favoritism are not findings.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-011",
+    "event_date": "2005-12-18",
+    "publication_date": "2005-12-18",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Institutional announcement",
+    "title": "The CEC publishes the preliminary list of candidates",
+    "summary": "CEC announced preliminary district and list candidates and procedures for challenges and withdrawals.",
+    "url": "https://www.elections.ps/tabid/146/PgrID/9114/PageID/37/ArtMID/9115/ArticleID/847/language/en-US/Default.aspx",
+    "notes": "Not final list; original Arabic materials pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
     "id": "R103-015",
     "event_date": "2005-12-20",
     "publication_date": "2005-12-21",
@@ -2377,6 +2520,71 @@
     "notes": "Release dateline December 20; media center posting December 21.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I306-012",
+    "event_date": "2005-12-20",
+    "publication_date": "Unestablished; English reproduction of decree dated 2005-12-20",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Presidential decree reproduction",
+    "title": "Presidential Decree No. (22) of 2005 Concerning starting the Nomination Stage for Legislative Elections",
+    "summary": "CEC English text confirms the January 25, 2006 election and lists a nomination period that had already ended by its stated signature date.",
+    "url": "https://www.elections.ps/tabid/1277/language/en-US/Default.aspx",
+    "notes": "Temporal discrepancy retained; verify original Arabic decree and gazette.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-013",
+    "event_date": "2005-12-22",
+    "publication_date": "2005-12-22",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Institutional announcement",
+    "title": "CEC meets to discuss submitted challenges to candidate registration",
+    "summary": "CEC reported rejecting requests to reopen nominations following disruptions to its offices, while noting appeal rights.",
+    "url": "https://www.elections.ps/tabid/146/ArtMID/9115/ArticleID/853/language/en-US/Default.aspx",
+    "notes": "Commission account of its own decisions; original court files not obtained.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-014",
+    "event_date": "2005-12-23",
+    "publication_date": "2005-12-23",
+    "source": "Quartet Special Envoy",
+    "kind": "Implementation report",
+    "title": "Agreement on Movement and Access (AMA) — third implementation report",
+    "summary": "Report records missed December 15 convoy deadline and ongoing discussions; scanner installation preparations were underway.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206983/",
+    "notes": "Separate report date from missed deadline already catalogued.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-015",
+    "event_date": "2005-12-28",
+    "publication_date": "2005-12-28",
+    "source": "Quartet",
+    "kind": "Diplomatic statement",
+    "title": "Quartet statement on upcoming Palestinian elections",
+    "summary": "Quartet supported elections and called for security, nonviolence and participation by Jerusalem residents through agreed arrangements.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203556/",
+    "notes": "Diplomatic conditions and recommendations, not an election observation verdict.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I306-016",
+    "event_date": "2005-12-30",
+    "publication_date": "2006-01-30 (OCHA catalogue); 2005-12-31 (UN catalogue)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "The Gaza Strip: Access Report — temporary Rafah shutdown",
+    "summary": "OCHA reported a temporary shutdown by Palestinian Authority officers and evacuation of EU monitors.",
+    "url": "https://unispal.un.org/pdfs/GA1205.pdf#page=2",
+    "notes": "Circumstances and motives not independently corroborated.",
+    "language": "English (published text or translation)",
+    "status": "Original PDF page 2 visually checked"
   },
   {
     "id": "R103-016",
