@@ -1,0 +1,303 @@
+{
+  "edition": "2.99",
+  "parent": "2.98-r1",
+  "scope": "July–August 2004 supplemental gap-fill",
+  "records": [
+    {
+      "id": "I298-001",
+      "event_date": "2004-07-05",
+      "publication_date": "2004-07-05",
+      "source": "Fox News",
+      "kind": "Broadcast catalogue label",
+      "title": "Middle East / Israelis vs. Palestinians / Violence",
+      "summary": "Vanderbilt lists a conflict segment in the July 5 Fox evening program.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+      "notes": "Catalogue description, not verified on-air headline. Individual clip, content and duration unverified.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-002",
+      "event_date": "2004-07-09",
+      "publication_date": "2004-07-09",
+      "source": "International Court of Justice",
+      "kind": "Separate judicial declaration",
+      "title": "Declaration of Judge Buergenthal",
+      "summary": "The sole judge voting against the merits criticized the evidentiary basis and the treatment of self-defence; he accepted the applicability of humanitarian law and the illegality of West Bank settlements under Article 49(6).",
+      "url": "https://api.icj-cij.org/sites/default/files/case-related/131/131-20040709-ADV-01-05-EN.pdf",
+      "notes": "Declaration paras 1–3, 5–6 and 9; judge agreed Court had jurisdiction but opposed exercising discretion. PDF text retrieved; visual page retrieval failed. Distinct from majority opinion; no conclusion that the whole barrier was lawful.",
+      "language": "English (published text or translation)",
+      "status": "Primary PDF text checked; screenshot failed"
+    },
+    {
+      "id": "I298-003",
+      "event_date": "2004-07-13",
+      "publication_date": "2004-07",
+      "source": "United Nations / DPR",
+      "kind": "Contemporary media and document digest",
+      "title": "Chronological Review of Events/July 2004",
+      "summary": "UN envoy Terje Rød-Larsen briefed the Security Council; the review records subsequent Palestinian objections to the briefing.",
+      "url": "https://www.un.org/unispal/document/auto-insert-201635/",
+      "notes": "Meeting S/PV.5002 identified; original meeting record and exact wording of Palestinian response pending. Publication day not verified.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-004",
+      "event_date": "2004-07-16",
+      "publication_date": "2004-07-16",
+      "source": "United Nations General Assembly",
+      "kind": "Verbatim meeting record (excerpts)",
+      "title": "Separation wall/ICJ Advisory Opinion – GA ESS debate – Verbatim record (excerpts)",
+      "summary": "The emergency session resumed following requests by Jordan on behalf of Arab states and Malaysia on behalf of the Non-Aligned Movement.",
+      "url": "https://www.un.org/unispal/document/auto-insert-187745/",
+      "notes": "A/ES-10/PV.24; meeting distinct from July 20 adoption; indexed excerpt only.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-005",
+      "event_date": "2004-07-17",
+      "publication_date": "2004-11-20",
+      "source": "Fox News",
+      "kind": "Retrospective profile",
+      "title": "Bio: Ahmed Qureia",
+      "summary": "Fox’s later profile dates Qureia’s attempted resignation to July 17, amid a dispute about his authority.",
+      "url": "https://www.foxnews.com/story/bio-ahmed-qureia.amp",
+      "notes": "Published November 20; updated January 14, 2015. July 18 contemporary CBS/AP coverage corroborates resignation but exact submission time not established. Not a July publication.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-006",
+      "event_date": "2004-07-18",
+      "publication_date": "2004-07-18",
+      "source": "CBS News/AP",
+      "kind": "Contemporary wire report",
+      "title": "Palestinian Shakeup In Full Swing",
+      "summary": "AP describes Qureia’s offered resignation and changes to Palestinian security leadership.",
+      "url": "https://www.cbsnews.com/news/palestinian-shakeup-in-full-swing/",
+      "notes": "Publication date; separate from initial submission as dated in later Fox profile. Underlying resignation letter unavailable.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-007",
+      "event_date": "2004-07-19",
+      "publication_date": "2004-07-20",
+      "source": "Reuters / Times of Malta",
+      "kind": "Contemporary wire report",
+      "title": "Palestinian leadership crisis boils on",
+      "summary": "Reuters reported that Qureia remained in office provisionally after a cabinet meeting, while his authority was still disputed.",
+      "url": "https://timesofmalta.com/article/palestinian-leadership-crisis-boils-on.117228",
+      "notes": "Event inferred from article dated July 20 referring to the preceding day; officials’ statements attributed, not proof of actual authority.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-008",
+      "event_date": "2004-07-19",
+      "publication_date": "2004-07-19",
+      "source": "United Nations General Assembly",
+      "kind": "Verbatim meeting record",
+      "title": "Separation wall/ICJ Advisory Opinion – GA ESS debate – Verbatim record",
+      "summary": "The Assembly continued discussion of the proposed response to the ICJ opinion before the following day’s vote.",
+      "url": "https://www.un.org/unispal/document/auto-insert-184408/",
+      "notes": "A/ES-10/PV.26; not the final adopted resolution.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-009",
+      "event_date": "2004-07-21",
+      "publication_date": "2004-07-21",
+      "source": "United Nations",
+      "kind": "Official press conference transcript (excerpts)",
+      "title": "ICJ advisory opinion of separation wall/Envoy – SecGen press conference at UNHQ (21 July 2004)",
+      "summary": "Annan discussed the barrier litigation and the Palestinian leadership crisis, including the need to strengthen prime-ministerial and security authority.",
+      "url": "https://www.un.org/unispal/document/auto-insert-214101/",
+      "notes": "Published institutional English excerpt; recording and full transcript outstanding. Related UNSCO press release corroborates reform emphasis.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-010",
+      "event_date": "2004-07-27",
+      "publication_date": "2004-07-28",
+      "source": "Fox News",
+      "kind": "Contemporary AP report",
+      "title": "Israel to Pay Settlers to Leave Gaza, West Bank",
+      "summary": "The AP article reports compensation negotiations and Qureia withdrawing his resignation following an agreement with Arafat.",
+      "url": "https://www.foxnews.com/story/israel-to-pay-settlers-to-leave-gaza-west-bank.amp",
+      "notes": "Article published July 28; reconciliation described as Tuesday July 27. Updated January 14, 2015. Actual implementation of promised powers unverified.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-011",
+      "event_date": "2004-08-02",
+      "publication_date": "2004-08-02",
+      "source": "Fox News",
+      "kind": "Contemporary AP report",
+      "title": "Palestinian Collaborators Killed in Hospital",
+      "summary": "AP reported the killings of two Palestinians convicted of collaborating with Israeli intelligence, illustrating a crisis of institutional protection.",
+      "url": "https://www.foxnews.com/story/palestinian-collaborators-killed-in-hospital",
+      "notes": "Published August 2; updated January 14, 2015. Trial records, individual criminal responsibility and investigation not independently checked.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-012",
+      "event_date": "2004-08-06",
+      "publication_date": "2004-08",
+      "source": "OCHA",
+      "kind": "Monthly humanitarian report",
+      "title": "Humanitarian update – August 2004 – OCHA report",
+      "summary": "OCHA reported that Rafah passenger movement resumed following a closure, while restrictions on some passengers continued.",
+      "url": "https://www.un.org/unispal/document/auto-insert-202741/",
+      "notes": "Report month, not verified release day. OCHA attributes security rationale to Israel; closure onset differs in July and August reports (11 vs 18 July), not resolved.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-013",
+      "event_date": "2004-08-15",
+      "publication_date": "2004-08",
+      "source": "OCHA",
+      "kind": "Monthly humanitarian report",
+      "title": "Humanitarian update – August 2004 – OCHA report",
+      "summary": "OCHA reported a hunger strike by Palestinian prisoners and detainees seeking improved detention conditions.",
+      "url": "https://www.un.org/unispal/document/auto-insert-202741/",
+      "notes": "Report month, not verified release day. Prisoner classifications and independent inspection records outstanding.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-014",
+      "event_date": "2004-08-18",
+      "publication_date": "2004-08-19",
+      "source": "European Union",
+      "kind": "Official declaration (extracts)",
+      "title": "Declaration by the Presidency on the Israeli decision to issue tenders for the construction of 1000 housing units in settlements",
+      "summary": "EU Presidency criticized new West Bank settlement tenders and restated the Roadmap settlement freeze.",
+      "url": "https://www.un.org/unispal/document/auto-insert-193524/",
+      "notes": "Declaration dated August 18; UN catalogue publication August 19. Tenders are not completed housing units. Israeli tender documents pending.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-015",
+      "event_date": "2004-08-19",
+      "publication_date": "2004-08",
+      "source": "OCHA",
+      "kind": "Monthly humanitarian report",
+      "title": "Humanitarian update – August 2004 – OCHA report",
+      "summary": "OCHA reported that Israel’s High Court requested a government response to the ICJ opinion within 30 days in a West Bank petition.",
+      "url": "https://www.un.org/unispal/document/auto-insert-202741/",
+      "notes": "Original Shuqba court order pending; corroborated by Special Rapporteur report paragraph 38. Not a final ruling on the entire barrier.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-016",
+      "event_date": "2004-08-21",
+      "publication_date": "2004-08-21",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue label",
+      "title": "Middle East / Israeli-Palestinian Relationship",
+      "summary": "Vanderbilt lists this segment in ABC evening news.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-8",
+      "notes": "Catalogue description only; not verified on-air headline, individual clip or duration.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    },
+    {
+      "id": "I298-017",
+      "event_date": "2004-08-24",
+      "publication_date": "2004-08-24",
+      "source": "Permanent Observer of Palestine / United Nations",
+      "kind": "Official diplomatic letter",
+      "title": "Land confiscation/Israel’s settlements programme – Letter from Palestine",
+      "summary": "Nasser Al-Kidwa raised Palestinian objections to settlement expansion and argued it undermined negotiations.",
+      "url": "https://www.un.org/unispal/document/auto-insert-186393/",
+      "notes": "A/58/877–S/2004/678. Attributed diplomatic allegations; planning records and property-level title evidence not independently established.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text or metadata checked; underlying evidence pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-309",
+        "title": "June 30, 2004 revised barrier map: OCHA acquisition and provenance cross-check",
+        "period": "June–July 2004",
+        "created": "Israeli government route map June 30, 2004; OCHA analysis July 8 per prior catalogue",
+        "source": "Israeli Ministry of Defence / OCHA / UNISPAL",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-200429",
+        "classification": "Contemporary thematic cartographic catalogue supplement to MAP-083 and MAP-308; not a new distinct map",
+        "summary": "OCHA reports that the updated official route was published June 30 and projected a length of 622 km. October 23, 2003 was the preceding official publication. Projected infrastructure is not a sovereign boundary, title register or evidence of construction completion.",
+        "uncertainty": "Direct retrieval failed; indexed report checked. Original Ministry map, legend, scale and individual route geometry not inspected. Exact report publication date remains subject to MAP-083 dating note.",
+        "rights": "Link only; item-specific reproduction permission not verified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-455",
+        "title": "Thomas Buergenthal — judicial declaration on the separation barrier",
+        "date": "2004-07-09",
+        "source": "International Court of Justice",
+        "url": "https://api.icj-cij.org/sites/default/files/case-related/131/131-20040709-ADV-01-05-EN.pdf",
+        "classification": "Primary published English judicial declaration, paragraph 1; text checked; visual verification failed",
+        "quote": "there is much in the Opinion with which I agree.",
+        "language": "Published English; French edition available in case catalogue; not a spoken quotation",
+        "summary": "The dissenting judge accepted important parts of the majority’s legal framework while disputing sufficiency of evidence and the decision to render an advisory opinion. Paragraph 9 agrees that settlements violate Article 49(6).",
+        "uncertainty": "PDF screenshot unavailable; exact archival upload date not established. Read paragraphs 1–10 in context."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-461",
+        "title": "UN General Assembly emergency special session, July 16–20, 2004",
+        "date": "2004-07-16",
+        "publication_date": "Unknown archival upload; events July 16, 19 and 20, 2004",
+        "source": "United Nations General Assembly",
+        "url": "https://www.un.org/en/ga/sessions/emergency10th.shtml",
+        "classification": "Institutional legacy audiovisual catalogue; indexed listings checked",
+        "summary": "Five RealPlayer listings: July 16 morning and afternoon; July 19; July 20 parts 1 and 2. Contemporary written proceedings separately catalogued.",
+        "language": "Unverified original speech and interpretation channels",
+        "duration": "Catalogue labels 01:50, 01:30, 00:20, 00:10 and 00:10; units and actual runtimes not independently verified",
+        "rights": "Link only; UN recording-specific reuse permission unverified",
+        "uncertainty": "Direct page retrieval and media playback not available. Completeness, upload dates, stream URLs, sound and interpretation alignment unknown."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-604",
+        "title": "July 2004 ICJ opinion: majority legal findings versus Buergenthal’s evidentiary objections",
+        "date": "2004-07-09",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-205577",
+        "classification": "Preliminary comparative legal analysis; extends CASE-594 and CASE-603",
+        "summary": "The ICJ voted unanimously on jurisdiction and 14–1 to render the opinion, finding the construction in occupied territory and its associated regime unlawful. Buergenthal objected to the evidence and analysis of military necessity, but accepted the applicability of humanitarian law and the illegality of settlements under Article 49(6). The June 30 Israeli Beit Sourik judgment addressed specific route sections; the July 20 General Assembly action and August 19 Israeli procedural order are distinct from the advisory opinion.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-205577 | https://www.un.org/unispal/document/auto-insert-182909 | https://versa.cardozo.yu.edu/node/64",
+        "counterevidence": "https://api.icj-cij.org/sites/default/files/case-related/131/131-20040709-ADV-01-05-EN.pdf | https://www.un.org/unispal/en/document/auto-insert-184517",
+        "uncertainty": "Full majority and separate-opinion audit, original government route and security evidence, and Shuqba court order still pending. Advisory opinion not a binding contentious judgment, but addresses legal obligations."
+      },
+      {
+        "id": "CASE-605",
+        "title": "Qureia resignation crisis: formal Palestinian cabinet powers versus effective control",
+        "date": "2004-07-27",
+        "url": "https://www.foxnews.com/story/israel-to-pay-settlers-to-leave-gaza-west-bank.amp",
+        "classification": "Preliminary comparative governance analysis; extends earlier institutional reform cases",
+        "summary": "July 17–27 reports distinguish resignation offer, Arafat’s rejection, provisional continuation and reconciliation. Palestinian demands for effective security authority and external reform requirements were not equivalent to actual institutional transfer. Security restrictions and internal disputes both require investigation; no exclusive causal conclusion is supported.",
+        "support": "https://www.cbsnews.com/news/palestinian-shakeup-in-full-swing/ | https://timesofmalta.com/article/palestinian-leadership-crisis-boils-on.117228 | https://www.un.org/unispal/document/auto-insert-214101/",
+        "counterevidence": "https://www.foxnews.com/story/bio-ahmed-qureia.amp | https://www.un.org/unispal/document/auto-insert-201635/",
+        "uncertainty": "Original Arabic resignation letter, cabinet minutes, security restructuring orders and implementation evidence outstanding. Contemporary and retrospective dates differ in emphasis."
+      }
+    ]
+  },
+  "limitations": [
+    "Direct UN, Vanderbilt and Fox publisher pages failed; indexed source excerpts checked. Buergenthal PDF text retrieved, but screenshots failed. No original recording playback or new authenticated Hebrew or Arabic sources.",
+    "July–August 2004 selective gap-fill; NBC and CNN searches yielded no securely dated new unique records. Monthly OCHA report publication day not established. Map addition supplements existing entries.",
+    "Dropbox listing succeeded, database materialization failed; injected Dropbox upload source unavailable. No Dropbox changes. Final printable edition outstanding."
+  ]
+}
