@@ -780,6 +780,32 @@
     "status": "Indexed source text checked; direct page and original snapshot not established"
   },
   {
+    "id": "I309-001",
+    "event_date": "2006-05-04",
+    "publication_date": "2006-05-04",
+    "source": "Al Jazeera / News Agencies",
+    "kind": "Contemporary reporting",
+    "title": "Olmert government takes office",
+    "summary": "Knesset approved the coalition cabinet; report gives a 65–49 confidence vote.",
+    "url": "https://www.aljazeera.com/news/2006/5/4/olmert-government-takes-office",
+    "notes": "Vote count is distinct from coalition seat count of 67; original proceedings pending.",
+    "status": "Indexed source text checked; full original snapshot or recording not established",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I309-002",
+    "event_date": "2006-05-07",
+    "publication_date": "2006-05-07; updated 2015-01-13",
+    "source": "Fox News",
+    "kind": "AP syndicated article",
+    "title": "Israeli Police Evict Jewish Squatters in West Bank",
+    "summary": "AP reported court-ordered removal of occupants from a disputed Hebron building.",
+    "url": "https://www.foxnews.com/story/israeli-police-evict-jewish-squatters-in-west-bank",
+    "notes": "Court finding described by AP; actual judgment and title documents not acquired.",
+    "status": "Publisher page retrieved; historical snapshot not independently authenticated",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R105-002",
     "event_date": "2006-05-09",
     "publication_date": "2006-05-09",
@@ -804,6 +830,45 @@
     "notes": "Mideast Mirror translation dated May 12; later scholarly reproduction; signed Arabic original not audited.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I309-003",
+    "event_date": "2006-05-14",
+    "publication_date": "2006-05-14",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Vanderbilt lists item 11 of NBC evening news.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-5",
+    "notes": "Catalogue description, not on-air headline.",
+    "status": "Indexed Vanderbilt catalogue label; recording and transcript not checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I309-004",
+    "event_date": "2006-05-14",
+    "publication_date": "2006-05-14",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Wultz Death",
+    "summary": "Vanderbilt lists item 25 of FNC evening news.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-5",
+    "notes": "Catalogue description only.",
+    "status": "Indexed Vanderbilt catalogue label; recording and transcript not checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I309-005",
+    "event_date": "2006-05-22",
+    "publication_date": "2006-05-22",
+    "source": "World Economic Forum / UN archive",
+    "kind": "Institutional press release",
+    "title": "President Abbas announces inter-dialogue to unify Palestinians",
+    "summary": "Abbas announced a dialogue scheduled for May 25 and advocated negotiations.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-201002",
+    "notes": "Announced objective, not agreement by all factions.",
+    "status": "Indexed source text checked; full original snapshot or recording not established",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R105-004",
@@ -856,6 +921,58 @@
     "notes": "Editorial interpretation of de facto recognition is not explicit formal recognition.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I309-006",
+    "event_date": "2006-06-01",
+    "publication_date": "2006-06-01 (catalogue date)",
+    "source": "OCHA",
+    "kind": "Map catalogue",
+    "title": "West Bank Barrier Revised May 2006",
+    "summary": "Revised appeal map distinguishes built, under-construction and planned routes.",
+    "url": "https://www.ochaopt.org/content/west-bank-barrier-revised-may-2006",
+    "notes": "Map observations as of May 15; June 1 is catalogue date.",
+    "status": "Publisher page retrieved; historical snapshot not independently authenticated",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I309-007",
+    "event_date": "2006-06-06",
+    "publication_date": "2006-06-06; updated 2015-01-13",
+    "source": "Fox News",
+    "kind": "AP syndicated article",
+    "title": "Abbas Extends Deadline for Hamas on Israel",
+    "summary": "AP reported Abbas extending the deadline to negotiate the prisoners’ proposal.",
+    "url": "https://www.foxnews.com/story/abbas-extends-deadline-for-hamas-on-israel",
+    "notes": "Implicit recognition is an interpretation, not explicit recognition.",
+    "status": "Publisher page retrieved; historical snapshot not independently authenticated",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I309-008",
+    "event_date": "2006-06-09",
+    "publication_date": "2006-06-09",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Vanderbilt lists item 3 of ABC evening news.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-6",
+    "notes": "Catalogue description, not on-air headline.",
+    "status": "Indexed Vanderbilt catalogue label; recording and transcript not checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I309-009",
+    "event_date": "2006-06-09",
+    "publication_date": "2006-06-09",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Palestinian Rockets",
+    "summary": "Vanderbilt lists item 11 of CNN evening news.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-6",
+    "notes": "Catalogue description, not on-air headline.",
+    "status": "Indexed Vanderbilt catalogue label; recording and transcript not checked",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R105-008",
@@ -923,6 +1040,19 @@
     "status": "Institutional catalog page retrieved"
   },
   {
+    "id": "I309-010",
+    "event_date": "2006-06-16",
+    "publication_date": "2006-06-16; later UN compilation",
+    "source": "European Union / UN archive",
+    "kind": "Council declaration",
+    "title": "Declaration by the EU Council endorsing the Temporary International Mechanism",
+    "summary": "EU Council supported a mechanism directing aid to Palestinian civilians.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203785",
+    "notes": "Distinct from June 17 Quartet endorsement and subsequent operation.",
+    "status": "Indexed source text checked; full original snapshot or recording not established",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R105-013",
     "event_date": "2006-06-17",
     "publication_date": "2006-06-17",
@@ -947,6 +1077,19 @@
     "notes": "Advocacy organization’s assessment; underlying records not audited.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I309-011",
+    "event_date": "2006-06-21",
+    "publication_date": "2006-06-21; June bulletin compilation",
+    "source": "United Nations",
+    "kind": "Security Council briefing excerpt",
+    "title": "Under-Secretary-General for Political Affairs briefs the Security Council",
+    "summary": "Gambari described the planned July 26 referendum and possibility of consensus superseding it.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208758/",
+    "notes": "S/PV.5472 excerpt; June media review reports July 31 instead; CEC decree supports July 26.",
+    "status": "Indexed source text checked; full original snapshot or recording not established",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "I10-050",
@@ -1001,6 +1144,19 @@
     "status": "Indexed source excerpt checked; full source or playback not audited"
   },
   {
+    "id": "I309-012",
+    "event_date": "2006-06-27",
+    "publication_date": "2015-07-30 (upload)",
+    "source": "AP Archive",
+    "kind": "Edited historical footage catalogue",
+    "title": "Fatah, Hamas agree on Israel plan, Islamic Jihad, Katzav",
+    "summary": "AP catalogues reactions from Palestinian factions and Israeli President Katzav to the draft accord.",
+    "url": "https://www.youtube.com/watch?v=RvhYYO06EAM",
+    "notes": "Agreement reported June 27; final document dated June 28. Playback pending.",
+    "status": "Indexed source text checked; full original snapshot or recording not established",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R105-016",
     "event_date": "2006-06-28",
     "publication_date": "2006-07-07",
@@ -1012,6 +1168,19 @@
     "notes": "Original signed Arabic document not independently inspected; direct retrieval failed.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I309-013",
+    "event_date": "2006-06-28",
+    "publication_date": "2006-06-28",
+    "source": "United Nations committee / Vienna meeting",
+    "kind": "Meeting final document",
+    "title": "UN Intl. Meeting in Support of Israeli-Palestinian Peace, Vienna – Final document",
+    "summary": "Participants urged resumed negotiations and welcomed Palestinian reconciliation efforts.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200855/",
+    "notes": "Meeting under CEIRPP auspices; not a binding Security Council resolution.",
+    "status": "Indexed source text checked; full original snapshot or recording not established",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "I10-053",
