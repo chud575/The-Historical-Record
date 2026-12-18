@@ -1040,6 +1040,19 @@
     "status": "Indexed source text checked; direct access or original evidence pending"
   },
   {
+    "id": "I303-012",
+    "event_date": "2005-06-20",
+    "publication_date": "2005-06-20",
+    "source": "Fox News / AP",
+    "kind": "Contemporary news report",
+    "title": "Israeli Killed After Palestinians Ambush Van",
+    "summary": "AP reports renewed violence and concern over maintaining the truce before the Sharon–Abbas meeting.",
+    "url": "https://www.foxnews.com/story/israeli-killed-after-palestinians-ambush-van",
+    "notes": "Publisher updated January 13, 2015. Original version not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page directly checked"
+  },
+  {
     "id": "R101-011",
     "event_date": "2005-06-20",
     "publication_date": "2005-06-20",
@@ -1053,17 +1066,17 @@
     "status": "Indexed source excerpt checked; further verification pending"
   },
   {
-    "id": "I303-012",
-    "event_date": "2005-06-20",
-    "publication_date": "2005-06-20",
-    "source": "Fox News / AP",
+    "id": "I303-013",
+    "event_date": "2005-06-21",
+    "publication_date": "2005-06-22 (URL and edition; reporting dated June 21)",
+    "source": "Washington Post",
     "kind": "Contemporary news report",
-    "title": "Israeli Killed After Palestinians Ambush Van",
-    "summary": "AP reports renewed violence and concern over maintaining the truce before the Sharon–Abbas meeting.",
-    "url": "https://www.foxnews.com/story/israeli-killed-after-palestinians-ambush-van",
-    "notes": "Publisher updated January 13, 2015. Original version not recovered.",
+    "title": "Mideast Summit Ends in Acrimony",
+    "summary": "Scott Wilson reports that the leaders did not reach new agreements on several withdrawal and security issues; distinguish this from Sharon’s reported commitment to coordinate.",
+    "url": "https://www.washingtonpost.com/archive/politics/2005/06/22/mideast-summit-ends-in-acrimony/0f49107f-1226-41dc-8923-e4c064f0486f/",
+    "notes": "Reporting describes unresolved airport, prisoner and security questions. Original print scan pending.",
     "language": "English (published text or translation)",
-    "status": "Publisher page directly checked"
+    "status": "Indexed source text checked; direct access or original evidence pending"
   },
   {
     "id": "R101-012",
@@ -1090,19 +1103,6 @@
     "notes": "Indexed contemporary reporting; separate assessments are not a joint agreement.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; further verification pending"
-  },
-  {
-    "id": "I303-013",
-    "event_date": "2005-06-21",
-    "publication_date": "2005-06-22 (URL and edition; reporting dated June 21)",
-    "source": "Washington Post",
-    "kind": "Contemporary news report",
-    "title": "Mideast Summit Ends in Acrimony",
-    "summary": "Scott Wilson reports that the leaders did not reach new agreements on several withdrawal and security issues; distinguish this from Sharon’s reported commitment to coordinate.",
-    "url": "https://www.washingtonpost.com/archive/politics/2005/06/22/mideast-summit-ends-in-acrimony/0f49107f-1226-41dc-8923-e4c064f0486f/",
-    "notes": "Reporting describes unresolved airport, prisoner and security questions. Original print scan pending.",
-    "language": "English (published text or translation)",
-    "status": "Indexed source text checked; direct access or original evidence pending"
   },
   {
     "id": "R101-014",
@@ -1144,6 +1144,32 @@
     "status": "PDF text and map page visually checked"
   },
   {
+    "id": "I304-001",
+    "event_date": "2005-07-08",
+    "publication_date": "2005-07-08 (communiqué; later UN compilation)",
+    "source": "G8 / UNISPAL",
+    "kind": "Official communiqué excerpt",
+    "title": "Gleneagles Communiqué — Middle East peace process",
+    "summary": "G8 leaders backed the proposed withdrawal, coordination and economic recovery under Wolfensohn.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207432",
+    "notes": "Commitments do not establish disbursement or implementation.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I304-002",
+    "event_date": "2005-07-13",
+    "publication_date": "2005-07-13",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Jerusalem Terrorism / Bus Security",
+    "summary": "Catalogue identifies a CNN evening segment about Jerusalem bus security.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-7",
+    "notes": "Vanderbilt monthly index; not an authenticated on-air headline. Playback and individual segment acquisition pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
     "id": "R102-001",
     "event_date": "2005-07-13",
     "publication_date": "2005-09-16",
@@ -1168,6 +1194,97 @@
     "notes": "Yearbook summary, not a contemporaneous broadcast or direct quotation.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I304-003",
+    "event_date": "2005-07-17",
+    "publication_date": "2005-07-17",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza",
+    "summary": "Catalogue identifies evening coverage of violence in Gaza.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-7",
+    "notes": "Vanderbilt monthly index; not an authenticated on-air headline. Playback and individual segment acquisition pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I304-004",
+    "event_date": "2005-07-18",
+    "publication_date": "2005-07-18",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Israeli Troops Block Protest March on Gaza",
+    "summary": "AP reported that Israeli security forces prevented withdrawal opponents from proceeding toward Gaza.",
+    "url": "https://www.foxnews.com/story/israeli-troops-block-protest-march-on-gaza",
+    "notes": "Publisher updated January 13, 2015.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page retrieved; headline and date checked"
+  },
+  {
+    "id": "I304-005",
+    "event_date": "2005-07-23",
+    "publication_date": "2005-07-23",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Rice Mission",
+    "summary": "Catalogue identifies NBC coverage of Rice’s diplomatic mission and violence.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-7",
+    "notes": "Vanderbilt monthly index; not an authenticated on-air headline. Playback and individual segment acquisition pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I304-006",
+    "event_date": "2005-07-23",
+    "publication_date": "2005-07-23",
+    "source": "US State Department",
+    "kind": "Official press transcript",
+    "title": "Remarks Following Meeting With President Mahmoud Abbas",
+    "summary": "Abbas advocated Palestinian institutional unity and the rule of law in the context of ending occupation and establishing a state.",
+    "url": "https://2001-2009.state.gov/secretary/rm/2005/49973.htm",
+    "notes": "English rendering of Arabic remarks; direct archive retrieval forbidden; CBS contemporary report corroborates meeting.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I304-007",
+    "event_date": "2005-07-23",
+    "publication_date": "2005-07-23",
+    "source": "CBS News",
+    "kind": "News article",
+    "title": "Rice Meets Abbas In West Bank",
+    "summary": "CBS reported Rice’s qualified endorsement of Abbas’s enforcement efforts and continuing US demands for action against armed groups.",
+    "url": "https://www.cbsnews.com/news/rice-meets-abbas-in-west-bank/",
+    "notes": "",
+    "language": "English (published text or translation)",
+    "status": "Indexed publisher text and date checked"
+  },
+  {
+    "id": "I304-008",
+    "event_date": "2005-07-24",
+    "publication_date": "2005-07-24",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Gaza Withdrawal",
+    "summary": "Catalogue identifies evening coverage of planned Gaza withdrawal.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-7",
+    "notes": "Vanderbilt monthly index; not an authenticated on-air headline. Playback and individual segment acquisition pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I304-009",
+    "event_date": "2005-07-31",
+    "publication_date": "August 2005 (report period; exact issue day unknown)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "Gaza Strip: Access Report (August 2005) — Erez reopening",
+    "summary": "OCHA dates reopening of Erez to July 31 following a closure that began July 13.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-197269",
+    "notes": "Retrospective within monthly report; not a separate July 31 publication.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
   },
   {
     "id": "I10-006",
@@ -1220,6 +1337,32 @@
     "notes": "Editorial description of publisher rush transcript; indexed excerpt only, direct access restricted; no playback.",
     "language": "English",
     "status": "Indexed transcript excerpt checked"
+  },
+  {
+    "id": "I304-010",
+    "event_date": "2005-08-13",
+    "publication_date": "2005-08-13",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Withdrawal",
+    "summary": "Catalogue identifies coverage shortly before implementation of disengagement.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-8",
+    "notes": "Vanderbilt monthly index; not an authenticated on-air headline. Playback and individual segment acquisition pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I304-011",
+    "event_date": "2005-08-13",
+    "publication_date": "August 2005 (report period; exact issue day unknown)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "Gaza Strip: Access Report (August 2005) — renewed Erez restrictions",
+    "summary": "OCHA reports renewed restrictions at Erez during disengagement, with limited exceptions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-197269",
+    "notes": "Distinguish access restrictions from removal of settlements.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
   },
   {
     "id": "I10-009",
@@ -1363,6 +1506,19 @@
     "notes": "Editorial description of publisher rush transcript; indexed excerpt only, direct access restricted; no playback.",
     "language": "English",
     "status": "Indexed transcript excerpt checked"
+  },
+  {
+    "id": "I304-012",
+    "event_date": "2005-08-15",
+    "publication_date": "2005-08-15",
+    "source": "United Nations",
+    "kind": "Official briefing",
+    "title": "Noon briefing of 15 August 2005",
+    "summary": "Annan welcomed the start of disengagement and stressed continuing coordination and the Roadmap.",
+    "url": "https://www.un.org/sg/en/content/highlight/2005-08-15.html",
+    "notes": "Statement delivered by spokesman; indexed text checked, direct page robot challenge.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; direct access or original evidence pending"
   },
   {
     "id": "R102-007",
@@ -1649,6 +1805,32 @@
     "notes": "Vanderbilt indexed catalog label; not authenticated on-air wording. Playback not checked. ",
     "language": "English",
     "status": "Indexed catalog excerpt checked"
+  },
+  {
+    "id": "I304-013",
+    "event_date": "2005-08-21",
+    "publication_date": "2005-08-21",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Bulldozers Demolish Gaza Homes",
+    "summary": "AP reported demolition of homes in evacuated settlements and the army’s claim that 20 of 21 Gaza settlements had been cleared.",
+    "url": "https://www.foxnews.com/story/bulldozers-demolish-gaza-homes.amp",
+    "notes": "Publisher updated January 13, 2015; army figure attributed, not independently audited.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page retrieved; headline and date checked"
+  },
+  {
+    "id": "I304-014",
+    "event_date": "2005-08-22",
+    "publication_date": "2015-07-21 (archive upload)",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Female Israeli soldiers talk about the Gaza withdrawal",
+    "summary": "Edited package records Israeli soldiers’ accounts of the emotional difficulty of removing settlers.",
+    "url": "https://www.youtube.com/watch?v=nRWUkUJDv9k",
+    "notes": "Package dated August 22; includes interviews from August 21 and footage from August 18. Playback not checked.",
+    "language": "English (published text or translation)",
+    "status": "Archive title, upload date and shotlist checked"
   },
   {
     "id": "R102-012",
