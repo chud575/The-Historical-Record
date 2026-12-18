@@ -1118,6 +1118,19 @@
     "status": "Indexed transcript excerpt checked"
   },
   {
+    "id": "I316-001",
+    "event_date": "2007-07-05",
+    "publication_date": "2007-07-05",
+    "source": "Fox News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Kidnapped Journalist Recounts Gaza Ordeal",
+    "summary": "AP relayed BBC journalist Alan Johnston’s account of his captivity after his July 4 release.",
+    "url": "https://www.foxnews.com/story/kidnapped-journalist-recounts-gaza-ordeal",
+    "notes": "Published July 5; updated January 13, 2015. First-person testimony as reported by AP; not independent verification of every detail.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R110-002",
     "event_date": "2007-07-09",
     "publication_date": "2007-07-09",
@@ -1129,6 +1142,19 @@
     "notes": "Text extracted; map screenshot failed. Survey methodology not independently audited.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I316-002",
+    "event_date": "2007-07-13",
+    "publication_date": "2007-07-13",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip : OCHA Situation Report (6 July - 13 July 2007)",
+    "summary": "The agency reported school construction delays and risks of classroom overcrowding.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209263/",
+    "notes": "Period-end date and catalogue publication date; direct page retrieval failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "R110-003",
@@ -1209,6 +1235,32 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
+    "id": "I316-003",
+    "event_date": "2007-07-20",
+    "publication_date": "2007-07-20",
+    "source": "Reuters / Oneindia",
+    "kind": "Contemporary reporting",
+    "title": "Israel frees scores of Palestinian prisoners",
+    "summary": "Reuters reported 255 releases, mainly Fatah affiliates, and competing Israeli and Palestinian interpretations.",
+    "url": "https://www.oneindia.com/2007/07/20/israel-frees-scores-of-palestinian-prisoners-1184942755.html",
+    "notes": "UN media digest also reports 255; official individual release list outstanding. Reuters quotes a Palestinian minister saying some Hamas members were freed; the digest cites earlier plans excluding Hamas.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I316-004",
+    "event_date": "2007-07-20",
+    "publication_date": "2007-07-20",
+    "source": "United Nations",
+    "kind": "Noon briefing",
+    "title": "Noon briefing of 20 July 2007 — Quartet statement",
+    "summary": "The UN described Quartet support for a proposed autumn peace meeting and continuing relief in Gaza.",
+    "url": "https://www.un.org/sg/en/content/highlight/2007-07-20.html",
+    "notes": "July 19 meeting/press conference distinct from July 20 briefing and July 20 statement date assigned in UN bulletin. Topic suffix editorial.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R110-009",
     "event_date": "2007-07-22",
     "publication_date": "2007-07-22",
@@ -1222,6 +1274,19 @@
     "status": "Indexed catalogue excerpt; direct retrieval failed; playback not checked"
   },
   {
+    "id": "I316-005",
+    "event_date": "2007-07-25",
+    "publication_date": "2007-07-31",
+    "source": "UN DPR / media monitoring",
+    "kind": "Contemporary media review",
+    "title": "Egyptian and Jordanian foreign ministers discuss Arab Peace Initiative in Israel",
+    "summary": "The UN digest records the ministers’ talks with Israel about the Arab peace proposal.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209221/",
+    "notes": "Editorial event label, not a publisher headline; corroborated by July 25 UNSCO briefing.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R110-010",
     "event_date": "2007-07-25",
     "publication_date": "2007-07-25",
@@ -1233,6 +1298,58 @@
     "notes": "UN press summary; statements about meeting contents are attributed.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I316-006",
+    "event_date": "2007-07-30",
+    "publication_date": "2007-07-30",
+    "source": "Fox News",
+    "kind": "Contemporary analysis",
+    "title": "Christian Group Warns U.S. Against Pressuring Israel on Peace Deal",
+    "summary": "Fox reported American evangelical opposition to territorial concessions in peace negotiations.",
+    "url": "https://www.foxnews.com/story/christian-group-warns-u-s-against-pressuring-israel-on-peace-deal",
+    "notes": "Part two of series; updated January 13, 2015. Advocacy positions attributed, not legal title findings.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I316-007",
+    "event_date": "2007-07-30",
+    "publication_date": "2007-07-30",
+    "source": "UN OCHA",
+    "kind": "Humanitarian and spatial report",
+    "title": "The humanitarian impact on Palestinians of Israeli settlements and other infrastructure in the West Bank",
+    "summary": "OCHA assessed restrictions associated with settlements, roads and related infrastructure.",
+    "url": "https://www.ochaopt.org/content/humanitarian-impact-palestinians-israeli-settlements-and-other-infrastructure-west-bank",
+    "notes": "OCHA page dated July 30; UNISPAL catalogue August 30. Report cover July 2007. Area affected by access controls is not privately owned land.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I316-008",
+    "event_date": "2007-08-02",
+    "publication_date": "2007-08-02",
+    "source": "US State Department / UNISPAL",
+    "kind": "Official transcript",
+    "title": "Press Availability with Palestinian President Mahmoud Abbas",
+    "summary": "Rice and Abbas discussed diplomatic and economic developments in Ramallah; US security assistance framework was signed that day.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207005/",
+    "notes": "Interpreter transcript; August 19 US announcement corroborates framework signing. Not proof of actual disbursements.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I316-009",
+    "event_date": "2007-08-06",
+    "publication_date": "2007-08-06",
+    "source": "CBS News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Olmert, Abbas Meet In Jericho",
+    "summary": "AP reported the leaders’ Jericho discussions about Palestinian statehood.",
+    "url": "https://www.cbsnews.com/news/olmert-abbas-meet-in-jericho/",
+    "notes": "Distinct contemporary publisher source for an already indexed meeting; not an agreed final settlement.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "R110-011",
@@ -1261,6 +1378,58 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
+    "id": "I316-010",
+    "event_date": "2007-08-19",
+    "publication_date": "2007-08-19",
+    "source": "US State Department / UNISPAL",
+    "kind": "Official press release",
+    "title": "Training for the Palestinian Presidential Guard",
+    "summary": "The State Department announced training for Palestinian security personnel under the August 2 framework.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201090/",
+    "notes": "Announced program, not verified delivery or spending. Media note 2007/703.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I316-011",
+    "event_date": "2007-08-22",
+    "publication_date": "2007-08-24",
+    "source": "United Nations",
+    "kind": "Official diplomatic letter",
+    "title": "Secretary-General describes Tony Blair’s Quartet mandate (S/2007/507)",
+    "summary": "Ban requested Council support for arrangements for the Quartet representative’s office and mandate.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209068/",
+    "notes": "Letter dated August 22, document date August 24; reproduced in August 31 bulletin. Appointment announced June 27, not August. Editorial title.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I316-012",
+    "event_date": "2007-08-24",
+    "publication_date": "2007-08-24",
+    "source": "United Nations Security Council",
+    "kind": "Official diplomatic letter",
+    "title": "Security Council president takes note of Quartet arrangements (S/2007/508)",
+    "summary": "The Council president communicated that members had taken note of the proposed arrangements.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209068/",
+    "notes": "Letter August 24; bulletin August 31; not a new appointment or treaty. Editorial title.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I316-013",
+    "event_date": "2007-08-28",
+    "publication_date": "2007-08-28",
+    "source": "Fox News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Abbas, Olmert Meet to Discuss Restarting Peace Talks",
+    "summary": "AP reported Abbas’s preference for addressing substantive final-status issues rather than general principles alone.",
+    "url": "https://www.foxnews.com/story/abbas-olmert-meet-to-discuss-restarting-peace-talks",
+    "notes": "Publisher page retrieved; updated January 13, 2015. Distinct report on an already indexed meeting; no agreement established.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher page retrieved"
+  },
+  {
     "id": "R110-013",
     "event_date": "2007-08-28",
     "publication_date": "2007-08",
@@ -1272,6 +1441,19 @@
     "notes": "Secondary report; no original minutes recovered.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I316-014",
+    "event_date": "2007-08-29",
+    "publication_date": "2007-08-31",
+    "source": "UNSCO / United Nations DPR",
+    "kind": "Official briefing excerpts",
+    "title": "Special Coordinator for Middle East Peace Process briefs Security Council",
+    "summary": "Michael Williams reported tentative diplomatic progress and called for tangible measures on the ground.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209068/",
+    "notes": "S/PV.5736; meeting August 29, bulletin August 31. Excerpts rather than complete verbatim record.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "R110-014",
