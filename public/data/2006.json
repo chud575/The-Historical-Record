@@ -1989,6 +1989,32 @@
     "status": "Indexed source excerpt checked; full source or playback not audited"
   },
   {
+    "id": "I312-001",
+    "event_date": "2006-11-29",
+    "publication_date": "2006-11-29",
+    "source": "UN Secretary-General",
+    "kind": "Statement",
+    "title": "International Day of Solidarity with the Palestinian People (SG/SM/10768-GA/PAL/1023)",
+    "summary": "Annan urged the parties to maintain the Gaza truce, extend it to the West Bank and protect civilians on both sides.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205923/",
+    "notes": "UN monthly bulletin reproduces speech; bulletin is later than event.",
+    "status": "Indexed institutional reproduction checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-002",
+    "event_date": "2006-11-30",
+    "publication_date": "2006-12-01",
+    "source": "AP via Houston Chronicle",
+    "kind": "Syndicated article",
+    "title": "Abbas says talks with Hamas have hit 'dead end'",
+    "summary": "Abbas characterized unity negotiations as stalled; Haniyeh disputed this assessment.",
+    "url": "https://www.chron.com/news/nation-world/article/abbas-says-talks-with-hamas-have-hit-dead-end-1863720.php",
+    "notes": "Event date inferred from dated article referring to Thursday; no independent record of full press conference.",
+    "status": "Indexed publisher text checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R107-010",
     "event_date": "2006-12-02",
     "publication_date": "2006-12-02",
@@ -2002,6 +2028,58 @@
     "status": "Indexed source excerpt checked; full source or playback not audited"
   },
   {
+    "id": "I312-003",
+    "event_date": "2006-12-05",
+    "publication_date": "2006-12-05",
+    "source": "Israeli Permanent Mission to UN",
+    "kind": "Diplomatic letter",
+    "title": "A/61/608–S/2006/941 — letter from Israel",
+    "summary": "Israeli representative Daniel Carmon reported continued rocket fire following the Gaza truce.",
+    "url": "https://www.un.org/unispal/document/auto-insert-179724/",
+    "notes": "Official party allegation, not independently audited totals; UN circulation is not UN endorsement.",
+    "status": "Indexed institutional text checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-004",
+    "event_date": "2006-12-06",
+    "publication_date": "2006-12-06",
+    "source": "UN Security Council",
+    "kind": "Press statement",
+    "title": "Security Council press statement on situation in Middle East (SC/8889–PAL/2064)",
+    "summary": "Council members welcomed the ceasefire and urged continued restraint.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204222",
+    "notes": "Press statement, not a binding resolution or finding of full compliance.",
+    "status": "Indexed institutional text checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-005",
+    "event_date": "2006-12-08",
+    "publication_date": "2006-12-08",
+    "source": "Geneva Initiative via UN",
+    "kind": "Joint civil-society statement",
+    "title": "Israeli-Palestinian joint statement on the Geneva Initiative meeting",
+    "summary": "Participants called for negotiations, extension of the truce and releases of prisoners and the captured Israeli soldier.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203785",
+    "notes": "Civil-society initiative; not an intergovernmental treaty; source is UN compilation.",
+    "status": "Indexed institutional reproduction checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-006",
+    "event_date": "2006-12-12",
+    "publication_date": "2006-12-12",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "S/PV.5584 — Situation in the Middle East/SecGen report",
+    "summary": "Annan addressed the Council; S/PRST/2006/51 reaffirmed the Quartet and principles for a regional settlement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-177494/",
+    "notes": "Indexed meeting record includes interpreters’ wording for non-English speakers. Full recording not checked.",
+    "status": "Indexed institutional text checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R107-011",
     "event_date": "2006-12-13",
     "publication_date": "2006-12-13",
@@ -2013,6 +2091,19 @@
     "notes": "December map not authenticated; wrong linked asset retained as discrepancy.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I312-007",
+    "event_date": "2006-12-15",
+    "publication_date": "2006-12-15",
+    "source": "European Council via UN",
+    "kind": "Declaration excerpts",
+    "title": "European Council declaration on the Middle East (16879/06, CONCL 3)",
+    "summary": "EU urged sustained political dialogue and consolidation and extension of the Gaza ceasefire.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203785",
+    "notes": "Excerpt in UN compilation; full EU original not acquired.",
+    "status": "Indexed institutional reproduction checked",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R107-012",
@@ -2041,6 +2132,45 @@
     "status": "Indexed source excerpt checked; full source or playback not audited"
   },
   {
+    "id": "I312-008",
+    "event_date": "2006-12-16",
+    "publication_date": "2006-12-16 (dateline); archive display 2015-12-31",
+    "source": "WAFA",
+    "kind": "News archive",
+    "title": "President Calls for Early Presidential & Legislative Elections",
+    "summary": "Palestinian news agency reported Abbas’s televised call for early presidential and legislative elections.",
+    "url": "https://english.wafa.ps/Pages/Details/104718",
+    "notes": "Archive display date differs from dateline. Call for elections is not a decree or actual election. CBS article displays December 15 despite describing same speech; exact publication discrepancy retained.",
+    "status": "Publisher page directly retrieved",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-009",
+    "event_date": "2006-12-16",
+    "publication_date": "2006-12-16",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Palestinian Elections",
+    "summary": "Evening news catalogue identifies coverage of Palestinian elections.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-12",
+    "notes": "Vanderbilt label, not verified on-air headline; playback unavailable.",
+    "status": "Indexed broadcast catalogue checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-010",
+    "event_date": "2006-12-17",
+    "publication_date": "2006-12-17",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Palestinian Factions",
+    "summary": "Evening news catalogue identifies Palestinian factional coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-12",
+    "notes": "Vanderbilt label, not verified on-air headline; playback unavailable.",
+    "status": "Indexed broadcast catalogue checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R107-014",
     "event_date": "2006-12-18",
     "publication_date": "2006-12-18",
@@ -2054,6 +2184,32 @@
     "status": "Indexed source excerpt checked; full source or playback not audited"
   },
   {
+    "id": "I312-011",
+    "event_date": "2006-12-18",
+    "publication_date": "2006-12-18",
+    "source": "CBS News",
+    "kind": "AP syndicated article",
+    "title": "Palestinian Leader Sticks To Election Plan",
+    "summary": "Abbas maintained his early-election proposal during a joint appearance with Tony Blair.",
+    "url": "https://www.cbsnews.com/news/palestinian-leader-sticks-to-election-plan/",
+    "notes": "Political proposal, not implementation; independent source corroborates Dec 16 announcement.",
+    "status": "Publisher page directly retrieved",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-012",
+    "event_date": "2006-12-19",
+    "publication_date": "2006-12-19",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Palestinian Factions / Gaza Battle",
+    "summary": "Evening news catalogue identifies factional violence coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-12",
+    "notes": "Vanderbilt label only; full broadcast and on-air wording unverified.",
+    "status": "Indexed broadcast catalogue checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R107-015",
     "event_date": "2006-12-20",
     "publication_date": "2006-12-20",
@@ -2065,6 +2221,19 @@
     "notes": "Indexed excerpt; descriptive title; no playback.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I312-013",
+    "event_date": "2006-12-20",
+    "publication_date": "2006-12-20",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian update (November 2006) — HU1106",
+    "summary": "OCHA described the preceding month’s fiscal and humanitarian pressures and civilian harm.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200593/",
+    "notes": "Publication-date indexing, not a discrete event on December 20.",
+    "status": "Indexed institutional text checked",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R107-016",
@@ -2117,6 +2286,32 @@
     "notes": "Monthly review; actual transfer date and amounts not independently audited.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I312-014",
+    "event_date": "2006-12-24",
+    "publication_date": "2006-12-24",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Christmas / Bethlehem / Israelis vs. Palestinians",
+    "summary": "FNC evening news catalogue identifies Christmas coverage related to Israeli–Palestinian relations.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-12",
+    "notes": "Vanderbilt FNC label only; actual content and wording unverified.",
+    "status": "Indexed broadcast catalogue checked",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I312-015",
+    "event_date": "2006-12-25",
+    "publication_date": "2006-12-26",
+    "source": "Israeli Permanent Mission to UN",
+    "kind": "Diplomatic letter",
+    "title": "A/61/681–S/2006/1029 — letter from Israel",
+    "summary": "Israeli representative alleged continued rocket attacks despite the November ceasefire.",
+    "url": "https://www.un.org/unispal/document/auto-insert-188474/",
+    "notes": "Letter date separate from circulation; claims not independently audited.",
+    "status": "Indexed institutional text checked",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R107-020",
