@@ -1456,6 +1456,32 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I317-001",
+    "event_date": "2007-09-02",
+    "publication_date": "2007-09-30",
+    "source": "UN DPR",
+    "kind": "Media monitoring digest",
+    "title": "Abbas announces changes to Palestinian election laws",
+    "summary": "The monthly digest reports changes to electoral legislation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198967/",
+    "notes": "Secondary report; original decree and exact legal provisions not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I317-002",
+    "event_date": "2007-09-05",
+    "publication_date": "2007-09-30",
+    "source": "UN DPR",
+    "kind": "Media monitoring digest",
+    "title": "Quartet envoy Tony Blair visits the region",
+    "summary": "The digest dates a visit to September 5–6; opening date used for this record.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198967/",
+    "notes": "Original itinerary and meeting transcripts outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R110-014",
     "event_date": "2007-09-10",
     "publication_date": "2007-09",
@@ -1508,6 +1534,19 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
+    "id": "I317-003",
+    "event_date": "2007-09-19",
+    "publication_date": "2007-09-19",
+    "source": "CBS News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Rice: We Won’t Abandon \"Innocent\" In Gaza",
+    "summary": "Rice differentiated opposition to Hamas from support for Palestinian civilians after Israel announced additional restrictions.",
+    "url": "https://www.cbsnews.com/news/rice-we-wont-abandon-innocent-in-gaza/",
+    "notes": "CBS is supplementary, not one of the four principal networks; announced policy not proof of implementation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
+  },
+  {
     "id": "R110-017",
     "event_date": "2007-09-20",
     "publication_date": "2007-09-20",
@@ -1519,6 +1558,19 @@
     "notes": "Attributed legal assessment; actual restrictions and effects separately documented.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I317-004",
+    "event_date": "2007-09-21",
+    "publication_date": "2007-09-21",
+    "source": "Christian Science Monitor",
+    "kind": "Contemporary reporting",
+    "title": "Israel’s harder line on Gaza complicates U.S. push for talks",
+    "summary": "Ilene R. Prusher reports tensions between planned negotiations and the Gaza restrictions announced two days earlier.",
+    "url": "https://www.csmonitor.com/2007/0921/p01s05-wome.html",
+    "notes": "Article analyzes the announced policy; not evidence that every contemplated restriction had begun.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
   },
   {
     "id": "R110-018",
@@ -1547,6 +1599,19 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
+    "id": "I317-005",
+    "event_date": "2007-09-24",
+    "publication_date": "2007-09-24",
+    "source": "International Monetary Fund",
+    "kind": "Institutional economic report",
+    "title": "West Bank and Gaza: Macroeconomic and fiscal developments",
+    "summary": "IMF staff identify movement restrictions, damage, financing constraints and uncertainty as contributing factors in the economic downturn.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193744/",
+    "notes": "AHLC meeting report; estimates rather than audited individual transfers.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
+  },
+  {
     "id": "R110-020",
     "event_date": "2007-09-30",
     "publication_date": "2007-10-26",
@@ -1558,6 +1623,19 @@
     "notes": "Month-end reference date; catalogue posted October 26. First page visually inspected; p11 table text only; not a complete audit.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I317-006",
+    "event_date": "2007-10-01",
+    "publication_date": "2007-10-31",
+    "source": "UN DPR",
+    "kind": "Media monitoring digest",
+    "title": "Palestinian prisoner releases reported",
+    "summary": "The monthly review records releases on October 1–2, predominantly of Fatah members.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194978/",
+    "notes": "Start date used for multi-day development; original release roster outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "R111-001",
@@ -1573,6 +1651,84 @@
     "status": "Secondary digest; indexed text checked"
   },
   {
+    "id": "I317-007",
+    "event_date": "2007-10-09",
+    "publication_date": "2007-10-31",
+    "source": "UN DPR",
+    "kind": "Media monitoring digest",
+    "title": "Land orders reported for new Palestinian road",
+    "summary": "The review reports land orders affecting villages in the Jerusalem–Ma’ale Adumim area.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194978/",
+    "notes": "Report date is not necessarily issuance date; original orders and ownership registers not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I317-008",
+    "event_date": "2007-10-11",
+    "publication_date": "2007-10-31",
+    "source": "UN DPR",
+    "kind": "Media monitoring digest",
+    "title": "European Parliament adopts Gaza humanitarian resolution",
+    "summary": "The digest records the parliamentary resolution addressing civilian conditions in Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194978/",
+    "notes": "Original parliamentary text and vote record outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I317-009",
+    "event_date": "2007-10-12",
+    "publication_date": "2007-10-12",
+    "source": "Voice of America / GlobalSecurity",
+    "kind": "Contemporary reporting",
+    "title": "Palestinian Negotiator Reports Progress in Talks With Israel",
+    "summary": "Robert Berger reports Saeb Erekat describing progress while emphasizing that a joint document was not final.",
+    "url": "https://www.globalsecurity.org/military/library/news/2007/10/mil-071012-voa01.htm",
+    "notes": "Syndicated VOA report; original Channel 10 interview not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "I317-010",
+    "event_date": "2007-10-15",
+    "publication_date": "2007-10-15",
+    "source": "CBS News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Rice: Mideast Is High Priority For Bush",
+    "summary": "Rice called for a substantive conference; the article describes disagreement over a preliminary document and negotiating timetable.",
+    "url": "https://www.cbsnews.com/news/rice-mideast-is-high-priority-for-bush/",
+    "notes": "Publisher text retrieved; diplomatic positions not agreement.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher page checked"
+  },
+  {
+    "id": "I317-011",
+    "event_date": "2007-10-15",
+    "publication_date": "2007-10-15",
+    "source": "US State Department / UN reproduction",
+    "kind": "Official transcript excerpts",
+    "title": "Rice/Abbas talks – Remarks after meeting",
+    "summary": "Abbas identified final-status issues and requested a settlement freeze and continued supplies to Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197608/",
+    "notes": "English interpreter transcript; State Department direct retrieval forbidden; original Arabic and video unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
+  },
+  {
+    "id": "I317-012",
+    "event_date": "2007-10-17",
+    "publication_date": "2007-10-31",
+    "source": "UN DPR",
+    "kind": "Media monitoring digest",
+    "title": "Rice and Abbas conclude second meeting of the week",
+    "summary": "The digest attributes to AP and other outlets reports of continuing disagreement and no joint statement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194978/",
+    "notes": "Original dispatches outstanding; parties’ blame claims not independently adjudicated.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R111-002",
     "event_date": "2007-10-26",
     "publication_date": "2007-10",
@@ -1586,6 +1742,19 @@
     "status": "Secondary digest; indexed text checked"
   },
   {
+    "id": "I317-013",
+    "event_date": "2007-10-26",
+    "publication_date": "2007-10-26",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Rice, Carter, and Clinton",
+    "summary": "Vanderbilt lists a Middle East segment in the October 26 NBC evening newscast.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-10",
+    "notes": "Label only; precise conflict-specific content, original headline and playback require individual segment review.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue lead"
+  },
+  {
     "id": "R111-003",
     "event_date": "2007-10-28",
     "publication_date": "",
@@ -1597,6 +1766,32 @@
     "notes": "Report includes data to November 3; exact publication day not established here. Does not determine legality.",
     "language": "English (publisher text or translation)",
     "status": "Institutional text checked"
+  },
+  {
+    "id": "I317-014",
+    "event_date": "2007-10-29",
+    "publication_date": "2007-10-29",
+    "source": "UN Secretary-General / UN News",
+    "kind": "Official statement report",
+    "title": "Ban Ki-Moon urges Israel to reconsider measure to limit fuel/electricity to Gaza",
+    "summary": "Ban condemned indiscriminate rocket attacks and urged Israel to reconsider restrictions harming civilians.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203854/",
+    "notes": "Institutional account of diplomatic position; not a legal adjudication.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
+  },
+  {
+    "id": "I317-015",
+    "event_date": "2007-10-30",
+    "publication_date": "2007-10-30",
+    "source": "European Union / UN reproduction",
+    "kind": "Official declaration",
+    "title": "Declaration on behalf of the EU on fuel shipment cuts to Gaza Strip",
+    "summary": "EU condemned attacks on Israel, recognized its right of self-defence and urged attention to civilian harm from fuel restrictions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200944/",
+    "notes": "Declaration does not determine the legality of each measure.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
   },
   {
     "id": "I10-072",
