@@ -1,0 +1,249 @@
+{
+  "edition": "3.12",
+  "parent": "3.11",
+  "scope": "September–October 2006",
+  "records": [
+    {
+      "id": "I311-001",
+      "event_date": "2006-09-04",
+      "publication_date": "2006-09-04",
+      "source": "UNIFIL",
+      "kind": "Institutional press release",
+      "title": "UNIFIL confirms IDF withdrawal from several areas in South Lebanon",
+      "summary": "UNIFIL catalogued a stage of Israeli withdrawal.",
+      "url": "https://unifil.unmissions.org/en/node/27238",
+      "notes": "Partial withdrawal, not completion.",
+      "status": "Indexed institutional catalogue checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-002",
+      "event_date": "2006-09-07",
+      "publication_date": "2006-09-07",
+      "source": "UN Secretary-General",
+      "kind": "Institutional briefing",
+      "title": "Noon briefing of 7 September 2006",
+      "summary": "UN reported additional withdrawals from southwestern Lebanon and anticipated Lebanese army assumption of control.",
+      "url": "https://www.un.org/sg/en/content/highlight/2006-09-07.html",
+      "notes": "Anticipated handover distinguished from completed handover.",
+      "status": "Indexed institutional text checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-003",
+      "event_date": "2006-09-11",
+      "publication_date": "2006-09-11",
+      "source": "Reuters via Mail & Guardian",
+      "kind": "Syndicated article",
+      "title": "Abbas: Deal reached on Palestinian govt of unity",
+      "summary": "Abbas announced a power-sharing agreement; Reuters also reported Hamas opposition to recognizing Israel.",
+      "url": "https://mg.co.za/news/south-africa/2006-09-11-abbas-deal-reached-on-palestinian-govt-of-unity/",
+      "notes": "Agreement on forming a cabinet is not formation or formal recognition.",
+      "status": "Indexed publisher text checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-004",
+      "event_date": "2006-09-12",
+      "publication_date": "2006-09-12",
+      "source": "CBS News",
+      "kind": "AP syndicated article",
+      "title": "Palestinian Talks With Israel OK'd",
+      "summary": "AP reported Hamas officials authorizing Abbas to negotiate with Israel.",
+      "url": "https://www.cbsnews.com/news/palestinian-talks-with-israel-okd/",
+      "notes": "Authorization to negotiate is distinct from recognition of Israel.",
+      "status": "Indexed publisher text checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-005",
+      "event_date": "2006-09-13",
+      "publication_date": "2006-09-13",
+      "source": "CBS News",
+      "kind": "AP syndicated article",
+      "title": "U.S. Wary Of Palestinian Unity Gov't",
+      "summary": "Rice and Livni emphasized conditions for international engagement with a proposed cabinet.",
+      "url": "https://www.cbsnews.com/news/us-wary-of-palestinian-unity-govt/",
+      "notes": "Diplomatic conditions, not proof of implementation.",
+      "status": "Indexed publisher text checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-006",
+      "event_date": "2006-09-20",
+      "publication_date": "2006-09-20; updated 2015-01-13",
+      "source": "Fox News",
+      "kind": "AP syndicated article",
+      "title": "Bush Praises Abbas After Conferring Privately on Mideast Issues",
+      "summary": "Bush endorsed Abbas as a partner for advancing a two-state solution.",
+      "url": "https://www.foxnews.com/story/bush-praises-abbas-after-conferring-privately-on-mideast-issues.amp",
+      "notes": "Contemporaneous AP account; original White House remarks corroborate event.",
+      "status": "Indexed publisher text checked; direct access failed",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-007",
+      "event_date": "2006-09-20",
+      "publication_date": "2006-09-20",
+      "source": "White House",
+      "kind": "Institutional transcript",
+      "title": "President Bush Meets with President Abbas of the Palestinian Authority",
+      "summary": "Bush expressed support for two states and Abbas appealed for assistance and renewed diplomacy.",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2006/09/20060920-1.html",
+      "notes": "Abbas remarks translated; his polling claim requires an independent poll source.",
+      "status": "Direct institutional transcript checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-008",
+      "event_date": "2006-09-21",
+      "publication_date": "2006-09-21",
+      "source": "Palestinian Permanent Observer Mission to UN",
+      "kind": "Prepared speech; unofficial English translation",
+      "title": "Statement by President Mahmoud Abbas before the 61st session of the United Nations General Assembly",
+      "summary": "Abbas advocated negotiations and stated that a future government would honor prior agreements.",
+      "url": "https://www.un.org/webcast/ga/61/pdfs/palestine-e.pdf",
+      "notes": "Prepared text marked check against delivery; not evidence of Hamas acceptance.",
+      "status": "PDF text retrieved; screenshot failed",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-009",
+      "event_date": "2006-10-02",
+      "publication_date": "2006-10-02",
+      "source": "CBS News",
+      "kind": "AP syndicated article",
+      "title": "Hamas Closes Palestinian Government",
+      "summary": "AP reported ministry closures amid factional violence.",
+      "url": "https://www.cbsnews.com/news/hamas-closes-palestinian-government/",
+      "notes": "Distinguish reported temporary closures from dissolution of government.",
+      "status": "Indexed publisher text checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-010",
+      "event_date": "2006-10-03",
+      "publication_date": "Unconfirmed; report covers 2006-09-20 to 2006-10-03",
+      "source": "OCHA",
+      "kind": "Monitoring report; period-end date",
+      "title": "Agreement on Movement and Access (AMA) - Twenty-third bi-weekly implementation report",
+      "summary": "OCHA reported goods and passenger movement remained below agreed levels.",
+      "url": "https://www.un.org/unispal/document/auto-insert-205655/",
+      "notes": "Period-end indexing, not an independently dated event.",
+      "status": "Indexed institutional text checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-011",
+      "event_date": "2006-10-04",
+      "publication_date": "2006-10-04",
+      "source": "CBS News",
+      "kind": "AP syndicated article",
+      "title": "Palestinian Talks Back To 'Square One'",
+      "summary": "Abbas described the September coalition agreement as defunct; a Hamas minister disputed that assessment.",
+      "url": "https://www.cbsnews.com/news/palestinian-talks-back-to-square-one/",
+      "notes": "Competing contemporaneous statements; not proof that all negotiations permanently ended.",
+      "status": "Direct publisher page checked",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-012",
+      "event_date": "2006-10-04",
+      "publication_date": "2006-10-05; updated 2015-01-13",
+      "source": "Fox News",
+      "kind": "Edited partial interview transcript",
+      "title": "Is Al Qaeda in Palestine?",
+      "summary": "Fox discussion considered an unverified claim about an extremist group and referred to Rice meeting Abbas.",
+      "url": "https://www.foxnews.com/story/is-al-qaeda-in-palestine",
+      "notes": "Title is a question, not confirmation of affiliation. No extremist content reproduced.",
+      "status": "Indexed publisher text checked; direct access failed",
+      "language": "English (publisher text or translation)"
+    },
+    {
+      "id": "I311-013",
+      "event_date": "2006-10-31",
+      "publication_date": "Unconfirmed; report covers 2006-10-18 to 2006-10-31",
+      "source": "OCHA",
+      "kind": "Monitoring report; period-end date",
+      "title": "Agreement on Movement and Access (AMA) - Twenty-fifth bi-weekly implementation report",
+      "summary": "OCHA reported that Rafah remained closed on most days despite longer operations when open.",
+      "url": "https://www.un.org/unispal/document/auto-insert-193820/",
+      "notes": "Period-end indexing; reported security explanations not independently adjudicated.",
+      "status": "Indexed institutional text checked",
+      "language": "English (publisher text or translation)"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-322",
+        "title": "West Bank Closures - Jenin, October 2006",
+        "period": "October 2006",
+        "created": "October 2006; OCHA catalogue 2006-12-01",
+        "source": "UN OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/Jenin_closure_October06.pdf",
+        "classification": "Contemporary thematic map; PDF visually inspected",
+        "summary": "Map distinguishes constructed and proposed barrier, movement obstacles, settlements, built-up areas and Oslo administrative categories. Table counts 17 closures. Scale 1:100,000 at A3; 5 km scale bar.",
+        "uncertainty": "Closure data through October; constructed barrier survey vintage May 2006 and planned route based on April 30 government map. Not a sovereignty or land-title map.",
+        "rights": "Link only; map footer attribution noted; reproduction terms not fully verified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-468",
+        "title": "Mahmoud Abbas on a future government and existing agreements",
+        "date": "2006-09-21",
+        "source": "Palestinian Permanent Observer Mission to UN",
+        "url": "https://www.un.org/webcast/ga/61/pdfs/palestine-e.pdf",
+        "classification": "Prepared speech; unofficial translation; PDF text checked",
+        "quote": "any future Palestinian government will commit to all the agreements",
+        "language": "English unofficial translation; original Arabic not acquired",
+        "summary": "Abbas spoke about a prospective coalition and prior PLO and PA agreements; UN News corroborates the speech event.",
+        "uncertainty": "Prepared text marked check against delivery; PDF screenshot and audio alignment unavailable. Statement does not establish agreement by Hamas."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-474",
+        "title": "WRAP Blair, Abbas presser, Hamas reax; anti-Blair demo, Blair meets Peres",
+        "date": "2006-09-10",
+        "publication_date": "2015-07-24 (upload)",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=pFDgvi9cltQ",
+        "classification": "Edited news package; indexed catalogue and shotlist checked",
+        "summary": "Contains Blair and Abbas press remarks, response from Palestinian government spokesman and protest coverage. Separate speakers and viewpoints.",
+        "language": "English and Arabic per shotlist; translated excerpts not audio-checked",
+        "duration": "Unverified",
+        "rights": "AP licensing; link only",
+        "uncertainty": "Playback, completeness, duration and translation alignment pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-630",
+        "title": "Unity government negotiations: conditional engagement versus actual consensus",
+        "date": "2006-10-04",
+        "url": "https://www.cbsnews.com/news/palestinian-talks-back-to-square-one/",
+        "classification": "Preliminary comparative case",
+        "summary": "September agreement and Abbas diplomacy suggested a potential opening. Hamas opposition to recognition and October conflicting accounts show no established consensus. Distinguish PLO negotiating authority, cabinet policy, factional positions and civilian welfare.",
+        "support": "https://mg.co.za/news/south-africa/2006-09-11-abbas-deal-reached-on-palestinian-govt-of-unity/ | https://www.un.org/unispal/document/auto-insert-192899/ | https://www.un.org/webcast/ga/61/pdfs/palestine-e.pdf",
+        "counterevidence": "https://www.cbsnews.com/news/palestinian-talks-back-to-square-one/ | https://www.cbsnews.com/news/hamas-closes-palestinian-government/",
+        "uncertainty": "Need original factional documents, Arabic recordings and cabinet decisions; no inference of collective support from election results."
+      },
+      {
+        "id": "CASE-631",
+        "title": "Postwar regional diplomacy: withdrawal milestones versus access implementation",
+        "date": "2006-10-31",
+        "url": "https://www.un.org/unispal/document/auto-insert-193820/",
+        "classification": "Preliminary comparative case",
+        "summary": "UNIFIL documented stages of Israeli withdrawal in Lebanon; the Quartet called for implementation of Gaza access arrangements. OCHA described continuing crossing restrictions. Distinguish territorial withdrawal from compliance, security explanations from legal justification, and separate obligations in the two theatres.",
+        "support": "https://unifil.unmissions.org/en/node/27238 | https://www.un.org/unispal/document/auto-insert-192899/",
+        "counterevidence": "https://www.un.org/unispal/document/auto-insert-205655/ | https://www.un.org/unispal/document/auto-insert-193820/",
+        "uncertainty": "Need primary crossing logs, security assessments and UNIFIL implementation reports; not a legal adjudication."
+      }
+    ]
+  },
+  "limitations": [
+    "September–October 2006 selected gap-filling. Fox articles indexed only; NBC and CNN blocked; ABC and Vanderbilt searches yielded no new unique verified entries. OCHA Jenin map screenshot checked; Abbas PDF text retrieved, screenshot failed. No media playback or original-language alignment. Two period-end dates are not discrete event dates."
+  ]
+}
