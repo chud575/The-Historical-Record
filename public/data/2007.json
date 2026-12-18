@@ -338,6 +338,32 @@
     "status": "Original PDF text and page 1 screenshot checked"
   },
   {
+    "id": "I314-001",
+    "event_date": "2007-03-12",
+    "publication_date": "2007-03-12",
+    "source": "UNESCO",
+    "kind": "Technical report",
+    "title": "Report of the UNESCO Technical Mission to the Old City of Jerusalem",
+    "summary": "Technical mission examined works at the Mughrabi ascent, recording Israeli authority and Islamic Waqf positions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-196393",
+    "notes": "Document dated March 12; mission February 27–March 2; alternate catalogue labels March 2 as publication. Property assertions are not title adjudications.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I314-002",
+    "event_date": "2007-03-14",
+    "publication_date": "2007-03-14",
+    "source": "Royal Hashemite Court",
+    "kind": "Official statement",
+    "title": "King urges unified Arab stand to relaunch peace offer",
+    "summary": "King Abdullah urged coordinated Arab support for the 2002 initiative in advance of the Riyadh summit.",
+    "url": "https://rhc.jo/en/news/king-urges-unified-arab-stand-relaunch-peace-offer",
+    "notes": "Official account, not independent evidence of consensus; direct retrieval failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R108-011",
     "event_date": "2007-03-14",
     "publication_date": "2007-03-14",
@@ -377,6 +403,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I314-003",
+    "event_date": "2007-03-20",
+    "publication_date": "2007-04-18",
+    "source": "The Washington Post",
+    "kind": "Contemporary reporting",
+    "title": "Rice Meets Palestinian Unity Government Official — prior diplomatic contact",
+    "summary": "Fayyad described having met the US consul general in Jerusalem before his April meeting with Rice.",
+    "url": "https://www.washingtonpost.com/archive/national/2007/04/18/rice-meets-palestinian-unity-government-official/0deb98d3-60ab-47f9-91ba-4006cb33706c/",
+    "notes": "March 20 date from congressional research account https://congressionalresearch.com/RS22659/document.php?study=International+Reaction+to+the+Palestinian+Unity+Government ; same article also covers April 17, not a second published headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Original publisher page retrieved"
+  },
+  {
     "id": "R108-014",
     "event_date": "2007-03-21",
     "publication_date": "2007-03-21",
@@ -388,6 +427,19 @@
     "notes": "Official press release SG/2125 PAL/2071; not unconditional recognition.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I314-004",
+    "event_date": "2007-03-23",
+    "publication_date": "2007-03-23",
+    "source": "United Nations",
+    "kind": "Conference press release",
+    "title": "United Nations International Meeting in Support of Israeli-Palestinian Peace concludes",
+    "summary": "Rome meeting participants welcomed formation of the coalition and advocated restoration of aid and diplomatic activity.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194200/",
+    "notes": "Conference conclusion, not a binding peace agreement.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "R108-015",
@@ -403,6 +455,45 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I314-005",
+    "event_date": "2007-03-26",
+    "publication_date": "2007-03-27",
+    "source": "Fox News / US State Department",
+    "kind": "Interview transcript",
+    "title": "Interview With Steve Centanni of Fox News",
+    "summary": "Rice rejected the suggestion that she was announcing a new initiative based on the Arab League proposal.",
+    "url": "https://2001-2009.state.gov/secretary/rm/2007/mar/82239.htm",
+    "notes": "Official transcript catalogue title; interview March 26, released March 27; original Fox broadcast and audio not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I314-006",
+    "event_date": "2007-03-27",
+    "publication_date": "2007-03-27",
+    "source": "US State Department / UN reproduction",
+    "kind": "Press conference",
+    "title": "Remarks After Meetings With Prime Minister Olmert and President Abbas",
+    "summary": "Rice announced planned fortnightly meetings; confidence-building talks were distinct from completed final-status negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207333/",
+    "notes": "Official announcement, not proof every planned meeting happened.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I314-007",
+    "event_date": "2007-03-28",
+    "publication_date": "2007-03-28",
+    "source": "United Nations",
+    "kind": "Noon briefing",
+    "title": "Ban Ki-moon urges Arab summit participants to renew support for Israeli-Palestinian peace process",
+    "summary": "UN briefing describes Ban’s appeal at Riyadh for renewed regional support.",
+    "url": "https://www.un.org/sg/en/content/highlight/2007-03-28.html",
+    "notes": "Briefing summary, not verbatim speech; direct page served robot challenge.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R108-016",
     "event_date": "2007-03-29",
     "publication_date": "",
@@ -414,6 +505,58 @@
     "notes": "Summit date March 29; UN transmission date to be checked; publication_date left blank below if not verified.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I314-008",
+    "event_date": "2007-04-15",
+    "publication_date": "2007-04-30",
+    "source": "United Nations DPR",
+    "kind": "Monthly documentary compilation",
+    "title": "Abbas–Olmert meeting in Jerusalem — April bulletin",
+    "summary": "UN account describes discussions of civilian access, security and confidence-building; reports discussion of aspects of future Palestinian statehood.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202651/",
+    "notes": "Publication day not independently established; April 30 used as month-end catalogue convention; reported discussion not agreed borders.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I314-009",
+    "event_date": "2007-04-17",
+    "publication_date": "2007-04-18",
+    "source": "The Washington Post",
+    "kind": "Contemporary reporting",
+    "title": "Rice Meets Palestinian Unity Government Official",
+    "summary": "Rice met independent finance minister Salam Fayyad; discussions addressed donor banking restrictions.",
+    "url": "https://www.washingtonpost.com/archive/national/2007/04/18/rice-meets-palestinian-unity-government-official/0deb98d3-60ab-47f9-91ba-4006cb33706c/",
+    "notes": "Original publisher text retrieved; unnamed official’s account of motives remains attributed; no proof of actual disbursement.",
+    "language": "English (publisher text or translation)",
+    "status": "Original publisher page retrieved"
+  },
+  {
+    "id": "I314-010",
+    "event_date": "2007-04-18",
+    "publication_date": "2007-04-18",
+    "source": "UNESCO",
+    "kind": "Executive Board decision",
+    "title": "Israeli archaeological excavations at the Mughrabi ascent in the Old City of Jerusalem",
+    "summary": "Executive Board considered technical mission findings during its special plenary meeting.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198959/",
+    "notes": "Meeting April 16–18; closing date used, exact vote date not established; not independent sovereignty or ownership judgment.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I314-011",
+    "event_date": "2007-04-26",
+    "publication_date": "2007-04-26",
+    "source": "Reuters / Oneindia",
+    "kind": "Contemporary reporting",
+    "title": "Norway defends its Palestinian ties to US’s Rice",
+    "summary": "Norwegian and US foreign ministers described divergent approaches to engagement with the Palestinian coalition.",
+    "url": "https://www.oneindia.com/2007/04/26/norway-defends-its-palestinian-ties-to-uss-rice-1177598568.html",
+    "notes": "Syndicated Reuters attribution; restoration of diplomatic contact distinguished from completed payments.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "R109-001",
