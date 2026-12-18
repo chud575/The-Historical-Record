@@ -572,6 +572,45 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I315-001",
+    "event_date": "2007-05-09",
+    "publication_date": null,
+    "source": "United Nations DPR",
+    "kind": "Conference documentation",
+    "title": "Secretary-General delivers message to UN African Meeting on the Question of Palestine",
+    "summary": "The Pretoria meeting opened May 9 and continued May 10; Ban’s message, read by Tuliameni Kalomoh, urged support for the political process and efforts to resolve the PA fiscal crisis.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204208/",
+    "notes": "Opening date used for the conference; exact delivery and bulletin publication day not established. SG/SM/10987–GA/PAL/1049.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I315-002",
+    "event_date": "2007-05-14",
+    "publication_date": "2007-05-15",
+    "source": "Reuters / Oneindia",
+    "kind": "Contemporary reporting",
+    "title": "Palestinian interior minister quits amid violence",
+    "summary": "Hani al-Qawasmi resigned after failing to secure adequate authority over rival security forces; Haniyeh accepted the resignation.",
+    "url": "https://www.oneindia.com/2007/05/14/palestinian-interior-minister-quits-amid-violence-1179211008.html",
+    "notes": "May 14 Reuters dateline; host publication May 15 IST. Corroborated by AP May 14: https://www.chron.com/news/nation-world/article/palestinian-interior-minister-resigns-1658391.php . Motive is minister’s stated explanation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I315-003",
+    "event_date": "2007-05-16",
+    "publication_date": "2007-05-16",
+    "source": "United Nations",
+    "kind": "Noon briefing",
+    "title": "Noon briefing of 16 May 2007 — Gaza",
+    "summary": "Ban condemned factional attacks and rocket fire aimed at Israeli civilians, and called for humanitarian access and restoration of calm.",
+    "url": "https://www.un.org/sg/fr/node/201184",
+    "notes": "Briefing title plus editorial topic suffix; not independent adjudication of particular incidents.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R109-002",
     "event_date": "2007-05-16",
     "publication_date": "2007-05-16",
@@ -598,6 +637,32 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I315-004",
+    "event_date": "2007-05-20",
+    "publication_date": "2007-05-20",
+    "source": "Fox News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Israel Airstrike Hits Hamas Leader's House",
+    "summary": "AP reported civilian harm in an Israeli strike on a Hamas lawmaker’s home amid rocket attacks and renewed conflict.",
+    "url": "https://www.foxnews.com/story/israel-airstrike-hits-hamas-leaders-house",
+    "notes": "Original AP attribution; updated January 13, 2015. Indexed text only; witness accounts attributed, casualty breakdown not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I315-005",
+    "event_date": "2007-05-27",
+    "publication_date": "2007-06-20",
+    "source": "UNSCO / United Nations DPR",
+    "kind": "Subsequent official briefing",
+    "title": "Egypt-brokered factional truce — June Security Council briefing",
+    "summary": "Michael Williams subsequently identified May 27 as an Egyptian-mediated truce date. The wider ceasefire proposal did not take effect.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-189947",
+    "notes": "Briefing June 20, not contemporary May 27 headline; publication date June 20 established by meeting catalogue.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R109-004",
     "event_date": "2007-05-30",
     "publication_date": "2007-05-30",
@@ -609,6 +674,58 @@
     "notes": "UN press release reproduces text; not a judicial determination.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I315-006",
+    "event_date": "2007-06-01",
+    "publication_date": "2007-08-27",
+    "source": "UN Security Council / Belgium",
+    "kind": "Retrospective official work assessment",
+    "title": "Security Council — Work assessment under Belgium presidency (June 2007)",
+    "summary": "The Council presidency reported Ban’s June 1 briefing concerning the May 30 Berlin Quartet meeting and Palestinian political developments.",
+    "url": "https://www.un.org/unispal/document/auto-insert-179905/",
+    "notes": "S/2007/472; August 27 publication; distinct from the Quartet meeting itself.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I315-007",
+    "event_date": "2007-06-05",
+    "publication_date": "2007-06-05",
+    "source": "United Nations",
+    "kind": "Secretary-General statement",
+    "title": "Fortieth anniversary of the 1967 Arab-Israeli war",
+    "summary": "Ban advocated negotiations based on land for peace and emphasized Palestinian statehood and Israeli security.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205636/",
+    "notes": "SG/SM/11026; official diplomatic position, not a contemporaneous 1967 document.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I315-008",
+    "event_date": "2007-06-11",
+    "publication_date": "2012-04-19",
+    "source": "Fox News",
+    "kind": "Rush broadcast transcript",
+    "title": "Transcript: 'Special Report with Brit Hume,' June 11, 2007",
+    "summary": "Mike Tobin’s report discussed factional violence and the failure to consolidate security forces after the Mecca agreement.",
+    "url": "https://www.foxnews.com/transcript/transcript-special-report-with-brit-hume-june-11-2007",
+    "notes": "Broadcast June 11, 2007; web publication April 19, 2012; update January 25, 2017. Rush transcript, not independently aligned to recording.",
+    "language": "English (publisher text or translation)",
+    "status": "Original publisher transcript retrieved"
+  },
+  {
+    "id": "I315-009",
+    "event_date": "2007-06-12",
+    "publication_date": "2007-06-12",
+    "source": "Human Rights Watch",
+    "kind": "Human rights investigation press release",
+    "title": "Gaza: Armed Palestinian Groups Commit Grave Crimes",
+    "summary": "HRW alleged grave violations by both Hamas and Fatah forces, including attacks on civilians and mistreatment of captives.",
+    "url": "https://www.hrw.org/news/2007/06/12/gaza-armed-palestinian-groups-commit-grave-crimes",
+    "notes": "Attributed NGO findings, not judicial convictions. Later HRW report of July 29, 2008 provides further investigation: https://www.hrw.org/report/2008/07/29/internal-fight/palestinian-abuses-gaza-and-west-bank .",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "I10-062",
@@ -676,6 +793,19 @@
     "status": "Indexed transcript excerpt checked"
   },
   {
+    "id": "I315-010",
+    "event_date": "2007-06-14",
+    "publication_date": null,
+    "source": "Australian Broadcasting Corporation (ABC Australia)",
+    "kind": "Television transcript",
+    "title": "Palestine faces civil war",
+    "summary": "Matt Brown reported on the disintegration of the coalition and civilian distress before the final dissolution announcement.",
+    "url": "https://www.abc.net.au/lateline/archive/articles/2007/06/14/s1951898.htm",
+    "notes": "Australian ABC, not US ABC News. Broadcast date verified; web posting day not separately established; legacy playback explicitly unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Original broadcaster transcript retrieved"
+  },
+  {
     "id": "R109-005",
     "event_date": "2007-06-14",
     "publication_date": "2007-06-14",
@@ -728,6 +858,19 @@
     "status": "Indexed transcript excerpt checked"
   },
   {
+    "id": "I315-011",
+    "event_date": "2007-06-15",
+    "publication_date": "2007-06-15",
+    "source": "United Nations",
+    "kind": "UN news item",
+    "title": "Deploring Gaza situation, Ban Ki-moon calls for aid access, end to violence",
+    "summary": "Ban called for restored calm and humanitarian access as the collapse of the coalition worsened civilian conditions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201823/",
+    "notes": "Official UN news summary of statement, not an independent legal ruling.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R109-007",
     "event_date": "2007-06-15",
     "publication_date": "",
@@ -765,6 +908,19 @@
     "notes": "June 15 call, June 16 statement; diplomatic assessment rather than domestic judicial decision.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I315-012",
+    "event_date": "2007-06-17",
+    "publication_date": "2007-06-17",
+    "source": "Australian Broadcasting Corporation (ABC Australia)",
+    "kind": "Contemporary reporting",
+    "title": "Palestinian emergency Cabinet sworn in",
+    "summary": "Abbas swore in Fayyad’s emergency cabinet. Hamas did not accept the dissolution of the previous government.",
+    "url": "https://www.abc.net.au/news/2007-06-17/palestinian-emergency-cabinet-sworn-in/71284",
+    "notes": "Australian ABC is supplementary; timestamp June 17, updated same day. Cabinet formation is not equivalent to effective control of Gaza.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "R109-010",
@@ -845,6 +1001,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I315-013",
+    "event_date": "2007-06-20",
+    "publication_date": "2007-06-20",
+    "source": "United Nations Security Council",
+    "kind": "Provisional verbatim meeting record",
+    "title": "Mideast situation/Palestinian question — Special Coordinator Williams briefs SecCo",
+    "summary": "Williams described the institutional rupture and urged renewed financial support and reopening of crossings.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-189947",
+    "notes": "S/PV.5701; provisional verbatim record. UN assessment of legal administration is attributed; not a constitutional court ruling.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R109-016",
     "event_date": "2007-06-20",
     "publication_date": "2007-06-20",
@@ -895,6 +1064,19 @@
     "notes": "Official English text; original speech language not verified.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I315-014",
+    "event_date": "2007-06-27",
+    "publication_date": null,
+    "source": "UN OCHA",
+    "kind": "Humanitarian situation report",
+    "title": "Gaza Humanitarian Situation Report, 20–27 June 2007",
+    "summary": "OCHA estimated imports met 21% of daily consumption requirements during the reported interval; some alternative crossings facilitated humanitarian shipments despite restrictions.",
+    "url": "https://www.ochaopt.org/sites/default/files/English_Gaza_Sit_Rep_28062007-final.pdf",
+    "notes": "Report period end June 27, not exact publication day; document also includes a June 28 observation. Page 1 visually checked; map page screenshot failed. Estimate not a measure of total food actually consumed.",
+    "language": "English (publisher text or translation)",
+    "status": "Original PDF text retrieved; first page visually checked"
   },
   {
     "id": "R109-019",
