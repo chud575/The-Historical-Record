@@ -1,0 +1,250 @@
+{
+  "edition": "3.08",
+  "parent": "3.07",
+  "scope": "January–February 2006 chronological gap filling",
+  "records": [
+    {
+      "id": "I307-001",
+      "event_date": "2006-01-22",
+      "publication_date": "2006-01-22",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue label",
+      "title": "Israel / Sharon Health",
+      "summary": "The evening-news index identifies a separate segment on Sharon’s health. ",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-1",
+      "notes": "Catalogue label, not on-air headline; programme and date identified; recording not reviewed.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-002",
+      "event_date": "2006-01-25",
+      "publication_date": "2006-01-25",
+      "source": "Fox News",
+      "kind": "Contemporary reporting — exit polls",
+      "title": "Dramatic Showing for Hamas in Palestinian Elections",
+      "summary": "Early polling suggested Fatah would remain the largest party; official counting subsequently reversed this expectation.",
+      "url": "https://www.foxnews.com/story/dramatic-showing-for-hamas-in-palestinian-elections",
+      "notes": "Exit polls, not official results. Publisher metadata indicates modification 2015-01-13; original version not separately acquired.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-003",
+      "event_date": "2006-01-26",
+      "publication_date": "2006-01-26",
+      "source": "EU Election Observation Mission",
+      "kind": "Preliminary observer assessment",
+      "title": "Statement of preliminary conclusions and findings",
+      "summary": "Observers praised election administration while identifying impediments to movement, unequal voting arrangements in East Jerusalem and threats limiting observer deployment.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-194881",
+      "notes": "Preliminary assessment; not an audit of every ballot. Direct retrieval failed; institutional indexed excerpt and separate press release corroborate.",
+      "language": "English (published text or translation)",
+      "status": "Indexed institutional text checked"
+    },
+    {
+      "id": "I307-004",
+      "event_date": "2006-01-29",
+      "publication_date": "2006-01-29",
+      "source": "Palestinian Central Elections Commission",
+      "kind": "Primary document — final results release",
+      "title": "The final results of the second PLC elections",
+      "summary": "Final allocation: Change and Reform 74, Fatah 45, PFLP list 3, Alternative 2, Independent Palestine 2, Third Way 2, independents 4; total 132 seats.",
+      "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/889/Default.aspx",
+      "notes": "Distinct announcement date; cross-reference I10-047 (polling day). CEC reports Fatah gained two seats compared with its preliminary count; complaint impact is the Commission’s assessment.",
+      "language": "English (published text or translation)",
+      "status": "Original institutional page directly retrieved"
+    },
+    {
+      "id": "I307-005",
+      "event_date": "2006-01-31",
+      "publication_date": "2006-01 (bulletin; exact release day unverified)",
+      "source": "United Nations",
+      "kind": "Security Council briefing extract",
+      "title": "Angela Kane briefs the Security Council",
+      "summary": "The briefing reported election turnout of about 77% and summarized observer assessments and campaign movement impediments.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-205178",
+      "notes": "S/PV.5361; monthly bulletin reproduces extracts, not full meeting record.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-006",
+      "event_date": "2006-02-01",
+      "publication_date": "2006-02 (monthly review; release day unknown)",
+      "source": "UN Division for Palestinian Rights",
+      "kind": "Media monitoring — attributed report",
+      "title": "Caretaker cabinet to continue pending government formation",
+      "summary": "The UN review attributes to WAFA Qureia’s announcement that the new legislature would first meet February 18 and that the outgoing cabinet would continue until replacement.",
+      "url": "https://www.un.org/unispal/document/auto-insert-203280/",
+      "notes": "WAFA original not retrieved; secondary archival attribution.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-007",
+      "event_date": "2006-02-03",
+      "publication_date": "2006-02-03",
+      "source": "UN Security Council",
+      "kind": "Presidential statement",
+      "title": "S/PRST/2006/6 — Palestinian legislative elections",
+      "summary": "The Council welcomed the election and expressed expectations that a future government uphold prior commitments; donors indicated that assistance would be reviewed.",
+      "url": "https://www.un.org/unispal/document/auto-insert-179586/",
+      "notes": "Presidential statement, not a binding sanctions resolution or proof of implementation; compare February bulletin.",
+      "language": "English (published text or translation)",
+      "status": "Indexed official document text checked"
+    },
+    {
+      "id": "I307-008",
+      "event_date": "2006-02-18",
+      "publication_date": "2006-02-18",
+      "source": "Fox News",
+      "kind": "Associated Press contemporary report",
+      "title": "Abbas Asks Hamas for Compromise on Government",
+      "summary": "At the opening of the legislature Abbas urged adherence to existing agreements and negotiations; Hamas representatives rejected his approach.",
+      "url": "https://www.foxnews.com/story/abbas-asks-hamas-for-compromise-on-government",
+      "notes": "Publisher metadata shows update 2015-01-13. AP syndications are not independent witnesses.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-009",
+      "event_date": "2006-02-18",
+      "publication_date": "2006-02-18",
+      "source": "Reuters / Ynet",
+      "kind": "Contemporary wire report",
+      "title": "Abbas: Oslo Agreement binding",
+      "summary": "Reuters reported Abbas’s request that the parliamentary majority form a government while maintaining previous commitments.",
+      "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3218083%2C00.html",
+      "notes": "English reporting, not original Arabic transcript; corroborates the speech event independently of AP.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-010",
+      "event_date": "2006-02-18",
+      "publication_date": "2006 (compilation; exact release day unknown)",
+      "source": "United Nations / Mahmoud Abbas",
+      "kind": "Speech extract — unofficial translation",
+      "title": "Excerpts of the speech by Palestinian Authority President Mahmoud Abbas at the opening session of the Palestinian Legislative Council",
+      "summary": "Abbas acknowledged the electoral majority and described the process for forming a government.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-203785",
+      "notes": "Institutional compilation explicitly labels the translation unofficial. Original Arabic and recording pending.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-011",
+      "event_date": "2006-02-21",
+      "publication_date": "2006-02 (bulletin; exact release day unknown)",
+      "source": "United Nations",
+      "kind": "Briefing extract",
+      "title": "Abbas asks Ismail Haniyeh to form a government",
+      "summary": "The February briefing dates the request to February 21 and describes a three-week formation period with a possible extension.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-198686",
+      "notes": "Distinguish reported request from February 22 formal presidential decree already in database; PalQuest dates official request February 22. Do not equate designation with cabinet swearing-in.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-012",
+      "event_date": "2006-02-28",
+      "publication_date": "2006-02-28",
+      "source": "UN OCHA",
+      "kind": "Humanitarian report",
+      "title": "Humanitarian update (Feb 2006) — Access to Jerusalem",
+      "summary": "OCHA described new military orders restricting most West Bank Palestinian access to Jerusalem to designated crossings, with some exceptions.",
+      "url": "https://www.un.org/unispal/document/auto-insert-197910/",
+      "notes": "Administrative restrictions, not a sovereignty determination. Original military orders and PDF map not visually inspected in this run.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    },
+    {
+      "id": "I307-013",
+      "event_date": "2006-02-28",
+      "publication_date": "2006-02 (bulletin; exact release day unknown)",
+      "source": "United Nations",
+      "kind": "Security Council briefing extract",
+      "title": "Álvaro de Soto briefs Security Council",
+      "summary": "The coordinator warned that institutional collapse could jeopardize prospects for Palestinian statehood.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-198686",
+      "notes": "Diplomatic assessment, not an independently proven prediction. Corroborated by UN annual review and US presidency work assessment.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; direct retrieval not established"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-318",
+        "title": "Closed and Restricted Access for Palestinians — February 2006: provenance cross-check",
+        "period": "January 2006 conditions; February 2006 cartography",
+        "created": "OCHA Information Management Unit, February 2006; base updated August 2005",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/OCHAoPt_ClosureAnalysis0106_En.pdf#page=4",
+        "classification": "Contemporary thematic map; cross-check of MAP-089, not distinct new cartography",
+        "summary": "Original PDF page 4 visually inspected. Map differentiates settlement/outpost/military-base areas, restricted areas, barrier and the Green Line; gray bands express OCHA’s assessment of interregional movement impediments. Scale 0–10 km.",
+        "uncertainty": "Map is an access analysis, not a cadastral or sovereignty map. Individual closure legal basis and government data require separate verification.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-464",
+        "title": "Mahmoud Abbas — opening of second Palestinian Legislative Council",
+        "date": "2006-02-18",
+        "source": "United Nations / Mahmoud Abbas",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-203785",
+        "classification": "Published unofficial English translation of speech excerpt; Arabic and audio not verified",
+        "quote": "it will be tasked with the formation of the new Government",
+        "language": "Arabic original not retrieved; unofficial English translation reproduced by UN",
+        "summary": "Abbas acknowledged the Hamas parliamentary majority and its role in forming a cabinet. Reuters and AP independently reported the opening address; this is a political and procedural statement, not evidence that the cabinet was already formed.",
+        "uncertainty": "Original Arabic wording, translator identity, complete transcript and recording alignment pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-470",
+        "title": "Zahar, Haniyeh arrive ahead of first parliamentary session",
+        "date": "2006-02-18",
+        "publication_date": "2015-07-30 (upload)",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=jR4rERkoOj0",
+        "classification": "Edited news package; indexed shotlist and upload metadata checked",
+        "summary": "AP archive catalogues brief interviews on the opening day of the legislature with Hamas representatives, in historical news context. Not a complete legislative session or speech.",
+        "language": "English and Arabic per shotlist; translation not aligned",
+        "duration": "Unverified",
+        "rights": "AP licensing; link only",
+        "uncertainty": "Playback, duration, completeness and original Arabic transcript not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-622",
+        "title": "2006 legislative election: certified results versus exit polls and procedural limitations",
+        "date": "2006-01-29",
+        "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/889/Default.aspx",
+        "classification": "Preliminary comparative case",
+        "summary": "Contemporary exit polling was misleading about the eventual seat allocation. The CEC published a 74-seat Hamas majority and 45 Fatah seats; observer praise for administration coexisted with concerns about movement, Jerusalem voting and factional intimidation. A vote for a party does not establish a voter’s endorsement of every policy or action.",
+        "support": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/889/Default.aspx | https://www.un.org/unispal/en/document/auto-insert-194881",
+        "counterevidence": "https://www.foxnews.com/story/dramatic-showing-for-hamas-in-palestinian-elections | https://www.un.org/unispal/document/auto-insert-200957/",
+        "uncertainty": "Full district and list returns, complaints, observer final report and original Arabic materials pending. Distinguish party-list votes from legislative seats."
+      },
+      {
+        "id": "CASE-623",
+        "title": "Electoral mandate versus prior agreements, diplomatic recognition and aid conditions",
+        "date": "2006-02-21",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-203785",
+        "classification": "Preliminary comparative case",
+        "summary": "A legislative majority entitled Hamas to attempt to form a cabinet under the Palestinian process. Abbas advocated continuity of negotiated commitments; Hamas representatives disputed his approach. Israel and donors conditioned engagement or assistance on nonviolence, recognition and prior agreements. Distinguish democratic election credibility, legal obligations of governmental institutions, donor policies and civilian humanitarian consequences.",
+        "support": "https://www.un.org/unispal/document/auto-insert-179586/ | https://www.un.org/unispal/en/document/auto-insert-203785",
+        "counterevidence": "https://www.foxnews.com/story/abbas-asks-hamas-for-compromise-on-government | https://www.un.org/unispal/en/document/auto-insert-198686",
+        "uncertainty": "Cabinet programme and March swearing-in, original Arabic and Hebrew statements, donor decisions, fiscal transfer records and legal analyses remain to be examined. No inference of collective culpability."
+      }
+    ]
+  },
+  "source_notes": [
+    "Selective January–February 2006 gap-fill; CEC final announcement directly checked, OCHA map visually checked; Fox and Vanderbilt indexed text only. NBC/CNN direct blocked; original Arabic/Hebrew and AV playback pending. Map is a provenance cross-check, not unique cartography. Prior date-specific records preserved.",
+    "Final results event January 29 distinct from polling January 25; February 21 request distinct from February 22 decree."
+  ]
+}
