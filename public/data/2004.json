@@ -13,6 +13,19 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I294-001",
+    "event_date": "2004-01-13",
+    "publication_date": "2004-01-14",
+    "source": "Arab News / Asharq Al-Awsat",
+    "kind": "News article",
+    "title": "Israel May Pull Out of Gaza: Sharon",
+    "summary": "Sharon signaled possible withdrawal from Gaza, following a pledge to submit unilateral steps to a parliamentary vote.",
+    "url": "https://www.arabnews.com/archive/242959",
+    "notes": "Report dated January 14 describes the previous day’s pledge; exact date of remarks at Segev Shalom not separately confirmed.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
     "id": "R96-002",
     "event_date": "2004-01-15",
     "publication_date": "2004-01-23",
@@ -65,6 +78,45 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I294-002",
+    "event_date": "2004-01-30",
+    "publication_date": "2004-02-23",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Court procedural record",
+    "title": "ICJ order regarding composition of the Court",
+    "summary": "The February 23 verbatim record confirms the Court issued a composition order on January 30.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203192",
+    "notes": "Retrospective procedural recital in court record; original order separately indexed but PDF not visually audited.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I294-003",
+    "event_date": "2004-01-30",
+    "publication_date": "2004-01-30",
+    "source": "Palestine / UNISPAL",
+    "kind": "Legal submission summary",
+    "title": "Palestine written statement — executive summary",
+    "summary": "Palestine submitted arguments concerning the legal consequences of barrier construction in occupied territory.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-194572",
+    "notes": "Document dated January 30, embargoed until February 23. Party submission, not court finding.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I294-004",
+    "event_date": "2004-01-30",
+    "publication_date": "2004-01-30",
+    "source": "Government of Israel / UNISPAL",
+    "kind": "Legal submission summary",
+    "title": "Unofficial summary of Israel’s written submission",
+    "summary": "Israel challenged jurisdiction and argued the Court should decline to exercise discretion, citing security and diplomatic considerations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194547/",
+    "notes": "Unofficial summary distinct from existing full written statement entry dated January 29; underlying filing and publication dates not interchangeable.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
     "id": "R96-006",
     "event_date": "2004-02-01",
     "publication_date": "2015-07-21",
@@ -76,6 +128,19 @@
     "notes": "Event date in publisher description; online upload July 21, 2015. Playback not audited.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I294-005",
+    "event_date": "2004-02-02",
+    "publication_date": "2004-02-02",
+    "source": "The Guardian",
+    "kind": "News article",
+    "title": "Sharon orders relocation of Gaza settlements",
+    "summary": "Reporting on an interview and party meeting describes preparations to remove settlements, with details still unsettled.",
+    "url": "https://www.theguardian.com/world/2004/feb/02/israel",
+    "notes": "Original Haaretz interview and meeting record not retrieved; party comments attributed to unnamed participant.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
     "id": "R96-007",
@@ -104,6 +169,19 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I294-006",
+    "event_date": "2004-02-05",
+    "publication_date": "2004-02-05",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Police Question Sharon in Bribery Scandal",
+    "summary": "AP reports questioning over an alleged bribery case and critics’ claim that withdrawal proposals diverted attention; Sharon denied wrongdoing.",
+    "url": "https://www.foxnews.com/story/police-question-sharon-in-bribery-scandal.amp",
+    "notes": "Indexed publisher article; updated January 14, 2015. Political motive allegation not established.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
     "id": "I09-025",
     "event_date": "2004-02-09",
     "publication_date": "2004-02-09",
@@ -115,6 +193,45 @@
     "notes": "Associated Press byline; publisher displays a January 2015 update; original version not independently recovered.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I294-007",
+    "event_date": "2004-02-10",
+    "publication_date": "2004-02-10",
+    "source": "OCHA / UNISPAL",
+    "kind": "Humanitarian monitoring",
+    "title": "OCHA Weekly Briefing Notes — 28 January–10 February",
+    "summary": "Field monitoring documents mixed changes to movement access and continuing barrier construction.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201303/",
+    "notes": "Period-end date used as ledger anchor; distinct incidents span multiple days. Indexed report; observations and attributed reports not independently audited.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I294-008",
+    "event_date": "2004-02-17",
+    "publication_date": "2004-02-17",
+    "source": "OCHA / UNISPAL",
+    "kind": "Humanitarian monitoring",
+    "title": "OCHA Weekly Briefing Notes — 11–17 February",
+    "summary": "OCHA describes inconsistent gate access and disruption affecting agricultural and educational journeys, alongside locations where access was reported easier.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208008/",
+    "notes": "Period-end report anchor; sources include field observations and third-party accounts.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I294-009",
+    "event_date": "2004-02-19",
+    "publication_date": "2004-02-19",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Institutional announcement",
+    "title": "ICJ Press Release 2004/10 — live Internet coverage of hearing",
+    "summary": "Court announced full live webcasts for the February 23–25 hearings.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200000/",
+    "notes": "Indexed institutional announcement; current video endpoint and playback not established.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
     "id": "R96-009",
@@ -130,6 +247,32 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I294-010",
+    "event_date": "2004-02-21",
+    "publication_date": "2004-02-21",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Views From Two Sides of Israel’s Disputed Wall",
+    "summary": "AP interviews Israeli and Palestinian residents about perceived security benefits, separation and economic damage.",
+    "url": "https://www.foxnews.com/story/views-from-two-sides-of-israels-disputed-wall",
+    "notes": "Publisher page directly retrieved; updated January 14, 2015. Individual accounts not population-wide evidence.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page checked; underlying factual audit pending"
+  },
+  {
+    "id": "I294-011",
+    "event_date": "2004-02-22",
+    "publication_date": "2004-02-22",
+    "source": "CNN",
+    "kind": "Broadcast transcript",
+    "title": "CNN Sunday Morning — Crisis in the Middle East",
+    "summary": "Ben Wedeman reports on Jayous farmers’ access difficulties and the military’s stated security rationale.",
+    "url": "https://transcripts.cnn.com/show/sm/date/2004-02-22/segment/10",
+    "notes": "Indexed rush transcript; recording, translation and land records pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
     "id": "R96-010",
     "event_date": "2004-02-23",
     "publication_date": "2004-02-23",
@@ -141,6 +284,45 @@
     "notes": "Published Feb 23; updated Jan 14, 2015. Publisher page retrieved; written participation independently established by ICJ.",
     "language": "English",
     "status": "Publisher page retrieved"
+  },
+  {
+    "id": "I294-012",
+    "event_date": "2004-02-23",
+    "publication_date": "2004-02-23",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Court verbatim record",
+    "title": "CR 2004/1 — Palestine oral statements",
+    "summary": "Palestinian representatives presented oral arguments; Court’s opening procedural recital lists written submissions including Israel’s.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203192",
+    "notes": "Morning sitting. Official published verbatim record indexed; recording alignment outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I294-013",
+    "event_date": "2004-02-23",
+    "publication_date": "2004-02-23",
+    "source": "CNN",
+    "kind": "Broadcast transcript",
+    "title": "Wolf Blitzer Reports — barrier hearings and demonstrations",
+    "summary": "John Vause reports competing public arguments around the Court hearing.",
+    "url": "https://transcripts.cnn.com/show/wbr/date/2004-02-23/segment/00",
+    "notes": "Descriptive segment label, not a verified on-air headline. Indexed transcript; playback outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I294-014",
+    "event_date": "2004-02-24",
+    "publication_date": "2004-02-24",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Court verbatim record",
+    "title": "CR 2004/3 — oral proceedings",
+    "summary": "Morning session heard Belize, Cuba, Indonesia and Jordan; published record preserves legal arguments.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-194103",
+    "notes": "Indexed official transcript; arguments not judicial conclusions.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
     "id": "R96-011",
