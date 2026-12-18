@@ -1890,7 +1890,7 @@
     "publication_date": "2003-10-14",
     "source": "United Nations",
     "kind": "Security Council voting record",
-    "title": "SC/7895 — Security Council fails to adopt barrier draft resolution",
+    "title": "SC/7896 — Security Council fails to adopt barrier draft resolution",
     "summary": "US veto prevents adoption of draft S/2003/980 after 10 votes in favour and four abstentions.",
     "url": "https://www.un.org/unispal/document/auto-insert-213454/",
     "notes": "Indexed institutional press release and verbatim records corroborate vote; not an adopted resolution.",
@@ -1976,6 +1976,71 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
+    "id": "I293-001",
+    "event_date": "2003-11-04",
+    "publication_date": "2003-11-30",
+    "source": "UN Division for Palestinian Rights / AP, Reuters",
+    "kind": "Contemporary media digest",
+    "title": "Qureia caretaker cabinet and interior ministry dispute",
+    "summary": "The digest attributes to aides and wire services a dispute over control of the interior ministry and a request that Qureia continue as caretaker.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205392/",
+    "notes": "November 4 entry; original dispatches and cabinet instruments pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I293-002",
+    "event_date": "2003-11-05",
+    "publication_date": "2003-11-05",
+    "source": "United Nations",
+    "kind": "Official press statement",
+    "title": "SG/SM/8985 — Secretary-General welcomes Geneva Accord",
+    "summary": "Annan’s spokesman endorses the civil-society initiative as compatible with the Roadmap while distinguishing it from official negotiations.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-212675",
+    "notes": "The later DPR bulletin erroneously gives 2004; original release and same-day UN news item give 2003. https://www.un.org/unispal/document/auto-insert-196965/",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I293-003",
+    "event_date": "2003-11-09",
+    "publication_date": "2003-11-30",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Contemporary media digest",
+    "title": "Qureia announces proposed cabinet lineup",
+    "summary": "Qureia announced a 24-member cabinet and anticipated a confidence vote on November 12; security service coordination remained central.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205392/",
+    "notes": "November 9 entry; proposed lineup is not the parliamentary approval.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I293-004",
+    "event_date": "2003-11-12",
+    "publication_date": "2003-11-12",
+    "source": "Fox News",
+    "kind": "News article / AP",
+    "title": "Profiles: The Palestinian Cabinet",
+    "summary": "AP profiles the new ministers, identifying Qureia as prime minister and Hakam Balawi as interior minister.",
+    "url": "https://www.foxnews.com/story/profiles-the-palestinian-cabinet",
+    "notes": "Publisher shows update January 13, 2015; original print version not compared.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page retrieved; headline and metadata checked"
+  },
+  {
+    "id": "I293-005",
+    "event_date": "2003-11-12",
+    "publication_date": "",
+    "source": "European Union / UN DPR",
+    "kind": "Official statement reproduced",
+    "title": "EU welcomes new Palestinian government",
+    "summary": "Javier Solana welcomed legislative approval of Qureia’s cabinet and called for Roadmap compliance and reform.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201589/",
+    "notes": "Statement dated November 12 in later bulletin; bulletin publication date not established here.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
     "id": "R95-005",
     "event_date": "2003-11-19",
     "publication_date": "2003-11-19",
@@ -1987,6 +2052,19 @@
     "notes": "Vote independently catalogued at https://digitallibrary.un.org/record/506982; endorsement not implementation.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I293-006",
+    "event_date": "2003-11-24",
+    "publication_date": "2003-11-24",
+    "source": "United Nations",
+    "kind": "Secretary-General report",
+    "title": "A/ES-10/248 — Report pursuant to ES-10/13",
+    "summary": "The report concludes Israel had not complied with the General Assembly demand to halt and reverse barrier construction. Annexes summarize Israeli and PLO legal positions.",
+    "url": "https://digitallibrary.un.org/record/507053?ln=en",
+    "notes": "Catalog and indexed report text checked; annexes not fully audited. https://www.un.org/unispal/en/document/auto-insert-188747",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
     "id": "R95-006",
@@ -2028,6 +2106,32 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I293-007",
+    "event_date": "2003-12-01",
+    "publication_date": "2003-12-01",
+    "source": "SWI swissinfo.ch",
+    "kind": "News article",
+    "title": "New peace plan gets off the ground in Geneva",
+    "summary": "Swiss public-interest media describes the launch of the nongovernmental peace proposal and Switzerland’s facilitation.",
+    "url": "https://www.swissinfo.ch/eng/swiss-politics/new-peace-plan-gets-off-the-ground-in-geneva/3651492",
+    "notes": "Distinguish public launch from earlier drafting and signing; not a government treaty.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page retrieved; headline and metadata checked"
+  },
+  {
+    "id": "I293-008",
+    "event_date": "2003-12-03",
+    "publication_date": "2003-12-03",
+    "source": "U.S. Department of State / UNISPAL",
+    "kind": "Official briefing reproduced",
+    "title": "White House supports Powell meeting with Peace Plan authors",
+    "summary": "McClellan confirms White House support for Powell’s discretion to meet the Geneva Initiative authors.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200993/",
+    "notes": "December 3 briefing precedes December 5 meeting; support for meeting does not imply adoption of accord.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
     "id": "R95-012",
     "event_date": "2003-12-05",
     "publication_date": "2003-12-05",
@@ -2054,6 +2158,19 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I293-009",
+    "event_date": "2003-12-07",
+    "publication_date": "2003-12-07",
+    "source": "Fox News",
+    "kind": "News article / AP",
+    "title": "Palestinians Don't Agree on Cease-Fire",
+    "summary": "AP reports that Cairo talks failed to produce a comprehensive ceasefire; Palestinian factions and Israeli officials differed over the scope of any truce.",
+    "url": "https://www.foxnews.com/story/palestinians-dont-agree-on-cease-fire",
+    "notes": "Publisher shows January 13, 2015 update; positions attributed.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page retrieved; headline and metadata checked"
+  },
+  {
     "id": "R95-014",
     "event_date": "2003-12-08",
     "publication_date": "2003-12-12",
@@ -2067,6 +2184,19 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I293-010",
+    "event_date": "2003-12-10",
+    "publication_date": "2003-12-10",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Official court press release",
+    "title": "General Assembly request received by the Court",
+    "summary": "The ICJ announces receipt of the December 8 request for an advisory opinion concerning the barrier.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204828",
+    "notes": "Receipt date differs from adoption and transmission on December 8; advisory proceedings, not a contentious judgment.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
     "id": "R95-009",
     "event_date": "2003-12-12",
     "publication_date": "2003-12-12",
@@ -2078,6 +2208,19 @@
     "notes": "Item 4; indexed catalogue label, not verified on-air wording or playback.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I293-011",
+    "event_date": "2003-12-12",
+    "publication_date": "",
+    "source": "United Nations",
+    "kind": "Retrospective institutional round-up",
+    "title": "Security Council — Rød-Larsen briefing",
+    "summary": "The institutional round-up records the December 12 briefing emphasizing parallel attention to security and territorial concerns.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-212515",
+    "notes": "Original meeting record S/PV.4879 identified; publication date of round-up not independently established.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
     "id": "R95-010",
@@ -2130,6 +2273,32 @@
     "notes": "English translation; later scholarly reproduction, posting date unverified.",
     "language": "Hebrew; English translation",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I293-012",
+    "event_date": "2003-12-18",
+    "publication_date": "2003-12-18",
+    "source": "CNN",
+    "kind": "Rush transcript",
+    "title": "Ariel Sharon Makes Key Address Today",
+    "summary": "CNN Live At Daybreak previews Sharon’s expected unilateral policy announcement.",
+    "url": "https://transcripts.cnn.com/show/lad/date/2003-12-18/segment/11",
+    "notes": "Pre-speech reporting, not the speech or its implementation; rush transcript indexed, direct access blocked.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I293-013",
+    "event_date": "2003-12-18",
+    "publication_date": "2003-12-18",
+    "source": "CNN",
+    "kind": "Broadcast transcript",
+    "title": "NewsNight — report on Sharon policy speech",
+    "summary": "John Vause reports on the announced conditional disengagement and includes translated remarks and Qureia’s response.",
+    "url": "https://transcripts.cnn.com/show/asb/date/2003-12-18/segment/00",
+    "notes": "Descriptive segment label, not an authenticated headline; indexed transcript, original broadcast pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
     "id": "R95-017",
