@@ -1859,6 +1859,45 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I305-001",
+    "event_date": "2005-09-01",
+    "publication_date": "September 2005 (monthly review)",
+    "source": "AP / UNISPAL",
+    "kind": "Media digest event extract",
+    "title": "Chronological Review of Events/September 2005 — Egyptian border protocol",
+    "summary": "The UN review attributes to AP the signing in Cairo of a protocol assigning patrol of the Gaza–Egypt frontier to Egypt.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196496/",
+    "notes": "Original AP dispatch and signed protocol not retrieved; not a September 1 publication of the UN review.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
+    "id": "I305-002",
+    "event_date": "2005-09-07",
+    "publication_date": "2005-09-30 (UN catalogue); 2005-10-19 (OCHA catalogue)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "Gaza Strip: Access Report (September 2005) — Rafah closure",
+    "summary": "OCHA dates the closure of the official passenger terminal to September 7, before military withdrawal.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203622",
+    "notes": "UN and OCHA catalogue dates differ; exact original issue date unestablished. Not equivalent to total absence of informal cross-border movement.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
+    "id": "I305-003",
+    "event_date": "2005-09-11",
+    "publication_date": "2005-09-11",
+    "source": "CBS News",
+    "kind": "AP news article",
+    "title": "Disputes Overshadow Gaza Handover",
+    "summary": "AP described disputes over the transfer of former settlement facilities and border arrangements during the final withdrawal phase.",
+    "url": "https://www.cbsnews.com/news/disputes-overshadow-gaza-handover/",
+    "notes": "Contemporary article; published before withdrawal completion on September 12.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
     "id": "I10-034",
     "event_date": "2005-09-12",
     "publication_date": "2005-09-12",
@@ -1911,6 +1950,45 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I305-004",
+    "event_date": "2005-09-13",
+    "publication_date": "2005-09-13",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Palestinians Loot Empty Gaza Settlements",
+    "summary": "AP reported theft from former settlement greenhouses and efforts by Palestinian police to restore order.",
+    "url": "https://www.foxnews.com/story/palestinians-loot-empty-gaza-settlements",
+    "notes": "Updated January 13, 2015; original version not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page retrieved; headline and date checked"
+  },
+  {
+    "id": "I305-005",
+    "event_date": "2005-09-13",
+    "publication_date": "2005-09-13",
+    "source": "CBS News",
+    "kind": "AP news article",
+    "title": "Worries At Gaza-Egypt Border",
+    "summary": "AP described Palestinian family reunions and purchases in Egypt alongside uncertainty about border enforcement.",
+    "url": "https://www.cbsnews.com/news/worries-at-gaza-egypt-border/",
+    "notes": "Syndicated AP coverage, not independent corroboration of other AP reports.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
+    "id": "I305-006",
+    "event_date": "2005-09-15",
+    "publication_date": "2005-09-15",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Strip access, infrastructure — Situation report (15 Sept. 2005)",
+    "summary": "OCHA reported that withdrawal removed internal closures, benefiting isolated communities, while formal arrangements for external travel remained unresolved.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-197880",
+    "notes": "Humanitarian field assessment; not a determination of sovereignty or the legal status of occupation.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
     "id": "R102-015",
     "event_date": "2005-09-15",
     "publication_date": "2005-09-15",
@@ -1937,6 +2015,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I305-007",
+    "event_date": "2005-09-16",
+    "publication_date": "2015-07-21 (archive upload)",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Palestinian reax to Sharon's UN speech",
+    "summary": "Edited package includes Palestinian planning minister Ghassan Khatib’s September 15 criticism of Sharon’s address.",
+    "url": "https://www.youtube.com/watch?v=5zrI_hnDXTY",
+    "notes": "Package dated September 16; interview September 15; original playback not checked.",
+    "language": "English (published text or translation)",
+    "status": "Archive title, upload date and shotlist checked"
+  },
+  {
     "id": "R102-016",
     "event_date": "2005-09-16",
     "publication_date": "2005-09-16",
@@ -1948,6 +2039,19 @@
     "notes": "A/60/PV.7; speaker was Al-Kidwa, not Abbas; Arabic original available in UN digital library catalogue; alignment pending.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I305-008",
+    "event_date": "2005-09-17",
+    "publication_date": "2005-09-30 (UN catalogue); 2005-10-19 (OCHA catalogue)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "Gaza Strip: Access Report (September 2005) — informal crossings",
+    "summary": "OCHA reports that the Palestinian Authority stopped informal movement into Sinai from September 17.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203622",
+    "notes": "Distinct from the September 7 official terminal closure. Original enforcement records pending.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
   },
   {
     "id": "R102-017",
@@ -1976,6 +2080,58 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I305-009",
+    "event_date": "2005-09-24",
+    "publication_date": "2005-10-31 (UN catalogue); 2005-11-23 (OCHA catalogue)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "The Gaza Strip: Access Report — September 24 closure",
+    "summary": "OCHA links new restrictions on Gaza’s external movement and fishing to rocket attacks against Israel.",
+    "url": "https://www.ochaopt.org/sites/default/files/ochaSR_GazaAccess_Oct05.pdf",
+    "notes": "October reporting period; publication metadata conflict retained. Does not itself determine necessity or proportionality.",
+    "language": "English (published text or translation)",
+    "status": "Institutional PDF retrieved; text checked"
+  },
+  {
+    "id": "I305-010",
+    "event_date": "2005-10-06",
+    "publication_date": "2005-10-31 (UN catalogue); 2005-11-23 (OCHA catalogue)",
+    "source": "UN OCHA",
+    "kind": "Monthly report event extract",
+    "title": "The Gaza Strip: Access Report — fishing restrictions",
+    "summary": "OCHA dates the end of the temporary total fishing prohibition to October 6; other maritime limits continued.",
+    "url": "https://www.ochaopt.org/sites/default/files/ochaSR_GazaAccess_Oct05.pdf",
+    "notes": "October report p. 1; map depicts September conditions and was updated in October.",
+    "language": "English (published text or translation)",
+    "status": "Institutional PDF retrieved; text checked"
+  },
+  {
+    "id": "I305-011",
+    "event_date": "2005-10-07",
+    "publication_date": "2005-10-07",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Egypt Warns Hamas to Stop Violence",
+    "summary": "AP attributed to an unnamed official an Egyptian warning that renewed violence could jeopardize the legislative election.",
+    "url": "https://www.foxnews.com/story/egypt-warns-hamas-to-stop-violence.amp",
+    "notes": "Anonymous-source claim, not verified Egyptian policy; publisher update January 13, 2015.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
+    "id": "I305-012",
+    "event_date": "2005-10-07",
+    "publication_date": "2005-10-07",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Hamas Members Kidnapped: Cops Raid West Bank Town",
+    "summary": "AP reported a police crackdown and a separate claim of abductions by a previously unknown group.",
+    "url": "https://www.foxnews.com/story/hamas-members-kidnapped-cops-raid-west-bank-town.amp",
+    "notes": "Abduction claim is attributed and uncorroborated here; publisher update January 13, 2015.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
     "id": "R103-001",
     "event_date": "2005-10-10",
     "publication_date": "2005",
@@ -1989,6 +2145,32 @@
     "status": "Indexed catalogue metadata only"
   },
   {
+    "id": "I305-013",
+    "event_date": "2005-10-17",
+    "publication_date": "2005-10-17",
+    "source": "Quartet Special Envoy / UNISPAL",
+    "kind": "Periodic report",
+    "title": "Gaza disengagement — Special Envoy periodic report (17 Oct. 2005)",
+    "summary": "Wolfensohn reported that major movement and access questions remained unresolved despite negotiations.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-202922",
+    "notes": "Original envoy report hosted by UN; direct retrieval failed, indexed text available.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
+    "id": "I305-014",
+    "event_date": "2005-10-17",
+    "publication_date": "2005-10-17",
+    "source": "Fox News",
+    "kind": "AP news article",
+    "title": "Israel Suspends Contact With Palestinian Authority After W. Bank Attacks",
+    "summary": "AP reported suspended contacts and new West Bank travel restrictions following attacks on Israelis.",
+    "url": "https://www.foxnews.com/story/israel-suspends-contact-with-palestinian-authority-after-w-bank-attacks.amp",
+    "notes": "Contemporary reporting, not a finding on legality; updated January 13, 2015.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
+  },
+  {
     "id": "R103-002",
     "event_date": "2005-10-20",
     "publication_date": "2005-10-20",
@@ -2000,6 +2182,19 @@
     "notes": "Abbas and some journalists spoke through an interpreter; GPO metadata https://www.govinfo.gov/app/details/PPP-2005-book2/PPP-2005-book2-doc-pg1565-2.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I305-015",
+    "event_date": "2005-10-31",
+    "publication_date": "2005-10-31",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Strip situation report (31 Oct. 2005)",
+    "summary": "OCHA documented restricted access at Erez and Rafah and intermittent reopening for trade at Karni.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208003/",
+    "notes": "Dated situation report; distinguishes access categories and exceptions.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text and metadata checked; underlying evidence or direct page pending"
   },
   {
     "id": "R103-003",
