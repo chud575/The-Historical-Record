@@ -1,0 +1,250 @@
+{
+  "edition": "3.19",
+  "parent": "3.18",
+  "scope": "November–December 2007",
+  "records": [
+    {
+      "id": "I318-001",
+      "event_date": "2007-11-04",
+      "publication_date": null,
+      "source": "UN DPR",
+      "kind": "Media monitoring digest",
+      "title": "Rice meets Olmert in Jerusalem",
+      "summary": "The UN monthly digest records Rice’s November 4 meeting and the next day’s Ramallah meeting.",
+      "url": "https://www.un.org/unispal/document/auto-insert-196659/",
+      "notes": "Date refers to first meeting; original transcript not retrieved.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed secondary source checked"
+    },
+    {
+      "id": "I318-002",
+      "event_date": "2007-11-08",
+      "publication_date": "2007-11-08",
+      "source": "UN News",
+      "kind": "Institutional reporting",
+      "title": "Ban Ki-moon asks for investigation of rocket attack from UNRWA school in Gaza",
+      "summary": "UN reported an initial inquiry indicating militants used an evacuated school compound to launch rockets; Ban sought a full investigation.",
+      "url": "https://www.un.org/unispal/document/auto-insert-206582/",
+      "notes": "This is the statement date, not the date of the preceding incident. Final investigation not retrieved.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed institutional text checked"
+    },
+    {
+      "id": "I318-003",
+      "event_date": "2007-11-13",
+      "publication_date": "2007-11-13",
+      "source": "UN OCHA / UNRWA",
+      "kind": "Map catalogue",
+      "title": "Map from Special Focus: The Barrier Gate and Permit Regime Four Years on",
+      "summary": "Catalogue describes preliminary survey findings concerning affected northern West Bank communities.",
+      "url": "https://www.ochaopt.org/content/map-special-focus-barrier-gate-and-permit-regime-four-years",
+      "notes": "Catalogue date; map itself dated November 2007. MAP-329.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher catalogue and linked PDF text retrieved; visual check failed"
+    },
+    {
+      "id": "I318-004",
+      "event_date": "2007-11-14",
+      "publication_date": null,
+      "source": "UN DPR",
+      "kind": "Media monitoring digest",
+      "title": "Knesset gives preliminary approval to Jerusalem-status bill",
+      "summary": "Monthly digest records initial legislative approval of a proposal intended to complicate changes to Jerusalem’s status.",
+      "url": "https://www.un.org/unispal/document/auto-insert-196659/",
+      "notes": "Initial approval is not enactment; original bill and vote outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed secondary source checked"
+    },
+    {
+      "id": "I318-005",
+      "event_date": "2007-11-23",
+      "publication_date": "2007-11-23",
+      "source": "Fox News",
+      "kind": "Broadcast catalogue label",
+      "title": "Middle East / US Summit",
+      "summary": "Vanderbilt FNC evening-news rundown lists a summit segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-11",
+      "notes": "Catalogue label, not authenticated on-air headline. Individual segment and playback outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue checked"
+    },
+    {
+      "id": "I318-006",
+      "event_date": "2007-11-27",
+      "publication_date": "2007-11-27",
+      "source": "US State Department",
+      "kind": "Official transcript",
+      "title": "Closing Remarks at the Annapolis Conference",
+      "summary": "Rice described planned follow-up negotiations and shared diplomatic objectives.",
+      "url": "https://2001-2009.state.gov/secretary/rm/2007/11/95755.htm",
+      "notes": "Separate speech from the already catalogued joint understanding. Recording not aligned.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed official text checked"
+    },
+    {
+      "id": "I318-007",
+      "event_date": "2007-11-28",
+      "publication_date": "2007-11-28",
+      "source": "White House",
+      "kind": "Official transcript",
+      "title": "President Bush Makes Remarks on Annapolis Conference",
+      "summary": "Bush described US facilitation following meetings with Abbas and Olmert.",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/11/20071128-11.html",
+      "notes": "Original release retrieved; legacy video/audio links not played.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text retrieved"
+    },
+    {
+      "id": "I318-008",
+      "event_date": "2007-11-28",
+      "publication_date": "2007-12-04",
+      "source": "US State Department",
+      "kind": "Official fact sheet",
+      "title": "Appointment of Special Envoy for Middle East Security",
+      "summary": "Rice appointed James Jones to work on Israeli-Palestinian and regional security issues.",
+      "url": "https://2001-2009.state.gov/r/pa/scp/97548.htm",
+      "notes": "Event date differs from later fact sheet; appointment does not establish results.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed official text checked"
+    },
+    {
+      "id": "I318-009",
+      "event_date": "2007-11-30",
+      "publication_date": null,
+      "source": "UN Secretary-General",
+      "kind": "Retrospective institutional report",
+      "title": "Pascoe briefs Security Council after Annapolis",
+      "summary": "A 2008 UN report records an open November 30 briefing on Annapolis, the Quartet and the forthcoming Paris conference.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-183150",
+      "notes": "Retrospective summary; exact source release date and original meeting record not established here.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed institutional text checked"
+    },
+    {
+      "id": "I318-010",
+      "event_date": "2007-12-04",
+      "publication_date": "2007-12-21",
+      "source": "UN Security Council",
+      "kind": "Institutional briefing reference",
+      "title": "Har Homa construction tenders announced",
+      "summary": "Pascoe’s December briefing refers to tenders for 307 homes announced December 4 and records UN opposition to settlements.",
+      "url": "https://www.un.org/unispal/document/auto-insert-181449/",
+      "notes": "Event date versus briefing date; original tender not retrieved; UN legal position attributed.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed meeting text checked"
+    },
+    {
+      "id": "I318-011",
+      "event_date": "2007-12-07",
+      "publication_date": "2007-12-07",
+      "source": "Congressional Research Service / EveryCRSReport",
+      "kind": "Contemporary analysis",
+      "title": "Israeli-Palestinian Peace Process: The Annapolis Conference",
+      "summary": "CRS assessed domestic constraints and unresolved issues following the conference.",
+      "url": "https://www.everycrsreport.com/reports/RS22768.html",
+      "notes": "Report RS22768; analysis, not a bilateral agreement.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed report text checked"
+    },
+    {
+      "id": "I318-012",
+      "event_date": "2007-12-12",
+      "publication_date": "2007-12-12",
+      "source": "CBS/AP",
+      "kind": "News article",
+      "title": "Mideast Peace Talks Resume Amid Violence",
+      "summary": "AP reported renewed negotiations amid violence and disagreements over Jerusalem construction.",
+      "url": "https://www.cbsnews.com/news/mideast-peace-talks-resume-amid-violence/",
+      "notes": "Contemporary supplementary publisher report; claims by parties remain attributed.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text retrieved"
+    },
+    {
+      "id": "I318-013",
+      "event_date": "2007-12-17",
+      "publication_date": "2007-12-17",
+      "source": "European Commission / UN reproduction",
+      "kind": "Official press release",
+      "title": "European Commission co-chairs Palestinian Donors conference and announces €440 million pledge",
+      "summary": "Commission announced an intended 2008 contribution and a new aid mechanism.",
+      "url": "https://www.un.org/unispal/document/auto-insert-202585/",
+      "notes": "Pledge is not audited payment; planned mechanism not yet operational at announcement.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed institutional text checked"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-329",
+        "title": "North West Bank: Access to Closed Areas",
+        "period": "November 2007",
+        "created": "November 2007; catalogue November 13, 2007",
+        "source": "UN OCHA oPt / UNRWA",
+        "url": "https://www.ochaopt.org/sites/default/files/OCHA_SpecialFocusMap_AccessToClosedArea_2007_11.pdf",
+        "classification": "Contemporary thematic map; linked PDF text retrieved; screenshot failed",
+        "summary": "Legend separates projected, constructed and under-construction barrier segments, gate categories, restricted communities and Green Line. Base data PA MoPIC July 2000, OCHA update 2007; barrier path from satellite imagery checked through field visits; gates surveyed by UN staff. Map does not determine sovereignty or ownership.",
+        "uncertainty": "Visual layout and field methodology not independently audited; catalogue says preliminary findings. Scale bar extracted as 0–10 km.",
+        "rights": "Map states reuse requires attribution to United Nations OCHA oPt; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-475",
+        "title": "George W. Bush on post-Annapolis negotiations",
+        "date": "2007-11-28",
+        "source": "White House",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/11/20071128-11.html",
+        "classification": "Official English transcript directly retrieved; AP shotlist corroborates exact excerpt",
+        "quote": "Yesterday was an important day, and it was a hopeful beginning.",
+        "language": "English; original published transcript",
+        "summary": "Rose Garden remarks with Abbas and Olmert; characterization of diplomatic progress rather than a finding that a peace treaty existed.",
+        "uncertainty": "AP Archive shotlist https://www.youtube.com/watch?v=pS3z_uQ2oEY supports wording; recording not played."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-481",
+        "title": "Annapolis conference photographs and recordings: FOIA 2016-0082-F",
+        "date": "2007-11-26/2007-11-28",
+        "publication_date": "Finding aid last modified 2020-07-08; clip upload dates unknown",
+        "source": "George W. Bush Presidential Library / NARA",
+        "url": "https://www.georgewbushlibrary.gov/sites/default/files/2020-08/20160082f-findingaid.pdf",
+        "classification": "Institutional finding aid retrieved; not playback; screenshot failed",
+        "summary": "Inventory lists 1,487 assets and 31 clips, including unrelated material. WHTV 6850 (conference remarks), V 7425 (Rice closing remarks) and WHTV 6856 (November 28 statement) are acquisition targets. AP package https://www.youtube.com/watch?v=pS3z_uQ2oEY dated November 28, 2007 and uploaded July 21, 2015 supplies corroborating catalogue text.",
+        "language": "English and other languages; item-level language verification pending",
+        "duration": "Unknown; official November 28 transcript spans approximately two minutes, not clip duration",
+        "rights": "Finding aid notes US government official work is public domain; item-level third-party rights and access exemptions require verification.",
+        "uncertainty": "Individual media not retrieved; full recording boundaries, access, duration and translation alignment unknown."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-644",
+        "title": "Annapolis: negotiating mandate versus binding final-status settlement",
+        "date": "2007-12-12",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/11/20071127.html",
+        "classification": "Preliminary comparative case",
+        "summary": "The parties agreed to negotiate all core issues, aimed at an agreement by end-2008 and assigned US monitoring of Road Map obligations. The December 12 talks began, but disagreement over settlement construction and violence continued. Distinguish commitments to negotiate from an agreed treaty or implemented borders.",
+        "support": "https://www.gov.il/en/pages/the-annapolis-conference-27-nov-2007 | https://www.un.org/unispal/document/auto-insert-181449/",
+        "counterevidence": "https://www.everycrsreport.com/reports/RS22768.html | https://www.cbsnews.com/news/mideast-peace-talks-resume-amid-violence/",
+        "uncertainty": "Negotiating drafts, security monitoring records, original language documents and later outcomes require separate review."
+      },
+      {
+        "id": "CASE-645",
+        "title": "Paris donor pledges: stated financial commitments versus audited transfers",
+        "date": "2007-12-17",
+        "url": "https://www.un.org/unispal/document/auto-insert-199724/",
+        "classification": "Preliminary comparative case",
+        "summary": "Conference chairs reported $7.4bn in three-year pledges, including $3.4bn for 2008; later UN report gives $7.7bn. These are aggregate pledges, not disbursements. Differences in timing and categories remain unresolved; institutional support and humanitarian relief should be traced to recipients separately.",
+        "support": "https://www.un.org/unispal/document/auto-insert-202585/ | https://www.un.org/unispal/document/auto-insert-199724/",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-183150 | https://www.un.org/unispal/document/auto-insert-181449/",
+        "uncertainty": "Donor registers, exchange rates, pledge revisions, actual transfers and ultimate beneficiaries outstanding. No inference of diversion or absence of diversion from aggregate promises."
+      }
+    ]
+  },
+  "limitations": [
+    "Selective November–December 2007 gap-filling; one new Fox catalogue entry; no new unique NBC, ABC or CNN records established. NBC/CNN restricted; existing network coverage retained.",
+    "Map and finding aid PDF screenshots failed; extracted institutional text checked. No audio/video playback, signed originals, or audited aid expenditures."
+  ]
+}
