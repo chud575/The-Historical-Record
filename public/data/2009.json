@@ -351,19 +351,6 @@
     "status": "Indexed source text; underlying records not independently audited"
   },
   {
-    "event_date": "2009-02-10",
-    "publication_date": "2009-02-17",
-    "source": "Israeli Central Elections Committee",
-    "kind": "Official catalogue",
-    "title": "Elections to the 18th Knesset",
-    "summary": "Election day 10 February; official results booklet dated 17 February.",
-    "url": "https://www.gov.il/en/pages/election-committee-history",
-    "notes": "Later official catalogue; original Hebrew results booklet not inspected. 17 February is results booklet date, not later web catalogue publication.",
-    "id": "R116-010",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source or institutional text; claims attributed"
-  },
-  {
     "id": "I325-011",
     "event_date": "2009-02-10",
     "publication_date": null,
@@ -375,6 +362,19 @@
     "notes": "Broadcast date; indexed catalogue only, direct retrieval failed. No on-air headline or playback verified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text; underlying records not independently audited"
+  },
+  {
+    "event_date": "2009-02-10",
+    "publication_date": "2009-02-17",
+    "source": "Israeli Central Elections Committee",
+    "kind": "Official catalogue",
+    "title": "Elections to the 18th Knesset",
+    "summary": "Election day 10 February; official results booklet dated 17 February.",
+    "url": "https://www.gov.il/en/pages/election-committee-history",
+    "notes": "Later official catalogue; original Hebrew results booklet not inspected. 17 February is results booklet date, not later web catalogue publication.",
+    "id": "R116-010",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source or institutional text; claims attributed"
   },
   {
     "id": "I325-012",
@@ -495,6 +495,19 @@
   },
   {
     "event_date": "2009-03-03",
+    "publication_date": null,
+    "source": "Egypt / United Nations",
+    "kind": "Diplomatic letter",
+    "title": "Egypt transmits reconstruction conference conclusions (editorial label)",
+    "summary": "Egypt’s representative sent the conference conclusions for circulation in the General Assembly and Security Council.",
+    "url": "https://www.un.org/unispal/document/auto-insert-187616/",
+    "notes": "Letter date, not independent evidence of disbursement.",
+    "id": "I326-001",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-03-03",
     "publication_date": "2009-03-03",
     "source": "NBC News",
     "kind": "Broadcast catalog",
@@ -505,6 +518,45 @@
     "id": "R116-018",
     "language": "English (publisher text or translation)",
     "status": "Indexed source or institutional text; claims attributed"
+  },
+  {
+    "event_date": "2009-03-10",
+    "publication_date": "2009-03-10",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "United Nations International Seminar on Assistance to Palestinian People opens in Cairo",
+    "summary": "Participants urged implementation of reconstruction pledges and improved access for relief.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201040/",
+    "notes": "Indexed institutional press release GA/PAL/1115.",
+    "id": "I326-002",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-03-13",
+    "publication_date": null,
+    "source": "Security Council Report",
+    "kind": "Retrospective chronology",
+    "title": "Nine countries agree on Gaza arms-trafficking action programme (editorial label)",
+    "summary": "A multilateral meeting in London produced an action programme intended to prevent illicit arms transfers to Gaza.",
+    "url": "https://www.securitycouncilreport.org/chronology/middle-east-including-the-palestinian-question.php",
+    "notes": "Retrospective chronology, corroborated by UN March monthly review; original agreement pending.",
+    "id": "I326-003",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-03-16",
+    "publication_date": null,
+    "source": "UN DPR / Security Council Report",
+    "kind": "Media monitoring / retrospective chronology",
+    "title": "International jurists call for Gaza inquiry (editorial label)",
+    "summary": "A group of jurists advocated an inquiry into alleged violations of humanitarian law.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196693/",
+    "notes": "Advocacy, not judicial finding. Original letter and signatures pending.",
+    "id": "I326-004",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
   },
   {
     "event_date": "2009-03-20",
@@ -518,6 +570,19 @@
     "id": "R116-019",
     "language": "English (publisher text or translation)",
     "status": "Indexed source or institutional text; claims attributed"
+  },
+  {
+    "event_date": "2009-03-25",
+    "publication_date": "2009-03-25",
+    "source": "UN Security Council",
+    "kind": "Verbatim record",
+    "title": "Middle East situation / Palestinian question — Pascoe briefs Security Council",
+    "summary": "Pascoe assessed outstanding ceasefire, humanitarian access and reconciliation issues; representatives participated in debate.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189417/",
+    "notes": "S/PV.6100; indexed record, recording not played.",
+    "id": "I326-005",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
   },
   {
     "event_date": "2009-03-25",
@@ -546,6 +611,32 @@
     "status": "Indexed source or institutional text; claims attributed"
   },
   {
+    "event_date": "2009-04-01",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Media monitoring",
+    "title": "Lieberman rejects binding force of Annapolis understandings (review paraphrase)",
+    "summary": "The UN April review attributes to the new Israeli foreign minister a position that Israel was not bound by the Annapolis understandings.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193159/",
+    "notes": "Original speech and legal interpretation not verified; later Fox reporting corroborates attributed stance.",
+    "id": "I326-006",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-04-02",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Media monitoring",
+    "title": "Abbas rejects Fayyad resignation (review paraphrase)",
+    "summary": "The monthly review reports Abbas rejected the prime minister’s resignation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193159/",
+    "notes": "Review date, original statement and effective administrative arrangements pending.",
+    "id": "I326-007",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
     "id": "I116-001",
     "event_date": "2009-04-03",
     "publication_date": "2009-09 (report; exact date not checked)",
@@ -572,6 +663,71 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2009-04-14",
+    "publication_date": "2009-04-14",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Mitchell to Feel Out New Israeli Government's Positions on Existing Peace Deal",
+    "summary": "Nina Donaghy reports anticipated diplomatic consultations and an unnamed Arab diplomat’s concerns about Israeli policy.",
+    "url": "https://www.foxnews.com/politics/mitchell-to-feel-out-new-israeli-governments-positions-on-existing-peace-deal",
+    "notes": "Updated December 24, 2015. Anonymous source is attributed, not independently corroborated; direct open failed.",
+    "id": "I326-008",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-04-20",
+    "publication_date": "2009-04-20",
+    "source": "World Bank",
+    "kind": "Press release",
+    "title": "World Bank Publishes Assessment of Restrictions on Palestinian Water Sector Development",
+    "summary": "The Bank identified obstacles involving asymmetric joint governance, movement restrictions, investment delays and weaknesses in Palestinian institutions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-208768",
+    "notes": "Study commissioned by PA; consultation with Israeli and Palestinian stakeholders reported. Underlying datasets not audited.",
+    "id": "I326-009",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-04-20",
+    "publication_date": "2009-04-20",
+    "source": "UN Security Council",
+    "kind": "Verbatim record",
+    "title": "Middle East situation / Palestinian question — Pascoe briefs Security Council",
+    "summary": "Pascoe assessed fragile ceasefire conditions, limited recovery access and the need for renewed negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181741/",
+    "notes": "S/PV.6107; indexed text; no playback.",
+    "id": "I326-010",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-04-22",
+    "publication_date": null,
+    "source": "Security Council Report",
+    "kind": "Retrospective chronology",
+    "title": "Israeli military releases internal Gaza inquiry results (editorial label)",
+    "summary": "The military reported mistakes but assessed its conduct as consistent with international law.",
+    "url": "https://www.securitycouncilreport.org/chronology/middle-east-including-the-palestinian-question.php",
+    "notes": "Attributed internal findings, not independent adjudication. Original inquiry and evidentiary annexes outstanding.",
+    "id": "I326-011",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-04-22",
+    "publication_date": "2009-04-22",
+    "source": "UN News",
+    "kind": "News item",
+    "title": "Israeli ban on imports into Gaza puts economic recovery on hold, UN reports",
+    "summary": "UN agencies reported reconstruction impediments associated with restrictions on construction materials and cash.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198221/",
+    "notes": "Attributed humanitarian assessment. The item gives an apparent erroneous January 28 ceasefire date; existing January 18 ceasefire chronology retained.",
+    "id": "I326-012",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text; direct retrieval or underlying evidence not fully audited"
+  },
+  {
     "id": "I116-003",
     "event_date": "2009-05-04",
     "publication_date": "2009-05-15",
@@ -583,6 +739,45 @@
     "notes": "Letter dated May 4; UN monthly review dates transmission to May 5; digital library bibliographic publication May 15. Summary, not complete report or court judgment.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2009-05-05",
+    "publication_date": "2009-05-05",
+    "source": "United Nations",
+    "kind": "Press conference transcript excerpt",
+    "title": "Report of the Board of Inquiry on Gaza — Secretary-General press conference",
+    "summary": "Ban announced transmission of the inquiry summary to the Security Council and described the board as independent.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210161/",
+    "notes": "The letter is dated May 4 and the document was issued May 15; distinct press conference on May 5. Full inquiry report not public in this record.",
+    "id": "I327-001",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-05-06",
+    "publication_date": "2009-05-06",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "Nicosia meeting in support of Israeli–Palestinian peace opens (editorial label)",
+    "summary": "Parliamentarians and experts met to discuss renewing negotiations and their role in diplomacy.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193561/",
+    "notes": "GA/PAL/1121. Press release rather than verbatim proceedings.",
+    "id": "I327-002",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-05-07",
+    "publication_date": null,
+    "source": "UN CEIRPP",
+    "kind": "Organizers’ statement",
+    "title": "Nicosia meeting concludes (editorial label)",
+    "summary": "Organizers described the role of parliaments in encouraging renewed political dialogue.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200203/",
+    "notes": "Conference dated May 6–7; closing date used, not independently established publication date.",
+    "id": "I327-003",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I116-004",
@@ -622,6 +817,32 @@
     "notes": "Official English text; expressed position rather than legal finding.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2009-05-15",
+    "publication_date": "2015-07-23",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Pope visits Church of Holy Sepulchre (editorial label)",
+    "summary": "AP catalogue documents the closing stage of Benedict XVI’s visit and remarks advocating reconciliation.",
+    "url": "https://www.youtube.com/watch?v=U9L_G2OYmHs",
+    "notes": "Event date differs from upload date. Shotlist only; no playback.",
+    "id": "I327-004",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-05-16",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Monthly media monitoring",
+    "title": "Fatah and Hamas hold a new reconciliation round (review paraphrase)",
+    "summary": "UN May review identifies another round of talks between rival Palestinian factions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202803/",
+    "notes": "Original reporting and signed outcome not verified.",
+    "id": "I327-005",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I116-007",
@@ -754,6 +975,19 @@
     "status": "Indexed catalogue metadata only"
   },
   {
+    "event_date": "2009-06-03",
+    "publication_date": "2009-06-03",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Obama Settlement Demands Stir Rising Tensions in Israel",
+    "summary": "Fox described disagreement between the US administration and Israeli officials about halting settlement expansion.",
+    "url": "https://www.foxnews.com/politics/obama-settlement-demands-stir-rising-tensions-in-israel",
+    "notes": "Indexed publisher text; original publication June 3, 2009, update December 24, 2015. Direct access failed. Historical characterization of earlier US policy requires separate verification.",
+    "id": "I327-006",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I11-035",
     "event_date": "2009-06-04",
     "publication_date": "2009-06-04",
@@ -791,6 +1025,45 @@
     "notes": "Indexed catalogue label; not an authenticated on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue metadata only"
+  },
+  {
+    "event_date": "2009-06-08",
+    "publication_date": "2009-06-08",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "Jakarta meeting on the question of Palestine opens (editorial label)",
+    "summary": "Speakers promoted a negotiated two-state outcome; Ban’s message addressed ceasefire, crossings, security and Palestinian reconciliation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196538/",
+    "notes": "GA/PAL/1128; institutional press release, not official verbatim record.",
+    "id": "I327-007",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-06-09",
+    "publication_date": "2009-06-09",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "Jakarta meeting concludes with support for two states (editorial label)",
+    "summary": "Organizers endorsed a negotiated resolution and expressed concerns over settlements and Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202496/",
+    "notes": "GA/PAL/1131. Organizers’ position does not constitute a binding agreement.",
+    "id": "I327-008",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-06-10",
+    "publication_date": null,
+    "source": "UN CEIRPP / DPR",
+    "kind": "Meeting report",
+    "title": "Jakarta public forum in support of the Palestinian people (editorial label)",
+    "summary": "Institutional report documents the public forum following the June 8–9 meeting, with Israeli and Palestinian panelists among others.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202530/",
+    "notes": "Report catalogue lists June 9 despite describing June 10 proceedings; publication date left unset.",
+    "id": "I327-009",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I11-036",
@@ -869,6 +1142,32 @@
     "notes": "Vanderbilt catalog label, segment 4; not authenticated on-air wording. Monthly index excerpt only; no playback.",
     "language": "English",
     "status": "Indexed catalog excerpt checked"
+  },
+  {
+    "event_date": "2009-06-23",
+    "publication_date": null,
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "Robert Serry briefs Security Council — S/PV.6150 (editorial label)",
+    "summary": "Serry described Netanyahu’s conditional acceptance of a Palestinian state and continuing diplomatic efforts before the Quartet meeting.",
+    "url": "https://www.un.org/unispal/document/auto-insert-177665/",
+    "notes": "Meeting date verified from indexed record; direct retrieval failed. No recording audit.",
+    "id": "I327-010",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-06-24",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Monthly media monitoring",
+    "title": "Arab foreign ministers link normalization to settlement halt (review paraphrase)",
+    "summary": "UN monthly review reports Arab foreign ministers made normalization contingent on ending settlement activity.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199233/",
+    "notes": "Original communiqué and individual government positions not yet checked.",
+    "id": "I327-011",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I116-020",
