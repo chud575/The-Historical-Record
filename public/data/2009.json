@@ -1456,6 +1456,19 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2009-09-14",
+    "publication_date": "2009-09-14",
+    "source": "UNEP",
+    "kind": "Press release",
+    "title": "Restoring Gaza Strip’s underground water supplies a top priority",
+    "summary": "UNEP warned that existing aquifer depletion and contamination were aggravated by the recent conflict.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-193178",
+    "notes": "Institutional assessment; field sampling and methodology not independently audited.",
+    "id": "I329-001",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I11-044",
     "event_date": "2009-09-15",
     "publication_date": "2009-09-15",
@@ -1480,6 +1493,45 @@
     "notes": "UN press summary marked not an official record; not a verbatim transcript; separate from existing report release entry.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2009-09-15",
+    "publication_date": "2009-09-15",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Israel, Palestinians Cited for War Crimes",
+    "summary": "AP reported the fact-finding mission’s allegations of war crimes by Israeli forces and Palestinian armed groups.",
+    "url": "https://www.cbsnews.com/news/israel-palestinians-cited-for-war-crimes/",
+    "notes": "Contemporary reporting, not a judicial finding. AP describes an advance report of 575 pages; UN catalogue dates its 452-page formal edition 25 September.",
+    "id": "I329-002",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-09-16",
+    "publication_date": "2009-09-16",
+    "source": "The Guardian",
+    "kind": "News article",
+    "title": "Israel rejects war crimes findings of UN Gaza inquiry",
+    "summary": "Rory McCarthy reported Israel’s rejection of the inquiry and opposition to an independent investigation.",
+    "url": "https://www.theguardian.com/world/2009/sep/16/israel-rejects-war-crimes-gaza",
+    "notes": "Contemporary reporting; government positions attributed.",
+    "id": "I329-003",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-09-17",
+    "publication_date": "2009-09-17",
+    "source": "UN Security Council",
+    "kind": "Provisional verbatim record",
+    "title": "Mideast situation/Palestinian question – Special Coordinator Serry briefs SecCo (S/PV.6190)",
+    "summary": "Serry briefed the Council on political developments including state-building plans.",
+    "url": "https://www.un.org/unispal/document/auto-insert-176592/",
+    "notes": "Indexed meeting metadata; direct retrieval failed. See September bulletin and US presidency assessment.",
+    "id": "I329-004",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I11-045",
@@ -1573,6 +1625,32 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2009-09-22",
+    "publication_date": "2009-09-22",
+    "source": "Ad Hoc Liaison Committee / Norway",
+    "kind": "Chair’s summary",
+    "title": "New York AHLC meeting – Chair’s summary (Norway)",
+    "summary": "Donors backed PA institution-building and called for conversion of outstanding budget support pledges to payments and improved access.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207441/",
+    "notes": "Policy commitments do not establish actual transfers; non-UN document reproduced by UN.",
+    "id": "I329-005",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-09-23",
+    "publication_date": "2009-09-23",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official position",
+    "title": "The Goldstone Mission - FAQ",
+    "summary": "Israel argued that the original mandate was one-sided and explained its refusal to cooperate.",
+    "url": "https://www.gov.il/en/pages/israel-gaza-faq-goldstone-mission",
+    "notes": "Attributed government response; indexed text, direct retrieval failed. Later links appear on page; revision history unverified.",
+    "id": "I329-006",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I117-015",
     "event_date": "2009-09-24",
     "publication_date": "2009-09-24",
@@ -1638,6 +1716,45 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2009-10-02",
+    "publication_date": null,
+    "source": "UN OCHA / DPR",
+    "kind": "Retrospective institutional report",
+    "title": "Human Rights Council defers vote on Goldstone report",
+    "summary": "The Council postponed consideration of the recommendations; the decision drew criticism before the October special session.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199018/",
+    "notes": "Editorial event label; publication date not established. Corroborated by October DPR review.",
+    "id": "I329-007",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-10-07",
+    "publication_date": "2009-10-07",
+    "source": "Egypt / Non-Aligned Movement",
+    "kind": "Diplomatic letter",
+    "title": "Request for urgent SecCo meeting on UN Fact-Finding Mission report (S/2009/519)",
+    "summary": "Egypt conveyed NAM support for an urgent Security Council meeting on the inquiry.",
+    "url": "https://www.un.org/unispal/document/auto-insert-176135/",
+    "notes": "Diplomatic request, not an adopted Council decision.",
+    "id": "I329-008",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-10-14",
+    "publication_date": "2009-10-14",
+    "source": "UN Security Council",
+    "kind": "Provisional verbatim record",
+    "title": "Mideast situation/Palestinian question – Security Council debate (S/PV.6201 Resumption 1)",
+    "summary": "The Council held an open debate following the accelerated scheduling of its Middle East meeting.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184946/",
+    "notes": "Resumption record, not full meeting; no judicial determination.",
+    "id": "I329-009",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I118-001",
     "event_date": "2009-10-16",
     "publication_date": "2009-10-16",
@@ -1675,6 +1792,71 @@
     "notes": "Announcement, not evidence of actual event; event corroborated by Nov. 6 report.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2009-10-23",
+    "publication_date": "2009-10-23",
+    "source": "Reuters / SWI swissinfo.ch",
+    "kind": "News article",
+    "title": "Abbas sets gamble on January 24 Palestinian election",
+    "summary": "Reuters reported Abbas’s election call and Hamas’s rejection.",
+    "url": "https://www.swissinfo.ch/eng/abbas-sets-gamble-on-january-24-palestinian-election/1158390",
+    "notes": "Contemporary report dated 23 October; CEC decree text instead gives 24 October as issuance date.",
+    "id": "I329-010",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-10-24",
+    "publication_date": null,
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official decree reproduction",
+    "title": "Presidential Decree No. ( ) of 2009 Concerning the Call for Presidential and Legislative Elections",
+    "summary": "CEC’s English decree text calls for elections on 24 January 2010 and bears an issuance date of 24 October 2009.",
+    "url": "https://www.elections.ps/tabid/335/language/en-US/Default.aspx",
+    "notes": "Directly retrieved; web publication date and Arabic signed original not established. Blank number reproduced from catalogue.",
+    "id": "I329-011",
+    "language": "English (publisher text or translation)",
+    "status": "Official English text directly retrieved; original Arabic and signed copy unverified"
+  },
+  {
+    "event_date": "2009-10-25",
+    "publication_date": "2009-10-25",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Jerusalem Violence",
+    "summary": "Vanderbilt indexes this segment in CNN Evening News.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2009-10",
+    "notes": "Catalogue label, not authenticated on-air headline. Indexed excerpt identifies date/network; direct retrieval and playback failed.",
+    "id": "I329-012",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-10-25",
+    "publication_date": "2009-10-25",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Jerusalem Violence",
+    "summary": "Vanderbilt indexes this segment in NBC Evening News.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2009-10",
+    "notes": "Catalogue label, not authenticated on-air headline. Indexed excerpt identifies date/network; direct retrieval and playback failed.",
+    "id": "I329-013",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2009-10-28",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "Hamas bans planned elections in Gaza",
+    "summary": "October media review records Hamas’s prohibition of the planned elections in Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195984/",
+    "notes": "Editorial event label; original decree and contemporaneous source publication date unverified.",
+    "id": "I329-014",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I118-004",
