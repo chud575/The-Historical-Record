@@ -1235,6 +1235,19 @@
     "status": "Indexed publisher headline and date checked"
   },
   {
+    "event_date": "2008-09-12",
+    "publication_date": "2008-09-12",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "The Humanitarian Monitor | August 2008",
+    "summary": "August report identifies effects of political division and Israeli military and access restrictions on Palestinian civilians.",
+    "url": "https://www.ochaopt.org/content/humanitarian-monitor-august-2008",
+    "notes": "Publication date rather than observation period. Attributed humanitarian assessment.",
+    "status": "Indexed institutional text",
+    "id": "I323-001",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "I11-009",
     "event_date": "2008-09-16",
     "publication_date": "2015-11-18",
@@ -1285,6 +1298,32 @@
     "notes": "Item 10; indexed catalogue label only.",
     "language": "English (publisher text or translation)",
     "status": "Indexed archive excerpt checked; original broadcast pending"
+  },
+  {
+    "event_date": "2008-09-18",
+    "publication_date": "2008-09-18",
+    "source": "UN Security Council",
+    "kind": "Provisional verbatim record",
+    "title": "Mideast situation/Palestinian question – Special Coordinator Serry briefs SecCo – Verbatim record",
+    "summary": "Serry described ongoing substantive negotiations without a recorded agreement on core issues.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189471/",
+    "notes": "S/PV.5974. UN news report of September 26 corroborates assessment; direct record retrieval failed. https://www.un.org/unispal/document/auto-insert-202002/",
+    "status": "Indexed institutional text",
+    "id": "I323-002",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "event_date": "2008-09-18",
+    "publication_date": "2008-09-18",
+    "source": "Australian ABC / Lateline",
+    "kind": "Broadcast transcript",
+    "title": "Livni to replace Israeli PM",
+    "summary": "Matt Brown reported Livni’s party leadership victory, Olmert’s political difficulties and uncertainty about a future agreement.",
+    "url": "https://www.abc.net.au/lateline/archive/articles/2008/09/18/s2368526.htm",
+    "notes": "Headline predicts succession; Livni ultimately failed to form a government. Australian broadcaster, not US ABC News. No audiovisual playback verified.",
+    "status": "Indexed broadcaster transcript",
+    "id": "I323-003",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R114-012",
@@ -1339,6 +1378,19 @@
     "status": "Indexed institutional excerpt checked"
   },
   {
+    "event_date": "2008-09-23",
+    "publication_date": null,
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Retrospective institutional bulletin",
+    "title": "Livni and Qurei negotiating contact (editorial label)",
+    "summary": "October bulletin records a September 23 meeting involving Israeli negotiators, Livni and lead Palestinian negotiator Ahmad Qurei.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-206989",
+    "notes": "Retrospective reference from October 22 briefing; original meeting record and independent confirmation pending.",
+    "status": "Indexed institutional text",
+    "id": "I323-004",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R114-016",
     "event_date": "2008-09-25",
     "publication_date": "2008-09-25",
@@ -1350,6 +1402,19 @@
     "notes": "Public remarks only; Abbas interpreted from Arabic; private negotiations not recorded here.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; claims attributed"
+  },
+  {
+    "event_date": "2008-09-26",
+    "publication_date": "2008-09-26",
+    "source": "UN Secretary-General / Quartet",
+    "kind": "Press conference transcript",
+    "title": "Middle East peace process – Quartet Principals/Press Conference – Transcript",
+    "summary": "Ban described Quartet support for the ongoing bilateral process and improving humanitarian conditions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-196430",
+    "notes": "SG/SM/11834; separate from already catalogued Quartet statement. Direct full page retrieval failed.",
+    "status": "Indexed institutional transcript",
+    "id": "I323-005",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R114-017",
@@ -1378,6 +1443,19 @@
     "status": "Indexed institutional excerpt checked"
   },
   {
+    "event_date": "2008-09-29",
+    "publication_date": "2008-09-30",
+    "source": "AP / Philadelphia Inquirer",
+    "kind": "News article",
+    "title": "Olmert says Israel must yield for peace",
+    "summary": "AP reported Olmert’s interview advocating extensive territorial concessions, compensating land swaps and arrangements in Jerusalem.",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20080930_Olmert_says_Israel_must_yield_for_peace.html",
+    "notes": "Interview published September 29; AP reprint dated September 30. Original Hebrew interview and exact map terms not verified. Spokesperson confirmed content to AP.",
+    "status": "Direct publisher page checked",
+    "id": "I323-006",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R114-008",
     "event_date": "2008-09-30",
     "publication_date": "2008-12-22",
@@ -1391,6 +1469,32 @@
     "status": "Publisher or institutional text checked; claims attributed"
   },
   {
+    "event_date": "2008-10-07",
+    "publication_date": null,
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Monthly media monitoring review",
+    "title": "Supreme Court temporarily halts Mughrabi Gate construction (editorial label)",
+    "summary": "UN monthly digest reports temporary judicial interruption of work near the Mughrabi Gate.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207664/",
+    "notes": "Original order not retrieved; temporary halt not a final judgment on ownership or archaeological claims. Digest date convention used.",
+    "status": "Indexed secondary media review",
+    "id": "I323-007",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "event_date": "2008-10-07",
+    "publication_date": "2008-10-07",
+    "source": "UN Secretary-General",
+    "kind": "Press conference transcript excerpts",
+    "title": "Middle East situation/Quartet/Annapolis process – SecGen press conference at UNHQ – Transcript (excerpts)",
+    "summary": "Ban reaffirmed support for talks while acknowledging limited tangible progress.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205950/",
+    "notes": "SG/SM/11851. Diplomatic assessment, not an agreed outcome.",
+    "status": "Indexed institutional transcript",
+    "id": "I323-008",
+    "language": "English (publisher text or translation)"
+  },
+  {
     "id": "R115-001",
     "event_date": "2008-10-13",
     "publication_date": "2008-10-13",
@@ -1402,6 +1506,45 @@
     "notes": "Police account attributed; independent incident records pending.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source or institutional text; claims attributed"
+  },
+  {
+    "event_date": "2008-10-19",
+    "publication_date": null,
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Monthly media monitoring review",
+    "title": "Egypt delivers draft national-dialogue plan (editorial label)",
+    "summary": "October review reports Egyptian delivery of a draft for a proposed November 9 Palestinian national dialogue meeting.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207664/",
+    "notes": "Original Egyptian text and evidence of delivery or eventual implementation pending; digest date convention used.",
+    "status": "Indexed secondary media review",
+    "id": "I323-009",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "event_date": "2008-10-22",
+    "publication_date": "2008-10-22",
+    "source": "UN Security Council",
+    "kind": "Provisional verbatim record",
+    "title": "Mideast situation/Palestinian question – USG for Political Affairs Pascoe briefs SecCo – Verbatim record",
+    "summary": "Pascoe discussed continuing bilateral contacts, political transition and conditions in Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-179068/",
+    "notes": "S/PV.5999; corroborated by official press release SC/9478 and October bulletin. Direct retrieval failed.",
+    "status": "Indexed institutional text",
+    "id": "I323-010",
+    "language": "English (publisher text or translation)"
+  },
+  {
+    "event_date": "2008-10-26",
+    "publication_date": "2008-10-26",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Livni calls for early Israel election",
+    "summary": "Livni abandoned coalition formation efforts and called for an early election, complicating the negotiating timetable.",
+    "url": "https://www.irishtimes.com/news/livni-calls-for-early-israel-election-1.830714",
+    "notes": "Corroborated by contemporaneous Al Jazeera agency report https://www.aljazeera.com/news/2008/10/26/livni-calls-for-snap-israeli-poll. Announcement not actual election date. Direct Irish Times retrieval failed.",
+    "status": "Indexed publisher text",
+    "id": "I323-011",
+    "language": "English (publisher text or translation)"
   },
   {
     "id": "R115-002",
