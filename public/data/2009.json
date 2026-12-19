@@ -1924,6 +1924,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I330-001",
+    "event_date": "2009-11-09",
+    "publication_date": null,
+    "source": "UN Security Council",
+    "kind": "Retrospective official briefing",
+    "title": "Obama meets Netanyahu in Washington",
+    "summary": "Menkerios subsequently identified the meeting as part of US efforts to restart negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189539/",
+    "notes": "Meeting date from Nov 24 record; private discussion unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I118-009",
     "event_date": "2009-11-12",
     "publication_date": "2009-11 (monthly digest)",
@@ -1961,6 +1974,19 @@
     "notes": "Original planning record and precise approval stage not retrieved; authored summary.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I330-002",
+    "event_date": "2009-11-24",
+    "publication_date": "2009-11-24",
+    "source": "UN Security Council",
+    "kind": "Provisional verbatim record",
+    "title": "Menkerios briefs Security Council (S/PV.6223)",
+    "summary": "The briefing assessed the diplomatic impasse and continuing disputes over settlement restraint.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189539/",
+    "notes": "Official text records the assessment, not an independent adjudication.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I118-012",
@@ -2041,6 +2067,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I330-003",
+    "event_date": "2009-12-02",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "General Assembly adopts resolutions on Palestine and Middle East",
+    "summary": "December review records adoption of resolutions; resolution 64/19 is confirmed in later Secretary-General report.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205397/",
+    "notes": "Original voting records not audited; see https://www.un.org/unispal/en/document/auto-insert-180270",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I118-018",
     "event_date": "2009-12-08",
     "publication_date": "2009-12-08",
@@ -2052,6 +2091,123 @@
     "notes": "Diplomatic position, not mutually accepted boundaries or judicial determination.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I330-004",
+    "event_date": "2009-12-09",
+    "publication_date": "2009-12-09",
+    "source": "UN OCHA",
+    "kind": "Official press release",
+    "title": "2010 OPT consolidated humanitarian appeal",
+    "summary": "Humanitarian agencies requested $664.4 million for assistance in 2010.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200123/",
+    "notes": "Funding request, not disbursement or verified ultimate recipient.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-005",
+    "event_date": "2009-12-13",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "Israel designates settlements as national priority areas",
+    "summary": "UN review reports inclusion of settlements in a programme eligible for special financing.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205397/",
+    "notes": "Original cabinet decision, eligibility and disbursements unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-006",
+    "event_date": "2009-12-14",
+    "publication_date": "2009-12-14",
+    "source": "The Guardian",
+    "kind": "News article",
+    "title": "British court issued Gaza arrest warrant for former Israeli minister Tzipi Livni",
+    "summary": "Report describes a warrant issued and withdrawn when Livni was found absent from the UK.",
+    "url": "https://www.theguardian.com/world/2009/dec/14/tzipi-livni-israel-gaza-arrest",
+    "notes": "Date of reporting, not verified issuance date; original court documents unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-007",
+    "event_date": "2009-12-15",
+    "publication_date": "2009-12-15",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "U.K. Arrest Warrant for Tzipi Livni Angers Israel",
+    "summary": "Simon McGregor-Wood reports the Israeli government response to the withdrawn warrant.",
+    "url": "https://abcnews.com/International/israel-angry-tzipi-livni-arrest-warrant-uk/story?id=9340841",
+    "notes": "Publisher text directly retrieved; warrant is not a conviction. Reason for cancellation of travel disputed.",
+    "language": "English (publisher text or translation)",
+    "status": "Direct publisher text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-008",
+    "event_date": "2009-12-16",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "PLO extends terms pending elections",
+    "summary": "Media review attributes to PLO officials a decision for Abbas to remain in office and legislative terms to continue until elections.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205397/",
+    "notes": "Original decision and legal basis not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-009",
+    "event_date": "2009-12-17",
+    "publication_date": "2009-12-17",
+    "source": "UN Security Council",
+    "kind": "Provisional verbatim record",
+    "title": "Robert Serry briefs Security Council (S/PV.6248)",
+    "summary": "Serry described stalled talks and continuing tensions in Jerusalem and Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189922/",
+    "notes": "Official briefing; underlying factual claims require corroboration.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-010",
+    "event_date": "2009-12-18",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "EU presidency objects to national priority areas decision",
+    "summary": "Review attributes to Swedish EU presidency disapproval of inclusion of settlements in the programme.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205397/",
+    "notes": "Original statement and original dispatch not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-011",
+    "event_date": "2009-12-28",
+    "publication_date": "2009-12-28",
+    "source": "White House",
+    "kind": "Official statement",
+    "title": "Statement by White House Press Secretary Robert Gibbs on Construction in East Jerusalem",
+    "summary": "US opposed additional construction in East Jerusalem and urged renewed negotiations on final status.",
+    "url": "https://obamawhitehouse.archives.gov/realitycheck/node/7462",
+    "notes": "Direct official text; policy statement, not an agreed final status.",
+    "language": "English (publisher text or translation)",
+    "status": "Direct publisher text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I330-012",
+    "event_date": "2009-12-29",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "Netanyahu meets Mubarak in Cairo",
+    "summary": "Review attributes to AP and AFP reports of diplomatic consultations concerning renewed peace talks.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205397/",
+    "notes": "Original reports and private negotiation records not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I118-019",
