@@ -741,6 +741,32 @@
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I333-001",
+    "event_date": "2010-05-03",
+    "publication_date": null,
+    "source": "CNN",
+    "kind": "Secondary archive acquisition lead",
+    "title": "Abbas interview on conditions for continuing talks",
+    "summary": "The UN monthly digest attributes to CNN an interview in which Abbas warned that further settlement construction could derail talks.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194863/",
+    "notes": "CNN original headline, recording and publication date not retrieved; secondary attribution only.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I333-002",
+    "event_date": "2010-05-04",
+    "publication_date": "2010-05-31",
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "West Bank mosque fire and allegations of settler involvement",
+    "summary": "The May review records an arson incident and allegations of settler responsibility.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194863/",
+    "notes": "Editorial label; allegation not a finding of perpetrator identity.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I120-005",
     "event_date": "2010-05-08",
     "publication_date": "2010-06",
@@ -765,6 +791,19 @@
     "notes": "Attributed announcement; no agreement on final status.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I333-003",
+    "event_date": "2010-05-10",
+    "publication_date": "2010-05-10",
+    "source": "European Union / UN DPR",
+    "kind": "Official declaration (reproduced)",
+    "title": "EU declaration welcomes proximity talks",
+    "summary": "Catherine Ashton called for early direct negotiations and a negotiated two-state outcome within the Quartet timetable.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193652/",
+    "notes": "Declaration dated May 10, reproduced in later year-end review; separate original EU page not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I120-007",
@@ -819,6 +858,19 @@
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I333-004",
+    "event_date": "2010-05-23",
+    "publication_date": "2010-05-23",
+    "source": "Fox News",
+    "kind": "Publisher headline / AP",
+    "title": "Suspected Islamic extremists in Gaza vandalize UN summer camp site, issue death threats",
+    "summary": "AP described damage to a UN children’s facility; no immediate claim of responsibility was reported.",
+    "url": "https://www.foxnews.com/world/suspected-islamic-extremists-in-gaza-vandalize-un-summer-camp-site-issue-death-threats",
+    "notes": "Fox displays later update November 17, 2014; suspected responsibility is not established.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I120-011",
     "event_date": "2010-05-25",
     "publication_date": "2010-05-25",
@@ -830,6 +882,32 @@
     "notes": "Meeting May 25–26; original audio not checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I333-005",
+    "event_date": "2010-05-26",
+    "publication_date": null,
+    "source": "UN CEIRPP / DPR",
+    "kind": "Meeting report",
+    "title": "Istanbul peace process meeting concludes",
+    "summary": "The two-day meeting considered Palestinian institutional development, international mediation and outstanding final-status questions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195336/",
+    "notes": "May 25–26 meeting distinct from May 27 public forum; report reflects organizers’ framing.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I333-006",
+    "event_date": "2010-05-27",
+    "publication_date": "2010-05-27",
+    "source": "White House",
+    "kind": "Official statement",
+    "title": "White House announces Abbas visit for June 9",
+    "summary": "The administration announced plans to review indirect negotiations and discuss Palestinian institutions.",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/statement-press-secretary-visit-palestinian-authority-president-mahmoud-abbas",
+    "notes": "Announcement does not establish that the talks had already transitioned to direct negotiations.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-001",
@@ -1027,6 +1105,32 @@
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I333-007",
+    "event_date": "2010-06-06",
+    "publication_date": "2010-06-30",
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "Secretary-General proposes international flotilla inquiry",
+    "summary": "The June digest records Ban Ki-moon’s proposal for an international investigation panel.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194806/",
+    "notes": "Proposal distinguished from later establishment and findings.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I333-008",
+    "event_date": "2010-06-07",
+    "publication_date": "2010-06-30",
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "Egyptian official describes extended Rafah opening",
+    "summary": "A security official was reported as saying that Egypt would keep the crossing open indefinitely.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194806/",
+    "notes": "Attributed report; actual operating rules, throughput and official decree not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I120-015",
     "event_date": "2010-06-09",
     "publication_date": "2010-06-09",
@@ -1053,6 +1157,32 @@
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I333-009",
+    "event_date": "2010-06-10",
+    "publication_date": "2010-06-30",
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "Palestinian Authority postpones West Bank local elections",
+    "summary": "The monthly digest reports postponement of the municipal elections.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194806/",
+    "notes": "Original election decision, reasons and subsequent judicial review not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I333-010",
+    "event_date": "2010-06-13",
+    "publication_date": "2010-06-13",
+    "source": "Fox News",
+    "kind": "Publisher headline / AP",
+    "title": "Arab League chief tours Gaza, meets with Hamas leader in push to help end 3-year blockade",
+    "summary": "AP reported Amr Moussa’s Gaza visit and diplomatic outreach.",
+    "url": "https://www.foxnews.com/world/arab-league-chief-tours-gaza-meets-with-hamas-leader-in-push-to-help-end-3-year-blockade",
+    "notes": "Fox displays later update November 17, 2014; visit does not establish an agreement on the blockade.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I120-017",
     "event_date": "2010-06-14",
     "publication_date": "2010-06",
@@ -1064,6 +1194,32 @@
     "notes": "Later Israeli ICCPR report confirms resolution 1796; findings not yet issued.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I333-011",
+    "event_date": "2010-06-15",
+    "publication_date": "2010-06-15",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "Robert Serry briefs Security Council on Gaza and negotiations",
+    "summary": "Serry urged progress on access and continued mediated negotiations; the meeting record is S/PV.6340.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185489/",
+    "notes": "Provisional English record includes interpretation of non-English contributions.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I333-012",
+    "event_date": "2010-06-16",
+    "publication_date": "2010-06-16",
+    "source": "Permanent Observer of Palestine / UN",
+    "kind": "Diplomatic letter",
+    "title": "Palestinian observer objects to Ramat Shlomo construction plan",
+    "summary": "The observer alleged approval of implementation of a disputed East Jerusalem construction project and protested its legal and political effects.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189067/",
+    "notes": "Interested-party diplomatic letter, not independent proof of approval or its legal consequences.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-013",
@@ -1103,6 +1259,32 @@
     "notes": "Diplomatic statement; not a legal adjudication.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I333-013",
+    "event_date": "2010-06-28",
+    "publication_date": "2010-06-28",
+    "source": "Fox News",
+    "kind": "Publisher headline / AP",
+    "title": "Masked Militants Attack Children's Summer Camp in Gaza",
+    "summary": "AP reported a second attack on a UN camp within weeks.",
+    "url": "https://www.foxnews.com/world/masked-militants-attack-childrens-summer-camp-in-gaza.amp",
+    "notes": "Fox displays later update December 11, 2015; attribution to suspected extremists remains an allegation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I333-014",
+    "event_date": "2010-06-30",
+    "publication_date": "2010-06-30",
+    "source": "Mexico / UN Security Council",
+    "kind": "Official assessment letter",
+    "title": "Mexico submits assessment of June Security Council work",
+    "summary": "The presidency summarized Council discussions on Gaza, international inquiry proposals and efforts to sustain negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-188039/",
+    "notes": "Document S/2010/438; presidency assessment, not an adjudication of disputed facts.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I121-001",
