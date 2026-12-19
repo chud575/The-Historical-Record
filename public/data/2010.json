@@ -286,6 +286,32 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I332-001",
+    "event_date": "2010-03-03",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "Arab League endorses four months of indirect talks",
+    "summary": "The monthly review records Arab League backing for US-mediated indirect negotiations for a limited period.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204256/",
+    "notes": "Editorial title; underlying Arab League decision not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-002",
+    "event_date": "2010-03-07",
+    "publication_date": null,
+    "source": "UN DPR",
+    "kind": "Retrospective media review",
+    "title": "PLO executive committee backs mediated talks",
+    "summary": "The review attributes the decision to PLO official Yasser Abed Rabbo and cites AP, Reuters and Ma’an.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204256/",
+    "notes": "Original dispatches and committee minutes not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I119-007",
     "event_date": "2010-03-08",
     "publication_date": "2010-03-08",
@@ -416,6 +442,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I332-003",
+    "event_date": "2010-03-16",
+    "publication_date": "2010-03-16",
+    "source": "ABC News",
+    "kind": "Publisher headline",
+    "title": "Clinton Tells Israel to Show Commitment to Peace Process",
+    "summary": "Clinton called for demonstrations of commitment while emphasizing the US–Israel relationship; the envoy postponed a regional trip.",
+    "url": "https://abcnews.com/International/us-israel-relationship-rocks-mitchell-delays-visit/story?id=10113928",
+    "notes": "Simon McGregor-Wood and Kirit Radia; indexed headline and date; first snapshot not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I119-017",
     "event_date": "2010-03-19",
     "publication_date": "2010-03-19",
@@ -442,6 +481,32 @@
     "status": "Indexed catalogue excerpt checked"
   },
   {
+    "id": "I332-004",
+    "event_date": "2010-03-21",
+    "publication_date": "2010-03-21",
+    "source": "UN News",
+    "kind": "Institutional reporting",
+    "title": "Ban visits Gaza and discusses humanitarian reconstruction",
+    "summary": "During a visit to Khan Younis, Ban welcomed limited Israeli approval of UN construction projects and urged further relief.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209131/",
+    "notes": "UN account; completion of projects not established.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-005",
+    "event_date": "2010-03-22",
+    "publication_date": "2010-03-22",
+    "source": "Washington Post",
+    "kind": "Publisher headline",
+    "title": "At conference, U.S., Israel try to reduce tensions",
+    "summary": "Clinton and Netanyahu addressed the AIPAC conference while disagreeing over East Jerusalem construction.",
+    "url": "https://www.washingtonpost.com/archive/national/2010/03/23/at-conference-us-israel-try-to-reduce-tensions/ce51d579-39ea-435b-b9b6-c2657a932dcd/",
+    "notes": "Glenn Kessler; displayed March 22, URL March 23; print date not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I119-019",
     "event_date": "2010-03-23",
     "publication_date": "2010-03-23",
@@ -453,6 +518,71 @@
     "notes": "Indexed catalogue; original broadcast not checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I332-006",
+    "event_date": "2010-03-24",
+    "publication_date": null,
+    "source": "UN CEIRPP / DPR",
+    "kind": "Meeting report",
+    "title": "Vienna seminar on Palestinian institution-building opens",
+    "summary": "The two-day seminar examined institutional development, socioeconomic conditions and international assistance.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206826/",
+    "notes": "Official meeting report; policy objectives are not evidence of implementation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-007",
+    "event_date": "2010-03-25",
+    "publication_date": "2010-03-25",
+    "source": "UN Human Rights Council",
+    "kind": "Resolution and voting record",
+    "title": "Human Rights Council adopts resolution 13/9 on Goldstone report follow-up",
+    "summary": "The Council sought independent investigations by Israel and the Palestinian side and established expert monitoring; vote 29–6 with 11 abstentions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184860/",
+    "notes": "Resolution is an institutional decision, not a criminal verdict; text contains apparent erroneous 2010 date for S-12/1.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-008",
+    "event_date": "2010-03-26",
+    "publication_date": "2010-03-26",
+    "source": "UN News",
+    "kind": "Institutional reporting",
+    "title": "Ban meets Abbas and Amr Moussa in Libya",
+    "summary": "The Secretary-General consulted Palestinian and Arab League leaders before the summit.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199253/",
+    "notes": "Official account, not confidential meeting minutes.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-009",
+    "event_date": "2010-03-27",
+    "publication_date": "2010-03-27",
+    "source": "UN Secretary-General",
+    "kind": "Speech press release",
+    "title": "Ban addresses Arab League summit in Sirte",
+    "summary": "The Secretary-General urged support for negotiations, restraint and an agreed political settlement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200370/",
+    "notes": "Press release explicitly not official verbatim record; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-010",
+    "event_date": "2010-03-28",
+    "publication_date": null,
+    "source": "UN CEIRPP",
+    "kind": "Summary record",
+    "title": "Arab League summit concludes with Jerusalem-related declaration",
+    "summary": "The committee summary records a decision to establish a legal committee concerning Jerusalem, evictions and holy sites.",
+    "url": "https://www.un.org/unispal/document/auto-insert-182644/",
+    "notes": "Retrospective committee summary; original declaration not acquired.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I119-020",
@@ -468,6 +598,32 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I332-011",
+    "event_date": "2010-04-06",
+    "publication_date": "2010-04-06",
+    "source": "AP via ATFP",
+    "kind": "Reprinted report lead",
+    "title": "Israeli FM warns Palestinians not to declare state",
+    "summary": "AP report reproduced in April 7 roundup attributes warnings about unilateral statehood to Avigdor Lieberman.",
+    "url": "https://www.americantaskforce.org/world_press_roundup/20100407t000000",
+    "notes": "Original AP page and interview not retrieved; April 6 dispatch date as displayed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-012",
+    "event_date": "2010-04-11",
+    "publication_date": "2010-04-10",
+    "source": "Voice of America (AP/AFP/Reuters contributions)",
+    "kind": "Publisher report",
+    "title": "Israel Issues Order Enabling Deportations of 'Illegal' West Bank Residents",
+    "summary": "Rights organizations warned of widespread expulsion risk; the military denied plans for mass deportation and described the changes as oversight measures.",
+    "url": "https://www.voanews.com/a/israel-issues-order-enabling-deportations-of-illegal-west-bank-residents-90572799/171929.html",
+    "notes": "Display April 10 at 8 PM; text references Sunday publication (April 11). Event date inferred from weekday and April calendar.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I120-001",
     "event_date": "2010-04-12",
     "publication_date": "2010-04-30",
@@ -479,6 +635,71 @@
     "notes": "Secondary digest; original meeting record pending.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or institutional metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I332-013",
+    "event_date": "2010-04-13",
+    "publication_date": null,
+    "source": "Al-Haq / UN archive",
+    "kind": "NGO statement, retrospective",
+    "title": "West Bank military orders 1649 and 1650 enter into force",
+    "summary": "Al-Haq reports effective date and criticizes expanded residency enforcement provisions; OCHA independently discusses the orders.",
+    "url": "https://www.un.org/unispal/document/auto-insert-176782/",
+    "notes": "NGO allegations attributed; original Hebrew orders not acquired; corroboration https://www.un.org/unispal/document/auto-insert-195637/",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-014",
+    "event_date": "2010-04-14",
+    "publication_date": "2010-04-14",
+    "source": "UN News",
+    "kind": "Institutional reporting",
+    "title": "Israel must freeze settlements, Security Council hears",
+    "summary": "B. Lynn Pascoe addressed the stalled talks and argued that the temporary construction restrictions did not meet the Roadmap requirements.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203867/",
+    "notes": "Institutional report of a policy position; see S/PV.6298.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-015",
+    "event_date": "2010-04-16",
+    "publication_date": "2010-04-16",
+    "source": "Permanent Observer of Palestine",
+    "kind": "Diplomatic letter",
+    "title": "Palestinian observer objects to military order 1650",
+    "summary": "Follow-up letter to the UN alleges serious risks to West Bank residents from the order.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184302/",
+    "notes": "Authenticates diplomatic allegations, not all underlying claims.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-016",
+    "event_date": "2010-04-18",
+    "publication_date": "2010-04-18",
+    "source": "ABC News",
+    "kind": "Publisher interview transcript",
+    "title": "George Stephanopoulos' One-on-One with Benjamin Netanyahu",
+    "summary": "Netanyahu discussed strains in US–Israel relations and reaffirmed the strength of the relationship.",
+    "url": "https://abcnews.com/GMA/transcript-george-stephanopoulos-interviews-israeli-prime-minister-benjamin/story?id=10409599",
+    "notes": "Edited transcript; display April 18, dateline April 19; interview explicitly April 18.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I332-017",
+    "event_date": "2010-04-22",
+    "publication_date": "2010-04-22",
+    "source": "Fox News / AP",
+    "kind": "Publisher headline",
+    "title": "Israel rejects US calls for east Jerusalem freeze",
+    "summary": "AP reported that Netanyahu rejected a Jerusalem construction freeze as Mitchell returned to the region.",
+    "url": "https://www.foxnews.com/world/israel-rejects-us-calls-for-east-jerusalem-freeze",
+    "notes": "AP syndication, page updated November 17, 2014; Israeli Channel 2 original interview not acquired.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I120-002",
