@@ -1131,6 +1131,32 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-07-02",
+    "publication_date": "2011-07-02",
+    "source": "Middle East Quartet",
+    "kind": "Official statement",
+    "title": "Quartet statement on conditions in Gaza",
+    "summary": "Quartet acknowledged limited improvements, urged increased movement and recommended established channels for aid rather than additional flotillas.",
+    "url": "https://www.quartetoffice.org/page.php?id=47b30by4698891Y47b30b",
+    "notes": "UN reproduction dated July 5; statement itself dated July 2.",
+    "id": "I340-001",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-07-03",
+    "publication_date": "2011-07-04",
+    "source": "UN News",
+    "kind": "Institutional reporting",
+    "title": "Ban supports Greek aid-delivery initiative",
+    "summary": "Ban discussed Greece’s alternative plan with its foreign minister and expressed support.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197645/",
+    "notes": "Phone call July 3; report July 4. Proposal is not proof of delivery.",
+    "id": "I340-002",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I125-001",
     "event_date": "2011-07-11",
     "publication_date": "2011-09 (exact day unverified)",
@@ -1144,6 +1170,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-07-11",
+    "publication_date": "2011-07-12",
+    "source": "Christian Science Monitor",
+    "kind": "Contemporary reporting",
+    "title": "Israel’s boycott ban meets swift resistance",
+    "summary": "Parliament passed legislation addressing public boycott calls; proponents cited protection against discriminatory campaigns, opponents cited freedom of expression.",
+    "url": "https://www.csmonitor.com/World/Middle-East/2011/0712/Israel-s-boycott-ban-meets-swift-resistance",
+    "notes": "Legislative date corroborated by ACRI and later judgment. Original Hebrew text not audited.",
+    "id": "I340-003",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I125-002",
     "event_date": "2011-07-12",
     "publication_date": "2011-07-12",
@@ -1155,6 +1194,19 @@
     "notes": "Seminar held July 12–13; statements not adjudicated.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-07-13",
+    "publication_date": "2011-07-13",
+    "source": "Fox News / AP",
+    "kind": "Contemporary publisher headline",
+    "title": "Israel's High Court Asked to Overturn Boycott Law",
+    "summary": "Gush Shalom petitioned the Supreme Court against the new legislation.",
+    "url": "https://www.foxnews.com/world/israels-high-court-asked-to-overturn-boycott-law",
+    "notes": "Publisher displays update December 4, 2015. Original snapshot not recovered.",
+    "id": "I340-004",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I125-003",
@@ -1196,6 +1248,58 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-08-02",
+    "publication_date": "2011-08-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Reported Supreme Court order concerning settlement outpost",
+    "summary": "Monthly digest records a court order to dismantle an unauthorized outpost.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200927/",
+    "notes": "Secondary lead; original judgment and implementation not checked.",
+    "id": "I340-005",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-08-16",
+    "publication_date": "2011-08-16",
+    "source": "Middle East Quartet / UN",
+    "kind": "Official press release",
+    "title": "Quartet statement on new housing units in Ariel and East Jerusalem",
+    "summary": "Quartet criticized settlement planning and opposed unilateral prejudgment of negotiated outcomes.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198777/",
+    "notes": "SG/2176; diplomatic position, not court judgment.",
+    "id": "I340-006",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-08-19",
+    "publication_date": "2011-08-19",
+    "source": "UN Webcast",
+    "kind": "Broadcast catalogue lead",
+    "title": "Permanent Observer of Palestine comments at Security Council media stakeout",
+    "summary": "UN catalogue identifies comments on escalating violence and settlement expansion.",
+    "url": "https://www.un.org/unispal/entity/united-nations-system/page/529/?wpv_view_count=4164",
+    "notes": "Catalogue only; direct recording, duration and wording unverified.",
+    "id": "I340-007",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-08-25",
+    "publication_date": "2011-08-25",
+    "source": "UN News",
+    "kind": "Institutional reporting",
+    "title": "Pascoe briefs Security Council on diplomatic deadlock",
+    "summary": "Pascoe warned that renewed violence increased the urgency of progress toward a two-state solution.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203878/",
+    "notes": "Meeting S/PV.6602; UN reporting, not recording.",
+    "id": "I340-008",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I125-006",
     "event_date": "2011-08-26",
     "publication_date": "2011-08-26",
@@ -1207,6 +1311,45 @@
     "notes": "Excerpt; statement of diplomatic intent.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-08-26",
+    "publication_date": "2011-08-28",
+    "source": "Reuters / Ahram Online",
+    "kind": "Contemporary wire report",
+    "title": "Honduras recognises Palestine as independent state",
+    "summary": "Honduras announced recognition on Friday, following El Salvador on Thursday; Honduras reiterated support for Israel’s secure existence.",
+    "url": "https://english.ahram.org.eg/NewsContent/2/8/19890/World/Region/Honduras-recognises-Palestine-as-independent-state.aspx",
+    "notes": "Publication Sunday August 28; underlying government instruments not retrieved.",
+    "id": "I340-009",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-08-29",
+    "publication_date": "2011-08-29",
+    "source": "Saint Vincent and the Grenadines / UN",
+    "kind": "Official diplomatic letter",
+    "title": "Recognition of the State of Palestine",
+    "summary": "Government formally recognized Palestine and endorsed a negotiated two-state settlement based on the 1967 lines with mutually agreed exchanges.",
+    "url": "https://www.un.org/unispal/document/auto-insert-182772/",
+    "notes": "A/65/939–S/2011/543. Original statement August 29; UN monthly digest places announcement August 30.",
+    "id": "I340-010",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-08-31",
+    "publication_date": "2011-08-31",
+    "source": "OCHA",
+    "kind": "Contemporary map catalogue",
+    "title": "Gaza Strip: Access and closure, August 2011",
+    "summary": "Map documents access conditions as reported by OCHA in August 2011.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197376/",
+    "notes": "Original PDF visually inspected; map labels are thematic, not ownership or sovereignty.",
+    "id": "I340-011",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-020",
