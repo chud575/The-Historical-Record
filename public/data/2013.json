@@ -780,6 +780,19 @@
     "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
+    "id": "I351-001",
+    "event_date": "2013-05-04",
+    "publication_date": "2013-05-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Denmark and Finland plan Palestinian mission upgrades (descriptive label)",
+    "summary": "Digest reports intended diplomatic upgrades; announcement is not implementation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207446/",
+    "notes": "Original bilateral instruments pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
     "id": "I132-007",
     "event_date": "2013-05-06",
     "publication_date": "2013-05",
@@ -791,6 +804,84 @@
     "notes": "Original Chinese-language proposal pending.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I351-002",
+    "event_date": "2013-05-08",
+    "publication_date": "2013-05-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Jordanian parliamentary vote on ambassadors (descriptive label)",
+    "summary": "Digest reports a parliamentary vote calling for diplomatic recalls after Jerusalem holy-site tensions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207446/",
+    "notes": "Executive implementation and parliamentary record not established.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-003",
+    "event_date": "2013-05-09",
+    "publication_date": "2013-05-09",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Kerry Prefers Russia Not Aid Syria, But Stands by Joint Peace Plan",
+    "summary": "Dana Hughes reports Kerry also met Livni, Judeh and Blair in Rome as part of Israeli-Palestinian diplomacy.",
+    "url": "https://abcnews.com/blogs/politics/2013/05/kerry-prefers-russia-not-aid-syria-but-stands-by-joint-peace-plan/",
+    "notes": "Conflict-related secondary topic within a wider Syria report; exact individual meeting dates not isolated.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-004",
+    "event_date": "2013-05-10",
+    "publication_date": "2013-05-10",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinians chose a new president -- on reality TV",
+    "summary": "AP describes a televised mock presidential contest as a forum for young Palestinian participants to debate governance.",
+    "url": "https://www.foxnews.com/world/palestinians-chose-a-new-president-on-reality-tv.amp",
+    "notes": "Published May 10; photo dated May 7; updated December 4, 2015. Not an actual election.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-005",
+    "event_date": "2013-05-16",
+    "publication_date": "2013-05-16",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "On eve of Kerry visit, watchdog group accuses Israel of trying to legalize settlement outposts",
+    "summary": "AP reports Peace Now allegations and a government court response indicating possible legalization of four outposts.",
+    "url": "https://www.foxnews.com/world/on-eve-of-kerry-visit-watchdog-group-accuses-israel-of-trying-to-legalize-settlement-outposts",
+    "notes": "Updated December 5, 2015. Original court filing and actual subsequent approvals not verified.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-006",
+    "event_date": "2013-05-22",
+    "publication_date": "2013-05-22",
+    "source": "UNSCO / Security Council",
+    "kind": "Official verbatim record",
+    "title": "Mideast situation/Palestinian question - Special Coordinator Serry briefs SecCo - Verbatim record (excerpts)",
+    "summary": "Serry describes renewed diplomacy, tensions around holy sites and fragility of the Gaza ceasefire.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184949/",
+    "notes": "S/PV.6969; excerpt of official meeting record, not playback.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-007",
+    "event_date": "2013-05-22",
+    "publication_date": "2013-05-22",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinians have little faith in Kerry effort, preparing 'day after' plans if mediation fails",
+    "summary": "AP attributes possible renewed international-organization applications to Palestinian officials skeptical of mediation.",
+    "url": "https://www.foxnews.com/world/palestinians-have-little-faith-in-kerry-effort-preparing-day-after-plans-if-mediation-fails",
+    "notes": "Updated December 9, 2015; attributed prospective strategy, not implementation.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
     "id": "I132-008",
@@ -845,6 +936,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I351-008",
+    "event_date": "2013-05-29",
+    "publication_date": "2013-05-29",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian leader feeling international pressure to restart talks with Israel",
+    "summary": "Officials told AP that Abbas faced pressure to resume talks without a settlement freeze.",
+    "url": "https://www.foxnews.com/world/palestinian-leader-feeling-international-pressure-to-restart-talks-with-israel",
+    "notes": "Updated December 3, 2015; attributed reporting, not a confirmed change in policy.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
     "id": "I132-012",
     "event_date": "2013-06-02",
     "publication_date": "2013-06",
@@ -856,6 +960,32 @@
     "notes": "Original appointment instrument not retrieved.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I351-009",
+    "event_date": "2013-06-04",
+    "publication_date": "2013-06-04",
+    "source": "White House / Federal Register",
+    "kind": "Presidential memorandum",
+    "title": "Presidential Memorandum -- Suspension of Limitations Under the Jerusalem Embassy Act",
+    "summary": "Obama invokes the national-security waiver for six months; effectiveness follows transmission to Congress.",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/06/04/presidential-memorandum-suspension-limitations-under-jerusalem-embassy-a",
+    "notes": "Federal Register June 12 confirms June 4 determination: https://www.govinfo.gov/content/pkg/FR-2013-06-12/html/2013-14130.htm. APP notes erroneous June 5 compilation date. Actual transmission date pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-010",
+    "event_date": "2013-06-05",
+    "publication_date": "2013-06-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Netanyahu appeals for negotiations during Knesset debate (descriptive label)",
+    "summary": "Digest attributes to Netanyahu an invitation to Abbas to resume dialogue during an Arab Peace Initiative debate.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206991/",
+    "notes": "Original Hebrew Knesset transcript and terms of any offer pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
     "id": "I132-013",
@@ -871,6 +1001,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I351-011",
+    "event_date": "2013-06-07",
+    "publication_date": "2013-06-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Israel seeks reengagement with Human Rights Council (descriptive label)",
+    "summary": "Digest cites a UN spokesperson describing Israeli correspondence seeking renewed engagement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206991/",
+    "notes": "Original letter and eventual review distinct from expressed intent.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
     "id": "I132-014",
     "event_date": "2013-06-18",
     "publication_date": "2013-06-18",
@@ -882,6 +1025,19 @@
     "notes": "Prospective itinerary, not confirmation of each scheduled event.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I351-012",
+    "event_date": "2013-06-19",
+    "publication_date": "2013-06-19",
+    "source": "UN DPR / CEIRPP",
+    "kind": "Institutional conference report",
+    "title": "UN International Meeting in Support of Israeli-Palestinian Peace (Beijing, 18-19 June) - Chairman’s summary",
+    "summary": "Conference participants discussed international support for negotiations; chair summarizes positions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203298/",
+    "notes": "Conference June 18–19; chair summary is institutional reporting, not a bilateral agreement.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
     "id": "I132-015",
@@ -921,6 +1077,45 @@
     "notes": "Updated 2015-12-04; anonymous senior source. UN monthly review corroborates date but may depend on same reporting.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I351-013",
+    "event_date": "2013-06-25",
+    "publication_date": "2013-06-25",
+    "source": "UN DPA",
+    "kind": "Official briefing",
+    "title": "ASG Fernandez-Taranco’s Security Council briefing (25 June 2013) – DPA press release",
+    "summary": "Briefing calls for a credible negotiating framework and notes Palestinian caretaker governance following Hamdallah’s resignation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208028/",
+    "notes": "Published as delivered; playback not checked.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-014",
+    "event_date": "2013-06-25",
+    "publication_date": "2013-06-25",
+    "source": "Fox News / AFP",
+    "kind": "News article",
+    "title": "In Israel, growing chorus against Palestinian state",
+    "summary": "AFP reports public opposition to Palestinian statehood among some Israeli ministers.",
+    "url": "https://www.foxnews.com/world/in-israel-growing-chorus-against-palestinian-state.amp",
+    "notes": "Updated December 12, 2015. Individual statements do not establish unified government policy.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I351-015",
+    "event_date": "2013-06-27",
+    "publication_date": "2013-06-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Kerry meets Netanyahu in Jerusalem (descriptive label)",
+    "summary": "Digest reports another diplomatic meeting in the effort to restart direct negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206991/",
+    "notes": "Reported plans for further meetings distinguished from confirmed results.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
     "id": "I13-004",
