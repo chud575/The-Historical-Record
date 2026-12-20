@@ -715,6 +715,19 @@
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "id": "I345-001",
+    "event_date": "2012-05-02",
+    "publication_date": "2012-05-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media-monitoring lead",
+    "title": "Hamas officials claim contacts with EU states (descriptive label)",
+    "summary": "UN digest reports Hamas officials claiming undisclosed talks with five EU members.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208282/",
+    "notes": "Original interviews and independent confirmation not retrieved; reported claim, not established meetings.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; original dispatch pending"
+  },
+  {
     "id": "I128-007",
     "event_date": "2012-05-07",
     "publication_date": "2012-05-31",
@@ -765,6 +778,19 @@
     "notes": "Attributed anonymous claim, later agreement independently documented.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "id": "I345-002",
+    "event_date": "2012-05-13",
+    "publication_date": "2012-05-13",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinians say Israeli letter falls short",
+    "summary": "AP reports Palestinian officials considered the Israeli response insufficient to restart talks.",
+    "url": "https://www.foxnews.com/world/palestinians-say-israeli-letter-falls-short",
+    "notes": "Publisher displays November 20, 2014 update; original version and private letter outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
     "id": "I128-011",
@@ -819,6 +845,19 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "id": "I345-003",
+    "event_date": "2012-05-15",
+    "publication_date": "2012-05-15",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Violence As Palestinians Mark 'Catastrophe' of Israel's Founding",
+    "summary": "Alexander Marquardt reports Nakba commemorations, protests and interviews following the hunger-strike agreement.",
+    "url": "https://abcnews.com/blogs/headlines/2012/05/violence-as-palestinians-mark-catastrophe-of-israels-founding",
+    "notes": "Publisher headline and byline checked; individual claims not independently verified.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
     "id": "I128-015",
     "event_date": "2012-05-16",
     "publication_date": "2012-05-31",
@@ -845,6 +884,58 @@
     "status": "Digest-level lead"
   },
   {
+    "id": "I345-004",
+    "event_date": "2012-05-28",
+    "publication_date": "2012-05-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media-monitoring lead",
+    "title": "Istanbul court proceedings concerning 2010 flotilla (descriptive label)",
+    "summary": "Digest reports Turkish proceedings against Israeli military personnel over the 2010 flotilla incident.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208282/",
+    "notes": "Original indictment and procedural history outstanding; no finding of guilt implied.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; original dispatch pending"
+  },
+  {
+    "id": "I345-005",
+    "event_date": "2012-05-29",
+    "publication_date": "2012-05-29",
+    "source": "UN Security Council",
+    "kind": "Verbatim record",
+    "title": "S/PV.6775 — Serry briefing (descriptive label)",
+    "summary": "Serry discussed diplomatic contacts and warned that the two-state framework was at risk.",
+    "url": "https://www.un.org/unispal/document/auto-insert-183207/",
+    "notes": "Official provisional record; private exchanges and oral delivery not audited.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I345-006",
+    "event_date": "2012-05-30",
+    "publication_date": "2012-05-30",
+    "source": "UN CEIRPP",
+    "kind": "Meeting record",
+    "title": "UN international meeting on the question of Palestine: youth and women (descriptive label)",
+    "summary": "Paris meeting on civilian participation, education and economic opportunities.",
+    "url": "https://www.un.org/unispal/en/united-nations-international-meeting-on-the-question-of-palestine-the-role-of-youth-and-women-in-the-peaceful-resolution-of-the-question-of-palestine-unesco-headquarters-paris-30-and-31-may-2",
+    "notes": "Institutional programme; individual interventions require audit.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I345-007",
+    "event_date": "2012-06-01",
+    "publication_date": "2012-06-01",
+    "source": "White House / UN reproduction",
+    "kind": "Presidential memorandum",
+    "title": "Suspension of Limitations under the Jerusalem Embassy Act",
+    "summary": "Obama ordered a six-month suspension of statutory limitations on national security grounds.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-200962",
+    "notes": "Reproduced official memorandum; effective after transmission to Congress.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
     "id": "I128-017",
     "event_date": "2012-06-06",
     "publication_date": "2012-06-06",
@@ -856,6 +947,32 @@
     "notes": "Reported vote 69 against, 22 for, 29 abstentions; official roll call and property records not checked.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "id": "I345-008",
+    "event_date": "2012-06-07",
+    "publication_date": "2012-06-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media-monitoring lead",
+    "title": "Abbas begins visit to France (descriptive label)",
+    "summary": "Digest records a visit and French diplomatic support for a negotiated Palestinian state.",
+    "url": "https://www.un.org/unispal/document/auto-insert-192814/",
+    "notes": "Original French release and WAFA dispatch pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; original dispatch pending"
+  },
+  {
+    "id": "I345-009",
+    "event_date": "2012-06-12",
+    "publication_date": "2012-06-12",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Protection of civilians, 6–12 June 2012 (descriptive label)",
+    "summary": "OCHA reports final demolition orders for 51 structures in Susiya and identifies risk of displacement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209903/",
+    "notes": "Orders and land records not retrieved; risk is not completed displacement.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
     "id": "I128-018",
@@ -871,6 +988,19 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "id": "I345-010",
+    "event_date": "2012-06-13",
+    "publication_date": "2012-06-13",
+    "source": "White House",
+    "kind": "Speech transcript",
+    "title": "Remarks by President Obama and President Peres of Israel at Presentation of the Medal of Freedom",
+    "summary": "Peres expressed support for two national states and argued for resuming peace negotiations.",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2012/06/13/remarks-president-obama-and-president-peres-israel-presentation-medal-fr",
+    "notes": "Official published English text; separate from inherited audiovisual catalogue.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
     "id": "I128-019",
     "event_date": "2012-06-14",
     "publication_date": "2012-06-14",
@@ -884,6 +1014,45 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "id": "I345-011",
+    "event_date": "2012-06-15",
+    "publication_date": "2012-06-19",
+    "source": "UN Security Council",
+    "kind": "Verbatim record",
+    "title": "Quartet envoys meet in Brussels (descriptive label)",
+    "summary": "June 19 briefing recounts the June 15 Quartet consultation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181250/",
+    "notes": "Event date distinguished from briefing date.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I345-012",
+    "event_date": "2012-06-18",
+    "publication_date": "2012-06-18",
+    "source": "European Union / UN reproduction",
+    "kind": "Press release",
+    "title": "European Union diplomats show concern over situation in Susiya village, Southern Hebron Hills",
+    "summary": "EU release describes a June 15 visit and concerns over demolition orders.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194456/",
+    "notes": "Release date used; residents’ accounts attributed, not independently corroborated.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "I345-013",
+    "event_date": "2012-06-19",
+    "publication_date": "2012-06-19",
+    "source": "UN Security Council",
+    "kind": "Verbatim record",
+    "title": "S/PV.6788 — Fernández-Taranco briefing (descriptive label)",
+    "summary": "Briefing reviews settlement policy, Palestinian governance and diplomatic efforts.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181250/",
+    "notes": "Official provisional English record.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
     "id": "I128-020",
     "event_date": "2012-06-26",
     "publication_date": "2012-06-26",
@@ -895,6 +1064,32 @@
     "notes": "Visit September 2011; report June 2012, release date corroborated by Guardian. UK-funded, authors’ own findings; not judicial judgment.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "id": "I345-014",
+    "event_date": "2012-06-28",
+    "publication_date": "2012-06-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media-monitoring lead",
+    "title": "Sweden upgrades Palestinian diplomatic representation (descriptive label)",
+    "summary": "Digest reports an upgrade from mission to embassy.",
+    "url": "https://www.un.org/unispal/document/auto-insert-192814/",
+    "notes": "Original Swedish diplomatic instrument pending; not equated with formal state recognition.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; original dispatch pending"
+  },
+  {
+    "id": "I345-015",
+    "event_date": "2012-06-29",
+    "publication_date": "2012-06-29",
+    "source": "UNESCO World Heritage Committee",
+    "kind": "Institutional decision",
+    "title": "Decision 36 COM 8B.5 — Bethlehem heritage inscription",
+    "summary": "Committee inscribed the Church of the Nativity and pilgrimage route and placed them on the danger list.",
+    "url": "https://whc.unesco.org/en/decisions/4776",
+    "notes": "Date corroborated by UN June bulletin; heritage listing is not a sovereignty ruling.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
     "id": "I129-001",
