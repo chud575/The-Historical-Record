@@ -338,6 +338,19 @@
     "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
+    "id": "I344-001",
+    "event_date": "2012-03-04",
+    "publication_date": "2012-03-04",
+    "source": "White House",
+    "kind": "Speech transcript",
+    "title": "Remarks by the President at AIPAC Policy Conference",
+    "summary": "Obama linked support for Israeli security with a negotiated two-state peace.",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2012/03/04/remarks-president-aipac-policy-conference-0",
+    "notes": "Original published English text; recording catalogued separately; delivery not audited.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-012",
     "event_date": "2012-03-05",
     "publication_date": "2012-03-05",
@@ -349,6 +362,19 @@
     "notes": "Public remarks, not a record of the private meeting.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I344-002",
+    "event_date": "2012-03-06",
+    "publication_date": "2012-03-06",
+    "source": "World Bank",
+    "kind": "Board discussion summary",
+    "title": "West Bank and Gaza: Development Policy Grant IV",
+    "summary": "Board approved $40 million for the PLO for the benefit of the PA to support its development plan.",
+    "url": "https://documents1.worldbank.org/curated/en/762791468141890052/pdf/673710SD0P11850Official0Use0Only090.pdf#page=1",
+    "notes": "Document explicitly says it is not an approved record; PDF text retrieved, screenshot failed; approval is not disbursement.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I127-013",
@@ -377,6 +403,32 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I344-003",
+    "event_date": "2012-03-14",
+    "publication_date": "2012-03",
+    "source": "UN DPR / news digest",
+    "kind": "Secondary acquisition lead",
+    "title": "NGOs call for easing West Bank movement restrictions (descriptive label)",
+    "summary": "Monthly media review identifies advocacy for easing restrictions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210176/",
+    "notes": "Original NGO statement and publisher item not acquired; report date used.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-004",
+    "event_date": "2012-03-16",
+    "publication_date": "2012-03-16",
+    "source": "European Commission / UN",
+    "kind": "Press release",
+    "title": "Ad hoc Liaison Committee to meet in Brussels on 21 March",
+    "summary": "Commission announced the upcoming donor meeting and identified expected participants.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207807/",
+    "notes": "Advance announcement, not proof of attendance.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-015",
     "event_date": "2012-03-19",
     "publication_date": "2012-03-19",
@@ -388,6 +440,32 @@
     "notes": "US summary, not verbatim call transcript.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I344-005",
+    "event_date": "2012-03-21",
+    "publication_date": "2012-03-21",
+    "source": "UNSCO",
+    "kind": "Institutional report",
+    "title": "Palestinian state-building: An achievement at increased risk",
+    "summary": "UNSCO assessed institutional progress and fiscal and political risks.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203115",
+    "notes": "Institutional assessment, not a finding of effective sovereignty.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-006",
+    "event_date": "2012-03-21",
+    "publication_date": "2012-03-21",
+    "source": "Palestinian National Authority / UN",
+    "kind": "Position paper",
+    "title": "Equitable Development: Moving Forward Despite the Occupation",
+    "summary": "PA presented its reform agenda and identified political and economic obstacles.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-196637",
+    "notes": "Official party position; causal claims require independent evidence.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I127-016",
@@ -429,6 +507,32 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I344-007",
+    "event_date": "2012-03-24",
+    "publication_date": "2012-03",
+    "source": "UN DPR / news digest",
+    "kind": "Secondary acquisition lead",
+    "title": "Reported release of US development aid (descriptive label)",
+    "summary": "Digest reports Congress released $88.6 million in development aid for Palestinians.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210176/",
+    "notes": "Congressional records and actual payment not verified; not evidence of funding any particular armed group.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-008",
+    "event_date": "2012-03-27",
+    "publication_date": "2012-03-27",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "S/PV.6742 — Robert Serry briefing (descriptive label)",
+    "summary": "Serry described stalled talks and encouraged continued exploratory diplomacy.",
+    "url": "https://www.un.org/unispal/document/auto-insert-179725/",
+    "notes": "Provisional English transcript; meeting lasted 20 minutes, not verified media duration.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-019",
     "event_date": "2012-03-30",
     "publication_date": "2012-03 (monthly review)",
@@ -440,6 +544,45 @@
     "notes": "Digest only; original coverage and individual events pending.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I344-009",
+    "event_date": "2012-04-03",
+    "publication_date": "Later UN report, exact date unverified",
+    "source": "ICC Office of the Prosecutor / UN",
+    "kind": "Jurisdiction decision (retrospective corroboration)",
+    "title": "April 2012 Palestine jurisdiction determination (descriptive label)",
+    "summary": "Prosecutor concluded the then UN observer-entity status did not permit the 2009 declaration to activate jurisdiction.",
+    "url": "https://www.un.org/unispal/document/auto-insert-183944/",
+    "notes": "Later UN report reproduces ICC explanation; 2015 ICC account corroborates. Original April 3 release not retrieved; no merits finding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-010",
+    "event_date": "2012-04-04",
+    "publication_date": "2012-04-04",
+    "source": "UN Geneva",
+    "kind": "Press release",
+    "title": "Geneva meeting on Palestinian detainees — plenary II (descriptive label)",
+    "summary": "Participants discussed detention law and possible legal avenues; expert views were attributed, not judgments.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206269/",
+    "notes": "Meeting press summary, not verbatim transcript or independent finding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-011",
+    "event_date": "2012-04-06",
+    "publication_date": "2012-04",
+    "source": "UN DPR / World Bank",
+    "kind": "Secondary acquisition lead",
+    "title": "World Bank interim strategy endorsement (descriptive label)",
+    "summary": "Digest reports endorsement of a 2012–2014 strategy and authorization of $55 million for the trust fund.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-200555",
+    "notes": "Original Board instrument and disbursements pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-001",
@@ -494,6 +637,32 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "id": "I344-012",
+    "event_date": "2012-04-23",
+    "publication_date": "2012-04-23",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "S/PV.6757 — Pascoe briefing (descriptive label)",
+    "summary": "Pascoe discussed planned exchange of letters and continued diplomatic engagement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185819/",
+    "notes": "English transcript excerpt; separate afternoon session exists.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-013",
+    "event_date": "2012-04-23",
+    "publication_date": "2012-04-23",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel to seek deferral of settler evictions",
+    "summary": "AP reports a proposed government request to defer demolition of buildings on privately owned Palestinian land.",
+    "url": "https://www.foxnews.com/world/israel-to-seek-deferral-of-settler-evictions",
+    "notes": "Publisher date April 23; article says Tuesday (April 24), so event date unresolved and publication date used. Updated November 20, 2014; original snapshot and court order not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I128-005",
     "event_date": "2012-04-24",
     "publication_date": "2012-04-24",
@@ -518,6 +687,32 @@
     "notes": "Official British position, not judicial determination.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "id": "I344-014",
+    "event_date": "2012-04-25",
+    "publication_date": "2012-04-25",
+    "source": "White House / UN",
+    "kind": "Presidential memorandum",
+    "title": "Waiver of Restriction on Providing Funds to the Palestinian Authority",
+    "summary": "Obama waived a statutory restriction for appropriated assistance to the PA on national-security grounds.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208197/",
+    "notes": "Waiver does not demonstrate actual transfers, recipients beyond the PA or end use.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-015",
+    "event_date": "2012-04-26",
+    "publication_date": "2012-04-26",
+    "source": "OCHA",
+    "kind": "Map publication",
+    "title": "West Bank: Settler Violence Incidents in 2011",
+    "summary": "OCHA published thematic cartography of incidents resulting in Palestinian injury or property damage.",
+    "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_settler_violence_map_april_2012_english.pdf",
+    "notes": "Original map visually inspected; underlying incident records not individually checked.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-007",
