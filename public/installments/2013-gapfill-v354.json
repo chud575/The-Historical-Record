@@ -1,0 +1,260 @@
+{
+  "edition": "3.54",
+  "parent": "3.53",
+  "scope": "September–October 2013 gap fill",
+  "records": [
+    {
+      "id": "I353-001",
+      "event_date": "2013-09-02",
+      "publication_date": "2013-09-30",
+      "source": "UN DPR / news digest",
+      "kind": "Media monitoring lead",
+      "title": "World Bank waste collection grant (descriptive label)",
+      "summary": "Digest reports an $8.3 million grant for waste collection in Hebron and Bethlehem governorates.",
+      "url": "https://www.un.org/unispal/document/auto-insert-205773/",
+      "notes": "Original grant instrument and disbursements not checked.",
+      "language": "English (published text or translation)",
+      "status": "Digest text checked; original source pending"
+    },
+    {
+      "id": "I353-002",
+      "event_date": "2013-09-08",
+      "publication_date": "2013-09-30",
+      "source": "UN DPR / Security Council briefing",
+      "kind": "Institutional briefing excerpt",
+      "title": "Israeli work permit increase (descriptive label)",
+      "summary": "Serry reported a government decision to increase West Bank Palestinian work permits by 5,000.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-199052",
+      "notes": "Briefing delivered September 17; authorization is not proof of issuance.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-003",
+      "event_date": "2013-09-15",
+      "publication_date": "2013-09-30",
+      "source": "UN DPR / Security Council briefing",
+      "kind": "Institutional briefing excerpt",
+      "title": "Kerry meets Netanyahu in Jerusalem (descriptive label)",
+      "summary": "Serry identified the meeting as part of diplomatic engagement supporting renewed negotiations.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-199052",
+      "notes": "Briefing delivered September 17; confidential discussions unavailable.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-004",
+      "event_date": "2013-09-16",
+      "publication_date": "2013-10-30",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Mak-hul demolitions (descriptive label)",
+      "summary": "OCHA attributed the demolition of 58 structures to lack of Israeli building permits and recorded displacement of ten families.",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_the_humanitarian_monitor_2013_10_30_english.pdf#page=12",
+      "notes": "September bulletin; filename indicates October 30; court orders and title records not checked. Screenshot failed.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-005",
+      "event_date": "2013-09-17",
+      "publication_date": "2013-09-30",
+      "source": "UN DPR / Security Council briefing",
+      "kind": "Institutional briefing excerpt",
+      "title": "Serry briefs Security Council (descriptive label)",
+      "summary": "Briefing reviews renewed negotiations, work permits and economic cooperation.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-199052",
+      "notes": "S/PV.7032; monthly bulletin reproduces excerpts.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-006",
+      "event_date": "2013-09-19",
+      "publication_date": "2013-09-30",
+      "source": "UN DPR / news digest",
+      "kind": "Media monitoring lead",
+      "title": "Palestinian Cabinet sworn in (descriptive label)",
+      "summary": "Digest reports Cabinet continuity under Rami Hamdallah.",
+      "url": "https://www.un.org/unispal/document/auto-insert-205773/",
+      "notes": "Original swearing-in record pending.",
+      "language": "English (published text or translation)",
+      "status": "Digest text checked; original source pending"
+    },
+    {
+      "id": "I353-007",
+      "event_date": "2013-09-20",
+      "publication_date": "2013-09-20",
+      "source": "Fox News / AFP",
+      "kind": "News article",
+      "title": "Israel army roughs up EU envoys on West Bank aid trip",
+      "summary": "AFP reports a confrontation involving Israeli forces, diplomats and aid workers at Makhul.",
+      "url": "https://www.foxnews.com/world/israel-army-roughs-up-eu-envoys-on-west-bank-aid-trip",
+      "notes": "Updated December 12, 2015; original snapshot unavailable. OCHA corroborates aid confiscation: https://www.ochaopt.org/sites/default/files/unhc_obstriction_humanitarian_assistance_english.pdf",
+      "language": "English (published text or translation)",
+      "status": "Publisher headline and text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-008",
+      "event_date": "2013-09-21",
+      "publication_date": "2013-09-21",
+      "source": "Fox News / AFP",
+      "kind": "News article",
+      "title": "Angry Brussels wants answers from Israel over aid",
+      "summary": "AFP reports an EU request for an explanation of the confiscation.",
+      "url": "https://www.foxnews.com/world/angry-brussels-wants-answers-from-israel-over-aid",
+      "notes": "Updated December 3, 2015; original EU statement and Israeli response pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher headline and text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-009",
+      "event_date": "2013-09-30",
+      "publication_date": "2013-09-30",
+      "source": "White House",
+      "kind": "Official transcript",
+      "title": "Remarks by President Obama and Prime Minister Netanyahu of Israel After Bilateral Meeting",
+      "summary": "Public remarks address negotiations and regional issues.",
+      "url": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/2013/09/30/remarks-president-obama-and-prime-minister-netanyahu-israel-after-bilate",
+      "notes": "Public press remarks, not private meeting transcript.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-010",
+      "event_date": "2013-10-13",
+      "publication_date": "2013-10-30",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza construction-material restrictions (descriptive label)",
+      "summary": "OCHA reports Israel halted construction material entry after discovery of a cross-border tunnel.",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_the_humanitarian_monitor_2013_10_30_english.pdf#page=2",
+      "notes": "September bulletin includes October update; official restriction order and duration not checked. Screenshot failed.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-011",
+      "event_date": "2013-10-22",
+      "publication_date": "2013-10-22",
+      "source": "UN News / Security Council",
+      "kind": "Institutional report",
+      "title": "Renewed talks offer opportunity neither Israelis nor Palestinians can afford to lose – UN official",
+      "summary": "Feltman urged both parties to use the diplomatic opening.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-201436",
+      "notes": "UN news summary; S/PV.7047 is separate.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-012",
+      "event_date": "2013-10-29",
+      "publication_date": "2014-03-20",
+      "source": "UN Human Rights Council / Israel",
+      "kind": "Official retrospective record",
+      "title": "Report of the Working Group on the Universal Periodic Review — Israel (addendum)",
+      "summary": "The addendum confirms Israel attended its rescheduled review on October 29, 2013.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-187852",
+      "notes": "2014 document date; distinct from review and report adoption.",
+      "language": "English (published text or translation)",
+      "status": "Institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I353-013",
+      "event_date": "2013-10-30",
+      "publication_date": "2013-10-30",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "After freeing Palestinian prisoners, Israel announces new east Jerusalem construction project",
+      "summary": "AP reports advancement of housing plans after the second prisoner release.",
+      "url": "https://www.foxnews.com/world/after-freeing-palestinian-prisoners-israel-announces-new-east-jerusalem-construction-project",
+      "notes": "Updated December 11, 2015; separate from existing release headline. Planning is not completed construction.",
+      "language": "English (published text or translation)",
+      "status": "Publisher headline and text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-364",
+        "title": "Demolitions and Displacement in Mak-hul",
+        "period": "September 2013",
+        "created": "Map labeled September 2013; standalone UN catalogue November 5, 2013",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_the_humanitarian_monitor_2013_10_30_english.pdf#page=13",
+        "classification": "Contemporary thematic map; PDF text and catalogue checked, screenshot failed",
+        "summary": "Indexed map labels include closed military zones, military bases, settlement boundaries and local communities. Not a cadastral or sovereignty map.",
+        "uncertainty": "Legend completeness, scale, underlying data and title records not audited. Standalone catalogue https://www.un.org/unispal/document/auto-insert-201524/",
+        "rights": "Link only; reproduction rights not audited."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-510",
+        "title": "Jeffrey Feltman on the diplomatic opening",
+        "date": "2013-10-22",
+        "source": "UN News / Security Council",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-201436",
+        "classification": "Published English quotation in institutional news account; verbatim and audio alignment pending",
+        "quote": "this is not an opportunity that either can afford to lose",
+        "language": "English; published wording",
+        "summary": "Feltman urged both parties to pursue the renewed negotiations; a diplomatic assessment, not an outcome.",
+        "uncertainty": "Full verbatim record and recording not aligned."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-516",
+        "title": "Palestine, Generale Debate, 68th Session",
+        "date": "2013-09-26",
+        "publication_date": "Unknown",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1q/k1qevluc13",
+        "classification": "Official catalogue metadata checked; playback pending",
+        "summary": "Mahmoud Abbas addresses the General Assembly. Catalogue identifies production date and Arabic audio.",
+        "duration": "00:33:16",
+        "language": "Arabic (catalogue)",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Upload date, recording completeness, audio and transcript alignment unverified."
+      },
+      {
+        "id": "AV-517",
+        "title": "President Obama’s Bilateral Meeting with President Abbas of the Palestinian Authority",
+        "date": "2013-09-24",
+        "publication_date": "Unknown",
+        "source": "Obama White House archive",
+        "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2013/09/24/president-obamas-bilateral-meeting-president-abbas-palestinian-aut/index__q_page%3D613.html",
+        "classification": "Official catalogue and transcript checked; playback pending",
+        "summary": "Press remarks before the meeting, not the closed meeting itself; MP4 281 MB and MP3 19 MB catalogued.",
+        "duration": "00:07:42",
+        "language": "English transcript; original audio alignment pending",
+        "rights": "Catalogue identifies public domain; link only",
+        "uncertainty": "Upload date, media integrity and translation alignment pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-714",
+        "title": "Area C economic restrictions: modeled output versus realized loss",
+        "date": "2013-10-08",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-195992",
+        "classification": "Preliminary comparative case",
+        "summary": "World Bank estimates additional economic output from easing restrictions; $3.4 billion is modeled potential, not an audited cash transfer or damages award. The study also notes declining donor support and domestic reforms. Israel’s foreign ministry spokesman disputed the analysis in Reuters reporting.",
+        "support": "https://www.un.org/unispal/document/auto-insert-194782/",
+        "counterevidence": "https://jfjfp.com/world-bank-to-israel-hands-off-palestine/",
+        "uncertainty": "Reuters republication, not original wire; original Israeli response and model assumptions need audit. Report dated October 2, launch October 8; World Bank catalogue disclosure January 23, 2014."
+      },
+      {
+        "id": "CASE-715",
+        "title": "Mak-hul demolitions: planning enforcement versus humanitarian obligations",
+        "date": "2013-09-20",
+        "url": "https://www.ochaopt.org/sites/default/files/unhc_obstriction_humanitarian_assistance_english.pdf",
+        "classification": "Preliminary comparative case",
+        "summary": "OCHA attributes demolition to absence of permits and documents subsequent obstruction of emergency assistance. AFP independently reports the diplomatic confrontation. A subsequent OCHA account records a temporary court injunction with a security exception. Separate permits, residency, property title, proportionality and aid access.",
+        "support": "https://www.foxnews.com/world/israel-army-roughs-up-eu-envoys-on-west-bank-aid-trip",
+        "counterevidence": "https://www.ochaopt.org/sites/default/files/ocha_opt_the_humanitarian_monitor_2013_10_30_english.pdf#page=14",
+        "uncertainty": "Original Israeli orders, court ruling, property records and full Israeli response not obtained; no final legal finding."
+      }
+    ]
+  }
+}
