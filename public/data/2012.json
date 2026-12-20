@@ -1,5 +1,18 @@
 [
   {
+    "event_date": "2012-01-02",
+    "publication_date": "2012-01-31",
+    "source": "UN DPR / media digest",
+    "kind": "Media monitoring lead",
+    "title": "OIC appeal for Gaza medical assistance",
+    "summary": "Monthly highlights identify an urgent medical assistance appeal. ",
+    "url": "https://www.un.org/unispal/document/auto-insert-197743/",
+    "notes": "Original OIC statement pending.",
+    "id": "I343-001",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-001",
     "event_date": "2012-01-03",
     "publication_date": "2012-01-03",
@@ -39,6 +52,19 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "event_date": "2012-01-16",
+    "publication_date": "2012-01-16",
+    "source": "Fox News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Israeli PM: Palestinians not interested in peace talks",
+    "summary": "Netanyahu accused Palestinian leaders of imposing conditions during exploratory contacts.",
+    "url": "https://www.foxnews.com/world/israeli-pm-palestinians-not-interested-in-peace-talks",
+    "notes": "Publisher title/date indexed; updated 2015-12-02. Attributed claim, not proof of intent.",
+    "id": "I343-002",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-004",
     "event_date": "2012-01-17",
     "publication_date": "2012-01 (monthly review)",
@@ -52,6 +78,45 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "event_date": "2012-01-17",
+    "publication_date": "2012-01-17",
+    "source": "UNRWA",
+    "kind": "Official press release",
+    "title": "UNRWA launches 300 million appeal for Gaza and the West Bank",
+    "summary": "Agency announced emergency funding request of just over $300 million.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209982/",
+    "notes": "Agency release dated Jan 17; DPR digest highlights Jan 16. Appeal not funds received.",
+    "id": "I343-003",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-01-18",
+    "publication_date": "",
+    "source": "UN Security Council",
+    "kind": "Retrospective institutional report",
+    "title": "Valerie Amos humanitarian briefing in closed consultations",
+    "summary": "Security Council report identifies briefing about settlement activity, settler violence and humanitarian conditions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-186075/",
+    "notes": "Later report; closed briefing transcript not recovered; precise publication date pending.",
+    "id": "I343-004",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-01-24",
+    "publication_date": "2012-01-25",
+    "source": "OIC",
+    "kind": "Official press release",
+    "title": "Abbas and OIC discuss recognition and negotiating deadline",
+    "summary": "OIC reports meeting in Amman and Abbas’s plan to evaluate options after January 26.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203234/",
+    "notes": "Published Jan 25; meeting Jan 24. Original meeting record pending.",
+    "id": "I343-005",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-005",
     "event_date": "2012-01-25",
     "publication_date": "2012-09 (annual report)",
@@ -63,6 +128,71 @@
     "notes": "Retrospective report; no bilateral negotiating minutes.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "event_date": "2012-01-26",
+    "publication_date": "2012-01-26",
+    "source": "World Economic Forum / UN archive",
+    "kind": "Institutional debate report",
+    "title": "Fayyad and Peres debate prospects for negotiations at Davos",
+    "summary": "WEF reported disagreement over conditions for meaningful negotiations. Peres was Israeli president.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-194478",
+    "notes": "Reproduced press release mistakenly calls Peres prime minister; full debate video pending.",
+    "id": "I343-006",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-01-27",
+    "publication_date": "2012-01-27",
+    "source": "OCHA",
+    "kind": "Official statement",
+    "title": "Humanitarian coordinator calls for an end to West Bank demolitions",
+    "summary": "Gaylard described visiting displaced families in Anata on January 26.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204943",
+    "notes": "Official statement includes witness accounts; individual property and court records pending.",
+    "id": "I343-007",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-01-28",
+    "publication_date": "2012-01-28",
+    "source": "European Union / UN archive",
+    "kind": "Official statement",
+    "title": "EU missions express concern about arrests of Palestinian lawmakers",
+    "summary": "EU missions raised arrests of several legislators and a former minister.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205396/",
+    "notes": "Statement is a policy position; individual detention records pending.",
+    "id": "I343-008",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-02-01",
+    "publication_date": "2012-02-01",
+    "source": "Fox News / AP",
+    "kind": "Contemporary reporting",
+    "title": "UN chief urges Israel to halt settlements",
+    "summary": "Ban Ki-moon urged Israel to stop settlement expansion and sought continued talks.",
+    "url": "https://www.foxnews.com/world/un-chief-urges-israel-to-halt-settlements",
+    "notes": "Publisher date/title indexed; updated 2015-12-04.",
+    "id": "I343-009",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-02-02",
+    "publication_date": "2012-02-02",
+    "source": "Fox News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Palestinians hurl slippers at visiting UN leader, claiming he has a pro-Israel bias",
+    "summary": "Relatives of prisoners protested Ban’s visit and alleged bias.",
+    "url": "https://www.foxnews.com/world/palestinians-hurl-slippers-at-visiting-un-leader-claiming-he-has-a-pro-israel-bias",
+    "notes": "Publisher date/title indexed; updated 2015-12-03. Protesters’ allegation not established fact.",
+    "id": "I343-010",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I127-006",
@@ -104,6 +234,32 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "event_date": "2012-02-06",
+    "publication_date": "2012-02-06",
+    "source": "CBS News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Palestinian factions reach reconciliation deal",
+    "summary": "Abbas and Mashaal announced an interim unity government plan; Netanyahu objected.",
+    "url": "https://www.cbsnews.com/news/palestinian-factions-reach-reconciliation-deal/",
+    "notes": "Announcement is distinct from Feb 5 preparatory agreement; not implementation.",
+    "id": "I343-011",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-02-06",
+    "publication_date": "2012-02-06",
+    "source": "UN CEIRPP",
+    "kind": "Official press release",
+    "title": "Cairo seminar on economic consequences of occupation opens",
+    "summary": "UN records opening of seminar with statement from Ban delivered by Maxwell Gaylard.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203861/",
+    "notes": "Summary of proceedings, not full transcript or independent causal estimate.",
+    "id": "I343-012",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-009",
     "event_date": "2012-02-08",
     "publication_date": "2012-02 (monthly review)",
@@ -115,6 +271,32 @@
     "notes": "Reuters and Ma’an cited in digest; original party statements and Basic Law legal analysis pending.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "event_date": "2012-02-09",
+    "publication_date": "2012-02-09",
+    "source": "Fox News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Palestinian prisoner on 55th day of hunger strike",
+    "summary": "AP describes Khader Adnan’s administrative detention and competing views on its use.",
+    "url": "https://www.foxnews.com/world/palestinian-prisoner-on-55th-day-of-hunger-strike",
+    "notes": "Publisher date/title indexed; updated 2015-12-05. Abuse allegations and security rationale attributed; case file pending.",
+    "id": "I343-013",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-02-10",
+    "publication_date": "2012-02-29",
+    "source": "UNSCO / DPR bulletin",
+    "kind": "Official statement reproduced",
+    "title": "Serry expresses concern about detained hunger striker",
+    "summary": "Serry urged preservation of the detainee’s health and exceptional use of administrative detention.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201923/",
+    "notes": "Statement dated Feb 10; monthly reproduction; original separate release pending.",
+    "id": "I343-014",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I127-010",
@@ -141,6 +323,19 @@
     "notes": "Publication-date index for account of February 21 agreement; rights group assessment, not court record.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "event_date": "2012-02-28",
+    "publication_date": "2012-02-28",
+    "source": "UN Security Council / DPA",
+    "kind": "Official meeting record",
+    "title": "B. Lynn Pascoe briefs Security Council",
+    "summary": "S/PV.6725 and monthly bulletin document stalled exploratory negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181638/",
+    "notes": "Indexed meeting record; direct page retrieval failed; recording not played.",
+    "id": "I343-015",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
     "id": "I127-012",
