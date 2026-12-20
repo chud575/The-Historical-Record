@@ -1391,6 +1391,32 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-09-05",
+    "publication_date": "2011-09-04",
+    "source": "Fox News / AP",
+    "kind": "Contemporary publisher headline",
+    "title": "Israel Razes 3 Buildings in West Bank Outpost",
+    "summary": "AP reported demolition of three structures in Migron under a court order and a subsequent reported mosque attack; attribution of the latter was not established.",
+    "url": "https://www.foxnews.com/world/israel-razes-3-buildings-in-west-bank-outpost",
+    "notes": "US publication date Sept 4; local event Sept 5; updated Dec 5, 2015.",
+    "id": "I341-001",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-09-05",
+    "publication_date": "2011-09-06",
+    "source": "European Union",
+    "kind": "Official statement",
+    "title": "EU condemns attack on Al-Nurayn mosque",
+    "summary": "EU called for investigation and accountability after the reported arson in Qusra.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209274/",
+    "notes": "Statement issued Sept 5; reproduction Sept 6. Perpetrator identity not established here.",
+    "id": "I341-002",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I125-009",
     "event_date": "2011-09-06",
     "publication_date": "2011-09-06",
@@ -1404,6 +1430,71 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-09-08",
+    "publication_date": "2011-09-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Palestine 194 campaign launches",
+    "summary": "Monthly review reports grassroots activity supporting the UN membership bid.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209647/",
+    "notes": "Secondary lead attributed to AFP, Ma’an and Haaretz; original articles pending.",
+    "id": "I341-003",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-09-12",
+    "publication_date": "2011-09-12",
+    "source": "World Bank",
+    "kind": "Official report summary",
+    "title": "Sustaining achievements in Palestinian institution-building and economic growth",
+    "summary": "Bank documented institutional progress but warned that a fiscal crisis and constraints on economic activity jeopardized gains.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209720/",
+    "notes": "Executive summary checked; full report and data not audited.",
+    "id": "I341-004",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-09-13",
+    "publication_date": "2011-09-13",
+    "source": "OHCHR",
+    "kind": "Official statement",
+    "title": "UN experts dispute Palmer blockade conclusion",
+    "summary": "Independent experts argued the naval blockade must be assessed within the wider closure and its civilian effects.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205143/",
+    "notes": "Statement dated Sept 13; monthly review lists Sept 14. Expert position, not judicial ruling.",
+    "id": "I341-005",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-09-14",
+    "publication_date": "2011-09-14",
+    "source": "UNSCO",
+    "kind": "Official press release",
+    "title": "Palestinian institutional readiness and political risk",
+    "summary": "UNSCO assessed progress toward state institutions while warning of a widening political gap.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209944/",
+    "notes": "Press release, not independent verification of institutional performance.",
+    "id": "I341-006",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-09-15",
+    "publication_date": "2011-09-15",
+    "source": "IRIN",
+    "kind": "Contemporary reporting",
+    "title": "OPT: World Bank Warns Fiscal Crisis Could Jeopardize Recent Gains",
+    "summary": "IRIN reported donor shortfalls and reduced growth projections, drawing on the World Bank report.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199326/",
+    "notes": "UN reproduction; underlying budget data not independently audited.",
+    "id": "I341-007",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I125-010",
     "event_date": "2011-09-16",
     "publication_date": "2011-09-17",
@@ -1415,6 +1506,19 @@
     "notes": "Article dated September 17, refers to Friday speech; attributed claims about international support not independently tallied.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-09-16",
+    "publication_date": "2011-09-16",
+    "source": "ABC News",
+    "kind": "Contemporary publisher headline",
+    "title": "Obama to Meet Netanyahu, Not Abbas in New York",
+    "summary": "ABC reported White House plans as announced that day and US opposition to the UN bid. Subsequent scheduling could change.",
+    "url": "https://abcnews.com/blogs/politics/2011/09/obama-to-meet-netanyahu-not-abbas-in-new-york/",
+    "notes": "Ann Compton; announcement is not proof of actual meeting schedule.",
+    "id": "I341-008",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-021",
@@ -1506,6 +1610,19 @@
     "notes": "ABC Evening News segment 4; catalogue label, not authenticated on-air headline.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalog excerpt checked; playback not tested"
+  },
+  {
+    "event_date": "2011-09-21",
+    "publication_date": "2011-09-21",
+    "source": "ABC News / USA TODAY",
+    "kind": "Contemporary publisher headline",
+    "title": "At U.N., Obama affirms 'unshakeable' support for Israel",
+    "summary": "Report described Obama’s General Assembly address and preference for a negotiated settlement rather than the membership bid.",
+    "url": "https://abcnews.com/Politics/obama-affirms-unshakeable-support-israel/story?id=14577658",
+    "notes": "Aamer Madhani, USA TODAY byline; hosted by ABC.",
+    "id": "I341-009",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-024",
@@ -1664,6 +1781,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2011-09-29",
+    "publication_date": "2011-09-29",
+    "source": "European Parliament",
+    "kind": "Official statement",
+    "title": "Buzek on the Palestinian bid for UN membership",
+    "summary": "Parliament president affirmed legitimacy of Palestinian membership aspirations and called for a negotiated two-state agreement.",
+    "url": "https://www.europarl.europa.eu/former_ep_presidents/president-buzek/en/press/press_release_speeches_foreign_affairs.html",
+    "notes": "Official press index; not the complete resolution text.",
+    "id": "I341-010",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-10-03",
+    "publication_date": "2011-10-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Reported hold on USAID projects",
+    "summary": "UN monthly review reported aid projects placed on hold following Congressional funding action.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194725/",
+    "notes": "Secondary acquisition lead; original appropriation documents pending.",
+    "id": "I341-011",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I126-001",
     "event_date": "2011-10-04",
     "publication_date": "2011-10 (monthly review)",
@@ -1701,6 +1844,71 @@
     "notes": "",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "event_date": "2011-10-11",
+    "publication_date": "2011-10-11",
+    "source": "OHCHR",
+    "kind": "Official briefing",
+    "title": "OHCHR calls for protection of Palestinians against settler attacks",
+    "summary": "Human rights office reported increased violence and called for protection, investigations and compensation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194629/",
+    "notes": "Institutional reporting; underlying incident and police records not fully audited.",
+    "id": "I341-012",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-10-13",
+    "publication_date": "2011-10-13",
+    "source": "Fox News / AP",
+    "kind": "Contemporary publisher headline",
+    "title": "Many Freed Palestinian Prisoners May Be Deported",
+    "summary": "AP reported a Hamas official’s claim about restrictions on return for prisoners in the planned exchange.",
+    "url": "https://www.foxnews.com/world/many-freed-palestinian-prisoners-may-be-deported",
+    "notes": "Prospective attributed claim, not verified outcome; updated Dec 3, 2015.",
+    "id": "I341-013",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-10-15",
+    "publication_date": "2011-10-15",
+    "source": "European Union",
+    "kind": "Official statement",
+    "title": "Ashton objects to Givat Hamatos settlement plan",
+    "summary": "EU expressed concern that construction would impair territorial contiguity between Jerusalem and Bethlehem.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199754/",
+    "notes": "Diplomatic position and projected effect; actual planning and cadastral records pending.",
+    "id": "I341-014",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-10-17",
+    "publication_date": "2011-10-17",
+    "source": "Fox News",
+    "kind": "Contemporary publisher headline",
+    "title": "Israelis Opposed to Palestinian Prisoner Exchange Reportedly Seek High Court Intervention",
+    "summary": "Fox reported petitions by victims’ relatives and an association against the planned exchange.",
+    "url": "https://www.foxnews.com/world/israelis-opposed-to-palestinian-prisoner-exchange-reportedly-seek-high-court-intervention",
+    "notes": "Reported court challenge; disposition not independently verified; updated Dec 11, 2015.",
+    "id": "I341-015",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-10-17",
+    "publication_date": "2011-10-17",
+    "source": "UNICEF",
+    "kind": "Official appeal",
+    "title": "UNICEF appeals for release of Palestinian child detainees",
+    "summary": "UNICEF called for release of children in military detention and noted uncertainty about inclusion in the prisoner exchange.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193033/",
+    "notes": "Appeal and attributed detention statistics, not an individual case audit.",
+    "id": "I341-016",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-030",
