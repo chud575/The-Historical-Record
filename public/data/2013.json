@@ -1157,6 +1157,32 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I352-001",
+    "event_date": "2013-07-09",
+    "publication_date": "2013-07-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Anniversary of ICJ barrier advisory opinion (descriptive label)",
+    "summary": "UN media digest reports Palestinian commemoration of the ninth anniversary.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193530/",
+    "notes": "Original reports not obtained; descriptive label.",
+    "language": "English (published text or translation)",
+    "status": "Indexed digest checked; original source pending"
+  },
+  {
+    "id": "I352-002",
+    "event_date": "2013-07-16",
+    "publication_date": "2013-07-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Israeli objections to European funding guidelines (descriptive label)",
+    "summary": "UN media digest reports Israeli condemnation ahead of formal publication.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193530/",
+    "notes": "Original reports not obtained; descriptive label.",
+    "language": "English (published text or translation)",
+    "status": "Indexed digest checked; original source pending"
+  },
+  {
     "id": "I133-002",
     "event_date": "2013-07-18",
     "publication_date": "2013-07-18",
@@ -1222,6 +1248,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I352-003",
+    "event_date": "2013-07-22",
+    "publication_date": "2013-07-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Reported prospective prisoner releases (descriptive label)",
+    "summary": "Media monitoring refers to a prospective release of about 82 prisoners; later Cabinet approval concerned 104. Do not equate reported proposals with final decision.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193530/",
+    "notes": "Original reports not obtained; descriptive label.",
+    "language": "English (published text or translation)",
+    "status": "Indexed digest checked; original source pending"
+  },
+  {
     "id": "I13-005",
     "event_date": "2013-07-28",
     "publication_date": "2013-07-28",
@@ -1233,6 +1272,19 @@
     "notes": "",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I352-004",
+    "event_date": "2013-07-28",
+    "publication_date": "2013-07-28",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Israel approves release of 104 Palestinian prisoners",
+    "summary": "AP reports Cabinet approval of a phased release and objections from opponents. Release was linked to progress in talks.",
+    "url": "https://www.cbsnews.com/news/israel-approves-release-of-104-palestinian-prisoners/",
+    "notes": "Vote reported as 13–7 with two abstentions. Original Cabinet minutes not checked.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
   },
   {
     "id": "I13-006",
@@ -1326,6 +1378,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I352-005",
+    "event_date": "2013-07-30",
+    "publication_date": "2013-07-30",
+    "source": "US State Department",
+    "kind": "Official background briefing",
+    "title": "Background Briefing on Israeli-Palestinian Peace Talks",
+    "summary": "Senior US officials discuss the negotiating process on background.",
+    "url": "https://2009-2017.state.gov/r/pa/prs/ps/2013/07/212564.htm",
+    "notes": "Names withheld by source; statements attributable only to roles.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-006",
+    "event_date": "2013-07-30",
+    "publication_date": "2013-07-31",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Obama Administration Hopeful, Realistic About Mideast Peace Talks",
+    "summary": "Dana Hughes reports the Washington closing remarks and negotiating timetable.",
+    "url": "https://abcnews.com/blogs/politics/2013/07/obama-administration-hopeful-realistic-about-mideast-peace-talks",
+    "notes": "Event July 30 per State Department transcript; publisher date July 31.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-007",
+    "event_date": "2013-08-03",
+    "publication_date": "2013-08-03",
+    "source": "Fox News / AFP",
+    "kind": "News article",
+    "title": "Israel-Palestinian talks to resume this month: Livni",
+    "summary": "Livni anticipates a new regional round; the schedule is a stated plan.",
+    "url": "https://www.foxnews.com/world/israel-palestinian-talks-to-resume-this-month-livni",
+    "notes": "Publisher page updated 2015-12-04; original snapshot unavailable. Attributed claims not independent findings.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
     "id": "I133-008",
     "event_date": "2013-08-04",
     "publication_date": "2013-08-04",
@@ -1349,6 +1440,19 @@
     "url": "https://www.foxnews.com/world/israel-to-free-26-arab-prisoners-on-august-13",
     "notes": "Publisher displays August 4, 2013; updated December 3, 2015. Overlaps AP report; not a separate release.",
     "language": "English",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-008",
+    "event_date": "2013-08-12",
+    "publication_date": "2013-08-12",
+    "source": "Fox News / AFP",
+    "kind": "News article",
+    "title": "Prisoners, settlements raise tensions before Mideast talks",
+    "summary": "AFP describes simultaneous release preparations and settlement plans, and Palestinian objections.",
+    "url": "https://www.foxnews.com/world/prisoners-settlements-raise-tensions-before-mideast-talks",
+    "notes": "Publisher page updated 2015-12-03; original snapshot unavailable. Attributed claims not independent findings.",
+    "language": "English (published text or translation)",
     "status": "Source text checked; underlying factual audit pending"
   },
   {
@@ -1402,6 +1506,84 @@
     "notes": "DPB #138 excerpt; not a transcript of the negotiating session.",
     "language": "English",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-009",
+    "event_date": "2013-08-15",
+    "publication_date": "2013-08-15",
+    "source": "Fox News / AFP",
+    "kind": "News article",
+    "title": "UN chief urges Israeli-Palestinian 'patience' with talks",
+    "summary": "AFP relays Petra reporting of Ban Ki-moon’s remarks in Jordan.",
+    "url": "https://www.foxnews.com/world/un-chief-urges-israeli-palestinian-patience-with-talks",
+    "notes": "Publisher page updated 2015-12-04; original snapshot unavailable. Attributed claims not independent findings.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-011",
+    "event_date": "2013-08-15",
+    "publication_date": "2013-08-31",
+    "source": "UN Secretary-General",
+    "kind": "Official remarks (reproduced)",
+    "title": "Launch of UN Development Assistance Framework (descriptive label)",
+    "summary": "UN bulletin places the Ramallah launch and meetings with Abbas and Hamdallah on August 15.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207071/",
+    "notes": "Monthly chronology highlights give August 16 for signing; launch and signature may differ; original signed instrument required.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-012",
+    "event_date": "2013-08-16",
+    "publication_date": "2013-08-16",
+    "source": "UN Secretary-General",
+    "kind": "Official remarks",
+    "title": "Secretary-General’s press encounter with Israeli Pres. Peres",
+    "summary": "Ban describes his meeting with Peres and endorses direct negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197368/",
+    "notes": "Published off-the-cuff remarks; recording not audited.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-013",
+    "event_date": "2013-08-20",
+    "publication_date": "2013-08-21",
+    "source": "UN DPA",
+    "kind": "Official briefing",
+    "title": "ASG Fernandez-Taranco’s Security Council briefing (20 August 2013)",
+    "summary": "Briefing reports a second regional negotiating round in Jericho and discusses conditions on the ground.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209538/",
+    "notes": "Archive lists release on August 21; briefing date August 20. August digest highlights list August 26 for Jericho; do not assume same meeting.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-010",
+    "event_date": "2013-08-23",
+    "publication_date": "2013-08-23",
+    "source": "Fox News / AFP",
+    "kind": "News article",
+    "title": "Gaza protests against peace talks",
+    "summary": "AFP reports demonstrations organized by Hamas and Islamic Jihad opposing negotiations.",
+    "url": "https://www.foxnews.com/world/gaza-protests-against-peace-talks.amp",
+    "notes": "Publisher page updated 2015-12-12; original snapshot unavailable. Attributed claims not independent findings.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I352-014",
+    "event_date": "2013-08-27",
+    "publication_date": "2013-08-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Reported Norwegian warning on state-building funds (descriptive label)",
+    "summary": "Digest reports Norwegian foreign minister warning about future support without political progress.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195069/",
+    "notes": "Original statement and exact funding conditions not verified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed digest checked; original source pending"
   },
   {
     "id": "I133-014",
