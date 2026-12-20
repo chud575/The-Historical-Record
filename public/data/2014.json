@@ -767,6 +767,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I357-001",
+    "event_date": "2014-05-01",
+    "publication_date": "2014-05-31",
+    "source": "UN DPR / Secretary-General",
+    "kind": "Institutional record",
+    "title": "Secretary-General urges parties to exercise prudence (descriptive label)",
+    "summary": "Statement calls for avoiding unilateral measures that would impede talks.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202761/",
+    "notes": "Published or indexed source text checked; underlying factual audit pending. Monthly bulletin date used for publication, not original statement date.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I136-006",
     "event_date": "2014-05-02",
     "publication_date": "2014-04-09",
@@ -778,6 +791,32 @@
     "notes": "PDF text checked; screenshot failed. Document dated 9 April; event date is effective date.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-002",
+    "event_date": "2014-05-05",
+    "publication_date": "2014-05-31",
+    "source": "UN DPR / Security Council",
+    "kind": "Institutional record",
+    "title": "Abbas–Meshaal meeting in Doha (descriptive label)",
+    "summary": "UN briefing reports discussions on implementing the April reconciliation agreement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202761/",
+    "notes": "Published or indexed source text checked; underlying factual audit pending. Monthly bulletin date used for publication, not original statement date.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-003",
+    "event_date": "2014-05-07",
+    "publication_date": "2014-05-31",
+    "source": "UN DPR / Security Council",
+    "kind": "Institutional record",
+    "title": "Entry into force of Palestinian human rights treaty instruments (descriptive label)",
+    "summary": "Briefing reports instruments entering into force on May 2 and 7; exact treaty-by-treaty register remains to be checked.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202761/",
+    "notes": "Published or indexed source text checked; underlying factual audit pending. Monthly bulletin date used for publication, not original statement date.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I13-015",
@@ -793,6 +832,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I357-004",
+    "event_date": "2014-05-14",
+    "publication_date": "2014-05-31",
+    "source": "UN DPR / Security Council",
+    "kind": "Institutional record",
+    "title": "PLO delegation visits Gaza (descriptive label)",
+    "summary": "UN briefing reports further implementation discussions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202761/",
+    "notes": "Published or indexed source text checked; underlying factual audit pending. Monthly bulletin date used for publication, not original statement date.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I136-009",
     "event_date": "2014-05-15",
     "publication_date": "2014-05-31",
@@ -806,6 +858,32 @@
     "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I357-005",
+    "event_date": "2014-05-20",
+    "publication_date": "2014-05-20",
+    "source": "UN Security Council",
+    "kind": "Institutional record",
+    "title": "Fernández-Taranco briefing, 7178th meeting (descriptive label)",
+    "summary": "Briefing addresses diplomatic impasse. Monthly chronology assigns May 21; provisional verbatim record and monthly bulletin identify May 20.",
+    "url": "https://www.un.org/unispal/document/auto-insert-188036/",
+    "notes": "Indexed verbatim record; direct retrieval failed. Date corroborated by monthly bulletin.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-006",
+    "event_date": "2014-05-22",
+    "publication_date": "2014-05-22",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "In the West Bank, Palestinian refugees hope Pope visit will highlight their forgotten plight",
+    "summary": "Residents express hopes that the visit will draw attention to camp conditions; testimony is attributed.",
+    "url": "https://www.foxnews.com/world/in-the-west-bank-palestinian-refugees-hope-pope-visit-will-highlight-their-forgotten-plight",
+    "notes": "Publisher text and publication date checked; later update displayed; original snapshot unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I136-010",
     "event_date": "2014-05-23",
     "publication_date": "2014-05-23",
@@ -817,6 +895,45 @@
     "notes": "Map dated May 2014; UN catalogue dated June 9. Cross-reference MAP-124; title not proof of property ownership.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-007",
+    "event_date": "2014-05-25",
+    "publication_date": "2014-05-25",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli, Palestinian leaders accept Vatican invite to discuss peace efforts",
+    "summary": "Both leaders accepted an invitation to pray for peace; not a negotiating agreement.",
+    "url": "https://www.foxnews.com/world/israeli-palestinian-leaders-accept-vatican-invite-to-discuss-peace-efforts",
+    "notes": "Publisher text and publication date checked; later update displayed; original snapshot unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-008",
+    "event_date": "2014-05-25",
+    "publication_date": "2014-05-25",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "In lunch with Pope, ordinary Palestinians to bring up their troubles, including threat to land",
+    "summary": "AP reports a Palestinian resident’s concern over family olive groves; title records not independently inspected.",
+    "url": "https://www.foxnews.com/world/in-lunch-with-pope-ordinary-palestinians-to-bring-up-their-troubles-including-threat-to-land.amp",
+    "notes": "Publisher text and publication date checked; later update displayed; original snapshot unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-009",
+    "event_date": "2014-05-29",
+    "publication_date": "2014-05-29",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel, Palestine prayer meeting to take place June 8, Vatican says",
+    "summary": "Vatican announces the planned prayer meeting; distinguish planned from actual event.",
+    "url": "https://www.foxnews.com/world/israel-palestine-prayer-meeting-to-take-place-june-8-vatican-says.amp",
+    "notes": "Publisher text and publication date checked; later update displayed; original snapshot unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I13-016",
@@ -871,6 +988,19 @@
     "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I357-010",
+    "event_date": "2014-06-02",
+    "publication_date": "2014-06-02",
+    "source": "Israel Prime Minister’s Office",
+    "kind": "Institutional record",
+    "title": "Security Cabinet Decision",
+    "summary": "Cabinet reaffirms non-negotiation with Hamas-backed government and authorizes additional sanctions. Official policy, not evidence that every sanction was implemented.",
+    "url": "https://www.gov.il/en/pages/spokedes020614",
+    "notes": "Published or indexed source text checked; underlying factual audit pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I136-012",
     "event_date": "2014-06-03",
     "publication_date": "2014-06-03",
@@ -884,6 +1014,45 @@
     "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I357-011",
+    "event_date": "2014-06-03",
+    "publication_date": "2014-06-03",
+    "source": "UK Foreign & Commonwealth Office",
+    "kind": "Institutional record",
+    "title": "Foreign Secretary welcomes formation of new Palestinian interim government",
+    "summary": "Hague makes continued support conditional on commitments including nonviolence and recognition of Israel.",
+    "url": "https://www.gov.uk/government/news/foreign-secretary-welcomes-formation-of-new-palestinian-interim-government",
+    "notes": "Published or indexed source text checked; underlying factual audit pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-012",
+    "event_date": "2014-06-04",
+    "publication_date": "2014-06-30",
+    "source": "UN CEIRPP",
+    "kind": "Institutional record",
+    "title": "Committee welcomes Palestinian national consensus government (descriptive label)",
+    "summary": "Committee welcomes independent cabinet figures reporting to Abbas.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-210015",
+    "notes": "Published or indexed source text checked; underlying factual audit pending.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-013",
+    "event_date": "2014-06-06",
+    "publication_date": "2014-06-06",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Compensation for victims of Hamas-Fatah fighting could cost $150 million, take years to settle",
+    "summary": "AP examines unresolved demands for accountability and compensation after factional conflict. Estimate is not a settled award.",
+    "url": "https://www.foxnews.com/world/compensation-for-victims-of-hamas-fatah-fighting-could-cost-150-million-take-years-to-settle",
+    "notes": "Publisher text and publication date checked; later update displayed; original snapshot unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I136-013",
     "event_date": "2014-06-08",
     "publication_date": "2014-06-08",
@@ -895,6 +1064,19 @@
     "notes": "Original Arabic for Abbas, English text marked original for Peres; Italian translation of Peres marked working translation from Hebrew. Delivery alignment not checked.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-014",
+    "event_date": "2014-06-09",
+    "publication_date": "2014-06-09",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "After failed peace talks, Israeli government deeply divided on where to go",
+    "summary": "AP analysis describes divergent coalition approaches to withdrawal, settlement and annexation.",
+    "url": "https://www.foxnews.com/world/after-failed-peace-talks-israeli-government-deeply-divided-on-where-to-go",
+    "notes": "Publisher text and publication date checked; later update displayed; original snapshot unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I136-014",
@@ -934,6 +1116,19 @@
     "notes": "Excerpt; public policy statement not proof of compliance or funding.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I357-015",
+    "event_date": "2014-06-18",
+    "publication_date": "2014-06-18",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian President Abbas criticizes abduction of Israeli teens",
+    "summary": "Abbas publicly defends security cooperation and condemns the abduction. Contemporary attribution of responsibility remained disputed.",
+    "url": "https://www.foxnews.com/world/palestinian-president-abbas-criticizes-abduction-of-israeli-teens",
+    "notes": "Publisher text and publication date checked; later update displayed; original snapshot unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I136-018",
