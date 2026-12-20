@@ -1,0 +1,110 @@
+{
+  "edition": "3.53",
+  "parent": "3.52",
+  "scope": "July–August 2013",
+  "status": "Standalone source index; cumulative site integration pending",
+  "local_manifest": {
+    "timeline_records": 6970,
+    "collection_entries": 2100,
+    "new_records": 14,
+    "new_collections": 5,
+    "newly_represented_dates": 10,
+    "represented_dates": 3842,
+    "target_dates": 12391,
+    "increment_sha256": "766f4aca0642bfa5a0bf9ccb9226fb7a326843c9f3598a9b0e5cad714f9fc9ba"
+  },
+  "sources": [
+    [
+      "2013-07-09/16/22",
+      "UN DPR July media monitoring leads",
+      "https://www.un.org/unispal/document/auto-insert-193530/"
+    ],
+    [
+      "2013-07-28",
+      "CBS/AP Cabinet vote",
+      "https://www.cbsnews.com/news/israel-approves-release-of-104-palestinian-prisoners/"
+    ],
+    [
+      "2013-07-30",
+      "State Department background briefing",
+      "https://2009-2017.state.gov/r/pa/prs/ps/2013/07/212564.htm"
+    ],
+    [
+      "2013-07-31",
+      "ABC News report on July 30 remarks",
+      "https://abcnews.com/blogs/politics/2013/07/obama-administration-hopeful-realistic-about-mideast-peace-talks"
+    ],
+    [
+      "2013-08-03",
+      "Fox/AFP Livni interview reporting",
+      "https://www.foxnews.com/world/israel-palestinian-talks-to-resume-this-month-livni"
+    ],
+    [
+      "2013-08-12",
+      "Fox/AFP prisoner and settlement reporting",
+      "https://www.foxnews.com/world/prisoners-settlements-raise-tensions-before-mideast-talks"
+    ],
+    [
+      "2013-08-15",
+      "Fox/AFP Ban remarks reporting",
+      "https://www.foxnews.com/world/un-chief-urges-israeli-palestinian-patience-with-talks"
+    ],
+    [
+      "2013-08-15",
+      "UN development framework launch",
+      "https://www.un.org/unispal/document/auto-insert-207071/"
+    ],
+    [
+      "2013-08-16",
+      "Ban and Peres press encounter",
+      "https://www.un.org/unispal/document/auto-insert-197368/"
+    ],
+    [
+      "2013-08-20",
+      "UN briefing",
+      "https://www.un.org/unispal/document/auto-insert-209538/"
+    ],
+    [
+      "2013-08-23",
+      "Fox/AFP Gaza protest report",
+      "https://www.foxnews.com/world/gaza-protests-against-peace-talks.amp"
+    ],
+    [
+      "2013-08-27",
+      "UN DPR August media monitoring lead",
+      "https://www.un.org/unispal/document/auto-insert-195069/"
+    ]
+  ],
+  "collections": [
+    [
+      "MAP-363",
+      "OCHA August map, September case study, page 4 visually inspected",
+      "https://www.ochaopt.org/sites/default/files/ocha_opt_bir_nabala_case_study_2013_09_10_english.pdf#page=4"
+    ],
+    [
+      "QUOTE-509",
+      "Kerry July 19 official transcript",
+      "https://2009-2017.state.gov/secretary/remarks/2013/07/212213.htm"
+    ],
+    [
+      "AV-515",
+      "Security Council 7020th meeting acquisition lead, no playback",
+      "https://www.un.org/unispal/document-source/security-council/page/56/"
+    ],
+    [
+      "CASE-712",
+      "EU eligibility versus general boycott",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj%3AJOC_2013_205_R"
+    ],
+    [
+      "CASE-713",
+      "Prisoner release and negotiations",
+      "https://www.un.org/unispal/en/document/auto-insert-180422"
+    ]
+  ],
+  "limitations": [
+    "Source index only, not a replacement for full local incremental JSON",
+    "Original Fox snapshots and audiovisual playback unavailable",
+    "Cabinet vote July 28 vs 29, first release August 13 vs 14, Jericho round August 20 vs August 26 and development launch vs signing dates distinguished"
+  ]
+}
