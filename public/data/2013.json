@@ -1859,6 +1859,32 @@
     "status": "Publisher headline and text checked; underlying factual audit pending"
   },
   {
+    "id": "I354-001",
+    "event_date": "2013-11-01",
+    "publication_date": "2013-11-26",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza power plant shuts down (descriptive label)",
+    "summary": "OCHA dates the shutdown to depletion of fuel reserves; electricity cuts and service disruption followed.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208061/",
+    "notes": "Retrospective institutional report; operating logs pending.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-002",
+    "event_date": "2013-11-02",
+    "publication_date": "2013-11-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Balfour Declaration anniversary statements (descriptive label)",
+    "summary": "Digest attributes competing historical claims to the Palestinian Ministry of Information and Netanyahu.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210999/",
+    "notes": "Original statements and Jerusalem Post report not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Digest text checked; original source pending"
+  },
+  {
     "id": "I134-004",
     "event_date": "2013-11-06",
     "publication_date": "2013-11-06",
@@ -1911,6 +1937,32 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I354-003",
+    "event_date": "2013-11-08",
+    "publication_date": "2013-11-30",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "US loses UNESCO voting rights (descriptive label)",
+    "summary": "Digest attributes loss of voting rights to unpaid dues.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210999/",
+    "notes": "Original UNESCO minutes and finance records pending.",
+    "language": "English (published text or translation)",
+    "status": "Digest text checked; original source pending"
+  },
+  {
+    "id": "I354-004",
+    "event_date": "2013-11-13",
+    "publication_date": "2013-11-26",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza sewage pumping failure (descriptive label)",
+    "summary": "OCHA reports a sewage overflow in Az-Zeitoun following a pumping station failure.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208061/",
+    "notes": "Original utility records pending.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I134-008",
     "event_date": "2013-11-14",
     "publication_date": "2013-11",
@@ -1935,6 +1987,45 @@
     "notes": "A/68/PV.53. Specific election participation does not confer general Assembly voting rights.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-005",
+    "event_date": "2013-11-18",
+    "publication_date": "2013-11-18",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Negotiator says Palestinians will stay in talks with Israel for 9 months, as promised",
+    "summary": "AP reports Erekat reaffirming the negotiating timetable despite disagreements over settlements.",
+    "url": "https://www.foxnews.com/world/negotiator-says-palestinians-will-stay-in-talks-with-israel-for-9-months-as-promised",
+    "notes": "Updated December 3, 2015; original snapshot and complete interview pending.",
+    "language": "English (published text or translation)",
+    "status": "Publisher headline and text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-006",
+    "event_date": "2013-11-19",
+    "publication_date": "2013-11-30",
+    "source": "UN DPR / Security Council",
+    "kind": "Institutional briefing excerpt",
+    "title": "Feltman briefs Security Council (descriptive label)",
+    "summary": "Feltman describes negotiations as substantive but politically fragile.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205786/",
+    "notes": "S/PV.7063; monthly bulletin excerpt; verbatim original pending.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-007",
+    "event_date": "2013-11-25",
+    "publication_date": "2013-11-25",
+    "source": "United Nations",
+    "kind": "Verbatim meeting record",
+    "title": "International Day of Solidarity with Palestinian People – CEIRPP special meeting",
+    "summary": "Official record includes statements read on behalf of leaders and interventions by participants.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193855/",
+    "notes": "A/AC.183/PV.356; spoken language and English interpretation distinguished.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I134-010",
@@ -1963,6 +2054,32 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I354-008",
+    "event_date": "2013-11-29",
+    "publication_date": "2013-11-29",
+    "source": "OCHA",
+    "kind": "Humanitarian factsheet",
+    "title": "The Humanitarian Impact of Israeli Settlements in Hebron City | November 2013",
+    "summary": "OCHA describes access restrictions, harassment and displacement, and records the Israeli security rationale.",
+    "url": "https://www.ochaopt.org/content/humanitarian-impact-israeli-settlements-hebron-city-november-2013",
+    "notes": "Catalogue date November 29; digest mentions November 27. Original survey and legal records pending.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-009",
+    "event_date": "2013-12-05",
+    "publication_date": "2013-12-05",
+    "source": "US State Department / UN reproduction",
+    "kind": "Official transcript excerpt",
+    "title": "Joint Statement With Israeli Prime Minister Benjamin Netanyahu",
+    "summary": "Netanyahu publicly supports a two-state outcome subject to Israeli security requirements.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-202624",
+    "notes": "Public remarks, not a binding offer or full negotiation record.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I134-012",
     "event_date": "2013-12-07",
     "publication_date": "2013-12-07",
@@ -1989,6 +2106,84 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I354-010",
+    "event_date": "2013-12-11",
+    "publication_date": "2013-12-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Reported disagreement over Jordan Valley security proposal (descriptive label)",
+    "summary": "Digest attributes a reported rejection to an unnamed Palestinian official quoted by press.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194508/",
+    "notes": "Confidential proposal and direct confirmation of the exact terms unavailable; not verified as fact.",
+    "language": "English (published text or translation)",
+    "status": "Digest text checked; original source pending"
+  },
+  {
+    "id": "I354-011",
+    "event_date": "2013-12-13",
+    "publication_date": "2013-12-13",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Secretary Kerry's Press Availability in Tel Aviv",
+    "summary": "Kerry describes a final-status goal, remaining negotiations and the need for Israeli security and Palestinian sovereignty.",
+    "url": "https://2009-2017.state.gov/secretary/remarks/2013/12/218691.htm",
+    "notes": "Public account, not confidential negotiating text.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-012",
+    "event_date": "2013-12-14",
+    "publication_date": "2013-12-14",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "More than 4,000 people evacuated from homes in flood-stricken Gaza, rescue service says",
+    "summary": "AP attributes flood evacuation figures to a rescue official and describes fuel and electricity constraints.",
+    "url": "https://www.foxnews.com/world/more-than-4000-people-evacuated-from-homes-in-flood-stricken-gaza-rescue-service-says",
+    "notes": "Updated December 4, 2015. Evacuations versus displacement estimates not directly comparable.",
+    "language": "English (published text or translation)",
+    "status": "Publisher headline and text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-013",
+    "event_date": "2013-12-15",
+    "publication_date": "2013-12-15",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Gaza Strip receives first fuel shipment in weeks as storm causes havoc across Middle East",
+    "summary": "AP reports a Qatari-funded delivery and Palestinian internal dispute over fuel costs.",
+    "url": "https://www.foxnews.com/world/gaza-strip-receives-first-fuel-shipment-in-weeks-as-storm-causes-havoc-across-middle-east.amp",
+    "notes": "Updated December 9, 2015. Shipment and tax records not independently audited.",
+    "language": "English (published text or translation)",
+    "status": "Publisher headline and text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-014",
+    "event_date": "2013-12-16",
+    "publication_date": "2013-12-16",
+    "source": "UNSCO",
+    "kind": "Official briefing release",
+    "title": "UN Special Coordinator Serry briefs Security Council (16 December 2013)",
+    "summary": "Serry reports power plant restart, storm displacement, Israeli assistance and continuing diplomatic obstacles.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193720/",
+    "notes": "UN estimates differ from AP figures; definitions and collection dates require comparison.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-015",
+    "event_date": "2013-12-18",
+    "publication_date": "2013-12-18",
+    "source": "World Bank / UN reproduction",
+    "kind": "Institutional statement",
+    "title": "Water sharing agreement signed by Israeli, Jordanian and Palestinian representatives – World Bank statement",
+    "summary": "World Bank describes December 9 memorandum and conditional future consideration of financing.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206691/",
+    "notes": "Separate statement date from signing date; signed memorandum and implementation records not retrieved.",
+    "language": "English (published text or translation)",
+    "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I134-014",
     "event_date": "2013-12-19",
     "publication_date": "2013-12-19",
@@ -2000,6 +2195,19 @@
     "notes": "PDF page 1 visually inspected; imagery and product dated Dec 19. Not a complete damage survey.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I354-016",
+    "event_date": "2013-12-27",
+    "publication_date": "2013-12-31",
+    "source": "UN DPR / news digest",
+    "kind": "Media monitoring lead",
+    "title": "Jordan Valley annexation bill reported (descriptive label)",
+    "summary": "Digest identifies reported submission of a bill, not enactment.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194508/",
+    "notes": "Original bill, parliamentary docket and eventual disposition pending.",
+    "language": "English (published text or translation)",
+    "status": "Digest text checked; original source pending"
   },
   {
     "id": "I134-015",
