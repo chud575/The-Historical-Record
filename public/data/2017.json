@@ -637,6 +637,19 @@
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I376-001",
+    "event_date": "2017-05-02",
+    "publication_date": "2017-05-02",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "At White House, Abbas to ask Trump to back Arab peace plan",
+    "summary": "AP previewed Abbas’s diplomatic agenda and disputed prisoner payments.",
+    "url": "https://www.foxnews.com/world/at-white-house-abbas-to-ask-trump-to-back-arab-peace-plan.amp",
+    "notes": "Updated May 23; preview, not outcome.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I148-003",
     "event_date": "2017-05-03",
     "publication_date": "2017-05-03",
@@ -676,6 +689,45 @@
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I376-002",
+    "event_date": "2017-05-03",
+    "publication_date": "2017-05-03",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Red Cross to Israel: Allow visits to Palestinians on strike",
+    "summary": "AP reported ICRC objections to visit restrictions and the prison service’s denial of legal violations.",
+    "url": "https://www.foxnews.com/world/red-cross-to-israel-allow-visits-to-palestinians-on-strike",
+    "notes": "Updated May 23; competing attributed positions.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-003",
+    "event_date": "2017-05-03",
+    "publication_date": "2017-05-03",
+    "source": "ICRC",
+    "kind": "Institutional statement",
+    "title": "Detainees’ contacts with families are Israel’s obligation under IHL",
+    "summary": "ICRC argued family visits may be limited individually for security, not as punishment.",
+    "url": "https://blogs.icrc.org/ilot/2017/05/03/detainees-contacts-families-israel-s-obligation-ihl/",
+    "notes": "Institutional legal assessment; individual detention files not checked.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-004",
+    "event_date": "2017-05-05",
+    "publication_date": "2017-05-05",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Abbas warns of painful steps against Palestinian rival Hamas",
+    "summary": "AP reported Abbas’s warning of further financial measures against Hamas.",
+    "url": "https://www.foxnews.com/world/abbas-warns-of-painful-steps-against-palestinian-rival-hamas",
+    "notes": "Updated May 23; speech delivered May 4, report-date index May 5.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I148-006",
     "event_date": "2017-05-07",
     "publication_date": "2017-05-07",
@@ -687,6 +739,19 @@
     "notes": "Indexed rush transcript; direct retrieval restricted; no playback.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-005",
+    "event_date": "2017-05-08",
+    "publication_date": "2017-05-08",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Hamas leader Ismail Haniyeh visits Gaza, addresses hunger-striking Palestinian prisoners",
+    "summary": "Publisher reported Haniyeh’s appearance at a Gaza solidarity event following his selection as Hamas leader.",
+    "url": "https://www.foxnews.com/world/hamas-leader-ismail-haniyeh-visits-gaza-addresses-hunger-striking-palestinian-prisoners",
+    "notes": "Updated May 23; headline wording misleading: event at solidarity tent, not visit to imprisoned people.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I148-007",
@@ -702,6 +767,19 @@
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I376-006",
+    "event_date": "2017-05-10",
+    "publication_date": "2017-05-10",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel scraps prison visit for isolated hunger strike leader",
+    "summary": "A lawyer told AP that a planned visit to Marwan Barghouti had been canceled; Israeli prison spokesman offered no immediate explanation.",
+    "url": "https://www.foxnews.com/world/israel-scraps-prison-visit-for-isolated-hunger-strike-leader",
+    "notes": "Updated May 23; lawyer account not independently verified.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I14-031",
     "event_date": "2017-05-19",
     "publication_date": "2017-05-19",
@@ -713,6 +791,19 @@
     "notes": "UN humanitarian assessment.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I376-007",
+    "event_date": "2017-05-22",
+    "publication_date": "2017-05-22",
+    "source": "ABC News",
+    "kind": "News analysis",
+    "title": "Trump vows to succeed where everyone else has failed - Mideast peace",
+    "summary": "ABC reviewed US diplomatic efforts as Trump arrived in Israel, including earlier negotiating frameworks.",
+    "url": "https://abcnews.com/International/trip-trump-face-40-years-israeli-palestinian-peace/story?id=47277377",
+    "notes": "Publisher date May 22; retrospective milestones require separate checking. Sinai withdrawal was phased, not completed in 1979.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I148-008",
@@ -780,6 +871,32 @@
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I376-008",
+    "event_date": "2017-05-26",
+    "publication_date": "2017-05-26",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "UN envoy says electricity cuts endanger lives in Gaza",
+    "summary": "AP reported Mladenov’s warning that reduced power threatened civilian welfare and that multiple authorities had obligations.",
+    "url": "https://www.foxnews.com/world/un-envoy-says-electricity-cuts-endanger-lives-in-gaza",
+    "notes": "Updated same day; warning not proof of subsequent implementation.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-009",
+    "event_date": "2017-05-26",
+    "publication_date": "2017-05-26",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel’s Ramadan goodwill comes amid tension over Gaza power",
+    "summary": "AP reported announced Ramadan access measures alongside threatened electricity reductions.",
+    "url": "https://www.foxnews.com/world/israels-ramadan-goodwill-comes-amid-tension-over-gaza-power",
+    "notes": "Updated same day; announced measures not proof of access in practice.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I148-013",
     "event_date": "2017-05-27",
     "publication_date": "2017-05-27",
@@ -804,6 +921,19 @@
     "notes": "Attributed accounts; signed terms and implementation pending. Duration reported differently by Guardian (41 vs 40 days).",
     "language": "English (published text or translation)",
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-010",
+    "event_date": "2017-06-05",
+    "publication_date": "2017-06-05",
+    "source": "ABC News",
+    "kind": "Retrospective analysis",
+    "title": "50 years today since the start of the 1967 Middle East War",
+    "summary": "ABC commemorated the war and its territorial consequences; not contemporary 1967 coverage.",
+    "url": "https://abcnews.com/International/50-years-today-start-1967-middle-east-war/story?id=47792713",
+    "notes": "Published June 5 2017; Sinai withdrawal date compressed misleadingly; main withdrawal completed 1982, treaty signed 1979.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I148-015",
@@ -832,6 +962,45 @@
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I376-011",
+    "event_date": "2017-06-15",
+    "publication_date": "2017-06-15",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian government bans news sites critical of president",
+    "summary": "AP reported blocking of opposition-linked websites and competing explanations from a PA official and an editor.",
+    "url": "https://www.foxnews.com/world/palestinian-government-bans-news-sites-critical-of-president",
+    "notes": "Updated same day; official anonymous; order not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-012",
+    "event_date": "2017-06-18",
+    "publication_date": "2017-06-18",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel goodwill Ramadan efforts cut after Palestinian attack",
+    "summary": "AP reported cancellation of previously issued access permits following a deadly attack.",
+    "url": "https://www.foxnews.com/world/israel-goodwill-ramadan-efforts-cut-after-palestinian-attack",
+    "notes": "Updated same day; implementation not independently audited.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-013",
+    "event_date": "2017-06-20",
+    "publication_date": "2017-06-20",
+    "source": "UN Security Council",
+    "kind": "Press release",
+    "title": "Negotiated Two-State Solution Remains Only Path to Lasting Peace, Special Coordinator Tells Security Council",
+    "summary": "UN summarized meeting 7977 and Mladenov’s assessment of peace prospects.",
+    "url": "https://www.un.org/unispal/document/negotiated-two-state-solution-remains-only-path-to-lasting-peace-special-coordinator-tells-security-council-security-council-press-release/",
+    "notes": "SC/12878; press summary not verbatim meeting record.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I148-017",
     "event_date": "2017-06-21",
     "publication_date": "2017-06-21",
@@ -843,6 +1012,19 @@
     "notes": "Delivery reported; procurement and receipt records unaudited.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-014",
+    "event_date": "2017-06-21",
+    "publication_date": "2017-06-21",
+    "source": "Committee to Protect Journalists",
+    "kind": "Institutional statement",
+    "title": "Palestinian Authority censors at least 11 news websites",
+    "summary": "CPJ called for reversal of the June 15 restrictions and cited reports that the affected list might be larger.",
+    "url": "https://cpj.org/2017/06/palestinian-authority-censors-at-least-11-news-web/amp/",
+    "notes": "CPJ and AP corroborate reports of restrictions; original order and network tests not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I148-018",
@@ -882,6 +1064,32 @@
     "notes": "OCHA attributes multiple contributing factors; not a legal adjudication.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I376-015",
+    "event_date": "2017-06-29",
+    "publication_date": "2017-06-29",
+    "source": "United Nations",
+    "kind": "Published message",
+    "title": "UN Forum to Mark Fifty Years of Occupation – Secretary-General Message",
+    "summary": "Guterres’s message, read by Amina Mohammed, supported negotiations and two states.",
+    "url": "https://www.un.org/unispal/document/un-forum-to-mark-fifty-years-of-occupation-new-york-29-30-june-2017-secretary-general-message-sgsm18595-gapal1389/",
+    "notes": "SG/SM/18595-GA/PAL/1389; press text not official verbatim record.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I376-016",
+    "event_date": "2017-06-30",
+    "publication_date": "2017-07-13",
+    "source": "OCHA oPt",
+    "kind": "Period-end statistics",
+    "title": "Gaza Crossings’ Operations Status: Monthly update - June 2017",
+    "summary": "June crossing statistics document movement restrictions and fuel imports.",
+    "url": "https://www.ochaopt.org/sites/default/files/gaza-crossings-operations-status-june-2017.pdf",
+    "notes": "Period-end index, not event on June 30; created July 8; catalogue July 13; both pages visually checked.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I149-001",
