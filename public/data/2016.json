@@ -585,6 +585,45 @@
     "status": "Published text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I369-001",
+    "event_date": "2016-05-03",
+    "publication_date": "2016-05-03",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "UN needs $80 million for schools for Palestinian refugees",
+    "summary": "UNRWA commissioner requested additional financing to prevent school disruptions.",
+    "url": "https://www.foxnews.com/world/un-needs-80-million-for-schools-for-palestinian-refugees",
+    "notes": "Updated May 4; appeal is not proof of receipt.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-002",
+    "event_date": "2016-05-11",
+    "publication_date": "2016-05-11",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Egypt temporarily reopens Gaza border crossing",
+    "summary": "Hamas reported a temporary reopening of Rafah after months of closure.",
+    "url": "https://www.foxnews.com/world/egypt-temporarily-reopens-gaza-border-crossing",
+    "notes": "Same-day update; opening and application figures attributed to Hamas; later OCHA data supports May crossings.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-003",
+    "event_date": "2016-05-23",
+    "publication_date": "2016-05-23",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Netanyahu tells French PM he rejects French peace initiative",
+    "summary": "Netanyahu opposed the planned conference and offered direct talks; Palestinian leaders supported the French initiative.",
+    "url": "https://www.foxnews.com/world/netanyahu-tells-french-pm-he-rejects-french-peace-initiative",
+    "notes": "Same-day update. Existing French communiqué and conference records retained.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
     "id": "I144-003",
     "event_date": "2016-05-25",
     "publication_date": "2016-05-25",
@@ -596,6 +635,45 @@
     "notes": "Indexed transcript only; direct access failed, exact on-air headline and playback unknown.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-004",
+    "event_date": "2016-05-25",
+    "publication_date": "2016-05-25",
+    "source": "UN DPPA",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East, Special Coordinator Nickolay Mladenov",
+    "summary": "Mladenov addressed diplomatic efforts and capital punishment concerns in Gaza.",
+    "url": "https://dppa.un.org/en/node/78564",
+    "notes": "Prepared text; separate provisional verbatim record S/PV.7697; audio not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-005",
+    "event_date": "2016-05-25",
+    "publication_date": "2016-05-25",
+    "source": "OHCHR",
+    "kind": "Official statement",
+    "title": "HCHR concerned about possible imminent executions in Gaza",
+    "summary": "Rupert Colville raised fair-trial and presidential-approval concerns regarding proposed executions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197929/",
+    "notes": "Original statement dated May 25; monthly chronology lists May 26. Alleged procedural violations not adjudicated.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-006",
+    "event_date": "2016-05-27",
+    "publication_date": "2016-05-27",
+    "source": "UNRWA",
+    "kind": "Press release",
+    "title": "Japanese donation paves way for Qalqilya health centre reconstruction",
+    "summary": "UNRWA reported inauguration of a reconstructed primary health facility funded within a wider Japanese grant.",
+    "url": "https://www.unrwa.org/newsroom/press-releases/japanese-donation-paves-way-qalqilya-health-centre-reconstruction",
+    "notes": "Grant of $4.2m covers multiple health initiatives, not solely this building.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
   },
   {
     "id": "I144-004",
@@ -689,6 +767,19 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I369-007",
+    "event_date": "2016-06-08",
+    "publication_date": "2016-06-08",
+    "source": "UNRWA",
+    "kind": "Audiovisual catalogue",
+    "title": "Japanese support for Qalqilya Health Centre reconstruction",
+    "summary": "Agency video catalogue describes the facility and its services.",
+    "url": "https://www.unrwa.org/newsroom/videos/japanese-support-qalqilya-health-centre-reconstruction",
+    "notes": "Publication date; filming date, duration and playback not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
     "id": "I144-011",
     "event_date": "2016-06-13",
     "publication_date": "2016-06-13",
@@ -713,6 +804,19 @@
     "notes": "Official institutional summary rather than verbatim original-language transcript.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-008",
+    "event_date": "2016-06-22",
+    "publication_date": "2016-06-22",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel PM to meet Kerry on talks with Palestinians",
+    "summary": "Netanyahu office announced forthcoming meeting with Kerry; media reported possible peace-talk discussion.",
+    "url": "https://www.foxnews.com/world/israel-pm-to-meet-kerry-on-talks-with-palestinians",
+    "notes": "Same-day update; advance announcement not evidence meeting occurred on June 22.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
   },
   {
     "id": "I144-013",
@@ -791,6 +895,45 @@
     "notes": "Earlier weekly report dates reduction June 26: https://www.ochaopt.org/content/protection-civilians-weekly-report-21-27-june-2016; discrepancy retained; underlying order not obtained.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-009",
+    "event_date": "2016-06-28",
+    "publication_date": "2016-06-28",
+    "source": "UN Secretary-General",
+    "kind": "Official remarks",
+    "title": "Secretary-General’s holds press conference with the Israeli Prime Minister Netanyahu – SG’s remarks",
+    "summary": "Ban welcomed restoration of Israeli–Turkish ties and discussed regional issues.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202617/",
+    "notes": "Published off-the-cuff remarks; oral alignment not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-010",
+    "event_date": "2016-06-28",
+    "publication_date": "2016-06-28",
+    "source": "Government of Turkey",
+    "kind": "Official announcement",
+    "title": "HUMANITARIAN AID TO PALESTINE AHEAD OF EID AL-FITR",
+    "summary": "Turkish disaster agency announced Gaza aid to be routed through Ashdod.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209329/",
+    "notes": "Announcement not delivery receipt. Headline tonnage and body item quantities require reconciliation.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I369-011",
+    "event_date": "2016-06-29",
+    "publication_date": "2016-06-29",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli security Cabinet OKs reconciliation deal with Turkey",
+    "summary": "AP reported cabinet approval by seven votes to three; objections included unresolved Israeli captives and remains.",
+    "url": "https://www.foxnews.com/world/israeli-security-cabinet-oks-reconciliation-deal-with-turkey",
+    "notes": "Same-day update; vote attributed to PM office; original cabinet minutes pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text checked; underlying factual audit pending"
   },
   {
     "id": "I145-001",
