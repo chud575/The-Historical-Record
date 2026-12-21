@@ -1,0 +1,320 @@
+{
+  "edition": "3.81",
+  "parent": "3.80",
+  "scope": "January–February 2018 gap-filling",
+  "records": [
+    {
+      "id": "I380-001",
+      "event_date": "2018-01-03",
+      "publication_date": "2018-01-03",
+      "source": "Fox News / AP",
+      "kind": "News analysis",
+      "title": "Trump threat to cut aid to Palestinians carries risks",
+      "summary": "AP assessed potential humanitarian and diplomatic effects of threatened funding reductions.",
+      "url": "https://www.foxnews.com/world/trump-threat-to-cut-aid-to-palestinians-carries-risks",
+      "notes": "Forecast, not a confirmed funding decision.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-002",
+      "event_date": "2018-01-14",
+      "publication_date": "2018-01-14",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "APNewsBreak: US set to cut UN money for Palestinian refugees",
+      "summary": "AP previewed possible changes to UNRWA funding.",
+      "url": "https://www.foxnews.com/us/apnewsbreak-us-set-to-cut-un-money-for-palestinian-refugees",
+      "notes": "Anonymous officials; proposal, not final decision.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-003",
+      "event_date": "2018-01-18",
+      "publication_date": "2018-01-18",
+      "source": "Fox News / AP",
+      "kind": "News analysis",
+      "title": "Pence visit showcases dilemma facing Egypt, Jordan leaders",
+      "summary": "AP described diplomatic tensions facing Egyptian and Jordanian leaders before Pence visit.",
+      "url": "https://www.foxnews.com/world/pence-visit-showcases-dilemma-facing-egypt-jordan-leaders",
+      "notes": "Contemporary analysis.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-004",
+      "event_date": "2018-01-18",
+      "publication_date": "2018-01-19",
+      "source": "TIME",
+      "kind": "News article",
+      "title": "U.S. Is Holding Back a Further $45 Million in Aid for Palestine",
+      "summary": "State Department declined to deliver a separate food-aid pledge at that time.",
+      "url": "https://time.com/5109202/us-aid-cut-palestine-gaza/",
+      "notes": "Separate from $65m withheld tranche; original letter not recovered.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-005",
+      "event_date": "2018-01-21",
+      "publication_date": "2018-01-21",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "The Latest: Jordan king tells Pence US must 'rebuild trust'",
+      "summary": "Abdullah urged restoration of confidence in the peace process; Pence reiterated US commitment.",
+      "url": "https://www.foxnews.com/world/the-latest-jordan-king-tells-pence-us-must-rebuild-trust",
+      "notes": "Attributed diplomatic positions.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-006",
+      "event_date": "2018-01-22",
+      "publication_date": "2018-01-22",
+      "source": "White House",
+      "kind": "Speech transcript",
+      "title": "Remarks by Vice President Mike Pence in Special Session of the Knesset",
+      "summary": "Pence defended Jerusalem recognition and announced an embassy opening before the end of 2019.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-vice-president-mike-pence-special-session-knesset/",
+      "notes": "Original published English text; oral alignment pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-007",
+      "event_date": "2018-01-22",
+      "publication_date": "2018-01-23",
+      "source": "Fox News",
+      "kind": "News interview",
+      "title": "Peace between Israel and Palestinians 'more possible' after Jerusalem move, Pence says",
+      "summary": "Pence argued that recognizing Jerusalem improved prospects for peace.",
+      "url": "https://www.foxnews.com/politics/peace-between-israel-and-palestinians-more-possible-after-jerusalem-move-pence-says",
+      "notes": "Interview Monday; article Tuesday. Political prediction, not demonstrated outcome.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-008",
+      "event_date": "2018-01-30",
+      "publication_date": "2018-01-30",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Facing US cuts, UN seeks $800 million for Palestinians",
+      "summary": "AP reported emergency appeals for Syria and Palestinian territories.",
+      "url": "https://www.foxnews.com/world/facing-us-cuts-un-seeks-800-million-for-palestinians",
+      "notes": "Appeal targets not actual receipts; UNRWA later dates launch Jan 31.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-009",
+      "event_date": "2018-02-06",
+      "publication_date": "2018-02-06",
+      "source": "OCHA",
+      "kind": "Institutional statement",
+      "title": "UN: Electricity crisis brings Gaza to verge of disaster",
+      "summary": "UN warned of imminent shortages of emergency generator fuel and requested donor funds.",
+      "url": "https://www.ochaopt.org/content/un-electricity-crisis-brings-gaza-verge-disaster",
+      "notes": "Forecast and institutional estimates, not independent hospital audit.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-010",
+      "event_date": "2018-02-08",
+      "publication_date": "2018-02-08",
+      "source": "OCHA",
+      "kind": "Institutional analysis",
+      "title": "Only marginal improvement in humanitarian situation in the Gaza Strip in wake of the intra-Palestinian reconciliation agreement",
+      "summary": "OCHA reported limited implementation of the October reconciliation agreement.",
+      "url": "https://www.ochaopt.org/content/only-marginal-improvement-humanitarian-situation-gaza-strip-wake-intra-palestinian",
+      "notes": "Retrospective bulletin for January; publication February 8.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-011",
+      "event_date": "2018-02-08",
+      "publication_date": "2018-02-12",
+      "source": "European Parliament / UN archive",
+      "kind": "Institutional statement",
+      "title": "Palestine Refugees: EU Parliament Urges US to Reconsider Decision to Withhold UNRWA Funding",
+      "summary": "Parliament adopted a resolution urging reversal of US withholding and wider donor support.",
+      "url": "https://www.un.org/unispal/document/palestine-refugees-eu-parliament-urges-us-to-reconsider-decision-to-withhold-unrwa-funding-press-release/",
+      "notes": "Vote date February 8; archive release February 12.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-012",
+      "event_date": "2018-02-12",
+      "publication_date": "2018-02-15",
+      "source": "OCHA",
+      "kind": "Map and statistics",
+      "title": "Gaza Crossings’ Operations Status: Monthly update - January 2018",
+      "summary": "January crossing report produced February 12; page 1 chart records 7,101 Erez crossings and zero ordinary Rafah passenger crossings.",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_january_2018_1.pdf",
+      "notes": "Distinct PDF artifact from inherited landing page; map visually inspected, page 2 screenshot failed.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-013",
+      "event_date": "2018-02-16",
+      "publication_date": "2018-02-16",
+      "source": "AP / Fulton Sun",
+      "kind": "News analysis",
+      "title": "As Gaza deteriorates, Israel turns to the world for help",
+      "summary": "AP described Israeli appeals for donor-funded infrastructure and competing explanations of Gaza hardship.",
+      "url": "https://www.fultonsun.com/news/2018/feb/16/As-Gaza-deteriorates-Israel-turns-to-the-world-for/",
+      "notes": "Updated February 18; proposed projects not proof of completion.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-014",
+      "event_date": "2018-02-20",
+      "publication_date": "2018-02-20",
+      "source": "United Nations",
+      "kind": "Press summary",
+      "title": "Palestinian President Presents Plan to Relaunch Peace Talks with Israel, Says New Multilateral Mechanism Should Guide Process, in Briefing to Security Council",
+      "summary": "Abbas proposed an international conference and negotiated final status; Israeli and US representatives disputed his approach.",
+      "url": "https://www.un.org/unispal/document/palestinian-president-presents-plan-to-relaunch-peace-talks-with-israel-says-new-multilateral-mechanism-should-guide-process-in-briefing-to-security-council/",
+      "notes": "Press summary explicitly not official record; heading says 8813th, separate official catalogue S/PV.8183.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-015",
+      "event_date": "2018-02-23",
+      "publication_date": "2018-02-23",
+      "source": "Reuters / Ahram Online",
+      "kind": "News article",
+      "title": "Palestinians angry at reports of early U.S. Embassy move to Jerusalem",
+      "summary": "Reuters reported Palestinian objections to an accelerated embassy move.",
+      "url": "https://english.ahram.org.eg/NewsContent/2/0/291587/World/0/Palestinians-angry-at-reports-of-early-US-Embassy-.aspx",
+      "notes": "Attributed objections; actual relocation distinct.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I380-016",
+      "event_date": "2018-02-26",
+      "publication_date": "2018-02-28",
+      "source": "OCHA",
+      "kind": "Reporting-period index",
+      "title": "Protection of Civilians Report | 13 - 26 February 2018",
+      "summary": "OCHA summarized civilian protection incidents, movement and electricity shortages over the reporting period.",
+      "url": "https://container.ochaopt.org/content/protection-civilians-report-13-26-february-2018",
+      "notes": "Event date denotes period end; individual incident audits pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher or institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-391",
+        "title": "Gaza Crossings’ Operations Status — January 2018",
+        "period": "January 2018",
+        "created": "2018-02-12",
+        "publication_date": "2018-02-15",
+        "source": "OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_january_2018_1.pdf",
+        "classification": "Contemporary thematic cartography; map page visually verified",
+        "summary": "Legend differentiates armistice line, international boundary, operational and closed crossings. January chart: 7,101 Erez movements, zero ordinary Rafah passenger movements, 350 outbound truckloads. Local authorities report a waiting list of at least 23,000. Internal title refers to March 2017.",
+        "uncertainty": "Page 2 screenshot failed; movements not unique people; no ownership or sovereignty determination. Administrative data not independently audited.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-537",
+        "title": "Heather Nauert — UNRWA funding briefing",
+        "date": "2018-01-16",
+        "source": "US State Department / UN archive",
+        "url": "https://www.un.org/unispal/en/document/us-state-department-press-briefing-unrwa-budget-cuts",
+        "classification": "Official English press briefing transcript reproduced by UN; policy statement",
+        "quote": "We committed a voluntary contribution of $60 million for 2018 so far.",
+        "language": "English original",
+        "summary": "Distinguishes the committed contribution from the amount held back, without deciding later funding.",
+        "uncertainty": "Original audio, disbursement dates and accounting not independently audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-544",
+        "title": "The situation in the Middle East, including the Palestinian question – Security Council meeting, address by President Abbas – Video",
+        "date": "2018-02-20",
+        "publication_date": "2018-02-20",
+        "source": "United Nations Security Council",
+        "url": "https://www.un.org/unispal/document/the-situation-in-the-middle-east-including-the-palestinian-question-security-council-8183rd-meeting/",
+        "classification": "Institutional audiovisual catalogue; address by Abbas",
+        "summary": "Catalogue for Abbas address at Security Council meeting 8183, with separate verbatim record catalogue S/PV.8183.",
+        "duration": "Unverified",
+        "language": "Arabic speech; interpretation and audio tracks not checked",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Catalogue metadata only; upload timestamp, duration, playback, completeness and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-768",
+        "title": "UNRWA funding — installment withholding versus annual contributions",
+        "date": "2018-01-16",
+        "url": "https://www.un.org/unispal/en/document/us-state-department-press-briefing-unrwa-budget-cuts",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "US stated $60m committed and $65m withheld from a planned $125m initial tranche. UNRWA reported prior-year total above $350m. The separate $45m food pledge is not the same tranche; annual totals must not be inferred from January alone. Reform and donor burden-sharing rationale versus agency concerns about continuity of services.",
+        "support": "https://www.un.org/unispal/en/document/us-state-department-press-briefing-unrwa-budget-cuts",
+        "counterevidence": "https://www.unrwa.org/news-reports/official-statements/statement-unrwa-commissioner-general-pierre-krahenbuhl",
+        "uncertainty": "Original letters, payment records, full-year donor audit and program outcomes outstanding.",
+        "timeline": [
+          {
+            "date": "2018-01-16",
+            "detail": "State Department briefing",
+            "url": "https://www.un.org/unispal/en/document/us-state-department-press-briefing-unrwa-budget-cuts"
+          },
+          {
+            "date": "2018-01-17",
+            "detail": "UNRWA response",
+            "url": "https://www.unrwa.org/news-reports/official-statements/statement-unrwa-commissioner-general-pierre-krahenbuhl"
+          },
+          {
+            "date": "2018-01-18",
+            "detail": "Separate food pledge withheld, reported January 19",
+            "url": "https://time.com/5109202/us-aid-cut-palestine-gaza/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-769",
+        "title": "Abbas February peace proposal — multilateral framework versus direct negotiation",
+        "date": "2018-02-20",
+        "url": "https://www.un.org/unispal/document/palestinian-president-presents-plan-to-relaunch-peace-talks-with-israel-says-new-multilateral-mechanism-should-guide-process-in-briefing-to-security-council/",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Abbas proposed international mediation, mutual recognition on 1967 lines and final-status negotiations; US maintained Jerusalem decision and Israeli ambassador accused Abbas of rejecting talks. Pence argued recognition improved peace prospects. Public positions are not proof of private intentions or agreed bilateral terms.",
+        "support": "https://www.un.org/unispal/document/palestinian-president-presents-plan-to-relaunch-peace-talks-with-israel-says-new-multilateral-mechanism-should-guide-process-in-briefing-to-security-council/",
+        "counterevidence": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-vice-president-mike-pence-special-session-knesset/",
+        "uncertainty": "UN press summary heading differs from S/PV.8183; original Arabic and recording not aligned. No signed agreement established.",
+        "timeline": [
+          {
+            "date": "2018-01-22",
+            "detail": "Pence Knesset speech",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-vice-president-mike-pence-special-session-knesset/"
+          },
+          {
+            "date": "2018-02-20",
+            "detail": "Abbas proposal and diplomatic responses",
+            "url": "https://www.un.org/unispal/document/palestinian-president-presents-plan-to-relaunch-peace-talks-with-israel-says-new-multilateral-mechanism-should-guide-process-in-briefing-to-security-council/"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "January–February 2018 selective gap-fill; NBC/CNN domains blocked; ABC search yielded no new usable item. Prior articles preserved.",
+    "UN Security Council press summary has inconsistent meeting number; S/PV.8183 institutional catalogue used. PDF retrieval failed; Arabic and audiovisual alignment outstanding.",
+    "January OCHA map page visually checked; page 2 screenshot failed. Funding disbursements, original letters and donor accounts unverified. No final printable edition."
+  ]
+}
