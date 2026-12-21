@@ -377,6 +377,19 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I362-001",
+    "event_date": "2015-03-05",
+    "publication_date": "2015-03-06",
+    "source": "United Nations",
+    "kind": "Statement",
+    "title": "PLO Central Council decision on security coordination [editorial label]",
+    "summary": "UN spokesperson acknowledged the March 5 decision and a three-month implementation review.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195968/",
+    "notes": "Original PLO resolution not recovered; decision does not establish operational cessation.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I139-011",
     "event_date": "2015-03-06",
     "publication_date": "2015-03-06",
@@ -388,6 +401,45 @@
     "notes": "Reporting period February 24–March 3; publication date used for event index. Appeal not expenditure.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-002",
+    "event_date": "2015-03-08",
+    "publication_date": "2015-03-09",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Netanyahu says Israel won't cede land to Palestinians in current Middle East climate",
+    "summary": "AP reported Netanyahu's security rationale and Erekat's criticism.",
+    "url": "https://www.foxnews.com/world/netanyahu-says-israel-wont-cede-land-to-palestinians-in-current-middle-east-climate",
+    "notes": "Sunday March 8 remarks; publisher updated December 3, 2015.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-003",
+    "event_date": "2015-03-11",
+    "publication_date": "2015-03-19",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "Rafah health centre reopens [editorial label]",
+    "summary": "UNRWA reported reopening a reconstructed clinic supported by Gulf donors.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200245/",
+    "notes": "Agency report, not independent construction audit.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-004",
+    "event_date": "2015-03-12",
+    "publication_date": "2015-03-12",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "Gaza Situation Report (Issue No. 83)",
+    "summary": "UNRWA reported temporary reopening of Rafah after a long closure and continuing aid needs.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204406/",
+    "notes": "Agency operational report.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I139-012",
@@ -414,6 +466,19 @@
     "notes": "Molly Hunter; pre-results reporting.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I362-005",
+    "event_date": "2015-03-17",
+    "publication_date": "2015-03-17",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Polls open in Israeli election as PM Netanyahu seeks fourth term, rules out Palestinian state",
+    "summary": "AP described voting, domestic issues and Netanyahu's late campaign remarks.",
+    "url": "https://www.foxnews.com/world/polls-open-in-israeli-election-as-pm-netanyahu-seeks-fourth-term-rules-out-palestinian-state",
+    "notes": "Contemporary report; original unmodified snapshot not recovered.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I139-013",
@@ -507,6 +572,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I362-006",
+    "event_date": "2015-03-19",
+    "publication_date": "2015-03-19",
+    "source": "Fox News / AP",
+    "kind": "Analysis",
+    "title": "Analysis: More than just nationalism, many reasons led to victory for Netanyahu",
+    "summary": "AP assessed political fragmentation, campaigning and voter concerns.",
+    "url": "https://www.foxnews.com/world/analysis-more-than-just-nationalism-many-reasons-led-to-victory-for-netanyahu",
+    "notes": "Analysis, not independently established voter motives; updated December 7, 2015.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-007",
+    "event_date": "2015-03-19",
+    "publication_date": "2015-03-20",
+    "source": "Fox News",
+    "kind": "Broadcast transcript",
+    "title": "Israeli PM Netanyahu: Peace agreement must be negotiated, not imposed",
+    "summary": "Netanyahu discussed conditional peace and US-Israeli relations on The Kelly File.",
+    "url": "https://www.foxnews.com/transcript/israeli-pm-netanyahu-peace-agreement-must-be-negotiated-not-imposed",
+    "notes": "Rush transcript dated March 19 broadcast, published March 20; updated January 26, 2017.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I139-017",
     "event_date": "2015-03-20",
     "publication_date": "2015-03-20",
@@ -531,6 +622,19 @@
     "notes": "Announcement date; actual broadcast separately indexed March 22.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-008",
+    "event_date": "2015-03-20",
+    "publication_date": "2015-03-20",
+    "source": "White House",
+    "kind": "Transcript",
+    "title": "Press Briefing by Press Secretary Josh Earnest, 3/20/2015",
+    "summary": "Earnest said divergent campaign and post-election remarks raised doubts about commitment to two states.",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/03/20/press-briefing-press-secretary-josh-earnest-3202015",
+    "notes": "Official US position, not proof of private intent.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I139-019",
@@ -598,6 +702,19 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I362-009",
+    "event_date": "2015-03-31",
+    "publication_date": "2015-04-01",
+    "source": "United Nations",
+    "kind": "Meeting report",
+    "title": "UN Seminar on Assistance to the Palestinian People (Vienna, 31 March - 1 April 2015)",
+    "summary": "Seminar reviewed Gaza reconstruction and humanitarian conditions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205579/",
+    "notes": "Two-day meeting; catalogue publication April 1.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I14-008",
     "event_date": "2015-04-01",
     "publication_date": "2015-04-01",
@@ -624,6 +741,84 @@
     "status": "Indexed source text/metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I362-010",
+    "event_date": "2015-04-09",
+    "publication_date": "2015-04-09",
+    "source": "UN Secretary-General",
+    "kind": "Remarks",
+    "title": "Secretary-General's remarks on Yarmouk refugee camp [editorial label]",
+    "summary": "Ban Ki-moon urged an end to hostilities and protection of refugees in Syria.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199583/",
+    "notes": "Published excerpts; claims attributed to speaker.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-011",
+    "event_date": "2015-04-10",
+    "publication_date": "2015-04-10",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "PLO says it won't be drawn into battle to oust IS from embattled Palestinian camp in Syria",
+    "summary": "AP reported the PLO's stated opposition to military involvement in Yarmouk.",
+    "url": "https://www.foxnews.com/world/plo-says-it-wont-be-drawn-into-battle-to-oust-is-from-embattled-palestinian-camp-in-syria",
+    "notes": "Publisher updated December 8, 2015; does not establish conduct of every faction.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-012",
+    "event_date": "2015-04-13",
+    "publication_date": "2015-04-13",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Senior UN official calls on all sides to respect civilians in Syria's embattled Yarmouk camp",
+    "summary": "AP reported UNRWA's humanitarian diplomacy following a visit to displaced refugees.",
+    "url": "https://www.foxnews.com/world/senior-un-official-calls-on-all-sides-to-respect-civilians-in-syrias-embattled-yarmouk-camp.amp",
+    "notes": "Publisher updated December 11, 2015; visit occurred April 12.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-013",
+    "event_date": "2015-04-15",
+    "publication_date": "2015-04-15",
+    "source": "UNSCO",
+    "kind": "Statement",
+    "title": "Special Coordinator Mladenov meets Palestinian Prime Minister Hamdallah",
+    "summary": "Mladenov discussed PA responsibilities in Gaza, reconstruction and release of withheld revenue.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206129/",
+    "notes": "Official statement; commitments not implementation.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-014",
+    "event_date": "2015-04-18",
+    "publication_date": "2015-04-30",
+    "source": "UNSCO / UN archive",
+    "kind": "Statement",
+    "title": "Special Coordinator welcomes the release of Palestinian tax revenues",
+    "summary": "Mladenov welcomed an agreement permitting revenue transfers to resume.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204282/",
+    "notes": "Statement dated April 18; monthly bulletin publication April 30; retrospective UN report dates agreement April 17.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-015",
+    "event_date": "2015-04-20",
+    "publication_date": "2015-04-30",
+    "source": "UN Security Council",
+    "kind": "Press statement",
+    "title": "Security Council expresses concern about Yarmouk [editorial label]",
+    "summary": "Council called for humanitarian access and civilian protection in Syria.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204282/",
+    "notes": "SC/11865-PAL/2187; statement dated April 20, archived in monthly bulletin.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I140-002",
     "event_date": "2015-04-27",
     "publication_date": "2015-04-27",
@@ -648,6 +843,19 @@
     "notes": "Same inquiry as preceding record, not independent corroboration.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text/metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I362-016",
+    "event_date": "2015-04-29",
+    "publication_date": "2015-04-29",
+    "source": "UN Secretary-General",
+    "kind": "Statement",
+    "title": "Secretary-General condemns bombardment of Yarmouk camp in Syria",
+    "summary": "Ban condemned bombardment on April 28 and called on all parties to protect civilians.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194962/",
+    "notes": "Official statement; underlying incident evidence not independently audited.",
+    "language": "English published text or translation",
+    "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I140-004",
