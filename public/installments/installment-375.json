@@ -1,0 +1,283 @@
+{
+  "edition": "3.76",
+  "parent": "3.75",
+  "scope": "March–April 2017 chronological gap fill",
+  "records": [
+    {
+      "event_date": "2017-03-15",
+      "publication_date": "2017-03-15",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Report: Israel has established 'apartheid regime'",
+      "summary": "AP reported ESCWA authors’ apartheid conclusion and objections from Israel and the UN spokesman.",
+      "url": "https://www.foxnews.com/world/report-israel-has-established-apartheid-regime",
+      "notes": "Indexed publisher text; updated March 17; direct retrieval failed.",
+      "id": "I375-001",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-03-17",
+      "publication_date": "2017-03-17",
+      "source": "Reuters / Ynet",
+      "kind": "News report",
+      "title": "Head of UN’s ESCWA resigns over report on \"apartheid\" Israel",
+      "summary": "Reuters reported Rima Khalaf’s resignation following the request to remove the report.",
+      "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4936865%2C00.html",
+      "notes": "Syndicated Reuters dispatch; not the original wire archive.",
+      "id": "I375-002",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-03-19",
+      "publication_date": "2017-03-19",
+      "source": "Richard Falk",
+      "kind": "Author reproduction",
+      "title": "UN Sponsored Report on Israel’s Responsibility for Apartheid in relation to the Palestinian People",
+      "summary": "Co-author reproduced the report following its withdrawal, identifying it as independent commissioned scholarship.",
+      "url": "https://richardfalk.org/2017/03/",
+      "notes": "Author-maintained archive; original release March 15; not a judicial finding.",
+      "id": "I375-003",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-03-26",
+      "publication_date": "2017-03-26",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "With eye toward Trump, Arab leaders to seek consensus",
+      "summary": "AP previewed the March 29 Arab summit and Jordan’s prioritization of Palestinian statehood.",
+      "url": "https://www.foxnews.com/world/with-eye-toward-trump-arab-leaders-to-seek-consensus",
+      "notes": "Publisher index text; updated March 27; preview not summit outcome.",
+      "id": "I375-004",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-17",
+      "publication_date": "2017-04-17",
+      "source": "Fox News",
+      "kind": "Publisher catalogue lead",
+      "title": "Hundreds of Palestinians held by Israel launch hunger strike",
+      "summary": "Fox daily sitemap lists the hunger-strike headline; OHCHR later confirms the start date.",
+      "url": "https://www.foxnews.com/html-sitemap/2017/april/17",
+      "notes": "Catalogue label only; article retrieval failed; corroboration https://www.un.org/unispal/document/high-commissioner-zeid-urges-israel-to-respect-human-rights-of-detainees-ohchr-press-release/",
+      "id": "I375-005",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-17",
+      "publication_date": "2017-04-21",
+      "source": "OCHA / UNISPAL",
+      "kind": "Humanitarian update",
+      "title": "Shutdown of Gaza’s Power Plant Jeopardizes Delivery of Basic Services",
+      "summary": "OCHA attributed the shutdown to depleted fuel and lack of funds, compounded by Egyptian supply malfunction.",
+      "url": "https://www.un.org/unispal/document/shutdown-of-gazas-power-plant-jeopardizes-delivery-of-basic-services-ocha-flash-update/",
+      "notes": "April 27 OCHA release gives April 16 instead; exact date unresolved.",
+      "id": "I375-006",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-19",
+      "publication_date": "2017-04-19",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Trump to meet Palestinian President Mahmoud Abbas on May 3",
+      "summary": "AP reported the White House announcement of the forthcoming meeting.",
+      "url": "https://www.foxnews.com/politics/trump-to-meet-palestinian-president-mahmoud-abbas-on-may-3",
+      "notes": "Indexed publisher text; same-day update; announcement only.",
+      "id": "I375-007",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-20",
+      "publication_date": "2017-04-20",
+      "source": "UN Security Council / UNISPAL",
+      "kind": "Meeting catalogue",
+      "title": "Special Coordinator Mladenov Briefs Security Council on the Situation in the Middle East, Including the Palestinian Question, Open Debate – Verbatim Record (S/PV.7929)",
+      "summary": "Official catalogue lists quarterly debate and three video parts.",
+      "url": "https://www.un.org/unispal/document/special-coordinator-mladenov-briefs-security-council-on-the-situation-in-the-middle-east-including-the-palestinian-question-open-debate-verbatim-record-spv-7929/",
+      "notes": "Catalogue checked; full transcript and video not independently audited.",
+      "id": "I375-008",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-21",
+      "publication_date": "2017-04-21",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "Hunger strike puts jailed Palestinian in spotlight",
+      "summary": "AP examined Barghouti’s political standing in the context of the prison protest.",
+      "url": "https://www.foxnews.com/world/hunger-strike-puts-jailed-palestinian-in-spotlight",
+      "notes": "Indexed publisher text; same-day update; political assessment attributed.",
+      "id": "I375-009",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-21",
+      "publication_date": "2017-04-21",
+      "source": "Fox News",
+      "kind": "Rush transcript",
+      "title": "Netanyahu calls on Palestinian leaders to confront terrorism",
+      "summary": "Netanyahu presented conditions for peace, including ending payments he characterized as rewarding terrorism.",
+      "url": "https://www.foxnews.com/transcript/netanyahu-calls-on-palestinian-leaders-to-confront-terrorism",
+      "notes": "Opened rush transcript; publisher updated April 22; claims not independently established.",
+      "id": "I375-010",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-27",
+      "publication_date": "2017-04-27",
+      "source": "OCHA / UNISPAL",
+      "kind": "Press release",
+      "title": "UN Coordinator Releases Emergency Funding for Fuel for Hospitals in Gaza",
+      "summary": "OCHA announced $500,000 for emergency fuel to sustain medical services.",
+      "url": "https://www.un.org/unispal/document/un-coordinator-releases-emergency-funding-for-fuel-for-hospitals-in-gaza-ocha-press-release/",
+      "notes": "Announcement not proof of disbursement; dates shutdown April 16, unlike April 21 update.",
+      "id": "I375-011",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-28",
+      "publication_date": "2017-04-28",
+      "source": "Fox News / AP",
+      "kind": "News report",
+      "title": "'Apartheid' furor comes amid 50 years of Israeli occupation",
+      "summary": "AP revisited the ESCWA dispute, interviewing Khalaf and describing Israeli objections.",
+      "url": "https://www.foxnews.com/world/apartheid-furor-comes-amid-50-years-of-israeli-occupation",
+      "notes": "Indexed publisher text; same-day update; interview April 19.",
+      "id": "I375-012",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2017-04-30",
+      "publication_date": "2017-05-17",
+      "source": "OCHA / UNISPAL",
+      "kind": "Period-end statistics",
+      "title": "Gaza Crossings’ Operations Status: OCHA Monthly Update (April 2017)",
+      "summary": "Monthly crossing statistics record reduced Erez movements and zero Rafah passenger crossings.",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_april_2017.pdf",
+      "notes": "Period-end index, not an event on April 30; PDF created May 7, catalogue May 17; screenshots failed.",
+      "id": "I375-013",
+      "language": "English (published text or translation)",
+      "status": "Source catalogue or indexed text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-386",
+        "title": "Gaza Crossings’ Operations Status — April 2017",
+        "period": "April 2017",
+        "created": "2017-05-07",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_april_2017.pdf",
+        "classification": "Contemporary thematic cartography; PDF text checked, screenshots failed",
+        "summary": "Legend distinguishes armistice line, international boundary and crossing locations. Erez crossings into Israel: March 7,052; April 5,311. Rafah both directions: March 4,191; April zero. The report also identifies temporary Hamas checkpoint restrictions and Israeli permit requirements.",
+        "uncertainty": "Visual verification pending; movement counts are not unique people; no ownership or sovereignty determination. Internal PDF title refers to March.",
+        "rights": "Link only; reproduction permission unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-532",
+        "title": "OCHA — Gaza power plant shutdown",
+        "date": "2017-04-21",
+        "source": "OCHA / UNISPAL",
+        "url": "https://www.un.org/unispal/document/shutdown-of-gazas-power-plant-jeopardizes-delivery-of-basic-services-ocha-flash-update/",
+        "classification": "Published institutional statement; not oral testimony",
+        "quote": "unable to replenish them due to a shortage of funds",
+        "language": "English (published version; Arabic version linked)",
+        "summary": "Explains depletion of fuel reserves at Gaza’s power plant. Egyptian electricity supply also interrupted by technical malfunction.",
+        "uncertainty": "April 16/17 shutdown-date discrepancy; financial and operational records not independently recovered."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-539",
+        "title": "Nickolay Mladenov (UNSCO) on the situation in the Middle East (including the Palestinian question) - Security Council, 7908th meeting",
+        "date": "2017-03-24",
+        "publication_date": "Unknown (catalogue production date March 24)",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1l/k1las36y5q",
+        "classification": "Institutional audiovisual catalogue indexed; direct page retrieval failed",
+        "summary": "Briefing by UN Special Coordinator; catalogue duration and audio language checked.",
+        "duration": "00:19:07",
+        "language": "English (catalogue)",
+        "rights": "Link only; reuse not verified.",
+        "uncertainty": "Playback, completeness and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-758",
+        "title": "ESCWA apartheid report — authors’ conclusions versus institutional endorsement",
+        "date": "2017-03-15",
+        "url": "https://richardfalk.org/2017/03/",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Falk and Tilley assessed Israeli policies across four Palestinian populations against international apartheid law. Israel rejected their analysis; the UN spokesman said it was not the Secretary-General’s view and had not been coordinated with the Secretariat. Withdrawal and resignation are documented; neither the report nor its withdrawal is a judicial ruling. Test legal elements and evidence separately for each population, including security rationale, citizenship, rights, intent and actual practice.",
+        "support": "https://richardfalk.org/2017/03/ ; https://www.palquest.org/en/node/24751",
+        "counterevidence": "https://www.foxnews.com/world/report-israel-has-established-apartheid-regime ; https://www.ynetnews.com/articles/0%2C7340%2CL-4936865%2C00.html ; https://www.foxnews.com/world/apartheid-furor-comes-amid-50-years-of-israeli-occupation",
+        "uncertainty": "Original ESCWA server copy unavailable; legal elements, underlying evidence and competing legal analyses need full audit.",
+        "timeline": [
+          {
+            "date": "2017-03-15",
+            "detail": "Commissioned report released",
+            "url": "https://www.foxnews.com/world/report-israel-has-established-apartheid-regime"
+          },
+          {
+            "date": "2017-03-17",
+            "detail": "Withdrawal and resignation reported",
+            "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4936865%2C00.html"
+          },
+          {
+            "date": "2017-03-19",
+            "detail": "Co-author republishes report",
+            "url": "https://richardfalk.org/2017/03/"
+          }
+        ]
+      },
+      {
+        "id": "CASE-759",
+        "title": "Gaza electricity crisis — internal fiscal dispute, supply interruption and external restrictions",
+        "date": "2017-04-17",
+        "url": "https://www.un.org/unispal/document/shutdown-of-gazas-power-plant-jeopardizes-delivery-of-basic-services-ocha-flash-update/",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "OCHA attributed power-plant closure to fuel exhaustion and lack of funds. Palestinian fiscal disputes, Egypt’s technical supply failure and Israel’s longstanding import restrictions contributed to distinct aspects of the crisis. OCHA announced emergency fuel support for hospitals. Assess causation, responsibilities and implementation separately; no exclusive causal verdict.",
+        "support": "https://www.un.org/unispal/document/shutdown-of-gazas-power-plant-jeopardizes-delivery-of-basic-services-ocha-flash-update/ ; https://www.un.org/unispal/document/un-coordinator-releases-emergency-funding-for-fuel-for-hospitals-in-gaza-ocha-press-release/",
+        "counterevidence": "https://www.foxnews.com/world/egypt-sends-fuel-to-power-starved-gaza-undercuts-abbas",
+        "uncertainty": "OCHA sources disagree on April 16 versus 17; signed payment arrangements, invoices, grid logs and fuel deliveries not independently verified.",
+        "timeline": [
+          {
+            "date": "2017-04-17",
+            "detail": "Shutdown date in April 21 OCHA update",
+            "url": "https://www.un.org/unispal/document/shutdown-of-gazas-power-plant-jeopardizes-delivery-of-basic-services-ocha-flash-update/"
+          },
+          {
+            "date": "2017-04-20",
+            "detail": "Egyptian supply interruption reported",
+            "url": "https://www.un.org/unispal/document/shutdown-of-gazas-power-plant-jeopardizes-delivery-of-basic-services-ocha-flash-update/"
+          },
+          {
+            "date": "2017-04-27",
+            "detail": "Emergency funds announced; alternative April 16 shutdown date",
+            "url": "https://www.un.org/unispal/document/un-coordinator-releases-emergency-funding-for-fuel-for-hospitals-in-gaza-ocha-press-release/"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "March–April 2017 gap fill: NBC and CNN robots restrictions; ABC search no usable results. Fox/AP indexed texts, one rush transcript and one sitemap lead; not exhaustive. ESCWA author reproduction not an official server copy. OCHA screenshot attempts failed. April 16/17 shutdown discrepancy documented. No media playback or final printable edition."
+  ]
+}
