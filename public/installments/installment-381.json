@@ -1,0 +1,299 @@
+{
+  "edition": "3.82",
+  "parent": "3.81",
+  "scope": "March–April 2018 gap-filling",
+  "records": [
+    {
+      "id": "I381-001",
+      "event_date": "2018-03-13",
+      "publication_date": "2018-03-13",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Explosion strikes Palestinian PM's convoy in Gaza",
+      "url": "https://www.foxnews.com/world/explosion-strikes-palestinian-pms-convoy-in-gaza",
+      "summary": "Hamdallah survived an attack during a visit to inaugurate wastewater infrastructure.",
+      "notes": "Palestinian Authority accusations of responsibility were not proof of perpetrator identity.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-002",
+      "event_date": "2018-03-13",
+      "publication_date": "2018-03-13",
+      "source": "WAFA",
+      "kind": "Official statement report",
+      "title": "Presidency condemns attack on prime minister’s convoy in Gaza",
+      "url": "https://english.wafa.ps/Pages/Details/93167",
+      "summary": "Palestinian presidency attributed responsibility to Hamas as Gaza’s governing authority.",
+      "notes": "Intelligence chief cautioned against premature identification of perpetrators; original Arabic statement pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-003",
+      "event_date": "2018-03-30",
+      "publication_date": "2018-03-30",
+      "source": "United Nations",
+      "kind": "Meeting press summary",
+      "title": "Security Council Members Condemn Killing of Palestinian Civilians in Clashes at Israel-Gaza Border after Peaceful Protest Turned Violent – Press Release",
+      "url": "https://www.un.org/unispal/document/security-council-members-condemn-killing-of-palestinian-civilians-in-clashes-at-israel-gaza-border-after-peaceful-protest-turned-violent-press-release/",
+      "summary": "Emergency Security Council meeting considered violence during the first major demonstrations.",
+      "notes": "Press summary is not a collective binding Council resolution; separate verbatim record S/PV.8219.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-004",
+      "event_date": "2018-04-02",
+      "publication_date": "2018-04-02",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Palestinian dies of wounds, bringing Gaza death toll to 18",
+      "url": "https://www.foxnews.com/world/palestinian-dies-of-wounds-bringing-gaza-death-toll-to-18",
+      "summary": "AP reported a subsequent death attributed to injuries during demonstrations and competing accounts of use of force.",
+      "notes": "Headline reflects a provisional contemporary tally attributed to the Gaza health ministry; not independently audited.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-005",
+      "event_date": "2018-04-05",
+      "publication_date": "2018-04-05",
+      "source": "UNSCO / UN archive",
+      "kind": "Official statement",
+      "title": "Statement by UN Special Coordinator Mladenov on the Situation in Gaza",
+      "url": "https://www.un.org/unispal/en/document/statement-by-un-special-coordinator-mladenov-on-the-situation-in-gaza",
+      "summary": "Mladenov urged restraint, peaceful demonstrations and protection of civilians.",
+      "notes": "Published text; oral delivery not established.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-006",
+      "event_date": "2018-04-07",
+      "publication_date": "2018-04-07",
+      "source": "NBC News / Euronews / Reuters / AP",
+      "kind": "Syndicated news article",
+      "title": "Ten Palestinians, including journalist, killed in Gaza protests",
+      "url": "https://www.euronews.com/2018/04/07/ten-palestinians-killed-israeli-fire-latest-gaza-protests-officials-say-n863596",
+      "summary": "Euronews credited NBC News journalists and wire services in coverage of the demonstrations and Yaser Murtaja’s death.",
+      "notes": "Syndication, not original NBC URL or broadcast; provisional figures attributed to Gaza health ministry.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-007",
+      "event_date": "2018-04-09",
+      "publication_date": "2018-04-09",
+      "source": "Committee to Protect Journalists",
+      "kind": "Advocacy statement",
+      "title": "CPJ calls on Israel to hold killers of Yaser Murtaja to account",
+      "url": "https://cpj.org/2018/04/cpj-calls-on-israel-to-hold-killers-of-yaser-murta/",
+      "summary": "CPJ demanded an investigation and recorded competing accounts of the journalist’s death.",
+      "notes": "Witness testimony, advocacy and military statements are distinguished; no individual judicial finding.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-008",
+      "event_date": "2018-04-13",
+      "publication_date": "2018-04-13",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Palestinians stream to Gaza tent camps for mass protests",
+      "url": "https://www.foxnews.com/world/palestinians-stream-to-gaza-tent-camps-for-mass-protests",
+      "summary": "AP reported demonstrations over refugee return and restrictions on Gaza, with both Hamas involvement and civilian grievances.",
+      "notes": "Organizational responsibility is not evidence that every participant engaged in violence.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-009",
+      "event_date": "2018-04-19",
+      "publication_date": "2018-04-19",
+      "source": "Committee to Protect Journalists",
+      "kind": "Open letter",
+      "title": "Israel must review IDF policy on protests, journalists after Gaza killing",
+      "url": "https://cpj.org/2018/04/israel-must-review-idf-policy-on-protests-journali/",
+      "summary": "CPJ addressed Netanyahu requesting review of policy and an investigation into the shooting of journalists.",
+      "notes": "Advocacy letter, not a court finding.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-010",
+      "event_date": "2018-04-20",
+      "publication_date": "2018-04-20",
+      "source": "ABC News",
+      "kind": "News photo report",
+      "title": "Palestinians stage protests along border with Israel",
+      "url": "https://abcnews.com/amp/International/palestinians-stage-protests-border-israel/story?id=54620577",
+      "summary": "James Okungu’s report documents demonstrations, refugee demands and clashes.",
+      "notes": "AP contributed; photographs and original broadcasts not independently audited.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-011",
+      "event_date": "2018-04-26",
+      "publication_date": "2018-04-26",
+      "source": "Fox News / AP",
+      "kind": "News analysis",
+      "title": "Gaza's Hamas embraces 'non-violence' _ opportunism or shift?",
+      "url": "https://www.foxnews.com/world/gazas-hamas-embraces-non-violence-_-opportunism-or-shift.amp",
+      "summary": "AP described a grassroots protest initiative subsequently embraced by Hamas and examined its strategic significance.",
+      "notes": "Analysis and attributed motives; no proof of permanent policy change.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-012",
+      "event_date": "2018-04-26",
+      "publication_date": "2018-04-26",
+      "source": "United Nations",
+      "kind": "Meeting press summary",
+      "title": "Amid Rising Tensions, Potentially Explosive Miscalculations, Everyone in Middle East Must “Step Away from the Brink”, Regional Coordinator Tells Security Council – Press Release",
+      "url": "https://www.un.org/unispal/document/security-council-open-debate-on-the-situation-in-the-middle-east-press-release/",
+      "summary": "Security Council debated regional tensions and the Gaza demonstrations.",
+      "notes": "SC/13318, meeting 8244; press summary distinct from verbatim record.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-013",
+      "event_date": "2018-04-30",
+      "publication_date": "2018-04-30",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israel's live fire use in Gaza protests in first legal test",
+      "url": "https://www.foxnews.com/world/israels-live-fire-use-in-gaza-protests-in-first-legal-test",
+      "summary": "AP described a court challenge to Israeli use-of-force rules and the competing legal frameworks proposed by petitioners and the military.",
+      "notes": "Petition arguments, not adjudicated facts; later judgment dated May 24.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I381-014",
+      "event_date": "2018-04-30",
+      "publication_date": "2018-05-14",
+      "source": "OCHA",
+      "kind": "Monthly report",
+      "title": "Gaza Crossings’ Operations Status: Monthly update - April 2018",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_april_2018.pdf",
+      "summary": "Monthly crossing and trade figures for April, published in May.",
+      "notes": "Period-end indexing; both PDF pages visually checked. Creation May 12, catalogue May 14. Internal title refers to March 2017.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-392",
+        "title": "Gaza Crossings’ Operations Status — April 2018",
+        "period": "April 2018",
+        "created": "2018-05-12",
+        "publication_date": "2018-05-14",
+        "source": "OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_april_2018.pdf",
+        "classification": "Contemporary thematic administrative map; both PDF pages visually verified",
+        "summary": "Legend differentiates armistice line, international boundary and crossing status. April: 7,411 Erez movements, 4,902 Rafah movements, 283 outbound truckloads, 9,288 inbound excluding fuel. 2017 Erez monthly average is 6,900 and February 2018 is 7,395 in the visible chart; indexed extraction differs.",
+        "uncertainty": "Movements not unique people. Internal title refers to March 2017. Not evidence of sovereign title or individual ownership. Underlying counts not independently audited.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-538",
+        "title": "Tayé-Brook Zerihoun — assessment of Gaza demonstrations",
+        "date": "2018-03-30",
+        "source": "UN DPPA",
+        "url": "https://dppa.un.org/en/node/78627",
+        "classification": "Official published English briefing; attributed preliminary assessment",
+        "quote": "Reports indicate that most of the demonstrators stayed well away from the border fence",
+        "language": "English published original",
+        "summary": "The briefing also reported violence by some participants; it did not classify every participant identically.",
+        "uncertainty": "Information explicitly attributed to reports; oral alignment, individual conduct and underlying records not audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-545",
+        "title": "Security Council meeting 8219 — Gaza demonstrations",
+        "date": "2018-03-30",
+        "publication_date": "2018-03-30",
+        "source": "United Nations Security Council",
+        "url": "https://www.un.org/unispal/document/asg-for-political-affairs-briefing-to-security-council-on-march-of-return-in-gaza-debate-verbatim-record/",
+        "classification": "Institutional webcast and provisional verbatim record catalogue",
+        "summary": "Catalogue lists embedded video and S/PV.8219 in six languages; emergency debate includes UN briefing and member-state positions.",
+        "duration": "Unverified",
+        "language": "Multilingual record; audio tracks unverified",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Catalogue checked; media upload timestamp, duration, playback, completeness and oral alignment not established."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-770",
+        "title": "Great March of Return — protest character and legal framework",
+        "date": "2018-04-30",
+        "url": "https://www.foxnews.com/world/israels-live-fire-use-in-gaza-protests-in-first-legal-test",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "The demonstrations involved civilian participation, refugee claims, Hamas involvement and some violence. Assess individual conduct and applicable legal framework rather than equating all protesters with armed groups or treating all gatherings as uniformly peaceful. A later Israeli court dismissed petitions; a later UN inquiry reached critical findings under international human rights and humanitarian law. Neither determines every individual incident.",
+        "support": "https://www.ohchr.org/sites/default/files/HRBodies/HRC/RegularSessions/Session40/Documents/A_HRC_40_74_CRP2.pdf",
+        "counterevidence": "https://www.idf.il/en/mini-sites/qa-concerning-the-violent-riots-and-attacks-occurring-on-the-border-between-gaza-and-israel-during-2018-9/the-gaza-border-events-legal-aspects/",
+        "uncertainty": "UN inquiry indexed text only; Israeli court original judgment and full evidentiary record not audited. Israeli legal analysis distinguishes aspects of the judges’ reasoning: https://en.idi.org.il/articles/23583",
+        "timeline": [
+          {
+            "date": "2018-03-30",
+            "detail": "UN emergency briefing",
+            "url": "https://dppa.un.org/en/node/78627"
+          },
+          {
+            "date": "2018-04-30",
+            "detail": "Legal challenge reported",
+            "url": "https://www.foxnews.com/world/israels-live-fire-use-in-gaza-protests-in-first-legal-test"
+          },
+          {
+            "date": "2018-05-24",
+            "detail": "Israeli Supreme Court dismisses petitions; later analysis",
+            "url": "https://en.idi.org.il/articles/23583"
+          },
+          {
+            "date": "2019-03-18",
+            "detail": "UN commission detailed findings; retrospective",
+            "url": "https://www.ohchr.org/sites/default/files/HRBodies/HRC/RegularSessions/Session40/Documents/A_HRC_40_74_CRP2.pdf"
+          }
+        ]
+      },
+      {
+        "id": "CASE-771",
+        "title": "Hamdallah convoy attack — attribution versus governance responsibility",
+        "date": "2018-03-13",
+        "url": "https://www.foxnews.com/world/explosion-strikes-palestinian-pms-convoy-in-gaza",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Attack during Gaza wastewater project visit threatened reconciliation. Palestinian presidency held Hamas responsible, while intelligence chief cautioned against premature attribution. Territorial administrative authority, security responsibility and direct perpetration are different propositions.",
+        "support": "https://english.wafa.ps/Pages/Details/93167",
+        "counterevidence": "https://www.ksl.com/article/news/world/the-latest-palestinian-pm-unharmed-in-gaza-bombing/46279181",
+        "uncertainty": "Original investigative and judicial records, Arabic source statement and individual attribution outstanding.",
+        "timeline": [
+          {
+            "date": "2018-03-13",
+            "detail": "Contemporary AP account and PA statement",
+            "url": "https://www.foxnews.com/world/explosion-strikes-palestinian-pms-convoy-in-gaza"
+          },
+          {
+            "date": "2018-03-13",
+            "detail": "Presidential statement and intelligence chief qualification",
+            "url": "https://english.wafa.ps/Pages/Details/93167"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "March–April 2018 selective gap fill; no daily completion claim. NBC and CNN original domains blocked; NBC syndication through Euronews found, ABC publisher page checked.",
+    "OCHA April PDF both pages visually checked; indexed chart values differ from rendered chart. UN commission later detailed report indexed text only; direct PDF retrieval failed. No original judicial file, audiovisual playback or Arabic alignment.",
+    "No Dropbox transfer; source materialization failed and connector requires injected file parameter."
+  ]
+}
