@@ -988,6 +988,19 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2016-07-11",
+    "publication_date": "2016-07-11",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel puts Palestinians on defensive over 'martyrs' fund'",
+    "url": "https://www.foxnews.com/world/israel-puts-palestinians-on-defensive-over-martyrs-fund",
+    "summary": "AP examined Israeli objections to Palestinian payments to families of people killed in the conflict, including perpetrators of attacks.",
+    "notes": "Same-day update; exact eligibility rules and underlying payment records not audited.",
+    "id": "I371-001",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I145-004",
     "event_date": "2016-07-12",
     "publication_date": "2016-07-12",
@@ -1053,6 +1066,19 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2016-07-25",
+    "publication_date": "2016-08-29",
+    "source": "UN DPPA",
+    "kind": "Retrospective briefing",
+    "title": "Palestinian parties sign electoral code of conduct (editorial label)",
+    "url": "https://dppa.un.org/ar/speeches-and-statements/security-council-briefing-on-the-situation-in-the-middle-east-10",
+    "summary": "Mladenov reported that political parties agreed to a code for the intended October local elections.",
+    "notes": "Event date reported retrospectively; signed code not retrieved. Election was not held as originally scheduled.",
+    "id": "I371-002",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2016-08-04",
     "publication_date": "2016-08-04",
     "source": "Fox News / AP",
@@ -1075,6 +1101,19 @@
     "url": "https://www.wvi.org/pressrelease/statement-charges-against-world-vision-staff",
     "notes": "Institutional response; not independent proof of innocence or guilt.",
     "id": "I370-006",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2016-08-05",
+    "publication_date": "2016-08-05",
+    "source": "Reuters / Investing.com",
+    "kind": "News article",
+    "title": "Australia suspends World Vision aid over Hamas funding accusations",
+    "url": "https://au.investing.com/news/world-news/australia-suspends-world-vision-aid-over-hamas-funding-accusations-37513",
+    "summary": "Australia suspended further funding pending investigation of Israeli allegations against a Gaza aid manager.",
+    "notes": "Suspension is not proof of diversion. Subsequent conviction and audit dispute in CASE-749.",
+    "id": "I371-003",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
@@ -1105,6 +1144,58 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2016-08-09",
+    "publication_date": "2016-08-09",
+    "source": "UNDP / UNISPAL",
+    "kind": "Official statement",
+    "title": "UNDP concerned by Israeli allegations regarding a UNDP contractor",
+    "url": "https://www.un.org/unispal/document/auto-insert-205873/",
+    "summary": "UNDP said it was investigating allegations against contractor Waheed Al Bursh and stressed due process.",
+    "notes": "Agency response distinct from indictment; see CASE-750 for later outcome.",
+    "id": "I371-004",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2016-08-16",
+    "publication_date": "2016-08-16",
+    "source": "OCHA",
+    "kind": "Map / thematic report",
+    "title": "Gaza Strip Access and movement - August 2016",
+    "url": "https://www.ochaopt.org/content/gaza-strip-access-and-movement-august-2016",
+    "summary": "OCHA published an A0 map of access, infrastructure and restrictions.",
+    "notes": "Map date not date of every underlying statistic; PDF visually inspected. See MAP-382.",
+    "id": "I371-005",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2016-08-17",
+    "publication_date": "2016-08-17",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "Gaza situation report 157",
+    "url": "https://www.unrwa.org/newsroom/emergency-reports/gaza-situation-report-157",
+    "summary": "Agency reported a youth environmental awareness initiative during August 7–14.",
+    "notes": "Report publication date used as index; participation figures not independently audited.",
+    "id": "I371-006",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2016-08-21",
+    "publication_date": "2016-08-21",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian rocket strikes Israeli town near Gaza",
+    "url": "https://www.foxnews.com/world/palestinian-rocket-strikes-israeli-town-near-gaza",
+    "summary": "AP reported a projectile landing in southern Israel and a subsequent Israeli military response.",
+    "notes": "Same-day updated article; military statements attributed. OCHA later reported injuries in Gaza.",
+    "id": "I371-007",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2016-08-22",
     "publication_date": "2016-08-22",
     "source": "Fox News / AP",
@@ -1127,6 +1218,45 @@
     "url": "https://pcpsr.org/en/node/660",
     "notes": "June fieldwork; 1,270 Palestinian and 1,184 Israeli adults; reported margins of error 3 percentage points each.",
     "id": "I370-010",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2016-08-22",
+    "publication_date": "",
+    "source": "OCHA",
+    "kind": "Period-end report",
+    "title": "Protection of Civilians Weekly Report | 16 - 22 August 2016",
+    "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/protection-civilians-weekly-report-16-22-august-2016",
+    "summary": "OCHA reported Israeli–Palestinian violence, intra-Palestinian clashes and demolition-related displacement.",
+    "notes": "Index uses reporting period end; publication date not established. Incident counts not independently audited.",
+    "id": "I371-008",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2016-08-24",
+    "publication_date": "2016-08-24",
+    "source": "UNRWA",
+    "kind": "Audiovisual catalogue",
+    "title": "UNRWA introduces e-cards for social safety net programme beneficiaries in the West Bank",
+    "url": "https://www.unrwa.org/newsroom/videos/unrwa-introduces-e-cards-social-safety-net-programme-beneficiaries-west-bank",
+    "summary": "Agency described a change from in-kind food distribution to electronic vouchers for eligible refugees.",
+    "notes": "Publication date; filming date, runtime, transcript, playback and reuse unverified.",
+    "id": "I371-009",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2016-08-25",
+    "publication_date": "2016-08-25",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "Gaza situation report 158",
+    "url": "https://www.unrwa.org/news-reports/gaza-situation-report-158",
+    "summary": "Agency described student writing workshops and a closing ceremony on August 17 for summer cultural activities.",
+    "notes": "Reporting period August 16–23; agency account, not independent outcome evaluation.",
+    "id": "I371-010",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
