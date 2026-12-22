@@ -1,0 +1,317 @@
+{
+  "edition": "3.87",
+  "parent": "3.86",
+  "scope": "January–February 2019 gap-filling",
+  "records": [
+    {
+      "id": "I386-001",
+      "event_date": "2019-01-04",
+      "publication_date": "2019-01-04",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Masked gunmen raid Palestinian TV studios in Gaza",
+      "summary": "PA broadcaster reported damage to its studios; Hamas-administered interior ministry announced an investigation.",
+      "url": "https://www.foxnews.com/world/masked-gunmen-raid-palestinian-tv-studios-in-gaza",
+      "notes": "Perpetrator identity not established.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-002",
+      "event_date": "2019-01-06",
+      "publication_date": "2019-01-06",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Fatah withdraws officers from Gaza-Egypt crossing",
+      "summary": "PA announced withdrawal of personnel from Rafah amid disputes with Hamas.",
+      "url": "https://www.foxnews.com/world/fatah-withdraws-officers-from-gaza-egypt-crossing",
+      "notes": "Announcement date; OCHA dates actual withdrawal January 7.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-003",
+      "event_date": "2019-01-07",
+      "publication_date": "",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Protection of Civilians Report | 1 - 14 January 2019",
+      "summary": "OCHA reports PA withdrawal on January 7, with temporary restrictions on outbound passage at Rafah.",
+      "url": "https://www.ochaopt.org/content/protection-civilians-report-1-14-january-2019",
+      "notes": "Event-date index; report period January 1–14; precise publication date not confirmed.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-004",
+      "event_date": "2019-01-11",
+      "publication_date": "2019-01-11",
+      "source": "Polish and US governments",
+      "kind": "Joint statement",
+      "title": "Joint Statement on the Ministerial to Promote a Future of Peace and Security in the Middle East",
+      "summary": "Announced regional security meeting in Warsaw for February 13–14.",
+      "url": "https://www.gov.pl/web/diplomacy/joint-statement-on-the-ministerial-to-promote-a-future-of-peace-and-security-in-the-middle-east",
+      "notes": "",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-005",
+      "event_date": "2019-01-25",
+      "publication_date": "2019-01-25",
+      "source": "US State Department",
+      "kind": "Media note",
+      "title": "Details on the “Ministerial To Promote a Future of Peace and Security in the Middle East”",
+      "summary": "Outlined intended agenda including regional crises and civilian impacts.",
+      "url": "https://2017-2021.state.gov/details-on-the-ministerial-to-promote-a-future-of-peace-and-security-in-the-middle-east/",
+      "notes": "Announced agenda, not negotiated outcome.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-006",
+      "event_date": "2019-01-30",
+      "publication_date": "2019-01-30",
+      "source": "Reuters / Euronews",
+      "kind": "News article",
+      "title": "U.S. security aid to Palestinians to end Thursday, envoys seek workaround",
+      "summary": "Reuters reported expected cessation of security aid as PA declined funding over litigation exposure.",
+      "url": "https://www.euronews.com/2019/01/30/us-security-aid-to-palestinians-to-end-thursday-envoys-seek-workaround",
+      "notes": "Prospective report; not a disbursement audit.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-007",
+      "event_date": "2019-02-01",
+      "publication_date": "2019-02-01",
+      "source": "Reuters / VOA",
+      "kind": "News article",
+      "title": "USAID Stops Assistance in West Bank and Gaza, Official Says",
+      "summary": "A US official confirmed cessation of USAID assistance following the statutory deadline and PA decision.",
+      "url": "https://www.voanews.com/a/usaid-stops-assistance-in-west-bank-and-gaza-official-says/4768643.html",
+      "notes": "Attributed official statement; distinguish USAID, security aid and UNRWA streams.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-008",
+      "event_date": "2019-02-07",
+      "publication_date": "2019-02-07",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "US blocks Security Council criticism over Israel’s decision to remove observers from Biblical city of Hebron",
+      "summary": "Reported US opposition to a proposed Security Council press statement concerning TIPH.",
+      "url": "https://www.foxnews.com/world/us-blocks-security-council-criticism-over-israels-decision-to-kick-out-observers-from-biblical-city-of-hebron.amp",
+      "notes": "Press statement, not a formal resolution veto; original draft not obtained.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-009",
+      "event_date": "2019-02-08",
+      "publication_date": "2019-02-08",
+      "source": "Reuters / Ahram Online",
+      "kind": "News article",
+      "title": "Palestinian Mideast Poland meeting 'a discussion not negotiations': US official",
+      "summary": "US official said PA representatives had been invited; characterized meeting as discussion rather than negotiation.",
+      "url": "https://english.ahram.org.eg/NewsContent/2/0/325226/World/0/Palestinian-Mideast-Poland-meeting-a-discussion-no.aspx",
+      "notes": "Original invitation and delivery date unverified.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-010",
+      "event_date": "2019-02-09",
+      "publication_date": "2019-02-09",
+      "source": "Reuters / The Daily Star",
+      "kind": "News article",
+      "title": "Palestinians snub US invitation",
+      "summary": "Erekat publicly rejected attendance, citing US policy and noting recent Polish contact.",
+      "url": "https://www.thedailystar.net/us/news/palestinians-snub-us-invitation-1700008",
+      "notes": "Same Reuters reporting cycle as Feb 8; not independent corroboration. Publication-date index; statement Feb 8.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-011",
+      "event_date": "2019-02-13",
+      "publication_date": "2019-02-13",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "US, Poland launch Mideast conference despite uncertain aims",
+      "summary": "AP described widened regional agenda and uncertainty over outcomes.",
+      "url": "https://www.foxnews.com/world/us-poland-launch-mideast-conference-despite-uncertain-aims",
+      "notes": "",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-012",
+      "event_date": "2019-02-14",
+      "publication_date": "2019-02-14",
+      "source": "Polish and US governments",
+      "kind": "Joint statement",
+      "title": "Co-chairs’ Statement on the Ministerial to Promote a Future of Peace and Security in the Middle East",
+      "summary": "Co-chairs reported participation by representatives of 62 states and announced seven working groups.",
+      "url": "https://www.gov.pl/web/diplomacy/co-chairs-statement-on-the-ministerial-to-promote-a-future-of-peace-and-security-in-the-middle-east",
+      "notes": "Separate Polish release says 65 delegations; categories differ; attendance roster pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-013",
+      "event_date": "2019-02-17",
+      "publication_date": "2019-02-28",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Protection of Civilians Report | 12 - 25 February 2019",
+      "summary": "OCHA reported Hamas assumed Gaza-side administration of Kerem Shalom without interruption to goods movement.",
+      "url": "https://www.ochaopt.org/content/protection-civilians-report-12-25-february-2019",
+      "notes": "Event-date index, not change of sovereignty.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-014",
+      "event_date": "2019-02-26",
+      "publication_date": "2019-02-26",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Kushner remarks get cool reception from Israel, Palestinians",
+      "summary": "AP described responses to Kushner’s preliminary comments on proposed peace framework.",
+      "url": "https://www.foxnews.com/world/kushner-remarks-get-cool-reception-from-israel-palestinians",
+      "notes": "Plan not yet released; no final terms inferred.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-015",
+      "event_date": "2019-02-27",
+      "publication_date": "2019-02-27",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Palestinian Authority refuses tax revenues from Israel",
+      "summary": "PA rejected monthly transfer following Israeli decision to deduct funds associated with stipends.",
+      "url": "https://www.foxnews.com/world/palestinian-authority-refuses-tax-revenues-from-israel",
+      "notes": "Distinguish tax clearance revenues from foreign aid; recipient and deduction audits pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-016",
+      "event_date": "2019-02-28",
+      "publication_date": "2019-03-27",
+      "source": "OCHA",
+      "kind": "Monthly report / map",
+      "title": "Gaza Crossings’ Operations Status: OCHA Monthly Update (Feb. 2019)",
+      "summary": "OCHA recorded February Erez movements of 12,359 and Rafah movements of 8,548.",
+      "url": "https://www.un.org/unispal/document/gaza-crossings-operations-status-ocha-monthly-update-feb-2019/",
+      "notes": "Period-end index. PDF text retrieved, both screenshots failed; not visually verified.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I386-017",
+      "event_date": "2019-02-28",
+      "publication_date": "2019-02-28",
+      "source": "UN OHCHR",
+      "kind": "Commission report",
+      "title": "Report of the independent international commission of inquiry on the protests in the Occupied Palestinian Territory — A/HRC/40/74",
+      "summary": "Commission published findings using reasonable-grounds standard; Israel rejected the findings.",
+      "url": "https://www.palquest.org/en/historictext/34069/report-independent-international-commission-inquiry-protests-occupied-palestinian-territory",
+      "notes": "Full text reproduction; original PDF not audited. Related release already indexed; not independent corroboration.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-398",
+        "title": "Gaza Crossings’ Operations Status — February 2019",
+        "period": "February 2019",
+        "created": "2019-03-20; catalogue 2019-03-27",
+        "source": "OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_february_2019.pdf",
+        "classification": "Contemporary thematic administrative map; PDF text checked; visual verification failed",
+        "summary": "Erez movements 12,359; Rafah 8,548 (2,500 entries and 6,048 exits); Erez medical permit approvals 72% of 1,637 applications. Map legend distinguishes armistice declaration line, international boundary and crossing points.",
+        "uncertainty": "Both screenshot requests failed; stale internal title March 2017; movements not unique persons; no determination of sovereignty or ownership.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-543",
+        "title": "Santiago Canton — UN commission findings",
+        "date": "2019-02-28",
+        "source": "OHCHR press release",
+        "url": "https://wapsphp.test.ohchr.un-icc.cloud/en/press-releases/2019/02/no-justification-israel-shoot-protesters-live-ammunition?LangID=E&NewsID=24226",
+        "classification": "Attributed quotation, published English; not oral alignment",
+        "quote": "Some of those violations may constitute war crimes or crimes against humanity",
+        "language": "English institutional publication; delivery language unverified",
+        "summary": "Chair presented commission findings at reasonable-grounds standard and called for investigation.",
+        "uncertainty": "Not a judicial conviction; Israeli government rejected findings; original recording alignment pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-551",
+        "title": "Handover ceremony of the chairmanship of the Group of 77",
+        "date": "2019-01-15",
+        "publication_date": "2019-01-15 institutional catalogue; upload time unknown",
+        "source": "UNISPAL / UN Department of Public Information",
+        "url": "https://www.un.org/unispal/en/document/secretary-generals-remarks-at-handover-ceremony-of-the-chairmanship-of-the-group-of-77-excerpts",
+        "classification": "Institutional webcast catalogue: handover ceremony and separate remarks",
+        "summary": "Catalogue lists full ceremony and Secretary-General and General Assembly President remarks; speech text excerpts available.",
+        "duration": "Unverified",
+        "language": "Published English excerpts; original audio and interpretation tracks unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback and completeness not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-780",
+        "title": "US aid cessation — statutory jurisdiction versus culpability",
+        "date": "2019-02-01",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ253/html/PLAW-115publ253.htm",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Section 4 of the Anti-Terrorism Clarification Act of 2018 deemed acceptance of specified assistance after 120 days to constitute consent to personal jurisdiction in certain civil suits. Reuters reported PA declined assistance over litigation risk and USAID ceased operations. The law did not itself find the PA liable or prohibit all aid. Distinguish jurisdiction, liability, policy choices, and actual disbursements.",
+        "support": "https://www.euronews.com/2019/01/30/us-security-aid-to-palestinians-to-end-thursday-envoys-seek-workaround",
+        "counterevidence": "https://www.voanews.com/a/usaid-stops-assistance-in-west-bank-and-gaza-official-says/4768643.html",
+        "uncertainty": "Later statutory amendments and litigation outcomes require separate dated audit; exact transfers not established.",
+        "timeline": [
+          {
+            "date": "2018-10-03",
+            "detail": "ATCA enacted",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ253/html/PLAW-115publ253.htm"
+          },
+          {
+            "date": "2019-02-01",
+            "detail": "US official confirms cessation",
+            "url": "https://www.voanews.com/a/usaid-stops-assistance-in-west-bank-and-gaza-official-says/4768643.html"
+          }
+        ]
+      },
+      {
+        "id": "CASE-781",
+        "title": "Warsaw ministerial — rejected attendance versus rejected peace agreement",
+        "date": "2019-02-08",
+        "url": "https://english.ahram.org.eg/NewsContent/2/0/325226/World/0/Palestinian-Mideast-Poland-meeting-a-discussion-no.aspx",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "US official reported invitation and described conference as discussion, not negotiation. Erekat declined attendance, citing policy disagreements and recent Polish contact. Joint statement announced seven regional working groups. Refusal to attend does not establish rejection of a specified peace agreement that had not been released.",
+        "support": "https://www.thedailystar.net/us/news/palestinians-snub-us-invitation-1700008",
+        "counterevidence": "https://www.gov.pl/web/diplomacy/co-chairs-statement-on-the-ministerial-to-promote-a-future-of-peace-and-security-in-the-middle-east",
+        "uncertainty": "Original invitation, delivery dates and closed-session records pending; Reuters syndications not independent."
+      }
+    ]
+  },
+  "documentary_audit": {
+    "dropbox": "Five files listed; v18 materialization failed; source_file injection unavailable.",
+    "map": "Both screenshot requests failed; text only.",
+    "warsaw": "Reuters syndications are not independent; 62 states versus 65 delegations in Polish releases, roster pending.",
+    "commission": "Reasonable grounds, not convictions; prior Israeli rejection retained.",
+    "network": "NBC/CNN blocked, ABC no usable new record located."
+  }
+}
