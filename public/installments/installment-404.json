@@ -1,0 +1,304 @@
+{
+  "edition": "4.05",
+  "parent": "4.04",
+  "scope": "January–February 2022",
+  "records": [
+    {
+      "id": "I404-001",
+      "event_date": "2022-01-04",
+      "publication_date": "2022-01-04",
+      "source": "Associated Press (CityNews syndication)",
+      "kind": "News article",
+      "title": "Palestinian prisoner ends hunger strike in deal with Israel",
+      "summary": "Lawyer reports Hisham Abu Hawash ended his prolonged hunger strike following a release agreement.",
+      "url": "https://toronto.citynews.ca/2022/01/04/palestinian-prisoner-ends-hunger-strike-in-deal-with-israel/",
+      "notes": "Israeli confirmation absent at publication; WAFA initially gave February 26 as release date.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-002",
+      "event_date": "2022-01-04",
+      "publication_date": "2022-01-04",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "Palestinian prisoner ends hunger strike after reaching deal to end his administrative detention",
+      "summary": "Palestinian official agency attributes 141-day hunger strike and agreement to detainee affairs commission.",
+      "url": "https://english.wafa.ps/Pages/Details/127512",
+      "notes": "Attributed account; Arabic counterpart https://www.wafa.ps/pages/details/39104; Reuters independently reported family and official claims, not independent confirmation of agreement.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-003",
+      "event_date": "2022-01-12",
+      "publication_date": "2022-02-01",
+      "source": "US State Department",
+      "kind": "Retrospective event extract",
+      "title": "Death of Omar Assad after detention (archive label)",
+      "summary": "US statement confirms American citizen was found dead after detention by Israeli soldiers.",
+      "url": "https://2021-2025.state.gov/statement-on-israeli-defense-forces-report-on-death-of-omar-assad/",
+      "notes": "Event date distinct from statement date; no judicial finding of causation.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-004",
+      "event_date": "2022-01-19",
+      "publication_date": "2022-01-19",
+      "source": "UNSCO",
+      "kind": "Official briefing",
+      "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question (As delivered by SC Wennesland)",
+      "summary": "Special coordinator describes Palestinian Authority fiscal crisis, violence and deteriorating political conditions.",
+      "url": "https://unsco.unmissions.org/en/node/14253",
+      "notes": "Institutional written assessment; full underlying statistics and oral alignment pending.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-005",
+      "event_date": "2022-01-19",
+      "publication_date": "2022-01-19",
+      "source": "United Nations",
+      "kind": "Audiovisual catalogue",
+      "title": "Israel on Palestine/Israel - Security Council Media Stakeout (19 January 2022) | United Nations",
+      "summary": "UN catalogue identifies Israeli ambassador Gilad Erdan speaking to media following Security Council meeting.",
+      "url": "https://www.youtube.com/watch?v=-4q80iHuYGE",
+      "notes": "Informal media comments, not full meeting; playback and duration unverified.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-006",
+      "event_date": "2022-01-31",
+      "publication_date": "2022-01-31",
+      "source": "Israel Defense Forces",
+      "kind": "Official investigation summary",
+      "title": "Summary of the IDF Commanders’ Investigation regarding the death of Mr. Omar al-Majed Assad in the village of Jiljilya",
+      "summary": "Military disciplinary inquiry acknowledged failures in treatment and supervision; two commanders removed from posts and battalion commander reprimanded.",
+      "url": "https://www.idf.il/en/articles/2022/summary-of-the-idf-commanders-investigation-regarding-the-death-of-mr-omar-al-majed-assad-in-the-village-of-jiljilya/",
+      "notes": "Command inquiry distinct from criminal investigation; full file and autopsy outstanding.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-007",
+      "event_date": "2022-01-31",
+      "publication_date": "2022-01-31",
+      "source": "Associated Press (iNFOnews syndication)",
+      "kind": "News article",
+      "title": "Israel calls on Amnesty not to release apartheid report",
+      "summary": "Israel rejected Amnesty’s forthcoming conclusions, alleging bias and antisemitism.",
+      "url": "https://infonews.ca/news/274431/israel-calls-on-amnesty-not-to-release-apartheid-report/",
+      "notes": "Government position attributed; original ministry statement not recovered in this run.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-008",
+      "event_date": "2022-01-31",
+      "publication_date": "2022-01-31",
+      "source": "Associated Press (WEAU syndication)",
+      "kind": "News article",
+      "title": "Baldwin, Moore request probe of Palestinian-American’s death",
+      "summary": "Two Wisconsin lawmakers requested investigation of Omar Assad’s death.",
+      "url": "https://www.weau.com/2022/01/31/baldwin-moore-request-probe-palestinian-americans-death/",
+      "notes": "Original congressional letter and autopsy not retrieved.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-009",
+      "event_date": "2022-02-01",
+      "publication_date": "2022-02-01",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Orthodox rabbis slam Amnesty International report on 'apartheid' Israel as 'antisemitic'",
+      "summary": "Tyler O’Neil reports Coalition for Jewish Values opposition to Amnesty’s assessment.",
+      "url": "https://www.foxnews.com/politics/orthodox-rabbis-slam-amnesty-international-report-apartheid-israel-antisemitic.amp",
+      "notes": "Attributed advocacy response, not independent legal determination or proof of motive.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-010",
+      "event_date": "2022-02-07",
+      "publication_date": "2022-02-07",
+      "source": "Reuters (Yahoo syndication)",
+      "kind": "News article",
+      "title": "Two potential successors to Palestinian president named to top posts",
+      "summary": "PLO Central Council appointed Hussein al-Sheikh to its Executive Committee and Rawhi Fattouh to lead the National Council.",
+      "url": "https://www.yahoo.com/news/two-potential-successors-palestinian-president-185740566.html",
+      "notes": "Internal institutional appointments, not national general election; succession was speculative.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-011",
+      "event_date": "2022-02-13",
+      "publication_date": "2022-02-14",
+      "source": "Reuters (Business Recorder syndication)",
+      "kind": "News article",
+      "title": "Tension as controversial Israeli lawmaker visits Jerusalem flashpoint",
+      "summary": "Reports clashes amid Itamar Ben Gvir’s visit and opening of an office in Sheikh Jarrah; he cited alleged attacks on Jewish residents.",
+      "url": "https://www.brecorder.com/news/40154176/tension-as-controversial-israeli-lawmaker-visits-jerusalem-flashpoint",
+      "notes": "Sunday event, Monday publication; alleged arson not independently established. Separate Reuters Feb 15 dispatch describes Monday office setup; precise sequence unresolved.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-012",
+      "event_date": "2022-02-23",
+      "publication_date": "2022-02-23",
+      "source": "UNSCO",
+      "kind": "Official briefing",
+      "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question (As delivered by Special Coordinator Wennesland)",
+      "summary": "Special coordinator warns of worsening West Bank conditions and weakening political prospects.",
+      "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-16",
+      "notes": "Institutional assessment; photograph caption is dated January 19 and must not be used as evidence of February 23 imagery.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-013",
+      "event_date": "2022-02-24",
+      "publication_date": "2022-02-24",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "الاحتلال يفرج عن الأسيرين أبو هواش والقواسمة",
+      "summary": "WAFA reports release of Hisham Abu Hawash and Miqdad al-Qawasmeh following hunger strikes.",
+      "url": "https://www.wafa.ps/pages/details/42114",
+      "notes": "English summary of Arabic publication; release reported February 24, two days earlier than announced date; independent release records outstanding.",
+      "language": "Arabic; English summary",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I404-014",
+      "event_date": "2022-02-28",
+      "publication_date": "2022-02-28",
+      "source": "UN / OCHA",
+      "kind": "Report catalogue",
+      "title": "West Bank Demolitions and Displacement January 2022 - OCHA Monthly Report",
+      "summary": "UN catalogue identifies January demolition and displacement report published February 28.",
+      "url": "https://www.un.org/unispal/document/west-bank-demolitions-and-displacement-january-2022-ocha-monthly-report/",
+      "notes": "Publication-date index, not February 28 demolition event; PDF retrieval and screenshot failed; no quantitative claims.",
+      "language": "English",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-416",
+        "title": "Area C demolition orders — Israeli Civil Administration data",
+        "period": "January 1988–June 2022",
+        "created": "Retrospective interactive dataset; publication date unverified",
+        "source": "OCHA / ICA / Bimkom",
+        "url": "https://www.ochaopt.org/page/demolition-orders-against-palestinian-structures-area-c-israeli-civil-administration-data",
+        "classification": "Interactive thematic mapping catalogue, retrospective",
+        "summary": "ICA orders obtained via Israeli freedom-of-information process by Bimkom. Map markers indicate nearest community centres, not precise order locations; issue year is not execution year; one order may affect multiple structures; seizures excluded. Not evidence of title or sovereignty.",
+        "uncertainty": "Dashboard not rendered; OCHA explicitly cannot confirm ICA data accuracy. Exact publication date and individual records pending.",
+        "rights": "Link only; data and reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-562",
+        "title": "Ned Price rejects apartheid characterization",
+        "date": "2022-02-01",
+        "publication_date": "2022-02-01",
+        "source": "US State Department",
+        "url": "https://2021-2025.state.gov/briefings/department-press-briefing-february-1-2022/",
+        "classification": "Official English briefing transcript; attributed US policy, not adjudication",
+        "quote": "we reject the view that Israel’s actions constitute apartheid.",
+        "language": "English transcript; oral track unverified",
+        "summary": "Price rejected the label, while describing human rights reporting and answering questions about consistent use of NGO evidence.",
+        "uncertainty": "Recording alignment pending; comparative US policy audit required."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-576",
+        "title": "Israel on Palestine/Israel - Security Council Media Stakeout (19 January 2022) | United Nations",
+        "date": "2022-01-19",
+        "publication_date": "2022-01-19",
+        "source": "United Nations official YouTube catalogue",
+        "url": "https://www.youtube.com/watch?v=-4q80iHuYGE",
+        "classification": "Institutional audiovisual catalogue; media stakeout",
+        "summary": "Gilad Erdan informal comments; not full council proceedings.",
+        "duration": "Unverified",
+        "language": "English catalogue; speech language unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback, completeness and transcript pending."
+      },
+      {
+        "id": "AV-577",
+        "title": "Special Coordinator Wennesland Briefs Security Council – Verbatim Record (S/PV.8973)",
+        "date": "2022-02-23",
+        "publication_date": "2022-02-23",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/document/special-coordinator-wennesland-briefs-security-council-verbatim-record-s-pv-8973/",
+        "classification": "Institutional webcast and verbatim record catalogue",
+        "summary": "Catalogue identifies meeting S/PV.8973; accompanying official briefing text available.",
+        "duration": "Unverified",
+        "language": "Multilingual catalogue; audio tracks unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback, duration and completeness pending; separate briefing page reuses January 19 photo."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-826",
+        "title": "Amnesty apartheid allegations and the consistency of official responses",
+        "date": "2022-02-01",
+        "url": "https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians-a-cruel-system-of-domination-and-a-crime-against-humanity/",
+        "classification": "Preliminary legal and comparative policy case",
+        "summary": "Amnesty extends its allegation to rights under Israeli control, including refugees abroad. Israeli officials reject its analysis and US State Department rejects the label; briefing reporter questions different treatment of Amnesty findings elsewhere. Assess legal acts, context, intent and territorial scope independently.",
+        "support": "https://2021-2025.state.gov/briefings/department-press-briefing-february-1-2022/ ; https://infonews.ca/news/274431/israel-calls-on-amnesty-not-to-release-apartheid-report/",
+        "counterevidence": "Israeli democratic citizenship rights and security claims are relevant, not automatic refutations. US disagreement does not establish inconsistent standards without comparing like findings and evidence across countries.",
+        "uncertainty": "Full report and original ministry statement not independently audited; no judicial conclusion asserted."
+      },
+      {
+        "id": "CASE-827",
+        "title": "Omar Assad — disciplinary findings, causation and accountability",
+        "date": "2022-01-31",
+        "url": "https://www.idf.il/en/articles/2022/summary-of-the-idf-commanders-investigation-regarding-the-death-of-mr-omar-al-majed-assad-in-the-village-of-jiljilya/",
+        "classification": "Preliminary individual accountability case",
+        "summary": "IDF disciplinary inquiry identified failures; State Department sought criminal investigation. Distinguish acknowledged misconduct, medical causation and criminal liability.",
+        "support": "https://2021-2025.state.gov/statement-on-israeli-defense-forces-report-on-death-of-omar-assad/ ; https://www.weau.com/2022/01/31/baldwin-moore-request-probe-palestinian-americans-death/",
+        "counterevidence": "Military inquiry described limited force and failure to recognize medical distress; Palestinian autopsy as reported by AP linked cardiac death to external violence. Neither summary substitutes for full medical and evidentiary review.",
+        "uncertainty": "Autopsy, witness statements, full investigations and subsequent legal outcome require separate audit."
+      },
+      {
+        "id": "CASE-828",
+        "title": "Administrative detention — Abu Hawash hunger strike and release",
+        "date": "2022-02-24",
+        "url": "https://www.wafa.ps/pages/details/42114",
+        "classification": "Preliminary detention and due process case",
+        "summary": "Palestinian sources report 141-day hunger strike ending January 4 following agreement and release February 24. Israel argues administrative detention protects sensitive security intelligence; rights groups contest due process.",
+        "support": "https://toronto.citynews.ca/2022/01/04/palestinian-prisoner-ends-hunger-strike-in-deal-with-israel/ ; https://english.wafa.ps/Pages/Details/127512",
+        "counterevidence": "Reuters reported anonymous Israeli security official alleging militant involvement; no individual conviction established by detention or allegation. Release report does not determine legal merits.",
+        "uncertainty": "Orders, judicial review, Israeli confirmation and independent release records outstanding."
+      },
+      {
+        "id": "CASE-829",
+        "title": "PLO institutional appointments versus renewed national mandate",
+        "date": "2022-02-07",
+        "url": "https://www.yahoo.com/news/two-potential-successors-palestinian-president-185740566.html",
+        "classification": "Preliminary representation case",
+        "summary": "PLO Central Council appointed al-Sheikh and Fattouh amid boycott by rivals. Distinguish PLO structures, PA offices, factional membership and electoral mandate.",
+        "support": "Reuters contemporary reporting; cross-reference CASE-808 and CASE-824",
+        "counterevidence": "Internal appointment procedures are not equivalent to national elections, but institutions retain distinct roles; succession reporting was speculative.",
+        "uncertainty": "Original council minutes, quorum and voting records pending."
+      }
+    ]
+  },
+  "documentary_audit": [
+    "WAFA January 4 announced February 26 release; February 24 Arabic report says actual release that day. Earlier date is projected, later date is attributed reported implementation; no contradiction assumed.",
+    "UNSCO February 23 briefing page uses photo caption dated January 19; event date must not be inferred from image.",
+    "Reuters February 14 syndication reports Sunday Sheikh Jarrah office opening, February 15 dispatch describes Monday setup: https://www.euronews.com/2022/02/15/us-israel-palestinians-sheikh-jarrah ; not treated as independently established second event.",
+    "March 1 Reuters report documents temporary protection for four families, pending ownership review, outside installment scope: https://kfgo.com/2022/03/01/top-israeli-court-suspends-evictions-in-flashpoint-jerusalem-district/ ; distinct from inherited February 22 record.",
+    "OCHA interactive map explicitly distinguishes issued orders from structures demolished and approximate community markers from actual locations.",
+    "No new original NBC, national ABC or CNN article located; one Fox article added; inherited records retained. PDF screenshot retrieval failed; no visual verification claimed."
+  ]
+}
