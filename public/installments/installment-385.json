@@ -1,0 +1,321 @@
+{
+  "edition": "3.86",
+  "parent": "3.85",
+  "scope": "November–December 2018 gap-filling",
+  "records": [
+    {
+      "id": "I385-001",
+      "event_date": "2018-11-09",
+      "publication_date": "2018-11-09",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Hamas gets funds from Qatar to pay civil servants' salaries",
+      "summary": "AP reports a $15 million Qatari grant for Gaza civil service salaries.",
+      "url": "https://www.foxnews.com/world/hamas-gets-funds-from-qatar-to-pay-civil-servants-salaries",
+      "notes": "Reported purpose; recipient-level disbursements not audited.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-002",
+      "event_date": "2018-11-11",
+      "publication_date": "2018-11-11",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israeli leader criticized for money transfer to Gaza",
+      "summary": "Netanyahu defended permission for the transfer as a way to reduce tensions and prevent humanitarian deterioration.",
+      "url": "https://www.foxnews.com/world/israeli-leader-criticized-for-money-transfer-to-gaza.amp",
+      "notes": "Attributed policy rationale, not evidence that the policy achieved its goals.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-003",
+      "event_date": "2018-11-13",
+      "publication_date": "2018-11-19",
+      "source": "UN Security Council",
+      "kind": "Meeting summary",
+      "title": "Despite Ceasefire, Gaza Still on Brink of Armed Conflict, Special Coordinator Tells Security Council",
+      "summary": "Mladenov reported a fragile return to calm with Egyptian and UN mediation following November hostilities.",
+      "url": "https://www.un.org/unispal/document/despite-ceasefire-gaza-still-on-brink-of-armed-conflict-special-coordinator-for-middle-east-peace-process-tells-security-council-press-release/",
+      "notes": "Retrospective event-date index; publication November 19; not independently verified terms.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-004",
+      "event_date": "2018-11-14",
+      "publication_date": "2018-11-14",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "Israel and Hamas reach ceasefire after days of intense violence",
+      "summary": "Catalogue connects the ceasefire with Lieberman’s resignation.",
+      "url": "https://abcnews.com/video/59193878/",
+      "notes": "Catalogue only; playback and runtime not checked.",
+      "language": "English (published text or translation)",
+      "status": "Catalogue checked; playback unverified"
+    },
+    {
+      "id": "I385-005",
+      "event_date": "2018-11-19",
+      "publication_date": "2018-11-19",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israel avoids early elections as coalition is kept intact",
+      "summary": "A coalition partner declined to withdraw, averting immediate elections.",
+      "url": "https://www.foxnews.com/world/israel-avoids-early-elections-as-coalition-is-kept-intact",
+      "notes": "Contemporary political report; not a prediction of enduring stability.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-006",
+      "event_date": "2018-11-30",
+      "publication_date": "2018-11-30",
+      "source": "UN General Assembly",
+      "kind": "Meeting summary",
+      "title": "Calling for Final Peace Settlement to Israeli Palestinian Conflict, GA Adopts Six Resolutions on Middle East",
+      "summary": "GA adopted six resolutions; the peaceful-settlement text passed 156–8–12.",
+      "url": "https://www.un.org/unispal/document/calling-for-final-peace-settlement-to-israeli-palestinian-conflict-ga-adopts-six-resolutions-on-middle-east-press-release/",
+      "notes": "Official meeting summary GA/12096; distinct from December 6 votes.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-007",
+      "event_date": "2018-12-06",
+      "publication_date": "2018-12-06",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Palestinian court extends detention of Palestinian-American",
+      "summary": "A court extended Suha Jbara’s detention; she alleged torture and disputed accusations.",
+      "url": "https://www.foxnews.com/world/palestinian-court-extends-detention-of-palestinian-american.amp",
+      "notes": "Allegations and accusations are attributed; court records and investigation outstanding.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-008",
+      "event_date": "2018-12-08",
+      "publication_date": "2018-12-08",
+      "source": "Australian Foreign Minister",
+      "kind": "Official statement",
+      "title": "Failure of UN General Assembly Resolution on 'Activities of Hamas and other militant groups in Gaza'",
+      "summary": "Australia condemned the failure to adopt the resolution, citing the vote and criticizing imbalance.",
+      "url": "https://www.foreignminister.gov.au/minister/marise-payne/media-release/failure-un-general-assembly-resolution-activities-hamas-and-other-militant-groups-gaza",
+      "notes": "Attributed government position, not independent proof of systematic bias.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-009",
+      "event_date": "2018-12-10",
+      "publication_date": "2018-12-10",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Church renovation lifts Christmas spirit in Bethlehem",
+      "summary": "AP describes restoration of the Church of the Nativity and local hopes for tourism.",
+      "url": "https://www.foxnews.com/world/church-renovation-lifts-christmas-spirit-in-bethlehem",
+      "notes": "Civilian and cultural context; tourism projections are not measured outcomes.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-010",
+      "event_date": "2018-12-13",
+      "publication_date": "2018-12-13",
+      "source": "Fox News",
+      "kind": "Opinion",
+      "title": "The United Nation's anti-Israel bias is undeniable -- Let's stop pretending otherwise",
+      "summary": "Commentary interprets the December vote as evidence of institutional anti-Israel bias.",
+      "url": "https://www.foxnews.com/opinion/the-united-nations-anti-israel-bias-is-undeniable-lets-stop-pretending-otherwise",
+      "notes": "Opinion by Sean Durns; compare official votes rather than treating conclusion as fact.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-011",
+      "event_date": "2018-12-18",
+      "publication_date": "2018-12-18",
+      "source": "UN Security Council",
+      "kind": "Meeting summary",
+      "title": "Special Coordinator, Briefing on Middle East Peace Process, Voices Deep Concern over Fading International Consensus Around Two-State Formula",
+      "summary": "Mladenov warned of weakening international consensus and reported on Resolution 2334.",
+      "url": "https://www.un.org/unispal/en/document/special-coordinator-briefing-on-middle-east-peace-process-voices-deep-concern-over-fading-international-consensus-around-two-state-formula-press-release",
+      "notes": "SC/13629, meeting 8429; official summary, not a verbatim transcript.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-012",
+      "event_date": "2018-12-24",
+      "publication_date": "2018-12-24",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Netanyahu calls early Israel election for April in bid for fourth straight term",
+      "summary": "Netanyahu announced early elections anticipated for April 9.",
+      "url": "https://www.foxnews.com/world/netanyahu-calls-early-israel-election-for-april-in-bid-for-fourth-straight-term.amp",
+      "notes": "Announcement, not election outcome.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I385-013",
+      "event_date": "2018-12-31",
+      "publication_date": "2019-01-14",
+      "source": "OCHA",
+      "kind": "Monthly period-end index",
+      "title": "Gaza Crossings’ Operations Status: Monthly Update — December 2018",
+      "summary": "December recorded 13,220 Erez and 9,327 Rafah movements; non-fuel inbound truckloads 10,423 and outbound 353.",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_december_2018.pdf",
+      "notes": "Period-end indexing convention, not a discrete event; report created and catalogued January 14; both pages visually inspected.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-396",
+        "title": "Gaza Crossings’ Operations Status — November 2018",
+        "period": "November 2018",
+        "created": "2018-12-16; catalogue 2018-12-16",
+        "source": "OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_november_2018.pdf",
+        "classification": "Contemporary thematic administrative map; both pages visually inspected",
+        "summary": "Erez 9,451 and Rafah 8,176 movements; non-fuel inbound 10,133 (9,520 via Kerem Shalom and 613 via Salah ad Din); outbound 241. Qatari-funded power plant fuel 13 million litres. OCHA reports restrictions at a Hamas checkpoint during November.",
+        "uncertainty": "Internal PDF title references March 2017; visible heading November 2018. Movement counts not unique persons. No sovereignty or ownership determination.",
+        "rights": "Link only; reproduction rights unverified."
+      },
+      {
+        "id": "MAP-397",
+        "title": "Gaza Crossings’ Operations Status — December 2018",
+        "period": "December 2018",
+        "created": "2019-01-14; catalogue 2019-01-14",
+        "source": "OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_december_2018.pdf",
+        "classification": "Contemporary thematic administrative map; both pages visually inspected",
+        "summary": "Erez 13,220 and Rafah 9,327 movements; non-fuel inbound 10,423 (10,001 via Kerem Shalom and 422 via Salah ad Din); outbound 353. Qatari-funded power plant fuel 13.5 million litres. Rafah open 198 days in 2018 versus 36 in 2017.",
+        "uncertainty": "Internal PDF title references March 2017. Extracted chart labels can be misordered; original visual values retained. Movement counts not unique persons; no sovereignty or ownership determination.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-542",
+        "title": "Nickolay Mladenov — December Security Council briefing",
+        "date": "2018-12-18",
+        "source": "UN Security Council meeting summary SC/13629",
+        "url": "https://www.un.org/unispal/en/document/special-coordinator-briefing-on-middle-east-peace-process-voices-deep-concern-over-fading-international-consensus-around-two-state-formula-press-release",
+        "classification": "Attributed quotation in official English meeting summary; not independently aligned to audio",
+        "quote": "managing the conflict rather than resolving it",
+        "language": "English published summary; original audio unverified",
+        "summary": "Mladenov argued that absent a political settlement, crisis-management efforts would not resolve the conflict.",
+        "uncertainty": "Full original speech and oral delivery alignment pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-549",
+        "title": "US resolution to condemn activities of Hamas voted down in General Assembly",
+        "date": "2018-12-06",
+        "publication_date": "2018-12-07",
+        "source": "United Nations verified YouTube channel",
+        "url": "https://www.youtube.com/watch?v=MFxDPpmQN98",
+        "classification": "Institutional news video catalogue; not established as full meeting",
+        "summary": "Catalogue reports vote and statements from the Assembly president and US, Israeli and Palestinian representatives; corroborated by official meeting summary.",
+        "duration": "Unverified",
+        "language": "Catalogue in English; original speech and interpretation tracks unverified",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Playback, completeness, transcript alignment and duration unverified."
+      },
+      {
+        "id": "AV-550",
+        "title": "Special Coordinator Mladenov Briefs Security Council on the Situation in the Middle East, Including the Palestinian Question",
+        "date": "2018-11-19",
+        "publication_date": "2018-11-19 catalogue; recording upload date unverified",
+        "source": "UNISPAL / Security Council",
+        "url": "https://www.un.org/unispal/document/special-coordinator-mladenov-briefs-security-council-on-the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record-spv-8405/",
+        "classification": "Institutional video and multilingual verbatim-record catalogue, S/PV.8405",
+        "summary": "Full meeting record listed with video; official press summary corroborates agenda and date.",
+        "duration": "Unverified",
+        "language": "Six UN language texts listed; audio and interpretation tracks unverified",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Original recording playback, length and completeness pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-778",
+        "title": "UN December 2018 Hamas draft — voting thresholds and institutional bias",
+        "date": "2018-12-06",
+        "url": "https://www.un.org/unispal/document/ga-reiterates-call-for-middle-east-peace-after-failing-to-pass-resolution-condemning-hamas-press-release/",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "A/73/L.42 received 87 yes, 57 no, 33 abstentions; 16 did not vote. Support was 60.42% of yes/no votes, below two-thirds (96 yes out of 144). Procedural motion passed 75–72–26; separate peace text A/73/L.49 passed 156–6–12. Critics argue the threshold and asymmetry show bias; supporters of the two-thirds rule stressed the importance of the question, and Palestinian representatives emphasized occupation and unequal legal roles. One meeting alone cannot establish systematic double standards. Compare matched cases and voting rules consistently.",
+        "support": "https://www.foreignminister.gov.au/minister/marise-payne/media-release/failure-un-general-assembly-resolution-activities-hamas-and-other-militant-groups-gaza",
+        "counterevidence": "https://www.un.org/unispal/document/ga-reiterates-call-for-middle-east-peace-after-failing-to-pass-resolution-condemning-hamas-press-release/",
+        "uncertainty": "Rule application across comparable country situations, country-level votes and verbatim record require further audit; Fox commentary is opinion. Xinhua reported 87–58–32, inconsistent with official 87–57–33.",
+        "timeline": [
+          {
+            "date": "2018-11-29",
+            "detail": "Draft A/73/L.42 catalogued",
+            "url": "https://www.un.org/unispal/en/document/activities-of-hamas-and-other-militant-groups-in-gaza-ga-draft-resolution"
+          },
+          {
+            "date": "2018-12-06",
+            "detail": "Procedural and substantive votes",
+            "url": "https://www.un.org/unispal/document/ga-reiterates-call-for-middle-east-peace-after-failing-to-pass-resolution-condemning-hamas-press-release/"
+          },
+          {
+            "date": "2018-12-13",
+            "detail": "Fox opinion alleges institutional bias",
+            "url": "https://www.foxnews.com/opinion/the-united-nations-anti-israel-bias-is-undeniable-lets-stop-pretending-otherwise"
+          }
+        ]
+      },
+      {
+        "id": "CASE-779",
+        "title": "Qatari Gaza funding — civilian salaries, fuel and security policy",
+        "date": "2018-11-09",
+        "url": "https://www.foxnews.com/world/hamas-gets-funds-from-qatar-to-pay-civil-servants-salaries",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "November reporting identifies a $15m salary grant, distinct from earlier $60m fuel financing. Netanyahu defended permitting the transfer as a humanitarian and stabilization measure; Lieberman opposed the ceasefire and transfer. OCHA measured 13m litres of Qatari-funded plant fuel in November and 13.5m in December. Neither declared purpose nor political criticism proves how all funds were spent; risks of diversion and fungibility require recipient-level audits.",
+        "support": "https://www.foxnews.com/world/israeli-leader-criticized-for-money-transfer-to-gaza.amp",
+        "counterevidence": "https://abcnews.com/amp/International/gaza-ceasefire-holds-israels-government-collapse/story?id=59188751",
+        "uncertainty": "Original payment instructions, recipient lists, financial controls, diversion evidence and longer-term causal assessment outstanding.",
+        "timeline": [
+          {
+            "date": "2018-11-09",
+            "detail": "AP reports salary grant",
+            "url": "https://www.foxnews.com/world/hamas-gets-funds-from-qatar-to-pay-civil-servants-salaries"
+          },
+          {
+            "date": "2018-11-11",
+            "detail": "Netanyahu defends transfer",
+            "url": "https://www.foxnews.com/world/israeli-leader-criticized-for-money-transfer-to-gaza.amp"
+          },
+          {
+            "date": "2018-11-14",
+            "detail": "ABC reports Lieberman resignation and objections",
+            "url": "https://abcnews.com/amp/International/gaza-ceasefire-holds-israels-government-collapse/story?id=59188751"
+          },
+          {
+            "date": "2018-12-16",
+            "detail": "OCHA November fuel report",
+            "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_november_2018.pdf"
+          },
+          {
+            "date": "2019-01-14",
+            "detail": "OCHA December fuel report",
+            "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_december_2018.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "documentary_audit": {
+    "un_vote": "Official 87–57–33; Xinhua 87–58–32 conflicts. 75–72–26 procedural motion; 156–6–12 separate peace text. Yes fraction 87/144.",
+    "maps": "Both pages of both reports visually checked; December creation date 2019-01-14.",
+    "media": "NBC and CNN access restricted; ABC article already present; new ABC video catalogue. No playback."
+  }
+}
