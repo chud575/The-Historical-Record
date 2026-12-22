@@ -520,6 +520,19 @@
     "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I393-001",
+    "event_date": "2020-03-02",
+    "publication_date": "2020-03-02",
+    "source": "NBC News (AP via Euronews)",
+    "kind": "News article",
+    "title": "Third time's a charm? Israelis head to the polls — again",
+    "summary": "AP reported Israel’s third election within a year and Netanyahu’s pending corruption trial.",
+    "url": "https://www.euronews.com/2020/03/02/israelis-vote-unprecedented-third-election-less-year-n1146766",
+    "notes": "Syndicated AP report; not a final election result.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I159-016",
     "event_date": "2020-03-05",
     "publication_date": "2020-03-05",
@@ -531,6 +544,19 @@
     "notes": "State news report; closures begin March 6; original decree not obtained.",
     "language": "English (publisher text or translation)",
     "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-002",
+    "event_date": "2020-03-12",
+    "publication_date": "2020-03-13",
+    "source": "Times of Israel",
+    "kind": "News article",
+    "title": "Netanyahu, Gantz discuss creation of emergency unity government",
+    "summary": "The rivals discussed emergency coalition negotiations in response to COVID-19.",
+    "url": "https://www.timesofisrael.com/netanyahu-gantz-discuss-creation-of-emergency-unity-government/amp/",
+    "notes": "Telephone discussion on Thursday; report published Friday.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I159-017",
@@ -572,6 +598,19 @@
     "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I393-003",
+    "event_date": "2020-03-22",
+    "publication_date": "2020-03-22",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Coronavirus cases reported in Gaza Strip amid fears of spread across Middle East",
+    "summary": "Fox attributed the first two reported Gaza cases to the Palestinian Health Ministry.",
+    "url": "https://www.foxnews.com/world/coronavirus-gaza-strip-outbreak-middle-east-virus-spread-vulnerable-communities",
+    "notes": "Detected cases, not total infections.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I159-020",
     "event_date": "2020-03-24",
     "publication_date": "2020-03-24",
@@ -585,6 +624,19 @@
     "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I393-004",
+    "event_date": "2020-03-25",
+    "publication_date": "2020-03-31",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "COVID-19 Emergency Situation Report 2 (24 March - 31 March 2020)",
+    "summary": "OCHA recorded the first reported COVID-19 death in the West Bank on March 25.",
+    "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-2",
+    "notes": "Retrospective event-date index; limited testing.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I159-021",
     "event_date": "2020-03-26",
     "publication_date": "2020-03-26",
@@ -596,6 +648,110 @@
     "notes": "A prospective coalition is not yet a formed government.",
     "language": "English (publisher text or translation)",
     "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-005",
+    "event_date": "2020-03-27",
+    "publication_date": "2020-03-27",
+    "source": "Axios",
+    "kind": "News article",
+    "title": "Trump peace plan a sticking point in Israel's Netanyahu-Gantz pact",
+    "summary": "Axios reported disagreement about unilateral annexation during coalition negotiations.",
+    "url": "https://www.axios.com/2020/03/27/trump-peace-plan-annexation-gantz-netanyahu",
+    "notes": "Some assertions attributed to Gantz aides; signed deal not yet concluded.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-006",
+    "event_date": "2020-03-30",
+    "publication_date": "2020-03-30",
+    "source": "Fox News (AP)",
+    "kind": "News article",
+    "title": "Ill US citizen stranded in West Bank amid coronavirus restrictions, seeks return to America",
+    "summary": "AP documented one family’s difficulties leaving the West Bank amid restrictions imposed by Jordan, Israel and the PA.",
+    "url": "https://www.foxnews.com/world/ill-us-citizen-west-bank-coronavirus.amp",
+    "notes": "Interview testimony; subsequent return not verified.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-007",
+    "event_date": "2020-03-31",
+    "publication_date": "2020-03-31",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "COVID-19 Emergency Situation Report 2 (24 March - 31 March 2020)",
+    "summary": "OCHA reported 117 detected Palestinian cases as of March 30, excluding East Jerusalem from the West Bank count.",
+    "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-2",
+    "notes": "Same report as March 25 entry; not independent corroboration.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-008",
+    "event_date": "2020-04-06",
+    "publication_date": "2020-04-06",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel to face nationwide lockdown during Passover, Netanyahu announces",
+    "summary": "Netanyahu announced additional restrictions for Passover.",
+    "url": "https://www.foxnews.com/world/israel-to-face-nationwide-lockdown-during-passover-netanyahu-announces",
+    "notes": "US publication date; sitemap also lists April 7.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-009",
+    "event_date": "2020-04-09",
+    "publication_date": "2020-04-09",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Hamas arrests peace activists in Gaza over Zoom call with Israelis",
+    "summary": "Fox reported the detention of Rami Aman and other activists after an April 6 online discussion.",
+    "url": "https://www.foxnews.com/world/hamas-arrests-peace-activists-in-gaza-over-zoom-call-with-israelis",
+    "notes": "Authorities alleged prohibited normalization; not evidence of espionage.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-010",
+    "event_date": "2020-04-12",
+    "publication_date": "2020-04-12",
+    "source": "Fox News (AP)",
+    "kind": "News article",
+    "title": "Israeli president rejects bid to form new government, setting up possible 4th election",
+    "summary": "Rivlin declined a requested two-week extension of Gantz’s coalition mandate.",
+    "url": "https://www.foxnews.com/world/israeli-president-rejects-bid-government.amp",
+    "notes": "A fourth election was then a possibility, not a certainty.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-011",
+    "event_date": "2020-04-14",
+    "publication_date": "2020-04-14",
+    "source": "Human Rights Watch",
+    "kind": "Advocacy report",
+    "title": "Hamas Jails Gaza Activists for Video Chat with Israelis",
+    "summary": "HRW condemned the April arrests as violations of peaceful expression and association.",
+    "url": "https://www.hrw.org/news/2020/04/14/hamas-jails-gaza-activists-video-chat-israelis",
+    "notes": "Attributed legal assessment; some details supplied by family/friends.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-012",
+    "event_date": "2020-04-19",
+    "publication_date": "2020-04-20",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli protesters accuse Netanyahu of using coronavirus to erode democracy, escape corruption charges",
+    "summary": "Fox reported socially distanced protests in Tel Aviv against the government’s emergency policies.",
+    "url": "https://www.foxnews.com/world/israel-protest-tel-aviv-coronavirus-netanyahu-democracy-corruption",
+    "notes": "Protesters’ allegations are not adjudicated findings.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I160-001",
@@ -635,6 +791,58 @@
     "notes": "Australian ABC, not US ABC; publication date Australian local time.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-013",
+    "event_date": "2020-04-20",
+    "publication_date": "2020-04-20",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel leaders agree to new coalition ‘emergency’ government, Netanyahu to remain as prime minister",
+    "summary": "Netanyahu and Gantz agreed on a power-sharing coalition.",
+    "url": "https://www.foxnews.com/world/israel-leaders-agree-to-new-coalition-emergency-government-netanyahu-to-remain-as-prime-minister",
+    "notes": "Signing is distinct from swearing-in and eventual rotation.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-014",
+    "event_date": "2020-04-22",
+    "publication_date": "2020-04-22",
+    "source": "UN / UNISPAL",
+    "kind": "Press briefing",
+    "title": "Annexation of West Bank – Daily Press Briefing – (Excerpts)",
+    "summary": "The UN spokesperson reiterated opposition to prospective unilateral annexation.",
+    "url": "https://www.un.org/unispal/document/annexation-of-west-bank-daily-press-briefing-excerpts/",
+    "notes": "Near-verbatim briefing; not official record.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-015",
+    "event_date": "2020-04-23",
+    "publication_date": "2020-04-23",
+    "source": "UN Security Council / UNISPAL",
+    "kind": "Meeting summary",
+    "title": "Palestinian-Israeli Cooperation to Combat COVID-19 Pandemic Under Threat by New Push for West Bank Annexation, Special Coordinator Warns Security Council",
+    "summary": "Mladenov reported health cooperation and warned that proposed annexation would undermine peace negotiations.",
+    "url": "https://www.un.org/unispal/document/palestinian-israeli-cooperation-to-combat-covid-19-pandemic-under-threat-by-new-push-for-west-bank-annexation-special-coordinator-warns-security-council-press-release-sc-14167/",
+    "notes": "SC/14167; attributed institutional assessment.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I393-016",
+    "event_date": "2020-04-30",
+    "publication_date": "2020-05-28",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Snapshot | April 2020",
+    "summary": "OCHA reported sharply reduced passenger crossings and medical permit applications, while electricity supply improved.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-april-2020",
+    "notes": "Period-end index, not a discrete April 30 event; report published May 28.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I160-004",
