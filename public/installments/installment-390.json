@@ -1,0 +1,279 @@
+{
+  "edition": "3.91",
+  "parent": "3.90",
+  "scope": "September–October 2019 gap filling",
+  "records": [
+    {
+      "id": "I390-001",
+      "event_date": "2019-09-10",
+      "publication_date": "2019-09-10",
+      "source": "NBC News (Euronews syndication)",
+      "kind": "News article",
+      "title": "Israel's Netanyahu seeks to annex parts of West Bank 'in coordination' with U.S.",
+      "summary": "Netanyahu proposed applying Israeli sovereignty in the Jordan Valley if returned to power.",
+      "url": "https://www.euronews.com/2019/09/10/netanyahu-seeks-annex-jordan-valley-coordination-u-s-n1051901",
+      "notes": "NBC byline preserved; syndicated article, not original NBC URL or broadcast.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-002",
+      "event_date": "2019-09-10",
+      "publication_date": "2019-09-10",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Netanyahu pledges to annex entire Jordan Valley with support of US if he wins Israeli election",
+      "summary": "Campaign proposal reported before the election; claimed US coordination.",
+      "url": "https://www.foxnews.com/world/israel-jordan-valley-annex-netanyahu",
+      "notes": "Headline implies US backing; Reuters reported no immediate Washington comment. Not proof of US assent.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-003",
+      "event_date": "2019-09-11",
+      "publication_date": "2019-09-11",
+      "source": "NBC News (Euronews syndication)",
+      "kind": "News article",
+      "title": "Emboldened by Trump, Netanyahu pledges annexation move",
+      "summary": "Experts interpreted the annexation pledge in the context of the election and American policy.",
+      "url": "https://www.euronews.com/2019/09/11/emboldened-trump-embattled-netanyahu-pledges-radical-annexation-move-n1052321",
+      "notes": "Attributed analysis rather than proof of intent or policy agreement.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-004",
+      "event_date": "2019-09-11",
+      "publication_date": "2019-09-11",
+      "source": "Peace Now",
+      "kind": "Advocacy analysis",
+      "title": "Data on Netanyahu’s Jordan Valley Annexation Map",
+      "summary": "Israeli anti-settlement organization estimated the proposed area at 22.3% of the West Bank.",
+      "url": "https://peacenow.org.il/en/data-on-netanyahus-jordan-valley-annexation-map",
+      "notes": "Advocacy analysis; denominator is West Bank, not historic Mandate; independent GIS audit pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-005",
+      "event_date": "2019-09-17",
+      "publication_date": "2019-09-17",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israeli exit polls show Netanyahu short of majority in year's second election",
+      "summary": "Exit polling indicated neither major bloc had secured a governing majority.",
+      "url": "https://www.foxnews.com/world/exit-polls-show-israels-netanyahu-is-short-of-majority-in-election",
+      "notes": "Exit polls not official results; published and updated September 17 EDT.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-006",
+      "event_date": "2019-09-18",
+      "publication_date": "2019-09-18",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israel's 2 main political parties deadlocked after election",
+      "summary": "Preliminary count pointed to a parliamentary stalemate; Lieberman advocated a secular unity coalition.",
+      "url": "https://www.foxnews.com/world/israels-2-main-political-parties-deadlocked-after-election-netanyahu",
+      "notes": "Partial seat totals are not final.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-007",
+      "event_date": "2019-09-19",
+      "publication_date": "2019-09-19",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Netanyahu's chief rival, Gantz, rejects PM's appeal for unity government in Israel",
+      "summary": "Gantz rejected the proposed coalition configuration amid negotiations.",
+      "url": "https://www.foxnews.com/world/netanyahus-chief-rival-gantz-rejects-pms-appeal-for-unity-government-in-israel",
+      "notes": "Rejection of proposed terms is distinct from refusal of all unity negotiations.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-008",
+      "event_date": "2019-09-20",
+      "publication_date": "2019-09-20",
+      "source": "UN Security Council",
+      "kind": "Institutional report",
+      "title": "Special Coordinator Mladenov Briefs Security Council – Report on Implementation of Security Council Resolution 2334 – Verbatim Record (S/PV.8625)",
+      "summary": "Monthly meeting included the eleventh report on Resolution 2334 implementation.",
+      "url": "https://www.un.org/unispal/document/special-coordinator-mladenov-briefs-security-council-report-on-implementation-of-security-council-resolution-2334-verbatim-record-s-pv-8625/",
+      "notes": "Institutional catalogue and indexed meeting record; full verbatim PDF not audited.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-009",
+      "event_date": "2019-09-22",
+      "publication_date": "2019-09-22",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel's Arab lawmakers back Netanyahu's rival, Gantz, for prime minister",
+      "summary": "Arab lawmakers recommended Gantz during presidential consultations.",
+      "url": "https://www.foxnews.com/world/israel-arab-lawmakers-netanyahu-gantz-prime-minister",
+      "notes": "Recommendation not equivalent to joining coalition or unanimous Arab support.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-010",
+      "event_date": "2019-09-26",
+      "publication_date": "2019-09-26",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "President Abbas: If Israel annexes occupied territory, all signed agreements will be terminated",
+      "summary": "Abbas threatened termination of agreements if annexation occurred.",
+      "url": "https://english.wafa.ps/page.aspx?id=ZpeeJta113599334574aZpeeJt",
+      "notes": "Official Palestinian news agency English account; conditional declaration, not actual termination.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-011",
+      "event_date": "2019-10-04",
+      "publication_date": "2019-10-04",
+      "source": "Reuters (Euronews syndication)",
+      "kind": "News article",
+      "title": "Palestinians to resuming taking Israeli collected tax money",
+      "summary": "Officials said the PA would resume accepting clearance revenues; Israel announced an expected 1.5 billion shekel transfer.",
+      "url": "https://www.euronews.com/2019/10/04/palestinians-to-resuming-taking-israeli-collected-tax-money",
+      "notes": "Publisher headline grammatical error preserved; scheduled transfer not audited receipt.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-012",
+      "event_date": "2019-10-23",
+      "publication_date": "2019-10-23",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Benny Gantz tasked with forming Israel government after Netanyahu failure",
+      "summary": "President Rivlin gave Gantz the opportunity to form a government after Netanyahu failed to secure a majority.",
+      "url": "https://www.foxnews.com/world/benny-gantz-israel-government-netanyahu-failure",
+      "notes": "Appointment to negotiate was not appointment as prime minister.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-013",
+      "event_date": "2019-10-23",
+      "publication_date": "2019-10-23",
+      "source": "OCHA",
+      "kind": "Institutional report",
+      "title": "The Monthly Humanitarian Bulletin | September 2019",
+      "summary": "OCHA assessed West Bank demolition impacts and Gaza medicine availability and discussed challenges to Oslo administrative divisions.",
+      "url": "https://www.ochaopt.org/content/monthly-humanitarian-bulletin-september-2019",
+      "notes": "October publication date; September reporting period; figures attributed to OCHA.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-014",
+      "event_date": "2019-10-28",
+      "publication_date": "2019-10-28",
+      "source": "United Nations",
+      "kind": "Institutional report",
+      "title": "Preventive Diplomacy Urgently Needed to Ensure Lasting Peace Amid Dangerous Emerging Flashpoints, Special Coordinator Tells Security Council",
+      "summary": "Mladenov discussed political deadlock and prospective Palestinian elections.",
+      "url": "https://www.un.org/unispal/document/preventive-diplomacy-urgently-needed-to-ensure-lasting-peace-amid-dangerous-emerging-flashpoints-special-coordinator-tells-security-council-press-release-sc-13997/",
+      "notes": "SC/13997, meeting 8648; institutional press summary, not full transcript.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I390-015",
+      "event_date": "2019-10-31",
+      "publication_date": "2019-11-25 (creation date; publication unverified)",
+      "source": "OCHA",
+      "kind": "Institutional report",
+      "title": "Gaza Crossings’ Operations Status: Monthly Update – October 2019",
+      "summary": "OCHA reported 15,999 Erez exits, 12,127 Rafah movements and 151 outbound truckloads.",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_october_2019.pdf",
+      "notes": "Period-end indexing; report created November 25; publication day unverified. First page visually checked; second screenshot failed. Movements not unique persons.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-402",
+        "title": "Gaza Crossings’ Operations Status — October 2019",
+        "period": "October 2019",
+        "created": "2019-11-25",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_october_2019.pdf",
+        "classification": "Contemporary thematic administrative map",
+        "summary": "Legend distinguishes armistice line, international boundary, crossing locations and closed crossings; first page visually inspected. Not a sovereignty or private ownership determination.",
+        "uncertainty": "Second page screenshot failed; publication date and data revisions pending. Map is not a cadastral survey.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-547",
+        "title": "Mahmoud Abbas — conditional termination of agreements",
+        "date": "2019-09-26",
+        "source": "United Nations official video description / WAFA English account",
+        "url": "https://www.youtube.com/watch?v=LOvUGKcjSHI",
+        "classification": "Attributed translated quotation; catalogue wording authenticated",
+        "quote": "all signed agreements with the government of the occupation and any obligations therein will be terminated",
+        "language": "Arabic delivery; published English rendering",
+        "summary": "Conditional warning if Israel proceeded with proposed annexation; not a declaration that all agreements had already terminated.",
+        "uncertainty": "Original Arabic wording, translator and oral alignment not independently verified; WAFA corroborates substance."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-556",
+        "title": "Security Council meeting 8625 — Mladenov report on Resolution 2334",
+        "date": "2019-09-20",
+        "publication_date": "2019-09-20 (institutional catalogue)",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/document/special-coordinator-mladenov-briefs-security-council-report-on-implementation-of-security-council-resolution-2334-verbatim-record-s-pv-8625/",
+        "classification": "Institutional webcast and verbatim-record catalogue",
+        "summary": "Meeting 8625; English, Arabic, Chinese, French, Russian and Spanish meeting records listed. Recording link present in institutional catalogue.",
+        "duration": "Unverified",
+        "language": "Multilingual records; recording tracks unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback, completeness, actual upload date, duration and oral alignment pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-788",
+        "title": "Jordan Valley proposal — geographic region versus proposed annexation footprint",
+        "date": "2019-09-10",
+        "url": "https://peacenow.org.il/en/data-on-netanyahus-jordan-valley-annexation-map",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Peace Now estimated Netanyahu’s September campaign map at 22.3% of the West Bank; Reuters described the broader geographic valley as nearly 30%. These different areas must not be conflated. Netanyahu cited strategic depth and sought US coordination; the UN Secretary-General rejected unilateral annexation. A campaign map is not an implemented boundary or land-title register.",
+        "support": "https://www.timesofisrael.com/in-campaign-pitch-netanyahu-vows-to-annex-jordan-valley-if-reelected/amp/",
+        "counterevidence": "https://www.un.org/unispal/en/document/secretary-general-concerned-by-prime-minister-netanyahus-declared-annexation-plans-statement-attributable-to-the-spokesman-for-the-secretary-general",
+        "uncertainty": "Existing MAP-147 retained. Independent GIS, original source map, private land records, precise population counts and US assent unverified."
+      },
+      {
+        "id": "CASE-789",
+        "title": "Palestinian clearance revenues — October resumption versus unresolved deductions",
+        "date": "2019-10-04",
+        "url": "https://www.euronews.com/2019/10/04/palestinians-to-resuming-taking-israeli-collected-tax-money",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "After months of rejecting reduced transfers, the PA announced resumption; Israel’s Finance Ministry anticipated 1.5 billion shekels (~$430 million) in a transfer. The dispute over prisoner and family payments remained unresolved. Announcement does not certify settlement of all outstanding sums or legality of deductions.",
+        "support": "https://www.timesofisrael.com/pa-agrees-to-accept-tax-funds-from-israel-ending-stand-off-over-terror-payments/",
+        "counterevidence": "https://www.un.org/unispal/document/chairs-summary-of-the-ad-hoc-liaison-committee-ahlc-30-april-2019/",
+        "uncertainty": "Actual bank transfers, recipient-level payment data and original agreements not recovered."
+      }
+    ]
+  },
+  "documentary_audit": {
+    "source_access": "NBC and CNN publisher domains blocked; two NBC bylined Euronews syndications authenticated; no new ABC record located. Existing records retained.",
+    "jordan_valley": "Existing MAP-147 retained; 22.3% Peace Now proposal footprint vs Reuters nearly 30% geographic valley; not the same denominator as historic Mandate. No original GIS. CRS comparative PDF direct retrieval blocked.",
+    "gaza_crossings": "October first page visually checked; second screenshot failed. Erez 15,999, Rafah 12,127 (4,499 entries, 7,628 exits), 151 outbound truckloads, patient permit approval 58% of 1,764. Rafah 200 open days YTD vs 156 in 2018 and 28 in 2017. Creation 25 Nov; publication unverified.",
+    "av": "Abbas catalogue AV-191 rechecked without duplication; new S/PV.8625 webcast catalogue only; no playback, duration, rights or original-language audit.",
+    "financial": "October announced 1.5B shekels transfer not independently audited."
+  }
+}
