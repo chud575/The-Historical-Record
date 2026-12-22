@@ -1,0 +1,400 @@
+{
+  "edition": "4.00",
+  "parent": "3.99",
+  "scope": "March–April 2021 selective gap-fill",
+  "records": [
+    {
+      "id": "I399-001",
+      "event_date": "2021-03-07",
+      "publication_date": "2021-04-12",
+      "source": "OCHA",
+      "kind": "Retrospective situation report",
+      "title": "COVID-19 Emergency Situation Report 29 | March 2021",
+      "summary": "Israel began vaccinating Palestinian workers employed in Israel or settlements; OCHA subsequently reported over 105,000 first doses over a two-week period.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-29",
+      "notes": "Programme for workers is distinct from coverage of all residents of occupied territory.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-002",
+      "event_date": "2021-03-12",
+      "publication_date": "2021-04-12",
+      "source": "OCHA",
+      "kind": "Retrospective situation report",
+      "title": "COVID-19 Emergency Situation Report 29 | March 2021",
+      "summary": "OCHA recorded arrival of the last UAE shipment of 40,000 Sputnik V doses for Gaza, out of 60,000 donated.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-29",
+      "notes": "Shipment count is not recipients vaccinated.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-003",
+      "event_date": "2021-03-16",
+      "publication_date": "2021-03-25",
+      "source": "WHO / UNISPAL",
+      "kind": "Situation report",
+      "title": "Coronavirus Disease 2019 (COVID-19) Situation Report 69",
+      "summary": "First COVAX AstraZeneca consignment comprised 24,000 doses: 14,400 West Bank and 9,600 Gaza.",
+      "url": "https://www.un.org/unispal/en/document/coronavirus-disease-2019-covid-19-who-situation-report-69",
+      "notes": "Later WHO report; not a same-day headline.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-004",
+      "event_date": "2021-03-17",
+      "publication_date": "2021-03-17",
+      "source": "The Times of Israel",
+      "kind": "News article",
+      "title": "Palestinian Authority receives 61,440 vaccine doses through WHO program",
+      "summary": "Reported COVAX delivery facilitated by Israeli authorities. WHO subsequently separated arrival dates for the two vaccine types.",
+      "url": "https://www.timesofisrael.com/palestinian-authority-set-to-receive-61440-vaccine-doses-through-who-program/amp/",
+      "notes": "Compare WHO breakdown March 16–17; arrival and delivery to PA differ.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-005",
+      "event_date": "2021-03-21",
+      "publication_date": "2021-03-25",
+      "source": "WHO / UNISPAL",
+      "kind": "Situation report",
+      "title": "Coronavirus Disease 2019 (COVID-19) Situation Report 69",
+      "summary": "Palestinian national vaccination campaign commenced, prioritizing health workers, older people and medically vulnerable people.",
+      "url": "https://www.un.org/unispal/en/document/coronavirus-disease-2019-covid-19-who-situation-report-69",
+      "notes": "Report publication date is later than launch.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-006",
+      "event_date": "2021-03-25",
+      "publication_date": "2021-03-25",
+      "source": "UNSCO / UNISPAL",
+      "kind": "Security Council briefing",
+      "title": "Special Coordinator Wennesland’s Briefing to the Security Council on the Situation in the Middle East, Reporting on Implementation of Resolution 2334",
+      "summary": "UN special coordinator briefed the Council; archive identifies separate briefing and full meeting videos.",
+      "url": "https://www.un.org/unispal/en/document/special-coordinator-wenneslands-briefing-to-the-security-council-on-the-situation-in-the-middle-east-3",
+      "notes": "Institutional video catalogue; playback unverified.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-007",
+      "event_date": "2021-03-27",
+      "publication_date": "2021-04-27",
+      "source": "OCHA",
+      "kind": "Retrospective situation report",
+      "title": "Gaza Strip: Snapshot | March 2021",
+      "summary": "Gaza authorities tightened pandemic movement restrictions after an increase in active cases.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-march-2021",
+      "notes": "Local pandemic restrictions distinguished from border access controls.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-008",
+      "event_date": "2021-03-30",
+      "publication_date": "2021-04-12",
+      "source": "OCHA",
+      "kind": "Retrospective situation report",
+      "title": "COVID-19 Emergency Situation Report 29 | March 2021",
+      "summary": "25,000 AstraZeneca doses from India arrived, part of a Palestinian Authority purchase.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-29",
+      "notes": "Procurement and arrival do not establish administration of doses.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-009",
+      "event_date": "2021-03-31",
+      "publication_date": "2021-04-27",
+      "source": "OCHA",
+      "kind": "Monthly period index",
+      "title": "Gaza Strip: Snapshot | March 2021",
+      "summary": "Erez recorded 2,212 entries and 2,191 exits. Of 1,293 medical permit applications, 66% were approved; Rafah recorded 6,195 exits and 7,332 entries.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-march-2021",
+      "notes": "Period end, not a discrete event; movement totals are not unique people.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-010",
+      "event_date": "2021-04-06",
+      "publication_date": "2021-05-06",
+      "source": "OCHA",
+      "kind": "Retrospective situation report",
+      "title": "COVID-19 Emergency Situation Report 30 | April 2021",
+      "summary": "Gaza authorities restricted vehicular movement and closed schools and other venues in response to rising infections.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-30-april-2021",
+      "notes": "Local authorities’ pandemic policy; publication in May.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-011",
+      "event_date": "2021-04-07",
+      "publication_date": "2021-04-07",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "US to 'restore' aid to Palestinians with $235 million funding package",
+      "summary": "Reported plan to resume Palestinian assistance, including $150 million for UNRWA.",
+      "url": "https://www.foxnews.com/politics/u-s-to-restore-aid-to-palestinians-in-235-million-funding-package",
+      "notes": "Announcement rather than verified disbursement; separate March $15m announcement.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-012",
+      "event_date": "2021-04-12",
+      "publication_date": "2021-05-17",
+      "source": "BBC Monitoring",
+      "kind": "Retrospective timeline",
+      "title": "Timeline: Jerusalem tensions spark wider conflict",
+      "summary": "BBC dates initial Damascus Gate barricades to April 12; authorities cited management of crowded access, Palestinians objected to restrictions on gatherings.",
+      "url": "https://monitoring.bbc.co.uk/product/c202kbgn",
+      "notes": "OCHA dates unrest from Ramadan April 13; distinguish installation from escalation.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-013",
+      "event_date": "2021-04-19",
+      "publication_date": "2021-05-06",
+      "source": "OCHA",
+      "kind": "Retrospective situation report",
+      "title": "COVID-19 Emergency Situation Report 30 | April 2021",
+      "summary": "Second COVAX AstraZeneca consignment of 72,000 doses arrived.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-30-april-2021",
+      "notes": "OCHA reports 43,200 West Bank and 28,800 Gaza; delivery vs vaccination.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-014",
+      "event_date": "2021-04-20",
+      "publication_date": "",
+      "source": "OCHA",
+      "kind": "Retrospective monthly report",
+      "title": "West Bank Demolitions and Displacement: An Overview — April 2021",
+      "summary": "OCHA reports a court proposal for four Sheikh Jarrah families to acknowledge claimant ownership in exchange for protected tenancy.",
+      "url": "https://www.ochaopt.org/sites/default/files/demolition_monthly_report_april_2021.pdf",
+      "notes": "Publication day not verified; original Hebrew court record needed; screenshot failed.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-015",
+      "event_date": "2021-04-22",
+      "publication_date": "2021-04-24",
+      "source": "Al-Haq",
+      "kind": "Advocacy / legal submission report",
+      "title": "Sheikh Jarrah Families Send Letter to the International Criminal Court Calling for Urgent Investigation of their Imminent Forced Displacement, Endorsed by 190 Organisations",
+      "summary": "Al-Haq reports representatives of 28 families submitted a request for ICC investigation.",
+      "url": "https://www.alhaq.org/advocacy/18240.html",
+      "notes": "Advocacy account; headline says 190 organisations, body says 191; no ICC adjudication established.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-016",
+      "event_date": "2021-04-22",
+      "publication_date": "2021-04-22",
+      "source": "UNSCO / UNISPAL",
+      "kind": "Security Council briefing",
+      "title": "Special Coordinator Wennesland’s Briefing to the Security Council on the Situation in the Middle East",
+      "summary": "Briefing discussed Palestinian election preparations and Israeli coalition talks.",
+      "url": "https://www.un.org/unispal/en/document/special-coordinator-wenneslands-briefing-to-the-security-council-on-the-situation-in-the-middle-east-4",
+      "notes": "Video-labelled institutional catalogue; no playback.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-017",
+      "event_date": "2021-04-23",
+      "publication_date": "2021-04-23",
+      "source": "Reuters / ABC Australia",
+      "kind": "News article",
+      "title": "Israeli police and Palestinians face off in Jerusalem amid dispute over gatherings at Damascus Gate",
+      "summary": "Reuters describes disputes over Ramadan gatherings, police security rationale, and reported attacks on Jewish and Palestinian civilians.",
+      "url": "https://www.abc.net.au/news/2021-04-23/israeli-police-and-palestinians-face-off-in-jerusalem/100091718",
+      "notes": "Reporting date; social-media footage not independently authenticated; ABC Australia is not US ABC.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-018",
+      "event_date": "2021-04-25",
+      "publication_date": "2021-04-25",
+      "source": "Reuters / Voice of America",
+      "kind": "News article",
+      "title": "Palestinians Cheer as Israeli Barriers Come Down After Jerusalem Clashes",
+      "summary": "Police confirmed removal of barriers following consultations; Reuters reported Palestinians gathering again at Damascus Gate.",
+      "url": "https://www.voanews.com/a/middle-east_palestinians-cheer-israeli-barriers-come-down-after-jerusalem-clashes/6205055.html",
+      "notes": "Temporary easing, not resolution of Jerusalem disputes.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-019",
+      "event_date": "2021-04-27",
+      "publication_date": "2021-04-27",
+      "source": "CNN",
+      "kind": "News article (CNN Newsource syndication)",
+      "title": "Israel accused of apartheid by Human Rights Watch",
+      "summary": "CNN Newsource reports HRW allegations of crimes against humanity and Israeli officials’ rejection.",
+      "url": "https://abc17news.com/news/national-world/2021/04/27/israel-accused-of-apartheid-by-human-rights-watch/",
+      "notes": "Indexed syndicated text; direct opening failed. NGO assessment not judicial finding.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-020",
+      "event_date": "2021-04-27",
+      "publication_date": "2021-04-27",
+      "source": "UN Department of Global Communications",
+      "kind": "Near-verbatim briefing excerpt",
+      "title": "Release of Human Rights Watch Report, US Restoration of UNRWA Funding – 27 April 2021 Daily Press Briefing – (Excerpts)",
+      "summary": "Farhan Haq declined to adopt a characterization of the situation while reiterating concerns over discriminatory policies.",
+      "url": "https://www.un.org/unispal/document/release-of-human-rights-watch-report-us-restoration-of-unrwa-funding-27-april-2021-daily-press-briefing-excerpts/",
+      "notes": "Institutional media transcript explicitly not an official record.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-021",
+      "event_date": "2021-04-28",
+      "publication_date": "2021-05-11",
+      "source": "OCHA",
+      "kind": "Retrospective flash update",
+      "title": "Escalation in the West Bank, the Gaza Strip and Israel | Flash Update #1 as of 17:00, 11 May 2021",
+      "summary": "OCHA dates recurring Sheikh Jarrah solidarity protests from April 28, amid impending eviction proceedings.",
+      "url": "https://www.ochaopt.org/content/escalation-west-bank-gaza-strip-and-israel-flash-update-1-1700-11-may-2021",
+      "notes": "May retrospective entry; not a contemporary April headline.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    },
+    {
+      "id": "I399-022",
+      "event_date": "2021-04-30",
+      "publication_date": "2021-05-06",
+      "source": "OCHA",
+      "kind": "Monthly period index",
+      "title": "COVID-19 Emergency Situation Report 30 | April 2021",
+      "summary": "OCHA recorded 253,937 Palestinians vaccinated by Israeli or Palestinian authorities, excluding East Jerusalem, and 172,916 second doses.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-30-april-2021",
+      "notes": "End-of-month reporting index; includes Palestinian workers vaccinated by Israel; not unique to one programme.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-411",
+        "title": "Sheikh Jarrah — OCHA September 2021 situation report map",
+        "period": "September 2021 (later context for April disputes)",
+        "created": "September 2021 reporting period; exact publication day not verified",
+        "source": "OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/SITREP_10_Escalation_in_oPt_September_2021.pdf#page=3",
+        "classification": "Contemporary thematic access and eviction-risk map; indexed graphic description checked",
+        "summary": "Map distinguishes properties subject to eviction proceedings, settlement infrastructure, vulnerable property and access restrictions in Sheikh Jarrah. It is later context, not a depiction of April access conditions.",
+        "uncertainty": "Screenshot retrieval failed. No cadastral title, precise boundary or sovereignty determination; underlying imagery provenance not audited.",
+        "rights": "Link only; image reuse rights not verified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-556",
+        "title": "Israeli Foreign Ministry response to Human Rights Watch",
+        "date": "2021-04-27",
+        "publication_date": "2021-04-27",
+        "source": "Reuters quoting Israeli Foreign Ministry",
+        "url": "https://ca.investing.com/news/world-news/human-rights-watch-accuses-israel-of-apartheid-crimes-against-palestinians-2420729",
+        "classification": "Attributed written official response; corroborated by NPR and Israel National News; original ministry release not recovered",
+        "quote": "both preposterous and false",
+        "language": "English as published by Reuters; original language not independently verified",
+        "summary": "Ministry rejected HRW allegations and alleged bias; this establishes its public rejection, not the truth of either party’s claims.",
+        "uncertainty": "Original ministry statement and full legal rebuttal remain outstanding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-568",
+        "title": "Special Coordinator Wennesland’s Briefing to the Security Council on the Situation in the Middle East, Reporting on Implementation of Resolution 2334",
+        "date": "2021-03-25",
+        "publication_date": "2021-03-25",
+        "source": "UNISPAL / UNSCO",
+        "url": "https://www.un.org/unispal/en/document/special-coordinator-wenneslands-briefing-to-the-security-council-on-the-situation-in-the-middle-east-3",
+        "classification": "Institutional catalogue with separate briefing and full meeting video labels",
+        "summary": "Security Council session on implementation of Resolution 2334 and political developments.",
+        "duration": "Not verified; event listing scheduled three hours, not recording runtime.",
+        "language": "English catalogue; interpretation unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Recording playback, completeness and upload timestamp unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-810",
+        "title": "Human Rights Watch 2021 — apartheid and persecution allegations versus government response",
+        "date": "2021-04-27",
+        "url": "https://www.hrw.org/news/2021/04/27/abusive-israeli-policies-constitute-crimes-apartheid-persecution",
+        "classification": "Preliminary comparative legal evidence; NGO findings and attributed official response",
+        "summary": "HRW argues that discriminatory policies plus intent, systematic oppression and inhumane acts meet legal thresholds. It distinguishes its legal analysis from a simple South Africa analogy; Israel’s Foreign Ministry rejects the allegations and claims bias. Evaluate each statutory element, geographic scope, state authority, evidence and counterevidence separately.",
+        "support": "https://www.hrw.org/report/2021/04/27/threshold-crossed/israeli-authorities-and-crimes-apartheid-and-persecution ; https://legal.un.org/ilc/texts/instruments/english/conventions/7_4_1998.pdf",
+        "counterevidence": "https://ca.investing.com/news/world-news/human-rights-watch-accuses-israel-of-apartheid-crimes-against-palestinians-2420729 ; https://www.kpbs.org/news/2021/04/27/israel-accused-of-apartheid-crimes-by-human",
+        "uncertainty": "No independent final adjudication in these documents. Original ministry response, individual alleged acts and intent evidence require audit."
+      },
+      {
+        "id": "CASE-811",
+        "title": "Sheikh Jarrah — April court proposal, restitution and displacement",
+        "date": "2021-04-20",
+        "url": "https://www.ochaopt.org/sites/default/files/demolition_monthly_report_april_2021.pdf",
+        "classification": "Preliminary comparative legal evidence; OCHA report and advocacy submission",
+        "summary": "The April court proposal reportedly linked protected tenancy to acknowledgment of claimant title. The families’ ICC submission challenged threatened displacement. Distinguish disputed private title, tenancy, Israeli domestic restitution mechanisms, occupation law and actual eviction; later October proposal is a separate procedural development.",
+        "support": "https://www.ochaopt.org/sites/default/files/demolition_monthly_report_april_2021.pdf ; https://www.alhaq.org/advocacy/18240.html ; https://www.un.org/unispal/document/evictions-in-sheikh-jarrah-neighbourhood-of-east-jerusalem-ohchr-press-briefing-notes/",
+        "counterevidence": "Claimant’s asserted historic ownership and domestic court proceedings; original deeds, contracts and Hebrew judgments not independently obtained.",
+        "uncertainty": "Do not infer ownership or criminal liability from either party’s position. Al-Haq headline/body endorsement totals differ."
+      },
+      {
+        "id": "CASE-812",
+        "title": "April 2021 US assistance — announced allocation versus disbursement and oversight",
+        "date": "2021-04-07",
+        "url": "https://2021-2025.state.gov/the-united-states-restores-assistance-for-the-palestinians/",
+        "classification": "Preliminary funding and policy comparison; official statement",
+        "summary": "State Department announced $75m economic and development aid, $10m USAID peacebuilding, $150m UNRWA humanitarian funding, separate from $15m announced in March. The announcement includes legal compliance and oversight commitments. Distinguish planned allocation from payment, recipient, actual end use and any diversion.",
+        "support": "https://2021-2025.state.gov/the-united-states-restores-assistance-for-the-palestinians/ ; https://www.foxnews.com/politics/u-s-to-restore-aid-to-palestinians-in-235-million-funding-package",
+        "counterevidence": "Contemporary objections to UNRWA funding are reported by Fox; actual grant and audit records needed to assess misuse.",
+        "uncertainty": "No disbursement or ultimate beneficiary audit in this installment."
+      }
+    ]
+  },
+  "documentary_audit": {
+    "coverage": "Selected event dates, not exhaustive; period indexes not separate incidents.",
+    "vaccination": {
+      "WHO_COVAX_doses": 61440,
+      "West_Bank": 40140,
+      "Gaza": 21300,
+      "OCHA_March_narrative_Pfizer": 37400,
+      "OCHA_table_Pfizer": 37440,
+      "April_people": 253937,
+      "April_second_doses": 172916
+    },
+    "Gaza_March": {
+      "Erez_entries": 2212,
+      "Erez_exits": 2191,
+      "permit_applications": 1293,
+      "approved_percent": 66,
+      "Rafah_entries": 7332,
+      "Rafah_exits": 6195
+    },
+    "Al_Haq_endorsements": {
+      "headline": 190,
+      "body": 191
+    },
+    "limitations": "NBC domain blocked; no new US ABC record. CNN syndicated index only; OCHA map and demolition PDF screenshot failed. HRW and Israeli response distinguished. No full audiovisual playback."
+  }
+}
