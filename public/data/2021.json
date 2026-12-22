@@ -1547,6 +1547,19 @@
     "status": "Published text checked; underlying factual audit pending"
   },
   {
+    "id": "I401-001",
+    "event_date": "2021-07-02",
+    "publication_date": "2021-07-08",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Response to the escalation in the oPt | Situation Report No. 7 (2-7 July 2021)",
+    "summary": "OCHA reported that settlers vacated Evyatar following an agreement, while buildings remained and land classification was pending.",
+    "url": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-7-2-7-july-2021",
+    "notes": "Retrospective event-date index; compare Reuters June 30 agreement; original title deeds not audited.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I166-001",
     "event_date": "2021-07-06",
     "publication_date": "2021-07-06",
@@ -1558,6 +1571,123 @@
     "notes": "Assessment conducted May 25–June 25; damage, loss and financing need are separate concepts; estimates not disbursements. Publisher lead and body contain different casualty summaries; omitted here pending reconciliation.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-002",
+    "event_date": "2021-07-06",
+    "publication_date": "2021-07-06",
+    "source": "World Bank / UN / EU",
+    "kind": "Assessment catalogue",
+    "title": "The Gaza 2021 Rapid Damage and Needs Assessment- June 2021",
+    "summary": "Joint assessment estimated physical damage, economic losses and recovery requirements following May hostilities.",
+    "url": "https://www.worldbank.org/en/country/westbankandgaza/publication/the-gaza-2021-rapid-damage-and-needs-assessment-june-2021",
+    "notes": "Distinct report catalogue, not independent corroboration of existing press release I166-001; PDF retrieval failed.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-003",
+    "event_date": "2021-07-07",
+    "publication_date": "2021-07-07",
+    "source": "OCHA",
+    "kind": "Flash update",
+    "title": "Occupied Palestinian Territory (oPt): Flash Update #6 – Humsa - Al Bqai’a",
+    "summary": "OCHA reported demolition or confiscation and renewed displacement of eleven households.",
+    "url": "https://www.ochaopt.org/sites/default/files/humsa-flash-update-6_0.pdf",
+    "notes": "Preliminary count includes 36 children; July 8 report says 35. PDF text recovered; screenshots failed.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-004",
+    "event_date": "2021-07-12",
+    "publication_date": "2021-07-30",
+    "source": "OCHA",
+    "kind": "Situation report event index",
+    "title": "Response to the escalation in the oPt | Situation Report No. 8 (8-28 July 2021)",
+    "summary": "OCHA reported partial relaxation of commercial imports and fishing restrictions.",
+    "url": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-8-8-28-july-2021",
+    "notes": "Period report, not a contemporaneous July 12 article.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-005",
+    "event_date": "2021-07-14",
+    "publication_date": "2021-07-30",
+    "source": "OCHA",
+    "kind": "Situation report event index",
+    "title": "Response to the escalation in the oPt | Situation Report No. 8 (8-28 July 2021)",
+    "summary": "OCHA reported confiscation of structures at Ras al Tin and displacement of thirteen households.",
+    "url": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-8-8-28-july-2021",
+    "notes": "Same report as July 12, not independent corroboration.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-006",
+    "event_date": "2021-07-19",
+    "publication_date": "2021-07",
+    "source": "Ben & Jerry’s",
+    "kind": "Corporate statement",
+    "title": "Ben & Jerry’s Will End Sales of Our Ice Cream in the Occupied Palestinian Territory",
+    "summary": "Company announced nonrenewal of its license at the end of 2022 and stated an intention to continue sales within Israel.",
+    "url": "https://www.benjerry.com/about-us/media-center/opt-statement?trk=article-ssr-frontend-pulse-little-text-block",
+    "notes": "Page dates statement to July; Reuters confirms July 19. Policy announcement is not proof of implementation.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-007",
+    "event_date": "2021-07-19",
+    "publication_date": "2021-07-20",
+    "source": "CNN Newsource / LocalNews8",
+    "kind": "News article",
+    "title": "Ben & Jerry’s will stop selling ice cream in Palestinian territories",
+    "summary": "CNN Business covered the corporate decision and political pressure preceding it.",
+    "url": "https://localnews8.com/money/cnn-business-consumer/2021/07/20/ben-jerrys-will-stop-selling-ice-cream-in-palestinian-territories/",
+    "notes": "CNN byline; original feed dated July 19, local publication July 20.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-008",
+    "event_date": "2021-07-20",
+    "publication_date": "2021-07-20",
+    "source": "Reuters / Investing.com",
+    "kind": "News article",
+    "title": "Israel PM warns Unilever boss over Ben & Jerry's boycott",
+    "summary": "Israeli prime minister opposed the territorial sales decision and urged consequences.",
+    "url": "https://www.investing.com/news/stock-market-news/israel-pm-warns-unilever-of-severe-consequences-from-ben--jerrys-decision-2562413",
+    "notes": "Reported government position; distinction between territorial boycott and boycott of Israel as a whole remains important.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-009",
+    "event_date": "2021-07-20",
+    "publication_date": "2021-07-20",
+    "source": "Fox News",
+    "kind": "Opinion interview",
+    "title": "Tomi Lahren on Ben & Jerry's decision to nix West Bank sales: I wish companies sold products instead of virtue",
+    "summary": "Fox Nation host criticized corporate political activism.",
+    "url": "https://www.foxnews.com/media/tomi-lahren-on-ben-jerrys-decision-to-nix-west-bank-sales-i-wish-companies-sold-products-instead-of-virtue",
+    "notes": "Opinion and attributed commentary, not factual adjudication.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-010",
+    "event_date": "2021-07-21",
+    "publication_date": "2021-07-21",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "NJ supermarket pulls Ben & Jerry's after West Bank boycott announcement",
+    "summary": "Fox & Friends catalogued an interview with a retailer who opposed the company decision.",
+    "url": "https://www.foxnews.com/video/6264594554001",
+    "notes": "Catalogue runtime 3:23; recording not played. Retailer accusation is attributed opinion.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I166-002",
@@ -1573,6 +1703,45 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "id": "I401-011",
+    "event_date": "2021-07-25",
+    "publication_date": "2021-07-30",
+    "source": "OCHA",
+    "kind": "Situation report event index",
+    "title": "Response to the escalation in the oPt | Situation Report No. 8 (8-28 July 2021)",
+    "summary": "OCHA reported renewed hostilities and tighter maritime access restrictions.",
+    "url": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-8-8-28-july-2021",
+    "notes": "Same report as July 12 and 14; distinguish security rationale and civilian economic impact.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-012",
+    "event_date": "2021-07-28",
+    "publication_date": "2021-07-28",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East including the Palestinian question (As Delivered by UN DEPUTY SPECIAL COORDINATOR HASTINGS",
+    "summary": "Hastings reviewed recovery estimates and ongoing humanitarian needs.",
+    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-11",
+    "notes": "Published as-delivered text, not independently aligned to recording.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-013",
+    "event_date": "2021-08-16",
+    "publication_date": "2021-09-03",
+    "source": "OCHA",
+    "kind": "Situation report event index",
+    "title": "Response to the escalation in the oPt | Situation Report No. 9 (August 2021)",
+    "summary": "OCHA reported reopening of schools and renewed cross-border hostilities.",
+    "url": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-9-august-2021",
+    "notes": "Later period report; not a contemporary August 16 publication.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I166-003",
     "event_date": "2021-08-19",
     "publication_date": "2021-08-19",
@@ -1584,6 +1753,19 @@
     "notes": "Signed MoU itself not recovered; this is the embassy statement, not an audit of beneficiaries.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-014",
+    "event_date": "2021-08-19",
+    "publication_date": "2021-08-19",
+    "source": "AP / KVIA",
+    "kind": "News article",
+    "title": "Israel announces resumption of Qatari payments to Gaza",
+    "summary": "AP reported agreement on a UN-administered channel intended to provide aid to families while reducing diversion risks.",
+    "url": "https://kvia.com/ap-national-news/2021/08/19/israel-announces-resumption-of-qatari-payments-to-gaza/",
+    "notes": "AP syndication; mechanism announcement does not verify each transfer.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I166-004",
@@ -1638,6 +1820,19 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "id": "I401-015",
+    "event_date": "2021-08-27",
+    "publication_date": "2021-08-27",
+    "source": "CNN Newsource / ABC17NEWS",
+    "kind": "News article",
+    "title": "Biden meets with new Israeli prime minister: ‘We’ve become close friends’",
+    "summary": "CNN described diplomatic reset and remaining policy differences between Biden and Bennett.",
+    "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2021/08/27/biden-meets-with-new-israeli-prime-minister-weve-become-close-friends/",
+    "notes": "CNN byline on local ABC affiliate; not national ABC News reporting.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I166-008",
     "event_date": "2021-08-29",
     "publication_date": "2021-08-30",
@@ -1675,6 +1870,32 @@
     "notes": "Official English text marked as delivered; audio alignment and accounting records outstanding.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-016",
+    "event_date": "2021-08-30",
+    "publication_date": "2021-09-03",
+    "source": "OCHA",
+    "kind": "Situation report event index",
+    "title": "Response to the escalation in the oPt | Situation Report No. 9 (August 2021)",
+    "summary": "OCHA reported resumption of certain construction imports and ongoing displacement.",
+    "url": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-9-august-2021",
+    "notes": "Same report as August 16, not independent corroboration.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I401-017",
+    "event_date": "2021-08-31",
+    "publication_date": "2021-08-31",
+    "source": "AP / KESQ",
+    "kind": "News article",
+    "title": "Israel approves steps to ease Gaza Strip blockade",
+    "summary": "AP described measures to expand commercial access, water supply and merchant entry conditional on security stability.",
+    "url": "https://kesq.com/news/ap-national-news/2021/08/31/israel-approves-steps-to-ease-gaza-strip-blockade/",
+    "notes": "US publication August 31; article refers to Wednesday local time (September 1); event date used as announcement/report index, not proof of implementation. Local date ambiguity retained.",
+    "language": "English (published text or translation)",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I166-011",
