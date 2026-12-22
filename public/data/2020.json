@@ -1469,6 +1469,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2020-09-01",
+    "publication_date": "2020-10-23",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Snapshot | September 2020",
+    "summary": "Fuel deliveries resumed, allowing the power plant to operate again.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-september-2020",
+    "notes": "Event extracted from later monthly report; same report as September 27/30 entries.",
+    "id": "I396-001",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I161-015",
     "event_date": "2020-09-06",
     "publication_date": "2020-10-23",
@@ -1480,6 +1493,19 @@
     "notes": "Retrospective monthly report dated October 23; event date refers to mechanism activation.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-09",
+    "publication_date": "2020-09-09",
+    "source": "Reuters / Ahram Online",
+    "kind": "News article",
+    "title": "Palestinians fail to persuade Arab ministers to condemn UAE-Israel deal",
+    "summary": "Arab League ministers did not reach agreement on a Palestinian draft criticizing normalization, while Saudi support for Palestinian statehood continued.",
+    "url": "https://english.ahram.org.eg/WorldCup/News/379698.aspx",
+    "notes": "Syndicated Reuters; original draft and meeting minutes not recovered.",
+    "id": "I396-002",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I161-016",
@@ -1519,6 +1545,32 @@
     "notes": "",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-11",
+    "publication_date": "2020-09-11",
+    "source": "Fox News",
+    "kind": "Rush transcript",
+    "title": "Do Mideast agreements validate President Trump's foreign policy?",
+    "summary": "Special Report discussed the newly announced Bahrain agreement.",
+    "url": "https://www.foxnews.com/transcript/do-mideast-agreements-validate-president-trumps-foreign-policy",
+    "notes": "Publisher identifies rush transcript; actual broadcast playback not checked.",
+    "id": "I396-003",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-11",
+    "publication_date": "2020-09-11",
+    "source": "Fox News",
+    "kind": "Opinion",
+    "title": "Rabbi Abraham Cooper: Bahrain-Israel deal shows why Trump deserves Nobel Peace Prize",
+    "summary": "Cooper argued that the diplomatic agreements warranted a peace prize.",
+    "url": "https://www.foxnews.com/opinion/bahrain-israel-rabbi-abraham-cooper",
+    "notes": "Opinion, not independent evidence of diplomatic effects.",
+    "id": "I396-004",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2020-09-15",
@@ -1638,6 +1690,19 @@
     "status": "Official treaty registry checked"
   },
   {
+    "event_date": "2020-09-16",
+    "publication_date": "2020-09-16",
+    "source": "United Nations",
+    "kind": "Press conference transcript",
+    "title": "Abraham Accord, Quartet - Press Conference by Secretary-General António Guterres at UN Headquarters (SG/SM/20258) (Excerpts)",
+    "summary": "Guterres welcomed the suspension of annexation and urged further progress on the two-state solution.",
+    "url": "https://www.un.org/unispal/en/document/abraham-accord-quartet-press-conference-by-secretary-general-antonio-guterres-at-un-headquarters-sg-sm-20258-excerpts",
+    "notes": "Institutional transcript excerpt, not audio audit.",
+    "id": "I396-005",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I161-013",
     "event_date": "2020-09-18",
     "publication_date": "2020-09-18",
@@ -1651,6 +1716,32 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2020-09-22",
+    "publication_date": "2020-09-22",
+    "source": "Reuters / Dawn",
+    "kind": "News article",
+    "title": "Angered by Arab-Israel ties, Palestine quits chairing Arab League sessions",
+    "summary": "Palestinian foreign minister announced relinquishing the rotating chairmanship in protest; this was not withdrawal from the League.",
+    "url": "https://www.dawn.com/news/1581039/angered-by-arab-israel-ties-palestine-quits-chairing-arab-league-sessions",
+    "notes": "Syndicated Reuters; original letter not retrieved.",
+    "id": "I396-006",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-24",
+    "publication_date": "2020-09-24",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "General Assembly 75th Session: 8th and 9th Meetings – Press Release (GA/12270) (Excerpts)",
+    "summary": "Bahrain’s king defended normalization as supporting regional stability and maintaining Bahrain’s Palestinian policy.",
+    "url": "https://www.un.org/unispal/document/general-assembly-75th-session-8th-and-9th-meetings-press-release-ga-12270-excerpts/",
+    "notes": "UN summary, not verbatim speech.",
+    "id": "I396-007",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I161-014",
     "event_date": "2020-09-25",
     "publication_date": "2020-09-25",
@@ -1662,6 +1753,123 @@
     "notes": "English translation supplied by delegation; screenshot failed; date of original recording not established.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-25",
+    "publication_date": "2020-09-25",
+    "source": "Reuters / Ahram Online",
+    "kind": "News article",
+    "title": "In UN speech, Palestinian leader Abbas calls for international Mideast peace conference early next year",
+    "summary": "Abbas sought a new international conference under UN and Quartet auspices.",
+    "url": "https://english.ahram.org.eg/NewsContent/2/8/385905/World/Region/In-UN-speech%2C-Palestinian-leader-Abbas-calls-for-i.aspx",
+    "notes": "Reported proposal, not proof of conference or negotiations.",
+    "id": "I396-008",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-27",
+    "publication_date": "2020-10-23",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Snapshot | September 2020",
+    "summary": "Egypt reopened Rafah for three days; OCHA counted 1,700 entries and 2,659 exits.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-september-2020",
+    "notes": "Event date differs from report date; counts are movements.",
+    "id": "I396-009",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-29",
+    "publication_date": "2020-09-29",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "Special Coordinator Briefs Security Council on the Situation in the Middle, Including the Palestinian Question – Press Release (SC/14315)",
+    "summary": "Mladenov expressed hope that normalization would help restart Israeli–Palestinian negotiations.",
+    "url": "https://www.un.org/unispal/document/special-coordinator-briefs-security-council-on-the-situation-in-the-middle-including-the-palestinian-question-press-release-sc-14315/",
+    "notes": "Institutional meeting summary, not verbatim record.",
+    "id": "I396-010",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-09-30",
+    "publication_date": "2020-10-23",
+    "source": "OCHA",
+    "kind": "Reporting-period index",
+    "title": "Gaza Strip: Snapshot | September 2020",
+    "summary": "OCHA reported 409 Erez exits, about 370 entries and renewed medical permit coordination via WHO.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-september-2020",
+    "notes": "Period-end indexing convention, not a single event. Same report as September 1 and 27.",
+    "id": "I396-011",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-10-11",
+    "publication_date": "2020-10-11",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Palestinian president meets with World Jewish Congress' Ronald Lauder in West Bank: report",
+    "summary": "Fox reported a meeting and noted Palestinian leadership denied a White House deal.",
+    "url": "https://www.foxnews.com/world/palestine-president-jewish-congress-leader-west-bank-report",
+    "notes": "Attributed reporting; meeting minutes and outcomes not established.",
+    "id": "I396-012",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-10-14",
+    "publication_date": "2020-10-14",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel and Lebanon hold historic talks on maritime border",
+    "summary": "US-mediated talks began at a UN facility; both sides distinguished maritime negotiations from normalization.",
+    "url": "https://www.foxnews.com/world/israel-and-lebanon-hold-historic-talks-on-maritime-border",
+    "notes": "Regional context; not Palestinian border negotiations. Corroboration: https://lebanon.un.org/en/103168-joint-statement-launch-israel-lebanon-maritime-talks",
+    "id": "I396-013",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-10-18",
+    "publication_date": "2020-10-18",
+    "source": "Reuters / Investing.com",
+    "kind": "News article",
+    "title": "Israel sends treaty delegation to Bahrain with Trump aides",
+    "summary": "Israeli and US delegations traveled to Bahrain to formalize relations.",
+    "url": "https://www.investing.com/news/world-news/israel-sends-treaty-delegation-to-bahrain-with-trump-aides-2327155",
+    "notes": "Contemporary reporting; treaty registration corroborates signature date.",
+    "id": "I396-014",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-10-18",
+    "publication_date": "2021-03-09",
+    "source": "UN Treaty Collection",
+    "kind": "Treaty registration catalogue",
+    "title": "Joint communiqué on the establishment of diplomatic, peaceful and friendly relations between the State of Israel and the Kingdom of Bahrain",
+    "summary": "UN registration 56566 records conclusion in Manama October 18, entry into force December 10, and registration March 9, 2021.",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002805a7d2b",
+    "notes": "Publication date field is registration date, not original signature or first publication; authentic languages Hebrew, English and Arabic.",
+    "id": "I396-015",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-10-20",
+    "publication_date": "2020-10-20",
+    "source": "UAE Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "UAE Delegation to Israel Signs Agreements to Strengthen Cooperation in Investment, Tourism, and Technology",
+    "summary": "Emirati delegation signed cooperation agreements with Israeli counterparts.",
+    "url": "https://www.mofa.gov.ae/en/mediahub/news/2020/10/20/20-10-2020-uae-cooperation",
+    "notes": "Official statement; signature distinct from ratification and implementation.",
+    "id": "I396-016",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2020-10-23",
@@ -1727,6 +1935,32 @@
     "notes": "Transcript explicitly begins in progress; not a full call record.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-10-24",
+    "publication_date": "2020-10-24",
+    "source": "Fox News",
+    "kind": "Opinion",
+    "title": "Fred Fleitz: Sudan-Israel agreement normalizing relations marks a revolutionary change — all thanks to Trump",
+    "summary": "Fleitz praised the diplomatic announcement as a major change in US foreign policy.",
+    "url": "https://www.foxnews.com/opinion/trump-sudan-israel-fred-fleitz",
+    "notes": "Opinion, not evidence that normalization was fully implemented.",
+    "id": "I396-017",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2020-10-31",
+    "publication_date": "2020-12-01",
+    "source": "OCHA",
+    "kind": "Reporting-period index",
+    "title": "Gaza Strip: Snapshot | October 2020",
+    "summary": "OCHA reported around 1,300 Erez movements in both directions, Rafah closed to passengers, and Gaza unemployment at 48.6% in the third quarter.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-october-2020",
+    "notes": "Period-end index, not single-day event; bidirectional total is not comparable to exit-only figures.",
+    "id": "I396-018",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I162-005",
