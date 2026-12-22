@@ -1,0 +1,346 @@
+{
+  "edition": "3.89",
+  "parent": "3.88",
+  "scope": "May–June 2019 gap filling",
+  "records": [
+    {
+      "id": "I388-001",
+      "event_date": "2019-05-06",
+      "publication_date": "2019-05-06",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "After latest fighting, Israel's Gaza blockade questioned",
+      "summary": "AP reviewed the security and humanitarian implications of restrictions following the renewed truce.",
+      "url": "https://www.foxnews.com/world/after-latest-fighting-israels-gaza-blockade-questioned",
+      "notes": "Analysis; not proof of agreed ceasefire terms.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-002",
+      "event_date": "2019-05-10",
+      "publication_date": "2019-05-10",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israel reopens fishing zone off Gaza's coast after truce",
+      "summary": "COGAT announced reopening of fishing access to a maximum of 12 nautical miles.",
+      "url": "https://www.foxnews.com/world/israel-reopens-fishing-zone-off-gazas-coast-after-truce",
+      "notes": "Announced access limit; not a territorial maritime boundary.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-003",
+      "event_date": "2019-05-15",
+      "publication_date": "2019-05-15",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Nearly 65 Palestinians injured in protests along Gaza-Israeli border: officials",
+      "summary": "Fox reported Nakba anniversary demonstrations and attributed injuries to officials; Israeli military described violent incidents.",
+      "url": "https://www.foxnews.com/world/palestinians-injured-protests-gaza-israeli-border-catastrophe-nabka",
+      "notes": "Injury figures and individual conduct not independently audited.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-004",
+      "event_date": "2019-05-20",
+      "publication_date": "2019-05-20",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Palestinians give cool reception to US peace conference",
+      "summary": "Palestinian leadership objected to economic talks without a political framework.",
+      "url": "https://www.foxnews.com/world/palestinians-give-cool-reception-to-us-peace-conference",
+      "notes": "Attributed diplomatic position; final-status proposal not yet issued.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-005",
+      "event_date": "2019-05-21",
+      "publication_date": "2019-05-21",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Bahrain defends decision to host White House Mideast meeting",
+      "summary": "Bahraini foreign minister supported Palestinian statehood with East Jerusalem as capital while defending the workshop.",
+      "url": "https://www.foxnews.com/world/bahrain-defends-decision-to-host-white-house-mideast-meeting",
+      "notes": "Reported public position; original post not recovered.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-006",
+      "event_date": "2019-05-21",
+      "publication_date": "2019-05-21",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israel expands Gaza fishing zone, implementing cease-fire",
+      "summary": "COGAT announced fishing access up to 15 nautical miles as mediated calm continued.",
+      "url": "https://www.foxnews.com/world/israel-expands-gaza-fishing-zone-implementing-cease-fire",
+      "notes": "Maximum permitted distance; exact zonal geometry not established.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-007",
+      "event_date": "2019-05-22",
+      "publication_date": "2019-05-22",
+      "source": "United Nations",
+      "kind": "Meeting catalogue",
+      "title": "Special Coordinator Mladenov, UNRWA Commissioner-General Krähenbühl Brief Security Council – Verbatim Record (S/PV.8532)",
+      "summary": "UN catalogue identifies briefings concerning humanitarian relief, refugees and ceasefire issues.",
+      "url": "https://www.un.org/unispal/document/special-coordinator-mladenov-unrwa-commissioner-general-krahenbuhl-brief-security-council-verbatim-record-s-pv-8532/",
+      "notes": "Catalogue verified; full proceedings and playback pending.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source / catalogue checked; direct retrieval or playback pending"
+    },
+    {
+      "id": "I388-008",
+      "event_date": "2019-05-28",
+      "publication_date": "2019-05-28",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "With crisis unresolved, Israel seems headed toward elections",
+      "summary": "AP reported the preliminary parliamentary dissolution motion and continuing coalition impasse.",
+      "url": "https://www.foxnews.com/world/with-crisis-unresolved-israel-seems-headed-toward-elections",
+      "notes": "Preliminary vote, not final dissolution; new election subsequently confirmed.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-009",
+      "event_date": "2019-05-28",
+      "publication_date": "2019-05-28",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Trump team faces tough audiences as it sells Mideast plan",
+      "summary": "AP described regional allies' reservations about the forthcoming economic workshop.",
+      "url": "https://www.foxnews.com/world/trump-team-faces-tough-audiences-as-it-sells-mideast-plan",
+      "notes": "Distinct AP article from existing Fox byline of same day.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-010",
+      "event_date": "2019-06-12",
+      "publication_date": "2019-06-12",
+      "source": "United Nations",
+      "kind": "Press briefing excerpt",
+      "title": "Daily Press Briefing – Update on UN Participation in the Manama Meeting [“Peace to Prosperity” Economic Workshop] (Excerpts)",
+      "summary": "Deputy spokesperson identified Jamie McGoldrick as prospective UN representative.",
+      "url": "https://www.un.org/unispal/document/daily-press-briefing-update-on-un-participation-in-the-manama-meeting-peace-to-prosperity-economic-workshop-excerpts/",
+      "notes": "Near-verbatim media briefing; not an official record or endorsement.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-011",
+      "event_date": "2019-06-13",
+      "publication_date": "2019-06-13",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Arab League: Israel-Palestinian peace must have 2 states",
+      "summary": "Arab League secretary-general objected to an economic approach that displaced final-status negotiations.",
+      "url": "https://www.foxnews.com/world/arab-league-israel-palestinian-peace-must-have-2-states",
+      "notes": "Reported diplomatic statement; original oral recording pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-012",
+      "event_date": "2019-06-13",
+      "publication_date": "2019-06-13",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Israel strikes Gaza after militants fired rocket overnight",
+      "summary": "AP documented renewed hostilities and reported restrictions on Palestinian fishing.",
+      "url": "https://www.foxnews.com/world/israel-strikes-gaza-after-militants-fired-rocket-overnight",
+      "notes": "Military claims attributed; individual incidents not independently investigated.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-013",
+      "event_date": "2019-06-20",
+      "publication_date": "2019-06-20",
+      "source": "United Nations",
+      "kind": "Meeting record lead",
+      "title": "Security Council meeting 8557 — Resolution 2334 implementation (editorial label)",
+      "summary": "Indexed verbatim record reports nearly 6,000 housing units advanced, approved or tendered in the West Bank including East Jerusalem, not completed construction.",
+      "url": "https://www.un.org/unispal/wp-content/uploads/2019/09/S.PV_.8557.pdf",
+      "notes": "Indexed passages and institutional catalogue checked; PDF retrieval failed. Reporting period March 25–June 10.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source / catalogue checked; direct retrieval or playback pending"
+    },
+    {
+      "id": "I388-014",
+      "event_date": "2019-06-22",
+      "publication_date": "2019-06-22",
+      "source": "White House / UNISPAL",
+      "kind": "Policy factsheet lead",
+      "title": "Peace to Prosperity Plan Framework Released by White House – Factsheet",
+      "summary": "Proposed investment and reform framework focused on the economy, people and institutions.",
+      "url": "https://www.un.org/unispal/en/document/peace-to-prosperity-plan-framework-released-by-white-house-factsheet",
+      "notes": "Indexed institutional reproduction; direct retrieval failed. Proposal, not disbursement or UN endorsement.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source / catalogue checked; direct retrieval or playback pending"
+    },
+    {
+      "id": "I388-015",
+      "event_date": "2019-06-26",
+      "publication_date": "2019-06-26",
+      "source": "International Monetary Fund",
+      "kind": "Official statement",
+      "title": "Statement by the IMF Managing Director on the Peace to Prosperity Workshop",
+      "summary": "Christine Lagarde confirmed attendance and discussed conditional opportunities for economic growth and inclusion.",
+      "url": "https://www.imf.org/en/news/articles/2019/06/26/pr19242-statement-by-the-imf-managing-director-on-the-peace-to-prosperity-workshop",
+      "notes": "Attendance does not establish a financing pledge.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-016",
+      "event_date": "2019-06-28",
+      "publication_date": "2019-06-28",
+      "source": "International Institute for Strategic Studies",
+      "kind": "Contemporary analysis",
+      "title": "‘Peace to Prosperity’: lofty ambitions, fatal flaws",
+      "summary": "Elisabeth Marteu criticized the economic framework's lack of a defined political settlement.",
+      "url": "https://www.iiss.org/online-analysis/online-analysis/2019/06/peace-to-prosperity/",
+      "notes": "Expert analysis, not a contemporaneous negotiated agreement.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I388-017",
+      "event_date": "2019-06-30",
+      "publication_date": "",
+      "source": "OCHA",
+      "kind": "Monthly statistical period-end index",
+      "title": "Gaza Crossings’ Operations Status: Monthly Update — June 2019 (editorial label)",
+      "summary": "OCHA recorded 16,332 Erez exits, 9,817 Rafah movements and 263 outbound truckloads.",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_june_2019.pdf",
+      "notes": "Both pages visually checked. Report created July 17; exact publication date unestablished. Event date is period-end index.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-400",
+        "title": "Gaza Crossings’ Operations Status — June 2019",
+        "period": "June 2019",
+        "created": "2019-07-17",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_june_2019.pdf",
+        "classification": "Contemporary thematic administrative map; both PDF pages visually checked",
+        "summary": "Legend distinguishes international boundary, armistice declaration line, operating and closed crossings. Erez 16,332 exits; Rafah 9,817 movements; 6,848 non-fuel truckloads through Kerem Shalom and 343 through Salah ad Din (7,191 total); 263 outbound truckloads.",
+        "uncertainty": "Not evidence of sovereignty or ownership. Publication date not established; source figures count movements, not persons. Raw data and item-level reproduction rights pending.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-545",
+        "title": "Jared Kushner — Bahrain workshop, distinction between economic and political talks",
+        "date": "2019-06-25",
+        "publication_date": "2019-07-04",
+        "source": "White House",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-white-house-senior-advisor-jared-kushner-peace-prosperity-workshop/",
+        "classification": "Official as-delivered English transcript; policy statement",
+        "quote": "However, today is not about the political issues. We will get to those at the right time.",
+        "language": "Original English; no translation needed",
+        "summary": "Kushner acknowledged that durable economic progress depended on a political resolution while postponing discussion of political terms.",
+        "uncertainty": "Published transcript, not independently aligned to recording. Not proof of any party’s private intentions.",
+        "rights": "Link only; quotation excerpt."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-553",
+        "title": "LIVE Replay | Jared Kushner opens the \"Peace to Prosperity\" workshop in Bahrain",
+        "date": "2019-06-25",
+        "publication_date": "2019-06-25",
+        "source": "euronews / YouTube",
+        "url": "https://www.youtube.com/watch?v=X6n6mdXmi3U",
+        "classification": "Verified publisher catalogue; livestream replay",
+        "summary": "Opening address in Manama; official transcript released July 4: https://trumpwhitehouse.archives.gov/briefings-statements/remarks-white-house-senior-advisor-jared-kushner-peace-prosperity-workshop/",
+        "duration": "Unverified",
+        "language": "English transcript; audio tracks not checked",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Catalogue title and upload date checked; runtime, completeness and playback alignment pending."
+      },
+      {
+        "id": "AV-554",
+        "title": "Thousands of Palestinians protest at the Israel border to mark Nakba",
+        "date": "2019-05-15",
+        "publication_date": "2019-05-15",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/6037139360001",
+        "classification": "Publisher catalogue; raw news clip label",
+        "summary": "Publisher describes footage of anniversary demonstrations. Not a complete record of the events.",
+        "duration": "1:27 (catalogue)",
+        "language": "Audio tracks unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Catalogue date and runtime checked; playback and original filming time not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-784",
+        "title": "Bahrain workshop — economic proposal versus rejected final-status agreement",
+        "date": "2019-06-25",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-white-house-senior-advisor-jared-kushner-peace-prosperity-workshop/",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "The May 19 joint announcement and June 25 official transcript establish that the workshop was an economic initiative rather than a presentation of final-status terms. Reuters reported a proposed $50 billion regional investment framework over ten years; the amount was a target, not a binding pledge. Palestinian leadership objected to the sequencing and absence of political terms; US proponents regarded investment planning as complementary to a later settlement. Rejection of attendance does not prove rejection of a specified bilateral agreement.",
+        "support": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2019/06/MEP-narrative-document_FINAL.pdf",
+        "counterevidence": "https://www.foxnews.com/world/palestinians-give-cool-reception-to-us-peace-conference",
+        "uncertainty": "Full economic proposal PDF retrieval failed; indexed foreword corroborates target. Original PLO statement and complete investment commitments require audit."
+      },
+      {
+        "id": "CASE-785",
+        "title": "Gaza access — ceasefire-linked fishing and commercial permits versus ongoing restrictions",
+        "date": "2019-06-30",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_june_2019.pdf",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "COGAT announced a maximum 12-nautical-mile fishing allowance May 10 and 15 on May 21; AP reported renewed restrictions in June amid hostilities. OCHA recorded June easing of merchant eligibility and 16,332 Erez exits, while Rafah movements fell relative to the January–May mean and non-fuel imports declined. Access changes are neither proof of full ceasefire compliance nor maritime sovereignty; humanitarian effects and security justifications require separate evaluation.",
+        "support": "https://www.foxnews.com/world/israel-expands-gaza-fishing-zone-implementing-cease-fire",
+        "counterevidence": "https://www.foxnews.com/world/israel-strikes-gaza-after-militants-fired-rocket-overnight",
+        "uncertainty": "Original signed truce terms, COGAT orders, detailed maritime boundaries, enforcement evidence and independent outcome measures pending."
+      }
+    ]
+  },
+  "documentary_audit": {
+    "limitations": [
+      "NBC and CNN publisher domains blocked by robots; ABC search returned no usable new 2019 record. Existing principal-network entries retained.",
+      "UN meeting record S/PV.8557 and White House economic proposal PDF direct retrieval failed; indexed passages used and labeled. Both pages of OCHA June PDF visually inspected.",
+      "No independent video playback, rights clearance, complete bilateral negotiation records or final printable edition.",
+      "Bahrain investment amount is a regional proposal, not actual funding; June 30 OCHA entry is period-end, not publication date."
+    ],
+    "ocha_june_2019": {
+      "erez_exits": 16332,
+      "rafah_movements": 9817,
+      "rafah_entries": 4926,
+      "rafah_exits": 4891,
+      "non_fuel_imports": 7191,
+      "outbound_truckloads": 263,
+      "medical_applications": 2127,
+      "approval_pct": 68,
+      "merchant_exits": 10969,
+      "qatar_fuel_litres": 10600000,
+      "visual_check": "Both pages inspected; counts of movements, not unique persons."
+    },
+    "bahrain": {
+      "event_dates": [
+        "2019-06-25",
+        "2019-06-26"
+      ],
+      "transcript_publication_date": "2019-07-04",
+      "proposed_regional_investment_usd": 50000000000,
+      "horizon_years": 10,
+      "financial_status": "proposal, not binding pledges or disbursements",
+      "source": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2019/06/MEP-narrative-document_FINAL.pdf"
+    }
+  }
+}
