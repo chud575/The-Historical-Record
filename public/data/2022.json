@@ -1690,6 +1690,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I408-001",
+    "event_date": "2022-09-05",
+    "publication_date": "2022-09-05",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Israeli military admits Shireen Abu Akleh likely killed by Israeli fire, but won’t charge soldiers",
+    "summary": "CNN reports the military finding of likely accidental Israeli responsibility and the decision not to open criminal proceedings.",
+    "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2022/09/05/israeli-military-admits-shireen-abu-akleh-likely-killed-by-israeli-fire-but-wont-charge-soldiers/",
+    "notes": "Local ABC17 affiliate carries CNN report; not national ABC News. Cross-reference I170-007 and I16-040. No independent proof of intent.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-002",
+    "event_date": "2022-09-21",
+    "publication_date": "2022-10-17",
+    "source": "OCHA",
+    "kind": "Retrospective event extract",
+    "title": "Gaza fish transfers to West Bank markets resume (archive label)",
+    "summary": "OCHA reports lifting of the ban on September 21, with a quota remaining.",
+    "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-september-2022",
+    "notes": "Event extract; source published October 17. Implementation and individual consignments not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I170-010",
     "event_date": "2022-09-22",
     "publication_date": "2022-09-22",
@@ -1701,6 +1727,32 @@
     "notes": "Official English speech; political commitment not a negotiated proposal with borders.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-003",
+    "event_date": "2022-09-22",
+    "publication_date": "2022-09-22",
+    "source": "United Nations",
+    "kind": "Broadcast catalogue",
+    "title": "Israel - Prime Minister Addresses General Debate, 77th Session",
+    "summary": "UN Web TV lists Lapid’s address and a duration of 23:58.",
+    "url": "https://webtv.un.org/en/asset/k1i/k1iegppt6m",
+    "notes": "Arabic audio track in this catalogue; English version https://www.youtube.com/watch?v=joCjTRCq9HI. Playback not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-004",
+    "event_date": "2022-09-22",
+    "publication_date": "2022-09-23",
+    "source": "ABC News (Australia)",
+    "kind": "News article",
+    "title": "Israeli Prime Minister Yair Lapid calls for two-state solution, Palestinians say United Nations speech ‘means nothing’",
+    "summary": "Australian broadcaster reports conditional support for two states and Palestinian skepticism.",
+    "url": "https://www.abc.net.au/news/2022-09-23/israeli-prime-minister-yair-lapid-calls-for-two-state-solution/101467254",
+    "notes": "Australian ABC, not US ABC; event in New York September 22, Australian publication September 23.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I170-011",
@@ -1716,6 +1768,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I408-005",
+    "event_date": "2022-09-23",
+    "publication_date": "2022-09-23",
+    "source": "United Nations",
+    "kind": "Broadcast catalogue",
+    "title": "State of Palestine - President Addresses UN General Debate, 77th Session (English) | #UNGA",
+    "summary": "UN catalogue identifies Abbas’s address, including allegations about occupation and apartheid.",
+    "url": "https://www.youtube.com/watch?v=MqUemsuPP8U",
+    "notes": "Arabic original track https://www.youtube.com/watch?v=wrSFPQR03rM; playback, runtime and translation alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-006",
+    "event_date": "2022-09-24",
+    "publication_date": "2022-09-24",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel, Lebanon inch closer to resolve maritime dispute as terror group threatens over drilling",
+    "summary": "Fox reports progress in indirect US-mediated maritime negotiations and concerns about Hezbollah.",
+    "url": "https://www.foxnews.com/world/israel-lebanon-inch-closer-resolve-maritime-dispute-terror-group-threatens-drilling",
+    "notes": "Original Fox byline; predictions and quoted assessments are not established outcomes.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I170-012",
     "event_date": "2022-09-26",
     "publication_date": "2022-09-26",
@@ -1727,6 +1805,84 @@
     "notes": "Publication date used for monthly aggregate. Applications, unique patients and completed trips are distinct.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-007",
+    "event_date": "2022-09-30",
+    "publication_date": "2022-10-17",
+    "source": "OCHA",
+    "kind": "Period-end index",
+    "title": "Movement in and out of Gaza: update covering September 2022",
+    "summary": "OCHA reports the highest number of exits via Israel since 2005 and a work-permit quota increase from 15,500 to 17,000.",
+    "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-september-2022",
+    "notes": "Period-end label, not a single event. Permit quota is not number of unique travellers.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-008",
+    "event_date": "2022-10-11",
+    "publication_date": "2022-10-11",
+    "source": "US State Department",
+    "kind": "Official statement",
+    "title": "Historic Breakthrough on the Israel-Lebanon Maritime Boundary",
+    "summary": "Blinken announces consensus on the boundary agreement and calls for finalization and implementation.",
+    "url": "https://2021-2025.state.gov/historic-breakthrough-on-the-israel-lebanon-maritime-boundary/",
+    "notes": "Consensus announcement predates entry into force on October 27.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-009",
+    "event_date": "2022-10-11",
+    "publication_date": "2022-10-11",
+    "source": "Fox News (AP)",
+    "kind": "News article",
+    "title": "Israel announces maritime border deal with Lebanon",
+    "summary": "AP reporting carried by Fox describes the preliminary agreement and remaining political and legal hurdles.",
+    "url": "https://www.foxnews.com/world/israel-announces-maritime-border-deal-lebanon",
+    "notes": "AP syndication, not independent Fox reporting; anonymous-source accounts remain attributed.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-010",
+    "event_date": "2022-10-13",
+    "publication_date": "2022-10-13",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Leading Palestinian factions sign reconciliation deal, aiming to pave way to elections",
+    "summary": "CNN reports 14 factions signed an Algeria-mediated declaration calling for presidential and legislative elections within a year.",
+    "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2022/10/13/leading-palestinian-factions-sign-reconciliation-deal-aiming-to-pave-way-to-elections/",
+    "notes": "CNN syndication; not US national ABC. Promise is not implementation; original signed Arabic document pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-011",
+    "event_date": "2022-10-15",
+    "publication_date": "2022-10-15",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Statement attributable to the Spokesperson for the Secretary-General - on Algiers Declaration by Palestinian groups",
+    "summary": "Secretary-General welcomes the declaration signed October 13 and urges follow-through on elections.",
+    "url": "https://www.un.org/sg/en/content/sg/statements/2022-10-15/statement-attributable-the-spokesperson-for-the-secretary-general-algiers-declaration-palestinian-groups",
+    "notes": "Institutional response, not an independent election audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-012",
+    "event_date": "2022-10-18",
+    "publication_date": "2022-10-18",
+    "source": "OCHA",
+    "kind": "Official statement",
+    "title": "Statement by Lucia Elmi, acting Humanitarian Coordinator for the occupied Palestinian territory, on the alarming increase in violence and movement restrictions in the West Bank, including East Jerusalem",
+    "summary": "Humanitarian coordinator reports rising violence and movement restrictions.",
+    "url": "https://www.ochaopt.org/content/statement-lucia-elmi-acting-humanitarian-coordinator-occupied-palestinian-territory-alarming-increase-violence",
+    "notes": "Dated institutional assessment; year-to-date estimates not full-year totals.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I171-001",
@@ -1755,6 +1911,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I408-013",
+    "event_date": "2022-10-25",
+    "publication_date": "2022-10-25",
+    "source": "Amnesty International",
+    "kind": "Investigative statement",
+    "title": "Israel/OPT: Investigate war crimes during August offensive on Gaza",
+    "summary": "Amnesty publishes retrospective analysis attributing unlawful attacks to Israeli forces and likely Palestinian armed-group responsibility in another incident; calls for investigation.",
+    "url": "https://www.amnesty.org/en/latest/news/2022/10/israel-opt-investigate-war-crimes-during-august-offensive-on-gaza/",
+    "notes": "Later investigative assessment, not a judicial judgment. Neither party had responded to Amnesty at publication.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I171-002",
     "event_date": "2022-10-27",
     "publication_date": "2022-10-27",
@@ -1779,6 +1948,32 @@
     "notes": "Registration date is not verified web publication date. Authentic English text indexed; annexes and coordinates not audited.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-014",
+    "event_date": "2022-10-27",
+    "publication_date": "2022-10-27",
+    "source": "United Nations in Lebanon",
+    "kind": "Official statement",
+    "title": "Statement of the UN Special Coordinator for Lebanon on handover of letters delineating the maritime boundary between Lebanon and Israel",
+    "summary": "UN coordinator confirms handover of the signed maritime coordinates.",
+    "url": "https://lebanon.un.org/en/204987-statement-un-special-coordinator-lebanon-handover-letters-delineating-maritime-boundary",
+    "notes": "Corroborates treaty catalogue I171-004; not a land boundary or peace treaty.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I408-015",
+    "event_date": "2022-10-31",
+    "publication_date": "2022-11-16",
+    "source": "OCHA",
+    "kind": "Period-end index",
+    "title": "Movement in and out of Gaza: update covering October 2022",
+    "summary": "OCHA reports slightly reduced exits through Erez and Rafah compared with September, increased goods imports, and 69% on-time medical permit approval.",
+    "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-october-2022",
+    "notes": "Period-end index, not a specific October 31 event. 31% of 1,739 medical applications were not approved on time; complement is rounded.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I171-005",

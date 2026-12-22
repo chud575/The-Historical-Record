@@ -1,0 +1,327 @@
+{
+  "edition": "4.09",
+  "parent": "4.08",
+  "scope": "September–October 2022",
+  "records": [
+    {
+      "id": "I408-001",
+      "event_date": "2022-09-05",
+      "publication_date": "2022-09-05",
+      "source": "CNN Newsource",
+      "kind": "News article",
+      "title": "Israeli military admits Shireen Abu Akleh likely killed by Israeli fire, but won’t charge soldiers",
+      "summary": "CNN reports the military finding of likely accidental Israeli responsibility and the decision not to open criminal proceedings.",
+      "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2022/09/05/israeli-military-admits-shireen-abu-akleh-likely-killed-by-israeli-fire-but-wont-charge-soldiers/",
+      "notes": "Local ABC17 affiliate carries CNN report; not national ABC News. Cross-reference I170-007 and I16-040. No independent proof of intent.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-002",
+      "event_date": "2022-09-21",
+      "publication_date": "2022-10-17",
+      "source": "OCHA",
+      "kind": "Retrospective event extract",
+      "title": "Gaza fish transfers to West Bank markets resume (archive label)",
+      "summary": "OCHA reports lifting of the ban on September 21, with a quota remaining.",
+      "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-september-2022",
+      "notes": "Event extract; source published October 17. Implementation and individual consignments not independently audited.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-003",
+      "event_date": "2022-09-22",
+      "publication_date": "2022-09-22",
+      "source": "United Nations",
+      "kind": "Broadcast catalogue",
+      "title": "Israel - Prime Minister Addresses General Debate, 77th Session",
+      "summary": "UN Web TV lists Lapid’s address and a duration of 23:58.",
+      "url": "https://webtv.un.org/en/asset/k1i/k1iegppt6m",
+      "notes": "Arabic audio track in this catalogue; English version https://www.youtube.com/watch?v=joCjTRCq9HI. Playback not checked.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-004",
+      "event_date": "2022-09-22",
+      "publication_date": "2022-09-23",
+      "source": "ABC News (Australia)",
+      "kind": "News article",
+      "title": "Israeli Prime Minister Yair Lapid calls for two-state solution, Palestinians say United Nations speech ‘means nothing’",
+      "summary": "Australian broadcaster reports conditional support for two states and Palestinian skepticism.",
+      "url": "https://www.abc.net.au/news/2022-09-23/israeli-prime-minister-yair-lapid-calls-for-two-state-solution/101467254",
+      "notes": "Australian ABC, not US ABC; event in New York September 22, Australian publication September 23.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-005",
+      "event_date": "2022-09-23",
+      "publication_date": "2022-09-23",
+      "source": "United Nations",
+      "kind": "Broadcast catalogue",
+      "title": "State of Palestine - President Addresses UN General Debate, 77th Session (English) | #UNGA",
+      "summary": "UN catalogue identifies Abbas’s address, including allegations about occupation and apartheid.",
+      "url": "https://www.youtube.com/watch?v=MqUemsuPP8U",
+      "notes": "Arabic original track https://www.youtube.com/watch?v=wrSFPQR03rM; playback, runtime and translation alignment pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-006",
+      "event_date": "2022-09-24",
+      "publication_date": "2022-09-24",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel, Lebanon inch closer to resolve maritime dispute as terror group threatens over drilling",
+      "summary": "Fox reports progress in indirect US-mediated maritime negotiations and concerns about Hezbollah.",
+      "url": "https://www.foxnews.com/world/israel-lebanon-inch-closer-resolve-maritime-dispute-terror-group-threatens-drilling",
+      "notes": "Original Fox byline; predictions and quoted assessments are not established outcomes.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-007",
+      "event_date": "2022-09-30",
+      "publication_date": "2022-10-17",
+      "source": "OCHA",
+      "kind": "Period-end index",
+      "title": "Movement in and out of Gaza: update covering September 2022",
+      "summary": "OCHA reports the highest number of exits via Israel since 2005 and a work-permit quota increase from 15,500 to 17,000.",
+      "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-september-2022",
+      "notes": "Period-end label, not a single event. Permit quota is not number of unique travellers.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-008",
+      "event_date": "2022-10-11",
+      "publication_date": "2022-10-11",
+      "source": "US State Department",
+      "kind": "Official statement",
+      "title": "Historic Breakthrough on the Israel-Lebanon Maritime Boundary",
+      "summary": "Blinken announces consensus on the boundary agreement and calls for finalization and implementation.",
+      "url": "https://2021-2025.state.gov/historic-breakthrough-on-the-israel-lebanon-maritime-boundary/",
+      "notes": "Consensus announcement predates entry into force on October 27.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-009",
+      "event_date": "2022-10-11",
+      "publication_date": "2022-10-11",
+      "source": "Fox News (AP)",
+      "kind": "News article",
+      "title": "Israel announces maritime border deal with Lebanon",
+      "summary": "AP reporting carried by Fox describes the preliminary agreement and remaining political and legal hurdles.",
+      "url": "https://www.foxnews.com/world/israel-announces-maritime-border-deal-lebanon",
+      "notes": "AP syndication, not independent Fox reporting; anonymous-source accounts remain attributed.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-010",
+      "event_date": "2022-10-13",
+      "publication_date": "2022-10-13",
+      "source": "CNN Newsource",
+      "kind": "News article",
+      "title": "Leading Palestinian factions sign reconciliation deal, aiming to pave way to elections",
+      "summary": "CNN reports 14 factions signed an Algeria-mediated declaration calling for presidential and legislative elections within a year.",
+      "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2022/10/13/leading-palestinian-factions-sign-reconciliation-deal-aiming-to-pave-way-to-elections/",
+      "notes": "CNN syndication; not US national ABC. Promise is not implementation; original signed Arabic document pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-011",
+      "event_date": "2022-10-15",
+      "publication_date": "2022-10-15",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "Statement attributable to the Spokesperson for the Secretary-General - on Algiers Declaration by Palestinian groups",
+      "summary": "Secretary-General welcomes the declaration signed October 13 and urges follow-through on elections.",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2022-10-15/statement-attributable-the-spokesperson-for-the-secretary-general-algiers-declaration-palestinian-groups",
+      "notes": "Institutional response, not an independent election audit.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-012",
+      "event_date": "2022-10-18",
+      "publication_date": "2022-10-18",
+      "source": "OCHA",
+      "kind": "Official statement",
+      "title": "Statement by Lucia Elmi, acting Humanitarian Coordinator for the occupied Palestinian territory, on the alarming increase in violence and movement restrictions in the West Bank, including East Jerusalem",
+      "summary": "Humanitarian coordinator reports rising violence and movement restrictions.",
+      "url": "https://www.ochaopt.org/content/statement-lucia-elmi-acting-humanitarian-coordinator-occupied-palestinian-territory-alarming-increase-violence",
+      "notes": "Dated institutional assessment; year-to-date estimates not full-year totals.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-013",
+      "event_date": "2022-10-25",
+      "publication_date": "2022-10-25",
+      "source": "Amnesty International",
+      "kind": "Investigative statement",
+      "title": "Israel/OPT: Investigate war crimes during August offensive on Gaza",
+      "summary": "Amnesty publishes retrospective analysis attributing unlawful attacks to Israeli forces and likely Palestinian armed-group responsibility in another incident; calls for investigation.",
+      "url": "https://www.amnesty.org/en/latest/news/2022/10/israel-opt-investigate-war-crimes-during-august-offensive-on-gaza/",
+      "notes": "Later investigative assessment, not a judicial judgment. Neither party had responded to Amnesty at publication.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-014",
+      "event_date": "2022-10-27",
+      "publication_date": "2022-10-27",
+      "source": "United Nations in Lebanon",
+      "kind": "Official statement",
+      "title": "Statement of the UN Special Coordinator for Lebanon on handover of letters delineating the maritime boundary between Lebanon and Israel",
+      "summary": "UN coordinator confirms handover of the signed maritime coordinates.",
+      "url": "https://lebanon.un.org/en/204987-statement-un-special-coordinator-lebanon-handover-letters-delineating-maritime-boundary",
+      "notes": "Corroborates treaty catalogue I171-004; not a land boundary or peace treaty.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I408-015",
+      "event_date": "2022-10-31",
+      "publication_date": "2022-11-16",
+      "source": "OCHA",
+      "kind": "Period-end index",
+      "title": "Movement in and out of Gaza: update covering October 2022",
+      "summary": "OCHA reports slightly reduced exits through Erez and Rafah compared with September, increased goods imports, and 69% on-time medical permit approval.",
+      "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-october-2022",
+      "notes": "Period-end index, not a specific October 31 event. 31% of 1,739 medical applications were not approved on time; complement is rounded.",
+      "language": "English (published text or catalogue)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-420",
+        "title": "Israel–Lebanon Maritime Boundary Agreement — CRS figure C-1",
+        "period": "October 2022 maritime agreement",
+        "created": "March 22, 2023 report; original map credited to Haaretz",
+        "source": "Congressional Research Service / Haaretz",
+        "url": "https://www.everycrsreport.com/files/2023-03-22_R44245_a41ad37bf929ee03734da880572b2ebe8b0af3e2.pdf#page=29",
+        "classification": "Retrospective map of maritime delimitation; figure caption verified",
+        "summary": "CRS map identifies approximate maritime boundaries and offshore gas interests; treaty registered under no. 57582.",
+        "uncertainty": "Screenshot failed; map not visually verified. Maritime jurisdiction and resource rights are distinct from land sovereignty and property title. Compare original treaty coordinates https://treaties.un.org/Pages/showDetails.aspx?objid=08000002806029d5.",
+        "rights": "Link only; third-party Haaretz map reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-567",
+        "title": "Yair Lapid — conditional support for two states",
+        "date": "2022-09-22",
+        "source": "Israeli Prime Minister’s Office",
+        "url": "https://www.gov.il/en/pages/event-speech-un220922",
+        "classification": "Verified official English published excerpt; political position",
+        "quote": "Despite all the obstacles, still today a large majority of Israelis support the vision of this two state solution. I am one of them.",
+        "language": "English published excerpt; Hebrew government rendering https://www.gov.il/he/pages/event-speech-un220922",
+        "summary": "Lapid endorses two states with Israeli security conditions.",
+        "uncertainty": "Claim of majority support requires contemporaneous polling; does not establish a formal offer or agreed borders. Oral alignment pending."
+      },
+      {
+        "id": "QUOTE-568",
+        "title": "Mahmoud Abbas — double standards allegation",
+        "date": "2022-09-23",
+        "source": "UN News",
+        "url": "https://www.un.org/unispal/document/palestine-calls-for-full-un-membership-and-a-plan-to-end-the-occupation-un-news/",
+        "classification": "Verified published English interpreted excerpt; attributed allegation",
+        "quote": "We are the exception. We are the only ones in the world on whom double standards are being applied.",
+        "language": "Arabic speech; UN English interpretation as published",
+        "summary": "Abbas challenges international treatment of Palestine while seeking full UN membership.",
+        "uncertainty": "Comparative legal proposition requires testing; original Arabic wording and oral alignment pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-586",
+        "title": "Israel - Prime Minister Addresses General Debate, 77th Session",
+        "date": "2022-09-22",
+        "publication_date": "2022-09-22 (production date)",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1i/k1iegppt6m",
+        "classification": "Official UN recording catalogue",
+        "summary": "Lapid’s General Assembly speech; English version https://www.youtube.com/watch?v=joCjTRCq9HI.",
+        "duration": "23:58 (UN catalogue)",
+        "language": "Arabic track in linked catalogue; English version separate",
+        "rights": "Link only; UN reuse terms not assessed.",
+        "uncertainty": "Playback and completeness not independently verified."
+      },
+      {
+        "id": "AV-587",
+        "title": "State of Palestine - President Addresses UN General Debate, 77th Session (English) | #UNGA",
+        "date": "2022-09-23",
+        "publication_date": "2022-09-23",
+        "source": "United Nations",
+        "url": "https://www.youtube.com/watch?v=MqUemsuPP8U",
+        "classification": "Official UN recording catalogue",
+        "summary": "Abbas address; original Arabic track https://www.youtube.com/watch?v=wrSFPQR03rM.",
+        "duration": "Unverified",
+        "language": "English interpretation; Arabic original available separately",
+        "rights": "Link only; reuse terms unverified.",
+        "uncertainty": "Playback, completeness and transcript alignment not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-842",
+        "title": "Two-state solution at UNGA — public positions versus negotiated terms",
+        "date": "2022-09-23",
+        "url": "https://www.gov.il/en/pages/event-speech-un220922",
+        "classification": "Preliminary comparative diplomatic case",
+        "summary": "Lapid supported two states conditional on Palestinian peacefulness and Israeli security; Abbas demanded UN membership and action on occupation.",
+        "support": "https://www.un.org/unispal/document/palestine-calls-for-full-un-membership-and-a-plan-to-end-the-occupation-un-news/",
+        "counterevidence": "Abbas argued settlement expansion made statehood unviable; a public declaration does not define borders, security arrangements, refugees or Jerusalem.",
+        "uncertainty": "No agreed final-status proposal established by speeches; polling claim and detailed positions need separate audit."
+      },
+      {
+        "id": "CASE-843",
+        "title": "Algiers Declaration — Palestinian reconciliation and election commitments",
+        "date": "2022-10-13",
+        "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2022/10/13/leading-palestinian-factions-sign-reconciliation-deal-aiming-to-pave-way-to-elections/",
+        "classification": "Preliminary comparative governance case",
+        "summary": "Fourteen factions agreed to pursue reconciliation and elections within one year; UN welcomed the signing.",
+        "support": "https://www.un.org/sg/en/content/sg/statements/2022-10-15/statement-attributable-the-spokesperson-for-the-secretary-general-algiers-declaration-palestinian-groups",
+        "counterevidence": "Signed commitments do not establish unified institutions, completed elections or a renewed electoral mandate.",
+        "uncertainty": "Original signed Arabic declaration and subsequent implementation audit pending."
+      },
+      {
+        "id": "CASE-844",
+        "title": "Israel–Lebanon maritime deal — delimitation versus diplomatic recognition",
+        "date": "2022-10-27",
+        "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002806029d5",
+        "classification": "Preliminary comparative territorial/diplomatic case",
+        "summary": "Treaty catalogue records October 27 entry into force and December 22 registration; US announced consensus October 11.",
+        "support": "https://2021-2025.state.gov/historic-breakthrough-on-the-israel-lebanon-maritime-boundary/",
+        "counterevidence": "Indirect negotiations and resource arrangements do not establish diplomatic normalization, final land border or private title; map boundaries approximate.",
+        "uncertainty": "Original coordinates and economic implementation require separate examination."
+      },
+      {
+        "id": "CASE-845",
+        "title": "August 2022 Gaza hostilities — later investigative findings",
+        "date": "2022-10-25",
+        "url": "https://www.amnesty.org/en/latest/news/2022/10/israel-opt-investigate-war-crimes-during-august-offensive-on-gaza/",
+        "classification": "Preliminary comparative accountability case",
+        "summary": "Amnesty attributes civilian harm to both Israeli forces and Palestinian armed groups and urges investigation of possible war crimes.",
+        "support": "https://www.ochaopt.org/content/escalation-gaza-strip-and-israel-flash-update-2-august-2022",
+        "counterevidence": "Contemporaneous accounts disagree on responsibility for some incidents; investigator attribution does not establish individual criminal liability.",
+        "uncertainty": "Raw forensic materials, party responses and legal proceedings remain outstanding."
+      }
+    ]
+  },
+  "documentary_audit": [
+    "Direct NBC publisher access blocked; no new US national ABC record established. Australian ABC labelled separately.",
+    "CRS map screenshot failed; caption, provenance and approximate boundaries verified, not image.",
+    "July–August edition 4.08 recovered and checksum verified; existing September 5 IDF, State Department, Fox, September 22 Israeli speech and September 23 UN News, October 27 treaty catalogue preserved.",
+    "October 25 Amnesty assessment is subsequent evidence concerning August hostilities, not contemporaneous August knowledge or a court ruling.",
+    "Period-end rows do not imply events occurred on the last day of the month."
+  ]
+}
