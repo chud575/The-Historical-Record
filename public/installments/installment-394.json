@@ -1,0 +1,240 @@
+{
+  "edition": "3.95",
+  "parent": "3.94",
+  "scope": "May–June 2020 selective gap-fill",
+  "records": [
+    {
+      "event_date": "2020-05-13",
+      "publication_date": "2020-05-13",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Pompeo discusses West Bank annexation with Israel's Netanyahu: 'There remains work yet to do'",
+      "summary": "Pompeo visited Netanyahu for talks on the proposed territorial changes and US peace initiative.",
+      "url": "https://www.foxnews.com/politics/pompeo-west-bank-annexation-israel-netanyahu",
+      "notes": "Talks do not establish US assent to a final map.",
+      "id": "I394-001",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-05-19",
+      "publication_date": "2020-05-19",
+      "source": "WAFA",
+      "kind": "Official agency report",
+      "title": "President Abbas declares end to agreements with Israel, US; turns over responsibility on occupied lands to Israel",
+      "summary": "Abbas declared that the Palestinian leadership no longer considered itself bound by agreements with Israel or the US.",
+      "url": "https://english.wafa.ps/page.aspx?id=vWPVtFa117154132029avWPVtF",
+      "notes": "Official English report; declaration distinct from legal termination and implementation. Existing Axios entry retained.",
+      "id": "I394-002",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-05-21",
+      "publication_date": "2020-05-21",
+      "source": "Fox News",
+      "kind": "News analysis",
+      "title": "Middle East on edge again ahead of 2020 election, here's why",
+      "summary": "Fox discussed the Palestinian announcement and US political debate over annexation.",
+      "url": "https://www.foxnews.com/media/israel-palestinian-settlements-fox-nation",
+      "notes": "Includes promotion of Fox Nation series; analysis, not independent proof of implementation.",
+      "id": "I394-003",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-05-21",
+      "publication_date": "2020-07-28",
+      "source": "OCHA",
+      "kind": "Retrospective event-date index",
+      "title": "Gaza Strip: Snapshot | June 2020",
+      "summary": "OCHA dates the interruption of coordination affecting medical referrals to May 21.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-june-2020",
+      "notes": "Retrospective publication; not May 21 reporting. Same source as June period-end record.",
+      "id": "I394-004",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-12",
+      "publication_date": "2020-06-11",
+      "source": "UAE Embassy",
+      "kind": "Official translation",
+      "title": "Ambassador Al Otaiba Op-Ed: Annexation Will Be a Serious Setback for Better Relations with the Arab World",
+      "summary": "The UAE ambassador warned that annexation would undermine regional normalization.",
+      "url": "https://www.uae-embassy.org/news/ambassador-al-otaiba-op-ed-annexation-will-be-serious-setback-better-relations-arab-world-0",
+      "notes": "Embassy page dated June 11; states original Hebrew newspaper publication was June 12. Original Hebrew not independently retrieved.",
+      "id": "I394-005",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-12",
+      "publication_date": "2020-06-12",
+      "source": "Reuters (Dawn syndication)",
+      "kind": "News article",
+      "title": "In rare appeal to Israeli public, UAE warns against annexation",
+      "summary": "Reuters reported the ambassador’s appeal and competing expectations among Israeli officials about ties with Gulf states.",
+      "url": "https://www.dawn.com/news/1563064",
+      "notes": "Syndicated Reuters; motives attributed, no proof of private negotiations.",
+      "id": "I394-006",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-15",
+      "publication_date": "2020-06-15",
+      "source": "Washington Institute",
+      "kind": "Policy analysis",
+      "title": "Mapping West Bank Annexation: Territorial and Political Uncertainties",
+      "summary": "David Makovsky examined alternative territorial scenarios and political obstacles to the July target.",
+      "url": "https://www.washingtoninstitute.org/policy-analysis/mapping-west-bank-annexation-territorial-and-political-uncertainties",
+      "notes": "Analytical scenarios, not official adopted borders.",
+      "id": "I394-007",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-24",
+      "publication_date": "2020-06-24",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "UN secretary-general demands Israel renounce West Bank annexation plans",
+      "summary": "Fox reported Guterres’s opposition to unilateral annexation.",
+      "url": "https://www.foxnews.com/world/un-secretary-general-demands-israel-renounce-west-bank-annexation-plans.amp",
+      "notes": "Compared with SG/SM/20141; reported legal position, not a judgment.",
+      "id": "I394-008",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-25",
+      "publication_date": "2020-06-25",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Israel's planned West Bank annexation is a 'declaration of war,' says Hamas",
+      "summary": "Fox reported Hamas threats and rejection of the proposed territorial move.",
+      "url": "https://www.foxnews.com/world/israels-planned-west-bank-annexation-are-a-declaration-of-war-says-hamas",
+      "notes": "Attributed rhetoric by Hamas, not a statement by Palestinians collectively; original recording not inspected.",
+      "id": "I394-009",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-29",
+      "publication_date": "2020-06-29",
+      "source": "Congressional Research Service",
+      "kind": "Government research report",
+      "title": "Israel’s Possible Annexation of West Bank Areas: Frequently Asked Questions",
+      "summary": "CRS reviewed conditional US support, legal arguments and possible territorial scenarios.",
+      "url": "https://www.everycrsreport.com/files/2020-06-29_R46433_f379ea01897c3fa876872640040157f0411db773.pdf",
+      "notes": "R46433; text retrieved, screenshot failed; report is analysis, not adopted policy.",
+      "id": "I394-010",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-30",
+      "publication_date": "2020-06-30",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Netanyahu signals possible delay in Israel's West Bank annexation plan",
+      "summary": "AP reported continuing US-Israeli consultations and a likely delay to the initial July 1 target.",
+      "url": "https://www.foxnews.com/world/netanyahu-signals-possible-delay-in-israels-west-bank-annexation-plan",
+      "notes": "Prospective report, not proof of indefinite cancellation.",
+      "id": "I394-011",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2020-06-30",
+      "publication_date": "2020-07-28",
+      "source": "OCHA",
+      "kind": "Period-end index",
+      "title": "Gaza Strip: Snapshot | June 2020",
+      "summary": "OCHA recorded 255 Erez exits, a continuing Rafah closure with exceptions, and average electricity availability of 14 hours per day.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-june-2020",
+      "notes": "Published July 28; movements not unique people. Same report as May 21 event index. Outbound truck total 228 conflicts with component sum 242; unresolved.",
+      "id": "I394-012",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-406",
+        "title": "Maps Showing the Possible Impact of West Bank Annexation — CRS Figure 1",
+        "period": "2020-06",
+        "created": "CRS report June 29, 2020; map originally by New York Times, exact creation date unverified",
+        "source": "CRS R46433 / New York Times / White House",
+        "url": "https://www.everycrsreport.com/files/2020-06-29_R46433_f379ea01897c3fa876872640040157f0411db773.pdf#page=7",
+        "classification": "Contemporary comparative reconstruction of proposed borders; indexed map description only",
+        "summary": "Distinguishes existing territorial outline from proposed Palestinian territories and Israeli enclaves; boundaries approximate, based on available White House data.",
+        "uncertainty": "Direct screenshot failed; no independent GIS or title audit. Proposed boundaries not sovereignty or ownership.",
+        "rights": "Link only; third-party map rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-551",
+        "title": "Yousef Al Otaiba — annexation and normalization",
+        "date": "2020-06-12",
+        "publication_date": "2020-06-11 (embassy page); 2020-06-12 (Hebrew newspaper)",
+        "source": "UAE Embassy",
+        "url": "https://www.uae-embassy.org/news/ambassador-al-otaiba-op-ed-annexation-will-be-serious-setback-better-relations-arab-world-0",
+        "classification": "Official published English translation of attributed op-ed",
+        "quote": "Israeli plans for annexation and talk of normalization are a contradiction.",
+        "language": "Hebrew publication; English embassy translation; original Hebrew not independently retrieved",
+        "summary": "The ambassador warned that unilateral territorial changes would undermine improved relations with Arab states.",
+        "uncertainty": "Original Hebrew text and translation alignment pending; diplomatic position, not proof of eventual outcome."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-561",
+        "title": "Security Council videoconference on the Middle East — May 20, 2020",
+        "date": "2020-05-20",
+        "publication_date": "2020-05-20 (meeting summary)",
+        "source": "UN / UNISPAL",
+        "url": "https://www.un.org/unispal/en/document/israels-threat-of-partial-west-bank-annexation-will-deal-devastating-blow-to-two-state-solution-middle-east-coordinator-warns-security-council-press-release-sc-14192",
+        "classification": "Institutional video-labelled meeting summary; recording acquisition lead",
+        "summary": "Mladenov discusses the annexation threat and Palestinian response.",
+        "duration": "Unverified",
+        "language": "Interpretation tracks unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback, completeness, video URL and runtime not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-798",
+        "title": "Annexation versus regional normalization — 2020 diplomatic sequence",
+        "date": "2020-06-12",
+        "url": "https://www.uae-embassy.org/news/ambassador-al-otaiba-op-ed-annexation-will-be-serious-setback-better-relations-arab-world-0",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "The June 2020 UAE warning opposed annexation; the August 13 joint declaration linked normalization to suspension of the proposed sovereignty declaration. CRS identified conditional US support and uncertainty. Suspension did not settle final borders or prove permanent renunciation.",
+        "support": "https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-united-states-state-israel-united-arab-emirates/",
+        "counterevidence": "https://www.everycrsreport.com/files/2020-06-29_R46433_f379ea01897c3fa876872640040157f0411db773.pdf",
+        "uncertainty": "Private negotiations, final Israeli draft maps, duration of suspension and causality beyond public documents remain outstanding."
+      },
+      {
+        "id": "CASE-799",
+        "title": "Palestinian coordination suspension — declaration versus humanitarian implementation",
+        "date": "2020-05-19",
+        "url": "https://english.wafa.ps/page.aspx?id=vWPVtFa117154132029avWPVtF",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Abbas announced withdrawal from agreements in response to prospective annexation. OCHA subsequently documented interrupted referral coordination and delayed medical transfers. The announcement and specific administrative changes do not alone establish treaty termination, exclusive causation or legal liability.",
+        "support": "https://www.ochaopt.org/content/end-palestinian-authority-coordination-israel-response-annexation-threat-decision-already",
+        "counterevidence": "https://www.ochaopt.org/content/gaza-strip-snapshot-june-2020",
+        "uncertainty": "Individual medical records, Israeli responses, alternative coordination channels and legal analysis outstanding."
+      }
+    ]
+  },
+  "documentary_audit": {
+    "existing_MAP_150": "UN catalogue confirms 9 July publication; original PDF retrieval failed; no duplicate entry added.",
+    "OCHA_discrepancy": "228 outbound truckloads in narrative versus 180+47+15=242 in breakdown; do not reconcile without source correction.",
+    "publication_dates": "Otaiba embassy dated June 11, Hebrew newspaper June 12; OCHA published July 28, indexed May 21 and June 30 for event and reporting period.",
+    "prior_record_I160-005": "Event date May 17 reflects coalition inauguration mentioned in briefing; briefing itself delivered May 20. Prior object unchanged; interpretation caveat retained here."
+  }
+}
