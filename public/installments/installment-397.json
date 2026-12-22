@@ -1,0 +1,325 @@
+{
+  "edition": "3.98",
+  "parent": "3.97",
+  "scope": "November–December 2020 selective gap-fill",
+  "records": [
+    {
+      "id": "I397-001",
+      "event_date": "2020-11-02",
+      "publication_date": "2020-12-18",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | November 2020",
+      "summary": "Egypt opened Rafah for four days, followed by another three-day opening later in November.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+      "notes": "Event extracted from monthly report; shared source with November 23, 24 and 30.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-002",
+      "event_date": "2020-11-03",
+      "publication_date": "2020-12-17",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "WEST BANK DEMOLITIONS AND DISPLACEMENT: AN OVERVIEW",
+      "summary": "OCHA reported 83 structures demolished in Humsa Al Bqai’a and 73 residents displaced.",
+      "url": "https://www.un.org/unispal/wp-content/uploads/2020/12/OCHAWBDEMDISNOV20_171220.pdf",
+      "notes": "Indexed PDF text only; direct PDF and screenshot failed. Publication date inferred from filename, not independently established.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-003",
+      "event_date": "2020-11-10",
+      "publication_date": "2020-11-10",
+      "source": "CNN",
+      "kind": "Video catalogue",
+      "title": "A look back at the PLO’s Saeb Erekat’s life and career",
+      "summary": "CNN correspondent Oren Liebermann reviews the career of the Palestinian negotiator after his death.",
+      "url": "https://www.youtube.com/watch?v=Ty5hx-00kEE",
+      "notes": "Official CNN YouTube description; playback and runtime not checked.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-004",
+      "event_date": "2020-11-17",
+      "publication_date": "2020-11-17",
+      "source": "Jerusalem Post",
+      "kind": "News article",
+      "title": "Palestinians restore ties with Israel",
+      "summary": "Palestinian officials announced restoration of relations with Israel; Israeli officials confirmed security coordination was being restored.",
+      "url": "https://www.jpost.com/breaking-news/palestinian-authority-to-resume-security-coordination-with-israel-649381",
+      "notes": "Reported assurances and letter; original signed correspondence not independently authenticated.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-005",
+      "event_date": "2020-11-19",
+      "publication_date": "2020-11-19",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Trump admin cementing legacy with Israeli settlement visit, Yemen and Iran sanctions",
+      "summary": "ABC documented Pompeo’s settlement and Golan visits and a new US country-of-origin labelling policy.",
+      "url": "https://abcnews.com/amp/Politics/trump-admin-cementing-legacy-israeli-settlement-visit-yemen/story?id=74253562",
+      "notes": "Publisher AMP and ingest versions matched; publication date established. Policy not equivalent to annexation.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-006",
+      "event_date": "2020-11-19",
+      "publication_date": "2020-11-19",
+      "source": "United Nations",
+      "kind": "Official statement",
+      "title": "UN Experts Condemn Israel’s Demolition of Houses in Palestinian Bedouin Community",
+      "summary": "UN experts challenged the Humsa demolition; the Israeli Civil Administration said construction in a military training zone was illegal.",
+      "url": "https://www.un.org/unispal/document/un-experts-condemn-israels-demolition-of-houses-in-palestinian-bedouin-community-press-release/",
+      "notes": "Attributed positions; original demolition orders, court records and cadastral titles outstanding.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-007",
+      "event_date": "2020-11-23",
+      "publication_date": "2020-12-18",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | November 2020",
+      "summary": "WHO’s temporary mechanism for patient permit processing was suspended after direct coordination resumed.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+      "notes": "Event date distinct from publication date. Same report as November 2, 24 and 30.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-008",
+      "event_date": "2020-11-24",
+      "publication_date": "2020-12-18",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | November 2020",
+      "summary": "Rafah reopened for three further days; OCHA recorded 8,033 passenger movements across both November openings.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+      "notes": "Monthly movements, not unique travelers; not all on November 24.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-009",
+      "event_date": "2020-11-30",
+      "publication_date": "2020-12-18",
+      "source": "OCHA",
+      "kind": "Reporting-period index",
+      "title": "Gaza Strip: Snapshot | November 2020",
+      "summary": "OCHA counted 2,110 Erez movements in both directions, 720 patient permit applications and a 71% approval rate.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+      "notes": "Period-end index, not an individual event. Same report as preceding entries.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-010",
+      "event_date": "2020-12-10",
+      "publication_date": "2020-12-10",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Morocco normalizing ties with Israel, 4th country to do so under Trump's Arab peace plan",
+      "summary": "Fox reported the agreement and accompanying US recognition of Moroccan sovereignty over Western Sahara.",
+      "url": "https://www.foxnews.com/politics/trump-morocco-israel-arab-peace-plan",
+      "notes": "Publisher byline Morgan Phillips; diplomatic announcement is not completed implementation.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-011",
+      "event_date": "2020-12-10",
+      "publication_date": "2020-12-10",
+      "source": "CNN",
+      "kind": "Syndicated news article",
+      "title": "Trump announces Israel and Morocco to normalize relations",
+      "summary": "CNN reporting linked the normalization announcement to the American Western Sahara policy change.",
+      "url": "https://www.wral.com/archive/19423312/",
+      "notes": "CNN byline Vivian Salama; WRAL syndicated version, not direct CNN publisher access.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-012",
+      "event_date": "2020-12-11",
+      "publication_date": "2020-12-11",
+      "source": "Fox News",
+      "kind": "Audio catalogue",
+      "title": "Evening Edition: Trump's Mideast Legacy Grows As Israel And Morocco Restore Diplomatic Relations",
+      "summary": "FOX News Rundown catalogue identifies an 11-minute episode about normalization.",
+      "url": "https://www.fox.com/watch/episode/fmc-csjagmrcac8jkqf6/evening-edition-trump-s-mideast-legacy-grows-as-israel-and-morocco-restore-diplomatic-relations",
+      "notes": "Catalogue date and duration only; playback and exact oral wording not checked.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-013",
+      "event_date": "2020-12-11",
+      "publication_date": "2021-01-22",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | December 2020",
+      "summary": "Local authorities introduced weekend curfews to combat COVID-19.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+      "notes": "Event extracted from later monthly report; not a new independent source.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-014",
+      "event_date": "2020-12-15",
+      "publication_date": "2020-12-15",
+      "source": "Congressional Research Service",
+      "kind": "Analysis",
+      "title": "Morocco-Israel Normalization and U.S. Policy Change on Western Sahara",
+      "summary": "CRS examined implications for US policy and compared military control with diplomatic recognition.",
+      "url": "https://www.everycrsreport.com/reports/IN11555.html",
+      "notes": "Contemporary analysis IN11555. Map screenshot failed; text and legend caption checked.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-015",
+      "event_date": "2020-12-22",
+      "publication_date": "2020-12-22",
+      "source": "US State Department",
+      "kind": "Official document",
+      "title": "Multilateral (20-1222) – Joint Declaration Between the United States, Morocco and Israel",
+      "summary": "Treaty series confirms signature and entry into force on December 22.",
+      "url": "https://2021-2025.state.gov/20-1222/",
+      "notes": "Corroborates existing I162-014; signed English text pages 3 and 4 visually inspected at https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo222688/pdf/GOVPUB-S-PURL-gpo222688.pdf. Catalogue date used; actual later treaty-series publication date not established.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "I397-016",
+      "event_date": "2020-12-31",
+      "publication_date": "2021-01-22",
+      "source": "OCHA",
+      "kind": "Reporting-period index",
+      "title": "Gaza Strip: Snapshot | December 2020",
+      "summary": "OCHA recorded 930 patient permit applications, 71% approved, and closure of Rafah to regular passenger movement.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+      "notes": "Existing I162-016 dates report to month only; this additional period-end index does not establish a December 31 event or independent corroboration.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-409",
+        "title": "Western Sahara — CRS adaptation of UN map",
+        "period": "December 2020; comparative territorial case",
+        "created": "2020-12-15 report; original UN map dates unverified",
+        "source": "Congressional Research Service / UN Secretary-General reports",
+        "url": "https://www.everycrsreport.com/reports/IN11555.html",
+        "classification": "Contemporary comparative map lead; military control and contested sovereignty",
+        "summary": "Figure 1 of IN11555 uses UN map material. CRS notes approximately 85% Moroccan control and a subsequent American map without a boundary separating Western Sahara from Morocco. Neither map is evidence of private title or universally accepted sovereignty.",
+        "uncertainty": "Figure caption and report text checked; screenshot failed. No GIS audit, original UN source edition or US embassy map visual audit.",
+        "rights": "CRS US government text generally public domain in US; third-party UN cartography rights not established; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-554",
+        "title": "Morocco–US–Israel Joint Declaration — Palestinian question",
+        "date": "2020-12-22",
+        "publication_date": "2020-12-22 (signature; later treaty-series publication date not established)",
+        "source": "Joint Declaration, TIAS 20-1222",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo222688/pdf/GOVPUB-S-PURL-gpo222688.pdf",
+        "classification": "Written diplomatic text, visually authenticated English signed copy",
+        "quote": "the coherent, constant and unchanged position of the Kingdom of Morocco on the Palestinian question",
+        "language": "English signed document; other language versions not checked",
+        "summary": "The declaration attributes the reaffirmation to King Mohammed VI during his December 10 conversation with Trump. It also references Jerusalem’s special status.",
+        "uncertainty": "Authenticates the written attribution, not an independent recording of the conversation or subsequent implementation."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-565",
+        "title": "A look back at the PLO’s Saeb Erekat’s life and career",
+        "date": "2020-11-10",
+        "publication_date": "2020-11-10",
+        "source": "CNN",
+        "url": "https://www.youtube.com/watch?v=Ty5hx-00kEE",
+        "classification": "Official broadcaster video catalogue",
+        "summary": "Retrospective by Oren Liebermann following Erekat’s death.",
+        "duration": "Not established",
+        "language": "English catalogue; speech not independently transcribed",
+        "rights": "Link only; reproduction rights unverified",
+        "uncertainty": "Playback and completeness not audited."
+      },
+      {
+        "id": "AV-566",
+        "title": "Evening Edition: Trump's Mideast Legacy Grows As Israel And Morocco Restore Diplomatic Relations",
+        "date": "2020-12-11",
+        "publication_date": "2020-12-11 (air date; upload date unknown)",
+        "source": "Fox News Rundown / FOX One",
+        "url": "https://www.fox.com/watch/episode/fmc-csjagmrcac8jkqf6/evening-edition-trump-s-mideast-legacy-grows-as-israel-and-morocco-restore-diplomatic-relations",
+        "classification": "Broadcaster catalogue; editorial framing",
+        "summary": "Episode about US-brokered normalization with Morocco.",
+        "duration": "11 min (catalogue)",
+        "language": "English catalogue",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback, transcript, access restrictions and full duration not independently checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-804",
+        "title": "Western Sahara and West Bank — test of consistent territorial standards",
+        "date": "2020-12-15",
+        "url": "https://www.everycrsreport.com/reports/IN11555.html",
+        "classification": "Preliminary comparative evidence case; complements CASE-221",
+        "summary": "US recognition of Moroccan sovereignty and normalization were linked. The 1975 ICJ opinion found some historical ties but no territorial sovereignty established by the evidence that would displace self-determination. Comparable questions about historical ties, military control and international recognition must be evaluated using the distinct legal histories of Western Sahara and the West Bank; recognition alone does not determine universal legality.",
+        "support": "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm",
+        "counterevidence": "https://icj-web.leman.un-icc.cloud/case/61",
+        "uncertainty": "A rigorous double-standard claim requires same actors, comparable legal circumstances, policy and vote denominators, and treatment of differences. No full comparison completed."
+      },
+      {
+        "id": "CASE-805",
+        "title": "Resumed Palestinian coordination — official announcement versus medical access",
+        "date": "2020-11-23",
+        "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "November 17 coordination restoration was followed by suspension of WHO’s temporary patient-permit mechanism on November 23. Patient applications rose from 720 in November to 930 in December; 71% approved in each. Increased application processing is not equivalent to universal access or proof that all prior agreements resumed.",
+        "support": "https://www.jpost.com/breaking-news/palestinian-authority-to-resume-security-coordination-with-israel-649381",
+        "counterevidence": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+        "uncertainty": "Original coordination letters, transfer records and patient outcomes remain outstanding."
+      },
+      {
+        "id": "CASE-806",
+        "title": "Humsa Al Bqai’a — planning and military jurisdiction versus displacement",
+        "date": "2020-11-19",
+        "url": "https://www.un.org/unispal/document/un-experts-condemn-israels-demolition-of-houses-in-palestinian-bedouin-community-press-release/",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "OCHA counted 83 structures removed on November 3 and 73 displaced residents. Israeli Civil Administration cited unauthorized construction in a training zone; UN experts questioned legality and raised displacement concerns. Domestic planning authority and humanitarian-law duties must be assessed separately; property title not determined by the reports.",
+        "support": "https://www.un.org/unispal/wp-content/uploads/2020/12/OCHAWBDEMDISNOV20_171220.pdf",
+        "counterevidence": "https://www.un.org/unispal/document/un-experts-condemn-israels-demolition-of-houses-in-palestinian-bedouin-community-press-release/",
+        "uncertainty": "Original orders, judicial decisions, permit history and individual titles not independently checked."
+      }
+    ]
+  },
+  "documentary_audit": {
+    "signed_declaration": "TIAS 20-1222 signed text pages 3–4 visually checked; December 22 entry into force per State Department",
+    "proclamation": "December 4 signature vs December 10 public release",
+    "november_rafah_movements": 8033,
+    "patient_permit_applications": [
+      720,
+      930
+    ],
+    "approval_rate_percent": [
+      71,
+      71
+    ],
+    "limits": "CRS and Humsa PDF screenshot failed; no playback, legal or land-title audit; period-end rows are indexes, not individual events."
+  }
+}

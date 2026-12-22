@@ -1963,6 +1963,32 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I397-001",
+    "event_date": "2020-11-02",
+    "publication_date": "2020-12-18",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Snapshot | November 2020",
+    "summary": "Egypt opened Rafah for four days, followed by another three-day opening later in November.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+    "notes": "Event extracted from monthly report; shared source with November 23, 24 and 30.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-002",
+    "event_date": "2020-11-03",
+    "publication_date": "2020-12-17",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "WEST BANK DEMOLITIONS AND DISPLACEMENT: AN OVERVIEW",
+    "summary": "OCHA reported 83 structures demolished in Humsa Al Bqai’a and 73 residents displaced.",
+    "url": "https://www.un.org/unispal/wp-content/uploads/2020/12/OCHAWBDEMDISNOV20_171220.pdf",
+    "notes": "Indexed PDF text only; direct PDF and screenshot failed. Publication date inferred from filename, not independently established.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I162-005",
     "event_date": "2020-11-10",
     "publication_date": "2020-11-10",
@@ -1989,6 +2015,19 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "id": "I397-003",
+    "event_date": "2020-11-10",
+    "publication_date": "2020-11-10",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "A look back at the PLO’s Saeb Erekat’s life and career",
+    "summary": "CNN correspondent Oren Liebermann reviews the career of the Palestinian negotiator after his death.",
+    "url": "https://www.youtube.com/watch?v=Ty5hx-00kEE",
+    "notes": "Official CNN YouTube description; playback and runtime not checked.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I162-007",
     "event_date": "2020-11-17",
     "publication_date": "2020-11-17",
@@ -2000,6 +2039,84 @@
     "notes": "Original written commitments not retrieved.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-004",
+    "event_date": "2020-11-17",
+    "publication_date": "2020-11-17",
+    "source": "Jerusalem Post",
+    "kind": "News article",
+    "title": "Palestinians restore ties with Israel",
+    "summary": "Palestinian officials announced restoration of relations with Israel; Israeli officials confirmed security coordination was being restored.",
+    "url": "https://www.jpost.com/breaking-news/palestinian-authority-to-resume-security-coordination-with-israel-649381",
+    "notes": "Reported assurances and letter; original signed correspondence not independently authenticated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-005",
+    "event_date": "2020-11-19",
+    "publication_date": "2020-11-19",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Trump admin cementing legacy with Israeli settlement visit, Yemen and Iran sanctions",
+    "summary": "ABC documented Pompeo’s settlement and Golan visits and a new US country-of-origin labelling policy.",
+    "url": "https://abcnews.com/amp/Politics/trump-admin-cementing-legacy-israeli-settlement-visit-yemen/story?id=74253562",
+    "notes": "Publisher AMP and ingest versions matched; publication date established. Policy not equivalent to annexation.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-006",
+    "event_date": "2020-11-19",
+    "publication_date": "2020-11-19",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "UN Experts Condemn Israel’s Demolition of Houses in Palestinian Bedouin Community",
+    "summary": "UN experts challenged the Humsa demolition; the Israeli Civil Administration said construction in a military training zone was illegal.",
+    "url": "https://www.un.org/unispal/document/un-experts-condemn-israels-demolition-of-houses-in-palestinian-bedouin-community-press-release/",
+    "notes": "Attributed positions; original demolition orders, court records and cadastral titles outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-007",
+    "event_date": "2020-11-23",
+    "publication_date": "2020-12-18",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Snapshot | November 2020",
+    "summary": "WHO’s temporary mechanism for patient permit processing was suspended after direct coordination resumed.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+    "notes": "Event date distinct from publication date. Same report as November 2, 24 and 30.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-008",
+    "event_date": "2020-11-24",
+    "publication_date": "2020-12-18",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Snapshot | November 2020",
+    "summary": "Rafah reopened for three further days; OCHA recorded 8,033 passenger movements across both November openings.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+    "notes": "Monthly movements, not unique travelers; not all on November 24.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-009",
+    "event_date": "2020-11-30",
+    "publication_date": "2020-12-18",
+    "source": "OCHA",
+    "kind": "Reporting-period index",
+    "title": "Gaza Strip: Snapshot | November 2020",
+    "summary": "OCHA counted 2,110 Erez movements in both directions, 720 patient permit applications and a 71% approval rate.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+    "notes": "Period-end index, not an individual event. Same report as preceding entries.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I162-016",
@@ -2080,6 +2197,32 @@
     "status": "Institutional catalogue checked; full text pending"
   },
   {
+    "id": "I397-010",
+    "event_date": "2020-12-10",
+    "publication_date": "2020-12-10",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Morocco normalizing ties with Israel, 4th country to do so under Trump's Arab peace plan",
+    "summary": "Fox reported the agreement and accompanying US recognition of Moroccan sovereignty over Western Sahara.",
+    "url": "https://www.foxnews.com/politics/trump-morocco-israel-arab-peace-plan",
+    "notes": "Publisher byline Morgan Phillips; diplomatic announcement is not completed implementation.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-011",
+    "event_date": "2020-12-10",
+    "publication_date": "2020-12-10",
+    "source": "CNN",
+    "kind": "Syndicated news article",
+    "title": "Trump announces Israel and Morocco to normalize relations",
+    "summary": "CNN reporting linked the normalization announcement to the American Western Sahara policy change.",
+    "url": "https://www.wral.com/archive/19423312/",
+    "notes": "CNN byline Vivian Salama; WRAL syndicated version, not direct CNN publisher access.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2020-12-11",
     "publication_date": "2020-12-11",
     "source": "White House",
@@ -2091,6 +2234,45 @@
     "language": "English",
     "status": "Indexed source excerpt checked",
     "id": "I15-048"
+  },
+  {
+    "id": "I397-012",
+    "event_date": "2020-12-11",
+    "publication_date": "2020-12-11",
+    "source": "Fox News",
+    "kind": "Audio catalogue",
+    "title": "Evening Edition: Trump's Mideast Legacy Grows As Israel And Morocco Restore Diplomatic Relations",
+    "summary": "FOX News Rundown catalogue identifies an 11-minute episode about normalization.",
+    "url": "https://www.fox.com/watch/episode/fmc-csjagmrcac8jkqf6/evening-edition-trump-s-mideast-legacy-grows-as-israel-and-morocco-restore-diplomatic-relations",
+    "notes": "Catalogue date and duration only; playback and exact oral wording not checked.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-013",
+    "event_date": "2020-12-11",
+    "publication_date": "2021-01-22",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Snapshot | December 2020",
+    "summary": "Local authorities introduced weekend curfews to combat COVID-19.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+    "notes": "Event extracted from later monthly report; not a new independent source.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-014",
+    "event_date": "2020-12-15",
+    "publication_date": "2020-12-15",
+    "source": "Congressional Research Service",
+    "kind": "Analysis",
+    "title": "Morocco-Israel Normalization and U.S. Policy Change on Western Sahara",
+    "summary": "CRS examined implications for US policy and compared military control with diplomatic recognition.",
+    "url": "https://www.everycrsreport.com/reports/IN11555.html",
+    "notes": "Contemporary analysis IN11555. Map screenshot failed; text and legend caption checked.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I162-013",
@@ -2119,6 +2301,19 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "id": "I397-015",
+    "event_date": "2020-12-22",
+    "publication_date": "2020-12-22",
+    "source": "US State Department",
+    "kind": "Official document",
+    "title": "Multilateral (20-1222) – Joint Declaration Between the United States, Morocco and Israel",
+    "summary": "Treaty series confirms signature and entry into force on December 22.",
+    "url": "https://2021-2025.state.gov/20-1222/",
+    "notes": "Corroborates existing I162-014; signed English text pages 3 and 4 visually inspected at https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo222688/pdf/GOVPUB-S-PURL-gpo222688.pdf. Catalogue date used; actual later treaty-series publication date not established.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I162-015",
     "event_date": "2020-12-23",
     "publication_date": "2020-12-23",
@@ -2130,5 +2325,18 @@
     "notes": "Local calendar date; earlier international reporting may use December 22.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I397-016",
+    "event_date": "2020-12-31",
+    "publication_date": "2021-01-22",
+    "source": "OCHA",
+    "kind": "Reporting-period index",
+    "title": "Gaza Strip: Snapshot | December 2020",
+    "summary": "OCHA recorded 930 patient permit applications, 71% approved, and closure of Rafah to regular passenger movement.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+    "notes": "Existing I162-016 dates report to month only; this additional period-end index does not establish a December 31 event or independent corroboration.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   }
 ]
