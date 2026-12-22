@@ -1898,6 +1898,45 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I385-001",
+    "event_date": "2018-11-09",
+    "publication_date": "2018-11-09",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Hamas gets funds from Qatar to pay civil servants' salaries",
+    "summary": "AP reports a $15 million Qatari grant for Gaza civil service salaries.",
+    "url": "https://www.foxnews.com/world/hamas-gets-funds-from-qatar-to-pay-civil-servants-salaries",
+    "notes": "Reported purpose; recipient-level disbursements not audited.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-002",
+    "event_date": "2018-11-11",
+    "publication_date": "2018-11-11",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli leader criticized for money transfer to Gaza",
+    "summary": "Netanyahu defended permission for the transfer as a way to reduce tensions and prevent humanitarian deterioration.",
+    "url": "https://www.foxnews.com/world/israeli-leader-criticized-for-money-transfer-to-gaza.amp",
+    "notes": "Attributed policy rationale, not evidence that the policy achieved its goals.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-003",
+    "event_date": "2018-11-13",
+    "publication_date": "2018-11-19",
+    "source": "UN Security Council",
+    "kind": "Meeting summary",
+    "title": "Despite Ceasefire, Gaza Still on Brink of Armed Conflict, Special Coordinator Tells Security Council",
+    "summary": "Mladenov reported a fragile return to calm with Egyptian and UN mediation following November hostilities.",
+    "url": "https://www.un.org/unispal/document/despite-ceasefire-gaza-still-on-brink-of-armed-conflict-special-coordinator-for-middle-east-peace-process-tells-security-council-press-release/",
+    "notes": "Retrospective event-date index; publication November 19; not independently verified terms.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I154-004",
     "event_date": "2018-11-14",
     "publication_date": "2018-11-14",
@@ -1976,6 +2015,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I385-004",
+    "event_date": "2018-11-14",
+    "publication_date": "2018-11-14",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "Israel and Hamas reach ceasefire after days of intense violence",
+    "summary": "Catalogue connects the ceasefire with Lieberman’s resignation.",
+    "url": "https://abcnews.com/video/59193878/",
+    "notes": "Catalogue only; playback and runtime not checked.",
+    "language": "English (published text or translation)",
+    "status": "Catalogue checked; playback unverified"
+  },
+  {
     "id": "I154-010",
     "event_date": "2018-11-19",
     "publication_date": "2018-11-19",
@@ -2002,6 +2054,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I385-005",
+    "event_date": "2018-11-19",
+    "publication_date": "2018-11-19",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel avoids early elections as coalition is kept intact",
+    "summary": "A coalition partner declined to withdraw, averting immediate elections.",
+    "url": "https://www.foxnews.com/world/israel-avoids-early-elections-as-coalition-is-kept-intact",
+    "notes": "Contemporary political report; not a prediction of enduring stability.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I154-012",
     "event_date": "2018-11-29",
     "publication_date": "2018-11-29",
@@ -2013,6 +2078,19 @@
     "notes": "Draft, not adopted resolution; catalogue also records December 6 vote.",
     "language": "English (publisher text or translation)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-006",
+    "event_date": "2018-11-30",
+    "publication_date": "2018-11-30",
+    "source": "UN General Assembly",
+    "kind": "Meeting summary",
+    "title": "Calling for Final Peace Settlement to Israeli Palestinian Conflict, GA Adopts Six Resolutions on Middle East",
+    "summary": "GA adopted six resolutions; the peaceful-settlement text passed 156–8–12.",
+    "url": "https://www.un.org/unispal/document/calling-for-final-peace-settlement-to-israeli-palestinian-conflict-ga-adopts-six-resolutions-on-middle-east-press-release/",
+    "notes": "Official meeting summary GA/12096; distinct from December 6 votes.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I154-013",
@@ -2054,6 +2132,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I385-007",
+    "event_date": "2018-12-06",
+    "publication_date": "2018-12-06",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian court extends detention of Palestinian-American",
+    "summary": "A court extended Suha Jbara’s detention; she alleged torture and disputed accusations.",
+    "url": "https://www.foxnews.com/world/palestinian-court-extends-detention-of-palestinian-american.amp",
+    "notes": "Allegations and accusations are attributed; court records and investigation outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I154-015",
     "event_date": "2018-12-08",
     "publication_date": "2018-12-08",
@@ -2067,6 +2158,45 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I385-008",
+    "event_date": "2018-12-08",
+    "publication_date": "2018-12-08",
+    "source": "Australian Foreign Minister",
+    "kind": "Official statement",
+    "title": "Failure of UN General Assembly Resolution on 'Activities of Hamas and other militant groups in Gaza'",
+    "summary": "Australia condemned the failure to adopt the resolution, citing the vote and criticizing imbalance.",
+    "url": "https://www.foreignminister.gov.au/minister/marise-payne/media-release/failure-un-general-assembly-resolution-activities-hamas-and-other-militant-groups-gaza",
+    "notes": "Attributed government position, not independent proof of systematic bias.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-009",
+    "event_date": "2018-12-10",
+    "publication_date": "2018-12-10",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Church renovation lifts Christmas spirit in Bethlehem",
+    "summary": "AP describes restoration of the Church of the Nativity and local hopes for tourism.",
+    "url": "https://www.foxnews.com/world/church-renovation-lifts-christmas-spirit-in-bethlehem",
+    "notes": "Civilian and cultural context; tourism projections are not measured outcomes.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-010",
+    "event_date": "2018-12-13",
+    "publication_date": "2018-12-13",
+    "source": "Fox News",
+    "kind": "Opinion",
+    "title": "The United Nation's anti-Israel bias is undeniable -- Let's stop pretending otherwise",
+    "summary": "Commentary interprets the December vote as evidence of institutional anti-Israel bias.",
+    "url": "https://www.foxnews.com/opinion/the-united-nations-anti-israel-bias-is-undeniable-lets-stop-pretending-otherwise",
+    "notes": "Opinion by Sean Durns; compare official votes rather than treating conclusion as fact.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I154-016",
     "event_date": "2018-12-16",
     "publication_date": "2018-12-16",
@@ -2078,5 +2208,44 @@
     "notes": "OCHA publication index lists December 21. PDF metadata title refers to March 2017 while page text identifies November 2018; visual audit failed.",
     "language": "English (publisher text or translation)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-011",
+    "event_date": "2018-12-18",
+    "publication_date": "2018-12-18",
+    "source": "UN Security Council",
+    "kind": "Meeting summary",
+    "title": "Special Coordinator, Briefing on Middle East Peace Process, Voices Deep Concern over Fading International Consensus Around Two-State Formula",
+    "summary": "Mladenov warned of weakening international consensus and reported on Resolution 2334.",
+    "url": "https://www.un.org/unispal/en/document/special-coordinator-briefing-on-middle-east-peace-process-voices-deep-concern-over-fading-international-consensus-around-two-state-formula-press-release",
+    "notes": "SC/13629, meeting 8429; official summary, not a verbatim transcript.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-012",
+    "event_date": "2018-12-24",
+    "publication_date": "2018-12-24",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Netanyahu calls early Israel election for April in bid for fourth straight term",
+    "summary": "Netanyahu announced early elections anticipated for April 9.",
+    "url": "https://www.foxnews.com/world/netanyahu-calls-early-israel-election-for-april-in-bid-for-fourth-straight-term.amp",
+    "notes": "Announcement, not election outcome.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I385-013",
+    "event_date": "2018-12-31",
+    "publication_date": "2019-01-14",
+    "source": "OCHA",
+    "kind": "Monthly period-end index",
+    "title": "Gaza Crossings’ Operations Status: Monthly Update — December 2018",
+    "summary": "December recorded 13,220 Erez and 9,327 Rafah movements; non-fuel inbound truckloads 10,423 and outbound 353.",
+    "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_december_2018.pdf",
+    "notes": "Period-end indexing convention, not a discrete event; report created and catalogued January 14; both pages visually inspected.",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   }
 ]
