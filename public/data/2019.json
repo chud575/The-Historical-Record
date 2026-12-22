@@ -1859,6 +1859,19 @@
     "id": "I15-025"
   },
   {
+    "event_date": "2019-11-14",
+    "publication_date": "2019-11-14",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Rockets fired at Israel from Gaza hours after Islamic Jihad announces cease-fire",
+    "url": "https://www.cbsnews.com/news/gaza-cease-fire-reached-iran-linked-islamic-jihad-today-2019-11-14/",
+    "summary": "AP reported that the Egyptian-mediated truce was tested by renewed fire; Israeli military and Islamic Jihad statements acknowledged the halt in fighting.",
+    "notes": "Separate AP dispatch; signed terms and compliance not independently established.",
+    "id": "I391-001",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2019-11-15",
     "publication_date": "2019-11-15",
     "source": "CNN",
@@ -1870,6 +1883,19 @@
     "language": "English",
     "status": "Indexed source excerpt checked",
     "id": "I15-026"
+  },
+  {
+    "event_date": "2019-11-15",
+    "publication_date": "2019-11-16",
+    "source": "UNRWA",
+    "kind": "Institutional statement",
+    "title": "Overwhelming vote to extend UNRWA mandate at United Nations Fourth Committee Meeting",
+    "url": "https://www.unrwa.org/news-reports/news-releases/overwhelming-vote-extend-unrwa-mandate-united-nations-fourth-committee",
+    "summary": "The Fourth Committee recommended renewal of UNRWA’s mandate; the agency reported 170 supporting member states.",
+    "notes": "Committee vote, not final plenary adoption; institutional account.",
+    "id": "I391-002",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I158-003",
@@ -1937,6 +1963,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2019-11-19",
+    "publication_date": "2019-11-19",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "With Israel's next government unclear, Netanyahu vows to annex Jordan Valley after US policy change",
+    "url": "https://www.foxnews.com/world/israels-next-government-netanyahu-annex-jordan-valley-us-policy-change-settlements",
+    "summary": "Netanyahu renewed his annexation pledge after the American settlement policy announcement.",
+    "notes": "Conditional political pledge, not an enacted territorial change.",
+    "id": "I391-003",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-11-20",
+    "publication_date": "2019-11-20",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "UN Security Council members critical of US policy shift on Israeli settlements",
+    "url": "https://www.foxnews.com/world/un-security-council-members-slam-us-on-israel-settlements-policy-shift",
+    "summary": "Council members opposed Washington’s revised legal position on settlements.",
+    "notes": "Contemporary reporting; compare official UN meeting record.",
+    "id": "I391-004",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I158-008",
     "event_date": "2019-11-21",
     "publication_date": "2019-11-21",
@@ -1963,6 +2015,45 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2019-11-23",
+    "publication_date": "2019-11-23",
+    "source": "NBC News (Euronews syndication)",
+    "kind": "News article",
+    "title": "U.S. reversal on settlements leaves Palestinians fearing what's next",
+    "url": "https://www.euronews.com/2019/11/23/u-s-reversal-settlements-leaves-palestinians-fearing-what-s-next-n1090101",
+    "summary": "NBC reporters described reactions among Palestinians and Israeli settlers to the US policy shift.",
+    "notes": "NBC byline authenticated via syndication; original NBC URL and broadcast not checked.",
+    "id": "I391-005",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-11-24",
+    "publication_date": "2019-11-24",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "More than 100 Dems send Pompeo letter strongly opposing Israeli settlement policy shift",
+    "url": "https://www.foxnews.com/politics/pompeo-israel-settlements-democrats-palestinians",
+    "summary": "Fox reported congressional opposition to Pompeo’s announcement.",
+    "notes": "Report-date index; letter reportedly sent November 21; original signed letter pending.",
+    "id": "I391-006",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-11-26",
+    "publication_date": "2019-11-26",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Palestinians protest US settlement policy shift in 'day of rage'",
+    "url": "https://www.foxnews.com/world/palestinians-protest-us-settlement-policy-shift-in-day-of-rage",
+    "summary": "Palestinian demonstrations in the West Bank opposed the revised US settlement position.",
+    "notes": "Protests and clashes reported; incident-level attribution not audited.",
+    "id": "I391-007",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "id": "I158-010",
     "event_date": "2019-11-27",
     "publication_date": "2019-11-27",
@@ -1974,6 +2065,19 @@
     "notes": "Published text marked check against delivery; playback not verified.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-12-03",
+    "publication_date": "2019-12-03",
+    "source": "United Nations",
+    "kind": "Institutional meeting summary",
+    "title": "General Assembly Adopts Five Resolutions on Middle East – Press Release (GA/12220)",
+    "url": "https://www.un.org/unispal/document/calling-for-non-recognition-of-unagreed-changes-to-pre-1967-borders-jerusalem-general-assembly-adopts-five-resolutions-on-middle-east-press-release/",
+    "summary": "The Assembly adopted a peaceful-settlement text by 147 votes to 7, with 13 abstentions, opposing recognition of unagreed territorial changes.",
+    "notes": "Institutional meeting summary; not a judicial ruling.",
+    "id": "I391-008",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "id": "I158-011",
@@ -2000,6 +2104,58 @@
     "notes": "Displayed date is update date; local midnight boundary noted.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-12-13",
+    "publication_date": "2019-12-26",
+    "source": "United Nations Digital Library",
+    "kind": "Voting record",
+    "title": "Assistance to Palestine refugees",
+    "url": "https://digitallibrary.un.org/record/3839963",
+    "summary": "A/RES/74/83 passed 169–2–9; the mandate was extended to June 30, 2023.",
+    "notes": "Vote date December 13; resolution publication December 26 per catalogue; 13 non-voting members.",
+    "id": "I391-009",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-12-13",
+    "publication_date": "2019-12-26",
+    "source": "United Nations Digital Library",
+    "kind": "Voting record",
+    "title": "Operations of the United Nations Relief and Works Agency for Palestine Refugees in the Near East",
+    "url": "https://digitallibrary.un.org/record/3839812?ln=en",
+    "summary": "A/RES/74/85 passed 167–6–7, a separate resolution on agency operations.",
+    "notes": "Not the mandate-renewal vote; 13 non-voting members.",
+    "id": "I391-010",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-12-13",
+    "publication_date": "2019-12-13",
+    "source": "Reuters (Arab News syndication)",
+    "kind": "News article",
+    "title": "In face of US opposition, UN renews agency helping Palestinian refugees",
+    "url": "https://www.arabnews.com/middle-east/in-face-of-us-opposition-un-renews-agency-helping-palestinian-refugees-1598531",
+    "summary": "Reuters reported the mandate extension amid financial and governance concerns.",
+    "notes": "Syndicated Reuters dispatch; mandate tally confirmed by official UN voting record.",
+    "id": "I391-011",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-12-18",
+    "publication_date": "2019-12-18",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "UN Special Coordinator Nickolay Mladenov Briefs the Security Council on the Implementation of SCR 2334 (2016)",
+    "url": "https://unsco.unmissions.org/en/news/un-special-coordinator-nickolay-mladenov-briefs-security-council-implementation-scr-2334",
+    "summary": "The coordinator assessed settlement activities and the lack of progress toward a negotiated settlement.",
+    "notes": "Report period September 12–December 6; subsequent updates included; attributed institutional assessment.",
+    "id": "I391-012",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
     "event_date": "2019-12-20",
@@ -2054,6 +2210,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "event_date": "2019-12-20",
+    "publication_date": "2019-12-20",
+    "source": "Israel Prime Minister’s Office",
+    "kind": "Official statement",
+    "title": "PM Netanyahu on ICC Prosecutor Decision",
+    "url": "https://www.gov.il/en/pages/spoke_statement211219",
+    "summary": "Netanyahu rejected the prosecutor’s decision and disputed the Court’s jurisdiction.",
+    "notes": "Published English statement; claims are attributed, not adjudicated facts.",
+    "id": "I391-013",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2019-12-25",
     "publication_date": "2019-12-25",
     "source": "NBC News",
@@ -2078,5 +2247,18 @@
     "language": "English",
     "status": "Indexed source excerpt checked",
     "id": "I15-029"
+  },
+  {
+    "event_date": "2019-12-31",
+    "publication_date": "2020-01-14 (creation date; publication unverified)",
+    "source": "OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Crossings’ Operations Status: Monthly Update – December 2019",
+    "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_december_2019.pdf",
+    "summary": "December recorded 23,798 Erez exits, 12,547 Rafah movements and 481 outbound truckloads.",
+    "notes": "Period-end indexing; both PDF pages visually checked. Movements are not unique people.",
+    "id": "I391-014",
+    "language": "English (published text or translation)",
+    "status": "Publisher/institutional text checked; underlying factual audit pending"
   }
 ]
