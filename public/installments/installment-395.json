@@ -1,0 +1,322 @@
+{
+  "edition": "3.96",
+  "parent": "3.95",
+  "scope": "July–August 2020 selective gap-fill",
+  "records": [
+    {
+      "id": "I395-001",
+      "event_date": "2020-07-01",
+      "publication_date": "2020-07-01",
+      "source": "Reuters / WSAU",
+      "kind": "News article",
+      "title": "Israeli foreign minister says annexation move unlikely on Wednesday",
+      "summary": "Ashkenazi downplayed an announcement on the coalition’s intended start date for annexation discussions.",
+      "url": "https://wsau.com/2020/07/01/israeli-foreign-minister-says-annexation-move-unlikely-on-wednesday/",
+      "notes": "Syndicated Reuters; prospective statement, not permanent abandonment.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-002",
+      "event_date": "2020-07-01",
+      "publication_date": "2020-07-01",
+      "source": "Times of Israel",
+      "kind": "News article",
+      "title": "Palestinians demonstrate against annexation in Gaza, West Bank",
+      "summary": "Demonstrations opposed proposed annexation; the report distinguished turnout in Gaza and the West Bank.",
+      "url": "https://www.timesofisrael.com/palestinians-demonstrate-against-annexation-in-gaza-west-bank/",
+      "notes": "Reporter account, not a population-wide survey.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-003",
+      "event_date": "2020-07-03",
+      "publication_date": "2020-07-28",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "COVID-19 Emergency Situation Report 14 (15 – 28 July 2020)",
+      "summary": "PA lockdown was reimposed across the West Bank on July 3.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-14",
+      "notes": "Event date differs from report date; no claim that restrictions were uniform across jurisdictions.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-004",
+      "event_date": "2020-07-21",
+      "publication_date": "2020-07-21",
+      "source": "UNSCO",
+      "kind": "Official briefing",
+      "title": "Security Council Briefing on the situation in the Middle East, including the Palestinian Question (As Delivered by UN Special Coordinator Mladenov)",
+      "summary": "Mladenov described a health, economic and political crisis and urged renewed negotiations.",
+      "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-18",
+      "notes": "Published as delivered; audio alignment pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-005",
+      "event_date": "2020-07-25",
+      "publication_date": "2020-07-28",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "COVID-19 Emergency Situation Report 14 (15 – 28 July 2020)",
+      "summary": "A Palestinian man was killed during clashes involving Palestinian security forces enforcing lockdown measures; PA investigation announced.",
+      "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-14",
+      "notes": "Same report as July 3 entry, not independent corroboration; investigation outcome pending.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-006",
+      "event_date": "2020-07-31",
+      "publication_date": "2020-08-25",
+      "source": "OCHA",
+      "kind": "Monthly reporting-period index",
+      "title": "Gaza Strip: Snapshot | July 2020",
+      "summary": "OCHA reported 325 Erez exits, 305 entries, 9,556 incoming truckloads via Israel and 348 via Egypt.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-july-2020",
+      "notes": "Period-end indexing convention, not a discrete event. June outbound comparator 244 differs from prior report’s 228 and component sum 242.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-007",
+      "event_date": "2020-08-11",
+      "publication_date": "2020-09-18",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | August 2020",
+      "summary": "Rafah reopened for three days after a pandemic-related closure; 1,851 entries and 1,142 exits were recorded.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-august-2020",
+      "notes": "Event date distinct from publication date; crossings are movements.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-008",
+      "event_date": "2020-08-13",
+      "publication_date": "2020-08-13",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Netanyahu hails Israel-UAE deal as 'greatest advancement toward peace' in two decades",
+      "summary": "Netanyahu praised the normalization agreement and predicted more regional agreements.",
+      "url": "https://www.foxnews.com/world/netanyahu-hails-israel-uae-deal-peace",
+      "notes": "Attributed political assessment; not proof of final Palestinian settlement.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-009",
+      "event_date": "2020-08-14",
+      "publication_date": "2020-08-14",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Palestinians say new Israel, UAE deal pushes fair resolution further away",
+      "summary": "Erekat criticized the deal as undermining Palestinian negotiating prospects.",
+      "url": "https://www.foxnews.com/world/palestinians-new-israel-and-uae-deal-pushes-fair-resolution-further-away.amp",
+      "notes": "Attributed official position, not all Palestinians’ views.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-010",
+      "event_date": "2020-08-15",
+      "publication_date": "2020-08-15",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Iran fumes, warns of 'dangerous future' for UAE over historic US-brokered deal with Israel",
+      "summary": "Iranian officials opposed normalization.",
+      "url": "https://www.foxnews.com/politics/iran-fumes-warns-of-dangerous-future-for-uae-over-historic-us-brokered-deal-with-israel",
+      "notes": "Reported rhetoric; original Persian statements not retrieved.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-011",
+      "event_date": "2020-08-16",
+      "publication_date": "2020-08-16",
+      "source": "Fox News",
+      "kind": "Interview report",
+      "title": "Kushner hails Israel-UAE peace deal as 'paradigm shift' for Middle East",
+      "summary": "Kushner portrayed normalization as a major diplomatic change.",
+      "url": "https://www.foxnews.com/politics/kushner-hails-israel-uae-peace-deal-as-paradigm-shift-for-middle-east",
+      "notes": "Interview article, not full verified recording.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-012",
+      "event_date": "2020-08-18",
+      "publication_date": "2020-08-18",
+      "source": "Reuters / Ynet",
+      "kind": "News article",
+      "title": "Gaza's lone power plant shuts down amid tension with Israel",
+      "summary": "Gaza power plant stopped operating after Israeli fuel restrictions imposed amid cross-border hostilities.",
+      "url": "https://www.ynetnews.com/article/H1C1nXKGw",
+      "notes": "Contemporary reporting; corroborated by OCHA; legal proportionality unresolved.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-013",
+      "event_date": "2020-08-24",
+      "publication_date": "2020-09-18",
+      "source": "OCHA",
+      "kind": "Humanitarian report",
+      "title": "Gaza Strip: Snapshot | August 2020",
+      "summary": "Local authorities imposed a lockdown after COVID-19 cases were detected outside quarantine facilities.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-august-2020",
+      "notes": "Same report as August 11 and period-end entry; not independent corroboration.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-014",
+      "event_date": "2020-08-25",
+      "publication_date": "2020-08-25",
+      "source": "UNSCO",
+      "kind": "Official briefing",
+      "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question (As Delivered by UN Special Coordinator Mladenov)",
+      "summary": "Mladenov welcomed the suspension of annexation and urged renewed dialogue and acceptance of clearance revenues.",
+      "url": "https://unsco.unmissions.org/en/node/14212",
+      "notes": "Published as delivered; institutional assessment not final legal judgment.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-015",
+      "event_date": "2020-08-29",
+      "publication_date": "2020-08-29",
+      "source": "Euronews / AP",
+      "kind": "News article",
+      "title": "UAE ends boycott of Israel in US-brokered deal",
+      "summary": "UAE president issued a decree ending the 1972 boycott law, enabling commercial transactions.",
+      "url": "https://www.euronews.com/2020/08/29/uae-ends-boycott-of-israel-in-us-brokered-deal",
+      "notes": "Original decree text and implementation records not retrieved.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-016",
+      "event_date": "2020-08-31",
+      "publication_date": "2020-08-31",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "US delegation leads historic flight from Israel to UAE to discuss new ties",
+      "summary": "US and Israeli delegations travelled to Abu Dhabi for implementation talks.",
+      "url": "https://abcnews.com/amp/Politics/us-delegation-leads-historic-flight-israel-uae-discuss/story?id=72727105",
+      "notes": "Indexed publisher text checked; direct open failed; existing NBC and CNN records retained.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-017",
+      "event_date": "2020-08-31",
+      "publication_date": "2020-08-31",
+      "source": "Reuters / KFGO",
+      "kind": "News article",
+      "title": "Israel, Hamas agree to restore calm along Gaza border",
+      "summary": "Qatari-mediated agreement to reduce hostilities; Israel announced conditional easing of restrictions.",
+      "url": "https://kfgo.com/2020/08/31/israel-hamas-agree-to-restore-calm-along-gaza-border/",
+      "notes": "Agreement reported by parties; signed text not retrieved; OCHA documented reopening September 1.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I395-018",
+      "event_date": "2020-08-31",
+      "publication_date": "2020-09-18",
+      "source": "OCHA",
+      "kind": "Monthly reporting-period index",
+      "title": "Gaza Strip: Snapshot | August 2020",
+      "summary": "OCHA reported 417 Erez exits, 1,291 inbound truckloads via Egypt, 108 outbound through Israel, and severe electricity shortages.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-august-2020",
+      "notes": "Period-end index, same source as August 11 and 24. Egypt truckloads 1,291 vs 348 in July = 3.71 times, not almost triple as narrative claims.",
+      "language": "English (published text or translation)",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-407",
+        "title": "Gaza Strip: Snapshot — August 2020, cartographic acquisition lead",
+        "period": "2020-08",
+        "created": "Published 2020-09-18; graphic creation date unknown",
+        "source": "OCHA",
+        "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-august-2020",
+        "classification": "Contemporary humanitarian access report; graphic acquisition lead only",
+        "summary": "Report documents changing access restrictions and crossing activity. Original linked graphic not retrieved; geographic limits not independently mapped.",
+        "uncertainty": "Image retrieval failed; map content, legend, exact boundaries and provenance pending. Not proof of sovereignty or ownership.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-552",
+        "title": "Nickolay Mladenov — suspension of annexation",
+        "date": "2020-08-25",
+        "publication_date": "2020-08-25",
+        "source": "UNSCO",
+        "url": "https://unsco.unmissions.org/en/node/14212",
+        "classification": "Official English briefing published as delivered; oral alignment pending",
+        "quote": "Israel’s commitment to suspending annexation removes an immediate threat",
+        "language": "English published text; oral language not independently verified",
+        "summary": "The coordinator welcomed the immediate diplomatic effect, while noting that the Secretary-General sought abandonment of annexation plans.",
+        "uncertainty": "Institutional assessment; no proof of permanent cancellation. UN video catalogue corroborates wording; playback unverified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-562",
+        "title": "Security Council open videoconference — August 25, 2020",
+        "date": "2020-08-25",
+        "publication_date": "2020-08-25 (institutional catalogue)",
+        "source": "UN / UNISPAL",
+        "url": "https://www.un.org/unispal/en/document/special-coordinator-mladenovs-briefing-to-the-security-council-on-the-situation-in-the-middle-east-6",
+        "classification": "Institutional webcast catalogue, two meeting parts and briefing",
+        "summary": "Catalogue lists briefing and two parts of open meeting; UN YouTube description corroborates published briefing.",
+        "duration": "Unverified; scheduled meeting window is not runtime",
+        "language": "English briefing text; interpretation tracks unverified",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Playback and completeness not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-800",
+        "title": "UAE normalization — suspension of annexation versus Palestinian final status",
+        "date": "2020-08-13",
+        "url": "https://www.mofa.gov.ae/en/mediahub/news/2020/8/13/13-08-2020-uae-statement",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Joint announcement linked normalization to suspension of a sovereignty declaration. July delay preceded the deal. Israeli and US officials emphasized regional cooperation; Palestinian officials argued that separate normalization weakened their negotiating position. August 29 boycott repeal and August 31 delegation flight were implementation steps, not a Palestinian peace treaty.",
+        "support": "https://www.foxnews.com/world/netanyahu-hails-israel-uae-deal-peace",
+        "counterevidence": "https://www.foxnews.com/world/palestinians-new-israel-and-uae-deal-pushes-fair-resolution-further-away.amp",
+        "uncertainty": "Private negotiations, decree text and long-run effects outstanding. Suspension not synonymous with permanent abandonment."
+      },
+      {
+        "id": "CASE-801",
+        "title": "Gaza August escalation — restrictions, public health and ceasefire implementation",
+        "date": "2020-08-31",
+        "url": "https://kfgo.com/2020/08/31/israel-hamas-agree-to-restore-calm-along-gaza-border/",
+        "classification": "Preliminary comparative evidence case",
+        "summary": "Israeli authorities cited cross-border attacks for restrictions; humanitarian reporting documented fuel interruption, power plant shutdown and harm to water and medical services. Qatar mediated an understanding announced August 31; OCHA reported fuel resumption September 1. Distinguish security rationale from legality and proportionality, and armed-group conduct from civilian responsibility.",
+        "support": "https://www.ochaopt.org/content/gaza-strip-snapshot-august-2020",
+        "counterevidence": "https://www.ochaopt.org/content/israel-must-immediately-allow-entry-fuel-and-other-essential-items-gaza-hamas-must-end",
+        "uncertainty": "Original signed terms, detailed enforcement records and incident-level legal assessments outstanding. Subsequent implementation source: https://www.ochaopt.org/content/covid-19-emergency-situation-report-17"
+      }
+    ]
+  },
+  "documentary_audit": {
+    "scope": "July–August 2020 selective gap-fill",
+    "OCHA_discrepancies": [
+      "June outbound total 228 in June report, components sum 242; July report uses 244 as comparator. Unresolved.",
+      "August report describes 1291 vs 348 Egypt inbound truckloads as almost triple; arithmetic gives 3.71 times.",
+      "July report uses 11 hours average electricity supply (13 hours outage); August report gives 18–20 hours outage during shutdown, not a whole-month average."
+    ],
+    "source_limits": "CNN and NBC publisher access blocked; ABC indexed flight text recovered but direct retrieval failed. OCHA image inaccessible; map entry is acquisition lead. Full recordings and rights pending. Existing August 13 ABC and UN records not duplicated.",
+    "coverage_semantics": "Date presence includes leads and period-end indexes; not comprehensive verification."
+  }
+}
