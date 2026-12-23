@@ -5460,6 +5460,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I421-001",
+    "event_date": "2024-11-01",
+    "publication_date": "2024-11-01",
+    "source": "AP",
+    "kind": "News article",
+    "title": "Israel is falling far short of a US ultimatum to surge aid to Gaza",
+    "summary": "AP compared UN and Israeli aid figures against the US October 13 deadline and reported shortfalls.",
+    "url": "https://apnews.com/article/11bdf4ffd22e0f4c68b2b7b0e24bda77",
+    "notes": "Independent reporting, not a final US legal determination.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I188-001",
     "event_date": "2024-11-05",
     "publication_date": "2024-11-06",
@@ -5551,6 +5564,32 @@
     "status": "Publisher video metadata checked; playback pending"
   },
   {
+    "id": "I421-002",
+    "event_date": "2024-11-08",
+    "publication_date": "2024-11-08",
+    "source": "UN OCHA",
+    "kind": "Cartographic report",
+    "title": "Gaza humanitarian access snapshot — October 2024",
+    "summary": "October: 644 coordinated movements; chart counts 234 facilitated, 107 impeded, 277 denied and 26 withdrawn.",
+    "url": "https://www.ochaopt.org/sites/default/files/Humanitarian_access_8-November-2024.pdf",
+    "notes": "Printed creation date verified visually; period is October. 234/644=36.34%, while prose reports 37%; rounding alone does not explain difference.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-003",
+    "event_date": "2024-11-11",
+    "publication_date": "2024-11-11",
+    "source": "Saudi Ministry of Foreign Affairs",
+    "kind": "Primary document",
+    "title": "Resolution Issued by the Extraordinary Arab and Islamic Summit",
+    "summary": "Riyadh summit reaffirmed support for Palestinian statehood on the June 1967 lines and refugee rights.",
+    "url": "https://mofa.gov.sa/en/ministry/statements/Pages/n82.aspx",
+    "notes": "Diplomatic position, not negotiated boundary or implementation; Arabic official gazette checked separately.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I188-004",
     "event_date": "2024-11-12",
     "publication_date": "2024-11-12",
@@ -5590,6 +5629,45 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I421-004",
+    "event_date": "2024-11-12",
+    "publication_date": "2024-11-12",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "New Gaza aid crossing opens, Israel says",
+    "summary": "Israeli authorities announced opening of Kissufim to humanitarian cargo as the US aid-improvement deadline expired.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-lebanon-live-updates-netanyahu-trump-eye?entryId=115776547&id=115724154",
+    "notes": "Entry heading within changing live blog; announcement is not proof of actual volume or civilian receipt.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-005",
+    "event_date": "2024-11-13",
+    "publication_date": "2024-11-13",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "The US says Israel is doing enough to bring aid into Gaza. On the ground it is a different story",
+    "summary": "CNN contrasted the US administration decision not to interrupt military aid with field accounts of severe distribution shortfalls.",
+    "url": "https://www.wral.com/archive/21720844/",
+    "notes": "Original CNN byline on WRAL; not a new independent source from CNN. US administrative assessment is not a court finding.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-006",
+    "event_date": "2024-11-13",
+    "publication_date": "2024-11-13",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Israel accuses intl. organizations of failing to increase aid delivery in Gaza",
+    "summary": "COGAT spokesperson Shimon Freedman argued international organizations should increase distribution capacity.",
+    "url": "https://www.youtube.com/watch?v=2RgYfSQwUJU",
+    "notes": "Original verified channel description; attributed statement, no playback or independent verification of claim.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I31-006",
     "event_date": "2024-11-16",
     "publication_date": "2024-11-18",
@@ -5614,6 +5692,19 @@
     "notes": "UNRWA count of 97 trucks lost is retained; later UN statements use 98 damaged or stolen. Scope may differ; responsibility unresolved.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I421-007",
+    "event_date": "2024-11-16",
+    "publication_date": "2024-11-18",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "Large food convoy violently looted in Gaza, UNRWA says",
+    "summary": "UNRWA official told Reuters 98 of 109 trucks were lost in a November 16 incident; no perpetrators identified by the official.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/large-food-convoy-violently-looted-in-gaza-unrwa-says/",
+    "notes": "Existing Fox headline says 97. Preserve discrepancy; cargo losses and truck losses may differ.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I31-008",
@@ -5837,6 +5928,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I421-008",
+    "event_date": "2024-11-23",
+    "publication_date": "2024-11-26",
+    "source": "UN OCHA",
+    "kind": "Event index from situation report",
+    "title": "Gaza city evacuation order — event index from Humanitarian Situation Update #241",
+    "summary": "OCHA recorded a further Israeli evacuation order covering 1.9 square kilometres in previously designated areas.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-241-gaza-strip",
+    "notes": "Event date differs from report date; do not add overlapping order areas to cumulative land totals.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-009",
+    "event_date": "2024-11-25",
+    "publication_date": "2024-11-26",
+    "source": "UN OCHA",
+    "kind": "Event index from situation report",
+    "title": "Flooding of makeshift shelters — event index from Humanitarian Situation Update #241",
+    "summary": "OCHA photo caption records flooding overnight on November 25; report describes extensive shelter needs.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-241-gaza-strip",
+    "notes": "Date from photo caption, not separately published headline; same report as November 23 record.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I188-011",
     "event_date": "2024-11-26",
     "publication_date": "2024-11-26",
@@ -5900,6 +6017,19 @@
     "notes": "Archived speech transcript; statements by the president are attributed. Publication field uses speech date; original posting date not separately established.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I421-010",
+    "event_date": "2024-11-26",
+    "publication_date": "2024-11-26",
+    "source": "Presidency of France",
+    "kind": "Joint statement",
+    "title": "Joint statement by President Biden and President Macron announcing a cessation of hostilities.",
+    "summary": "France and the United States announced acceptance of a cessation of hostilities by Israel and Lebanon.",
+    "url": "https://www.elysee.fr/en/emmanuel-macron/2024/11/26/joint-statement-by-president-biden-and-president-macron-announcing-a-cessation-of-hostilities",
+    "notes": "Original French presidency English publication, supplements existing speech and agreement records; not proof of compliance.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I31-023",
@@ -6056,6 +6186,32 @@
     "notes": "Indexed report; competing legal positions are not judicial findings.",
     "language": "English",
     "status": "Indexed article summary checked"
+  },
+  {
+    "id": "I421-011",
+    "event_date": "2024-12-05",
+    "publication_date": "2024-12-05",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "Amnesty International says there is ‘sufficient evidence’ to accuse Israel of genocide in Gaza",
+    "summary": "CNN reported Amnesty’s conclusion and Israel’s rejection.",
+    "url": "https://www.wral.com/archive/21753527/",
+    "notes": "CNN byline, WRAL display date; NGO legal conclusion, not judicial determination. Existing Fox and Amnesty records retained.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-012",
+    "event_date": "2024-12-06",
+    "publication_date": "2024-12-10",
+    "source": "UN OCHA",
+    "kind": "Event index from situation report",
+    "title": "Medical evacuation figures as of December 6 — event index from Humanitarian Situation Update #245",
+    "summary": "OCHA citing WHO reported 378 patients evacuated abroad since the early May closure of Rafah, including 217 children; estimated 14,000 required evacuation.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-245-gaza-strip",
+    "notes": "Measurement cutoff is December 6; publication December 10. Cumulative flows and waiting population not interchangeable.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I189-003",
@@ -6292,6 +6448,32 @@
     "status": "Indexed transcript checked"
   },
   {
+    "id": "I421-013",
+    "event_date": "2024-12-18",
+    "publication_date": "2024-12-18",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Hope rises for Israel-Hamas ceasefire deal as negotiators say talks are in finals stages",
+    "summary": "NBC catalogue describes diplomatic optimism; negotiations were not yet an implemented agreement.",
+    "url": "https://www.youtube.com/watch?v=4y3RoQvKYUE",
+    "notes": "Title as displayed in original channel index; duration/playback not checked.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-014",
+    "event_date": "2024-12-18",
+    "publication_date": "2024-12-18",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "Palestine: Death toll continues to mount - Security Council briefing | United Nations",
+    "summary": "Khaled Khiari presented a briefing on hostilities, settlement expansion and diplomatic prospects.",
+    "url": "https://www.youtube.com/watch?v=2siZuAxSK1g",
+    "notes": "Verified institutional channel catalogue; statement contents are attributed, no playback audit.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I189-013",
     "event_date": "2024-12-19",
     "publication_date": "2024-12-19",
@@ -6342,6 +6524,84 @@
     "notes": "Israeli counterclaims and HRW findings are attributed; indexed summary only.",
     "language": "English",
     "status": "Indexed article summary checked"
+  },
+  {
+    "id": "I421-015",
+    "event_date": "2024-12-19",
+    "publication_date": "2024-12-19",
+    "source": "United Nations",
+    "kind": "Primary document",
+    "title": "Request for an advisory opinion of the International Court of Justice on the obligations of Israel in relation to the presence and activities of the United Nations, other international organizations and third States",
+    "summary": "General Assembly adopted A/RES/79/232 by 137 votes in favour, 12 against, 22 abstentions; 22 non-voting.",
+    "url": "https://digitallibrary.un.org/record/4069883?ln=en",
+    "notes": "Request for advisory opinion, not judgment; separate from case 192 and July 2024 advisory opinion.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-016",
+    "event_date": "2024-12-20",
+    "publication_date": "2024-12-24",
+    "source": "UN OCHA",
+    "kind": "Event index from response update",
+    "title": "Humanitarian delivery to Beit Hanoun — event index from Gaza Humanitarian Response Update | 8-21 December 2024",
+    "summary": "OCHA reported a convoy delivering food and water to roughly 800 people.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-8-21-december-2024",
+    "notes": "Event date vs report date; a specific successful delivery does not establish general access.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-017",
+    "event_date": "2024-12-22",
+    "publication_date": "2024-12-24",
+    "source": "UN OCHA",
+    "kind": "Event index from situation report",
+    "title": "Displacement from Beit Hanoun — event index from Humanitarian Situation Update #249",
+    "summary": "OCHA reported that approximately 350 people were displaced following an evacuation order.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-249-gaza-strip",
+    "notes": "Attributed estimate; report also documents multiple overlapping evacuation orders.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-018",
+    "event_date": "2024-12-23",
+    "publication_date": "2024-12-23",
+    "source": "ICJ / UNISPAL",
+    "kind": "Official press release",
+    "title": "The UN General Assembly requests an advisory opinion from the Court on the obligations of Israel in relation to the presence and activities of the United Nations, other international organizations and third States",
+    "summary": "ICJ press release records the General Assembly’s December 19 request.",
+    "url": "https://www.un.org/unispal/en/document/icj-press-release-23dec24",
+    "notes": "Separate procedural milestone, not new vote or ruling.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-019",
+    "event_date": "2024-12-23",
+    "publication_date": "2024-12-23",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Some gaps have narrowed in elusive Gaza ceasefire deal, sides say",
+    "summary": "Negotiators reported narrower differences but continued disagreement over prisoners, withdrawal and whether a deal would end the war.",
+    "url": "https://www.reuters.com/world/middle-east/some-gaps-have-narrowed-elusive-gaza-ceasefire-deal-sides-say-2024-12-23/",
+    "notes": "Attributed negotiation positions; no final agreement.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I421-020",
+    "event_date": "2024-12-24",
+    "publication_date": "2024-12-24",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #249 | Gaza Strip",
+    "summary": "OCHA reported that 48 of 52 December requests to reach besieged northern areas had been denied and four were impeded.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-249-gaza-strip",
+    "notes": "Geographic subset; distinguish coordinated mission denominator from all aid flows.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I32-018",
@@ -6448,6 +6708,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I421-021",
+    "event_date": "2024-12-29",
+    "publication_date": "2025-01-08",
+    "source": "UN OCHA",
+    "kind": "Retrospective event index",
+    "title": "Indonesian Hospital medical mission — event index from Gaza Humanitarian Response Update | 22 December 2024 - 4 January 2025",
+    "summary": "OCHA reported a medical and aid mission and evacuation of ten patients; four were reportedly detained and six reached Al Shifa.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-22-december-2024-4-january-2025",
+    "notes": "Retrospective January 8 report; patient status and reasons for detention unverified independently.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I32-024",
     "event_date": "2024-12-30",
     "publication_date": "2024-12-30",
@@ -6459,5 +6732,18 @@
     "notes": "WRAL publication December 30, updated December 31; underlying raid December 27. This date indexes the follow-up report, allegation unverified here.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I421-022",
+    "event_date": "2024-12-31",
+    "publication_date": "2024-12-31",
+    "source": "UN OCHA",
+    "kind": "Cartographic report",
+    "title": "Reported impact snapshot | Gaza Strip (31 December 2024)",
+    "summary": "OCHA estimated 80.5% of Gaza under active evacuation orders and about 1.9 million internally displaced; IPC 345,000 in projected household Catastrophe.",
+    "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-31-december-2024",
+    "notes": "Original PDF visually inspected. Evacuation order area is not military control or property ownership; IPC projection not confirmed outcome.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   }
 ]
