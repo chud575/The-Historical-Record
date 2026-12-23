@@ -819,6 +819,19 @@
     "status": "Posting metadata checked"
   },
   {
+    "id": "I179-010",
+    "event_date": "2024-02-29",
+    "publication_date": "2024-03-06",
+    "source": "OCHA",
+    "kind": "Retrospective humanitarian report",
+    "title": "Humanitarian Access Snapshot - Gaza Strip | End-February 2024",
+    "summary": "OCHA reports 24 planned northern missions and 200 southern missions; aggregate facilitated missions rose despite fewer northern missions.",
+    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-end-february-2024",
+    "notes": "Reporting cutoff Feb 29; map created March 4; report published March 6.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I22-009",
     "event_date": "2024-02-29",
     "publication_date": "2024-02-29",
@@ -856,19 +869,6 @@
     "notes": "Editorial topic label; rush transcript, not playback verified. No final determination of responsibility.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I179-010",
-    "event_date": "2024-02-29",
-    "publication_date": "2024-03-06",
-    "source": "OCHA",
-    "kind": "Retrospective humanitarian report",
-    "title": "Humanitarian Access Snapshot - Gaza Strip | End-February 2024",
-    "summary": "OCHA reports 24 planned northern missions and 200 southern missions; aggregate facilitated missions rose despite fewer northern missions.",
-    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-end-february-2024",
-    "notes": "Reporting cutoff Feb 29; map created March 4; report published March 6.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I23-001",
@@ -1781,6 +1781,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I181-010",
+    "event_date": "2024-04-22",
+    "publication_date": "2024-07-15",
+    "source": "UNRWA / Catherine Colonna",
+    "kind": "Official transcript",
+    "title": "Transcript – Ms. Catherine Colonna’s remarks to the press on the Independent Review of Mechanisms and Procedures to Ensure Adherence by UNRWA to the Humanitarian Principle of Neutrality",
+    "summary": "Colonna expressly separated her institutional review from the OIOS investigation of individual allegations.",
+    "url": "https://www.unrwa.org/transcript-%E2%80%93-ms-catherine-colonna%E2%80%99s-remarks-press-independent-review-mechanisms",
+    "notes": "Speech April 22; transcript published July 15. Original recording alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I181-011",
     "event_date": "2024-04-22",
     "publication_date": "2024-04-22",
@@ -1803,19 +1816,6 @@
     "summary": "Israeli Foreign Ministry rejected the review as inadequate and alleged extensive militant affiliation among staff.",
     "url": "https://www.timesofisrael.com/liveblog_entry/impossible-to-say-where-unrwa-ends-and-hamas-begins-foreign-ministry-reacts-to-review/",
     "notes": "Attributed allegation; underlying evidence and original ministry statement not checked.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I181-010",
-    "event_date": "2024-04-22",
-    "publication_date": "2024-07-15",
-    "source": "UNRWA / Catherine Colonna",
-    "kind": "Official transcript",
-    "title": "Transcript – Ms. Catherine Colonna’s remarks to the press on the Independent Review of Mechanisms and Procedures to Ensure Adherence by UNRWA to the Humanitarian Principle of Neutrality",
-    "summary": "Colonna expressly separated her institutional review from the OIOS investigation of individual allegations.",
-    "url": "https://www.unrwa.org/transcript-%E2%80%93-ms-catherine-colonna%E2%80%99s-remarks-press-independent-review-mechanisms",
-    "notes": "Speech April 22; transcript published July 15. Original recording alignment pending.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -1872,19 +1872,6 @@
     "status": "Source page checked"
   },
   {
-    "id": "I24-016",
-    "event_date": "2024-04-30",
-    "publication_date": "2024-04-30",
-    "source": "Fox News",
-    "kind": "Archival video",
-    "title": "Protests escalating at Columbia University ahead of final exams",
-    "summary": "Fox interviewed a congressional candidate about the campus protests and safety concerns.",
-    "url": "https://www.foxnews.com/video/6352033949112",
-    "notes": "Publisher metadata checked; interviewee opinions are not independent findings; playback unaudited.",
-    "language": "English",
-    "status": "Source metadata checked"
-  },
-  {
     "id": "I181-014",
     "event_date": "2024-04-30",
     "publication_date": "2024-05-10",
@@ -1896,6 +1883,19 @@
     "notes": "Reporting cutoff April 30; published May 10. Map depicts May 10 conditions, not April 30.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I24-016",
+    "event_date": "2024-04-30",
+    "publication_date": "2024-04-30",
+    "source": "Fox News",
+    "kind": "Archival video",
+    "title": "Protests escalating at Columbia University ahead of final exams",
+    "summary": "Fox interviewed a congressional candidate about the campus protests and safety concerns.",
+    "url": "https://www.foxnews.com/video/6352033949112",
+    "notes": "Publisher metadata checked; interviewee opinions are not independent findings; playback unaudited.",
+    "language": "English",
+    "status": "Source metadata checked"
   },
   {
     "id": "I417-025",
@@ -2002,6 +2002,19 @@
     "status": "Source metadata checked"
   },
   {
+    "id": "I25-005",
+    "event_date": "2024-05-10",
+    "publication_date": "2024-05-14",
+    "source": "United Nations",
+    "kind": "Primary document",
+    "title": "Admission of new Members to the United Nations",
+    "summary": "Resolution ES-10/23 supported Palestine’s qualification for membership and recommended renewed Security Council consideration. The vote was 143–9, with 25 abstentions.",
+    "url": "https://digitallibrary.un.org/record/4048289/",
+    "notes": "Adopted May 10; UN bibliographic issue date May 14. Expanded participation rights did not constitute full UN membership. Resolution text separately available at https://www.un.org/unispal/document/admission-of-new-members-10may24/.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
     "id": "I25-006",
     "event_date": "2024-05-10",
     "publication_date": "2024-05-10",
@@ -2015,17 +2028,43 @@
     "status": "Source page checked"
   },
   {
-    "id": "I25-005",
-    "event_date": "2024-05-10",
+    "id": "I418-001",
+    "event_date": "2024-05-13",
+    "publication_date": "2024-05-13",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israeli forces press Gaza offensive from north and south",
+    "summary": "Reported renewed displacement in Rafah and northern Gaza, US objections to a major Rafah operation and humanitarian shortages.",
+    "url": "https://www.reuters.com/world/middle-east/israeli-forces-step-up-attacks-jabalia-camp-rafah-gaza-2024-05-13/",
+    "notes": "Indexed Reuters report; humanitarian estimates attributed to UNRWA.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-002",
+    "event_date": "2024-05-14",
     "publication_date": "2024-05-14",
-    "source": "United Nations",
-    "kind": "Primary document",
-    "title": "Admission of new Members to the United Nations",
-    "summary": "Resolution ES-10/23 supported Palestine’s qualification for membership and recommended renewed Security Council consideration. The vote was 143–9, with 25 abstentions.",
-    "url": "https://digitallibrary.un.org/record/4048289/",
-    "notes": "Adopted May 10; UN bibliographic issue date May 14. Expanded participation rights did not constitute full UN membership. Resolution text separately available at https://www.un.org/unispal/document/admission-of-new-members-10may24/.",
-    "language": "English",
-    "status": "Source page checked"
+    "source": "IDMC",
+    "kind": "Retrospective analysis",
+    "title": "Palestine - Conflict in Gaza leaves 83 per cent of the population internally displaced in less than three months",
+    "summary": "Estimated 3.4 million displacement movements during the final quarter of 2023; repeated movement is distinct from unique people displaced.",
+    "url": "https://www.internal-displacement.org/spotlights/palestine-conflict-in-gaza-leaves-83-per-cent-of-the-population-internally-displaced-in-less-than-three-months/",
+    "notes": "Publication date used; retrospective analysis of 2023, not new May displacement count.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-003",
+    "event_date": "2024-05-15",
+    "publication_date": "2024-05-15",
+    "source": "OCHA / UNISPAL",
+    "kind": "Map catalogue",
+    "title": "Gaza Strip: Humanitarian access constraints – May 2024 – OCHA map",
+    "summary": "Institutional catalogue identifies a contemporary thematic map of access restrictions.",
+    "url": "https://www.un.org/unispal/en/document/gaza-strip-humanitarian-access-constraints-15-may-24-ocha",
+    "notes": "Catalogue verified; linked PDF open failed; map image not inspected.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I182-004",
@@ -2052,6 +2091,19 @@
     "notes": "Receipt by civilians not established.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-004",
+    "event_date": "2024-05-19",
+    "publication_date": "2024-05-19",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israel launches strikes across Gaza as U.S. envoy meets Netanyahu",
+    "summary": "US adviser Jake Sullivan met Netanyahu amid disagreement about civilian protection and military operations in Rafah.",
+    "url": "https://www.reuters.com/world/middle-east/israel-launches-strikes-across-gaza-us-envoy-visits-region-2024-05-19/",
+    "notes": "Indexed reporting; military and humanitarian claims attributed.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I182-006",
@@ -2197,6 +2249,58 @@
     "status": "Transcript excerpt checked"
   },
   {
+    "id": "I418-007",
+    "event_date": "2024-05-26",
+    "publication_date": "2024-05-27",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "At least 45 dead as Israel strikes Rafah, Gazan officials say",
+    "summary": "CNN catalogue describes the incident and competing accounts; casualty figure attributed to Gaza officials.",
+    "url": "https://www.youtube.com/watch?v=dsnvUjPrC3g",
+    "notes": "Original broadcaster catalogue; playback unverified, date of event distinct from upload.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-005",
+    "event_date": "2024-05-27",
+    "publication_date": "2024-05-27",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Netanyahu says deadly Israeli strike in Rafah was the result of a 'tragic mishap'",
+    "summary": "Netanyahu acknowledged a serious error following civilian deaths the preceding day; Israel reported an inquiry and asserted a military target.",
+    "url": "https://apnews.com/article/7b743a848ef8bfbe69a9659a4a5dd047",
+    "notes": "English translated wording in AP headline; event is May 27 response, not May 26 strike. Not an adjudication of intent.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-006",
+    "event_date": "2024-05-27",
+    "publication_date": "2024-05-27",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Netanyahu responds to strike that killed Hamas terror leaders, civilians: 'Investigating the incident'",
+    "summary": "Fox reported Israeli denials of intentional civilian targeting and the US response.",
+    "url": "https://www.foxnews.com/world/netanyahu-responds-strike-killed-hamas-terror-leaders-civilians-investigating-incident",
+    "notes": "Original publisher index; claim attributed, no independent forensic audit.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-008",
+    "event_date": "2024-05-27",
+    "publication_date": "2024-05-27",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Egyptians, IDF exchange gunfire at Rafah border crossing: reports",
+    "summary": "Reported an Egyptian military death and separate Egyptian and Israeli investigations.",
+    "url": "https://www.foxnews.com/world/egyptians-idf-exchange-gunfire-rafah-border-crossing-reports.amp",
+    "notes": "Statements attributed; responsibility and sequence not determined.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I182-011",
     "event_date": "2024-05-28",
     "publication_date": "2024-05-28",
@@ -2249,6 +2353,32 @@
     "status": "Source metadata checked"
   },
   {
+    "id": "I418-009",
+    "event_date": "2024-05-29",
+    "publication_date": "2024-05-29",
+    "source": "ABC News",
+    "kind": "Live blog entry",
+    "title": "Israel has 'tactical control' over Philadelphi corridor in Gaza: IDF",
+    "summary": "ABC reported Israeli military claim of tactical control over the border corridor, not permanent sovereignty.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war-updates/?entryId=110657103&id=110580308",
+    "notes": "Timestamped entry, not overall liveblog headline; independent verification incomplete.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-010",
+    "event_date": "2024-05-30",
+    "publication_date": "2024-05-30",
+    "source": "ABC News",
+    "kind": "Live blog entry",
+    "title": "Egyptian source denies Israeli claim of tunnels in the Philadelphi corridor",
+    "summary": "An unnamed Egyptian source rejected Israeli allegations, according to Egyptian state media.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war-updates/kuwait-specialized-hospital-in-rafah-out-of-service-110590078?entryId=110719674&id=110580308",
+    "notes": "Secondhand unnamed source, not official Cairo statement or independent proof.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I182-013",
     "event_date": "2024-05-31",
     "publication_date": "2024-05-31",
@@ -2258,6 +2388,19 @@
     "summary": "NBC catalogue describes Biden’s announcement of a three-stage proposal.",
     "url": "https://www.youtube.com/watch?v=COTt2M1MMDw",
     "notes": "Proposal not implemented agreement; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I182-014",
+    "event_date": "2024-05-31",
+    "publication_date": "2024-06-10",
+    "source": "OCHA",
+    "kind": "Retrospective monthly assessment",
+    "title": "Humanitarian Access Snapshot - Gaza Strip | 1-31 May 2024",
+    "summary": "OCHA reports 174 of 349 coordinated missions facilitated; 79 impeded, 38 denied and 58 cancelled.",
+    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-1-31-may-2024",
+    "notes": "Event date is reporting cutoff; published June 10. Counts do not establish civilian receipt.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -2301,19 +2444,6 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I182-014",
-    "event_date": "2024-05-31",
-    "publication_date": "2024-06-10",
-    "source": "OCHA",
-    "kind": "Retrospective monthly assessment",
-    "title": "Humanitarian Access Snapshot - Gaza Strip | 1-31 May 2024",
-    "summary": "OCHA reports 174 of 349 coordinated missions facilitated; 79 impeded, 38 denied and 58 cancelled.",
-    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-1-31-may-2024",
-    "notes": "Event date is reporting cutoff; published June 10. Counts do not establish civilian receipt.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I183-001",
     "event_date": "2024-06-01",
     "publication_date": "2024-06-01",
@@ -2338,6 +2468,58 @@
     "notes": "Entry heading verified; endorsement does not establish agreement.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-011",
+    "event_date": "2024-06-04",
+    "publication_date": "2024-06-05",
+    "source": "Slovenia Official Gazette",
+    "kind": "Official document",
+    "title": "Sklep o priznanju neodvisnosti in suverenosti Države Palestina",
+    "summary": "National Assembly adopted decision recognizing Palestine on June 4; official gazette published it June 5.",
+    "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-1582/sklep-o-priznanju-neodvisnosti-in-suverenosti-drzave-palestina",
+    "notes": "Slovenian original; translation in summary.",
+    "language": "Slovenian original; English summary",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-012",
+    "event_date": "2024-06-05",
+    "publication_date": "2024-06-05",
+    "source": "Slovenia Ministry of Foreign and European Affairs",
+    "kind": "Official statement",
+    "title": "Republic of Slovenia and State of Palestine establish diplomatic relations",
+    "summary": "Diplomatic note delivered June 5; ministry reports June 4 parliamentary vote 52–0.",
+    "url": "https://www.gov.si/en/news/2024-06-05-republika-slovenija-in-drzava-palestina-vzpostavili-diplomatske-odnose/",
+    "notes": "Official English account; bilateral recognition does not itself settle borders or UN membership.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-013",
+    "event_date": "2024-06-05",
+    "publication_date": "2024-06-05",
+    "source": "UNRWA / UNISPAL",
+    "kind": "Situation report",
+    "title": "UNRWA Situation Report #111 on the situation in the Gaza Strip and the West Bank, including East Jersalem",
+    "summary": "Reported continued telecommunications problems and constrained aid operations during May 27–June 2.",
+    "url": "https://www.un.org/unispal/en/document/unrwa-situation-report-111-5jun24",
+    "notes": "Catalogue spelling retained; report contains malformed date text; reporting period independently clear from heading.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-014",
+    "event_date": "2024-06-07",
+    "publication_date": "2024-06-07",
+    "source": "UNRWA / UNISPAL",
+    "kind": "Situation report",
+    "title": "UNRWA Situation Report #112 on the situation in the Gaza Strip and the West Bank, including East Jersalem",
+    "summary": "Reported continued communications problems affecting relief operations June 3–5.",
+    "url": "https://www.un.org/unispal/en/document/unrwa-situation-report-112-7jun24",
+    "notes": "Catalogue spelling retained; publication not event date for individual incidents.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I26-001",
@@ -2418,6 +2600,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I26-006",
+    "event_date": "2024-06-10",
+    "publication_date": "2024-06-11",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "UN Security Council passes US-backed Gaza cease-fire proposal",
+    "summary": "Reports the Council vote and uncertainty about the parties’ public commitments.",
+    "url": "https://www.foxnews.com/politics/un-security-council-passes-us-backed-gaza-cease-fire-proposal",
+    "notes": "Anders Hagstrom; vote June 10, publication June 11. Positions attributed to their speakers.",
+    "language": "English",
+    "status": "Source page checked"
+  },
+  {
     "id": "I26-007",
     "event_date": "2024-06-10",
     "publication_date": "2024-06-10",
@@ -2457,19 +2652,6 @@
     "status": "Source metadata checked"
   },
   {
-    "id": "I26-006",
-    "event_date": "2024-06-10",
-    "publication_date": "2024-06-11",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "UN Security Council passes US-backed Gaza cease-fire proposal",
-    "summary": "Reports the Council vote and uncertainty about the parties’ public commitments.",
-    "url": "https://www.foxnews.com/politics/un-security-council-passes-us-backed-gaza-cease-fire-proposal",
-    "notes": "Anders Hagstrom; vote June 10, publication June 11. Positions attributed to their speakers.",
-    "language": "English",
-    "status": "Source page checked"
-  },
-  {
     "id": "I183-004",
     "event_date": "2024-06-11",
     "publication_date": "2024-06-11",
@@ -2481,6 +2663,32 @@
     "notes": "Anonymous-source accounts, not verified text of reply.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-015",
+    "event_date": "2024-06-11",
+    "publication_date": "2024-06-11",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "“Call for Action: Urgent Humanitarian Response for Gaza” Statement by co-chairs King Abdullah II of Jordan, President Abdel Fattah El-Sisi of Egypt, and UN Secretary-General António Guterres",
+    "summary": "Joint conference statement called for expanded aid, civilian protection and a political resolution.",
+    "url": "https://www.un.org/unispal/document/statement-by-co-chairs-urgent-humanitarian-response-for-gaza-11jun24/",
+    "notes": "Official text; conference held at Dead Sea, Jordan; statements not proof of implementation.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-016",
+    "event_date": "2024-06-11",
+    "publication_date": "2024-06-11",
+    "source": "United Nations in Jordan",
+    "kind": "Speech",
+    "title": "THE SECRETARY-GENERAL REMARKS TO CALL FOR ACTION: URGENT HUMANITARIAN RESPONSE FOR GAZA",
+    "summary": "Guterres condemned Hamas attacks and hostage-taking, described Palestinian suffering and urged a ceasefire and expanded aid.",
+    "url": "https://jordan.un.org/en/271250-secretary-general-remarks-call-action-urgent-humanitarian-response-gaza",
+    "notes": "Official English published remarks, no oral alignment.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I183-005",
@@ -2613,6 +2821,58 @@
     "status": "Source metadata checked"
   },
   {
+    "id": "I418-017",
+    "event_date": "2024-06-18",
+    "publication_date": "2024-06-18",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Meet the Press NOW - June 18",
+    "summary": "Catalogue identifies an interview with the parents of Israeli-American hostage Hersh Goldberg-Polin and discussion of regional tensions.",
+    "url": "https://www.youtube.com/watch?v=IUOa2TmG1UQ",
+    "notes": "Original NBC channel, catalogue metadata only; full playback not checked.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-018",
+    "event_date": "2024-06-19",
+    "publication_date": "2024-06-19",
+    "source": "Fox News",
+    "kind": "Poll report",
+    "title": "Fox News Poll: A majority continues to side with the Israelis over the Palestinians",
+    "summary": "Survey reported 57% siding with Israelis and 29% with Palestinians, compared with 68% and 18% in October 2023.",
+    "url": "https://www.foxnews.com/official-polls/fox-news-poll-majority-israelis-palestinians",
+    "notes": "US voter survey; not a global poll or measure of approval of every policy; questionnaire and weighting audit pending.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-019",
+    "event_date": "2024-06-20",
+    "publication_date": "2024-06-19 / updated 2024-06-20",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "US reopens Gaza pier, resuming humanitarian aid deliveries",
+    "summary": "Updated article reported Pentagon confirmation of resumed deliveries on Thursday after interruptions.",
+    "url": "https://www.foxnews.com/us/us-reopens-gaza-pier-resuming-humanitarian-aid-deliveries",
+    "notes": "Updated date supplies event date; transfer to shore is not distribution to families.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-020",
+    "event_date": "2024-06-21",
+    "publication_date": "2024-06-21",
+    "source": "Armenia Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Statement by the Foreign Ministry of the Republic of Armenia on the recognition of the State of Palestine",
+    "summary": "Armenia recognized Palestine, expressed support for two states and opposed civilian targeting and hostage-taking.",
+    "url": "https://www.mfa.am/en/interviews-articles-and-comments/2024/06/21/mfa_statement/12706",
+    "notes": "Official English version; separate diplomatic relations later established September 27, per ministry bilateral page.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I183-011",
     "event_date": "2024-06-23",
     "publication_date": "2024-06-23",
@@ -2717,6 +2977,32 @@
     "status": "Publisher text checked; underlying factual audit pending"
   },
   {
+    "id": "I418-021",
+    "event_date": "2024-06-27",
+    "publication_date": "2024-06-27",
+    "source": "ABC News",
+    "kind": "Live blog entry",
+    "title": "Pentagon, USAID to review aid delivery via JLOTS pier",
+    "summary": "ABC attributed to CENTCOM figures showing the pier operational for 21 of 42 days since initial installation.",
+    "url": "https://abcnews.com/International/live-updates/israel-hamas-war-gaza-US?entryId=111485326&id=111357096&offset=0",
+    "notes": "Timestamped entry; reported availability is not delivery effectiveness.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I418-022",
+    "event_date": "2024-06-27",
+    "publication_date": "2024-06-27",
+    "source": "USAID Office of Inspector General",
+    "kind": "Official announcement",
+    "title": "DoD and USAID Offices of Inspector General Announce Coordinated Reviews of U.S. Humanitarian Aid Mission to Gaza Through the Maritime Corridor",
+    "summary": "Announced independent oversight projects examining the maritime aid mission and the respective agencies' roles.",
+    "url": "https://oig.usaid.gov/node/6905",
+    "notes": "Announcement of reviews, not findings of completed investigations.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I26-018",
     "event_date": "2024-06-28",
     "publication_date": "2024-06-28",
@@ -2728,6 +3014,19 @@
     "notes": "Anne Flaherty and Shannon K. Kingston; publisher AMP page. Claims attributed to reporting and cited officials.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I418-023",
+    "event_date": "2024-06-29",
+    "publication_date": "2024-06-29",
+    "source": "ABC News",
+    "kind": "Live blog entry",
+    "title": "Hostage speaks 1st time since release",
+    "summary": "Noa Argamani thanked rescuers and called for the return of remaining hostages, including her partner.",
+    "url": "https://abcnews.com/International/live-updates/israel-hamas-war-gaza-US?entryId=111548084&id=111357096",
+    "notes": "Published English rendering; original video and Hebrew alignment not checked; firsthand account of separation attributed to speaker.",
+    "language": "English published text or catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I27-001",
@@ -3107,6 +3406,19 @@
     "status": "Source metadata checked"
   },
   {
+    "id": "I184-014",
+    "event_date": "2024-07-31",
+    "publication_date": "2024-08-22",
+    "source": "UN OCHA",
+    "kind": "Retrospective humanitarian assessment",
+    "title": "Humanitarian Access Snapshot - Gaza Strip | July 2024",
+    "summary": "OCHA reports 543 coordinated movements, up from 414 in June; facilitated share fell from 64% to 58%, denied share rose from 7% to 15%.",
+    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-july-2024",
+    "notes": "July month-end reporting period indexed at month end; published August 22. Rounded proportions not exact mission counts; underlying records unaudited.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I27-017",
     "event_date": "2024-07-31",
     "publication_date": "2024-07-31",
@@ -3144,19 +3456,6 @@
     "notes": "Publisher headline date checked; article subtitle uses Tuesday for killing while regional reporting dates it Wednesday July 31; time-zone discrepancy not resolved.",
     "language": "English",
     "status": "Source page checked"
-  },
-  {
-    "id": "I184-014",
-    "event_date": "2024-07-31",
-    "publication_date": "2024-08-22",
-    "source": "UN OCHA",
-    "kind": "Retrospective humanitarian assessment",
-    "title": "Humanitarian Access Snapshot - Gaza Strip | July 2024",
-    "summary": "OCHA reports 543 coordinated movements, up from 414 in June; facilitated share fell from 64% to 58%, denied share rose from 7% to 15%.",
-    "url": "https://www.ochaopt.org/content/humanitarian-access-snapshot-gaza-strip-july-2024",
-    "notes": "July month-end reporting period indexed at month end; published August 22. Rounded proportions not exact mission counts; underlying records unaudited.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I185-001",
@@ -3653,19 +3952,6 @@
     "status": "Publisher title/date/description checked; playback unaudited"
   },
   {
-    "id": "I29-013",
-    "event_date": "2024-09-10",
-    "publication_date": "",
-    "source": "Roll Call / Factba.se",
-    "kind": "Debate transcript",
-    "title": "ABC Hosts a Presidential Debate with Kamala Harris and Donald Trump, September 10, 2024",
-    "summary": "The transcript records Harris advocating a ceasefire, hostage release and two-state solution; Trump asserted his presidency would have prevented the war and claimed he could end it.",
-    "url": "https://rollcall.com/factbase/harris/transcript/kamala-harris-debate-first-presidential-donald-trump-philadelphia-september-10-2024/",
-    "notes": "Transcript-relative topic starts at 00:56:17; not synced to ABC replay. Campaign assertions not independent findings; event date in title, original posting date not independently established.",
-    "language": "English",
-    "status": "Transcript excerpt checked"
-  },
-  {
     "id": "I29-009",
     "event_date": "2024-09-10",
     "publication_date": "2024-09-10",
@@ -3716,6 +4002,19 @@
     "notes": "Official network replay; no playback audit. Separately indexed transcript provides topic verification.",
     "language": "English",
     "status": "Publisher title/date/description checked; playback unaudited"
+  },
+  {
+    "id": "I29-013",
+    "event_date": "2024-09-10",
+    "publication_date": "",
+    "source": "Roll Call / Factba.se",
+    "kind": "Debate transcript",
+    "title": "ABC Hosts a Presidential Debate with Kamala Harris and Donald Trump, September 10, 2024",
+    "summary": "The transcript records Harris advocating a ceasefire, hostage release and two-state solution; Trump asserted his presidency would have prevented the war and claimed he could end it.",
+    "url": "https://rollcall.com/factbase/harris/transcript/kamala-harris-debate-first-presidential-donald-trump-philadelphia-september-10-2024/",
+    "notes": "Transcript-relative topic starts at 00:56:17; not synced to ABC replay. Campaign assertions not independent findings; event date in title, original posting date not independently established.",
+    "language": "English",
+    "status": "Transcript excerpt checked"
   },
   {
     "id": "I186-004",
@@ -3809,19 +4108,6 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I29-019",
-    "event_date": "2024-09-18",
-    "publication_date": "2024-09-18",
-    "source": "United Nations",
-    "kind": "Official video",
-    "title": "General Assembly adopts a resolution demanding end to Palestine occupation | United Nations",
-    "summary": "UN video posting documents adoption of the resolution and its stated demands.",
-    "url": "https://www.youtube.com/watch?v=JOMWFK2bw00",
-    "notes": "Official posting; not established as full meeting.",
-    "language": "English",
-    "status": "Publisher title/date/description checked; playback unaudited"
-  },
-  {
     "id": "I29-018",
     "event_date": "2024-09-18",
     "publication_date": "2024-09-19",
@@ -3833,6 +4119,19 @@
     "notes": "Short editorial document label. Adopted September 18; catalog issue date September 19. General Assembly resolution, not a Security Council enforcement order. Catalog checked; PDF not audited.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I29-019",
+    "event_date": "2024-09-18",
+    "publication_date": "2024-09-18",
+    "source": "United Nations",
+    "kind": "Official video",
+    "title": "General Assembly adopts a resolution demanding end to Palestine occupation | United Nations",
+    "summary": "UN video posting documents adoption of the resolution and its stated demands.",
+    "url": "https://www.youtube.com/watch?v=JOMWFK2bw00",
+    "notes": "Official posting; not established as full meeting.",
+    "language": "English",
+    "status": "Publisher title/date/description checked; playback unaudited"
   },
   {
     "id": "I186-007",
@@ -4368,6 +4667,32 @@
     "status": "Transcript page checked; playback pending"
   },
   {
+    "id": "I187-009",
+    "event_date": "2024-10-28",
+    "publication_date": "2024-10-29",
+    "source": "Knesset",
+    "kind": "Official parliamentary release",
+    "title": "Approved in final readings: Prohibition on UNRWA’s activity within the sovereign territory of the State of Israel",
+    "summary": "Knesset records passage by 92–10 of the territory-specific restriction.",
+    "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press291024q.aspx",
+    "notes": "Official English summary; territorial scope wording is not an adjudication of sovereignty.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I187-010",
+    "event_date": "2024-10-28",
+    "publication_date": "2024-10-29",
+    "source": "Knesset",
+    "kind": "Official parliamentary release",
+    "title": "Approved in final readings: Bill banning state authorities from maintaining any contact with UNRWA or a representative of the agency",
+    "summary": "Knesset records passage by 87–9 of separate prohibition on official contact.",
+    "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press291024w.aspx",
+    "notes": "Distinguish two laws; original Hebrew text of contact law not checked.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I187-011",
     "event_date": "2024-10-28",
     "publication_date": "2024-10-28",
@@ -4405,32 +4730,6 @@
     "notes": "Editorial paraphrase, not original headline; air date from archive URL. Direct retrieval failed.",
     "language": "English",
     "status": "Indexed transcript excerpt only; direct retrieval failed"
-  },
-  {
-    "id": "I187-009",
-    "event_date": "2024-10-28",
-    "publication_date": "2024-10-29",
-    "source": "Knesset",
-    "kind": "Official parliamentary release",
-    "title": "Approved in final readings: Prohibition on UNRWA’s activity within the sovereign territory of the State of Israel",
-    "summary": "Knesset records passage by 92–10 of the territory-specific restriction.",
-    "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press291024q.aspx",
-    "notes": "Official English summary; territorial scope wording is not an adjudication of sovereignty.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I187-010",
-    "event_date": "2024-10-28",
-    "publication_date": "2024-10-29",
-    "source": "Knesset",
-    "kind": "Official parliamentary release",
-    "title": "Approved in final readings: Bill banning state authorities from maintaining any contact with UNRWA or a representative of the agency",
-    "summary": "Knesset records passage by 87–9 of separate prohibition on official contact.",
-    "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press291024w.aspx",
-    "notes": "Distinguish two laws; original Hebrew text of contact law not checked.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I187-012",
@@ -4550,19 +4849,6 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I31-001",
-    "event_date": "2024-11-05",
-    "publication_date": "2024-11-05",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "Israeli Prime Minister Benjamin Netanyahu fires Defense Minister Yoav Gallant",
-    "summary": "Netanyahu announced Gallant’s dismissal, citing disagreements over the wars and a loss of confidence.",
-    "url": "https://www.foxnews.com/world/israeli-prime-minister-benjamin-netanyahu-fires-defense-minister-yoav-gallant",
-    "notes": "Netanyahu’s explanation is attributed; announcement is not the date his successor formally took office.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
     "id": "I188-001",
     "event_date": "2024-11-05",
     "publication_date": "2024-11-06",
@@ -4574,6 +4860,19 @@
     "notes": "Administrative estimates, not exact population coverage; 7,000–10,000 children estimated unvaccinated in inaccessible northern areas.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I31-001",
+    "event_date": "2024-11-05",
+    "publication_date": "2024-11-05",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "Israeli Prime Minister Benjamin Netanyahu fires Defense Minister Yoav Gallant",
+    "summary": "Netanyahu announced Gallant’s dismissal, citing disagreements over the wars and a loss of confidence.",
+    "url": "https://www.foxnews.com/world/israeli-prime-minister-benjamin-netanyahu-fires-defense-minister-yoav-gallant",
+    "notes": "Netanyahu’s explanation is attributed; announcement is not the date his successor formally took office.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I31-002",
@@ -4745,6 +5044,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I188-007",
+    "event_date": "2024-11-20",
+    "publication_date": "2024-11-25",
+    "source": "United Nations",
+    "kind": "Official vote report",
+    "title": "Special report of the Security Council on Security Council resolution (S/2024/835) - Letter from the President of the Security Council addressed to the President of the General Assembly (A/79/627)",
+    "summary": "Fourteen in favour; US veto; no abstentions.",
+    "url": "https://www.un.org/unispal/en/document/special-report-of-the-security-council-on-security-council-resolution-s-2024-835-letter-from-the-president-of-the-security-council-addressed-to-the-president-of-the-general-assembly-a-79-627",
+    "notes": "Event and publication dates separated; draft did not acquire force as an adopted resolution.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I31-010",
     "event_date": "2024-11-20",
     "publication_date": "2024-11-20",
@@ -4769,19 +5081,6 @@
     "notes": "Editorial description; archive date November 21; vote November 20. Speaker’s justification, not proof of the text’s effects.",
     "language": "English",
     "status": "Indexed rush transcript excerpt checked; playback pending"
-  },
-  {
-    "id": "I188-007",
-    "event_date": "2024-11-20",
-    "publication_date": "2024-11-25",
-    "source": "United Nations",
-    "kind": "Official vote report",
-    "title": "Special report of the Security Council on Security Council resolution (S/2024/835) - Letter from the President of the Security Council addressed to the President of the General Assembly (A/79/627)",
-    "summary": "Fourteen in favour; US veto; no abstentions.",
-    "url": "https://www.un.org/unispal/en/document/special-report-of-the-security-council-on-security-council-resolution-s-2024-835-letter-from-the-president-of-the-security-council-addressed-to-the-president-of-the-general-assembly-a-79-627",
-    "notes": "Event and publication dates separated; draft did not acquire force as an adopted resolution.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I188-008",
@@ -4940,6 +5239,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I188-013",
+    "event_date": "2024-11-26",
+    "publication_date": "2024-12-02",
+    "source": "United Nations / France and United States",
+    "kind": "Official diplomatic document",
+    "title": "Letter dated 29 November 2024 from the Permanent Representatives of France and the United States of America to the United Nations addressed to the President of the Security Council (S/2024/870)",
+    "summary": "Transmits November 26 cessation arrangement; effective November 27, with phased withdrawal/deployment envisaged within 60 days and unresolved Blue Line points subject to negotiation.",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2024%2F870&t=pdf",
+    "notes": "Pages 1, 2 and 4 visually inspected, page 3 extracted text; enclosure not audited. Announcement, commencement, letter and circulation dates distinct.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I31-020",
     "event_date": "2024-11-26",
     "publication_date": "2024-11-26",
@@ -4977,19 +5289,6 @@
     "notes": "Archived speech transcript; statements by the president are attributed. Publication field uses speech date; original posting date not separately established.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I188-013",
-    "event_date": "2024-11-26",
-    "publication_date": "2024-12-02",
-    "source": "United Nations / France and United States",
-    "kind": "Official diplomatic document",
-    "title": "Letter dated 29 November 2024 from the Permanent Representatives of France and the United States of America to the United Nations addressed to the President of the Security Council (S/2024/870)",
-    "summary": "Transmits November 26 cessation arrangement; effective November 27, with phased withdrawal/deployment envisaged within 60 days and unresolved Blue Line points subject to negotiation.",
-    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2024%2F870&t=pdf",
-    "notes": "Pages 1, 2 and 4 visually inspected, page 3 extracted text; enclosure not audited. Announcement, commencement, letter and circulation dates distinct.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I31-023",
@@ -5239,6 +5538,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I189-010",
+    "event_date": "2024-12-11",
+    "publication_date": "2024-12-16",
+    "source": "United Nations",
+    "kind": "General Assembly resolution",
+    "title": "Support for the mandate of the United Nations Relief and Works Agency for Palestine Refugees in the Near East",
+    "summary": "ES-10/25 adopted 159–9 with 11 abstentions.",
+    "url": "https://digitallibrary.un.org/record/4070092?ln=en",
+    "notes": "Adoption 11 Dec; official document dated 16 Dec. Distinct from ES-10/26 ceasefire resolution.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I32-008",
     "event_date": "2024-12-11",
     "publication_date": "2024-12-11",
@@ -5263,19 +5575,6 @@
     "notes": "Page and document metadata date December 11 despite URL slug containing 13dec24.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I189-010",
-    "event_date": "2024-12-11",
-    "publication_date": "2024-12-16",
-    "source": "United Nations",
-    "kind": "General Assembly resolution",
-    "title": "Support for the mandate of the United Nations Relief and Works Agency for Palestine Refugees in the Near East",
-    "summary": "ES-10/25 adopted 159–9 with 11 abstentions.",
-    "url": "https://digitallibrary.un.org/record/4070092?ln=en",
-    "notes": "Adoption 11 Dec; official document dated 16 Dec. Distinct from ES-10/26 ceasefire resolution.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I189-011",
