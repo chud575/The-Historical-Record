@@ -1,0 +1,333 @@
+{
+  "edition": "4.32",
+  "period": "2026-07-01–2026-08-31",
+  "records": [
+    {
+      "id": "I431-001",
+      "event_date": "2026-07-15",
+      "publication_date": "2026-07-17",
+      "source": "OCHA",
+      "kind": "Institutional catalogue",
+      "title": "Reported impact snapshot | Gaza Strip (15 July 2026)",
+      "summary": "Snapshot catalogue distinguishes attributed figures from UN-verified figures.",
+      "url": "https://container.ochaopt.org/content/reported-impact-snapshot-gaza-strip-15-july-2026",
+      "notes": "Reporting date differs from repository submission; map not visually checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked"
+    },
+    {
+      "id": "I431-002",
+      "event_date": "2026-07-15",
+      "publication_date": "2026-07-15",
+      "source": "Reuters (syndicated)",
+      "kind": "News article",
+      "title": "Israel kills four people in Gaza, including a child, medics say",
+      "summary": "Medics reported civilian deaths; Israel said one strike targeted a Hamas militant.",
+      "url": "https://www.investing.com/news/world-news/israel-kills-four-people-in-gaza-including-a-child-medics-say-4792417",
+      "notes": "Independent incident investigation outstanding.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I431-003",
+      "event_date": "2026-07-20",
+      "publication_date": "2026-07-20",
+      "source": "ABC News",
+      "kind": "Broadcast catalogue",
+      "title": "ABC News Live Prime: July 20, 2026",
+      "summary": "Multi-topic program includes reporting on everyday life in Gaza.",
+      "url": "https://www.youtube.com/watch?v=Ffhonwc4a7U",
+      "notes": "Upload date; segment start and precise on-air wording unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue verified; no playback audit"
+    },
+    {
+      "id": "I431-004",
+      "event_date": "2026-07-22",
+      "publication_date": "2026-07-22",
+      "source": "Egypt State Information Service",
+      "kind": "Official statement",
+      "title": "240th \"Zad Al Ezza\" convoy starts entering for Gaza",
+      "summary": "Egypt announced movement of relief cargo toward inspection before admission to Gaza.",
+      "url": "https://sis.gov.eg/en/media-center/news/240th-zad-al-ezza-convoy-starts-entering-for-gaza/",
+      "notes": "Announcement does not establish final receipt.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I431-005",
+      "event_date": "2026-07-26",
+      "publication_date": "2026-07-26",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Why Trump's Gaza peace plan stalled out",
+      "summary": "CNN retrospective examines disputed ceasefire implementation, aid and continued violence.",
+      "url": "https://www.youtube.com/watch?v=dT_7J2kWyT4",
+      "notes": "Not a new discrete incident; publication date indexed.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue verified; no playback audit"
+    },
+    {
+      "id": "I431-006",
+      "event_date": "2026-07-27",
+      "publication_date": "2026-08-07",
+      "source": "OCHA",
+      "kind": "Retrospective institutional report",
+      "title": "West Bank summer learning camps resume (editorial title)",
+      "summary": "OCHA subsequently reported that 298 of 303 learning camps had resumed by July 27.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-7-august-2026",
+      "notes": "Publication date corrected to August 7; distinct event from inherited overview.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I431-007",
+      "event_date": "2026-07-29",
+      "publication_date": "2026-07-29",
+      "source": "UNOSAT",
+      "kind": "Primary cartography",
+      "title": "Gaza Strip Comprehensive Damage Assessment of 16 June 2026",
+      "summary": "Version 1 published July 29 using June 16 imagery: 201,290 affected structures, approximately 82% of stock, including possible damage.",
+      "url": "https://unosat.docs.cern.ch/PS/CE20231007PSE/OCHA/UNOSAT_A3_GazaStrip_CDA_20260616.pdf",
+      "notes": "Publication event; preliminary, not field-validated.",
+      "language": "English (publisher text or translation)",
+      "status": "Original PDF and map visually checked"
+    },
+    {
+      "id": "I431-008",
+      "event_date": "2026-07-29",
+      "publication_date": "2026-08-07",
+      "source": "OCHA",
+      "kind": "Retrospective institutional report",
+      "title": "West Bank camp movement restrictions extended (editorial title)",
+      "summary": "OCHA reported extended movement restrictions in Jenin, Tulkarm and Nur Shams camps.",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-7-august-2026",
+      "notes": "Same report as July 27 record; not independent corroboration.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I431-009",
+      "event_date": "2026-08-12",
+      "publication_date": "2026-08-12",
+      "source": "Reuters (syndicated)",
+      "kind": "News article",
+      "title": "Israel's military says it targeted a Hamas commander planning attacks in Gaza",
+      "summary": "Reuters reported renewed airstrikes after a lull and attributed the claimed target identity to the military.",
+      "url": "https://www.streetinsider.com/Reuters/Israels%2Bmilitary%2Bsays%2Bit%2Btargeted%2Ba%2BHamas%2Bcommander%2Bplanning%2Battacks%2Bin%2BGaza/26911586.html?classic=1",
+      "notes": "Identity and subsequent outcome not independently established.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I431-010",
+      "event_date": "2026-08-19",
+      "publication_date": "2026-08-24",
+      "source": "OCHA",
+      "kind": "Institutional catalogue",
+      "title": "Reported impact snapshot | Gaza Strip (19 August 2026)",
+      "summary": "Catalogue preserves assessment date separately from publication date and source attribution.",
+      "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-19-august-2026",
+      "notes": "Map not visually checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked"
+    },
+    {
+      "id": "I431-011",
+      "event_date": "2026-08-21",
+      "publication_date": "2026-08-21",
+      "source": "United Nations",
+      "kind": "Automated transcript",
+      "title": "Colombia, Gaza & other topics - Daily Press Briefing",
+      "summary": "Spokesperson said the agency did not know of allegations when a former employee was listed at its memorial.",
+      "url": "https://transcripts.un.org/briefing/sg/2026-08-21",
+      "notes": "Automated transcript is not official verbatim record; affiliation allegation independently unverified.",
+      "language": "English (publisher text or translation)",
+      "status": "Transcript checked; playback pending"
+    },
+    {
+      "id": "I431-012",
+      "event_date": "2026-08-24",
+      "publication_date": "2026-08-24",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "Cabinet warns of worsening humanitarian crisis in Gaza, escalating colonists' attacks",
+      "summary": "Palestinian cabinet warned of humanitarian shortages and West Bank settler violence.",
+      "url": "https://english.wafa.ps/Pages/Details/174070",
+      "notes": "Government policy and attributed statistics; underlying UN data not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    },
+    {
+      "id": "I431-013",
+      "event_date": "2026-08-26",
+      "publication_date": "2026-08-26",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Watchdog demands apology after UN memorial erroneously honors Hamas terrorist",
+      "summary": "Fox documented controversy over alleged militant affiliation of former UNRWA staffer and UN response.",
+      "url": "https://www.foxnews.com/world/watchdog-demands-apology-after-un-memorial-erroneously-honors-hamas-terrorist",
+      "notes": "Original militant attribution and personnel file not verified.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher text checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-447",
+        "title": "UNOSAT Gaza structural damage density, version 1",
+        "period": "2026-06-16 imagery; 2026-07-29 publication",
+        "created": "2026-07-29",
+        "source": "UNITAR / UNOSAT",
+        "url": "https://unosat.docs.cern.ch/PS/CE20231007PSE/OCHA/UNOSAT_A3_GazaStrip_CDA_20260616.pdf",
+        "classification": "Contemporary satellite-derived thematic map; visually checked",
+        "summary": "201,290 affected structures: 134,422 destroyed; 13,848 severe; 28,096 moderate; 24,924 possible. Area of interest 361 km². Legend distinguishes density, administrative boundaries and armistice demarcation line; no determination of title or sovereignty.",
+        "uncertainty": "Preliminary satellite analysis; no field validation. Possible damage is not confirmed destruction.",
+        "rights": "Link only; underlying satellite imagery credited to Vantor and CNES; reuse permission not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-608",
+        "title": "Youssef Maarouf — hopes for return",
+        "date": "2026-08-07",
+        "publication_date": "2026-08-12",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=aheGOP8n2fU",
+        "classification": "Attributed firsthand testimony; publisher translation verified at catalogue level",
+        "quote": "We are hoping that this truce will hold",
+        "language": "Arabic; AP English translation",
+        "summary": "Displaced resident expresses hope for returning home during relative calm.",
+        "uncertainty": "Arabic wording and recording alignment not audited; not representative of all civilians."
+      },
+      {
+        "id": "QUOTE-609",
+        "title": "Ramiz Alakbarov — fragile ceasefire",
+        "date": "2026-08-26",
+        "source": "UNSCO",
+        "url": "https://unsco.unmissions.org/en/node/136563",
+        "classification": "Official published briefing text",
+        "quote": "the ceasefire remains fragile.",
+        "language": "English published text; original oral language unconfirmed",
+        "summary": "Acting special coordinator addressed ongoing negotiations and humanitarian conditions.",
+        "uncertainty": "Oral alignment pending; attributed assessment, not a judicial finding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-648",
+        "title": "ABC News Live Prime: July 20, 2026",
+        "date": "2026-07-20",
+        "publication_date": "2026-07-20",
+        "source": "ABC News",
+        "url": "https://www.youtube.com/watch?v=Ffhonwc4a7U",
+        "classification": "Catalogue / transcript verified; no playback audit",
+        "duration": "Unverified",
+        "language": "English catalogue",
+        "summary": "Multi-topic news program includes Gaza.",
+        "rights": "Link only; reproduction permission unverified.",
+        "uncertainty": "Full playback and original spoken wording not independently checked."
+      },
+      {
+        "id": "AV-649",
+        "title": "Why Trump's Gaza peace plan stalled out",
+        "date": "2026-07-26",
+        "publication_date": "2026-07-26",
+        "source": "CNN",
+        "url": "https://www.youtube.com/watch?v=dT_7J2kWyT4",
+        "classification": "Catalogue / transcript verified; no playback audit",
+        "duration": "Unverified",
+        "language": "English catalogue",
+        "summary": "Retrospective analysis of ceasefire implementation.",
+        "rights": "Link only; reproduction permission unverified.",
+        "uncertainty": "Full playback and original spoken wording not independently checked."
+      },
+      {
+        "id": "AV-650",
+        "title": "Palestinians in Gaza remain wary as Israeli strikes ease but shaky ceasefire stalls",
+        "date": "2026-08-07",
+        "publication_date": "2026-08-12",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=aheGOP8n2fU",
+        "classification": "Catalogue / transcript verified; no playback audit",
+        "duration": "Unverified",
+        "language": "Arabic interviews; English catalogue translation",
+        "summary": "Civilian interviews recorded August 7, uploaded August 12; licensing restrictions apply.",
+        "rights": "Link only; reproduction permission unverified.",
+        "uncertainty": "Full playback and original spoken wording not independently checked."
+      },
+      {
+        "id": "AV-651",
+        "title": "Colombia, Gaza & other topics - Daily Press Briefing",
+        "date": "2026-08-21",
+        "publication_date": "2026-08-21",
+        "source": "UN Transcripts",
+        "url": "https://transcripts.un.org/briefing/sg/2026-08-21",
+        "classification": "Catalogue / transcript verified; no playback audit",
+        "duration": "Unverified",
+        "language": "English automatic transcription",
+        "summary": "Press questions about memorial and agency response; automated wording may contain errors.",
+        "rights": "Link only; reproduction permission unverified.",
+        "uncertainty": "Full playback and original spoken wording not independently checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-956",
+        "title": "Structural damage versus destruction",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "UNOSAT estimates approximately 82% affected, including possible damage. Destroyed structures alone account for 134,422 of 201,290 affected. The assessment is preliminary and does not determine legal responsibility.",
+        "support": "https://unosat.docs.cern.ch/PS/CE20231007PSE/OCHA/UNOSAT_A3_GazaStrip_CDA_20260616.pdf",
+        "counterevidence": "https://www.ochaopt.org/content/humanitarian-situation-report-7-august-2026",
+        "uncertainty": "Field verification and building-level cause analysis outstanding."
+      },
+      {
+        "id": "CASE-957",
+        "title": "Disarmament roadmap versus consent and implementation",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "July roadmap provides a conditional sequence for transfer of security and governance; Hamas indicated acceptance subject to Israeli actions. Israel insisted on full disarmament before withdrawal. Negotiation did not establish completed disarmament or withdrawal.",
+        "support": "https://apnews.com/article/7347ef0f3b745f22c12b67f786b70f0f",
+        "counterevidence": "https://www.reuters.com/world/middle-east/where-trump-israel-hamas-stand-gaza-roadmap-2026-07-31/",
+        "uncertainty": "Original signed acceptance, monitoring records and subsequent execution require verification."
+      },
+      {
+        "id": "CASE-958",
+        "title": "UN memorial and employee affiliation allegations",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Fox reported a former staff member had been identified as a Hamas commander; UN spokesperson said agency was unaware of allegations. This warrants individual vetting scrutiny but does not establish deliberate institutional endorsement or guilt of other employees.",
+        "support": "https://www.foxnews.com/world/watchdog-demands-apology-after-un-memorial-erroneously-honors-hamas-terrorist",
+        "counterevidence": "https://transcripts.un.org/briefing/sg/2026-08-21",
+        "uncertainty": "Primary affiliation evidence, vetting records and official verbatim transcript outstanding."
+      },
+      {
+        "id": "CASE-959",
+        "title": "Convoy dispatch versus household receipt",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Egypt reported convoy movement toward inspection. OCHA describes offloading and subsequent logistics constraints. Dispatch is not evidence that every load entered or reached households.",
+        "support": "https://sis.gov.eg/en/media-center/news/240th-zad-al-ezza-convoy-starts-entering-for-gaza/",
+        "counterevidence": "https://www.ochaopt.org/content/humanitarian-situation-report-7-august-2026",
+        "uncertainty": "Shipment-level receipts and manifests not available."
+      },
+      {
+        "id": "CASE-960",
+        "title": "Civilian testimony versus population-wide opinion",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "AP interviews show hope and distrust regarding the ceasefire; individual experiences do not establish population-wide views on disarmament.",
+        "support": "https://www.youtube.com/watch?v=aheGOP8n2fU",
+        "counterevidence": "https://www.youtube.com/watch?v=CWScclvzBr0",
+        "uncertainty": "Both videos from same reporting pool, not independent samples."
+      }
+    ]
+  },
+  "newly_represented_dates": [
+    "2026-07-15",
+    "2026-07-20",
+    "2026-07-22",
+    "2026-07-27",
+    "2026-07-29",
+    "2026-08-12",
+    "2026-08-21",
+    "2026-08-24"
+  ]
+}
