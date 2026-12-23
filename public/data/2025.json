@@ -1443,6 +1443,19 @@
     "status": "Publisher text checked; underlying factual claims not independently audited"
   },
   {
+    "id": "I423-001",
+    "event_date": "2025-03-01",
+    "publication_date": "2025-03-01",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Statement attributable to the Spokesperson for the Secretary-General – on Gaza ceasefire",
+    "summary": "Secretary-General called for restraint, release of hostages and uninterrupted aid as first phase ended.",
+    "url": "https://www.un.org/unispal/en/document/statement-attributable-to-the-spokesperson-for-the-secretary-general-on-gaza-ceasefire",
+    "notes": "Official statement; policy appeal, not finding of compliance.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I192-001",
     "event_date": "2025-03-02",
     "publication_date": "2025-03-02",
@@ -1506,6 +1519,19 @@
     "notes": "Exact first topic of multi-topic rush transcript; direct access restricted.",
     "language": "English",
     "status": "Indexed rush transcript excerpt checked; playback not audited"
+  },
+  {
+    "id": "I423-002",
+    "event_date": "2025-03-03",
+    "publication_date": "2025-03-03",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israeli fire kills two Palestinians in Gaza amid impasse over ceasefire",
+    "summary": "Reported violence, supply cutoff and disagreement over the next phase.",
+    "url": "https://www.reuters.com/world/middle-east/two-palestinians-killed-israeli-drone-fire-gazas-rafah-medics-hamas-media-say-2025-03-03/",
+    "notes": "Attribution to medical officials and Israeli military; individual circumstances not adjudicated.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I192-003",
@@ -1599,6 +1625,19 @@
     "status": "Official source page / indexed text checked"
   },
   {
+    "id": "I423-003",
+    "event_date": "2025-03-04",
+    "publication_date": "2025-03-04",
+    "source": "AP",
+    "kind": "News article",
+    "title": "Arab leaders endorse Egypt’s plan to rebuild Gaza as an alternative to Trump’s proposal",
+    "summary": "Arab leaders endorsed a $53 billion reconstruction proposal intended to allow residents to remain in Gaza.",
+    "url": "https://www.ap.org/news-highlights/spotlights/2025/arab-leaders-endorse-egypts-plan-to-rebuild-gaza-as-an-alternative-to-trumps-proposal/",
+    "notes": "Proposal and estimated cost, not committed financing or implemented agreement; official Cairo declaration corroborates.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I192-006",
     "event_date": "2025-03-05",
     "publication_date": "2025-03-05",
@@ -1651,6 +1690,32 @@
     "status": "Publisher video metadata and description checked; playback not audited"
   },
   {
+    "id": "I423-004",
+    "event_date": "2025-03-07",
+    "publication_date": "2025-03-07",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Hostages freed from Gaza tell Trump he was 'sent by God' to save them, but dozens more remain",
+    "summary": "Former hostages met the US president earlier that week; US envoy discussed negotiations and remaining captives.",
+    "url": "https://www.foxnews.com/world/hostages-freed-from-gaza-tell-trump-he-sent-god-save-them-dozens-more-remain",
+    "notes": "Publication date; personal testimony and attributed statements.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I423-005",
+    "event_date": "2025-03-08",
+    "publication_date": "2025-03-08",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "Israel, Hamas signal readiness for next ceasefire talks as mediators push for progress",
+    "summary": "Both parties signaled readiness for discussions; mediators sought progress.",
+    "url": "https://www.investing.com/news/world-news/israel-hamas-signal-readiness-for-next-ceasefire-talks-as-mediators-push-for-progress-3916473",
+    "notes": "Readiness is not acceptance of terms; published March 8, updated March 9.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I35-011",
     "event_date": "2025-03-09",
     "publication_date": "2025-03-09",
@@ -1688,6 +1753,19 @@
     "notes": "Contemporary humanitarian assessment; not an exhaustive accounting.",
     "language": "English",
     "status": "Official source page / indexed text checked"
+  },
+  {
+    "id": "I423-006",
+    "event_date": "2025-03-11",
+    "publication_date": "2025-03-11",
+    "source": "UN OCHA",
+    "kind": "Humanitarian map",
+    "title": "Reported impact snapshot | Gaza Strip (11 March 2025)",
+    "summary": "Humanitarian and access map with health, shelter and food indicators.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_11_March_2025_0.pdf",
+    "notes": "Header March 11 2025; footer erroneously states creation March 11 2024. The food-security figures are October 2024 projections, not observed March outcomes.",
+    "language": "English (publisher text or translation)",
+    "status": "Original PDF page visually inspected; underlying statistics not independently audited"
   },
   {
     "id": "I192-008",
@@ -1740,6 +1818,58 @@
     "notes": "Announcement does not establish actual release in March; terms and implementation remained unresolved.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I423-007",
+    "event_date": "2025-03-14",
+    "publication_date": "2025-03-14",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "US proposes 'bridge' to extend Gaza ceasefire, White House says",
+    "summary": "White House described a temporary extension to allow negotiations toward a permanent end to hostilities.",
+    "url": "https://www.reuters.com/world/us-proposes-bridge-extend-gaza-ceasefire-white-house-says-2025-03-14/",
+    "notes": "Announcement does not establish mutual acceptance.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I423-008",
+    "event_date": "2025-03-15",
+    "publication_date": "2025-03-15",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Hamas says American-Israeli hostage will only be freed if ceasefire is implemented",
+    "summary": "Reported conditional proposal regarding Edan Alexander and commencement of second-phase talks.",
+    "url": "https://www.foxnews.com/world/hamas-says-american-israeli-hostage-only-freed-ceasefire-implemented",
+    "notes": "Some terms attributed to unnamed Hamas official via AP; no release occurred on this date.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I423-009",
+    "event_date": "2025-03-15",
+    "publication_date": "2025-03-15",
+    "source": "BBC News",
+    "kind": "Broadcast catalogue",
+    "title": "US rejects 'impractical' Hamas demands as Gaza truce hangs in balance",
+    "summary": "Broadcaster catalogue records disagreement over extending the truce.",
+    "url": "https://www.youtube.com/watch?v=9bhAANkIdws",
+    "notes": "Unnamed Palestinian official cited; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Original broadcaster channel catalogue checked; no audiovisual playback"
+  },
+  {
+    "id": "I423-010",
+    "event_date": "2025-03-15",
+    "publication_date": "2025-03-15",
+    "source": "UNRWA",
+    "kind": "Humanitarian report",
+    "title": "UNRWA Situation Report #163 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+    "summary": "Agency reported supply cutoff while distributing existing stocks and providing health consultations.",
+    "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-163-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
+    "notes": "Reporting period March 5–11, published March 15.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I35-015",
@@ -1885,6 +2015,19 @@
     "status": "Official source page / indexed text checked"
   },
   {
+    "id": "I423-011",
+    "event_date": "2025-03-19",
+    "publication_date": "2025-04-25",
+    "source": "ABC News",
+    "kind": "Retrospective report",
+    "title": "IDF investigation finds Israeli tank fire responsible for death of UN staffer",
+    "summary": "Retrospective reporting on March 19 incident and later Israeli acknowledgement of responsibility.",
+    "url": "https://abcnews.com/US/idf-investigation-finds-israeli-tank-fire-responsible-death/story?id=121148505",
+    "notes": "April 25 publisher date; April 24 initial findings. Existing AMP version indexed as April 24; this is a date clarification and not independent corroboration.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I35-024",
     "event_date": "2025-03-20",
     "publication_date": "2025-03-20",
@@ -2015,6 +2158,32 @@
     "status": "Publisher video metadata and description checked; playback not audited"
   },
   {
+    "id": "I423-012",
+    "event_date": "2025-03-26",
+    "publication_date": "2025-03-26",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Anti-Hamas protests continue in Gaza",
+    "summary": "ABC correspondent reports continued demonstrations against Hamas.",
+    "url": "https://abcnews.com/video/120174070/",
+    "notes": "Catalogue only; protests do not establish population-wide opinion.",
+    "language": "English (publisher text or translation)",
+    "status": "Original broadcaster catalogue checked; no audiovisual playback"
+  },
+  {
+    "id": "I423-013",
+    "event_date": "2025-03-28",
+    "publication_date": "2025-03-28",
+    "source": "UNRWA",
+    "kind": "Humanitarian report",
+    "title": "UNRWA Situation Report #165 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+    "summary": "Report covering March 19–25 describes renewed displacement and limited humanitarian access.",
+    "url": "https://www.unrwa.org/resources/reports/unrwa-situation-report-165-situation-gaza-strip-and-west-bank-including-east-jerusalem",
+    "notes": "Publisher indexed with a challenge query string; clean URL normalized, direct clean URL not retested.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I35-031",
     "event_date": "2025-03-29",
     "publication_date": "2025-03-29",
@@ -2052,6 +2221,19 @@
     "notes": "Verified ABC channel. March 29 announcement; March 30 video publication. No completed agreement.",
     "language": "English",
     "status": "Publisher video metadata and description checked; playback not audited"
+  },
+  {
+    "id": "I423-014",
+    "event_date": "2025-03-29",
+    "publication_date": "2025-03-29",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Hamas agrees to Gaza ceasefire proposal, the group's chief says",
+    "summary": "Hamas negotiating chief announced acceptance of a mediators’ proposal; Israel sent a counterproposal.",
+    "url": "https://www.reuters.com/world/middle-east/hamas-agrees-ceasefire-proposal-it-received-mediators-hamas-chief-says-2025-03-29/",
+    "notes": "Attributed statements; no joint agreement established.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I35-034",
@@ -2104,6 +2286,19 @@
     "notes": "Compare OCHA April 3 report: 10 closed March 31 and 9 April 1; separate closure reporting dates and scope pending verification.",
     "language": "English (published)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I423-015",
+    "event_date": "2025-04-02",
+    "publication_date": "2025-04-02",
+    "source": "UNICEF",
+    "kind": "Official statement",
+    "title": "At least 322 children reportedly killed in the Gaza Strip following breakdown of ceasefire",
+    "summary": "UNICEF warned of severe harm to children and deteriorating humanitarian conditions following renewed hostilities.",
+    "url": "https://www.unicef.org/sop/press-releases/least-322-children-reportedly-killed-gaza-strip-following-breakdown-ceasefire",
+    "notes": "Page date April 2; release dateline March 31. Reported figures are attributed, not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I36-001",
@@ -2236,6 +2431,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I423-016",
+    "event_date": "2025-04-07",
+    "publication_date": "2025-04-07",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Multiple UN agencies call for urgent renewal of ceasefire in Gaza as death toll mounts",
+    "summary": "Six UN agencies appealed for renewed ceasefire amid diminishing food and medical supplies.",
+    "url": "https://www.reuters.com/world/middle-east/multiple-un-agencies-call-urgent-renewal-ceasefire-gaza-death-toll-mounts-2025-04-07/",
+    "notes": "Agency appeal; Israel disputes violations of humanitarian law.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I193-002",
     "event_date": "2025-04-08",
     "publication_date": "2025-04-08",
@@ -2288,6 +2496,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I423-017",
+    "event_date": "2025-04-11",
+    "publication_date": "2025-04-11",
+    "source": "UN OCHA / UN archive",
+    "kind": "Humanitarian report",
+    "title": "OCHA: Civilians in Gaza running out of aid, space for survival",
+    "summary": "OCHA reported two new displacement orders covering more than 24 square kilometres, affecting medical and storage facilities.",
+    "url": "https://www.un.org/unispal/en/document/ocha-civilians-in-gaza-running-out-of-aid-space-for-survival",
+    "notes": "Area designation is not property transfer.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I36-013",
     "event_date": "2025-04-12",
     "publication_date": "2025-04-12",
@@ -2299,6 +2520,19 @@
     "notes": "Unnamed official’s coordination claims and Israeli denial of shortages are attributed; updated same day.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I423-018",
+    "event_date": "2025-04-12",
+    "publication_date": "2025-04-12",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Israel takes control of Rafah, creating new 'security corridor' in Gaza",
+    "summary": "Israeli government announced expanded military control over southern Gaza.",
+    "url": "https://abcnews.com/International/israel-takes-control-rafah-creating-new-security-corridor/story?id=120744447",
+    "notes": "Attributed official military announcement, not sovereign title.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I36-014",
@@ -2340,6 +2574,19 @@
     "status": "Indexed transcript excerpt checked; full transcript and playback pending"
   },
   {
+    "id": "I423-019",
+    "event_date": "2025-04-14",
+    "publication_date": "2025-04-14",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "No breakthrough in Gaza talks, Egyptian and Palestinian sources say",
+    "summary": "Sources reported negotiations had ended without agreement, with disagreement over ending the war and disarmament.",
+    "url": "https://www.investing.com/news/world-news/no-breakthrough-in-gaza-talks-egyptian-and-palestinian-sources-say-3983140",
+    "notes": "Unnamed-source reporting; proposals not independently authenticated.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I36-017",
     "event_date": "2025-04-15",
     "publication_date": "2025-04-15",
@@ -2366,6 +2613,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I423-020",
+    "event_date": "2025-04-16",
+    "publication_date": "2025-04-16",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Gaza on the brink: Closed border crossings push population toward famine",
+    "summary": "Resident testimony and aid-agency warnings describe severe shortages after the cutoff.",
+    "url": "https://abcnews.com/International/gaza-brink-closed-border-crossings-push-population-famine/story?id=120732039",
+    "notes": "Famine warning, not IPC area-level determination.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I36-019",
     "event_date": "2025-04-17",
     "publication_date": "2025-04-17",
@@ -2377,6 +2637,19 @@
     "notes": "Syndicated WRAL copy; rejection attributed to official; no agreed second phase.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I423-021",
+    "event_date": "2025-04-17",
+    "publication_date": "2025-04-17",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli troops will remain in Gaza buffer zones indefinitely, Defense Minister Katz says",
+    "summary": "Defense minister stated intention to maintain a military security presence after the war.",
+    "url": "https://www.foxnews.com/world/israeli-troops-remain-gaza-buffer-zones-indefinitely-defense-minister-katz-says",
+    "notes": "Declared policy not established permanent sovereignty or actual long-term outcome.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I193-004",
@@ -2418,6 +2691,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I423-022",
+    "event_date": "2025-04-22",
+    "publication_date": "2025-04-22",
+    "source": "UN OCHA / UN archive",
+    "kind": "Humanitarian report",
+    "title": "OCHA: Hostilities disrupt critical services in Gaza",
+    "summary": "Report described disruptions to waste removal, critical fuel shortages and community kitchens at risk.",
+    "url": "https://www.un.org/unispal/en/document/ocha-hostilities-disrupt-critical-services-in-gaza",
+    "notes": "Some damage attributed to local authorities; no independent incident audit.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I193-005",
     "event_date": "2025-04-23",
     "publication_date": "2025-04-23",
@@ -2429,6 +2715,19 @@
     "notes": "Compare April 25 press release; reporting cutoff and operational definitions not independently reconciled.",
     "language": "English (published)",
     "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I423-023",
+    "event_date": "2025-04-23",
+    "publication_date": "2025-04-23",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian Situation Update #282 | Gaza Strip",
+    "summary": "OCHA reported cargo cutoff lasting 52 days and continuing humanitarian deterioration.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-282-gaza-strip",
+    "notes": "Reporting date; no claim of absolute absence of all pre-existing food.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I193-006",
@@ -2507,6 +2806,19 @@
     "notes": "Agency statement; distinct from a formal IPC famine classification.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I423-024",
+    "event_date": "2025-04-27",
+    "publication_date": "2025-04-27",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "Gaza ceasefire talks make some progress, Qatari PM says",
+    "summary": "Qatari prime minister reported limited progress, but no agreement to end the war.",
+    "url": "https://www.investing.com/news/world-news/gaza-ceasefire-talks-make-some-progress-qatari-pm-says-4005927",
+    "notes": "Attributed public remarks; precise proposal text outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I193-009",
@@ -2663,6 +2975,19 @@
     "notes": "Agency assessment; underlying data attributed.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I423-025",
+    "event_date": "2025-04-30",
+    "publication_date": "2025-04-30",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "Gaza edges closer to famine as Israel’s total blockade nears its third month",
+    "summary": "CNN documented families’ experiences of food scarcity and humanitarian warnings.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2025/04/30/gaza-edges-closer-to-famine-as-israels-total-blockade-nears-its-third-month/",
+    "notes": "CNN Newsource byline, not ABC national network. Individual testimony and forecast distinguished from population classification.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I194-001",
