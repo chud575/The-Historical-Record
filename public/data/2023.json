@@ -1,5 +1,44 @@
 [
   {
+    "id": "I410-001",
+    "event_date": "2023-01-03",
+    "publication_date": "2023-01-03",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Israel’s far-right Ben Gvir visits flashpoint Jerusalem holy site as Palestinians slam ‘provocation’",
+    "summary": "CNN reported the ministerial visit to the compound and Palestinian objections.",
+    "url": "https://kioncentralcoast.com/news/national-world/cnn-europe-mideast-africa/2023/01/03/israels-far-right-ben-gvir-visits-flashpoint-jerusalem-holy-site-as-palestinians-slam-provocation-2/",
+    "notes": "Syndicated CNN text; entry to compound not entry into mosque building; not evidence of changed sovereignty.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-002",
+    "event_date": "2023-01-04",
+    "publication_date": "2023-03-27",
+    "source": "Reuters (Yahoo syndication)",
+    "kind": "Retrospective timeline",
+    "title": "Timeline: Israeli government’s judicial overhaul plan and reaction",
+    "summary": "Reuters dates announcement of proposed changes to January 4.",
+    "url": "https://www.yahoo.com/news/timeline-israeli-governments-judicial-overhaul-121108107.html",
+    "notes": "Later timeline, not a contemporaneous January headline; distinct from introduction of bills.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-003",
+    "event_date": "2023-01-05",
+    "publication_date": "2023-01-05",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council briefing on the recent developments in occupied East Jerusalem (As delivered by ASG Khiari)",
+    "summary": "Khiari addressed diplomatic concerns arising from the ministerial visit.",
+    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-recent-developments-in-occupied-east-jerusalem-as",
+    "notes": "Institutional published text; oral delivery not independently checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I172-001",
     "event_date": "2023-01-17",
     "publication_date": "2024-02-26",
@@ -65,6 +104,71 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I410-004",
+    "event_date": "2023-01-28",
+    "publication_date": "2023-01-29",
+    "source": "Euronews with AP",
+    "kind": "News article",
+    "title": "Anti-government protesters in Israel decry Netanyahu’s judicial reform plan",
+    "summary": "Fourth weekly protest against the proposed judicial changes reported.",
+    "url": "https://www.euronews.com/2023/01/29/anti-government-protesters-in-israel-decry-netanyahus-judicial-reform-plan",
+    "notes": "Saturday event, Sunday publication; no independent crowd-count audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-005",
+    "event_date": "2023-01-30",
+    "publication_date": "2023-01-30",
+    "source": "US State Department",
+    "kind": "Official remarks",
+    "title": "Secretary Antony J. Blinken and Israeli Prime Minister Benjamin Netanyahu After Their Meeting",
+    "summary": "Joint press statements following a meeting in Jerusalem.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-israeli-prime-minister-benjamin-netanyahu-after-their-meeting/",
+    "notes": "Indexed official text; public remarks not full private meeting minutes.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-006",
+    "event_date": "2023-01-30",
+    "publication_date": "2023-01-30",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Secretary Blinken urges Israel, Palestine to stop violence",
+    "summary": "Kelly Cobiella report on Blinken’s appeal for restraint.",
+    "url": "https://www.youtube.com/watch?v=vgX-xHO2mHU",
+    "notes": "Verified channel and catalogue upload date; playback and duration unchecked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-007",
+    "event_date": "2023-01-31",
+    "publication_date": "2023-01-31",
+    "source": "US State Department",
+    "kind": "Official remarks",
+    "title": "Secretary Antony J. Blinken And Palestinian Authority President Mahmoud Abbas After Their Meeting",
+    "summary": "Abbas blamed Israeli policies for the escalation, in published English interpretation.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-palestinian-authority-president-mahmoud-abbas-after-their-meeting-2/",
+    "notes": "Attributed claim; indexed transcript retrieved; direct opening returned forbidden; Arabic alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-008",
+    "event_date": "2023-01-31",
+    "publication_date": "2023-01-31",
+    "source": "US State Department",
+    "kind": "Official remarks",
+    "title": "Secretary Antony J. Blinken At a Press Availability",
+    "summary": "Blinken described regional diplomatic efforts to reduce tensions.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-at-a-press-availability-28/",
+    "notes": "Indexed official remarks; implementation not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I172-003",
     "event_date": "2023-02-03",
     "publication_date": "2023-02-08",
@@ -76,6 +180,71 @@
     "notes": "Registry release explicitly unofficial; extracted text retrieved, screenshot failed. Not the order itself or a ruling on merits.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-009",
+    "event_date": "2023-02-04",
+    "publication_date": "2023-02-04",
+    "source": "Euronews with AP",
+    "kind": "News article",
+    "title": "Anti-government protests continue in Israel decrying planned judicial reforms",
+    "summary": "Fifth weekly demonstration reported in Tel Aviv and elsewhere.",
+    "url": "https://www.euronews.com/2023/02/04/anti-government-protests-continue-in-israel-decrying-planned-judicial-reforms",
+    "notes": "Crowd estimates not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-010",
+    "event_date": "2023-02-12",
+    "publication_date": "2023-02-12",
+    "source": "Reuters (KFGO syndication)",
+    "kind": "News article",
+    "title": "Israel authorises West Bank outposts, despite U.S. admonition",
+    "summary": "Reuters reported retroactive authorization for nine outposts and planned housing.",
+    "url": "https://kfgo.com/2023/02/12/israel-authorises-west-bank-outposts-despite-u-s-admonition/",
+    "notes": "Domestic authorization does not determine international legality or completion of planning.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-011",
+    "event_date": "2023-02-13",
+    "publication_date": "2023-02-13",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli protesters take to streets to blast Netanyahu 'judicial reforms' as PM calls for unity",
+    "summary": "Yonat Friling reported the protests and committee-stage legislation.",
+    "url": "https://www.foxnews.com/world/israeli-protesters-take-streets-blast-netanyahu-judicial-reforms-pm-calls-unity",
+    "notes": "Original publisher checked; attendance estimate not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-012",
+    "event_date": "2023-02-13",
+    "publication_date": "2023-02-21",
+    "source": "OCHA",
+    "kind": "Period-end report",
+    "title": "Protection of Civilians Report | 31 January - 13 February 2023",
+    "summary": "OCHA recorded 30 structures affected by permit-related demolition or seizure, displacing 55 people.",
+    "url": "https://www.ochaopt.org/poc/31-january-13-february-2023",
+    "notes": "Period-end index, not a single event; OCHA attribution and units preserved.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-013",
+    "event_date": "2023-02-18",
+    "publication_date": "2023-02-18",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Israelis protest judicial overhaul plans for 7th week",
+    "summary": "Seventh week of protests; government and opposition positions reported.",
+    "url": "https://apnews.com/article/0304ef439f4799c5cac5295e4f49acfc",
+    "notes": "Publisher indexed report; allegations of conflicts of interest remain attributed.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I172-004",
@@ -102,6 +271,45 @@
     "notes": "Production date listed; Arabic audio catalogue; 02:18:14; upload date and actual playback not verified.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-014",
+    "event_date": "2023-02-20",
+    "publication_date": "2023-02-20",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question [As Delivered by Special Coordinator Tor Wennesland]",
+    "summary": "Wennesland described worsening violence and urged measures beyond immediate de-escalation.",
+    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-2",
+    "notes": "Illustrating photograph is dated January 19, 2022, not this meeting.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-015",
+    "event_date": "2023-02-21",
+    "publication_date": "2023-02-21",
+    "source": "Times of Israel",
+    "kind": "News article",
+    "title": "Knesset passes first reading of bill to give coalition control over choosing judges",
+    "summary": "First reading approved after an overnight debate; contemporaneous reports cite 63–47.",
+    "url": "https://www.timesofisrael.com/knesset-passes-first-reading-of-bill-to-give-coalition-control-over-choosing-judges/",
+    "notes": "First reading is not final enactment; local date differs from some Feb 20 reports.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-016",
+    "event_date": "2023-02-23",
+    "publication_date": "2023-02-23",
+    "source": "Reuters (Investing.com syndication)",
+    "kind": "News article",
+    "title": "Israel-Gaza border heats up after West Bank violence",
+    "summary": "Renewed cross-border hostilities followed the Nablus operation; mediation reported.",
+    "url": "https://www.investing.com/news/world-news/israelgaza-border-heats-up-after-west-bank-violence-3011539",
+    "notes": "Party claims about responsibility and targeting not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I17-004",
@@ -167,6 +375,45 @@
     "notes": "Yonat Friling; publication following events on February 26.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I410-017",
+    "event_date": "2023-02-26",
+    "publication_date": "2023-02-26",
+    "source": "US Embassy Jordan",
+    "kind": "Official statement",
+    "title": "Statement from National Security Advisor Jake Sullivan Welcoming the Aqaba Meeting and Communique",
+    "summary": "Sullivan welcomed the meeting while stressing that implementation remained necessary.",
+    "url": "https://jo.usembassy.gov/statement-from-national-security-advisor-jake-sullivan-welcoming-the-aqaba-meeting-and-communique/",
+    "notes": "Separate response to inherited joint communiqué; not independent evidence of compliance.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-018",
+    "event_date": "2023-02-27",
+    "publication_date": "2023-02-27",
+    "source": "US State Department",
+    "kind": "Official press briefing",
+    "title": "Department Press Briefing – February 27, 2023",
+    "summary": "US urged prosecution of extremist violence and compensation for property destroyed in settler attacks.",
+    "url": "https://2021-2025.state.gov/briefings/department-press-briefing-february-27-2023/",
+    "notes": "Indexed official text; direct opening failed. No finding of individual criminal liability.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-019",
+    "event_date": "2023-02-27",
+    "publication_date": "2023-03-04",
+    "source": "OCHA",
+    "kind": "Period-end report",
+    "title": "Protection of Civilians Report | 14-27 February 2023",
+    "summary": "OCHA reported damage to at least 37 inhabited homes following settler violence and 66 permit-related demolitions or seizures during the reporting period.",
+    "url": "https://www.ochaopt.org/poc/14-27-february-2023",
+    "notes": "Period-end index; categories distinct; not independently verified property-by-property.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I172-006",
@@ -546,6 +793,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I17-022",
+    "event_date": "2023-05-15",
+    "publication_date": "2023-05-19",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Protection of Civilians Report | 2-15 May 2023",
+    "summary": "Documents Gaza and West Bank incidents, harm to civilians and competing claims about some deaths.",
+    "url": "https://www.ochaopt.org/poc/2-15-may-2023",
+    "notes": "Event-date anchor is end of monitoring period.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
+  },
+  {
     "id": "I17-046",
     "event_date": "2023-05-15",
     "publication_date": "2023-05-15",
@@ -570,19 +830,6 @@
     "notes": "Production date May 15; duration 2:29:42; English audio listed. Playback not audited.",
     "language": "English",
     "status": "Video metadata checked; playback unaudited"
-  },
-  {
-    "id": "I17-022",
-    "event_date": "2023-05-15",
-    "publication_date": "2023-05-19",
-    "source": "UN OCHA",
-    "kind": "Humanitarian report",
-    "title": "Protection of Civilians Report | 2-15 May 2023",
-    "summary": "Documents Gaza and West Bank incidents, harm to civilians and competing claims about some deaths.",
-    "url": "https://www.ochaopt.org/poc/2-15-may-2023",
-    "notes": "Event-date anchor is end of monitoring period.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I173-007",
@@ -1209,6 +1456,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I175-001",
+    "event_date": "2023-10-07",
+    "publication_date": "2023-10-07",
+    "source": "ICRC / UNISPAL",
+    "kind": "Institutional statement",
+    "title": "ICRC Calls for Immediate Protection of Civilians after Horrific Violence",
+    "summary": "ICRC condemned violence against civilians and reiterated the prohibition of hostage-taking.",
+    "url": "https://www.un.org/unispal/document/icrc-calls-for-immediate-protection-of-civilians-after-horrific-violence/",
+    "notes": "Contemporary UN reproduction of ICRC statement; reports of capture were preliminary.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-001",
     "event_date": "2023-10-07",
     "publication_date": "2023-10-07",
@@ -1261,19 +1521,6 @@
     "status": "Rush transcript excerpt checked; playback and complete transcript pending"
   },
   {
-    "id": "I175-001",
-    "event_date": "2023-10-07",
-    "publication_date": "2023-10-07",
-    "source": "ICRC / UNISPAL",
-    "kind": "Institutional statement",
-    "title": "ICRC Calls for Immediate Protection of Civilians after Horrific Violence",
-    "summary": "ICRC condemned violence against civilians and reiterated the prohibition of hostage-taking.",
-    "url": "https://www.un.org/unispal/document/icrc-calls-for-immediate-protection-of-civilians-after-horrific-violence/",
-    "notes": "Contemporary UN reproduction of ICRC statement; reports of capture were preliminary.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I18-005",
     "event_date": "2023-10-08",
     "publication_date": "2023-10-08",
@@ -1313,19 +1560,6 @@
     "status": "Rush transcript excerpt checked; playback and complete transcript pending"
   },
   {
-    "id": "I18-008",
-    "event_date": "2023-10-10",
-    "publication_date": "2023-10-10",
-    "source": "US Government / GovInfo",
-    "kind": "Primary document",
-    "title": "Remarks on the Hamas Attacks Against Israel",
-    "summary": "Biden condemns the attack, expresses solidarity with Israel and pledges US support.",
-    "url": "https://www.govinfo.gov/content/pkg/DCPD-202300888/html/DCPD-202300888.htm",
-    "notes": "Official presidential remarks; contemporaneous factual claims are not independently validated by their inclusion in a speech.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I175-002",
     "event_date": "2023-10-10",
     "publication_date": "2023-10-10",
@@ -1337,6 +1571,19 @@
     "notes": "Official English text; not a legal adjudication.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I18-008",
+    "event_date": "2023-10-10",
+    "publication_date": "2023-10-10",
+    "source": "US Government / GovInfo",
+    "kind": "Primary document",
+    "title": "Remarks on the Hamas Attacks Against Israel",
+    "summary": "Biden condemns the attack, expresses solidarity with Israel and pledges US support.",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202300888/html/DCPD-202300888.htm",
+    "notes": "Official presidential remarks; contemporaneous factual claims are not independently validated by their inclusion in a speech.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I18-009",
@@ -1361,6 +1608,19 @@
     "summary": "Fabrizio Carboni described risks to hospital patients from power loss and reiterated demands for immediate hostage release.",
     "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-hospitals-risk-turning-morgues-without-electricity-hostages-must-be-released",
     "notes": "ICRC warning, not patient-level data; neutral intermediary role distinguished from custody.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I175-004",
+    "event_date": "2023-10-13",
+    "publication_date": "2023-10-13",
+    "source": "ICRC",
+    "kind": "Institutional legal assessment",
+    "title": "Israel and the Occupied Territories: Evacuation order of Gaza triggers catastrophic humanitarian consequences",
+    "summary": "ICRC assessed the combination of evacuation instructions and deprivation of essentials as incompatible with humanitarian law.",
+    "url": "https://www.icrc.org/en/document/Israel-and-occupied-territories-evacuation-order-of-gaza-triggers-catastrophic-humanitarian-consequences",
+    "notes": "Attributed legal assessment; actual conduct and individual liability require evidence.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -1417,19 +1677,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I175-004",
-    "event_date": "2023-10-13",
-    "publication_date": "2023-10-13",
-    "source": "ICRC",
-    "kind": "Institutional legal assessment",
-    "title": "Israel and the Occupied Territories: Evacuation order of Gaza triggers catastrophic humanitarian consequences",
-    "summary": "ICRC assessed the combination of evacuation instructions and deprivation of essentials as incompatible with humanitarian law.",
-    "url": "https://www.icrc.org/en/document/Israel-and-occupied-territories-evacuation-order-of-gaza-triggers-catastrophic-humanitarian-consequences",
-    "notes": "Attributed legal assessment; actual conduct and individual liability require evidence.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I18-014",
     "event_date": "2023-10-17",
     "publication_date": "2023-10-17",
@@ -1441,6 +1688,19 @@
     "notes": "Competing contemporaneous claims; not a final forensic finding. Editorial segment label, not verbatim full broadcast headline.",
     "language": "English",
     "status": "Rush transcript excerpt checked; playback and complete transcript pending"
+  },
+  {
+    "id": "I18-015",
+    "event_date": "2023-10-17",
+    "publication_date": "2023-11-26",
+    "source": "Human Rights Watch",
+    "kind": "Retrospective analysis",
+    "title": "Gaza: Findings on October 17 al-Ahli Hospital Explosion",
+    "summary": "Later investigation finds evidence consistent with a misfire and calls for further investigation to establish responsibility.",
+    "url": "https://www.hrw.org/news/2023/11/26/gaza-findings-october-17-al-ahli-hospital-explosion",
+    "notes": "November 26 report about October 17; remote investigation, no site access; no definitive individual attribution or independently corroborated casualty total.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I18-016",
@@ -1456,17 +1716,30 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I18-015",
-    "event_date": "2023-10-17",
-    "publication_date": "2023-11-26",
-    "source": "Human Rights Watch",
-    "kind": "Retrospective analysis",
-    "title": "Gaza: Findings on October 17 al-Ahli Hospital Explosion",
-    "summary": "Later investigation finds evidence consistent with a misfire and calls for further investigation to establish responsibility.",
-    "url": "https://www.hrw.org/news/2023/11/26/gaza-findings-october-17-al-ahli-hospital-explosion",
-    "notes": "November 26 report about October 17; remote investigation, no site access; no definitive individual attribution or independently corroborated casualty total.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
+    "id": "I175-005",
+    "event_date": "2023-10-18",
+    "publication_date": "2023-10-18",
+    "source": "White House / American Presidency Project",
+    "kind": "Primary statement (archived reproduction)",
+    "title": "White House Press Release - U.S. Announcement of Humanitarian Assistance to the Palestinian People",
+    "summary": "White House announced $100 million in aid for Palestinian civilians in Gaza and the West Bank through humanitarian partners.",
+    "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-us-announcement-humanitarian-assistance-the-palestinian-people",
+    "notes": "Announcement does not establish final disbursement, recipients, or absence/presence of diversion.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I175-006",
+    "event_date": "2023-10-18",
+    "publication_date": "2023-10-18",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "U.S. to send $100 million in humanitarian aid to Palestinians in Gaza",
+    "summary": "NBC catalogue describes Biden’s announced aid and a report about delivery prospects.",
+    "url": "https://www.youtube.com/watch?v=DyBxRGa7NtQ",
+    "notes": "Catalogue checked; title emphasizes Gaza whereas official statement also includes West Bank. Playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I18-017",
@@ -1508,32 +1781,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I175-005",
-    "event_date": "2023-10-18",
-    "publication_date": "2023-10-18",
-    "source": "White House / American Presidency Project",
-    "kind": "Primary statement (archived reproduction)",
-    "title": "White House Press Release - U.S. Announcement of Humanitarian Assistance to the Palestinian People",
-    "summary": "White House announced $100 million in aid for Palestinian civilians in Gaza and the West Bank through humanitarian partners.",
-    "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-us-announcement-humanitarian-assistance-the-palestinian-people",
-    "notes": "Announcement does not establish final disbursement, recipients, or absence/presence of diversion.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I175-006",
-    "event_date": "2023-10-18",
-    "publication_date": "2023-10-18",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "U.S. to send $100 million in humanitarian aid to Palestinians in Gaza",
-    "summary": "NBC catalogue describes Biden’s announced aid and a report about delivery prospects.",
-    "url": "https://www.youtube.com/watch?v=DyBxRGa7NtQ",
-    "notes": "Catalogue checked; title emphasizes Gaza whereas official statement also includes West Bank. Playback unverified.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I175-007",
     "event_date": "2023-10-19",
     "publication_date": "2023-10-19",
@@ -1543,6 +1790,32 @@
     "summary": "ABC attributed its displacement estimate to OCHA.",
     "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/more-humanitarian-aid-trucks-roll-into-gaza-104205258?entryId=104166004&id=104049894",
     "notes": "Entry timestamp October 19; rolling page headline changed; underlying household records not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I175-008",
+    "event_date": "2023-10-20",
+    "publication_date": "2023-10-20",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Rafah border remains closed amid mounting calls for Gaza aid: Reporter's notebook",
+    "summary": "Matt Rivers described aid waiting in Egypt and disagreements concerning inspection and access.",
+    "url": "https://abcnews.com/International/rafah-border-remains-closed-amid-mounting-calls-gaza/story?id=104170333",
+    "notes": "Direct article checked; anonymous security source claims remain attributed; distinguish waiting supplies from delivered aid.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I175-009",
+    "event_date": "2023-10-20",
+    "publication_date": "2023-10-20",
+    "source": "ICRC",
+    "kind": "Institutional statement",
+    "title": "Israel and the occupied territories: ICRC helps in the release of hostages in Gaza",
+    "summary": "ICRC confirmed facilitating the release of two hostages and requested release of those still held.",
+    "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-helps-release-hostages-gaza",
+    "notes": "Primary institutional account of its own role; not evidence of access to remaining captives or negotiation terms.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -1599,32 +1872,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I175-008",
-    "event_date": "2023-10-20",
-    "publication_date": "2023-10-20",
-    "source": "ABC News",
-    "kind": "News article",
-    "title": "Rafah border remains closed amid mounting calls for Gaza aid: Reporter's notebook",
-    "summary": "Matt Rivers described aid waiting in Egypt and disagreements concerning inspection and access.",
-    "url": "https://abcnews.com/International/rafah-border-remains-closed-amid-mounting-calls-gaza/story?id=104170333",
-    "notes": "Direct article checked; anonymous security source claims remain attributed; distinguish waiting supplies from delivered aid.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I175-009",
-    "event_date": "2023-10-20",
-    "publication_date": "2023-10-20",
-    "source": "ICRC",
-    "kind": "Institutional statement",
-    "title": "Israel and the occupied territories: ICRC helps in the release of hostages in Gaza",
-    "summary": "ICRC confirmed facilitating the release of two hostages and requested release of those still held.",
-    "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-helps-release-hostages-gaza",
-    "notes": "Primary institutional account of its own role; not evidence of access to remaining captives or negotiation terms.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I18-024",
     "event_date": "2023-10-21",
     "publication_date": "2023-10-21",
@@ -1677,19 +1924,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I18-026",
-    "event_date": "2023-10-23",
-    "publication_date": "2023-10-23",
-    "source": "NBC News",
-    "kind": "Archival video",
-    "title": "'Big relief': Released Israeli hostage seen in ambulance after freed by Hamas",
-    "summary": "Reports release of two Israeli hostages and discusses mediation.",
-    "url": "https://www.youtube.com/watch?v=hDUyqa-OKY4",
-    "notes": "",
-    "language": "English",
-    "status": "Video catalog metadata checked; playback pending"
-  },
-  {
     "id": "I175-012",
     "event_date": "2023-10-23",
     "publication_date": "2023-10-23",
@@ -1714,6 +1948,19 @@
     "notes": "Upload date October 23; exact call date not established here; edited report, not recording of the call.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I18-026",
+    "event_date": "2023-10-23",
+    "publication_date": "2023-10-23",
+    "source": "NBC News",
+    "kind": "Archival video",
+    "title": "'Big relief': Released Israeli hostage seen in ambulance after freed by Hamas",
+    "summary": "Reports release of two Israeli hostages and discusses mediation.",
+    "url": "https://www.youtube.com/watch?v=hDUyqa-OKY4",
+    "notes": "",
+    "language": "English",
+    "status": "Video catalog metadata checked; playback pending"
   },
   {
     "id": "I18-027",
@@ -1755,6 +2002,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I175-014",
+    "event_date": "2023-10-25",
+    "publication_date": "2023-10-25",
+    "source": "WHO",
+    "kind": "Institutional statement",
+    "title": "WHO calls for immediate release, access to, and medical support for hostages taken by Hamas",
+    "summary": "WHO requested immediate release and medical access, reporting concerns raised by hostage families.",
+    "url": "https://www.who.int/news/item/25-10-2023-who-calls-for-immediate-release--access-to--and-medical-support-for-hostages-taken-by-hamas",
+    "notes": "Institutional account of meeting; individual medical records not inspected.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-030",
     "event_date": "2023-10-25",
     "publication_date": "2023-10-25",
@@ -1794,19 +2054,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I175-014",
-    "event_date": "2023-10-25",
-    "publication_date": "2023-10-25",
-    "source": "WHO",
-    "kind": "Institutional statement",
-    "title": "WHO calls for immediate release, access to, and medical support for hostages taken by Hamas",
-    "summary": "WHO requested immediate release and medical access, reporting concerns raised by hostage families.",
-    "url": "https://www.who.int/news/item/25-10-2023-who-calls-for-immediate-release--access-to--and-medical-support-for-hostages-taken-by-hamas",
-    "notes": "Institutional account of meeting; individual medical records not inspected.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I175-015",
     "event_date": "2023-10-26",
     "publication_date": "2023-10-26",
@@ -1818,58 +2065,6 @@
     "notes": "Production date October 26; 2:51:44; original and six official language tracks listed; no playback audit.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I18-033",
-    "event_date": "2023-10-27",
-    "publication_date": "2023-10-27",
-    "source": "Fox News",
-    "kind": "Liveblog entry",
-    "title": "UN adopts resolution for ‘humanitarian truce’ in Gaza, fails to condemn Hamas 'terrorist attacks'",
-    "summary": "Reports General Assembly vote and Israeli and US objections to the rejection of a proposed amendment specifically condemning Hamas.",
-    "url": "https://www.foxnews.com/live-news/october-27-israel-hamas-war",
-    "notes": "The adopted text condemned violence against civilians and terrorism generally; it did not name Hamas in condemnation.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I18-035",
-    "event_date": "2023-10-27",
-    "publication_date": "2023-10-27",
-    "source": "United Nations",
-    "kind": "Meeting record",
-    "title": "General Assembly Tenth Emergency Special Session — 41st Meeting (A/ES-10/PV.41)",
-    "summary": "Official meeting record catalog for the debate and vote on ES-10/21.",
-    "url": "https://www.un.org/unispal/document/ga-10ess-27oct23/",
-    "notes": "Editorial short title; full verbatim record and audiovisual playback not audited.",
-    "language": "English",
-    "status": "Official catalog metadata checked"
-  },
-  {
-    "id": "I18-036",
-    "event_date": "2023-10-27",
-    "publication_date": "2023-10-27",
-    "source": "NBC News",
-    "kind": "Archival video",
-    "title": "Sirens and explosions heard over Gaza as Israel expands ground operation",
-    "summary": "NBC reports expanded Israeli military operations and intensified bombardment.",
-    "url": "https://www.youtube.com/watch?v=N9QPZd9muKA",
-    "notes": "",
-    "language": "English",
-    "status": "Video catalog metadata checked; playback pending"
-  },
-  {
-    "id": "I18-034",
-    "event_date": "2023-10-27",
-    "publication_date": "2023-10-30",
-    "source": "United Nations",
-    "kind": "Primary document",
-    "title": "Protection of civilians and upholding legal and humanitarian obligations",
-    "summary": "General Assembly resolution ES-10/21 adopted 120–14 with 45 abstentions; calls for humanitarian truce and civilian protection.",
-    "url": "https://digitallibrary.un.org/record/4025940?ln=en&v=pdf",
-    "notes": "Adopted October 27; document issued October 30. Official catalog and vote metadata checked, not full PDF audit.",
-    "language": "English",
-    "status": "Official catalog metadata checked"
   },
   {
     "id": "I175-016",
@@ -1911,6 +2106,58 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I18-033",
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-27",
+    "source": "Fox News",
+    "kind": "Liveblog entry",
+    "title": "UN adopts resolution for ‘humanitarian truce’ in Gaza, fails to condemn Hamas 'terrorist attacks'",
+    "summary": "Reports General Assembly vote and Israeli and US objections to the rejection of a proposed amendment specifically condemning Hamas.",
+    "url": "https://www.foxnews.com/live-news/october-27-israel-hamas-war",
+    "notes": "The adopted text condemned violence against civilians and terrorism generally; it did not name Hamas in condemnation.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I18-034",
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-30",
+    "source": "United Nations",
+    "kind": "Primary document",
+    "title": "Protection of civilians and upholding legal and humanitarian obligations",
+    "summary": "General Assembly resolution ES-10/21 adopted 120–14 with 45 abstentions; calls for humanitarian truce and civilian protection.",
+    "url": "https://digitallibrary.un.org/record/4025940?ln=en&v=pdf",
+    "notes": "Adopted October 27; document issued October 30. Official catalog and vote metadata checked, not full PDF audit.",
+    "language": "English",
+    "status": "Official catalog metadata checked"
+  },
+  {
+    "id": "I18-035",
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-27",
+    "source": "United Nations",
+    "kind": "Meeting record",
+    "title": "General Assembly Tenth Emergency Special Session — 41st Meeting (A/ES-10/PV.41)",
+    "summary": "Official meeting record catalog for the debate and vote on ES-10/21.",
+    "url": "https://www.un.org/unispal/document/ga-10ess-27oct23/",
+    "notes": "Editorial short title; full verbatim record and audiovisual playback not audited.",
+    "language": "English",
+    "status": "Official catalog metadata checked"
+  },
+  {
+    "id": "I18-036",
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-27",
+    "source": "NBC News",
+    "kind": "Archival video",
+    "title": "Sirens and explosions heard over Gaza as Israel expands ground operation",
+    "summary": "NBC reports expanded Israeli military operations and intensified bombardment.",
+    "url": "https://www.youtube.com/watch?v=N9QPZd9muKA",
+    "notes": "",
+    "language": "English",
+    "status": "Video catalog metadata checked; playback pending"
+  },
+  {
     "id": "I175-017",
     "event_date": "2023-10-28",
     "publication_date": "2023-10-28",
@@ -1937,6 +2184,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I176-001",
+    "event_date": "2023-11-01",
+    "publication_date": "2023-11-01",
+    "source": "Shelter Cluster / OCHA",
+    "kind": "Thematic map",
+    "title": "oPt - GAZA STRIP: Damage affected areas - As of 31 October 2023",
+    "summary": "Map produced November 1 from imagery dated October 31. Relative damage density is not a count of damaged buildings.",
+    "url": "https://www.ochaopt.org/sites/default/files/gsc-opt-gaza-strip-damage-affected-areas-31-october-2023.pdf#page=1",
+    "notes": "Visual screenshot checked; no ground validation per legend; rights not cleared; date indexes production, not damage onset.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-001",
     "event_date": "2023-11-01",
     "publication_date": "2023-11-01",
@@ -1961,19 +2221,6 @@
     "notes": "Search-index report; not a comprehensive crossing count.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I176-001",
-    "event_date": "2023-11-01",
-    "publication_date": "2023-11-01",
-    "source": "Shelter Cluster / OCHA",
-    "kind": "Thematic map",
-    "title": "oPt - GAZA STRIP: Damage affected areas - As of 31 October 2023",
-    "summary": "Map produced November 1 from imagery dated October 31. Relative damage density is not a count of damaged buildings.",
-    "url": "https://www.ochaopt.org/sites/default/files/gsc-opt-gaza-strip-damage-affected-areas-31-october-2023.pdf#page=1",
-    "notes": "Visual screenshot checked; no ground validation per legend; rights not cleared; date indexes production, not damage onset.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I19-003",
@@ -2132,6 +2379,32 @@
     "status": "Publisher listing checked; playback pending"
   },
   {
+    "id": "I176-003",
+    "event_date": "2023-11-15",
+    "publication_date": "2023-11-15",
+    "source": "UN Web TV",
+    "kind": "Audiovisual catalogue",
+    "title": "Linda Thomas-Greenfield (United States) on the situation in the Middle East, including the Palestinian question - Security Council Media Stakeout",
+    "summary": "Catalogue identifies US representative speaking after the Security Council meeting.",
+    "url": "https://webtv.un.org/en/asset/k1m/k1mmmr0d7h",
+    "notes": "Institutional metadata: 8:24; English original. Playback and transcript unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I176-004",
+    "event_date": "2023-11-15",
+    "publication_date": "2023-11-15",
+    "source": "UN Web TV",
+    "kind": "Audiovisual catalogue",
+    "title": "Vanessa Frazier (Malta) on the situation in the Middle East, including the Palestinian question - Security Council Media Stakeout",
+    "summary": "Catalogue identifies Maltese representative speaking after the Security Council meeting.",
+    "url": "https://webtv.un.org/en/asset/k1o/k1okzwx8an",
+    "notes": "Institutional metadata: 7:54; English original. Playback and transcript unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-014",
     "event_date": "2023-11-15",
     "publication_date": "2023-11-15",
@@ -2236,32 +2509,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I176-003",
-    "event_date": "2023-11-15",
-    "publication_date": "2023-11-15",
-    "source": "UN Web TV",
-    "kind": "Audiovisual catalogue",
-    "title": "Linda Thomas-Greenfield (United States) on the situation in the Middle East, including the Palestinian question - Security Council Media Stakeout",
-    "summary": "Catalogue identifies US representative speaking after the Security Council meeting.",
-    "url": "https://webtv.un.org/en/asset/k1m/k1mmmr0d7h",
-    "notes": "Institutional metadata: 8:24; English original. Playback and transcript unverified.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I176-004",
-    "event_date": "2023-11-15",
-    "publication_date": "2023-11-15",
-    "source": "UN Web TV",
-    "kind": "Audiovisual catalogue",
-    "title": "Vanessa Frazier (Malta) on the situation in the Middle East, including the Palestinian question - Security Council Media Stakeout",
-    "summary": "Catalogue identifies Maltese representative speaking after the Security Council meeting.",
-    "url": "https://webtv.un.org/en/asset/k1o/k1okzwx8an",
-    "notes": "Institutional metadata: 7:54; English original. Playback and transcript unverified.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I19-022",
     "event_date": "2023-11-17",
     "publication_date": "2023-11-17",
@@ -2314,6 +2561,19 @@
     "status": "Publisher listing checked; playback pending"
   },
   {
+    "id": "I176-006",
+    "event_date": "2023-11-21",
+    "publication_date": "2023-11-21",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Dozens of premature infants were evacuated from Gaza. Here's the care doctors say they will need",
+    "summary": "ABC reported that 28 of 31 infants evacuated within Gaza on November 19 subsequently entered Egypt on November 20; three remained in Gaza.",
+    "url": "https://abcnews.com/Health/dozens-premature-infants-evacuated-gaza-egypt-care-doctors/story?id=105032358",
+    "notes": "Publisher article dated November 21; medical prognosis attributed to interviewed experts; patient outcomes not inferred.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-025",
     "event_date": "2023-11-21",
     "publication_date": "2023-11-21",
@@ -2327,15 +2587,15 @@
     "status": "Publisher listing checked; playback pending"
   },
   {
-    "id": "I176-006",
-    "event_date": "2023-11-21",
-    "publication_date": "2023-11-21",
-    "source": "ABC News",
-    "kind": "News article",
-    "title": "Dozens of premature infants were evacuated from Gaza. Here's the care doctors say they will need",
-    "summary": "ABC reported that 28 of 31 infants evacuated within Gaza on November 19 subsequently entered Egypt on November 20; three remained in Gaza.",
-    "url": "https://abcnews.com/Health/dozens-premature-infants-evacuated-gaza-egypt-care-doctors/story?id=105032358",
-    "notes": "Publisher article dated November 21; medical prognosis attributed to interviewed experts; patient outcomes not inferred.",
+    "id": "I176-007",
+    "event_date": "2023-11-22",
+    "publication_date": "2023-11-24",
+    "source": "WHO",
+    "kind": "Primary institutional statement",
+    "title": "Joint UN mission transfers critical patients from Al-Shifa Hospital in Gaza, under intense fighting",
+    "summary": "WHO reported transferring 73 patients with 78 accompanying relatives and health workers on November 22.",
+    "url": "https://www.who.int/news/item/24-11-2023-joint-un-mission-transfers-critical-patients-from-al-shifa-hospital-in-gaza--under-intense-fighting",
+    "notes": "Published November 24; distinguishes 151 people transferred from 73 patients. Security screening and detentions reported by WHO; Israeli records outstanding.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -2379,32 +2639,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I176-007",
-    "event_date": "2023-11-22",
-    "publication_date": "2023-11-24",
-    "source": "WHO",
-    "kind": "Primary institutional statement",
-    "title": "Joint UN mission transfers critical patients from Al-Shifa Hospital in Gaza, under intense fighting",
-    "summary": "WHO reported transferring 73 patients with 78 accompanying relatives and health workers on November 22.",
-    "url": "https://www.who.int/news/item/24-11-2023-joint-un-mission-transfers-critical-patients-from-al-shifa-hospital-in-gaza--under-intense-fighting",
-    "notes": "Published November 24; distinguishes 151 people transferred from 73 patients. Security screening and detentions reported by WHO; Israeli records outstanding.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I19-029",
-    "event_date": "2023-11-23",
-    "publication_date": "2023-11-23",
-    "source": "UN OCHA",
-    "kind": "Humanitarian report",
-    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #48",
-    "summary": "Reports planned start of humanitarian pause the following day and acute displacement needs.",
-    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-48",
-    "notes": "Report-date anchor; planned implementation not yet completed.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I176-008",
     "event_date": "2023-11-23",
     "publication_date": "2023-11-23",
@@ -2429,6 +2663,19 @@
     "notes": "English government publication; announcement not a completed transfer; Arabic version separately identified.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I19-029",
+    "event_date": "2023-11-23",
+    "publication_date": "2023-11-23",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #48",
+    "summary": "Reports planned start of humanitarian pause the following day and acute displacement needs.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-48",
+    "notes": "Report-date anchor; planned implementation not yet completed.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I19-030",
@@ -2678,6 +2925,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I176-016",
+    "event_date": "2023-11-29",
+    "publication_date": "2023-11-29",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #54",
+    "summary": "OCHA reported increased assistance and partial hospital recovery during the pause but little improvement in northern Gaza water access; funding disbursement and pledges were separately reported.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-54",
+    "notes": "Situation report, not independent beneficiary audit; supplies delivered do not establish needs met.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-043",
     "event_date": "2023-11-29",
     "publication_date": "2023-11-29",
@@ -2691,15 +2951,15 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I176-016",
-    "event_date": "2023-11-29",
-    "publication_date": "2023-11-29",
-    "source": "UN OCHA",
-    "kind": "Situation report",
-    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #54",
-    "summary": "OCHA reported increased assistance and partial hospital recovery during the pause but little improvement in northern Gaza water access; funding disbursement and pledges were separately reported.",
-    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-54",
-    "notes": "Situation report, not independent beneficiary audit; supplies delivered do not establish needs met.",
+    "id": "I176-017",
+    "event_date": "2023-11-30",
+    "publication_date": "2023-11-30",
+    "source": "Qatar Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Qatar announces agreement between Palestinian, Israeli side to extend the humanitarian pause for an additional day",
+    "summary": "Mediator confirmed one-day extension under existing conditions and ongoing efforts to reach a permanent ceasefire.",
+    "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/16/qatar-announces-agreement-between-palestinian-israeli-side-to-extend-the-humanitarian-pause-for-an-additional-day",
+    "notes": "English official statement; distinct from lasting agreement or independently established implementation.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -2741,19 +3001,6 @@
     "notes": "Contemporary report; figures are agency estimates.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I176-017",
-    "event_date": "2023-11-30",
-    "publication_date": "2023-11-30",
-    "source": "Qatar Ministry of Foreign Affairs",
-    "kind": "Official statement",
-    "title": "Qatar announces agreement between Palestinian, Israeli side to extend the humanitarian pause for an additional day",
-    "summary": "Mediator confirmed one-day extension under existing conditions and ongoing efforts to reach a permanent ceasefire.",
-    "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/16/qatar-announces-agreement-between-palestinian-israeli-side-to-extend-the-humanitarian-pause-for-an-additional-day",
-    "notes": "English official statement; distinct from lasting agreement or independently established implementation.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-001",
@@ -2886,19 +3133,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I20-011",
-    "event_date": "2023-12-06",
-    "publication_date": "2023-12-06",
-    "source": "United Nations",
-    "kind": "Official statement",
-    "title": "Noon briefing of 6 December 2023",
-    "summary": "Confirms the Secretary-General invoked Article 99 and urged action to avert humanitarian catastrophe.",
-    "url": "https://www.un.org/sg/en/content/highlight/2023-12-06.html",
-    "notes": "Official spokesperson briefing; not the original letter itself.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "I177-001",
     "event_date": "2023-12-06",
     "publication_date": "2023-12-06",
@@ -2936,6 +3170,19 @@
     "notes": "English liveblog entry; Cohen social post not independently retrieved; wording attributed.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I20-011",
+    "event_date": "2023-12-06",
+    "publication_date": "2023-12-06",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Noon briefing of 6 December 2023",
+    "summary": "Confirms the Secretary-General invoked Article 99 and urged action to avert humanitarian catastrophe.",
+    "url": "https://www.un.org/sg/en/content/highlight/2023-12-06.html",
+    "notes": "Official spokesperson briefing; not the original letter itself.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I20-012",
@@ -3003,6 +3250,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I177-004",
+    "event_date": "2023-12-12",
+    "publication_date": "2023-12-12",
+    "source": "United Nations",
+    "kind": "Audiovisual catalogue",
+    "title": "East Jerusalem & Palestinian Territories | Emergency UN General Assembly | United Nations (full)",
+    "summary": "UN catalogue describes emergency session and 153–10–23 vote.",
+    "url": "https://www.youtube.com/watch?v=rG6zSsWNPWE",
+    "notes": "Full recording per publisher label, playback not checked; official session index lists 45th plenary as 2h30m.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I20-017",
     "event_date": "2023-12-12",
     "publication_date": "2023-12-12",
@@ -3027,19 +3287,6 @@
     "notes": "Personal testimony published by employer WFP; individual experience, not a representative survey.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I177-004",
-    "event_date": "2023-12-12",
-    "publication_date": "2023-12-12",
-    "source": "United Nations",
-    "kind": "Audiovisual catalogue",
-    "title": "East Jerusalem & Palestinian Territories | Emergency UN General Assembly | United Nations (full)",
-    "summary": "UN catalogue describes emergency session and 153–10–23 vote.",
-    "url": "https://www.youtube.com/watch?v=rG6zSsWNPWE",
-    "notes": "Full recording per publisher label, playback not checked; official session index lists 45th plenary as 2h30m.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-019",
@@ -3133,6 +3380,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I177-005",
+    "event_date": "2023-12-17",
+    "publication_date": "2023-12-18",
+    "source": "ABC News",
+    "kind": "Live blog entry",
+    "title": "24 aid trucks cross through Israel's Kerem Shalom crossing into Gaza",
+    "summary": "ABC reports 24 trucks via Kerem Shalom and 150 via Rafah on December 17, attributed to Palestinian crossing spokesperson.",
+    "url": "https://abcnews.com/US/live-updates/israel-hamas-war-december-tunnels?entryId=105748908&id=105728765",
+    "notes": "Entry timestamp December 18; counts do not measure distribution.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I20-026",
     "event_date": "2023-12-17",
     "publication_date": "2023-12-17",
@@ -3146,15 +3406,15 @@
     "status": "Video listing checked"
   },
   {
-    "id": "I177-005",
-    "event_date": "2023-12-17",
+    "id": "I177-006",
+    "event_date": "2023-12-18",
     "publication_date": "2023-12-18",
-    "source": "ABC News",
-    "kind": "Live blog entry",
-    "title": "24 aid trucks cross through Israel's Kerem Shalom crossing into Gaza",
-    "summary": "ABC reports 24 trucks via Kerem Shalom and 150 via Rafah on December 17, attributed to Palestinian crossing spokesperson.",
-    "url": "https://abcnews.com/US/live-updates/israel-hamas-war-december-tunnels?entryId=105748908&id=105728765",
-    "notes": "Entry timestamp December 18; counts do not measure distribution.",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Department Press Briefing – December 18, 2023",
+    "summary": "Miller confirmed aid crossing reopened December 17 and commercial goods entry December 16.",
+    "url": "https://2021-2025.state.gov/briefings/department-press-briefing-december-18-2023/",
+    "notes": "Official account; does not establish sustained volumes or final distribution.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -3172,15 +3432,15 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I177-006",
-    "event_date": "2023-12-18",
-    "publication_date": "2023-12-18",
-    "source": "US State Department",
-    "kind": "Official transcript",
-    "title": "Department Press Briefing – December 18, 2023",
-    "summary": "Miller confirmed aid crossing reopened December 17 and commercial goods entry December 16.",
-    "url": "https://2021-2025.state.gov/briefings/department-press-briefing-december-18-2023/",
-    "notes": "Official account; does not establish sustained volumes or final distribution.",
+    "id": "I177-007",
+    "event_date": "2023-12-21",
+    "publication_date": "2023-12-21",
+    "source": "IPC",
+    "kind": "Food security assessment",
+    "title": "Gaza Strip: Acute Food Insecurity Situation for 24 November - 7 December 2023 and Projection for 8 December 2023 - 7 February 2024",
+    "summary": "IPC estimated about 2.08 million people faced Crisis or worse during assessment period; forecast a deterioration.",
+    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1156749/",
+    "notes": "Household Catastrophe differs from area Famine; forecast is not an observed outcome.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -3224,15 +3484,15 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I177-007",
-    "event_date": "2023-12-21",
-    "publication_date": "2023-12-21",
-    "source": "IPC",
-    "kind": "Food security assessment",
-    "title": "Gaza Strip: Acute Food Insecurity Situation for 24 November - 7 December 2023 and Projection for 8 December 2023 - 7 February 2024",
-    "summary": "IPC estimated about 2.08 million people faced Crisis or worse during assessment period; forecast a deterioration.",
-    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1156749/",
-    "notes": "Household Catastrophe differs from area Famine; forecast is not an observed outcome.",
+    "id": "I177-008",
+    "event_date": "2023-12-22",
+    "publication_date": "2023-12-22",
+    "source": "UN Web TV",
+    "kind": "Audiovisual catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9520th meeting",
+    "summary": "Council meeting at which Resolution 2720 was adopted.",
+    "url": "https://webtv.un.org/en/asset/k17/k17mayr7pw",
+    "notes": "Catalogue duration 1:49:16; multiple audio tracks; playback not checked.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -3315,15 +3575,15 @@
     "status": "Video listing checked"
   },
   {
-    "id": "I177-008",
-    "event_date": "2023-12-22",
-    "publication_date": "2023-12-22",
-    "source": "UN Web TV",
+    "id": "I177-009",
+    "event_date": "2023-12-24",
+    "publication_date": "2023-12-24",
+    "source": "NBC News",
     "kind": "Audiovisual catalogue",
-    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9520th meeting",
-    "summary": "Council meeting at which Resolution 2720 was adopted.",
-    "url": "https://webtv.un.org/en/asset/k17/k17mayr7pw",
-    "notes": "Catalogue duration 1:49:16; multiple audio tracks; playback not checked.",
+    "title": "Christmas celebrations canceled in Bethlehem in solidarity with people in Gaza",
+    "summary": "NBC description reports cancellation of celebrations by mayor and churches in solidarity with Gaza.",
+    "url": "https://www.youtube.com/watch?v=99-eqhCkKiU",
+    "notes": "Verified broadcaster channel; no playback, duration not established.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -3339,19 +3599,6 @@
     "notes": "December 24 entry listing; page later includes rolling background updates; no later data imported.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "I177-009",
-    "event_date": "2023-12-24",
-    "publication_date": "2023-12-24",
-    "source": "NBC News",
-    "kind": "Audiovisual catalogue",
-    "title": "Christmas celebrations canceled in Bethlehem in solidarity with people in Gaza",
-    "summary": "NBC description reports cancellation of celebrations by mayor and churches in solidarity with Gaza.",
-    "url": "https://www.youtube.com/watch?v=99-eqhCkKiU",
-    "notes": "Verified broadcaster channel; no playback, duration not established.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I177-010",
