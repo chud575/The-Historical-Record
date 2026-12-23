@@ -3237,6 +3237,19 @@
     "status": "Publisher text checked; underlying evidence not independently audited"
   },
   {
+    "id": "I424-001",
+    "event_date": "2025-05-15",
+    "publication_date": "2025-05-15",
+    "source": "Reuters (syndicated)",
+    "kind": "News report",
+    "title": "UN will not take part in US-backed aid effort in Gaza",
+    "summary": "UN spokesperson cites impartiality, neutrality and independence objections; Israel says it will facilitate the alternative effort.",
+    "url": "https://www.investing.com/news/world-news/un-will-not-take-part-in-usbacked-aid-effort-in-gaza-4048805",
+    "notes": "Publisher text or indexed extract checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I194-007",
     "event_date": "2025-05-16",
     "publication_date": "2025-05-16",
@@ -3354,6 +3367,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I424-002",
+    "event_date": "2025-05-22",
+    "publication_date": "2025-05-22",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "Aid trickles into Gaza for first time in weeks but UN says it’s ‘nowhere near enough’",
+    "summary": "CNN reports limited supplies moving inside Gaza; UN officials say volume inadequate. Israeli authorities cited entry figures.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2025/05/22/aid-trickles-into-gaza-for-first-time-in-weeks-but-un-says-its-nowhere-near-enough-2/",
+    "notes": "Original CNN bylines on affiliate site; not national ABC; direct CNN blocked.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-003",
+    "event_date": "2025-05-22",
+    "publication_date": "2025-05-23",
+    "source": "ABC News",
+    "kind": "News report",
+    "title": "Aid trucks looted in southern Gaza as famine looms due to blockade: UN",
+    "summary": "WFP reported 15 trucks looted en route to bakeries on May 22; perpetrators not identified in that statement.",
+    "url": "https://abcnews.com/amp/International/aid-trucks-looted-southern-gaza-famine-looms-due/story?id=122116918",
+    "notes": "US ABC byline Nadine El-Bawab; event date differs from publication.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I37-020",
     "event_date": "2025-05-24",
     "publication_date": "2025-05-24",
@@ -3365,6 +3404,32 @@
     "notes": "Broadcast/publication date; not the first entry date. Catalogue only.",
     "language": "English",
     "status": "Video catalogue checked; playback pending"
+  },
+  {
+    "id": "I424-004",
+    "event_date": "2025-05-25",
+    "publication_date": "2025-05-25",
+    "source": "Reuters (syndicated)",
+    "kind": "News report",
+    "title": "Gaza humanitarian group official resigns; cites lack of independence",
+    "summary": "Jake Wood resigned from GHF citing inability to uphold humanitarian principles. Its board maintained it would begin deliveries.",
+    "url": "https://www.streetinsider.com/Reuters/Gaza%2Bhumanitarian%2Bgroup%2Bofficial%2Bresigns%3B%2Bcites%2Black%2Bof%2Bindependence/24848345.html",
+    "notes": "Attributed resignation statement and board response; no independent operational audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-005",
+    "event_date": "2025-05-26",
+    "publication_date": "2025-05-26",
+    "source": "WFP / UN",
+    "kind": "Operational report",
+    "title": "WFP State of Palestine Emergency Response External Situation Report #54",
+    "summary": "WFP reported 294 trucks delivered to crossing, 189 collected inside Gaza and 94 arriving at destination since May 19.",
+    "url": "https://www.un.org/unispal/document/wfp-state-of-palestine-emergency-response-external-situation-report-54/",
+    "notes": "Cumulative as-of date; trucks are not equivalent to tonnage or household receipt.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I194-010",
@@ -3482,6 +3547,19 @@
     "notes": "Statement dated May 28; later UN Palestine republication dated May 30 is not counted twice.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I424-006",
+    "event_date": "2025-05-28",
+    "publication_date": "2025-05-28",
+    "source": "UN OCHA",
+    "kind": "Map and dashboard",
+    "title": "Reported impact snapshot | Gaza Strip (28 May 2025)",
+    "summary": "OCHA maps overlapping displacement orders and militarized zones covering 81% of Gaza; includes mixed-date humanitarian indicators.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_May_2025.pdf",
+    "notes": "Original PDF and page screenshot visually inspected; no sovereignty claim; some indicators are projections or attributed counts.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I194-013",
@@ -3861,6 +3939,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I424-007",
+    "event_date": "2025-06-06",
+    "publication_date": "2025-06-06",
+    "source": "WFP / UN",
+    "kind": "Operational report",
+    "title": "WFP State of Palestine Emergency Response External Situation Report #55",
+    "summary": "As of May 31 WFP reported 590 trucks moved to crossing and 371 collected inside Gaza; only one-third reached destination. Offloading was mostly by hungry civilians, with some armed criminal incidents.",
+    "url": "https://www.un.org/unispal/en/document/wfp-state-of-palestine-emergency-response-external-situation-report-55",
+    "notes": "Publication date as event-date index; reporting cutoff May 31; denominator should not be assumed beyond wording.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I38-015",
     "event_date": "2025-06-09",
     "publication_date": "2025-06-09",
@@ -3872,6 +3963,32 @@
     "notes": "Syndicated copy; original CNN URL not verified.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I424-008",
+    "event_date": "2025-06-09",
+    "publication_date": "2025-06-09",
+    "source": "Fox News",
+    "kind": "News report",
+    "title": "IDF detains Gaza-bound vessel carrying Greta Thunberg: ‘The show is over’",
+    "summary": "Israeli authorities confirmed detention of the Madleen and its passengers; competing legal positions require separate analysis.",
+    "url": "https://www.foxnews.com/world/idf-detains-gaza-bound-vessel-carrying-greta-thunberg-the-show-over",
+    "notes": "Publisher text or indexed extract checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-009",
+    "event_date": "2025-06-10",
+    "publication_date": "2025-06-10",
+    "source": "Reuters (syndicated)",
+    "kind": "Explainer",
+    "title": "Explainer-The new US-backed Gaza aid plan and why the UN does not like it",
+    "summary": "Explainer compares GHF distribution model and UN objections; not a judicial determination.",
+    "url": "https://www.investing.com/news/world-news/explainerthe-new-usbacked-gaza-aid-plan-and-why-the-un-does-not-like-it-4088691",
+    "notes": "Publisher text or indexed extract checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I195-006",
@@ -3991,6 +4108,71 @@
     "status": "Publisher video metadata checked; playback pending"
   },
   {
+    "id": "I424-010",
+    "event_date": "2025-06-16",
+    "publication_date": "2025-06-16",
+    "source": "G7 / Government of Canada",
+    "kind": "Official statement",
+    "title": "G7 Leaders’ Statement on recent developments between Israel and Iran",
+    "summary": "Leaders affirm Israeli security and civilian protection, oppose Iranian nuclear weapons, and call for regional de-escalation including a Gaza ceasefire.",
+    "url": "https://www.pm.gc.ca/en/news/statements/2025/06/16/g7-leaders-statement-on-recent-developments-between-israel-and-iran",
+    "notes": "Canadian publication June 16; French presidency mirror posted June 17, same text.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-011",
+    "event_date": "2025-06-16",
+    "publication_date": "2025-06-16",
+    "source": "IAEA",
+    "kind": "Video catalogue",
+    "title": "IAEA Director General’s Statement on the Situation in Iran",
+    "summary": "Catalogue identifies Rafael Grossi’s statement to the Board of Governors.",
+    "url": "https://www.youtube.com/watch?v=pZdUD3dlKrY",
+    "notes": "Official upload and event date checked; playback, duration and transcript alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-012",
+    "event_date": "2025-06-17",
+    "publication_date": "2025-06-17",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "NBC Nightly News Full Episode - June 17",
+    "summary": "Catalogue includes US deliberations and Israel–Iran conflict reporting.",
+    "url": "https://www.youtube.com/watch?v=6NpvugqKP2s",
+    "notes": "Verified channel and upload date; no full playback or transcript verification.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-013",
+    "event_date": "2025-06-17",
+    "publication_date": "2025-06-17",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "US military shares intelligence with Israel and provides air defense",
+    "summary": "Catalogue identifies Jennifer Griffin reporting on Israel–Iran conflict.",
+    "url": "https://www.foxnews.com/video/6374480503112",
+    "notes": "Publisher catalogue, duration 2:05; claims not independently verified; no playback.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-014",
+    "event_date": "2025-06-17",
+    "publication_date": "2025-06-17",
+    "source": "UN Web TV",
+    "kind": "Video catalogue",
+    "title": "Secretary-General/G7, Gaza, Occupied Palestinian Territory & other topics - Daily Press Briefing",
+    "summary": "Farhan Haq briefing covers Gaza and G7 diplomacy.",
+    "url": "https://webtv.un.org/en/asset/k1n/k1ndtpfvev",
+    "notes": "Production date June 17, duration 27:12, English original; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I195-009",
     "event_date": "2025-06-18",
     "publication_date": "2025-06-18",
@@ -4017,6 +4199,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I424-015",
+    "event_date": "2025-06-20",
+    "publication_date": "2025-06-20",
+    "source": "UNICEF",
+    "kind": "Briefing summary",
+    "title": "Gaza’s taps running dry: Fuel crisis deepens daily struggle for families",
+    "summary": "James Elder reported 87 of 217 drinking-water production facilities functional and warned fuel scarcity threatened continued operations.",
+    "url": "https://www.unicef.org/press-releases/gazas-taps-running-dry-fuel-crisis-deepens-daily-struggle-families",
+    "notes": "Attributed institutional summary, not verbatim full transcript; forecast distinct from observed facility status.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I38-023",
     "event_date": "2025-06-21",
     "publication_date": "2025-06-21",
@@ -4041,6 +4236,45 @@
     "notes": "Announcement date; death dates distinct; supplementary source.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I424-016",
+    "event_date": "2025-06-22",
+    "publication_date": "2025-06-22",
+    "source": "UN OCHA",
+    "kind": "Prepared remarks",
+    "title": "Briefing by Head of OCHA OPT to journalists in Deir al Balah, Gaza Strip",
+    "summary": "Jonathan Whittall described meeting injured aid seekers in hospital and relayed reported deaths; calls for accountability.",
+    "url": "https://www.un.org/unispal/en/document/briefing-by-head-of-ocha-opt-to-journalists-in-deir-al-balah-gaza-strip",
+    "notes": "Prepared text; separate personal observations from reported allegations and legal conclusions.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-017",
+    "event_date": "2025-06-23",
+    "publication_date": "2025-06-23",
+    "source": "UN OCHA",
+    "kind": "Operational briefing",
+    "title": "OCHA: Suffering mounts in Gaza amid ongoing hostilities, constraints on aid operations",
+    "summary": "OCHA reported 8 of 16 coordinated movements denied over the weekend and challenges accessing hospitals and fuel.",
+    "url": "https://www.un.org/unispal/document/ocha-suffering-mounts-in-gaza-amid-ongoing-hostilities-constraints-on-aid-operations/",
+    "notes": "Publisher text or indexed extract checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I424-018",
+    "event_date": "2025-06-23",
+    "publication_date": "2025-06-23",
+    "source": "UNRWA",
+    "kind": "Official statement",
+    "title": "UNRWA and Türkiye Sign Host Country Agreement",
+    "summary": "UNRWA and Türkiye announced agreement to host an office in Ankara.",
+    "url": "https://www.unrwa.org/topics/unrwa-and-t%C3%BCrkiye-sign-host-country-agreement",
+    "notes": "Original agency date 2025; UNISPAL duplicate incorrectly prints 2024; monthly bulletin corroborates 2025.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I195-010",
@@ -4210,6 +4444,19 @@
     "notes": "Daily Maverick syndicated copy; original Reuters publication not independently retrieved.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I424-019",
+    "event_date": "2025-06-30",
+    "publication_date": "2025-07-01",
+    "source": "UNOPS / UN",
+    "kind": "Monthly retrospective",
+    "title": "Monthly Overview - June 2025 - UN2720 Mechanism for Gaza - UNOPS",
+    "summary": "12,700 tonnes delivered to crossings in June through mechanism; over 105,000 tonnes approved but pending delivery as of June 30.",
+    "url": "https://www.un.org/unispal/en/document/monthly-overview-june-2025-un2720-mechanism-for-gaza-unops",
+    "notes": "Month-end index, published July 1; mechanism-specific quantities, not total aid or civilian receipt.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I39-001",
