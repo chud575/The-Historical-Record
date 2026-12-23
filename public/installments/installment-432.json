@@ -1,0 +1,348 @@
+{
+  "edition": "4.33",
+  "period": "2026-09-01–2026-10-31",
+  "records": [
+    {
+      "id": "I432-001",
+      "event_date": "2026-09-03",
+      "publication_date": "2026-09-04",
+      "source": "Reuters",
+      "kind": "News report",
+      "title": "Netanyahu partners renew calls for removal of Gazans as Israeli election nears",
+      "summary": "Reuters reported Ben-Gvir proposed a seven-year emigration program on Thursday evening; Katz also advocated population movement. Netanyahu rejects forced transfer; Palestinian residents rejected the proposals.",
+      "url": "https://www.reuters.com/world/middle-east/netanyahu-partners-renew-calls-removal-gazans-israeli-election-nears-2026-09-04/",
+      "notes": "Event date refers to Ben-Gvir press conference; article spans multiple statements. Corroborating Reuters syndicated text checked; proposals, not evidence of completed expulsions.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-002",
+      "event_date": "2026-09-06",
+      "publication_date": "2026-09-07",
+      "source": "CBS News",
+      "kind": "News report",
+      "title": "U.S. envoy Jared Kushner attributes the lack of progress on Gaza to upcoming Israeli elections",
+      "summary": "Kushner connected stalled implementation to Israeli election politics in comments in Kyiv.",
+      "url": "https://www.cbsnews.com/news/jared-kushner-gaza-peace-deal-israel-elections/",
+      "notes": "Attributed assessment; not independent proof of every cause of stalled negotiations.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-003",
+      "event_date": "2026-09-16",
+      "publication_date": "2026-09-24",
+      "source": "OCHA",
+      "kind": "Institutional catalogue",
+      "title": "Reported impact snapshot | Gaza Strip (16 September 2026)",
+      "summary": "Snapshot metadata records differing identification and reporting dates.",
+      "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-16-september-2026",
+      "notes": "Snapshot dated September 16; repository publication September 24. Map not visually checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked"
+    },
+    {
+      "id": "I432-004",
+      "event_date": "2026-09-23",
+      "publication_date": "2026-09-23",
+      "source": "NBC New York",
+      "kind": "Affiliate catalogue lead",
+      "title": "Son of Israel’s ambassador to U.S. critically injured in ramming attack in the occupied West Bank",
+      "summary": "NBC affiliate index describes injury reported by military and law enforcement.",
+      "url": "https://www.nbcnewyork.com/tag/israel-hamas-war/",
+      "notes": "Index excerpt only; individual article URL and independent incident verification outstanding. Not NBC national original.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue lead; direct access failed"
+    },
+    {
+      "id": "I432-005",
+      "event_date": "2026-09-28",
+      "publication_date": "2026-09-28",
+      "source": "UN Web TV",
+      "kind": "Audiovisual catalogue",
+      "title": "The situation in the Middle East, including the Palestinian question - Security Council, 10230th meeting",
+      "summary": "Briefings from Ramiz Alakbarov, Maoz Inon and Aziz Abu Sarah, followed by council members, Palestine and Israel.",
+      "url": "https://webtv.un.org/en/asset/k1i/k1idc71j2y",
+      "notes": "Duration 02:27:12; catalogue only, not playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked"
+    },
+    {
+      "id": "I432-006",
+      "event_date": "2026-09-30",
+      "publication_date": "2026-10-06",
+      "source": "OCHA",
+      "kind": "Institutional catalogue",
+      "title": "Reported impact snapshot | Gaza Strip (30 September 2026)",
+      "summary": "OCHA attributes not-yet-verified figures to reporting authorities.",
+      "url": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-30-september-2026?trk=article-ssr-frontend-pulse_little-text-block",
+      "notes": "Reporting versus publication date; map not inspected.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked"
+    },
+    {
+      "id": "I432-007",
+      "event_date": "2026-10-08",
+      "publication_date": "2026-10-08",
+      "source": "BBC News",
+      "kind": "Audiovisual catalogue",
+      "title": "Gazans face Israeli strikes despite ceasefire as peace deal stalls",
+      "summary": "BBC describes continued attacks and Israeli claims of targeting Hamas; ceasefire did not end all hostilities.",
+      "url": "https://www.youtube.com/watch?v=NJbdYqhqetk",
+      "notes": "Catalogue description, not audiovisual playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue checked"
+    },
+    {
+      "id": "I432-008",
+      "event_date": "2026-10-09",
+      "publication_date": "2026-10-09",
+      "source": "Reuters",
+      "kind": "News report",
+      "title": "Palestinians set to delay legislative elections due to worsening conditions, letter says",
+      "summary": "Reuters reported a letter from Palestinian Vice President Hussein Al Sheikh explaining proposed delay, citing security, political and economic obstacles.",
+      "url": "https://www.reuters.com/world/europe/palestinians-set-delay-legislative-elections-due-worsening-conditions-letter-2026-10-09/",
+      "notes": "Letter reported by Reuters; original letter not independently obtained.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-009",
+      "event_date": "2026-10-10",
+      "publication_date": "2026-10-10",
+      "source": "Palestinian Central Elections Commission",
+      "kind": "Primary legal document",
+      "title": "Decree-Law No. () of 2026, concerning the Conducting General Elections",
+      "summary": "Articles 1–2 cancel the November 28 legislative election and schedule simultaneous elections on September 11, 2027. The decree cites Israeli restrictions and Palestinian consultations.",
+      "url": "https://www.elections.ps/Portals/0/Decree%20cancelling%20the%20legislative%20elections%202026_1.pdf",
+      "notes": "Both PDF pages visually checked; decree number blank in heading. Date signed/issued October 10; PDF upload date unknown, publication field denotes issue date. English version; Arabic original and Gazette number pending.",
+      "language": "English (publisher text or translation)",
+      "status": "PDF text and pages checked"
+    },
+    {
+      "id": "I432-010",
+      "event_date": "2026-10-10",
+      "publication_date": "2026-10-10",
+      "source": "ABC News (AP syndication)",
+      "kind": "News report",
+      "title": "Mahmoud Abbas postpones Palestinian legislative elections another year",
+      "summary": "AP reports postponement and competing explanations, including conditions for participation and domestic political opposition.",
+      "url": "https://abcnews.com/amp/International/wireStory/mahmoud-abbas-postpones-palestinian-legislative-elections-year-137157596",
+      "notes": "AP wire on ABC; text refers to Friday issuance while official decree says Saturday October 10. Primary decree takes precedence; not independent ABC reporting.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-011",
+      "event_date": "2026-10-11",
+      "publication_date": "2026-10-11",
+      "source": "France Diplomatie",
+      "kind": "Official statement",
+      "title": "Announcement of the postponement of Palestinian parliamentary and presidential elections",
+      "summary": "France regrets postponement and urges timely democratic elections, while offering assistance.",
+      "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/annonce-du-report-des-elections-legislatives-et-presidentielles-palestiniennes",
+      "notes": "Policy statement, not independent causal finding.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-012",
+      "event_date": "2026-10-12",
+      "publication_date": "2026-10-22",
+      "source": "UNRWA via UNISPAL",
+      "kind": "Institutional report",
+      "title": "UNRWA Situation Report #237 on the Humanitarian Crisis in the Gaza Strip and the Occupied West Bank, including East Jerusalem",
+      "summary": "UNRWA reports opening a clinic in Jabalia on October 12; insecurity continued to disrupt other facilities.",
+      "url": "https://www.un.org/unispal/en/document/unrwa-sitrep237-22oct26",
+      "notes": "Retrospective event-date entry; report covers October 7–20.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-013",
+      "event_date": "2026-10-13",
+      "publication_date": "2026-10-13",
+      "source": "Australia, Canada, France and United Kingdom",
+      "kind": "Joint official statement",
+      "title": "Joint Statement by the Foreign Ministers of Australia, Canada, France, and the United Kingdom on the Postponement of Palestinian Elections",
+      "summary": "Four governments call for renewed elections and urge Israel not to obstruct participation; they oppose a future governance role for Hamas.",
+      "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/joint-statement-foreign-ministers-australia-canada-france-and-united-kingdom-postponement-palestinian-elections",
+      "notes": "Acknowledges practical impediments as well as PA responsibility for democratic renewal.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-014",
+      "event_date": "2026-10-19",
+      "publication_date": "2026-10-19",
+      "source": "Reuters",
+      "kind": "News report",
+      "title": "Israel to resume commercial shipments to Gaza after Hamas fee dispute",
+      "summary": "Israel announced gradual commercial shipments after a dispute over an alleged 10,000-shekel truck charge. Hamas described the charge as voluntary.",
+      "url": "https://www.reuters.com/world/middle-east/israel-resume-commercial-shipments-gaza-after-hamas-fee-dispute-2026-10-19/",
+      "notes": "Merchants’ accounts reported through COGAT were not independently verified; commercial trade distinct from humanitarian aid.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    },
+    {
+      "id": "I432-015",
+      "event_date": "2026-10-27",
+      "publication_date": "2026-10-27",
+      "source": "Fox News",
+      "kind": "News analysis",
+      "title": "Israel heads into deeply divided election as Oct 7 reckoning looms: What to know",
+      "summary": "Election-day explainer examines divided views about political accountability and the distinction between parliamentary seats and coalition formation.",
+      "url": "https://www.foxnews.com/world/israel-heads-deeply-divided-election-oct-7-reckoning-looms-what-know",
+      "notes": "Publisher headline and publication date checked. Analysis, not election results.",
+      "language": "English (publisher text or translation)",
+      "status": "Source page or indexed text checked"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-448",
+        "title": "Palestine — 1475 Latin woodcut (library-supplied title)",
+        "period": "Medieval Christian pilgrimage geography; 13th-century antecedent",
+        "created": "1475",
+        "source": "National Library of Israel / Library of Congress World Digital Library",
+        "url": "https://www.loc.gov/resource/gdcwdl.wdl_02893/?st=text",
+        "classification": "Historical cartographic representation; not survey or sovereignty map",
+        "summary": "Printed in Lübeck by Lucas Brandis de Schass, based on earlier work by Burchard of Mount Zion. West at bottom; Jerusalem central in theological geography.",
+        "uncertainty": "Catalogue checked; map image, original legend, precision and underlying manuscript tradition not independently examined.",
+        "rights": "Link only; item-specific reuse terms pending."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-610",
+        "title": "Four foreign ministers — Palestinian electoral participation",
+        "date": "2026-10-13",
+        "source": "Australian foreign minister official website",
+        "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/joint-statement-foreign-ministers-australia-canada-france-and-united-kingdom-postponement-palestinian-elections",
+        "classification": "Authenticated English-language joint policy statement",
+        "quote": "We acknowledge that significant challenges and impediments have affected the ability to conduct elections",
+        "language": "English (official published text)",
+        "summary": "Four governments regretted delay, called on PA to reconsider and urged Israel not to impede the vote.",
+        "uncertainty": "Diplomatic assessment, not an adjudication of causation; original negotiating drafts not audited."
+      },
+      {
+        "id": "QUOTE-611",
+        "title": "COGAT and Hamas — disputed commercial truck fee",
+        "date": "2026-10-19",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/israel-resume-commercial-shipments-gaza-after-hamas-fee-dispute-2026-10-19/",
+        "classification": "Attributed competing claims; underlying accounts unverified",
+        "quote": "",
+        "language": "English paraphrase; original statements not obtained",
+        "summary": "COGAT relayed merchant accounts of withdrawal of a 10,000-shekel charge; Hamas described the fee as voluntary. No verbatim quotation asserted.",
+        "uncertainty": "Original statements, payment records and direct merchant interviews outstanding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-652",
+        "title": "Security Council, 10230th meeting",
+        "date": "2026-09-28",
+        "publication_date": "2026-09-28",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1i/k1idc71j2y",
+        "classification": "Original institutional meeting catalogue",
+        "summary": "Includes Israeli and Palestinian peace activists Maoz Inon and Aziz Abu Sarah, UN briefing and statements from both sides.",
+        "duration": "02:27:12",
+        "language": "Original; Arabic, Chinese, English, French, Russian, Spanish channels",
+        "rights": "Link only; reproduction rights not confirmed.",
+        "uncertainty": "Production date and duration catalogued; upload timestamp and complete playback unverified."
+      },
+      {
+        "id": "AV-653",
+        "title": "President of the State of Palestine FULL REMARKS at U.N. General Assembly",
+        "date": "2026-09-24",
+        "publication_date": "2026-09-24",
+        "source": "C-SPAN",
+        "url": "https://www.youtube.com/watch?v=mu4pRcI-bU0",
+        "classification": "Broadcaster catalogue, alternate access to same UN speech",
+        "summary": "Abbas addresses assembly via pre-recorded video. Alternate copy is not independent evidence of speech contents.",
+        "duration": "Not established",
+        "language": "Speech language Arabic; track and translation unverified",
+        "rights": "Link only; reuse not confirmed.",
+        "uncertainty": "Catalogue only; full playback and transcript alignment pending."
+      },
+      {
+        "id": "AV-654",
+        "title": "Gazans face Israeli strikes despite ceasefire as peace deal stalls",
+        "date": "2026-10-08",
+        "publication_date": "2026-10-08",
+        "source": "BBC News",
+        "url": "https://www.youtube.com/watch?v=NJbdYqhqetk",
+        "classification": "Broadcaster catalogue",
+        "summary": "Anniversary reporting on ongoing hostilities, Israeli explanations and continued uncertainty.",
+        "duration": "Not established",
+        "language": "English catalogue; speech track unverified",
+        "rights": "Link only; reuse not confirmed.",
+        "uncertainty": "Publication date checked; event dates within package and full playback pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-961",
+        "title": "Palestinian elections: barriers versus democratic accountability",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "October 10 decree cites security and access barriers and national consultations; October 13 joint statement acknowledges impediments while urging elections and Israeli non-obstruction. Neither a new date nor external obstacles alone establish democratic renewal.",
+        "support": "https://www.elections.ps/Portals/0/Decree%20cancelling%20the%20legislative%20elections%202026_1.pdf",
+        "counterevidence": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/joint-statement-foreign-ministers-australia-canada-france-and-united-kingdom-postponement-palestinian-elections",
+        "uncertainty": "Gazette and Arabic original, election preparations and Israeli decisions need independent audit. AP report mentions Friday issuance while decree is dated Saturday."
+      },
+      {
+        "id": "CASE-962",
+        "title": "Commercial fees: alleged coercion versus voluntary contribution",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Reuters documents competing descriptions of a 10,000-shekel charge; COGAT says merchants reported withdrawal and Hamas says voluntary. Commercial goods and aid are distinct.",
+        "support": "https://www.reuters.com/world/middle-east/israel-resume-commercial-shipments-gaza-after-hamas-fee-dispute-2026-10-19/",
+        "counterevidence": "https://www.ochaopt.org/content/humanitarian-situation-report-22-october-2026",
+        "uncertainty": "No original merchant receipts or independent confirmation of accounts; report does not establish exact throughput or intent."
+      },
+      {
+        "id": "CASE-963",
+        "title": "Population transfer rhetoric versus actual policy and conduct",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Reuters reports ministerial emigration proposals and Netanyahu’s rejection of forced transfer. A proposal is evidence of rhetoric and possibly relevant to intent; it is not proof of implementation or consent.",
+        "support": "https://www.reuters.com/world/middle-east/netanyahu-partners-renew-calls-removal-gazans-israeli-election-nears-2026-09-04/",
+        "counterevidence": "https://president.ps/Eng/NewsPage/493161",
+        "uncertainty": "Original full speeches, administrative decisions, individual consent and conditions must be verified; legal assessment requires more than labels."
+      },
+      {
+        "id": "CASE-964",
+        "title": "Humanitarian access classifications: facilitation versus completion",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "OCHA map table reports 94 of 130 coordinated missions facilitated in September and 63 of 105 in October 1–27. Different period lengths and mission types preclude simple comparisons of total volume. See inherited MAP-208; source image visually inspected in this installment.",
+        "support": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_28_October_2026.pdf",
+        "counterevidence": "https://www.ochaopt.org/content/humanitarian-situation-report-22-october-2026",
+        "uncertainty": "OCHA defines impeded as accepted request but blocked/delayed on ground, possibly partially accomplished. No raw logs. Operational access areas do not establish sovereignty."
+      },
+      {
+        "id": "CASE-965",
+        "title": "Election result versus effective governing majority",
+        "classification": "Preliminary comparative case; no verdict",
+        "summary": "Fox election-day explainer distinguishes voting for parties from coalition formation. Reuters reported deadlock October 28. Neither largest party nor electoral forecast necessarily determines next government.",
+        "support": "https://www.foxnews.com/world/israel-heads-deeply-divided-election-oct-7-reckoning-looms-what-know",
+        "counterevidence": "https://www.reuters.com/world/middle-east/whats-stake-trump-israels-deadlocked-election-2026-10-28/",
+        "uncertainty": "Use official results and subsequent coalition confidence votes; later events beyond cutoff excluded."
+      }
+    ]
+  },
+  "newly_represented_dates": [
+    "2026-09-03",
+    "2026-09-06",
+    "2026-09-30",
+    "2026-10-11",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-19"
+  ],
+  "notes": [
+    "MAP-208 original OCHA October 28 map visual recheck, no duplicate record.",
+    "Both pages of English decree inspected; title has blank decree number.",
+    "No new CNN or NBC national source verified."
+  ]
+}
