@@ -3029,6 +3029,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I419-001",
+    "event_date": "2024-07-01",
+    "publication_date": "2024-07-01",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #185 | Gaza Strip",
+    "summary": "Reports the first shelter site for displaced people with disabilities, shortages and public-health concerns.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-185-gaza-strip",
+    "notes": "Institutional reporting; underlying counts and individual cases not independently audited.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I27-001",
     "event_date": "2024-07-02",
     "publication_date": "2024-07-02",
@@ -3055,6 +3068,32 @@
     "status": "Source page checked"
   },
   {
+    "id": "I419-002",
+    "event_date": "2024-07-04",
+    "publication_date": "2024-07-04",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Netanyahu authorizes negotiators to enter detailed talks for ceasefire deal with Hamas",
+    "summary": "CNN reports authorization to pursue more detailed mediated negotiations.",
+    "url": "https://kesq.com/news/national-world/cnn-world/2024/07/04/netanyahu-authorizes-negotiators-to-enter-detailed-talks-for-ceasefire-deal-with-hamas/",
+    "notes": "CNN syndication; unnamed source accounts attributed; no final agreement established.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-003",
+    "event_date": "2024-07-04",
+    "publication_date": "2024-07-04",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Biden speaks with Netanyahu on latest Hamas ceasefire proposal",
+    "summary": "Reports presidential call about negotiations and hostage releases.",
+    "url": "https://www.foxnews.com/world/biden-speaks-netanyahu-latest-hamas-ceasefire-proposal",
+    "notes": "Fox original byline; published and updated July 4.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I184-001",
     "event_date": "2024-07-05",
     "publication_date": "2024-07-05",
@@ -3066,6 +3105,19 @@
     "notes": "Verified channel metadata; playback and original attributed statement not checked.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-004",
+    "event_date": "2024-07-05",
+    "publication_date": "2024-07-05",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "UNRWA Situation Report #118 on the situation in the Gaza Strip and the West Bank, including East Jerusalem",
+    "summary": "Estimates up to 1.9 million internally displaced, including repeated displacement.",
+    "url": "https://www.unrwa.org/resources/reports/unrwa-situation-report-118-situation-gaza-strip-and-west-bank-including-east-jerusalem",
+    "notes": "Report covers July 2–3; publication date used.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I184-002",
@@ -3092,6 +3144,19 @@
     "notes": "Date is posting date; underlying evacuation occurred earlier in July. Playback unaudited.",
     "language": "English",
     "status": "Source metadata checked"
+  },
+  {
+    "id": "I419-005",
+    "event_date": "2024-07-08",
+    "publication_date": "2024-07-08",
+    "source": "Fox News (AP)",
+    "kind": "News article",
+    "title": "Destruction in Gaza likely pushed Hamas to soften cease-fire demands, officials say",
+    "summary": "Officials attributed changes in negotiating positions to military pressure; competing concerns persisted.",
+    "url": "https://www.foxnews.com/world/destruction-gaza-likely-pushed-hamas-soften-cease-fire-demands-officials-say.amp",
+    "notes": "AP syndication, not independent Fox reporting; causal explanation attributed, not established.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I184-003",
@@ -3157,6 +3222,32 @@
     "notes": "Single-page PDF screenshot checked; underlying datasets unverified.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-006",
+    "event_date": "2024-07-18",
+    "publication_date": "2024-07-18",
+    "source": "Knesset",
+    "kind": "Official statement",
+    "title": "Knesset Plenum votes in favor of declaration stating that parliament opposes the establishment of a Palestinian state",
+    "summary": "Official indexed statement records a 68–9 vote rejecting establishment of a Palestinian state west of the Jordan.",
+    "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press18724w.aspx",
+    "notes": "Official index says early Thursday; CNN describes Wednesday evening; exact timing not resolved. Direct page has no readable text.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-007",
+    "event_date": "2024-07-18",
+    "publication_date": "2024-07-18",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Israeli lawmakers vote overwhelmingly against Palestinian statehood, challenging US policy",
+    "summary": "CNN reports the parliamentary rejection and conflict with longstanding US two-state policy.",
+    "url": "https://kesq.com/news/national-world/cnn-world/2024/07/18/israeli-lawmakers-vote-overwhelmingly-against-palestinian-statehood-challenging-us-policy/",
+    "notes": "CNN syndicated July 18 article; uses Wednesday evening for vote, unlike Knesset catalogue. July 18 official date retained.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I184-005",
@@ -3248,6 +3339,45 @@
     "notes": "Verified publisher channel; metadata and description checked, not playback.",
     "language": "English",
     "status": "Source metadata checked"
+  },
+  {
+    "id": "I419-008",
+    "event_date": "2024-07-22",
+    "publication_date": "2024-07-22",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #194 | Gaza Strip",
+    "summary": "Reports designated humanitarian zone reduced from 58.9 to 50.2 square kilometres and health and water access constraints.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-194-gaza-strip",
+    "notes": "OCHA estimates; designation is not a guarantee of safety.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-009",
+    "event_date": "2024-07-23",
+    "publication_date": "2024-07-23",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "China brokers Palestinian unity deal, but doubts persist",
+    "summary": "Reports agreement among Palestinian factions to pursue reconciliation and interim governance; Israel rejected Hamas participation.",
+    "url": "https://www.reuters.com/world/hamas-fatah-meet-with-media-china-after-reconciliation-talks-2024-07-23/",
+    "notes": "Indexed Reuters dispatch; agreement does not establish implementation.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-010",
+    "event_date": "2024-07-23",
+    "publication_date": "2024-07-23",
+    "source": "China Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Palestinian Factions Sign Beijing Declaration on Ending Division and Strengthening Palestinian National Unity",
+    "summary": "Chinese ministry reports 14 factions signed declaration after reconciliation talks.",
+    "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202407/t20240723_11458790.html",
+    "notes": "Official host-government English readout; signed original text and implementation timetable not independently checked.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I27-009",
@@ -3406,6 +3536,32 @@
     "status": "Source metadata checked"
   },
   {
+    "id": "I419-011",
+    "event_date": "2024-07-26",
+    "publication_date": "2024-07-26",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #196 | Gaza Strip",
+    "summary": "Reports estimated displacement of more than 190,000 people over four days and reduced humanitarian cargo flows.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-196-gaza-strip",
+    "notes": "Humanitarian partner estimates; repeated movements not unique people.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-012",
+    "event_date": "2024-07-29",
+    "publication_date": "2024-07-29",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #197 | Gaza Strip",
+    "summary": "Reports repeated displacement, restricted food availability and efforts to prevent polio.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-197-gaza-strip",
+    "notes": "Published institutional update; no independent epidemiological audit.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I184-014",
     "event_date": "2024-07-31",
     "publication_date": "2024-08-22",
@@ -3497,6 +3653,32 @@
     "status": "Syndicated publisher page checked"
   },
   {
+    "id": "I419-013",
+    "event_date": "2024-08-07",
+    "publication_date": "2024-08-07",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "Palestine, Myanmar & other topics - Daily Press Briefing (7 August 2024)| United Nations",
+    "summary": "UN spokesperson describes humanitarian access and disease risks.",
+    "url": "https://www.youtube.com/watch?v=cFy8yPJY9H4",
+    "notes": "Official channel metadata; duration and playback not checked.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-014",
+    "event_date": "2024-08-12",
+    "publication_date": "2024-08-12",
+    "source": "OCHA",
+    "kind": "Map and report",
+    "title": "OCHA OPT: Gaza Humanitarian Access Snapshot July 2024",
+    "summary": "Monthly map and infographic reports 543 July movements and evacuation constraints; health-facility chart and prose disagree.",
+    "url": "https://www.ochaopt.org/sites/default/files/Humanitarian-access-August-2024.pdf",
+    "notes": "Created August 12; July retrospective snapshot despite August filename. Original PDF page visually checked. Distinct from existing period-end index.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I28-003",
     "event_date": "2024-08-13",
     "publication_date": "2024-08-13",
@@ -3547,6 +3729,19 @@
     "notes": "Target and proposed pauses, not completed vaccinations.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I419-015",
+    "event_date": "2024-08-16",
+    "publication_date": "2024-08-16",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "UNRWA Situation Report #128 on the situation in the Gaza Strip and the West Bank, including East Jerusalem",
+    "summary": "Reports continuing displacement and restrictions; approximately 84% of territory affected by evacuation orders by August 15, per OCHA.",
+    "url": "https://www.unrwa.org/resources/reports/unrwa-situation-report-128-situation-gaza-strip-and-west-bank-including-east-Jerusalem",
+    "notes": "Published August 16; underlying estimates attributed.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I185-004",
@@ -3666,6 +3861,71 @@
     "status": "Source page checked"
   },
   {
+    "id": "I419-016",
+    "event_date": "2024-08-23",
+    "publication_date": "2024-08-23",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Baby paralysed in Gaza's first case of type 2 polio for 25 years, WHO says",
+    "summary": "WHO confirmed a case in an infant; preparations for vaccination continued.",
+    "url": "https://www.reuters.com/world/middle-east/baby-paralysed-gazas-first-case-type-2-polio-25-years-who-says-2024-08-23/",
+    "notes": "Indexed wire report; WHO confirmation distinct from earlier health ministry notification.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-017",
+    "event_date": "2024-08-23",
+    "publication_date": "2024-08-23",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #208 - Gaza Strip",
+    "summary": "Reports displacement-site disruption and rising diagnosed malnutrition.",
+    "url": "https://www.un.org/unispal/en/document/ocha-sitrep-208-gaza-strip-23aug24",
+    "notes": "Institutional republication; diagnoses do not directly measure population prevalence.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-018",
+    "event_date": "2024-08-23",
+    "publication_date": "2024-08-23",
+    "source": "BBC News",
+    "kind": "Video catalogue",
+    "title": "Baby contracts Gaza's first case of polio in 25 years | BBC News",
+    "summary": "BBC reports WHO confirmation and planned vaccination.",
+    "url": "https://www.youtube.com/watch?v=o1AcVf-rZY8",
+    "notes": "Original channel metadata; playback and duration not verified.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-019",
+    "event_date": "2024-08-26",
+    "publication_date": "2024-08-26",
+    "source": "CNN",
+    "kind": "News article",
+    "title": "Progress made in Gaza ceasefire talks but still work to do on ‘final details,’ US official says",
+    "summary": "Reports qualified optimism from an unnamed US official following Cairo talks.",
+    "url": "https://krdo.com/politics/cnn-us-politics/2024/08/26/progress-made-in-gaza-ceasefire-talks-but-still-work-to-do-on-final-details-us-official-says/",
+    "notes": "CNN syndication; anonymous account is attributed, not a signed agreement.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-020",
+    "event_date": "2024-08-26",
+    "publication_date": "2024-08-26",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #209 | Gaza Strip",
+    "summary": "Reports repeated evacuation orders and interruptions to immunization.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-209-gaza-strip",
+    "notes": "Institutional reporting; geographic and population denominators are estimates.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I28-008",
     "event_date": "2024-08-27",
     "publication_date": "2024-08-27",
@@ -3744,6 +4004,45 @@
     "status": "Source page checked"
   },
   {
+    "id": "I419-021",
+    "event_date": "2024-08-28",
+    "publication_date": "2024-08-28",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Top Story with Tom Llamas - Aug. 28 | NBC News NOW",
+    "summary": "Program catalogue includes coverage of major West Bank operations.",
+    "url": "https://www.youtube.com/watch?v=S10v75ltDZM",
+    "notes": "Original verified channel; catalogue only, not playback or exact broadcast headline.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-022",
+    "event_date": "2024-08-28",
+    "publication_date": "2024-08-28",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "IDF launches major West Bank operation overnight",
+    "summary": "Correspondent Trey Yingst reports on the Israeli operation.",
+    "url": "https://www.foxnews.com/video/6361141738112",
+    "notes": "Publisher catalogue gives 1:46; actual playback and underlying assertions unverified.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-023",
+    "event_date": "2024-08-28",
+    "publication_date": "2024-08-28",
+    "source": "ABC News",
+    "kind": "Live update",
+    "title": "US announces new sanctions targeting West Bank extremism",
+    "summary": "ABC live blog reports US sanctions on Hashomer Yosh and Yitzhak Levi Filant, citing State Department allegations.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-war-hamas-hezbollah?entryId=113214553&id=113143251",
+    "notes": "National US ABC live blog entry at 11:35 EDT; URL is shared live blog. Sanctions are administrative action, not conviction.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I185-010",
     "event_date": "2024-08-29",
     "publication_date": "2024-08-29",
@@ -3794,6 +4093,32 @@
     "notes": "Catalogue duration 2:36; expired download; shotlist English, playback not verified.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-024",
+    "event_date": "2024-08-30",
+    "publication_date": "2024-08-30",
+    "source": "OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #211 | Gaza Strip",
+    "summary": "Reports continued aid access obstacles, attacks affecting humanitarian staff and permission to return to certain evacuated areas.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-211-gaza-strip",
+    "notes": "Institutional report; individual incident attribution requires further evidence.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I419-025",
+    "event_date": "2024-08-30",
+    "publication_date": "2024-08-30",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Israel's military operation in the occupied West Bank enters its third day",
+    "summary": "NBC catalogue identifies police-provided footage and aftermath reporting.",
+    "url": "https://www.youtube.com/watch?v=11jWqw28KEc",
+    "notes": "Original channel; footage provenance attributed; playback unverified.",
+    "language": "English published text or catalogue",
+    "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I185-012",
