@@ -6084,6 +6084,19 @@
     "status": "Catalogue and indexed PDF excerpt checked"
   },
   {
+    "id": "I426-001",
+    "event_date": "2025-09-04",
+    "publication_date": "2025-09-04",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Humanitarian Situation Update #319 | Gaza Strip",
+    "summary": "OCHA relayed the ICRC warning that mass evacuation could not safely occur under prevailing conditions.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-319-gaza-strip",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I41-001",
     "event_date": "2025-09-05",
     "publication_date": "2025-09-05",
@@ -6175,6 +6188,19 @@
     "status": "PDF page 1 visually checked"
   },
   {
+    "id": "I426-002",
+    "event_date": "2025-09-10",
+    "publication_date": "2025-09-10",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Humanitarian Situation Update #321 | Gaza Strip",
+    "summary": "OCHA documented displacement orders and severe constraints on access to necessities.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-321-gaza-strip",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I200-003",
     "event_date": "2025-09-12",
     "publication_date": "2025-09-12",
@@ -6212,6 +6238,32 @@
     "notes": "Agency account includes conflicting local and military claims; Arabic version listed, not audited.",
     "language": "English",
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
+  },
+  {
+    "id": "I426-003",
+    "event_date": "2025-09-12",
+    "publication_date": "2025-09-12",
+    "source": "United Nations Digital Library",
+    "kind": "Official vote record",
+    "title": "Endorsement of the New York Declaration — recorded vote",
+    "summary": "Official roll call: 142 in favour, 10 against, 12 abstentions and 29 non-voting.",
+    "url": "https://digitallibrary.un.org/record/4088074",
+    "notes": "Companion to existing decision record, not independent corroboration.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-004",
+    "event_date": "2025-09-12",
+    "publication_date": "2025-09-12",
+    "source": "United Nations",
+    "kind": "Audiovisual catalogue",
+    "title": "General Assembly: 2nd plenary meeting, 80th session",
+    "summary": "Meeting recording catalogue and automated transcript provide context for explanations of vote.",
+    "url": "https://transcripts.un.org/en/ga/80/2",
+    "notes": "ASR transcript explicitly unofficial; playback not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I200-004",
@@ -6396,6 +6448,32 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
+    "id": "I426-005",
+    "event_date": "2025-09-22",
+    "publication_date": "2025-09-22",
+    "source": "Reuters",
+    "kind": "News report",
+    "title": "World leaders rally behind Palestinian statehood at UN, defying US and Israel",
+    "summary": "Reuters documented recognition announcements, proposed PA reforms and Israeli and US opposition.",
+    "url": "https://www.reuters.com/world/americas/world-summit-meet-two-state-solution-support-grows-palestinian-state-2025-09-22/",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-006",
+    "event_date": "2025-09-23",
+    "publication_date": "2025-09-23",
+    "source": "United Nations",
+    "kind": "Institutional meeting summary",
+    "title": "Security Council Debates Gaza Crisis as UN Chief Sees ‘Glimmer of Hope’ in Two-State Momentum",
+    "summary": "Secretary-General called for cessation of hostilities, hostage release and humanitarian access.",
+    "url": "https://www.un.org/unispal/document/security-council-press-release-23sep25/",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I41-018",
     "event_date": "2025-09-25",
     "publication_date": "2025-09-25",
@@ -6420,6 +6498,32 @@
     "notes": "Official meeting summary, not full verbatim transcript; claims attributed.",
     "language": "English",
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
+  },
+  {
+    "id": "I426-007",
+    "event_date": "2025-09-25",
+    "publication_date": "2025-09-25",
+    "source": "UNSCO",
+    "kind": "Institutional report",
+    "title": "Note on the Occasion of the Ministerial Meeting of the Ad Hoc Liaison Committee (AHLC)",
+    "summary": "UNSCO reviewed the earlier ceasefire, humanitarian conditions and the West Bank crisis.",
+    "url": "https://www.un.org/unispal/en/document/ahlc-note-25sep25",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-008",
+    "event_date": "2025-09-25",
+    "publication_date": "2025-09-25",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Humanitarian Situation Update #326 | Gaza Strip",
+    "summary": "OCHA reported shelter overcrowding and loss of health services in northern Gaza.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-326-gaza-strip",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I41-020",
@@ -6591,6 +6695,19 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
+    "id": "I426-009",
+    "event_date": "2025-10-08",
+    "publication_date": "2025-10-08",
+    "source": "Fox News",
+    "kind": "News report",
+    "title": "Hamas accepts Trump peace plan ending 2 years of war in Gaza, returning hostages",
+    "summary": "Fox reported the agreement to the first phase; the broader plan was not thereby fully implemented.",
+    "url": "https://www.foxnews.com/world/hamas-accepts-trump-peace-plan-ending-2-years-war-gaza-returning-hostages/",
+    "notes": "Headline is broader than described first-phase agreement; claims attributed.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I42-003",
     "event_date": "2025-10-09",
     "publication_date": "2025-10-09",
@@ -6641,6 +6758,32 @@
     "notes": "Official verified channel metadata; playback pending.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
+    "id": "I426-010",
+    "event_date": "2025-10-10",
+    "publication_date": "2025-10-10",
+    "source": "ABC News",
+    "kind": "News report",
+    "title": "What aid organizations say is needed in Gaza amid Israel-Hamas ceasefire plan",
+    "summary": "Aid agencies described readiness and outstanding needs.",
+    "url": "https://abcnews.com/International/aid-organizations-needed-gaza-amid-israel-hamas-ceasefire/story?id=126359454",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-011",
+    "event_date": "2025-10-10",
+    "publication_date": "2025-10-10",
+    "source": "ABC News",
+    "kind": "Analysis",
+    "title": "After a breakthrough, long-term challenges remain for lasting peace in Gaza: ANALYSIS",
+    "summary": "Analysis distinguished initial exchange and withdrawal from later governance and reconstruction.",
+    "url": "https://www-cdn.abcnews.com/International/after-breakthrough-long-term-challenges-remain-lasting-peace/story?id=126403259",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I201-001",
@@ -6786,6 +6929,19 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
+    "id": "I426-012",
+    "event_date": "2025-10-15",
+    "publication_date": "2025-10-15",
+    "source": "ABC News",
+    "kind": "News report",
+    "title": "Humanitarian workers detail challenges getting aid into Gaza despite ceasefire",
+    "summary": "Humanitarian workers described restrictions and damaged infrastructure impeding distribution.",
+    "url": "https://abcnews.com/Health/humanitarian-workers-detail-challenges-aid-gaza-despite-ceasefire/story?id=126524019",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I42-014",
     "event_date": "2025-10-16",
     "publication_date": "2025-10-16",
@@ -6838,6 +6994,45 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
+    "id": "I426-013",
+    "event_date": "2025-10-19",
+    "publication_date": "2025-10-19",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel and Hamas trade accusations of ceasefire violations",
+    "summary": "Broadcast catalogue describes competing accusations amid renewed fighting.",
+    "url": "https://www.youtube.com/watch?v=lUS0gdFquZs",
+    "notes": "Verified channel and upload date; no playback audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-014",
+    "event_date": "2025-10-19",
+    "publication_date": "2025-10-19",
+    "source": "AP (ABC7 syndication)",
+    "kind": "News report",
+    "title": "Renewed fighting tests Gaza ceasefire and Israel briefly halts aid",
+    "summary": "AP reported renewed fighting, an Israeli announcement of resumed enforcement and an anonymously sourced expectation that aid would restart.",
+    "url": "https://abc7.com/amp/post/israel-strikes-gaza-says-hamas-attacked-ceasefire-line/18038173/",
+    "notes": "AP byline; not independent ABC national reporting.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-015",
+    "event_date": "2025-10-20",
+    "publication_date": "2025-10-20",
+    "source": "ABC News",
+    "kind": "News report",
+    "title": "Witkoff, Kushner in Israel to shore up shaky Trump-brokered ceasefire",
+    "summary": "US negotiators arrived to support implementation.",
+    "url": "https://ingest.abcnews.com/International/witkoff-kushner-israel-shore-shaky-trump-brokered-ceasefire/story?id=126685086",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I42-018",
     "event_date": "2025-10-21",
     "publication_date": "2025-10-21",
@@ -6875,6 +7070,19 @@
     "notes": "Descriptive program label; indexed rush transcript, not independently checked against audio.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
+    "id": "I426-016",
+    "event_date": "2025-10-21",
+    "publication_date": "2025-10-21",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 1",
+    "summary": "Reported food parcels distributed to over 30,000 households since October 13.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-1",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I201-005",
@@ -6929,6 +7137,45 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
+    "id": "I426-017",
+    "event_date": "2025-10-22",
+    "publication_date": "2025-10-22",
+    "source": "UN OCHA",
+    "kind": "Map and statistical report",
+    "title": "Reported Impact Snapshot | Gaza Strip — 22 October 2025",
+    "summary": "The original infographic depicts humanitarian conditions, access and military presence; measures cover different dates.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_22_October_2025_0.pdf",
+    "notes": "Page 1 visually inspected; no underlying raw-data audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-018",
+    "event_date": "2025-10-22",
+    "publication_date": "2025-10-22",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 2",
+    "summary": "WHO facilitated evacuation of 41 critical patients and 145 companions; WFP bakery repairs reported.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-2",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-019",
+    "event_date": "2025-10-23",
+    "publication_date": "2025-10-23",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Humanitarian Situation Update #334 | Gaza Strip",
+    "summary": "WHO estimated mental-health treatment needs exceeding one million; shelters remained inadequate.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-334-gaza-strip",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I201-008",
     "event_date": "2025-10-26",
     "publication_date": "2025-10-26",
@@ -6940,6 +7187,32 @@
     "notes": "Agency interpretation; refer to original ICJ text for operative provisions.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I426-020",
+    "event_date": "2025-10-26",
+    "publication_date": "2025-10-26",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 5",
+    "summary": "Reported 110,000 households reached with food parcels since October 13; medical evacuations continued.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-5",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-021",
+    "event_date": "2025-10-27",
+    "publication_date": "2025-10-27",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 6",
+    "summary": "Reported expanded water distribution in northern Gaza, with continuing cargo delays.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-6",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I42-022",
@@ -6966,6 +7239,19 @@
     "notes": "Official channel metadata; playback pending.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
+    "id": "I426-022",
+    "event_date": "2025-10-28",
+    "publication_date": "2025-10-28",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Netanyahu orders ‘powerful’ strikes on Gaza, claiming Hamas violated ceasefire",
+    "summary": "Broadcaster catalogue describes reported violation and Israeli military response.",
+    "url": "https://www.foxnews.com/video/6384199131112",
+    "notes": "Catalogue date and duration 1:43; no playback verification.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I201-009",
@@ -7031,6 +7317,45 @@
     "notes": "Preliminary agency data excludes bilateral and commercial supplies.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
+    "id": "I426-023",
+    "event_date": "2025-10-30",
+    "publication_date": "2025-10-30",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Humanitarian Situation Update #336 | Gaza Strip",
+    "summary": "UN mechanism reported decline in cargo interceptions from 80% before ceasefire to 5% after; continuing shelter and medical constraints.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-336-gaza-strip",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-024",
+    "event_date": "2025-10-30",
+    "publication_date": "2025-10-30",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 9",
+    "summary": "Reported 629,150 movements since October 10 and expanded food distribution.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-9",
+    "notes": "Movement counts are not unique people or permanent resettlement.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I426-025",
+    "event_date": "2025-10-31",
+    "publication_date": "2025-10-31",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Gaza Humanitarian Response | Situation Report No. 10",
+    "summary": "Reported increased cooked meal production in Gaza city and continuing unmet evacuation needs.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-10",
+    "notes": "Source text checked; underlying evidence not independently audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I43-001",
