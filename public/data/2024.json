@@ -884,6 +884,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I417-001",
+    "event_date": "2024-03-02",
+    "publication_date": "2024-03-02",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "US makes first aid drop in Gaza as President Biden confirms 'sustained effort'",
+    "summary": "Fox reported the first US airdrop of food assistance and an administration commitment to continued deliveries.",
+    "url": "https://www.foxnews.com/politics/biden-confirms-plans-airdrop-aid-gaza-stampede-kills-100",
+    "notes": "Delivery volume is not proof of receipt by intended households.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I180-001",
     "event_date": "2024-03-04",
     "publication_date": "2024-03-04",
@@ -910,6 +923,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I417-002",
+    "event_date": "2024-03-04",
+    "publication_date": "2024-03-04",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Hamas, mediators press on with Gaza truce talks in Israelis’ absence",
+    "summary": "Mediators continued negotiations in Cairo without an Israeli delegation; dispute persisted over temporary versus permanent cessation.",
+    "url": "https://www.reuters.com/world/middle-east/hamas-says-it-presses-with-gaza-truce-talks-without-israelis-2024-03-04/",
+    "notes": "Proposed exchange terms were reported, not agreed.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-003",
+    "event_date": "2024-03-05",
+    "publication_date": "2024-03-05",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Israel-Hamas truce talks stall as war in Gaza grinds on",
+    "summary": "ABC reported no breakthrough in Cairo, citing a Hamas official and Egyptian state media.",
+    "url": "https://abcnews.com/amp/International/israel-hamas-talks-cease-fire-hostage-deal-gaza-war/story?id=107801137",
+    "notes": "Attribution preserved; not evidence that a complete agreement had been rejected by both sides.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I180-003",
     "event_date": "2024-03-06",
     "publication_date": "2024-03-28",
@@ -934,6 +973,58 @@
     "notes": "Verified NBC channel posting date and description; no playback audit.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I417-004",
+    "event_date": "2024-03-09",
+    "publication_date": "2024-03-09",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Gaza humanitarian aid port likely to take approximately two months, 1,000 US troops to build: Pentagon",
+    "summary": "Fox reported Pentagon forecasts for the proposed temporary maritime aid infrastructure.",
+    "url": "https://www.foxnews.com/world/gaza-humanitarian-aid-port-likely-take-approximately-two-months-1000-us-troops-build-pentagon",
+    "notes": "Report date indexed; Pentagon briefing March 8. Forecast rather than completed capacity.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-005",
+    "event_date": "2024-03-11",
+    "publication_date": "2024-03-11",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #136",
+    "summary": "OCHA reported severe humanitarian constraints and WHO deliveries of trauma supplies and fuel to northern hospitals.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-136",
+    "notes": "Reporting-date index; agency observations and reported claims distinguished.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-006",
+    "event_date": "2024-03-12",
+    "publication_date": "2024-03-12",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #137",
+    "summary": "OCHA reported a WHO-led delivery of fuel and medical aid and evacuation of vulnerable children the previous day.",
+    "url": "https://www.un.org/unispal/en/document/hostilities-in-the-gaza-strip-and-israel-flash-update-137-ocha-situation-report",
+    "notes": "Reporting-date index; supply quantities are not patient outcome measures.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-007",
+    "event_date": "2024-03-13",
+    "publication_date": "2024-03-13",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Blinken says ‘criminal gangs' and ‘ordinary civilians’ looting humanitarian aid in Gaza, doesn't mention Hamas",
+    "summary": "Fox reported Blinken describing lawlessness and desperate civilians as obstacles to aid distribution.",
+    "url": "https://www.foxnews.com/world/blinken-says-criminal-gangs-ordinary-civilians-looting-humanitarian-aid-gaza-doesnt-mention-hamas",
+    "notes": "Headline characterization does not establish that Hamas was uninvolved in diversion.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I23-003",
@@ -975,6 +1066,45 @@
     "status": "Source page checked"
   },
   {
+    "id": "I417-008",
+    "event_date": "2024-03-14",
+    "publication_date": "2024-03-14",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Gaza aid from US, others falling short as critics say better and cheaper ways: Nobody 'knows what's going on'",
+    "summary": "Fox examined shortcomings of delivery by air and sea and barriers to distribution on land.",
+    "url": "https://www.foxnews.com/world/gaza-aid-us-others-falling-short-critics-say-better-cheaper-ways-nobody-knows-whats-going-on.amp",
+    "notes": "Interviews and claims of inadequate distribution attributed; no comprehensive delivery audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-009",
+    "event_date": "2024-03-15",
+    "publication_date": "2024-03-15",
+    "source": "Fox News / Reuters",
+    "kind": "News article",
+    "title": "Gaza Strip receives nearly 200 tons of food and supplies, UN describes 'huge obstacles' to getting relief",
+    "summary": "Reuters reported arrival of a maritime food shipment organized by World Central Kitchen.",
+    "url": "https://www.foxnews.com/world/gaza-strip-receives-nearly-200-tons-food-supplies-un-describes-huge-obstacles-getting-relief",
+    "notes": "Fox-hosted Reuters, not independent Fox reporting; arrival not proof of distribution.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-010",
+    "event_date": "2024-03-15",
+    "publication_date": "2024-03-15",
+    "source": "CNN",
+    "kind": "News article",
+    "title": "First aid ship reaches Gaza amid new efforts to step up relief to besieged enclave",
+    "summary": "CNN reported the arrival of food aid by sea and relief agencies’ warnings that maritime and air routes could not replace land delivery.",
+    "url": "https://kioncentralcoast.com/news/national-world/cnn-world/2024/03/15/first-aid-ship-reaches-gaza-amid-new-efforts-to-step-up-relief-to-besieged-enclave/",
+    "notes": "CNN Newsource syndication; source page and byline checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I23-006",
     "event_date": "2024-03-18",
     "publication_date": "2024-03-18",
@@ -999,6 +1129,32 @@
     "notes": "Official shotlist and catalog date checked; download marked expired, no playback audit.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I417-011",
+    "event_date": "2024-03-18",
+    "publication_date": "2024-03-18",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #141",
+    "summary": "OCHA relayed IPC projections of severe food insecurity and reports of worsening child malnutrition.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-141",
+    "notes": "Projection must not be confused with contemporaneous area famine classification.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-012",
+    "event_date": "2024-03-21",
+    "publication_date": "2024-03-21",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | OCHA Flash Update #144",
+    "summary": "OCHA reported a temporary Israeli Supreme Court injunction against returning a group of patients to Gaza and quoted Oxfam concerns about restrictions on goods.",
+    "url": "https://www.un.org/unispal/en/document/flash-update-ocha-21mar24",
+    "notes": "Oxfam allegation separately attributed; full court order not obtained.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I180-004",
@@ -1183,6 +1339,32 @@
     "status": "Source page checked"
   },
   {
+    "id": "I417-013",
+    "event_date": "2024-03-28",
+    "publication_date": "2024-03-28",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Palestinian PM Mustafa forms cabinet, calls for immediate ceasefire in Gaza",
+    "summary": "Mustafa formed a cabinet and set out ceasefire and reconstruction priorities.",
+    "url": "https://www.reuters.com/world/middle-east/palestinian-pm-mustafa-forms-new-cabinet-serve-foreign-minister-too-2024-03-28/",
+    "notes": "Formation is not a new electoral mandate or effective authority in Gaza.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-014",
+    "event_date": "2024-03-30",
+    "publication_date": "2024-03-30",
+    "source": "Deutsche Welle",
+    "kind": "News article",
+    "title": "Israel: Thousands protest Netanyahu’s handling of Gaza war",
+    "summary": "DW reported Israeli demonstrations calling for elections and release of hostages.",
+    "url": "https://amp.dw.com/en/israel-thousands-protest-netanyahus-handling-of-gaza-war/a-68706121",
+    "notes": "Demonstrations do not measure representative public opinion.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I180-011",
     "event_date": "2024-03-31",
     "publication_date": "2024-04-06",
@@ -1194,6 +1376,32 @@
     "notes": "Reporting period ends March 31; map created April 5, UN publication April 6. February denominator revised from 224 to 189; reconcile underlying data.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-015",
+    "event_date": "2024-03-31",
+    "publication_date": "2024-03-31",
+    "source": "WAFA",
+    "kind": "Official news agency report",
+    "title": "Nineteenth government \"sworn-in\" before President Mahmoud Abbas",
+    "summary": "Palestinian government under Mohammed Mustafa sworn in before Abbas.",
+    "url": "https://english.wafa.ps/Pages/Details/142886",
+    "notes": "State news agency; Abbas’s stated territorial mandate is not evidence of effective control.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-016",
+    "event_date": "2024-04-01",
+    "publication_date": "2024-04-02",
+    "source": "CNN",
+    "kind": "News article",
+    "title": "Foreign nationals among food aid workers killed in Israeli attack, as Netanyahu calls strike ‘unintentional’",
+    "summary": "CNN reported Israeli responsibility for the fatal strike on World Central Kitchen personnel and Netanyahu’s statement denying intent.",
+    "url": "https://kesq.com/news/national-world/cnn-world/2024/04/02/five-workers-with-world-central-kitchen-killed-in-israeli-attack-in-gaza-group-says/",
+    "notes": "CNN Newsource; page shows April 1 initial timestamp and April 2 publication. Underlying responsibility corroborated by April 5 IDF findings.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I24-001",
@@ -1259,6 +1467,19 @@
     "notes": "Publisher title and posting date checked; playback unaudited.",
     "language": "English",
     "status": "Source metadata checked"
+  },
+  {
+    "id": "I417-017",
+    "event_date": "2024-04-03",
+    "publication_date": "2024-04-03",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #149",
+    "summary": "OCHA reported the loss of Al-Shifa Hospital functionality and concerns about aid worker safety and West Bank settler violence.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-149",
+    "notes": "Reporting-date index; medical claims attributed to WHO.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I181-001",
@@ -1339,6 +1560,71 @@
     "status": "Source page checked"
   },
   {
+    "id": "I417-018",
+    "event_date": "2024-04-05",
+    "publication_date": "2024-04-05",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Israel's military dismisses 2 senior officers over killing of Gaza aid workers",
+    "summary": "NBC catalogue describes dismissals and reprimands after the Israeli military inquiry into the WCK incident.",
+    "url": "https://www.youtube.com/watch?v=PQ-36GfrU4M",
+    "notes": "Verified original broadcaster catalogue and upload date; no playback or duration verified.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-019",
+    "event_date": "2024-04-05",
+    "publication_date": "2024-04-05",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "IDF: Strike that killed World Central Kitchen workers was 'serious failure due to a mistaken identification'",
+    "summary": "Fox reported the IDF’s admission of serious errors and its disciplinary actions.",
+    "url": "https://www.foxnews.com/world/idf-strike-killed-world-central-kitchen-workers-serious-failure-mistaken-identification",
+    "notes": "Institutional findings not independent criminal adjudication.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-020",
+    "event_date": "2024-04-07",
+    "publication_date": "2024-04-07",
+    "source": "CNN",
+    "kind": "News article",
+    "title": "Israeli military says it has withdrawn its forces from Khan Younis after months of fighting",
+    "summary": "CNN reported the announced withdrawal from Khan Younis, while Israeli forces remained elsewhere in Gaza.",
+    "url": "https://abc7news.com/post/israel-pulls-out-of-gaza-strip-khan-younis-hamas-war/14631501/",
+    "notes": "CNNWire via ABC affiliate; not national ABC News. No claim of complete withdrawal.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-021",
+    "event_date": "2024-04-12",
+    "publication_date": "2024-04-12",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Poland calls aid worker's killing in Gaza a murder, wants further investigation",
+    "summary": "AP reported Polish prosecutors’ classification of the death and Poland’s call for further investigation.",
+    "url": "https://www.foxnews.com/world/poland-calls-aid-workers-killing-gaza-murder-wants-further-investigation",
+    "notes": "Fox-hosted AP; prosecutorial classification and political statements are not verdicts.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-022",
+    "event_date": "2024-04-12",
+    "publication_date": "2024-04-12",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #152",
+    "summary": "OCHA reported widespread damage to Khan Younis and preliminary results documenting 114 new West Bank movement obstacles since October 7.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-152",
+    "notes": "Report date; survey preliminary; new closures distinguished from altered existing obstacles.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I181-004",
     "event_date": "2024-04-13",
     "publication_date": "2024-04-13",
@@ -1404,6 +1690,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I417-023",
+    "event_date": "2024-04-17",
+    "publication_date": "2024-04-17",
+    "source": "OCHA",
+    "kind": "Humanitarian report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #154",
+    "summary": "OCHA described a $2.8 billion appeal for humanitarian needs through December and constraints on medical access.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-154",
+    "notes": "Appeal amount is requested funding, not money received or distributed.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I181-007",
     "event_date": "2024-04-18",
     "publication_date": "2024-04-18",
@@ -1454,6 +1753,19 @@
     "notes": "Editorial shortened title; report dated April 23; event April 18. Admission recommendation, not a vote by the General Assembly.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I417-024",
+    "event_date": "2024-04-18",
+    "publication_date": "2024-04-19",
+    "source": "United Nations",
+    "kind": "Official news report",
+    "title": "US vetoes Palestine’s request for full UN membership",
+    "summary": "The Council voted 12 in favour, one against and two abstentions; the US veto prevented recommendation of full membership.",
+    "url": "https://palestine.un.org/en/266456-us-vetoes-palestine%E2%80%99s-request-full-un-membership",
+    "notes": "UN republication dated April 19; event April 18. Same vote as existing records, supplemental institutional account.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I24-012",
@@ -1584,6 +1896,19 @@
     "notes": "Reporting cutoff April 30; published May 10. Map depicts May 10 conditions, not April 30.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I417-025",
+    "event_date": "2024-04-30",
+    "publication_date": "2024-08-09",
+    "source": "International Court of Justice",
+    "kind": "Retrospective official report",
+    "title": "Nicaragua v. Germany — order on request for provisional measures (descriptive label)",
+    "summary": "ICJ annual report records the April 30 refusal of provisional measures by 15 votes to one.",
+    "url": "https://www.un.org/unispal/en/document/annual-report-of-the-icj-09aug24",
+    "notes": "Retrospective institutional report August 9; April ruling not a determination of merits. Direct order PDF retrieval failed; indexed operative text checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I182-001",
