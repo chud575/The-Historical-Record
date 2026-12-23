@@ -4459,6 +4459,71 @@
     "status": "Source text or catalogue checked"
   },
   {
+    "id": "I425-001",
+    "event_date": "2025-07-01",
+    "publication_date": "2025-07-01",
+    "source": "Reuters (syndicated)",
+    "kind": "News report",
+    "title": "Trump urges Hamas to accept final proposal for 60-day Gaza ceasefire",
+    "summary": "Trump said Israel accepted conditions for a proposed temporary truce; Hamas had not yet accepted a final agreement.",
+    "url": "https://www.investing.com/news/world-news/trump-to-discuss-gaza-iran-with-netanyahu-at-monday-meeting-4119625",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-002",
+    "event_date": "2025-07-02",
+    "publication_date": "2025-07-02",
+    "source": "Reuters (syndicated)",
+    "kind": "News report",
+    "title": "Hamas studies Gaza ceasefire proposal labelled final by Trump",
+    "summary": "Hamas said it was studying the proposal and demanded withdrawal; Netanyahu reiterated opposition to Hamas remaining in power.",
+    "url": "https://www.investing.com/news/world-news/trumps-ceasefire-statement-raises-hopes-in-gaza-as-israel-presses-on-with-attacks-4120578",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-003",
+    "event_date": "2025-07-03",
+    "publication_date": "2025-07-03",
+    "source": "Reuters (syndicated)",
+    "kind": "Attributed report",
+    "title": "US-backed 60-day Gaza ceasefire envisages gradual return of hostages, official says",
+    "summary": "An unnamed official described phased hostage releases, partial withdrawals and negotiations on ending the war. Text of proposal not obtained.",
+    "url": "https://www.investing.com/news/world-news/usbacked-60day-gaza-ceasefire-envisages-gradual-return-of-hostages-official-says-4123005",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-004",
+    "event_date": "2025-07-04",
+    "publication_date": "2025-07-04",
+    "source": "Reuters (syndicated)",
+    "kind": "News report",
+    "title": "Hamas says it responds to Gaza ceasefire proposal in a positive spirit",
+    "summary": "Hamas expressed readiness to negotiate implementation; this did not establish acceptance of all terms.",
+    "url": "https://www.investing.com/news/world-news/israeli-military-kills-15-in-gaza-as-trump-waits-for-hamas-response-to-ceasefire-proposal-4123424",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-005",
+    "event_date": "2025-07-06",
+    "publication_date": "2025-07-06",
+    "source": "Reuters",
+    "kind": "Attributed report",
+    "title": "First indirect Hamas-Israel ceasefire talks ended inconclusively, Palestinian sources say",
+    "summary": "Palestinian sources described an inconclusive opening round; Netanyahu said his negotiators had instructions to secure a truce on terms acceptable to Israel.",
+    "url": "https://www.reuters.com/world/middle-east/first-session-indirect-hamas-israel-ceasefire-talks-ended-inconclusively-2025-07-06/",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I39-001",
     "event_date": "2025-07-07",
     "publication_date": "2025-07-07",
@@ -4589,6 +4654,97 @@
     "status": "Publisher metadata / description checked"
   },
   {
+    "id": "I425-006",
+    "event_date": "2025-07-12",
+    "publication_date": "2025-07-12",
+    "source": "Reuters",
+    "kind": "Attributed report",
+    "title": "Gaza truce talks faltering over withdrawal; 17 reported killed in latest shooting near aid",
+    "summary": "Sources reported disagreement over the extent of withdrawal. Accounts of violence near aid distribution differed; incident-level evidence remains pending.",
+    "url": "https://www.reuters.com/world/middle-east/gaza-truce-talks-faltering-over-withdrawal-palestinian-israeli-sources-say-2025-07-12/",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-007",
+    "event_date": "2025-07-13",
+    "publication_date": "2025-07-13",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Gaza violence escalates with ceasefire talks on verge of collapse",
+    "summary": "Original channel description cites a senior Hamas official on stalled talks and reports civilian deaths. Not independently played.",
+    "url": "https://www.youtube.com/watch?v=3F8v6LB_BEE",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-008",
+    "event_date": "2025-07-16",
+    "publication_date": "2025-07-16",
+    "source": "UN OCHA",
+    "kind": "Official report",
+    "title": "Humanitarian Situation Update #306 | Gaza Strip",
+    "summary": "OCHA described critical fuel scarcity and risks to hospitals, ambulances, water, sanitation and kitchens.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-306-gaza-strip",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-009",
+    "event_date": "2025-07-16",
+    "publication_date": "2025-07-16",
+    "source": "UN OCHA",
+    "kind": "Official transcript",
+    "title": "Tom Fletcher — briefing to the Security Council on the humanitarian situation on the Middle East",
+    "summary": "Fletcher reported 1,633 trucks reaching crossings from roughly 2,600 submitted, and 17 of 36 hospitals partially functional. He also noted reports of Hamas attacks on aid workers.",
+    "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-humanitarian-situation-middle-east-16-july-2025-enarhe",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-010",
+    "event_date": "2025-07-17",
+    "publication_date": "2025-07-17",
+    "source": "ABC News",
+    "kind": "News report",
+    "title": "Israel says it deeply regrets strike on Catholic church in Gaza that killed 3",
+    "summary": "The parish and Vatican reported fatalities and injuries; Israel acknowledged the incident, attributed it to stray ammunition and announced an investigation.",
+    "url": "https://www-cdn.abcnews.com/International/catholic-church-gaza-damaged-priest-injured-church/story?id=123825029",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-011",
+    "event_date": "2025-07-17",
+    "publication_date": "2025-07-17",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "Israel says it deeply regrets strike on Gaza’s only Catholic church, pledges investigation",
+    "summary": "CNN bylines and July 17 publication date checked on affiliate. The church was sheltering civilians; Israeli explanation remains an attributed account.",
+    "url": "https://www.wral.com/archive/22088750/",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
+    "id": "I425-012",
+    "event_date": "2025-07-21",
+    "publication_date": "2025-07-21",
+    "source": "UK FCDO",
+    "kind": "Primary diplomatic document",
+    "title": "Occupied Palestinian Territories: joint statement, 21 July 2025",
+    "summary": "Joint statement called for an immediate permanent ceasefire, release of hostages, increased aid and an end to territorial changes. Current published signatory list may reflect later additions.",
+    "url": "https://www.gov.uk/government/news/joint-statement-on-the-occupied-palestinian-territories",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I196-001",
     "event_date": "2025-07-23",
     "publication_date": "2025-07-23",
@@ -4600,6 +4756,19 @@
     "notes": "Duration 1:47; playback not checked.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I425-013",
+    "event_date": "2025-07-23",
+    "publication_date": "2025-07-23",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Aid director has dire famine warning for Gaza",
+    "summary": "Oxfam director Scott Paul gave an attributed warning; original channel listing checked, not playback.",
+    "url": "https://www.youtube.com/watch?v=gKMNryQ8e1c",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I39-011",
@@ -4665,6 +4834,19 @@
     "notes": "Announcement, not completed recognition.",
     "language": "English",
     "status": "Publisher metadata / description checked"
+  },
+  {
+    "id": "I425-014",
+    "event_date": "2025-07-24",
+    "publication_date": "2025-07-24",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "US recalls negotiating team as prospects for a Gaza ceasefire dim and humanitarian situation gets worse",
+    "summary": "Witkoff blamed Hamas for lack of progress; CNN also reported differing assessments from unnamed officials. No signed agreement obtained.",
+    "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/07/24/us-recalls-negotiating-team-as-prospects-for-a-gaza-ceasefire-dim-and-humanitarian-situation-gets-worse/",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I196-002",
@@ -4992,6 +5174,19 @@
     "status": "Publisher metadata / description checked"
   },
   {
+    "id": "I425-015",
+    "event_date": "2025-07-30",
+    "publication_date": "2025-07-30",
+    "source": "UN OCHA (UNISPAL reproduction)",
+    "kind": "Official report",
+    "title": "Humanitarian Situation Update #309 - Gaza Strip",
+    "summary": "OCHA reported limited tactical pauses, connection of the southern desalination plant to electricity and widespread water insecurity in surveyed households.",
+    "url": "https://www.un.org/unispal/en/document/humanitarian-situation-update-309-gaza-strip",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I196-014",
     "event_date": "2025-07-31",
     "publication_date": "2025-07-31",
@@ -5252,6 +5447,19 @@
     "status": "Publisher metadata / description checked; playback unaudited"
   },
   {
+    "id": "I425-016",
+    "event_date": "2025-08-12",
+    "publication_date": "2025-08-12",
+    "source": "Reuters (syndicated)",
+    "kind": "News report",
+    "title": "Israel bombards Gaza City; Hamas leader visits Cairo in bid to salvage ceasefire talks",
+    "summary": "Reuters reported Khalil Al-Hayya arriving in Cairo for talks on reviving the stalled proposal.",
+    "url": "https://www.investing.com/news/world-news/israel-bombards-gaza-city-overnight-hamas-leader-due-in-cairo-in-bid-to-salvage-ceasefire-talks-4184431",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I40-010",
     "event_date": "2025-08-13",
     "publication_date": "2025-08-13",
@@ -5486,6 +5694,19 @@
     "status": "Official source text / date checked"
   },
   {
+    "id": "I425-017",
+    "event_date": "2025-08-21",
+    "publication_date": "2025-08-21",
+    "source": "ABC News",
+    "kind": "News analysis",
+    "title": "Satellite images show tent camps emptied as IDF expands Gaza City operation",
+    "summary": "ABC analyzed satellite imagery indicating civilian displacement; imagery acquisition and independent geospatial interpretation not audited.",
+    "url": "https://abcnews.com/International/satellite-images-show-tent-camps-emptied-idf-expands/story?id=124835544",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I197-012",
     "event_date": "2025-08-22",
     "publication_date": "2025-08-22",
@@ -5655,6 +5876,19 @@
     "status": "Publisher or syndication indexed text and date checked"
   },
   {
+    "id": "I425-018",
+    "event_date": "2025-08-22",
+    "publication_date": "2025-08-22",
+    "source": "Israeli Ministry of Defense / COGAT",
+    "kind": "Primary government response",
+    "title": "COGAT Humanitarian Efforts in the Gaza Strip – Response to recent IPC publication/August 2025",
+    "summary": "Detailed official rejection of IPC findings; COGAT cites aid entry and distribution measures. First page visually verified; claims not independently audited.",
+    "url": "https://www.gov.il/BlobFolder/news/mfa-response-to-ipc-report-22-aug-2025/en/English_Swords_of_Iron_DOCUMENTS_COGAT_Humanitarian_Efforts_in_the_Gaza_Strip%E2%80%93Response_to_recent_IPC_publication-August_2025.pdf",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I40-026",
     "event_date": "2025-08-23",
     "publication_date": "2025-08-23",
@@ -5746,6 +5980,19 @@
     "status": "Publisher metadata / description checked; playback unaudited"
   },
   {
+    "id": "I425-019",
+    "event_date": "2025-08-26",
+    "publication_date": "2025-08-26",
+    "source": "Fox News",
+    "kind": "News report",
+    "title": "Israel pushes back at ‘tailor-made’ UN-backed report claiming Gaza famine",
+    "summary": "Fox reported Israeli rejection of IPC findings and the projected expansion of famine. Claims of manipulated data require methodological testing.",
+    "url": "https://www.foxnews.com/world/israel-pushes-back-tailor-made-un-backed-report-claiming-gaza-famine",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
+  },
+  {
     "id": "I198-009",
     "event_date": "2025-08-27",
     "publication_date": "2025-08-27",
@@ -5757,6 +6004,19 @@
     "notes": "Official published remarks; projections not observed outcomes.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I425-020",
+    "event_date": "2025-08-27",
+    "publication_date": "2025-08-27",
+    "source": "ABC News",
+    "kind": "News report",
+    "title": "Despite a famine determination in Gaza, delivering desperately needed aid remains elusive, experts say",
+    "summary": "Experts described access constraints and warned that the classification alone would not ensure adequate aid.",
+    "url": "https://abcnews.com/International/despitea-famine-determination-gaza-delivering-desperately-needed-aid/story?id=124875673",
+    "notes": "Published text or indexed extract checked; underlying evidence not independently audited. Event date follows reported event or reporting date where no separate date established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked"
   },
   {
     "id": "I40-033",
