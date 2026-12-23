@@ -871,6 +871,71 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I412-001",
+    "event_date": "2023-05-02",
+    "publication_date": "2023-05-02",
+    "source": "CNN / Egypt Independent",
+    "kind": "News article",
+    "title": "Prominent Palestinian detainee Khader Adnan dies in Israeli prison after 87-day hunger strike",
+    "summary": "CNN reported Adnan died while awaiting trial on terrorism-related allegations. Israeli prison authorities said he refused medical checks; Palestinian representatives disputed responsibility.",
+    "url": "https://www.egyptindependent.com/prominent-palestinian-detainee-khader-adnan-dies-in-israeli-prison-after-87-day-hunger-strike/",
+    "notes": "86 versus 87 days in other sources; distinguish charges from conviction and this detention from earlier administrative detention.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-002",
+    "event_date": "2023-05-02",
+    "publication_date": "2023-05-02",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Netanyahu holds security meeting after rockets fired from Gaza into Israel",
+    "summary": "Fox reported a security assessment after rocket fire from Gaza following Adnan’s death.",
+    "url": "https://www.foxnews.com/world/netanyahu-holds-security-meeting-rockets-fired-gaza-israel",
+    "notes": "Contemporary report; attribution to Israeli officials and AP retained.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-003",
+    "event_date": "2023-05-03",
+    "publication_date": "2023-05-03",
+    "source": "Reuters / ABC Australia",
+    "kind": "News article",
+    "title": "Palestinian groups, Israeli forces agree to Gaza ceasefire after violence over hunger striker Khader Adnan’s death",
+    "summary": "Reported a truce after the earlier exchange of fire, citing Palestinian officials.",
+    "url": "https://www.abc.net.au/news/2023-05-03/israel-palestine-gaza-ceasefire-khader-adnan-hunger-strike/102298662",
+    "notes": "Australian ABC, not US ABC; separate from May 13 ceasefire.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-004",
+    "event_date": "2023-05-03",
+    "publication_date": "2023-05-03",
+    "source": "OHCHR / UN",
+    "kind": "Institutional statement",
+    "title": "Special Rapporteurs Demand Accountability for Death of Khader Adnan and Mass Arbitrary Detention of Palestinians",
+    "summary": "UN experts called for accountability and challenged detention conditions and access to care.",
+    "url": "https://www.un.org/unispal/document/special-rapporteurs-demand-accountability-for-death-of-khader-adnan-and-mass-arbitrary-detention-of-palestinians-press-release/",
+    "notes": "Attributed expert allegations; not a judicial finding; original records pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-005",
+    "event_date": "2023-05-03",
+    "publication_date": "2023-05-03",
+    "source": "Amnesty International",
+    "kind": "Advocacy report",
+    "title": "Israel/OPT: Death of Khader Adnan highlights Israel’s cruel treatment of Palestinian prisoners",
+    "summary": "Amnesty criticized detention policy and described Adnan’s political affiliation and hunger strike.",
+    "url": "https://www.amnesty.org/en/latest/news/2023/05/israel-opt-death-of-khader-adnan-highlights-israels-cruel-treatment-of-palestinian-prisoners/",
+    "notes": "Advocacy position; medical records and judicial files not retrieved.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I17-015",
     "event_date": "2023-05-10",
     "publication_date": "2023-05-10",
@@ -962,6 +1027,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I412-006",
+    "event_date": "2023-05-13",
+    "publication_date": "2023-05-13",
+    "source": "UNICEF",
+    "kind": "Institutional statement",
+    "title": "Statement by UNICEF Executive Director Catherine Russell on escalation of hostilities in Israel and the State of Palestine",
+    "summary": "UNICEF described disruption of schooling and essential services on both sides and called for civilian protection.",
+    "url": "https://www.unicef.org/mena/press-releases/statement-unicef-executive-director-catherine-russell-escalation-hostilities-israel",
+    "notes": "Contemporary institutional account.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I17-018",
     "event_date": "2023-05-14",
     "publication_date": "2023-05-14",
@@ -1040,6 +1118,45 @@
     "status": "Video metadata checked; playback unaudited"
   },
   {
+    "id": "I412-007",
+    "event_date": "2023-05-15",
+    "publication_date": "2023-05-15",
+    "source": "United Nations",
+    "kind": "Institutional press summary",
+    "title": "Marking Anniversary of Nakba, President Tells Palestinian Rights Committee “Tragedy Constitutes a Scar on Humanity”",
+    "summary": "UN committee commemorated the 1948 displacement of Palestinians; speakers presented historical and political claims.",
+    "url": "https://www.un.org/unispal/en/document/marking-anniversary-of-nakba-president-tells-palestinian-rights-committee-tragedy-constitutes-a-scar-on-humanity-press-release-ga-pal-1453",
+    "notes": "Press summary rather than verbatim record; historical propositions require separate source testing.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-008",
+    "event_date": "2023-05-18",
+    "publication_date": "2023-05-18",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Contentious Flag March attracts thousands of Israelis to Jerusalem’s Old City",
+    "summary": "CNN described mostly peaceful participants alongside racist chants and assaults on journalists by some marchers; police reported arrests.",
+    "url": "https://localnews8.com/news/national-world/cnn-world/2023/05/18/contentious-flag-march-attracts-thousands-of-israelis-to-jerusalems-old-city/",
+    "notes": "Do not generalize individual conduct to all participants.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-009",
+    "event_date": "2023-05-18",
+    "publication_date": "2023-05-18",
+    "source": "Reuters / VOA",
+    "kind": "News article",
+    "title": "Israel’s Nationalist “Flag March” in Jerusalem Rattles Palestinians",
+    "summary": "Reuters reported competing Israeli and Palestinian interpretations of Jerusalem Day.",
+    "url": "https://www.voanews.com/a/israel-s-nationalist-flag-march-in-jerusalem-rattles-palestinians/7099087.html",
+    "notes": "Political claims do not establish sovereignty.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I173-007",
     "event_date": "2023-05-21",
     "publication_date": "2023-05-21",
@@ -1066,6 +1183,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I412-010",
+    "event_date": "2023-05-24",
+    "publication_date": "2023-05-24",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question [As delivered by Special Coordinator Tor Wennesland]",
+    "summary": "Wennesland reported the ceasefire holding and urged action on unilateral measures and PA financial challenges.",
+    "url": "https://unsco.unmissions.org/en/node/14287",
+    "notes": "Page photograph caption dates January 18, not May 24; not contemporary imagery.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I173-009",
     "event_date": "2023-05-26",
     "publication_date": "2023-05-26",
@@ -1077,6 +1207,19 @@
     "notes": "Indexed PDF text reviewed; direct PDF open and screenshot failed; geometry not visually verified.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-011",
+    "event_date": "2023-05-31",
+    "publication_date": "2023-06-16",
+    "source": "OCHA",
+    "kind": "Monthly statistical report",
+    "title": "Movement in and out of Gaza: update covering May 2023",
+    "summary": "Recorded 41,681 exits through Israel and 14,855 through Egypt; 22,029 work-related permits and 1,828 medical applications, of which 22% were not approved on time.",
+    "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-may-2023",
+    "notes": "Period-end indexing; crossing movements may repeat individuals.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I173-010",
@@ -1116,6 +1259,45 @@
     "notes": "Statement dated June 19; cabinet decision June 18; prospective figures not final approvals.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-012",
+    "event_date": "2023-06-18",
+    "publication_date": "2023-06-18",
+    "source": "Peace Now",
+    "kind": "Monitoring report",
+    "title": "Israeli government assigns sole responsibility for West Bank settlement planning process to Minister Smotrich",
+    "summary": "Israeli monitoring group described changes to political oversight of settlement planning.",
+    "url": "https://peacenow.org.il/en/israel-transfers-west-bank-settlements-planning-responsibility-to-minister-smotrich-cancels-defense-ministers-involvement",
+    "notes": "Original cabinet decision not retrieved; attributed interpretation.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-013",
+    "event_date": "2023-06-19",
+    "publication_date": "2023-06-19",
+    "source": "CNN / Egypt Independent",
+    "kind": "News article",
+    "title": "Huge firefight erupts as Israeli forces raid Jenin, leaving 4 Palestinians dead",
+    "summary": "CNN reported a military raid and fighting in Jenin, with Palestinian and Israeli casualties reported by respective authorities.",
+    "url": "https://www.egyptindependent.com/huge-firefight-erupts-as-israeli-forces-raid-jenin-leaving-4-palestinians-dead/",
+    "notes": "Headline preserved; preliminary casualty reporting not a final count.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-014",
+    "event_date": "2023-06-19",
+    "publication_date": "2023-06-19",
+    "source": "Peace Now",
+    "kind": "Planning monitor",
+    "title": "The government is advancing the construction of 4,800 new housing units in settlements, including the establishment of a new settlement in the heart of the West Bank",
+    "summary": "Advance agenda described 4,799 units proposed for discussion June 26, with distinct planning stages.",
+    "url": "https://peacenow.org.il/en/the-government-is-advancing-the-construction-of-4800-new-housing-units-in-settlements-including-the-establishment-of-a-new-settlement-in-the-heart-of-the-west-bank",
+    "notes": "Not actual construction or final approval.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I17-048",
@@ -1170,6 +1352,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I412-015",
+    "event_date": "2023-06-26",
+    "publication_date": "2023-06-26",
+    "source": "Reuters / KFGO",
+    "kind": "News article",
+    "title": "Israel approves thousands of building permits in West Bank",
+    "summary": "Reported approximately 5,700 units advanced, with final approvals for 818.",
+    "url": "https://kfgo.com/2023/06/26/israel-approves-thousands-of-building-permits-in-west-bank/",
+    "notes": "Headline is broader than article detail; distinguish final approval from other planning stages.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I173-015",
     "event_date": "2023-06-27",
     "publication_date": "2023-06-27",
@@ -1194,6 +1389,19 @@
     "notes": "Catalogue 3:36, original English; not full council debate; playback unverified.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I412-016",
+    "event_date": "2023-06-30",
+    "publication_date": "2023-07-14",
+    "source": "OCHA / UNISPAL",
+    "kind": "Monthly statistical report",
+    "title": "Movement In and Out of Gaza: OCHA Update Covering June 2023",
+    "summary": "Recorded 42,220 exits via Israel and 12,998 via Egypt; 22,219 work-related permits and 1,556 medical applications, with 18% not approved on time.",
+    "url": "https://www.un.org/unispal/en/document/movement-in-and-out-of-gaza-ocha-update-covering-june-2023",
+    "notes": "Date confirmed via UN archive index; full indexed text retrieved; direct opening failed. Period-end indexing.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I17-023",
