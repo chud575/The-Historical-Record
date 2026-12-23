@@ -1898,6 +1898,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I414-001",
+    "event_date": "2023-09-12",
+    "publication_date": "2023-09-11",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israel's Supreme Court hears arguments in showdown over judicial curbs",
+    "summary": "The court heard petitions challenging the July reasonableness amendment.",
+    "url": "https://www.investing.com/news/world-news/israel-supreme-court-set-for-historic-judicial-overhaul-session-3172059",
+    "notes": "Initial wire publication September 11; updated September 12. Hearing is not judgment.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I414-002",
+    "event_date": "2023-09-17",
+    "publication_date": "2023-09-17",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Israel criticizes UN vote to list ruins near ancient Jericho as World Heritage Site in Palestine",
+    "summary": "UNESCO designated Tell es-Sultan; Israel objected. The designated prehistoric site is distinct from later heritage in Jericho.",
+    "url": "https://apnews.com/article/d6d17926e7c67ef749ac0aa7d21d9cdd",
+    "notes": "",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I414-003",
+    "event_date": "2023-09-17",
+    "publication_date": "2023-09-17",
+    "source": "UNESCO",
+    "kind": "Official decision",
+    "title": "Decision 45 COM 8B.36: Ancient Jericho/Tell es-Sultan (Palestine)",
+    "summary": "World Heritage inscription on criteria iii and iv; archaeological layers document Neolithic and Bronze Age occupation.",
+    "url": "https://whc.unesco.org/en/decisions/8417/",
+    "notes": "Decision date confirmed by UNESCO committee calendar; inscription is not a determination of ethnic continuity or sovereign title.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I17-035",
     "event_date": "2023-09-19",
     "publication_date": "2023-09-19",
@@ -1948,6 +1987,19 @@
     "notes": "Anders Hagstrom; headline wording is publisher framing.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I414-004",
+    "event_date": "2023-09-20",
+    "publication_date": "2023-09-22",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "'GOOD NEGOTIATIONS': Saudi crown prince says 'every day' is a day closer to peace with Israel",
+    "summary": "Original broadcaster clip of normalization discussion.",
+    "url": "https://www.youtube.com/watch?v=Y_u8ghPr3HE",
+    "notes": "Interview aired September 20; clip uploaded September 22; playback unverified.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I17-039",
@@ -2184,6 +2236,19 @@
     "status": "Rush transcript excerpt checked; playback and complete transcript pending"
   },
   {
+    "id": "I414-005",
+    "event_date": "2023-10-07",
+    "publication_date": "2023-10-07",
+    "source": "UNICEF",
+    "kind": "Official statement",
+    "title": "Statement by UNICEF Executive Director Catherine Russell on violence in Israel and the State of Palestine",
+    "summary": "Called for protection of children and cessation of hostilities following the Hamas-led attack.",
+    "url": "https://www.unicef.org/press-releases/statement-unicef-executive-director-catherine-russell-violence-israel-and-state",
+    "notes": "Contemporary appeal; not final factual or legal assessment.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-005",
     "event_date": "2023-10-08",
     "publication_date": "2023-10-08",
@@ -2221,6 +2286,19 @@
     "notes": "Editorial segment label, not verbatim full broadcast headline.",
     "language": "English",
     "status": "Rush transcript excerpt checked; playback and complete transcript pending"
+  },
+  {
+    "id": "I414-006",
+    "event_date": "2023-10-09",
+    "publication_date": "2023-10-09",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel recaptures areas near the Gaza Strip overrun by Hamas",
+    "summary": "Reported Israeli defence minister’s announcement of a complete blockade.",
+    "url": "https://www.foxnews.com/world/israel-recaptures-areas-near-gaza-strip-overrun-hamas",
+    "notes": "Contemporary reporting; distinguish announced restrictions from implementation.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I175-002",
@@ -2340,6 +2418,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I414-007",
+    "event_date": "2023-10-14",
+    "publication_date": "2023-10-14",
+    "source": "WHO",
+    "kind": "Official statement",
+    "title": "Evacuation orders by Israel to hospitals in northern Gaza are a death sentence for the sick and injured",
+    "summary": "WHO objected to evacuation orders affecting 22 hospitals and over 2,000 inpatients.",
+    "url": "https://www.who.int/news/item/14-10-2023-evacuation-orders-by-israel-to-hospitals-in-northern-gaza-are-a-death-sentence-for-the-sick-and-injured",
+    "notes": "Headline is WHO’s characterization; legal determination not implied.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I414-008",
+    "event_date": "2023-10-16",
+    "publication_date": "2023-10-16",
+    "source": "United Nations",
+    "kind": "Official meeting summary",
+    "title": "With 5 Members in Favour, 4 Against, Security Council Rejects Russian Federation’s Resolution Calling for Immediate Humanitarian Ceasefire in Israel-Palestine Crisis",
+    "summary": "Draft received five affirmative votes, below the nine required.",
+    "url": "https://www.un.org/unispal/en/document/with-5-members-in-favour-4-against-security-council-rejects-russian-federations-resolution-calling-for-immediate-humanitarian-ceasefire-in-israel-palestine-crisis",
+    "notes": "Not a veto-only failure; six abstentions.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-014",
     "event_date": "2023-10-17",
     "publication_date": "2023-10-17",
@@ -2444,6 +2548,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I414-009",
+    "event_date": "2023-10-18",
+    "publication_date": "2023-10-18",
+    "source": "United Nations",
+    "kind": "Official meeting summary",
+    "title": "Security Council Fails to Adopt Resolution Calling for Humanitarian Pauses in Israel-Gaza Crisis on Account of Veto by United States",
+    "summary": "Brazilian draft condemned Hamas attacks and called for humanitarian pauses and hostage release; US veto blocked adoption.",
+    "url": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-calling-for-humanitarian-pauses-in-israel-gaza-crisis-on-account-of-veto-by-united-states",
+    "notes": "Meeting summary uses premature attribution of hospital blast; do not treat as finding.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I175-007",
     "event_date": "2023-10-19",
     "publication_date": "2023-10-19",
@@ -2455,6 +2572,19 @@
     "notes": "Entry timestamp October 19; rolling page headline changed; underlying household records not audited.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I414-010",
+    "event_date": "2023-10-19",
+    "publication_date": "2023-10-19",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Between 100 and 300 believed killed in Gaza hospital blast, according to preliminary US intelligence assessment",
+    "summary": "US intelligence assessed Israel was probably not responsible for the hospital explosion.",
+    "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2023/10/19/between-100-and-300-believed-killed-in-gaza-hospital-blast-according-to-preliminary-us-intelligence-assessment/",
+    "notes": "Syndicated CNN report, not national ABC; preliminary casualty estimate in title is historical source wording.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I175-008",
@@ -2533,6 +2663,19 @@
     "notes": "Stated motives are attributed to sources, not independently established.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I414-011",
+    "event_date": "2023-10-20",
+    "publication_date": "2023-10-21",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "2 American hostages freed by Hamas",
+    "summary": "Broadcaster catalogue reports release of mother and daughter.",
+    "url": "https://abcnews.com/video/104186158/",
+    "notes": "Event October 20; catalogue October 21; playback unverified.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I18-024",
@@ -2717,6 +2860,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I414-012",
+    "event_date": "2023-10-25",
+    "publication_date": "2023-10-25",
+    "source": "United Nations",
+    "kind": "Official meeting summary",
+    "title": "Security Council Fails to Adopt Either of Two Draft Resolutions Addressing Conflict and Humanitarian Crisis in Gaza",
+    "summary": "US draft received 10 affirmative votes but was vetoed by China and Russia; Russian draft received four affirmative votes.",
+    "url": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-either-of-two-draft-resolutions-addressing-conflict-and-humanitarian-crisis-in-gaza-press-release",
+    "notes": "Separate drafts, different failure mechanisms.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I175-015",
     "event_date": "2023-10-26",
     "publication_date": "2023-10-26",
@@ -2834,6 +2990,45 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I414-013",
+    "event_date": "2023-10-28",
+    "publication_date": "2023-10-29",
+    "source": "UNRWA",
+    "kind": "Official statement",
+    "title": "The Gaza Strip: Thousands break into UNRWA warehouses in Gaza, taking wheat flour and basic items",
+    "summary": "Agency described break-ins amid humanitarian hardship and communication disruption.",
+    "url": "https://www.unrwa.org/newsroom/news-releases/gaza-strip-thousands-break-unrwa-warehouses-gaza-taking-wheat-flour-and-basic",
+    "notes": "Agency said yesterday, i.e. October 28; released October 29.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I414-014",
+    "event_date": "2023-10-29",
+    "publication_date": "2023-10-29",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Gazans at 'breaking point' as aid centres looted, UN agency says",
+    "summary": "Reuters reported UNRWA warehouse break-ins.",
+    "url": "https://www.investing.com/news/world-news/gazans-break-into-aid-centres-taking-flour-supplies-un-says-3212731",
+    "notes": "Publication-date index; agency statement dates incidents to October 28.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I414-015",
+    "event_date": "2023-10-30",
+    "publication_date": "2023-10-30",
+    "source": "UNRWA",
+    "kind": "Official statement",
+    "title": "UNRWA rejects claims of holding up supplies in Gaza warehouses. These claims are false",
+    "summary": "Agency disputed social-media accusations of withholding aid and described its distribution process.",
+    "url": "https://www.unrwa.org/newsroom/official-statements/unrwa-rejects-claims-holding-supplies-gaza-warehouses-these-claims-are-false",
+    "notes": "Attributed denial, not independent logistics audit.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-037",
     "event_date": "2023-10-31",
     "publication_date": "2023-10-31",
@@ -2845,6 +3040,19 @@
     "notes": "Contemporary estimates from OCHA and attributed local authorities; not a final casualty audit.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I414-016",
+    "event_date": "2023-10-31",
+    "publication_date": "2023-10-31",
+    "source": "OCHA",
+    "kind": "Infographic",
+    "title": "Hostilities in the Gaza Strip and Israel - Reported Impact",
+    "summary": "Humanitarian snapshot reported roughly 1.4 million displaced people and 217 aid trucks since October 21.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_casualties_info-graphic_31_Oct_2023.pdf",
+    "notes": "Original PDF and screenshot checked. OCHA explicitly disclaims independent verification of casualty data.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I176-001",
