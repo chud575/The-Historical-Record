@@ -2496,6 +2496,19 @@
     "status": "Publisher text, indexed excerpt or catalogue checked; underlying evidence not independently audited"
   },
   {
+    "id": "I430-001",
+    "event_date": "2026-05-05",
+    "publication_date": "2026-05-05",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Gaza flotilla activists detained in Israel without charge",
+    "summary": "CNN catalog describes extended detention of two activists; lawyers alleged abuse.",
+    "url": "https://www.youtube.com/watch?v=OZxnbTR35HY",
+    "notes": "Upload date used; detention timeline and allegations not independently verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue verified; no playback audit"
+  },
+  {
     "id": "I208-003",
     "event_date": "2026-05-06",
     "publication_date": "2026-05-06",
@@ -2717,6 +2730,32 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I430-002",
+    "event_date": "2026-05-19",
+    "publication_date": "2026-05-19",
+    "source": "US Treasury / OFAC",
+    "kind": "Primary document",
+    "title": "Counter Terrorism Designations; Iran-related Designations",
+    "summary": "Official listing confirms sanctions against specified persons; designation is an administrative action, not an individual criminal conviction.",
+    "url": "https://ofac.treasury.gov/recent-actions/20260519/",
+    "notes": "Primary administrative record; separate from existing Treasury press release.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
+    "id": "I430-003",
+    "event_date": "2026-05-19",
+    "publication_date": "2026-05-19",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israeli forces fired shots at Gaza flotilla, all boats intercepted, group says",
+    "summary": "Organizers and Israeli authorities reported interception; their accounts of the action and detainee numbers differed.",
+    "url": "https://www.reuters.com/world/middle-east/gaza-aid-flotilla-says-israeli-forces-intercepted-41-vessels-10-still-sailing-2026-05-19/",
+    "notes": "Wire report; competing claims not resolved.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
     "id": "I208-009",
     "event_date": "2026-05-20",
     "publication_date": "2026-05-25",
@@ -2821,6 +2860,32 @@
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
   },
   {
+    "id": "I430-004",
+    "event_date": "2026-05-21",
+    "publication_date": "2026-05-21",
+    "source": "United Nations",
+    "kind": "Primary briefing / indexed lead",
+    "title": "Board of Peace High Representative for Gaza briefs the Security Council",
+    "summary": "Mladenov presented the implementation report and described the rationale of the framework.",
+    "url": "https://www.un.org/unispal/en/document/high-representative-for-gaza-nickolay-mladenovs-briefing-to-the-security-council",
+    "notes": "Indexed as-delivered text available; direct page open failed. Companion to existing meeting entry, not independent evidence.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
+    "id": "I430-005",
+    "event_date": "2026-05-22",
+    "publication_date": "2026-05-23",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "Freed Gaza flotilla activists accuse Israeli forces of sexual violence and abuse while in custody",
+    "summary": "Activists alleged mistreatment after detention; report identifies the accounts as allegations.",
+    "url": "https://kesq.com/news/national-world/cnn-world/2026/05/23/freed-gaza-flotilla-activists-accuse-israeli-forces-of-sexual-violence-and-abuse-while-in-custody/",
+    "notes": "Affiliate shows May 22 initial time and May 23 publication label; underlying testimony not independently corroborated.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
     "id": "I208-014",
     "event_date": "2026-05-25",
     "publication_date": "2026-05-25",
@@ -2897,6 +2962,19 @@
     "notes": "May 29 upload; metadata only; not independent of CNN article.",
     "language": "English",
     "status": "Publisher page or indexed excerpt checked; original-version and playback audit pending"
+  },
+  {
+    "id": "I430-006",
+    "event_date": "2026-05-28",
+    "publication_date": "2026-05-28",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Netanyahu says Israel aims to control 70% of Gaza Strip",
+    "summary": "Live-blog entry records a stated objective of increasing Israeli control from a claimed 60% to 70%.",
+    "url": "https://abcnews.com/International/live-updates/iran-live-updates-peace-deal-work-progress-rubio/?entryId=133421742&id=133278077",
+    "notes": "Entry timestamp May 28; translated quotation reported by broadcaster, original recording not checked. Not an achieved territorial measurement.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
   },
   {
     "id": "I49-020",
@@ -2990,6 +3068,19 @@
     "status": "Publisher catalogue checked; playback pending"
   },
   {
+    "id": "I430-007",
+    "event_date": "2026-06-07",
+    "publication_date": "2026-06-07",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israel kills nine in Gaza as Egypt hosts new ceasefire talks",
+    "summary": "Egypt hosted negotiations; disputes over disarmament, police composition and withdrawal remained.",
+    "url": "https://www.reuters.com/world/middle-east/israel-kills-five-gaza-egypt-hosts-new-ceasefire-talks-2026-06-07/",
+    "notes": "Search result headline differs from URL slug; likely evolving reporting, first edition unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
     "id": "I50-005",
     "event_date": "2026-06-08",
     "publication_date": "2026-06-08",
@@ -3003,6 +3094,19 @@
     "status": "Indexed source text checked; original-version audit pending"
   },
   {
+    "id": "I430-009",
+    "event_date": "2026-06-09",
+    "publication_date": "2026-06-12",
+    "source": "UNRWA",
+    "kind": "Institutional report",
+    "title": "UNRWA Situation Report #225 on the Humanitarian Crisis in the Gaza Strip and the Occupied West Bank, including East Jerusalem",
+    "summary": "Report covers June 3–9; crossing closures and sanitation response described.",
+    "url": "https://www.unrwa.org/news-reports/reports/unrwa-situation-report-225-humanitarian-crisis-gaza-strip-and-occupied-west",
+    "notes": "Event date is reporting cutoff. Original page June 12; UNISPAL mirror June 11.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
     "id": "I209-003",
     "event_date": "2026-06-10",
     "publication_date": "2026-06-12",
@@ -3014,6 +3118,19 @@
     "notes": "PDF retrieval failed; catalogue only, no visual authentication.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I430-008",
+    "event_date": "2026-06-10",
+    "publication_date": "2026-06-12",
+    "source": "OCHA",
+    "kind": "Primary cartographic document",
+    "title": "Reported impact snapshot | Gaza Strip — original infographic",
+    "summary": "Original PDF visually inspected. Map, damage data and access chart have different underlying dates.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_10_June_2026.pdf",
+    "notes": "Editorial title; companion to I209-003, not independent corroboration. Created June 10; landing page published June 12.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
   },
   {
     "id": "I209-004",
@@ -3092,6 +3209,32 @@
     "notes": "Syndicated publisher timestamp June 14 EDT. Underlying incident reports and negotiating text not audited.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I430-010",
+    "event_date": "2026-06-15",
+    "publication_date": "2026-06-15",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israeli fire kills four in Gaza, mediators hold more ceasefire talks",
+    "summary": "Mediators prepared further Cairo discussions following Hamas response to a proposed 15-point framework; disarmament remained disputed.",
+    "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-mediators-hold-more-ceasefire-talks-2026-06-15/",
+    "notes": "Attributed wire report; signed roadmap and responses not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
+    "id": "I430-011",
+    "event_date": "2026-06-15",
+    "publication_date": "2026-06-15",
+    "source": "United Nations",
+    "kind": "Primary briefing",
+    "title": "Noon briefing of 15 June 2026",
+    "summary": "UN spokesperson reported displacement linked to expansion of military access restrictions and called for humanitarian access.",
+    "url": "https://www.un.org/sg/en/content/highlight/2026-06-15.html",
+    "notes": "Published briefing; underlying incident reports not audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
   },
   {
     "id": "I50-010",
@@ -3196,6 +3339,19 @@
     "notes": "Upload date used; actual event date and playback unverified.",
     "language": "English",
     "status": "Publisher metadata only; playback pending"
+  },
+  {
+    "id": "I430-012",
+    "event_date": "2026-06-22",
+    "publication_date": "2026-06-22",
+    "source": "OCHA / UN",
+    "kind": "Institutional report",
+    "title": "OCHA: Fuel shortages force cuts to services as violence continues",
+    "summary": "UN reported only one cargo crossing available for aid, continuing supply constraints and fuel shortages.",
+    "url": "https://www.un.org/unispal/en/document/ocha-fuel-shortages-force-cuts-to-services-as-violence-continues",
+    "notes": "Published UN briefing summary.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
   },
   {
     "id": "I209-007",
@@ -3339,6 +3495,19 @@
     "notes": "Official as-delivered text; claims attributed.",
     "language": "English",
     "status": "Indexed source text checked; original-version audit pending"
+  },
+  {
+    "id": "I430-013",
+    "event_date": "2026-06-29",
+    "publication_date": "2026-06-29",
+    "source": "US Federal Register",
+    "kind": "Primary document",
+    "title": "Notice of OFAC Sanctions Action",
+    "summary": "Federal Register notice records May 19 sanctions action.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-29/html/2026-13059.htm",
+    "notes": "Publication-date record of later formal notice; do not treat as new designation or independent corroboration.",
+    "language": "English (publisher text or translation)",
+    "status": "Published text or indexed excerpt checked; underlying claims attributed"
   },
   {
     "id": "I51-001",
