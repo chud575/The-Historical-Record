@@ -13,6 +13,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I422-001",
+    "event_date": "2025-01-08",
+    "publication_date": "2025-01-08",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian Situation Update #253 | Gaza Strip",
+    "summary": "OCHA reported that only 19,000 of 220,000 procured winter clothing kits had been distributed.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-253-gaza-strip",
+    "notes": "Procurement and receipt differ; reporting date, not necessarily event date.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I33-002",
     "event_date": "2025-01-09",
     "publication_date": "2025-01-09",
@@ -39,6 +52,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I422-002",
+    "event_date": "2025-01-13",
+    "publication_date": "2025-01-13",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Middle East latest: Gaza ceasefire talks press on in Qatar",
+    "summary": "AP reported progress in mediation while major questions about withdrawal, exchanges and a permanent ceasefire remained.",
+    "url": "https://apnews.com/article/9a3a9bbc238e977f498ab9fa91a5701c",
+    "notes": "Negotiations were not yet an implemented agreement.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I33-004",
     "event_date": "2025-01-14",
     "publication_date": "2025-01-14",
@@ -50,6 +76,32 @@
     "notes": "Contemporary analysis, not a causal finding about either negotiation.",
     "language": "English",
     "status": "Archival video metadata checked; playback not audited"
+  },
+  {
+    "id": "I190-001",
+    "event_date": "2025-01-15",
+    "publication_date": "2025-01-15",
+    "source": "Qatar Ministry of Foreign Affairs",
+    "kind": "Joint mediator statement",
+    "title": "Qatar, Egypt, and the United States Announce that the Two Parties to the Conflict in Gaza have Reached an Agreement to Exchange Detainees and Prisoners and Return to Sustainable Calm",
+    "summary": "Mediators announced a three-stage agreement expected to begin January 19; first stage lasts 42 days and covers releases, humanitarian assistance and return of displaced persons.",
+    "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar--egypt--and-the-united-states-announce-that-the-two-parties-to-the-conflict-in-gaza-have-reached-an-agreement-to-exchange-detainees-and-prisoners-and-return-to-sustainable-calm",
+    "notes": "Official English publication; signed text and annexes not recovered. Later phases and actual compliance separate.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I190-002",
+    "event_date": "2025-01-15",
+    "publication_date": "2025-01-15",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel-Hamas cease-fire, hostage release deal reached: 'Americans will be part of that'",
+    "summary": "Fox reported the agreement and expected first-phase release of 33 hostages, including some believed dead.",
+    "url": "https://www.foxnews.com/world/israel-hamas-cease-fire-hostage-deal-reached",
+    "notes": "Publisher page dated and updated January 15; expected releases are not actual releases.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I33-005",
@@ -143,32 +195,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I190-001",
-    "event_date": "2025-01-15",
-    "publication_date": "2025-01-15",
-    "source": "Qatar Ministry of Foreign Affairs",
-    "kind": "Joint mediator statement",
-    "title": "Qatar, Egypt, and the United States Announce that the Two Parties to the Conflict in Gaza have Reached an Agreement to Exchange Detainees and Prisoners and Return to Sustainable Calm",
-    "summary": "Mediators announced a three-stage agreement expected to begin January 19; first stage lasts 42 days and covers releases, humanitarian assistance and return of displaced persons.",
-    "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar--egypt--and-the-united-states-announce-that-the-two-parties-to-the-conflict-in-gaza-have-reached-an-agreement-to-exchange-detainees-and-prisoners-and-return-to-sustainable-calm",
-    "notes": "Official English publication; signed text and annexes not recovered. Later phases and actual compliance separate.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I190-002",
-    "event_date": "2025-01-15",
-    "publication_date": "2025-01-15",
-    "source": "Fox News",
-    "kind": "News article",
-    "title": "Israel-Hamas cease-fire, hostage release deal reached: 'Americans will be part of that'",
-    "summary": "Fox reported the agreement and expected first-phase release of 33 hostages, including some believed dead.",
-    "url": "https://www.foxnews.com/world/israel-hamas-cease-fire-hostage-deal-reached",
-    "notes": "Publisher page dated and updated January 15; expected releases are not actual releases.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I190-003",
     "event_date": "2025-01-17",
     "publication_date": "2025-01-17",
@@ -193,6 +219,19 @@
     "notes": "Preparedness statement, not completed deliveries.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I190-004",
+    "event_date": "2025-01-19",
+    "publication_date": "2025-01-20",
+    "source": "ICRC",
+    "kind": "Official operational statement",
+    "title": "Israel and the occupied territories: ICRC helps facilitate release of 3 hostages and 90 detainees, bringing hope and relief to families",
+    "summary": "ICRC reported facilitating transfer of three hostages and 90 Palestinian detainees.",
+    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-helps-facilitate-release-3-hostages-and-90-detainees",
+    "notes": "First release event January 19; statement dated January 20. ICRC does not establish lawfulness of individual detentions.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I33-013",
@@ -247,19 +286,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I190-004",
-    "event_date": "2025-01-19",
-    "publication_date": "2025-01-20",
-    "source": "ICRC",
-    "kind": "Official operational statement",
-    "title": "Israel and the occupied territories: ICRC helps facilitate release of 3 hostages and 90 detainees, bringing hope and relief to families",
-    "summary": "ICRC reported facilitating transfer of three hostages and 90 Palestinian detainees.",
-    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-helps-facilitate-release-3-hostages-and-90-detainees",
-    "notes": "First release event January 19; statement dated January 20. ICRC does not establish lawfulness of individual detentions.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I33-017",
     "event_date": "2025-01-21",
     "publication_date": "2025-01-21",
@@ -299,6 +325,19 @@
     "status": "Archival video metadata checked; playback not audited"
   },
   {
+    "id": "I190-005",
+    "event_date": "2025-01-22",
+    "publication_date": "2025-01-22",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported impact snapshot | Gaza Strip (22 January 2025)",
+    "summary": "Pre-ceasefire access figures and post-agreement access map; 117 of 300 coordinated missions facilitated in January 1–18 (39%).",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_21_January_2025.pdf",
+    "notes": "Visual check: header 22 Jan 2025, filename 21 Jan 2025, footer Created 22 Jan 2024. Date discrepancy unresolved; map represents operational access, not sovereign borders.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I33-020",
     "event_date": "2025-01-22",
     "publication_date": "2025-01-22",
@@ -312,15 +351,15 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I190-005",
-    "event_date": "2025-01-22",
-    "publication_date": "2025-01-22",
-    "source": "UN OCHA",
-    "kind": "Statistical snapshot and map",
-    "title": "Reported impact snapshot | Gaza Strip (22 January 2025)",
-    "summary": "Pre-ceasefire access figures and post-agreement access map; 117 of 300 coordinated missions facilitated in January 1–18 (39%).",
-    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_21_January_2025.pdf",
-    "notes": "Visual check: header 22 Jan 2025, filename 21 Jan 2025, footer Created 22 Jan 2024. Date discrepancy unresolved; map represents operational access, not sovereign borders.",
+    "id": "I190-006",
+    "event_date": "2025-01-23",
+    "publication_date": "2025-01-23",
+    "source": "UNRWA",
+    "kind": "Situation report",
+    "title": "UNRWA Situation Report #156 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
+    "summary": "Report covers January 15–22 and describes aid scale-up after the ceasefire.",
+    "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-156-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
+    "notes": "Reporting window and publication date distinct; distribution and actual receipt not interchangeable.",
     "language": "English (published)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -338,15 +377,41 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I190-006",
-    "event_date": "2025-01-23",
-    "publication_date": "2025-01-23",
-    "source": "UNRWA",
-    "kind": "Situation report",
-    "title": "UNRWA Situation Report #156 on the Humanitarian Crisis in the Gaza Strip and the West Bank, including East Jerusalem",
-    "summary": "Report covers January 15–22 and describes aid scale-up after the ceasefire.",
-    "url": "https://www.unrwa.org/news-reports/unrwa-situation-report-156-humanitarian-crisis-gaza-strip-and-west-bank-including-east",
-    "notes": "Reporting window and publication date distinct; distribution and actual receipt not interchangeable.",
+    "id": "I422-003",
+    "event_date": "2025-01-24",
+    "publication_date": "2025-01-24",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Hamas to release 4 female soldiers",
+    "summary": "ABC reported a planned exchange and the Israeli expectation that a civilian would be included.",
+    "url": "https://abcnews.com/video/118069579/",
+    "notes": "Catalogue checked; playback and duration unverified; proposed release rather than completed release.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I422-004",
+    "event_date": "2025-01-24",
+    "publication_date": "2025-01-24",
+    "source": "CNN (syndicated)",
+    "kind": "News article",
+    "title": "Israel receives names of four female hostages Hamas is due to release Saturday",
+    "summary": "CNN reported the list of four soldiers and a dispute regarding an expected civilian hostage.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2025/01/24/israel-receives-names-of-four-female-hostages-hamas-will-release-saturday/",
+    "notes": "CNN Newsource byline, not national ABC News; reported terms and unnamed sources are attributed.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I190-007",
+    "event_date": "2025-01-25",
+    "publication_date": "2025-01-25",
+    "source": "ICRC",
+    "kind": "Official operational statement",
+    "title": "Israel and the occupied territories: ICRC completes second phase of release operations, reuniting more families",
+    "summary": "ICRC reported four hostages transferred and 128 detainees transferred by ICRC, with a separate authority-organized release.",
+    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-second-phase-release-operations",
+    "notes": "ICRC transfer count is not total prisoner release count. Second release operation is not phase two of the diplomatic agreement.",
     "language": "English (published)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -377,19 +442,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I190-007",
-    "event_date": "2025-01-25",
-    "publication_date": "2025-01-25",
-    "source": "ICRC",
-    "kind": "Official operational statement",
-    "title": "Israel and the occupied territories: ICRC completes second phase of release operations, reuniting more families",
-    "summary": "ICRC reported four hostages transferred and 128 detainees transferred by ICRC, with a separate authority-organized release.",
-    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-second-phase-release-operations",
-    "notes": "ICRC transfer count is not total prisoner release count. Second release operation is not phase two of the diplomatic agreement.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I190-008",
     "event_date": "2025-01-26",
     "publication_date": "2025-01-26",
@@ -399,6 +451,19 @@
     "summary": "ABC reported a mediated arrangement to resolve a dispute over releases and permit displaced residents to return north.",
     "url": "https://abcnews.com/International/live-updates/middle-east-live-updates-red-cross-details-complex/?id=117876972",
     "notes": "Live blog entry dated January 26; page contains multiple updates. Attribution to Qatari and Israeli statements.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I190-009",
+    "event_date": "2025-01-27",
+    "publication_date": "2025-01-27",
+    "source": "CNN (syndicated)",
+    "kind": "Syndicated news article",
+    "title": "Palestinians finally returning to devastated northern Gaza after ceasefire dispute delay",
+    "summary": "CNN reported return of displaced Palestinians and Israeli allegations that Hamas had breached release terms.",
+    "url": "https://www.wral.com/archive/21828966/",
+    "notes": "WRAL syndicated copy; not direct CNN publisher. Allegations remain attributed; no signed annex reviewed.",
     "language": "English (published)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -442,30 +507,43 @@
     "status": "Archival video metadata checked; playback not audited"
   },
   {
-    "id": "I190-009",
+    "id": "I422-005",
     "event_date": "2025-01-27",
     "publication_date": "2025-01-27",
-    "source": "CNN (syndicated)",
-    "kind": "Syndicated news article",
-    "title": "Palestinians finally returning to devastated northern Gaza after ceasefire dispute delay",
-    "summary": "CNN reported return of displaced Palestinians and Israeli allegations that Hamas had breached release terms.",
-    "url": "https://www.wral.com/archive/21828966/",
-    "notes": "WRAL syndicated copy; not direct CNN publisher. Allegations remain attributed; no signed annex reviewed.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Palestinians stream back to northern Gaza after Israel lifts closure",
+    "summary": "Fox documented displaced Palestinians returning north during the ceasefire.",
+    "url": "https://www.foxnews.com/world/palestinians-stream-back-northern-gaza-after-israel-lifts-closure",
+    "notes": "Access to the north does not establish habitable housing or permanent freedom of movement.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
   },
   {
-    "id": "I33-027",
-    "event_date": "2025-01-28",
-    "publication_date": "2025-01-28",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "'We're reborn!' Gazans express joy at returning home to north",
-    "summary": "Interviews with returning Palestinians describe family reunions and destroyed homes, alongside continued attachment to Gaza.",
-    "url": "https://abcnews.com/International/reborn-gazans-express-joy-returning-home-north/story?id=118177265",
-    "notes": "January 28 follow-up includes January 27 events. Population estimate attributed to Gazan authorities.",
+    "id": "I422-006",
+    "event_date": "2025-01-27",
+    "publication_date": "2025-01-27",
+    "source": "PBS NewsHour",
+    "kind": "Broadcast catalogue",
+    "title": "200,000 displaced Palestinians walk home to northern Gaza",
+    "summary": "Broadcast catalogue and transcript report the return movement after a delay.",
+    "url": "https://www.pbs.org/video/mideast-1738016563/",
+    "notes": "Catalogue duration 1:47; early count is not a full-period total. Playback not audited.",
     "language": "English",
-    "status": "Publisher page / indexed text checked"
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I422-007",
+    "event_date": "2025-01-27",
+    "publication_date": "2025-01-27",
+    "source": "NPR (VPM syndication)",
+    "kind": "Radio transcript",
+    "title": "Thousands of Palestinians return to north Gaza for the first time amid ceasefire",
+    "summary": "NPR producer Anas Baba documented his own return; the programme incorporates first-person audio diaries.",
+    "url": "https://www.vpm.org/npr-news/2025-01-27/thousands-of-palestinians-return-to-north-gaza-for-the-first-time-amid-ceasefire/",
+    "notes": "Published transcript checked; spoken audio not checked. Testimony does not represent every returnee.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I190-010",
@@ -520,6 +598,45 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I33-027",
+    "event_date": "2025-01-28",
+    "publication_date": "2025-01-28",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "'We're reborn!' Gazans express joy at returning home to north",
+    "summary": "Interviews with returning Palestinians describe family reunions and destroyed homes, alongside continued attachment to Gaza.",
+    "url": "https://abcnews.com/International/reborn-gazans-express-joy-returning-home-north/story?id=118177265",
+    "notes": "January 28 follow-up includes January 27 events. Population estimate attributed to Gazan authorities.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I422-008",
+    "event_date": "2025-01-29",
+    "publication_date": "2025-01-29",
+    "source": "United Nations",
+    "kind": "Official briefing",
+    "title": "Noon briefing of 29 January 2025",
+    "summary": "UN partners estimated more than 423,000 south-to-north crossings and reported humanitarian fuel deliveries.",
+    "url": "https://www.un.org/sg/en/content/highlight/2025-01-29.html",
+    "notes": "Page heading and transcript identify 2025; body mistakenly says 2024. Wednesday matches 2025.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I190-014",
+    "event_date": "2025-01-30",
+    "publication_date": "2025-01-30",
+    "source": "ICRC",
+    "kind": "Official operational statement",
+    "title": "Israel and the occupied territories: More families reunited as ICRC completes third stage of release operations",
+    "summary": "ICRC confirmed transfer of three Israeli and five Thai hostages and 75 detainees; called for safe and dignified transfers.",
+    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-third-stage-release-operations",
+    "notes": "Third release operation, not phase three of the agreement. ICRC transfer figure not total releases by all authorities.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I33-028",
     "event_date": "2025-01-30",
     "publication_date": "2025-01-30",
@@ -546,17 +663,30 @@
     "status": "Indexed rush transcript excerpt checked; playback not audited"
   },
   {
-    "id": "I190-014",
-    "event_date": "2025-01-30",
-    "publication_date": "2025-01-30",
-    "source": "ICRC",
-    "kind": "Official operational statement",
-    "title": "Israel and the occupied territories: More families reunited as ICRC completes third stage of release operations",
-    "summary": "ICRC confirmed transfer of three Israeli and five Thai hostages and 75 detainees; called for safe and dignified transfers.",
-    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-completes-third-stage-release-operations",
-    "notes": "Third release operation, not phase three of the agreement. ICRC transfer figure not total releases by all authorities.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+    "id": "I422-009",
+    "event_date": "2025-01-31",
+    "publication_date": "2025-01-31",
+    "source": "European External Action Service",
+    "kind": "Official statement",
+    "title": "EUBAM Rafah: Statement by the Spokesperson on the redeployment of the mission at the Rafah Crossing Point",
+    "summary": "EU civilian monitors redeployed by agreement of the parties to facilitate movement including medical evacuations.",
+    "url": "https://www.eeas.europa.eu/eeas/eubam-rafah-statement-spokesperson-redeployment-mission-rafah-crossing-point_en",
+    "notes": "Redeployment under 2005 arrangements was temporary for phase one. Not unrestricted movement.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I422-010",
+    "event_date": "2025-01-31",
+    "publication_date": "2025-01-31",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "EU restarts Rafah border crossing mission, says foreign policy chief Kallas",
+    "summary": "Reuters corroborated the EU monitoring mission restart.",
+    "url": "https://www.reuters.com/world/eu-restarts-rafah-border-crossing-mission-says-eu-foreign-policy-chief-kallas-2025-01-31/",
+    "notes": "Planned passage categories are not counts of completed crossings.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I34-001",
@@ -570,6 +700,19 @@
     "notes": "February 1 dated entry within a rolling live blog; the page headline differs.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I422-011",
+    "event_date": "2025-02-03",
+    "publication_date": "2025-02-03",
+    "source": "United Nations",
+    "kind": "Official briefing",
+    "title": "Noon briefing of 3 February 2025",
+    "summary": "UN reported more than 545,000 northbound and 36,000 southbound movements since reopening; Tom Fletcher met Palestinian officials.",
+    "url": "https://www.un.org/sg/en/content/highlight/2025-02-03.html",
+    "notes": "Movement counts need not be unique residents; humanitarian needs continued.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I34-002",
@@ -702,6 +845,19 @@
     "status": "Official source page / indexed text checked"
   },
   {
+    "id": "I422-012",
+    "event_date": "2025-02-06",
+    "publication_date": "2025-02-06",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian Situation Update #262 | West Bank",
+    "summary": "OCHA documented displacement and access restrictions during Israeli operations in the northern West Bank.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-262-west-bank",
+    "notes": "Humanitarian assessment; underlying case records and military rationale require separate audit.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I34-012",
     "event_date": "2025-02-08",
     "publication_date": "2025-02-08",
@@ -754,30 +910,17 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I34-016",
-    "event_date": "2025-02-11",
-    "publication_date": "2025-02-11",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "Trump says he could withhold aid from Jordan and Egypt if they reject his Gaza development plan",
-    "summary": "ABC covered Trump’s threatened aid conditions and King Abdullah’s visit; Jordan opposed displacement and offered to receive sick children for treatment.",
-    "url": "https://abcnews.com/Politics/trump-withhold-aid-jordan-egypt-reject-gaza-development/story?id=118668060",
-    "notes": "Threat and humanitarian offer are distinct from agreeing to permanent resettlement.",
+    "id": "I422-013",
+    "event_date": "2025-02-10",
+    "publication_date": "2025-02-10",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Hamas says it will delay hostage release citing ceasefire violations",
+    "summary": "NBC catalogued Hamas allegations of Israeli violations and the Israeli response alleging a breach by Hamas.",
+    "url": "https://www.youtube.com/watch?v=VsHk-uKbz1U",
+    "notes": "Original verified broadcaster channel; no playback, duration or adjudication.",
     "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I34-017",
-    "event_date": "2025-02-11",
-    "publication_date": "2025-02-11",
-    "source": "CNN",
-    "kind": "Broadcast transcript",
-    "title": "Trump On Palestinians In Gaza: \"They're All Going To Want To Leave\"; Trump Imposes 25 Percent Tariffs On Steel And Aluminum; President Trump Claims To Be In Talks With Putin On Ukraine War.",
-    "summary": "CNN This Morning discussed US aid pressure on Jordan and Egypt ahead of Abdullah’s meeting.",
-    "url": "https://transcripts.cnn.com/show/ctmo/date/2025-02-11/segment/01",
-    "notes": "Indexed rush transcript, multi-topic catalog title; direct access blocked.",
-    "language": "English",
-    "status": "Indexed rush transcript excerpt checked; playback not audited"
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I191-001",
@@ -858,6 +1001,84 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I34-016",
+    "event_date": "2025-02-11",
+    "publication_date": "2025-02-11",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "Trump says he could withhold aid from Jordan and Egypt if they reject his Gaza development plan",
+    "summary": "ABC covered Trump’s threatened aid conditions and King Abdullah’s visit; Jordan opposed displacement and offered to receive sick children for treatment.",
+    "url": "https://abcnews.com/Politics/trump-withhold-aid-jordan-egypt-reject-gaza-development/story?id=118668060",
+    "notes": "Threat and humanitarian offer are distinct from agreeing to permanent resettlement.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I34-017",
+    "event_date": "2025-02-11",
+    "publication_date": "2025-02-11",
+    "source": "CNN",
+    "kind": "Broadcast transcript",
+    "title": "Trump On Palestinians In Gaza: \"They're All Going To Want To Leave\"; Trump Imposes 25 Percent Tariffs On Steel And Aluminum; President Trump Claims To Be In Talks With Putin On Ukraine War.",
+    "summary": "CNN This Morning discussed US aid pressure on Jordan and Egypt ahead of Abdullah’s meeting.",
+    "url": "https://transcripts.cnn.com/show/ctmo/date/2025-02-11/segment/01",
+    "notes": "Indexed rush transcript, multi-topic catalog title; direct access blocked.",
+    "language": "English",
+    "status": "Indexed rush transcript excerpt checked; playback not audited"
+  },
+  {
+    "id": "I422-014",
+    "event_date": "2025-02-11",
+    "publication_date": "2025-02-11",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian Situation Update #263 | Gaza Strip",
+    "summary": "OCHA distinguished 16 Israeli and five Thai hostages released by that date and 766 Palestinian detainees. It also reported distinct categories of people in Israeli custody.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-263-gaza-strip",
+    "notes": "Point-in-time figures; not final phase totals or criminal status of every detainee.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I422-015",
+    "event_date": "2025-02-12",
+    "publication_date": "2025-02-18",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Humanitarian Response Update | 2-15 February 2025",
+    "summary": "OCHA later documented the reopening of an UNRWA primary health centre in Rafah on February 12, and one WFP-supported bakery in Gaza city.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-2-15-february-2025",
+    "notes": "Retrospective reporting published February 18; date of reported reopenings, not publication date.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I422-016",
+    "event_date": "2025-02-13",
+    "publication_date": "2025-02-13",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian Situation Update #264 | West Bank",
+    "summary": "OCHA reported more than 40,000 people displaced from four refugee camps and surrounding areas.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-264-west-bank",
+    "notes": "Estimate during ongoing operations; no determination of each individual cause or legal status.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I191-007",
+    "event_date": "2025-02-15",
+    "publication_date": "2025-02-15",
+    "source": "ICRC",
+    "kind": "Official operational statement",
+    "title": "ICRC facilitates safe transfer of three hostages and 343 detainees, and calls for dignified conditions in ongoing release operations",
+    "summary": "ICRC reports 343 detainee transfers out of 369 total releases that day.",
+    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-safe-transfer-three-hostages-and-343-detainees",
+    "notes": "Operational counts; 26 releases outside its direct transfer count. ICRC urged privacy and dignity.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I34-018",
     "event_date": "2025-02-15",
     "publication_date": "2025-02-15",
@@ -897,19 +1118,6 @@
     "status": "Syndicated CNN text checked; original CNN page not verified"
   },
   {
-    "id": "I191-007",
-    "event_date": "2025-02-15",
-    "publication_date": "2025-02-15",
-    "source": "ICRC",
-    "kind": "Official operational statement",
-    "title": "ICRC facilitates safe transfer of three hostages and 343 detainees, and calls for dignified conditions in ongoing release operations",
-    "summary": "ICRC reports 343 detainee transfers out of 369 total releases that day.",
-    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-safe-transfer-three-hostages-and-343-detainees",
-    "notes": "Operational counts; 26 releases outside its direct transfer count. ICRC urged privacy and dignity.",
-    "language": "English (publisher text)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I191-008",
     "event_date": "2025-02-17",
     "publication_date": "2025-02-17",
@@ -921,19 +1129,6 @@
     "notes": "Official Arabic report; corresponding English publication checked, not recording or certified translation.",
     "language": "Arabic",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I34-021",
-    "event_date": "2025-02-18",
-    "publication_date": "2025-02-18",
-    "source": "UN OCHA",
-    "kind": "Humanitarian report",
-    "title": "Humanitarian Situation Update #265 | Gaza Strip",
-    "summary": "OCHA reported expanded food delivery and continuing limitations on medical evacuations and water supply; it recorded the February 15 exchange.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-265-gaza-strip",
-    "notes": "Food-delivery figures cover UN-coordinated cargo only. Report distinguishes prisoners and detainees.",
-    "language": "English",
-    "status": "Official source page / indexed text checked"
   },
   {
     "id": "I191-009",
@@ -960,6 +1155,19 @@
     "notes": "World Bank full-report catalogue dated Feb 21, distinct from Feb 18 release; full report not audited.",
     "language": "English (publisher text)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I34-021",
+    "event_date": "2025-02-18",
+    "publication_date": "2025-02-18",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian Situation Update #265 | Gaza Strip",
+    "summary": "OCHA reported expanded food delivery and continuing limitations on medical evacuations and water supply; it recorded the February 15 exchange.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-265-gaza-strip",
+    "notes": "Food-delivery figures cover UN-coordinated cargo only. Report distinguishes prisoners and detainees.",
+    "language": "English",
+    "status": "Official source page / indexed text checked"
   },
   {
     "id": "I191-011",
@@ -1014,6 +1222,19 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I422-017",
+    "event_date": "2025-02-21",
+    "publication_date": "2025-02-21",
+    "source": "United Nations",
+    "kind": "Official briefing",
+    "title": "Noon briefing of 21 February 2025",
+    "summary": "UN reported cash assistance to approximately 138,000 people since the ceasefire and expressed concern over the missing remains of an Israeli hostage.",
+    "url": "https://www.un.org/sg/en/content/highlight/2025-02-21.html",
+    "notes": "Both humanitarian estimates and hostage identification concerns are attributed as of the briefing date.",
+    "language": "English",
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I34-024",
     "event_date": "2025-02-22",
     "publication_date": "2025-02-22",
@@ -1053,17 +1274,17 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I34-026",
-    "event_date": "2025-02-25",
-    "publication_date": "2025-02-25",
-    "source": "UN OCHA",
-    "kind": "Humanitarian report",
-    "title": "Humanitarian Situation Update #267 | Gaza Strip",
-    "summary": "OCHA reported polio vaccinations reaching about 99% of the target population, the corrected return of the Bibas remains, and postponement of the February 22 prisoner release.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-267-gaza-strip",
-    "notes": "OCHA’s report distinguishes observed releases, scheduled releases and aid statistics. Cross-reference February 20–22 records.",
+    "id": "I422-018",
+    "event_date": "2025-02-24",
+    "publication_date": "2025-02-24",
+    "source": "United Nations",
+    "kind": "Official briefing",
+    "title": "Noon briefing of 24 February 2025",
+    "summary": "UN reported over 450,000 children vaccinated in the first two days of the polio campaign and 25 WFP-supported bakeries operating compared with five before the ceasefire.",
+    "url": "https://www.un.org/sg/en/content/highlight/2025-02-24.html",
+    "notes": "Interim vaccination count; bakery operation is not equivalent to sufficient food access.",
     "language": "English",
-    "status": "Official source page / indexed text checked"
+    "status": "Publisher text or catalogue excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I191-014",
@@ -1092,6 +1313,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I34-026",
+    "event_date": "2025-02-25",
+    "publication_date": "2025-02-25",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian Situation Update #267 | Gaza Strip",
+    "summary": "OCHA reported polio vaccinations reaching about 99% of the target population, the corrected return of the Bibas remains, and postponement of the February 22 prisoner release.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-267-gaza-strip",
+    "notes": "OCHA’s report distinguishes observed releases, scheduled releases and aid statistics. Cross-reference February 20–22 records.",
+    "language": "English",
+    "status": "Official source page / indexed text checked"
+  },
+  {
     "id": "I34-027",
     "event_date": "2025-02-26",
     "publication_date": "2025-02-26",
@@ -1116,6 +1350,19 @@
     "notes": "US upload date February 26; reports dated February 27 local time also cover the exchange. Completion of exchange is distinct from expiration of phase one.",
     "language": "English",
     "status": "Verified publisher channel metadata checked; playback not audited"
+  },
+  {
+    "id": "I191-016",
+    "event_date": "2025-02-27",
+    "publication_date": "2025-02-27",
+    "source": "ICRC",
+    "kind": "Official operational statement",
+    "title": "Israel and the occupied territories: ICRC facilitates return of remains, detainees under ceasefire agreement",
+    "summary": "ICRC reports 537 detainee transfers and 642 total releases that day.",
+    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-remains-detainees",
+    "notes": "Distinguish direct transfers from all releases; CNN subsequently reported 643. Reconciliation requires original registers.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I34-029",
@@ -1157,19 +1404,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I191-016",
-    "event_date": "2025-02-27",
-    "publication_date": "2025-02-27",
-    "source": "ICRC",
-    "kind": "Official operational statement",
-    "title": "Israel and the occupied territories: ICRC facilitates return of remains, detainees under ceasefire agreement",
-    "summary": "ICRC reports 537 detainee transfers and 642 total releases that day.",
-    "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-remains-detainees",
-    "notes": "Distinguish direct transfers from all releases; CNN subsequently reported 643. Reconciliation requires original registers.",
-    "language": "English (publisher text)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I191-017",
     "event_date": "2025-02-28",
     "publication_date": "2025-02-28",
@@ -1207,6 +1441,32 @@
     "notes": "Filing date from ICJ filename and deadline; written argument, not judicial determination. Extracted text checked; screenshot failed; annexes not audited.",
     "language": "English (published)",
     "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I192-001",
+    "event_date": "2025-03-02",
+    "publication_date": "2025-03-02",
+    "source": "IsraeliPM / Government Press Office",
+    "kind": "Official video catalogue",
+    "title": "דברי ראש הממשלה בנימין נתניהו בפתח ישיבת הממשלה - 02/03/2025",
+    "summary": "Netanyahu announced a halt to incoming supplies and endorsed a temporary extension proposal, attributing the impasse and diversion of aid to Hamas.",
+    "url": "https://www.youtube.com/watch?v=4FC0chfLAdk",
+    "notes": "Original Hebrew description checked; allegations attributed, signed agreement and side letter not recovered; playback not reviewed.",
+    "language": "Hebrew",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I192-002",
+    "event_date": "2025-03-02",
+    "publication_date": "2025-03-02",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Israel supports a US proposal to extend Gaza ceasefire's first phase. But Hamas wants Phase 2",
+    "summary": "AP reported competing demands: Israel backed extension of the first phase; Hamas sought implementation of phase two, aimed at ending hostilities.",
+    "url": "https://apnews.com/article/943564ec594b1246c7690d2560a65498",
+    "notes": "Original negotiating instruments not checked; indexed article text.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I35-001",
@@ -1248,29 +1508,42 @@
     "status": "Indexed rush transcript excerpt checked; playback not audited"
   },
   {
-    "id": "I192-001",
-    "event_date": "2025-03-02",
-    "publication_date": "2025-03-02",
-    "source": "IsraeliPM / Government Press Office",
-    "kind": "Official video catalogue",
-    "title": "דברי ראש הממשלה בנימין נתניהו בפתח ישיבת הממשלה - 02/03/2025",
-    "summary": "Netanyahu announced a halt to incoming supplies and endorsed a temporary extension proposal, attributing the impasse and diversion of aid to Hamas.",
-    "url": "https://www.youtube.com/watch?v=4FC0chfLAdk",
-    "notes": "Original Hebrew description checked; allegations attributed, signed agreement and side letter not recovered; playback not reviewed.",
-    "language": "Hebrew",
+    "id": "I192-003",
+    "event_date": "2025-03-04",
+    "publication_date": "2025-03-04",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Pressured by Trump’s Gaza plan, Arab countries meet in Egypt to discuss alternative proposal",
+    "summary": "Reports Cairo summit and Egyptian reconstruction proposal, with questions regarding future governance and security.",
+    "url": "https://www.foxnews.com/world/pressured-trumps-gaza-plan-arab-countries-meet-egypt-discuss-alternative-proposal",
+    "notes": "Contemporary reporting during summit; separate adoption documentation below.",
+    "language": "English (published)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I192-002",
-    "event_date": "2025-03-02",
-    "publication_date": "2025-03-02",
-    "source": "Associated Press",
-    "kind": "News article",
-    "title": "Israel supports a US proposal to extend Gaza ceasefire's first phase. But Hamas wants Phase 2",
-    "summary": "AP reported competing demands: Israel backed extension of the first phase; Hamas sought implementation of phase two, aimed at ending hostilities.",
-    "url": "https://apnews.com/article/943564ec594b1246c7690d2560a65498",
-    "notes": "Original negotiating instruments not checked; indexed article text.",
+    "id": "I192-004",
+    "event_date": "2025-03-04",
+    "publication_date": "2025-03-04",
+    "source": "CNN",
+    "kind": "Rush transcript",
+    "title": "Connect the World — March 4, 2025, segment 02",
+    "summary": "CNN discussed a draft Egyptian plan for interim Palestinian technocratic administration and eventual Palestinian Authority governance.",
+    "url": "https://transcripts.cnn.com/show/ctw/date/2025-03-04/segment/02",
+    "notes": "Programme label, not a standalone article headline; draft contents not equivalent to final agreement; no playback.",
     "language": "English (published)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I192-005",
+    "event_date": "2025-03-04",
+    "publication_date": "2025-03-11",
+    "source": "Arab League / Bahrain / United Nations",
+    "kind": "Official document catalogue",
+    "title": "Cairo Statement and Arab Plan Adopted at the League of Arab States Summit for Early Recovery, Reconstruction and Development in Gaza",
+    "summary": "Bahrain transmitted the summit statement and Egyptian reconstruction plan in A/79/820–S/2025/151.",
+    "url": "https://www.un.org/unispal/en/document/cairo-statement-and-arab-plan-adopted-at-the-league-of-arab-states-summit-for-early-recovery-reconstruction-and-development-in-gaza-letter-from-bahrain-a-79-820-s-2025-151",
+    "notes": "March 4 adoption; March 11 diplomatic transmission; indexed English enclosure marked unofficial translation. Direct PDF and full page retrieval failed; complete technical plan not audited.",
+    "language": "English (unofficial translation as labelled)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
@@ -1326,42 +1599,16 @@
     "status": "Official source page / indexed text checked"
   },
   {
-    "id": "I192-003",
-    "event_date": "2025-03-04",
-    "publication_date": "2025-03-04",
-    "source": "Fox News",
-    "kind": "News article",
-    "title": "Pressured by Trump’s Gaza plan, Arab countries meet in Egypt to discuss alternative proposal",
-    "summary": "Reports Cairo summit and Egyptian reconstruction proposal, with questions regarding future governance and security.",
-    "url": "https://www.foxnews.com/world/pressured-trumps-gaza-plan-arab-countries-meet-egypt-discuss-alternative-proposal",
-    "notes": "Contemporary reporting during summit; separate adoption documentation below.",
+    "id": "I192-006",
+    "event_date": "2025-03-05",
+    "publication_date": "2025-03-05",
+    "source": "BBC News",
+    "kind": "Video catalogue",
+    "title": "US and Israel reject Arab alternative to Donald Trump's Gaza plan | BBC News",
+    "summary": "BBC catalogue describes rejection by US and Israel of an Arab-backed reconstruction proposal that envisaged residents remaining in Gaza.",
+    "url": "https://www.youtube.com/watch?v=2LGAiLxdQCo",
+    "notes": "Broadcaster metadata only; playback and duration unverified.",
     "language": "English (published)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I192-004",
-    "event_date": "2025-03-04",
-    "publication_date": "2025-03-04",
-    "source": "CNN",
-    "kind": "Rush transcript",
-    "title": "Connect the World — March 4, 2025, segment 02",
-    "summary": "CNN discussed a draft Egyptian plan for interim Palestinian technocratic administration and eventual Palestinian Authority governance.",
-    "url": "https://transcripts.cnn.com/show/ctw/date/2025-03-04/segment/02",
-    "notes": "Programme label, not a standalone article headline; draft contents not equivalent to final agreement; no playback.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I192-005",
-    "event_date": "2025-03-04",
-    "publication_date": "2025-03-11",
-    "source": "Arab League / Bahrain / United Nations",
-    "kind": "Official document catalogue",
-    "title": "Cairo Statement and Arab Plan Adopted at the League of Arab States Summit for Early Recovery, Reconstruction and Development in Gaza",
-    "summary": "Bahrain transmitted the summit statement and Egyptian reconstruction plan in A/79/820–S/2025/151.",
-    "url": "https://www.un.org/unispal/en/document/cairo-statement-and-arab-plan-adopted-at-the-league-of-arab-states-summit-for-early-recovery-reconstruction-and-development-in-gaza-letter-from-bahrain-a-79-820-s-2025-151",
-    "notes": "March 4 adoption; March 11 diplomatic transmission; indexed English enclosure marked unofficial translation. Direct PDF and full page retrieval failed; complete technical plan not audited.",
-    "language": "English (unofficial translation as labelled)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
@@ -1389,19 +1636,6 @@
     "notes": "Exact first topic of multi-topic rush transcript; interview reporting and official confirmation distinguished from a concluded deal.",
     "language": "English",
     "status": "Indexed rush transcript excerpt checked; playback not audited"
-  },
-  {
-    "id": "I192-006",
-    "event_date": "2025-03-05",
-    "publication_date": "2025-03-05",
-    "source": "BBC News",
-    "kind": "Video catalogue",
-    "title": "US and Israel reject Arab alternative to Donald Trump's Gaza plan | BBC News",
-    "summary": "BBC catalogue describes rejection by US and Israel of an Arab-backed reconstruction proposal that envisaged residents remaining in Gaza.",
-    "url": "https://www.youtube.com/watch?v=2LGAiLxdQCo",
-    "notes": "Broadcaster metadata only; playback and duration unverified.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I35-010",
@@ -1482,19 +1716,6 @@
     "status": "Official source page / indexed text checked"
   },
   {
-    "id": "I35-014",
-    "event_date": "2025-03-14",
-    "publication_date": "2025-03-14",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "Hamas agrees to release Edan Alexander, the last living American hostage",
-    "summary": "Fox reported Hamas’s announcement of willingness to release Alexander under a mediated proposal.",
-    "url": "https://www.foxnews.com/world/hamas-agrees-release-edan-alexander-last-living-american-hostage.amp",
-    "notes": "Announcement does not establish actual release in March; terms and implementation remained unresolved.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
     "id": "I192-009",
     "event_date": "2025-03-14",
     "publication_date": "2025-03-14",
@@ -1508,6 +1729,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I35-014",
+    "event_date": "2025-03-14",
+    "publication_date": "2025-03-14",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "Hamas agrees to release Edan Alexander, the last living American hostage",
+    "summary": "Fox reported Hamas’s announcement of willingness to release Alexander under a mediated proposal.",
+    "url": "https://www.foxnews.com/world/hamas-agrees-release-edan-alexander-last-living-american-hostage.amp",
+    "notes": "Announcement does not establish actual release in March; terms and implementation remained unresolved.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
+  },
+  {
     "id": "I35-015",
     "event_date": "2025-03-17",
     "publication_date": "2025-03-17",
@@ -1519,6 +1753,32 @@
     "notes": "Retrospective assessment of January 19–March 1, dated March 17; ledger indexes report date, not every covered day.",
     "language": "English",
     "status": "Official source page / indexed text checked"
+  },
+  {
+    "id": "I192-010",
+    "event_date": "2025-03-18",
+    "publication_date": "2025-03-18",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Official statement",
+    "title": "Statement by PM Netanyahu",
+    "summary": "Netanyahu defended resumed military action and attributed the negotiation failure to Hamas.",
+    "url": "https://www.gov.il/en/pages/event-statement180325",
+    "notes": "Official published English statement checked; assertions about responsibility and targeting require independent evidence.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I192-011",
+    "event_date": "2025-03-18",
+    "publication_date": "2025-03-18",
+    "source": "UN Security Council / UN press",
+    "kind": "Meeting summary",
+    "title": "Resumed Hostilities, Blocked Aid Destroying Ceasefire Gains in Gaza, Security Council Hears",
+    "summary": "Tom Fletcher warned that the closure of supplies and renewed hostilities reversed ceasefire gains.",
+    "url": "https://www.un.org/unispal/document/resumed-hostilities-blocked-aid-destroying-ceasefire-gains-in-gaza-security-council-hears-press-release/",
+    "notes": "SC/16023 meeting 9881 summary, not verbatim minutes.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I35-016",
@@ -1625,32 +1885,6 @@
     "status": "Official source page / indexed text checked"
   },
   {
-    "id": "I192-010",
-    "event_date": "2025-03-18",
-    "publication_date": "2025-03-18",
-    "source": "Israeli Prime Minister’s Office",
-    "kind": "Official statement",
-    "title": "Statement by PM Netanyahu",
-    "summary": "Netanyahu defended resumed military action and attributed the negotiation failure to Hamas.",
-    "url": "https://www.gov.il/en/pages/event-statement180325",
-    "notes": "Official published English statement checked; assertions about responsibility and targeting require independent evidence.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I192-011",
-    "event_date": "2025-03-18",
-    "publication_date": "2025-03-18",
-    "source": "UN Security Council / UN press",
-    "kind": "Meeting summary",
-    "title": "Resumed Hostilities, Blocked Aid Destroying Ceasefire Gains in Gaza, Security Council Hears",
-    "summary": "Tom Fletcher warned that the closure of supplies and renewed hostilities reversed ceasefire gains.",
-    "url": "https://www.un.org/unispal/document/resumed-hostilities-blocked-aid-destroying-ceasefire-gains-in-gaza-security-council-hears-press-release/",
-    "notes": "SC/16023 meeting 9881 summary, not verbatim minutes.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I35-024",
     "event_date": "2025-03-20",
     "publication_date": "2025-03-20",
@@ -1703,6 +1937,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I192-013",
+    "event_date": "2025-03-25",
+    "publication_date": "2025-03-25",
+    "source": "UN OCHA",
+    "kind": "Humanitarian update",
+    "title": "Humanitarian Situation Update #275 | Gaza Strip",
+    "summary": "OCHA reported 49 coordinated movements on March 18–24, of which 7 were facilitated, 2 impeded and 40 denied.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-275-gaza-strip",
+    "notes": "Regional southern subsection lists 23 planned, 3 facilitated, 22 denied and 2 impeded, which totals 27; aggregate implies 18 southern denials, but no correction assumed. Underlying data required.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I192-014",
+    "event_date": "2025-03-25",
+    "publication_date": "2025-03-25",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot / map",
+    "title": "Reported impact snapshot | Gaza Strip (25 March 2025)",
+    "summary": "Snapshot reports 130,027 cubic metres daily water production/supply for March 14–20 and 22 of 35 hospitals partially functional.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_March_2025.pdf",
+    "notes": "Original PDF page 1 visually inspected: heading 2025, footer 2024. Figures from named clusters, not independent observations; IPC projection remains a forecast.",
+    "language": "English (published)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I35-027",
     "event_date": "2025-03-25",
     "publication_date": "2025-03-25",
@@ -1740,32 +2000,6 @@
     "notes": "ABC explicitly could not establish the identity or origin of the social media appeal.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I192-013",
-    "event_date": "2025-03-25",
-    "publication_date": "2025-03-25",
-    "source": "UN OCHA",
-    "kind": "Humanitarian update",
-    "title": "Humanitarian Situation Update #275 | Gaza Strip",
-    "summary": "OCHA reported 49 coordinated movements on March 18–24, of which 7 were facilitated, 2 impeded and 40 denied.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-275-gaza-strip",
-    "notes": "Regional southern subsection lists 23 planned, 3 facilitated, 22 denied and 2 impeded, which totals 27; aggregate implies 18 southern denials, but no correction assumed. Underlying data required.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I192-014",
-    "event_date": "2025-03-25",
-    "publication_date": "2025-03-25",
-    "source": "UN OCHA",
-    "kind": "Statistical snapshot / map",
-    "title": "Reported impact snapshot | Gaza Strip (25 March 2025)",
-    "summary": "Snapshot reports 130,027 cubic metres daily water production/supply for March 14–20 and 22 of 35 hospitals partially functional.",
-    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_25_March_2025.pdf",
-    "notes": "Original PDF page 1 visually inspected: heading 2025, footer 2024. Figures from named clusters, not independent observations; IPC projection remains a forecast.",
-    "language": "English (published)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I35-030",
@@ -2002,19 +2236,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I36-011",
-    "event_date": "2025-04-08",
-    "publication_date": "2025-04-08",
-    "source": "UN OCHA",
-    "kind": "Official report",
-    "title": "Humanitarian Situation Update #278 | Gaza Strip",
-    "summary": "OCHA described dwindling medical supplies and warnings about preventable illness and malnutrition.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-278-gaza-strip",
-    "notes": "Agency assessment.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
     "id": "I193-002",
     "event_date": "2025-04-08",
     "publication_date": "2025-04-08",
@@ -2026,6 +2247,19 @@
     "notes": "Separate briefing from OCHA situation update; institutional account.",
     "language": "English (published)",
     "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I36-011",
+    "event_date": "2025-04-08",
+    "publication_date": "2025-04-08",
+    "source": "UN OCHA",
+    "kind": "Official report",
+    "title": "Humanitarian Situation Update #278 | Gaza Strip",
+    "summary": "OCHA described dwindling medical supplies and warnings about preventable illness and malnutrition.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-278-gaza-strip",
+    "notes": "Agency assessment.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I193-003",
@@ -2197,19 +2431,6 @@
     "status": "Publisher text checked; underlying factual claims not independently audited"
   },
   {
-    "id": "I36-022",
-    "event_date": "2025-04-24",
-    "publication_date": "2025-04-25",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "IDF investigation finds Israeli tank fire responsible for death of UN staffer",
-    "summary": "ABC reported preliminary Israeli military findings regarding damage to a UN facility in March.",
-    "url": "https://abcnews.com/amp/US/idf-investigation-finds-israeli-tank-fire-responsible-death/story?id=121148505",
-    "notes": "April 24 findings announced; April 25 coverage. Separate incident from March 23 medical workers; not a final verdict.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
     "id": "I193-006",
     "event_date": "2025-04-24",
     "publication_date": "2025-04-24",
@@ -2223,28 +2444,15 @@
     "status": "Publisher text checked; underlying factual claims not independently audited"
   },
   {
-    "id": "I36-023",
-    "event_date": "2025-04-25",
+    "id": "I36-022",
+    "event_date": "2025-04-24",
     "publication_date": "2025-04-25",
     "source": "ABC News",
     "kind": "Original headline",
-    "title": "WFP delivers its last stocks of food in Gaza as malnutrition worsens, agency says",
-    "summary": "ABC reported WFP’s final deliveries to community kitchens and Israel’s stated rationale for the blockade: pressure on Hamas to release hostages.",
-    "url": "https://abcnews.com/International/malnutrition-gaza-worsens-israeli-blockade-supplies-passes-50/story?id=121147278",
-    "notes": "Food stock depletion refers to WFP supplies, not all food in Gaza.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I36-024",
-    "event_date": "2025-04-25",
-    "publication_date": "2025-04-25",
-    "source": "WFP",
-    "kind": "Official statement",
-    "title": "WFP runs out of food stocks in Gaza as border crossings remain closed",
-    "summary": "WFP announced its remaining stocks had been delivered to kitchens and warned of imminent depletion there.",
-    "url": "https://www.wfp.org/news/wfp-runs-out-food-stocks-gaza-border-crossings-remain-closed",
-    "notes": "Agency statement; distinct from a formal IPC famine classification.",
+    "title": "IDF investigation finds Israeli tank fire responsible for death of UN staffer",
+    "summary": "ABC reported preliminary Israeli military findings regarding damage to a UN facility in March.",
+    "url": "https://abcnews.com/amp/US/idf-investigation-finds-israeli-tank-fire-responsible-death/story?id=121148505",
+    "notes": "April 24 findings announced; April 25 coverage. Separate incident from March 23 medical workers; not a final verdict.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
   },
@@ -2273,6 +2481,58 @@
     "notes": "Upload date shown; duration, completeness and playback unverified.",
     "language": "English (published)",
     "status": "Publisher catalogue metadata checked; playback unverified"
+  },
+  {
+    "id": "I36-023",
+    "event_date": "2025-04-25",
+    "publication_date": "2025-04-25",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "WFP delivers its last stocks of food in Gaza as malnutrition worsens, agency says",
+    "summary": "ABC reported WFP’s final deliveries to community kitchens and Israel’s stated rationale for the blockade: pressure on Hamas to release hostages.",
+    "url": "https://abcnews.com/International/malnutrition-gaza-worsens-israeli-blockade-supplies-passes-50/story?id=121147278",
+    "notes": "Food stock depletion refers to WFP supplies, not all food in Gaza.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I36-024",
+    "event_date": "2025-04-25",
+    "publication_date": "2025-04-25",
+    "source": "WFP",
+    "kind": "Official statement",
+    "title": "WFP runs out of food stocks in Gaza as border crossings remain closed",
+    "summary": "WFP announced its remaining stocks had been delivered to kitchens and warned of imminent depletion there.",
+    "url": "https://www.wfp.org/news/wfp-runs-out-food-stocks-gaza-border-crossings-remain-closed",
+    "notes": "Agency statement; distinct from a formal IPC famine classification.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I193-009",
+    "event_date": "2025-04-28",
+    "publication_date": "2025-04-28",
+    "source": "Fox News (Reuters)",
+    "kind": "Syndicated news article",
+    "title": "Gaza ceasefire talks seeing 'significant breakthrough' in Cairo: sources",
+    "summary": "Reuters reported unnamed Egyptian security sources describing movement in negotiations while disagreement over disarmament remained.",
+    "url": "https://www.foxnews.com/world/gaza-ceasefire-talks-seeing-significant-breakthrough-cairo-sources",
+    "notes": "Anonymous-source account; no concluded agreement or authenticated negotiating instrument.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I193-010",
+    "event_date": "2025-04-28",
+    "publication_date": "2025-04-28",
+    "source": "Times of Israel",
+    "kind": "Liveblog entry",
+    "title": "As ICJ holds hearings on aid for Palestinians, Sa’ar says Israel-UNRWA cooperation ‘won’t happen’",
+    "summary": "Foreign minister Gideon Sa’ar rejected renewed cooperation with UNRWA and criticized the court proceedings.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/as-icj-holds-hearings-on-aid-for-palestinians-saar-says-israel-unwra-cooperation-wont-happen/",
+    "notes": "Attributed press-conference remarks; original recording and Hebrew text not verified.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying factual claims not independently audited"
   },
   {
     "id": "I36-025",
@@ -2327,32 +2587,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I193-009",
-    "event_date": "2025-04-28",
-    "publication_date": "2025-04-28",
-    "source": "Fox News (Reuters)",
-    "kind": "Syndicated news article",
-    "title": "Gaza ceasefire talks seeing 'significant breakthrough' in Cairo: sources",
-    "summary": "Reuters reported unnamed Egyptian security sources describing movement in negotiations while disagreement over disarmament remained.",
-    "url": "https://www.foxnews.com/world/gaza-ceasefire-talks-seeing-significant-breakthrough-cairo-sources",
-    "notes": "Anonymous-source account; no concluded agreement or authenticated negotiating instrument.",
-    "language": "English (published)",
-    "status": "Publisher text checked; underlying factual claims not independently audited"
-  },
-  {
-    "id": "I193-010",
-    "event_date": "2025-04-28",
-    "publication_date": "2025-04-28",
-    "source": "Times of Israel",
-    "kind": "Liveblog entry",
-    "title": "As ICJ holds hearings on aid for Palestinians, Sa’ar says Israel-UNRWA cooperation ‘won’t happen’",
-    "summary": "Foreign minister Gideon Sa’ar rejected renewed cooperation with UNRWA and criticized the court proceedings.",
-    "url": "https://www.timesofisrael.com/liveblog_entry/as-icj-holds-hearings-on-aid-for-palestinians-saar-says-israel-unwra-cooperation-wont-happen/",
-    "notes": "Attributed press-conference remarks; original recording and Hebrew text not verified.",
-    "language": "English (published)",
-    "status": "Publisher text checked; underlying factual claims not independently audited"
-  },
-  {
     "id": "I193-011",
     "event_date": "2025-04-29",
     "publication_date": "2025-04-29",
@@ -2364,19 +2598,6 @@
     "notes": "Reports all 25 UN-supported bakeries closed as of March 31; compare earlier OCHA April 3 account. Counts span partners, not WFP alone.",
     "language": "English (published)",
     "status": "Publisher text checked; underlying factual claims not independently audited"
-  },
-  {
-    "id": "I36-029",
-    "event_date": "2025-04-30",
-    "publication_date": "2025-04-30",
-    "source": "UN OCHA",
-    "kind": "Official report",
-    "title": "Humanitarian Situation Update #284 | Gaza Strip",
-    "summary": "OCHA documented severe healthcare and food supply constraints and continuing displacement at month end.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-284-gaza-strip",
-    "notes": "Agency assessment; underlying data attributed.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I193-012",
@@ -2429,6 +2650,19 @@
     "notes": "Party legal argument, not the court’s ruling. The subsequent October 22 opinion must be separately dated.",
     "language": "English (published)",
     "status": "Publisher text checked; underlying factual claims not independently audited"
+  },
+  {
+    "id": "I36-029",
+    "event_date": "2025-04-30",
+    "publication_date": "2025-04-30",
+    "source": "UN OCHA",
+    "kind": "Official report",
+    "title": "Humanitarian Situation Update #284 | Gaza Strip",
+    "summary": "OCHA documented severe healthcare and food supply constraints and continuing displacement at month end.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-284-gaza-strip",
+    "notes": "Agency assessment; underlying data attributed.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I194-001",
@@ -2535,6 +2769,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I194-004",
+    "event_date": "2025-05-12",
+    "publication_date": "2025-05-12",
+    "source": "IPC",
+    "kind": "Original PDF",
+    "title": "GAZA STRIP: IPC Acute Food Insecurity and Acute Malnutrition Special Snapshot | April - September 2025",
+    "summary": "April 1–May 10 assessment: 244,000 in Phase 5; May 11–September 30 projection: 469,500. Area-level Phase 4 is distinct from household Phase 5.",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Apr_Sept2025_Special_Snapshot.pdf",
+    "notes": "Pages 1–2 visually inspected. Overview 1.95M Phase 3+ vs p2 1.94M; annual malnutrition caseload 70,500, not observed May cases. Data cutoff May 6; rights unverified.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-005",
+    "event_date": "2025-05-12",
+    "publication_date": "2025-05-12",
+    "source": "UNICEF / WFP",
+    "kind": "Press release",
+    "title": "Risk of famine for children across Gaza, new report says",
+    "summary": "Agencies warn of extreme food insecurity and estimate future treatment needs.",
+    "url": "https://www.unicef.org/sop/press-releases/risk-famine-children-across-gaza-new-report-says",
+    "notes": "Opening language uses present tense for approximately 470,000; underlying IPC figure is projection. Not a new measurement.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I37-006",
     "event_date": "2025-05-12",
     "publication_date": "2025-05-12",
@@ -2600,32 +2860,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I194-004",
-    "event_date": "2025-05-12",
-    "publication_date": "2025-05-12",
-    "source": "IPC",
-    "kind": "Original PDF",
-    "title": "GAZA STRIP: IPC Acute Food Insecurity and Acute Malnutrition Special Snapshot | April - September 2025",
-    "summary": "April 1–May 10 assessment: 244,000 in Phase 5; May 11–September 30 projection: 469,500. Area-level Phase 4 is distinct from household Phase 5.",
-    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Apr_Sept2025_Special_Snapshot.pdf",
-    "notes": "Pages 1–2 visually inspected. Overview 1.95M Phase 3+ vs p2 1.94M; annual malnutrition caseload 70,500, not observed May cases. Data cutoff May 6; rights unverified.",
-    "language": "English (published)",
-    "status": "Publisher text checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I194-005",
-    "event_date": "2025-05-12",
-    "publication_date": "2025-05-12",
-    "source": "UNICEF / WFP",
-    "kind": "Press release",
-    "title": "Risk of famine for children across Gaza, new report says",
-    "summary": "Agencies warn of extreme food insecurity and estimate future treatment needs.",
-    "url": "https://www.unicef.org/sop/press-releases/risk-famine-children-across-gaza-new-report-says",
-    "notes": "Opening language uses present tense for approximately 470,000; underlying IPC figure is projection. Not a new measurement.",
-    "language": "English (published)",
-    "status": "Publisher text checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I37-011",
     "event_date": "2025-05-13",
     "publication_date": "2025-05-13",
@@ -2678,19 +2912,6 @@
     "status": "Publisher text checked; underlying evidence not independently audited"
   },
   {
-    "id": "I37-014",
-    "event_date": "2025-05-16",
-    "publication_date": "2025-05-16",
-    "source": "UN OCHA",
-    "kind": "Official report",
-    "title": "Briefing note: UN-Coordinated Plan to Resume Humanitarian Aid Deliveries to Gaza",
-    "summary": "UN proposed resuming its established aid delivery system and stated substantial supplies were ready outside Gaza.",
-    "url": "https://www.un.org/unispal/document/briefing-note-un-coordinated-plan-16may25/",
-    "notes": "UN proposal and capacity claims, not actual delivered supplies.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
     "id": "I194-007",
     "event_date": "2025-05-16",
     "publication_date": "2025-05-16",
@@ -2702,6 +2923,19 @@
     "notes": "Institutional assertion; diversion prevention and delivery performance require independent audit.",
     "language": "English (published)",
     "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I37-014",
+    "event_date": "2025-05-16",
+    "publication_date": "2025-05-16",
+    "source": "UN OCHA",
+    "kind": "Official report",
+    "title": "Briefing note: UN-Coordinated Plan to Resume Humanitarian Aid Deliveries to Gaza",
+    "summary": "UN proposed resuming its established aid delivery system and stated substantial supplies were ready outside Gaza.",
+    "url": "https://www.un.org/unispal/document/briefing-note-un-coordinated-plan-16may25/",
+    "notes": "UN proposal and capacity claims, not actual delivered supplies.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I37-015",
@@ -2808,6 +3042,45 @@
     "status": "Video catalogue checked; playback pending"
   },
   {
+    "id": "I194-010",
+    "event_date": "2025-05-27",
+    "publication_date": "2025-05-27",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "Chaos erupts on first day of US-backed aid distribution in Gaza after weeks of hunger",
+    "summary": "CNN reports crowding and disruption at a GHF distribution site.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2025/05/27/chaos-erupts-on-first-day-of-us-backed-aid-distribution-in-gaza-after-weeks-of-hunger/",
+    "notes": "Syndicated publisher text checked; eyewitness and video claims not independently audited.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-011",
+    "event_date": "2025-05-27",
+    "publication_date": "2025-05-27",
+    "source": "CBS News / AP",
+    "kind": "News report",
+    "title": "Controversial new U.S. and Israel-backed Gaza aid effort gets off to a slow, tumultuous start",
+    "summary": "GHF reported 8,000 boxes, equivalent to 462,000 meals using its stated household and duration assumptions.",
+    "url": "https://www.cbsnews.com/news/us-israel-backed-gaza-humanitarian-foundation-aid-effort-tumultuous-start/",
+    "notes": "Organization-reported estimates, not independently verified meals consumed.",
+    "language": "English (published)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I194-012",
+    "event_date": "2025-05-27",
+    "publication_date": "2025-05-27",
+    "source": "Israel Hayom",
+    "kind": "Hebrew news report",
+    "title": "הקבינט אישר בחשאיות בשבוע שעבר 22 ישובים חדשים ביהודה ושומרון",
+    "summary": "Hebrew report said a cabinet decision on 22 settlements had been made the prior week.",
+    "url": "https://www.israelhayom.co.il/news/local/article/18059450",
+    "notes": "Publication date used; exact decision date not authenticated. Title translation: Cabinet secretly approved 22 new communities in Judea and Samaria last week.",
+    "language": "Hebrew",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I37-021",
     "event_date": "2025-05-27",
     "publication_date": "2025-05-27",
@@ -2860,45 +3133,6 @@
     "status": "Video catalogue checked; playback pending"
   },
   {
-    "id": "I194-010",
-    "event_date": "2025-05-27",
-    "publication_date": "2025-05-27",
-    "source": "CNN (syndicated)",
-    "kind": "News report",
-    "title": "Chaos erupts on first day of US-backed aid distribution in Gaza after weeks of hunger",
-    "summary": "CNN reports crowding and disruption at a GHF distribution site.",
-    "url": "https://abc17news.com/news/national-world/cnn-world/2025/05/27/chaos-erupts-on-first-day-of-us-backed-aid-distribution-in-gaza-after-weeks-of-hunger/",
-    "notes": "Syndicated publisher text checked; eyewitness and video claims not independently audited.",
-    "language": "English (published)",
-    "status": "Publisher text checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I194-011",
-    "event_date": "2025-05-27",
-    "publication_date": "2025-05-27",
-    "source": "CBS News / AP",
-    "kind": "News report",
-    "title": "Controversial new U.S. and Israel-backed Gaza aid effort gets off to a slow, tumultuous start",
-    "summary": "GHF reported 8,000 boxes, equivalent to 462,000 meals using its stated household and duration assumptions.",
-    "url": "https://www.cbsnews.com/news/us-israel-backed-gaza-humanitarian-foundation-aid-effort-tumultuous-start/",
-    "notes": "Organization-reported estimates, not independently verified meals consumed.",
-    "language": "English (published)",
-    "status": "Publisher text checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I194-012",
-    "event_date": "2025-05-27",
-    "publication_date": "2025-05-27",
-    "source": "Israel Hayom",
-    "kind": "Hebrew news report",
-    "title": "הקבינט אישר בחשאיות בשבוע שעבר 22 ישובים חדשים ביהודה ושומרון",
-    "summary": "Hebrew report said a cabinet decision on 22 settlements had been made the prior week.",
-    "url": "https://www.israelhayom.co.il/news/local/article/18059450",
-    "notes": "Publication date used; exact decision date not authenticated. Title translation: Cabinet secretly approved 22 new communities in Judea and Samaria last week.",
-    "language": "Hebrew",
-    "status": "Publisher text checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I37-025",
     "event_date": "2025-05-28",
     "publication_date": "2025-05-28",
@@ -2921,32 +3155,6 @@
     "summary": "Humanitarian agencies described limited collection of approved aid and objected to the new distribution system.",
     "url": "https://www.ochaopt.org/content/statement-humanitarian-country-team-occupied-palestinian-territory-gaza",
     "notes": "Statement dated May 28; later UN Palestine republication dated May 30 is not counted twice.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I37-027",
-    "event_date": "2025-05-29",
-    "publication_date": "2025-05-29",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "Israel agrees to Trump-backed ceasefire proposal to free Gaza hostages: White House",
-    "summary": "Fox reported White House confirmation of Israeli acceptance of a proposed deal while Hamas had not accepted it.",
-    "url": "https://www.foxnews.com/world/israel-agrees-trump-backed-ceasefire-proposal-free-gaza-hostages-white-house",
-    "notes": "White House account; proposal not a concluded ceasefire.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I37-028",
-    "event_date": "2025-05-29",
-    "publication_date": "2025-05-29",
-    "source": "AP",
-    "kind": "Original headline",
-    "title": "Israel authorizes more settlements in occupied West Bank, sparking criticism as obstacle to Palestinian statehood",
-    "summary": "CBS/AP reported Israeli authorization of 22 settlements including legalization of existing outposts, plus diplomatic criticism.",
-    "url": "https://www.cbsnews.com/news/israel-settlements-west-bank-obstacle-palestinian-statehood/?ftag=CNM-00-10aab4i",
-    "notes": "CBS/AP byline; authorization does not imply all settlements were newly built.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
   },
@@ -2988,6 +3196,32 @@
     "notes": "Map source provenance and visual details unverified; approval not a cadastral determination.",
     "language": "English (published)",
     "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I37-027",
+    "event_date": "2025-05-29",
+    "publication_date": "2025-05-29",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "Israel agrees to Trump-backed ceasefire proposal to free Gaza hostages: White House",
+    "summary": "Fox reported White House confirmation of Israeli acceptance of a proposed deal while Hamas had not accepted it.",
+    "url": "https://www.foxnews.com/world/israel-agrees-trump-backed-ceasefire-proposal-free-gaza-hostages-white-house",
+    "notes": "White House account; proposal not a concluded ceasefire.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I37-028",
+    "event_date": "2025-05-29",
+    "publication_date": "2025-05-29",
+    "source": "AP",
+    "kind": "Original headline",
+    "title": "Israel authorizes more settlements in occupied West Bank, sparking criticism as obstacle to Palestinian statehood",
+    "summary": "CBS/AP reported Israeli authorization of 22 settlements including legalization of existing outposts, plus diplomatic criticism.",
+    "url": "https://www.cbsnews.com/news/israel-settlements-west-bank-obstacle-palestinian-statehood/?ftag=CNM-00-10aab4i",
+    "notes": "CBS/AP byline; authorization does not imply all settlements were newly built.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I194-016",
@@ -3133,6 +3367,32 @@
     "status": "Publisher page / indexed text checked"
   },
   {
+    "id": "I195-002",
+    "event_date": "2025-06-04",
+    "publication_date": "2025-06-04",
+    "source": "United Nations",
+    "kind": "Meeting summary",
+    "title": "Security Council fails to adopt resolution calling for permanent ceasefire in Gaza, owing to veto by United States",
+    "summary": "The US vetoed the text; the other 14 members supported it. US objections included lack of condemnation or disarmament demands concerning Hamas; the draft nevertheless called for hostage release.",
+    "url": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-calling-for-permanent-ceasefire-in-gaza-owing-to-veto-by-united-states",
+    "notes": "Official meeting summary, not verbatim delivery; compare S/2025/353 and A/79/938.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I195-003",
+    "event_date": "2025-06-04",
+    "publication_date": "2025-06-09",
+    "source": "United Nations",
+    "kind": "Official voting report",
+    "title": "Special report of the Security Council - Letter from the President of the Security Council addressed to the President of the General Assembly (A/79/938)",
+    "summary": "Formal report confirms 14 votes in favor and US veto on June 4.",
+    "url": "https://www.un.org/unispal/en/document/special-report-of-the-security-council-letter-from-the-president-of-the-security-council-addressed-to-the-president-of-the-general-assembly-a-79-938",
+    "notes": "Event and publication dates distinct; official web text checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I38-006",
     "event_date": "2025-06-04",
     "publication_date": "2025-06-04",
@@ -3172,28 +3432,15 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I195-002",
-    "event_date": "2025-06-04",
-    "publication_date": "2025-06-04",
-    "source": "United Nations",
-    "kind": "Meeting summary",
-    "title": "Security Council fails to adopt resolution calling for permanent ceasefire in Gaza, owing to veto by United States",
-    "summary": "The US vetoed the text; the other 14 members supported it. US objections included lack of condemnation or disarmament demands concerning Hamas; the draft nevertheless called for hostage release.",
-    "url": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-calling-for-permanent-ceasefire-in-gaza-owing-to-veto-by-united-states",
-    "notes": "Official meeting summary, not verbatim delivery; compare S/2025/353 and A/79/938.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I195-003",
-    "event_date": "2025-06-04",
-    "publication_date": "2025-06-09",
-    "source": "United Nations",
-    "kind": "Official voting report",
-    "title": "Special report of the Security Council - Letter from the President of the Security Council addressed to the President of the General Assembly (A/79/938)",
-    "summary": "Formal report confirms 14 votes in favor and US veto on June 4.",
-    "url": "https://www.un.org/unispal/en/document/special-report-of-the-security-council-letter-from-the-president-of-the-security-council-addressed-to-the-president-of-the-general-assembly-a-79-938",
-    "notes": "Event and publication dates distinct; official web text checked.",
+    "id": "I195-004",
+    "event_date": "2025-06-05",
+    "publication_date": "2025-06-05",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Aid distribution resumes in Gaza, humanitarian group says",
+    "summary": "ABC reports GHF announced resumption following its suspension; report also documents attributed accounts of civilian harm.",
+    "url": "https://www-cdn.abcnews.com/International/aid-distribution-resumes-gaza-humanitarian-group/story?id=122500854",
+    "notes": "Publisher text checked; announcement not proof of safe receipt.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -3263,15 +3510,15 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I195-004",
-    "event_date": "2025-06-05",
-    "publication_date": "2025-06-05",
-    "source": "ABC News",
+    "id": "I195-005",
+    "event_date": "2025-06-06",
+    "publication_date": "2025-06-06",
+    "source": "Reuters",
     "kind": "News article",
-    "title": "Aid distribution resumes in Gaza, humanitarian group says",
-    "summary": "ABC reports GHF announced resumption following its suspension; report also documents attributed accounts of civilian harm.",
-    "url": "https://www-cdn.abcnews.com/International/aid-distribution-resumes-gaza-humanitarian-group/story?id=122500854",
-    "notes": "Publisher text checked; announcement not proof of safe receipt.",
+    "title": "Overcrowding forces halt to Gaza aid distribution, Eid holiday marked by violence",
+    "summary": "Reuters reports renewed interruptions and GHF estimates of food distribution.",
+    "url": "https://www.reuters.com/world/middle-east/us-backed-gaza-humanitarian-foundation-says-all-aid-distribution-sites-are-2025-06-06/",
+    "notes": "Indexed report; GHF meal equivalents are estimates, not measured individual consumption.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -3289,19 +3536,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I195-005",
-    "event_date": "2025-06-06",
-    "publication_date": "2025-06-06",
-    "source": "Reuters",
-    "kind": "News article",
-    "title": "Overcrowding forces halt to Gaza aid distribution, Eid holiday marked by violence",
-    "summary": "Reuters reports renewed interruptions and GHF estimates of food distribution.",
-    "url": "https://www.reuters.com/world/middle-east/us-backed-gaza-humanitarian-foundation-says-all-aid-distribution-sites-are-2025-06-06/",
-    "notes": "Indexed report; GHF meal equivalents are estimates, not measured individual consumption.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I38-015",
     "event_date": "2025-06-09",
     "publication_date": "2025-06-09",
@@ -3311,19 +3545,6 @@
     "summary": "CNN reported worsening shortages despite limited aid resumption and included Palestinian civilian testimony.",
     "url": "https://www.egyptindependent.com/aid-to-gaza-hangs-by-a-thread-amid-looting-and-starvation/",
     "notes": "Syndicated copy; original CNN URL not verified.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
-    "id": "I38-016",
-    "event_date": "2025-06-11",
-    "publication_date": "2025-06-11",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "At least 66 Palestinians killed in shootings on back-to-back days near Gaza aid sites, health ministry says",
-    "summary": "ABC attributed reports of deadly incidents to Gaza health officials and included the Israeli military’s response.",
-    "url": "https://www-cdn.abcnews.com/International/36-palestinians-killed-shooting-gaza-aid-site-health/story?id=122691590",
-    "notes": "Original publisher headline as displayed; numbers are attributed and not independently audited.",
     "language": "English",
     "status": "Publisher page / indexed text checked"
   },
@@ -3350,6 +3571,32 @@
     "summary": "As of June 9, partners reported 258,000 meals through 62 kitchens, compared with 1.07 million daily meals at end April.",
     "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-update-25-may-7-june-2025",
     "notes": "Reporting period ends June 7 but statistics extend beyond it. Food offloaded en route by hungry people and in some cases criminals; categories distinct.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I38-016",
+    "event_date": "2025-06-11",
+    "publication_date": "2025-06-11",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "At least 66 Palestinians killed in shootings on back-to-back days near Gaza aid sites, health ministry says",
+    "summary": "ABC attributed reports of deadly incidents to Gaza health officials and included the Israeli military’s response.",
+    "url": "https://www-cdn.abcnews.com/International/36-palestinians-killed-shooting-gaza-aid-site-health/story?id=122691590",
+    "notes": "Original publisher headline as displayed; numbers are attributed and not independently audited.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
+  },
+  {
+    "id": "I195-008",
+    "event_date": "2025-06-12",
+    "publication_date": "2025-06-12",
+    "source": "United Nations",
+    "kind": "Voting record",
+    "title": "Protection of civilians and upholding legal and humanitarian obligations : resolution / adopted by the General Assembly",
+    "summary": "Official vote record for ES-10/27: 149 yes, 12 no, 19 abstaining and 13 non-voting.",
+    "url": "https://digitallibrary.un.org/record/4083529?ln=en",
+    "notes": "Voting catalogue checked; separate from June 4 veto and legal enforcement.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -3393,19 +3640,6 @@
     "status": "Official catalog checked; playback pending"
   },
   {
-    "id": "I195-008",
-    "event_date": "2025-06-12",
-    "publication_date": "2025-06-12",
-    "source": "United Nations",
-    "kind": "Voting record",
-    "title": "Protection of civilians and upholding legal and humanitarian obligations : resolution / adopted by the General Assembly",
-    "summary": "Official vote record for ES-10/27: 149 yes, 12 no, 19 abstaining and 13 non-voting.",
-    "url": "https://digitallibrary.un.org/record/4083529?ln=en",
-    "notes": "Voting catalogue checked; separate from June 4 veto and legal enforcement.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I38-020",
     "event_date": "2025-06-13",
     "publication_date": "2025-06-13",
@@ -3432,19 +3666,6 @@
     "status": "Publisher video metadata checked; playback pending"
   },
   {
-    "id": "I38-022",
-    "event_date": "2025-06-18",
-    "publication_date": "2025-06-18",
-    "source": "UN OCHA",
-    "kind": "Official report",
-    "title": "Humanitarian Situation Update #297 | Gaza Strip",
-    "summary": "OCHA reported severe shortages in Gaza hospitals and increased nutritional risks during the regional war.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-297-gaza-strip",
-    "notes": "Agency assessment, not an independent legal conclusion.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
     "id": "I195-009",
     "event_date": "2025-06-18",
     "publication_date": "2025-06-18",
@@ -3456,6 +3677,19 @@
     "notes": "UN reproduction of non-UN statement; postponement not abandonment of two-state objective.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I38-022",
+    "event_date": "2025-06-18",
+    "publication_date": "2025-06-18",
+    "source": "UN OCHA",
+    "kind": "Official report",
+    "title": "Humanitarian Situation Update #297 | Gaza Strip",
+    "summary": "OCHA reported severe shortages in Gaza hospitals and increased nutritional risks during the regional war.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-297-gaza-strip",
+    "notes": "Agency assessment, not an independent legal conclusion.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I38-023",
@@ -3484,32 +3718,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I38-025",
-    "event_date": "2025-06-24",
-    "publication_date": "2025-06-24",
-    "source": "NBC News",
-    "kind": "Archival video",
-    "title": "NBC Nightly News Full Episode - June 24",
-    "summary": "NBC’s full broadcast documented the Israel–Iran ceasefire and disputed preliminary assessments of damage to Iran’s nuclear program.",
-    "url": "https://www.youtube.com/watch?v=B0cWeWYRjdc",
-    "notes": "Publisher chapter marker 01:41 for the ceasefire; not a ceasefire in Gaza. Regional context.",
-    "language": "English",
-    "status": "Publisher video metadata checked; playback pending"
-  },
-  {
-    "id": "I38-026",
-    "event_date": "2025-06-24",
-    "publication_date": "2025-06-24",
-    "source": "NBC News",
-    "kind": "Archival video",
-    "title": "Inside Trump's tense day seeking a ceasefire between Israel and Iran",
-    "summary": "NBC reported American diplomacy surrounding the Israel–Iran ceasefire.",
-    "url": "https://www.youtube.com/watch?v=KxQhn-XL1jY",
-    "notes": "Regional context; publisher metadata only.",
-    "language": "English",
-    "status": "Publisher video metadata checked; playback pending"
-  },
-  {
     "id": "I195-010",
     "event_date": "2025-06-24",
     "publication_date": "2025-06-24",
@@ -3534,6 +3742,32 @@
     "notes": "360,000 x 25 kg = 9,000 metric tons, at least 500 below stated tonnage. Approximate figures; reporting cutoffs and conversion require reconciliation, not evidence of intent.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I38-025",
+    "event_date": "2025-06-24",
+    "publication_date": "2025-06-24",
+    "source": "NBC News",
+    "kind": "Archival video",
+    "title": "NBC Nightly News Full Episode - June 24",
+    "summary": "NBC’s full broadcast documented the Israel–Iran ceasefire and disputed preliminary assessments of damage to Iran’s nuclear program.",
+    "url": "https://www.youtube.com/watch?v=B0cWeWYRjdc",
+    "notes": "Publisher chapter marker 01:41 for the ceasefire; not a ceasefire in Gaza. Regional context.",
+    "language": "English",
+    "status": "Publisher video metadata checked; playback pending"
+  },
+  {
+    "id": "I38-026",
+    "event_date": "2025-06-24",
+    "publication_date": "2025-06-24",
+    "source": "NBC News",
+    "kind": "Archival video",
+    "title": "Inside Trump's tense day seeking a ceasefire between Israel and Iran",
+    "summary": "NBC reported American diplomacy surrounding the Israel–Iran ceasefire.",
+    "url": "https://www.youtube.com/watch?v=KxQhn-XL1jY",
+    "notes": "Regional context; publisher metadata only.",
+    "language": "English",
+    "status": "Publisher video metadata checked; playback pending"
   },
   {
     "id": "I38-027",
@@ -3562,19 +3796,6 @@
     "status": "Publisher page / indexed text checked"
   },
   {
-    "id": "I38-029",
-    "event_date": "2025-06-26",
-    "publication_date": "2025-06-26",
-    "source": "UN OCHA",
-    "kind": "Official report",
-    "title": "Humanitarian Situation Update #300 | Gaza Strip",
-    "summary": "OCHA reported critical water shortages, food insecurity and disruption of schooling.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-300-gaza-strip",
-    "notes": "Agency survey and operational estimates; later corrections noted on publisher page.",
-    "language": "English",
-    "status": "Publisher page / indexed text checked"
-  },
-  {
     "id": "I195-012",
     "event_date": "2025-06-26",
     "publication_date": "2025-06-26",
@@ -3599,6 +3820,19 @@
     "notes": "Official verified channel metadata; not playback or independent forensic audit.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I38-029",
+    "event_date": "2025-06-26",
+    "publication_date": "2025-06-26",
+    "source": "UN OCHA",
+    "kind": "Official report",
+    "title": "Humanitarian Situation Update #300 | Gaza Strip",
+    "summary": "OCHA reported critical water shortages, food insecurity and disruption of schooling.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-300-gaza-strip",
+    "notes": "Agency survey and operational estimates; later corrections noted on publisher page.",
+    "language": "English",
+    "status": "Publisher page / indexed text checked"
   },
   {
     "id": "I195-014",
@@ -3861,19 +4095,6 @@
     "status": "Publisher metadata / description checked"
   },
   {
-    "id": "I39-015",
-    "event_date": "2025-07-25",
-    "publication_date": "2025-07-25",
-    "source": "ABC News",
-    "kind": "Video catalog",
-    "title": "Signs of ‘mass starvation’ in Gaza as Israel ramps up offensive",
-    "summary": "Network describes hospital reporting on child malnutrition.",
-    "url": "https://abcnews.com/video/124047514/",
-    "notes": "",
-    "language": "English",
-    "status": "Publisher metadata / description checked"
-  },
-  {
     "id": "I196-002",
     "event_date": "2025-07-25",
     "publication_date": "2025-07-25",
@@ -3896,6 +4117,32 @@
     "summary": "CNN reports reviewing presentation and finding no identified sanctioned-group affiliations in reported incidents.",
     "url": "https://ktvz.com/politics/cnn-us-politics/2025/07/25/us-government-review-found-no-evidence-of-widespread-hamas-theft-of-gaza-aid/",
     "notes": "Syndicated publisher; original review and sampling completeness unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I39-015",
+    "event_date": "2025-07-25",
+    "publication_date": "2025-07-25",
+    "source": "ABC News",
+    "kind": "Video catalog",
+    "title": "Signs of ‘mass starvation’ in Gaza as Israel ramps up offensive",
+    "summary": "Network describes hospital reporting on child malnutrition.",
+    "url": "https://abcnews.com/video/124047514/",
+    "notes": "",
+    "language": "English",
+    "status": "Publisher metadata / description checked"
+  },
+  {
+    "id": "I196-004",
+    "event_date": "2025-07-26",
+    "publication_date": "2025-07-26",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "USAID analysis finds no evidence of widespread aid diversion by Hamas in Gaza",
+    "summary": "ABC reports reviewing the internal presentation and distinguishes the findings from administration assertions.",
+    "url": "https://latency.ingest.abcnews.com/International/usaid-analysis-finds-evidence-widespread-aid-diversion-hamas/story?id=124092822",
+    "notes": "Publisher subdomain; original USAID file not obtained.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -3926,15 +4173,15 @@
     "status": "Publisher metadata / description checked"
   },
   {
-    "id": "I196-004",
-    "event_date": "2025-07-26",
-    "publication_date": "2025-07-26",
-    "source": "ABC News",
-    "kind": "News article",
-    "title": "USAID analysis finds no evidence of widespread aid diversion by Hamas in Gaza",
-    "summary": "ABC reports reviewing the internal presentation and distinguishes the findings from administration assertions.",
-    "url": "https://latency.ingest.abcnews.com/International/usaid-analysis-finds-evidence-widespread-aid-diversion-hamas/story?id=124092822",
-    "notes": "Publisher subdomain; original USAID file not obtained.",
+    "id": "I196-005",
+    "event_date": "2025-07-27",
+    "publication_date": "2025-07-27",
+    "source": "Israel MFA (reproduction)",
+    "kind": "Official statement reproduction",
+    "title": "IDF to initiate tactical pause for humanitarian efforts in Gaza",
+    "summary": "COGAT announces limited humanitarian pauses and measures to facilitate aid.",
+    "url": "https://www.globalsecurity.org/military/library/news/2025/07/mil-250727-israel-mfa01.htm",
+    "notes": "Third-party reproduction; implementation and adequacy not established.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -3978,15 +4225,28 @@
     "status": "Publisher metadata / description checked"
   },
   {
-    "id": "I196-005",
-    "event_date": "2025-07-27",
-    "publication_date": "2025-07-27",
-    "source": "Israel MFA (reproduction)",
-    "kind": "Official statement reproduction",
-    "title": "IDF to initiate tactical pause for humanitarian efforts in Gaza",
-    "summary": "COGAT announces limited humanitarian pauses and measures to facilitate aid.",
-    "url": "https://www.globalsecurity.org/military/library/news/2025/07/mil-250727-israel-mfa01.htm",
-    "notes": "Third-party reproduction; implementation and adequacy not established.",
+    "id": "I196-006",
+    "event_date": "2025-07-28",
+    "publication_date": "2025-07-28",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "United Nations High-Level International Conference — Ministerial meeting and wrap-up session",
+    "summary": "Working-group outcomes and discussion of political, security and reconstruction proposals.",
+    "url": "https://webtv.un.org/en/asset/k1v/k1va8rn5a5",
+    "notes": "Catalogue title abbreviated; duration 02:34:35; multiple audio tracks; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I196-007",
+    "event_date": "2025-07-28",
+    "publication_date": "2025-07-28",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "António Guterres at the United Nations High-Level International Conference",
+    "summary": "Secretary-General conference remarks.",
+    "url": "https://webtv.un.org/en/asset/k15/k15wdeyta1",
+    "notes": "Catalogue title abbreviated; duration 00:05:24; multilingual tracks; playback unverified.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -4039,58 +4299,6 @@
     "summary": "US declines participation, arguing the conference undermines negotiations.",
     "url": "https://www.un.org/unispal/document/united-states-rejects-a-two-state-solution-conference-non-un-document/",
     "notes": "UN-hosted reproduction of US position; not UN endorsement.",
-    "language": "English",
-    "status": "Publisher metadata / description checked"
-  },
-  {
-    "id": "I196-006",
-    "event_date": "2025-07-28",
-    "publication_date": "2025-07-28",
-    "source": "United Nations",
-    "kind": "Video catalogue",
-    "title": "United Nations High-Level International Conference — Ministerial meeting and wrap-up session",
-    "summary": "Working-group outcomes and discussion of political, security and reconstruction proposals.",
-    "url": "https://webtv.un.org/en/asset/k1v/k1va8rn5a5",
-    "notes": "Catalogue title abbreviated; duration 02:34:35; multiple audio tracks; playback unverified.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I196-007",
-    "event_date": "2025-07-28",
-    "publication_date": "2025-07-28",
-    "source": "United Nations",
-    "kind": "Video catalogue",
-    "title": "António Guterres at the United Nations High-Level International Conference",
-    "summary": "Secretary-General conference remarks.",
-    "url": "https://webtv.un.org/en/asset/k15/k15wdeyta1",
-    "notes": "Catalogue title abbreviated; duration 00:05:24; multilingual tracks; playback unverified.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I39-026",
-    "event_date": "2025-07-29",
-    "publication_date": "2025-07-29",
-    "source": "WHO",
-    "kind": "Official alert",
-    "title": "IPC Gaza Strip Food Insecurity and Malnutrition Alert",
-    "summary": "WHO relays IPC warning of severe deterioration and thresholds reached for food consumption and acute malnutrition.",
-    "url": "https://www.who.int/news/item/29-07-2025-ipc-gaza-strip-food-insecurity-and-malnutrition-alert",
-    "notes": "Alert, not a formal area-level famine classification.",
-    "language": "English",
-    "status": "Publisher metadata / description checked"
-  },
-  {
-    "id": "I39-027",
-    "event_date": "2025-07-29",
-    "publication_date": "2025-07-29",
-    "source": "United Nations",
-    "kind": "Declaration",
-    "title": "New York Declaration on the Peaceful Settlement of the Question of Palestine and the Implementation of the Two-State solution – UN High-Level International Conference [AR, EN, FR, ES, RU, CH]",
-    "summary": "Co-chairs outline two-state roadmap and condemn attacks on civilians, hostage-taking and forced displacement.",
-    "url": "https://www.un.org/unispal/document/un-high-level-international-conference-new-york-declaration-29jul2025/",
-    "notes": "Conference declaration, not September General Assembly endorsement.",
     "language": "English",
     "status": "Publisher metadata / description checked"
   },
@@ -4160,15 +4368,28 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I39-028",
-    "event_date": "2025-07-30",
-    "publication_date": "2025-07-30",
+    "id": "I39-026",
+    "event_date": "2025-07-29",
+    "publication_date": "2025-07-29",
+    "source": "WHO",
+    "kind": "Official alert",
+    "title": "IPC Gaza Strip Food Insecurity and Malnutrition Alert",
+    "summary": "WHO relays IPC warning of severe deterioration and thresholds reached for food consumption and acute malnutrition.",
+    "url": "https://www.who.int/news/item/29-07-2025-ipc-gaza-strip-food-insecurity-and-malnutrition-alert",
+    "notes": "Alert, not a formal area-level famine classification.",
+    "language": "English",
+    "status": "Publisher metadata / description checked"
+  },
+  {
+    "id": "I39-027",
+    "event_date": "2025-07-29",
+    "publication_date": "2025-07-29",
     "source": "United Nations",
-    "kind": "Meeting report",
-    "title": "High-Level Conference on Two-State Solution Concludes General Debate, Will Reconvene to Consider Outcome Document – Press Releases",
-    "summary": "General debate concludes; outcome document circulated for later endorsement.",
-    "url": "https://www.un.org/unispal/document/high-level-conference-on-two-state-solution-concludes-general-debate-will-reconvene-to-consider-outcome-document-press-releases/",
-    "notes": "",
+    "kind": "Declaration",
+    "title": "New York Declaration on the Peaceful Settlement of the Question of Palestine and the Implementation of the Two-State solution – UN High-Level International Conference [AR, EN, FR, ES, RU, CH]",
+    "summary": "Co-chairs outline two-state roadmap and condemn attacks on civilians, hostage-taking and forced displacement.",
+    "url": "https://www.un.org/unispal/document/un-high-level-international-conference-new-york-declaration-29jul2025/",
+    "notes": "Conference declaration, not September General Assembly endorsement.",
     "language": "English",
     "status": "Publisher metadata / description checked"
   },
@@ -4186,14 +4407,14 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I39-029",
-    "event_date": "2025-07-31",
-    "publication_date": "2025-07-31",
-    "source": "ABC News",
-    "kind": "Video catalog",
-    "title": "Aid agencies warn of 'mass starvation' in Gaza",
-    "summary": "Mercy Corps CEO discusses obstacles to aid delivery.",
-    "url": "https://abcnews.com/video/124245069/",
+    "id": "I39-028",
+    "event_date": "2025-07-30",
+    "publication_date": "2025-07-30",
+    "source": "United Nations",
+    "kind": "Meeting report",
+    "title": "High-Level Conference on Two-State Solution Concludes General Debate, Will Reconvene to Consider Outcome Document – Press Releases",
+    "summary": "General debate concludes; outcome document circulated for later endorsement.",
+    "url": "https://www.un.org/unispal/document/high-level-conference-on-two-state-solution-concludes-general-debate-will-reconvene-to-consider-outcome-document-press-releases/",
     "notes": "",
     "language": "English",
     "status": "Publisher metadata / description checked"
@@ -4223,6 +4444,19 @@
     "notes": "Social media original and complete remarks not independently retrieved.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I39-029",
+    "event_date": "2025-07-31",
+    "publication_date": "2025-07-31",
+    "source": "ABC News",
+    "kind": "Video catalog",
+    "title": "Aid agencies warn of 'mass starvation' in Gaza",
+    "summary": "Mercy Corps CEO discusses obstacles to aid delivery.",
+    "url": "https://abcnews.com/video/124245069/",
+    "notes": "",
+    "language": "English",
+    "status": "Publisher metadata / description checked"
   },
   {
     "id": "I40-001",
@@ -4290,6 +4524,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I197-002",
+    "event_date": "2025-08-07",
+    "publication_date": "2025-08-07",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Israeli Prime Minister Netanyahu says Israel intends to take over Gaza",
+    "summary": "Catalogue describes Netanyahu announcing intention to control the territory.",
+    "url": "https://www.youtube.com/watch?v=vl-WKSEH5F0",
+    "notes": "Video metadata only; not a legal transfer of sovereignty.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I40-005",
     "event_date": "2025-08-07",
     "publication_date": "2025-08-07",
@@ -4311,45 +4558,6 @@
     "title": "Netanyahu confirms Israel will take control of Gaza to ‘liberate’ people from Hamas",
     "summary": "Bill Hemmer interview excerpt, catalogue duration 3:48. Same interview as related article.",
     "url": "https://www.foxnews.com/video/6376659553112",
-    "notes": "Selective record; source title retained. No independent audiovisual audit.",
-    "language": "English",
-    "status": "Publisher metadata / description checked; playback unaudited"
-  },
-  {
-    "id": "I197-002",
-    "event_date": "2025-08-07",
-    "publication_date": "2025-08-07",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "Israeli Prime Minister Netanyahu says Israel intends to take over Gaza",
-    "summary": "Catalogue describes Netanyahu announcing intention to control the territory.",
-    "url": "https://www.youtube.com/watch?v=vl-WKSEH5F0",
-    "notes": "Video metadata only; not a legal transfer of sovereignty.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I40-007",
-    "event_date": "2025-08-08",
-    "publication_date": "2025-08-08",
-    "source": "NBC News",
-    "kind": "Video catalog",
-    "title": "Meet the Press NOW - Aug. 8",
-    "summary": "Cabinet approval of Gaza City plan and Red Cross concerns; publisher chapters 10:00 and 50:27 refer to broadcast segments, not event times.",
-    "url": "https://www.youtube.com/watch?v=olI4-dy_J38",
-    "notes": "Selective record; source title retained. No independent audiovisual audit.",
-    "language": "English",
-    "status": "Publisher metadata / description checked; playback unaudited"
-  },
-  {
-    "id": "I40-008",
-    "event_date": "2025-08-08",
-    "publication_date": "2025-08-08",
-    "source": "ABC News",
-    "kind": "Video catalog",
-    "title": "Israel intends to fully occupy Gaza: Netanyahu",
-    "summary": "US ABC verified channel describes protests and cabinet decision; distinguish Gaza City approval from broader stated objectives.",
-    "url": "https://www.youtube.com/watch?v=_XmlL0MUE6g",
     "notes": "Selective record; source title retained. No independent audiovisual audit.",
     "language": "English",
     "status": "Publisher metadata / description checked; playback unaudited"
@@ -4420,14 +4628,27 @@
     "status": "Source text or catalogue metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I40-009",
-    "event_date": "2025-08-10",
-    "publication_date": "2025-08-10",
+    "id": "I40-007",
+    "event_date": "2025-08-08",
+    "publication_date": "2025-08-08",
+    "source": "NBC News",
+    "kind": "Video catalog",
+    "title": "Meet the Press NOW - Aug. 8",
+    "summary": "Cabinet approval of Gaza City plan and Red Cross concerns; publisher chapters 10:00 and 50:27 refer to broadcast segments, not event times.",
+    "url": "https://www.youtube.com/watch?v=olI4-dy_J38",
+    "notes": "Selective record; source title retained. No independent audiovisual audit.",
+    "language": "English",
+    "status": "Publisher metadata / description checked; playback unaudited"
+  },
+  {
+    "id": "I40-008",
+    "event_date": "2025-08-08",
+    "publication_date": "2025-08-08",
     "source": "ABC News",
     "kind": "Video catalog",
-    "title": "Netanyahu stands firm on plans to take control of Gaza City amid outcry",
-    "summary": "Reports demonstrations in Tel Aviv, London and Istanbul.",
-    "url": "https://abcnews.com/video/124520755/",
+    "title": "Israel intends to fully occupy Gaza: Netanyahu",
+    "summary": "US ABC verified channel describes protests and cabinet decision; distinguish Gaza City approval from broader stated objectives.",
+    "url": "https://www.youtube.com/watch?v=_XmlL0MUE6g",
     "notes": "Selective record; source title retained. No independent audiovisual audit.",
     "language": "English",
     "status": "Publisher metadata / description checked; playback unaudited"
@@ -4444,6 +4665,19 @@
     "notes": "Official meeting summary, not verbatim record; meeting 9975.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I40-009",
+    "event_date": "2025-08-10",
+    "publication_date": "2025-08-10",
+    "source": "ABC News",
+    "kind": "Video catalog",
+    "title": "Netanyahu stands firm on plans to take control of Gaza City amid outcry",
+    "summary": "Reports demonstrations in Tel Aviv, London and Istanbul.",
+    "url": "https://abcnews.com/video/124520755/",
+    "notes": "Selective record; source title retained. No independent audiovisual audit.",
+    "language": "English",
+    "status": "Publisher metadata / description checked; playback unaudited"
   },
   {
     "id": "I40-010",
@@ -4498,6 +4732,19 @@
     "status": "Publisher metadata / description checked; playback unaudited"
   },
   {
+    "id": "I197-007",
+    "event_date": "2025-08-18",
+    "publication_date": "2025-08-18",
+    "source": "Peace Now",
+    "kind": "NGO report",
+    "title": "Hearing on final approval to the E1 plan and advancing a total of 3,753 housing units in the West Bank",
+    "summary": "Lists proposed E1 approval at 3,401 units, but body also references 3,412; updated plan table lists 1,378 and 2,373 units, summing to 3,751.",
+    "url": "https://peacenow.org.il/en/hearing-on-final-approval-to-the-e1-plan-and-advancing-a-total-of-3753-housing-units-in-the-west-bank",
+    "notes": "Page contains later-updated table; counts need original official plan schedules.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I40-013",
     "event_date": "2025-08-18",
     "publication_date": "2025-08-18",
@@ -4537,19 +4784,6 @@
     "status": "Publisher metadata / description checked; playback unaudited"
   },
   {
-    "id": "I197-007",
-    "event_date": "2025-08-18",
-    "publication_date": "2025-08-18",
-    "source": "Peace Now",
-    "kind": "NGO report",
-    "title": "Hearing on final approval to the E1 plan and advancing a total of 3,753 housing units in the West Bank",
-    "summary": "Lists proposed E1 approval at 3,401 units, but body also references 3,412; updated plan table lists 1,378 and 2,373 units, summing to 3,751.",
-    "url": "https://peacenow.org.il/en/hearing-on-final-approval-to-the-e1-plan-and-advancing-a-total-of-3753-housing-units-in-the-west-bank",
-    "notes": "Page contains later-updated table; counts need original official plan schedules.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I40-016",
     "event_date": "2025-08-19",
     "publication_date": "2025-08-19",
@@ -4574,19 +4808,6 @@
     "notes": "Selective record; source title retained. No independent audiovisual audit.",
     "language": "English",
     "status": "Publisher metadata / description checked; playback unaudited"
-  },
-  {
-    "id": "I40-018",
-    "event_date": "2025-08-20",
-    "publication_date": "2025-08-20",
-    "source": "United Nations",
-    "kind": "Official document",
-    "title": "Secretary-General warns settlement plan in E1 area of the occupied West Bank threatens two-State solution",
-    "summary": "Statement condemns planning approval for over 3,400 housing units and warns of effects on territorial continuity; not completed construction.",
-    "url": "https://www.un.org/unispal/document/sg-statement-20aug25/",
-    "notes": "Selective record; source title retained. No independent audiovisual audit.",
-    "language": "English",
-    "status": "Official source text / date checked"
   },
   {
     "id": "I197-008",
@@ -4615,27 +4836,14 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I40-019",
-    "event_date": "2025-08-21",
-    "publication_date": "2025-08-21",
-    "source": "UN OCHA",
+    "id": "I40-018",
+    "event_date": "2025-08-20",
+    "publication_date": "2025-08-20",
+    "source": "United Nations",
     "kind": "Official document",
-    "title": "Humanitarian Situation Update #315 | Gaza Strip",
-    "summary": "Reports hunger, risks to NGO operations and deteriorating sanitation.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-315-gaza-strip",
-    "notes": "Selective record; source title retained. No independent audiovisual audit.",
-    "language": "English",
-    "status": "Official source text / date checked"
-  },
-  {
-    "id": "I40-020",
-    "event_date": "2025-08-21",
-    "publication_date": "2025-08-21",
-    "source": "UN OHCHR",
-    "kind": "Official document",
-    "title": "UN Human Rights in the Occupied Palestinian Territory: E1 settlement plan, another unlawful step to consolidate the annexation of the occupied West Bank, including East Jerusalem",
-    "summary": "UN legal and humanitarian assessment; not a new court ruling. Arabic link listed.",
-    "url": "https://www.un.org/unispal/document/ohchr-press-release-21aug25/",
+    "title": "Secretary-General warns settlement plan in E1 area of the occupied West Bank threatens two-State solution",
+    "summary": "Statement condemns planning approval for over 3,400 housing units and warns of effects on territorial continuity; not completed construction.",
+    "url": "https://www.un.org/unispal/document/sg-statement-20aug25/",
     "notes": "Selective record; source title retained. No independent audiovisual audit.",
     "language": "English",
     "status": "Official source text / date checked"
@@ -4680,69 +4888,30 @@
     "status": "Source text or catalogue metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I40-021",
-    "event_date": "2025-08-22",
-    "publication_date": "2025-08-22",
-    "source": "IPC",
+    "id": "I40-019",
+    "event_date": "2025-08-21",
+    "publication_date": "2025-08-21",
+    "source": "UN OCHA",
     "kind": "Official document",
-    "title": "Gaza Strip: Acute Food Insecurity Situation for 1 July - 15 August 2025 and Projection for 16 August - 30 September 2025",
-    "summary": "Famine classified with reasonable evidence in Gaza Governorate as of August 15; projected expansion elsewhere is not an observed classification.",
-    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1159696",
+    "title": "Humanitarian Situation Update #315 | Gaza Strip",
+    "summary": "Reports hunger, risks to NGO operations and deteriorating sanitation.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-315-gaza-strip",
     "notes": "Selective record; source title retained. No independent audiovisual audit.",
     "language": "English",
     "status": "Official source text / date checked"
   },
   {
-    "id": "I40-022",
-    "event_date": "2025-08-22",
-    "publication_date": "2025-08-22",
-    "source": "NBC News",
-    "kind": "Video catalog",
-    "title": "Global group: Famine hits parts of Gaza",
-    "summary": "Network report on IPC finding and Trump’s hostage remarks.",
-    "url": "https://www.youtube.com/watch?v=WHYM1zmvq4c",
+    "id": "I40-020",
+    "event_date": "2025-08-21",
+    "publication_date": "2025-08-21",
+    "source": "UN OHCHR",
+    "kind": "Official document",
+    "title": "UN Human Rights in the Occupied Palestinian Territory: E1 settlement plan, another unlawful step to consolidate the annexation of the occupied West Bank, including East Jerusalem",
+    "summary": "UN legal and humanitarian assessment; not a new court ruling. Arabic link listed.",
+    "url": "https://www.un.org/unispal/document/ohchr-press-release-21aug25/",
     "notes": "Selective record; source title retained. No independent audiovisual audit.",
     "language": "English",
-    "status": "Publisher metadata / description checked; playback unaudited"
-  },
-  {
-    "id": "I40-023",
-    "event_date": "2025-08-22",
-    "publication_date": "2025-08-22",
-    "source": "ABC News",
-    "kind": "Video catalog",
-    "title": "Famine declared in Gaza City amid Israel's siege, with 500,000 facing starvation",
-    "summary": "Publisher headline; Israeli rejection noted. IPC finding applies to Gaza Governorate, not entire territory.",
-    "url": "https://abcnews.com/video/124904775/",
-    "notes": "Selective record; source title retained. No independent audiovisual audit.",
-    "language": "English",
-    "status": "Publisher metadata / description checked; playback unaudited"
-  },
-  {
-    "id": "I40-024",
-    "event_date": "2025-08-22",
-    "publication_date": "2025-08-22",
-    "source": "ABC News",
-    "kind": "Video catalog",
-    "title": "American doctor who traveled to Gaza discusses new IPC report on Gaza",
-    "summary": "Emergency physician Thaer Ahmad reacts to the assessment.",
-    "url": "https://abcnews.com/video/124898712/",
-    "notes": "Selective record; source title retained. No independent audiovisual audit.",
-    "language": "English",
-    "status": "Publisher metadata / description checked; playback unaudited"
-  },
-  {
-    "id": "I40-025",
-    "event_date": "2025-08-22",
-    "publication_date": "2025-08-23",
-    "source": "ABC News",
-    "kind": "News report",
-    "title": "Famine determined in parts of Gaza, 500,000 experiencing 'catastrophic' hunger: Report",
-    "summary": "Mary Kekatos explains IPC classification and projected spread; publication follows report release.",
-    "url": "https://abcnews.com/amp/International/famine-determined-parts-gaza-500000-experiencing-catastrophic-hunger/story?id=124843218",
-    "notes": "Selective record; source title retained. No independent audiovisual audit.",
-    "language": "English",
-    "status": "Publisher or syndication indexed text and date checked"
+    "status": "Official source text / date checked"
   },
   {
     "id": "I197-012",
@@ -4847,6 +5016,71 @@
     "notes": "Duration 39:36; English; no playback or transcript synchronization.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I40-021",
+    "event_date": "2025-08-22",
+    "publication_date": "2025-08-22",
+    "source": "IPC",
+    "kind": "Official document",
+    "title": "Gaza Strip: Acute Food Insecurity Situation for 1 July - 15 August 2025 and Projection for 16 August - 30 September 2025",
+    "summary": "Famine classified with reasonable evidence in Gaza Governorate as of August 15; projected expansion elsewhere is not an observed classification.",
+    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1159696",
+    "notes": "Selective record; source title retained. No independent audiovisual audit.",
+    "language": "English",
+    "status": "Official source text / date checked"
+  },
+  {
+    "id": "I40-022",
+    "event_date": "2025-08-22",
+    "publication_date": "2025-08-22",
+    "source": "NBC News",
+    "kind": "Video catalog",
+    "title": "Global group: Famine hits parts of Gaza",
+    "summary": "Network report on IPC finding and Trump’s hostage remarks.",
+    "url": "https://www.youtube.com/watch?v=WHYM1zmvq4c",
+    "notes": "Selective record; source title retained. No independent audiovisual audit.",
+    "language": "English",
+    "status": "Publisher metadata / description checked; playback unaudited"
+  },
+  {
+    "id": "I40-023",
+    "event_date": "2025-08-22",
+    "publication_date": "2025-08-22",
+    "source": "ABC News",
+    "kind": "Video catalog",
+    "title": "Famine declared in Gaza City amid Israel's siege, with 500,000 facing starvation",
+    "summary": "Publisher headline; Israeli rejection noted. IPC finding applies to Gaza Governorate, not entire territory.",
+    "url": "https://abcnews.com/video/124904775/",
+    "notes": "Selective record; source title retained. No independent audiovisual audit.",
+    "language": "English",
+    "status": "Publisher metadata / description checked; playback unaudited"
+  },
+  {
+    "id": "I40-024",
+    "event_date": "2025-08-22",
+    "publication_date": "2025-08-22",
+    "source": "ABC News",
+    "kind": "Video catalog",
+    "title": "American doctor who traveled to Gaza discusses new IPC report on Gaza",
+    "summary": "Emergency physician Thaer Ahmad reacts to the assessment.",
+    "url": "https://abcnews.com/video/124898712/",
+    "notes": "Selective record; source title retained. No independent audiovisual audit.",
+    "language": "English",
+    "status": "Publisher metadata / description checked; playback unaudited"
+  },
+  {
+    "id": "I40-025",
+    "event_date": "2025-08-22",
+    "publication_date": "2025-08-23",
+    "source": "ABC News",
+    "kind": "News report",
+    "title": "Famine determined in parts of Gaza, 500,000 experiencing 'catastrophic' hunger: Report",
+    "summary": "Mary Kekatos explains IPC classification and projected spread; publication follows report release.",
+    "url": "https://abcnews.com/amp/International/famine-determined-parts-gaza-500000-experiencing-catastrophic-hunger/story?id=124843218",
+    "notes": "Selective record; source title retained. No independent audiovisual audit.",
+    "language": "English",
+    "status": "Publisher or syndication indexed text and date checked"
   },
   {
     "id": "I40-026",
@@ -5109,6 +5343,19 @@
     "status": "PDF page 1 visually checked"
   },
   {
+    "id": "I200-003",
+    "event_date": "2025-09-12",
+    "publication_date": "2025-09-12",
+    "source": "United Nations Digital Library",
+    "kind": "Official voting record",
+    "title": "Endorsement of the New York Declaration on the Peaceful Settlement of the Question of Palestine and the Implementation of the Two-State Solution",
+    "summary": "Decision A/DEC/80/506 adopted 142–10 with 12 abstentions.",
+    "url": "https://digitallibrary.un.org/record/4088073",
+    "notes": "Formal vote record complements inherited meeting summary; not bilateral treaty or UN membership admission.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
     "id": "I41-007",
     "event_date": "2025-09-12",
     "publication_date": "2025-09-12",
@@ -5135,17 +5382,30 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
-    "id": "I200-003",
-    "event_date": "2025-09-12",
-    "publication_date": "2025-09-12",
-    "source": "United Nations Digital Library",
-    "kind": "Official voting record",
-    "title": "Endorsement of the New York Declaration on the Peaceful Settlement of the Question of Palestine and the Implementation of the Two-State Solution",
-    "summary": "Decision A/DEC/80/506 adopted 142–10 with 12 abstentions.",
-    "url": "https://digitallibrary.un.org/record/4088073",
-    "notes": "Formal vote record complements inherited meeting summary; not bilateral treaty or UN membership admission.",
+    "id": "I200-004",
+    "event_date": "2025-09-16",
+    "publication_date": "2025-09-16",
+    "source": "UN Commission of Inquiry",
+    "kind": "Official press release",
+    "title": "Israel has committed genocide in the Gaza Strip, UN Commission of Inquiry finds",
+    "summary": "Commission concludes that four convention-prohibited categories of acts and specific intent were established in its assessment; evidence period ends July 31, 2025.",
+    "url": "https://www.un.org/unispal/en/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25",
+    "notes": "Attributed commission finding, not final ICJ merits judgment. Israel rejects mandate, methods and conclusions; independent underlying evidence audit pending.",
     "language": "English",
     "status": "Source text or indexed excerpt checked"
+  },
+  {
+    "id": "I200-005",
+    "event_date": "2025-09-16",
+    "publication_date": "2025-09-16",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "UN report alleges Israel committing genocide in Gaza",
+    "summary": "US ABC News catalogue describes commission finding and Israeli rejection.",
+    "url": "https://www.youtube.com/watch?v=DJzbfcvHYzQ",
+    "notes": "Not Australian ABC; catalogue only, not playback.",
+    "language": "English",
+    "status": "Catalogue metadata checked"
   },
   {
     "id": "I41-009",
@@ -5213,32 +5473,6 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
-    "id": "I200-004",
-    "event_date": "2025-09-16",
-    "publication_date": "2025-09-16",
-    "source": "UN Commission of Inquiry",
-    "kind": "Official press release",
-    "title": "Israel has committed genocide in the Gaza Strip, UN Commission of Inquiry finds",
-    "summary": "Commission concludes that four convention-prohibited categories of acts and specific intent were established in its assessment; evidence period ends July 31, 2025.",
-    "url": "https://www.un.org/unispal/en/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25",
-    "notes": "Attributed commission finding, not final ICJ merits judgment. Israel rejects mandate, methods and conclusions; independent underlying evidence audit pending.",
-    "language": "English",
-    "status": "Source text or indexed excerpt checked"
-  },
-  {
-    "id": "I200-005",
-    "event_date": "2025-09-16",
-    "publication_date": "2025-09-16",
-    "source": "ABC News",
-    "kind": "Video catalogue",
-    "title": "UN report alleges Israel committing genocide in Gaza",
-    "summary": "US ABC News catalogue describes commission finding and Israeli rejection.",
-    "url": "https://www.youtube.com/watch?v=DJzbfcvHYzQ",
-    "notes": "Not Australian ABC; catalogue only, not playback.",
-    "language": "English",
-    "status": "Catalogue metadata checked"
-  },
-  {
     "id": "I41-014",
     "event_date": "2025-09-18",
     "publication_date": "2025-09-18",
@@ -5248,32 +5482,6 @@
     "summary": "OCHA reported damage to shelters and deteriorating services in Gaza City.",
     "url": "https://www.ochaopt.org/content/humanitarian-situation-update-323-gaza-strip",
     "notes": "Displacement movements are not unique-person counts.",
-    "language": "English",
-    "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
-  },
-  {
-    "id": "I41-015",
-    "event_date": "2025-09-21",
-    "publication_date": "2025-09-21",
-    "source": "CNN (syndicated)",
-    "kind": "News report",
-    "title": "Britain, Canada and Australia formally recognize a Palestinian state, deepening Israel’s isolation",
-    "summary": "CNN reported formal recognition by three states and Netanyahu’s rejection.",
-    "url": "https://krdo.com/news/national-world/cnn-world/2025/09/21/britain-canada-and-australia-formally-recognize-a-palestinian-state-deepening-israels-isolation-2/",
-    "notes": "CNN byline at KRDO; recognition is separate from UN membership.",
-    "language": "English",
-    "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
-  },
-  {
-    "id": "I41-016",
-    "event_date": "2025-09-21",
-    "publication_date": "2025-09-21",
-    "source": "Fox News",
-    "kind": "News report",
-    "title": "UK, Canada, Australia recognize Palestinian state; Netanyahu vows ‘it will not happen’",
-    "summary": "Fox described the recognition decisions, governments’ arguments and Israeli opposition.",
-    "url": "https://www.foxnews.com/world/uk-canada-australia-recognize-palestinian-state-netanyahu-vows-it-not-happen",
-    "notes": "AP contributed; Fox byline.",
     "language": "English",
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
@@ -5315,6 +5523,32 @@
     "notes": "UN hosts non-UN document without endorsing its contents.",
     "language": "English",
     "status": "Source text or indexed excerpt checked"
+  },
+  {
+    "id": "I41-015",
+    "event_date": "2025-09-21",
+    "publication_date": "2025-09-21",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "Britain, Canada and Australia formally recognize a Palestinian state, deepening Israel’s isolation",
+    "summary": "CNN reported formal recognition by three states and Netanyahu’s rejection.",
+    "url": "https://krdo.com/news/national-world/cnn-world/2025/09/21/britain-canada-and-australia-formally-recognize-a-palestinian-state-deepening-israels-isolation-2/",
+    "notes": "CNN byline at KRDO; recognition is separate from UN membership.",
+    "language": "English",
+    "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
+  },
+  {
+    "id": "I41-016",
+    "event_date": "2025-09-21",
+    "publication_date": "2025-09-21",
+    "source": "Fox News",
+    "kind": "News report",
+    "title": "UK, Canada, Australia recognize Palestinian state; Netanyahu vows ‘it will not happen’",
+    "summary": "Fox described the recognition decisions, governments’ arguments and Israeli opposition.",
+    "url": "https://www.foxnews.com/world/uk-canada-australia-recognize-palestinian-state-netanyahu-vows-it-not-happen",
+    "notes": "AP contributed; Fox byline.",
+    "language": "English",
+    "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
     "id": "I41-017",
@@ -5382,6 +5616,32 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
+    "id": "I200-009",
+    "event_date": "2025-09-29",
+    "publication_date": "2025-09-29",
+    "source": "White House / American Presidency Project",
+    "kind": "Primary document reproduction",
+    "title": "White House Press Release - President Donald J. Trump’s Comprehensive Plan to End the Gaza Conflict",
+    "summary": "Published proposal sets out a conditional cessation of hostilities, exchange arrangements, staged withdrawal and transitional governance.",
+    "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-president-donald-j-trumps-comprehensive-plan-end-the-gaza",
+    "notes": "Proposal is not signed bilateral agreement; compare later implementation separately.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
+    "id": "I200-010",
+    "event_date": "2025-09-29",
+    "publication_date": "2025-09-29",
+    "source": "CNN (syndicated)",
+    "kind": "News report",
+    "title": "What’s in the White House’s latest peace plan to end the war in Gaza",
+    "summary": "CNN describes publicly released twenty-point proposal and Netanyahu support; Hamas acceptance had not yet been established.",
+    "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/09/29/whats-in-the-white-houses-latest-peace-plan-to-end-the-war-in-gaza/",
+    "notes": "Syndicated CNN byline, not ABC News despite host domain.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked"
+  },
+  {
     "id": "I41-022",
     "event_date": "2025-09-29",
     "publication_date": "2025-09-29",
@@ -5447,30 +5707,17 @@
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
   },
   {
-    "id": "I200-009",
-    "event_date": "2025-09-29",
-    "publication_date": "2025-09-29",
-    "source": "White House / American Presidency Project",
-    "kind": "Primary document reproduction",
-    "title": "White House Press Release - President Donald J. Trump’s Comprehensive Plan to End the Gaza Conflict",
-    "summary": "Published proposal sets out a conditional cessation of hostilities, exchange arrangements, staged withdrawal and transitional governance.",
-    "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-president-donald-j-trumps-comprehensive-plan-end-the-gaza",
-    "notes": "Proposal is not signed bilateral agreement; compare later implementation separately.",
-    "language": "English",
-    "status": "Source text or indexed excerpt checked"
-  },
-  {
-    "id": "I200-010",
-    "event_date": "2025-09-29",
-    "publication_date": "2025-09-29",
-    "source": "CNN (syndicated)",
+    "id": "I200-011",
+    "event_date": "2025-09-30",
+    "publication_date": "2025-09-30",
+    "source": "Fox News",
     "kind": "News report",
-    "title": "What’s in the White House’s latest peace plan to end the war in Gaza",
-    "summary": "CNN describes publicly released twenty-point proposal and Netanyahu support; Hamas acceptance had not yet been established.",
-    "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/09/29/whats-in-the-white-houses-latest-peace-plan-to-end-the-war-in-gaza/",
-    "notes": "Syndicated CNN byline, not ABC News despite host domain.",
+    "title": "Trump gives Hamas 'three to four days' to accept plan or meet a 'a very sad end'",
+    "summary": "Reports deadline and competing political reactions to proposed agreement.",
+    "url": "https://www.foxnews.com/world/trump-gives-hamas-three-four-days-accept-plan-meet-a-very-sad-end",
+    "notes": "Search-index report checked; exact original publication timestamp not recovered. Event date based on report context.",
     "language": "English",
-    "status": "Source text or indexed excerpt checked"
+    "status": "Indexed report; publication date provisional"
   },
   {
     "id": "I41-027",
@@ -5484,19 +5731,6 @@
     "notes": "Syndicated Reuters; conditional proposal, not final agreement; updated September 30.",
     "language": "English",
     "status": "Indexed publisher/host metadata and excerpt checked; no independent playback or original-version snapshot audit"
-  },
-  {
-    "id": "I200-011",
-    "event_date": "2025-09-30",
-    "publication_date": "2025-09-30",
-    "source": "Fox News",
-    "kind": "News report",
-    "title": "Trump gives Hamas 'three to four days' to accept plan or meet a 'a very sad end'",
-    "summary": "Reports deadline and competing political reactions to proposed agreement.",
-    "url": "https://www.foxnews.com/world/trump-gives-hamas-three-four-days-accept-plan-meet-a-very-sad-end",
-    "notes": "Search-index report checked; exact original publication timestamp not recovered. Event date based on report context.",
-    "language": "English",
-    "status": "Indexed report; publication date provisional"
   },
   {
     "id": "I42-001",
@@ -5577,6 +5811,19 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
+    "id": "I201-001",
+    "event_date": "2025-10-12",
+    "publication_date": "2025-10-12",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Humanitarian aid begins moving into Gaza as ceasefire holds",
+    "summary": "NBC catalogue describes aid groups moving into Gaza and returning displaced Palestinians.",
+    "url": "https://www.youtube.com/watch?v=TxVCA-LW6K0",
+    "notes": "Published October 12; playback and duration unchecked.",
+    "language": "English (published text or catalogue)",
+    "status": "Catalogue metadata checked; playback unverified"
+  },
+  {
     "id": "I42-007",
     "event_date": "2025-10-12",
     "publication_date": "2025-10-12",
@@ -5590,15 +5837,41 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
-    "id": "I201-001",
-    "event_date": "2025-10-12",
-    "publication_date": "2025-10-12",
-    "source": "NBC News",
+    "id": "I201-002",
+    "event_date": "2025-10-13",
+    "publication_date": "2025-10-13",
+    "source": "ICRC Iran",
+    "kind": "Institutional mirror",
+    "title": "Israel and the occupied territories: ICRC facilitates the return of 20 hostages and 1,809 detainees as part of ceasefire agreement",
+    "summary": "Regional mirror retains original title with 1,809, but body gives corrected 1,808 direct transfers and 1,968 overall releases.",
+    "url": "https://ir.icrc.org/en/2025/10/israel-and-the-occupied-territories-icrc-facilitates-the-return-of-20-hostages-and-1-809-detainees-as-part-of-ceasefire-agreement/",
+    "notes": "Primary ICRC page explicitly explains administrative correction; exact correction date unknown. https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-20-hostages-and-1809-detainees",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I201-003",
+    "event_date": "2025-10-13",
+    "publication_date": "2025-10-13",
+    "source": "United Nations in Egypt",
+    "kind": "Official statement",
+    "title": "Statement attributable to the Spokesperson for the Secretary-General - on Gaza",
+    "summary": "Welcomes implementation of ceasefire, credits mediation and calls for durable two-state political process.",
+    "url": "https://egypt.un.org/en/303154-statement-attributable-spokesperson-secretary-general-gaza",
+    "notes": "Published statement attributed to spokesperson Stéphane Dujarric, not independently verified oral delivery.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I201-004",
+    "event_date": "2025-10-13",
+    "publication_date": "2025-10-13",
+    "source": "Egyptian Presidency",
     "kind": "Video catalogue",
-    "title": "Humanitarian aid begins moving into Gaza as ceasefire holds",
-    "summary": "NBC catalogue describes aid groups moving into Gaza and returning displaced Palestinians.",
-    "url": "https://www.youtube.com/watch?v=TxVCA-LW6K0",
-    "notes": "Published October 12; playback and duration unchecked.",
+    "title": "Sharm El-Sheikh Summit for Peace on the Agreement to End the War in Gaza",
+    "summary": "Official presidency catalogue records summit on agreement to end Gaza war.",
+    "url": "https://www.youtube.com/watch?v=JsCfRf1hkaw",
+    "notes": "Event and upload October 13; duration, completeness and oral contents not checked.",
     "language": "English (published text or catalogue)",
     "status": "Catalogue metadata checked; playback unverified"
   },
@@ -5679,45 +5952,6 @@
     "notes": "Separate from an Israel–Hamas signed operational agreement; aspirations are not outcomes.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
-  },
-  {
-    "id": "I201-002",
-    "event_date": "2025-10-13",
-    "publication_date": "2025-10-13",
-    "source": "ICRC Iran",
-    "kind": "Institutional mirror",
-    "title": "Israel and the occupied territories: ICRC facilitates the return of 20 hostages and 1,809 detainees as part of ceasefire agreement",
-    "summary": "Regional mirror retains original title with 1,809, but body gives corrected 1,808 direct transfers and 1,968 overall releases.",
-    "url": "https://ir.icrc.org/en/2025/10/israel-and-the-occupied-territories-icrc-facilitates-the-return-of-20-hostages-and-1-809-detainees-as-part-of-ceasefire-agreement/",
-    "notes": "Primary ICRC page explicitly explains administrative correction; exact correction date unknown. https://www.icrc.org/en/news-release/israel-and-occupied-territories-icrc-facilitates-return-20-hostages-and-1809-detainees",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I201-003",
-    "event_date": "2025-10-13",
-    "publication_date": "2025-10-13",
-    "source": "United Nations in Egypt",
-    "kind": "Official statement",
-    "title": "Statement attributable to the Spokesperson for the Secretary-General - on Gaza",
-    "summary": "Welcomes implementation of ceasefire, credits mediation and calls for durable two-state political process.",
-    "url": "https://egypt.un.org/en/303154-statement-attributable-spokesperson-secretary-general-gaza",
-    "notes": "Published statement attributed to spokesperson Stéphane Dujarric, not independently verified oral delivery.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher text checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I201-004",
-    "event_date": "2025-10-13",
-    "publication_date": "2025-10-13",
-    "source": "Egyptian Presidency",
-    "kind": "Video catalogue",
-    "title": "Sharm El-Sheikh Summit for Peace on the Agreement to End the War in Gaza",
-    "summary": "Official presidency catalogue records summit on agreement to end Gaza war.",
-    "url": "https://www.youtube.com/watch?v=JsCfRf1hkaw",
-    "notes": "Event and upload October 13; duration, completeness and oral contents not checked.",
-    "language": "English (published text or catalogue)",
-    "status": "Catalogue metadata checked; playback unverified"
   },
   {
     "id": "I42-014",
@@ -5811,19 +6045,6 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
-    "id": "I42-021",
-    "event_date": "2025-10-22",
-    "publication_date": "2025-10-22",
-    "source": "International Court of Justice / UN",
-    "kind": "Advisory opinion",
-    "title": "ICJ Advisory Opinion – Obligations of Israel in relation to the Presence and Activities of the United Nations, Other International Organizations and Third States in and in relation to the Occupied Palestinian Territory (A/80/502)",
-    "summary": "The Court stated Israel’s duties to ensure essential supplies and facilitate relief; separate and dissenting opinions are linked.",
-    "url": "https://www.un.org/unispal/document/icj-advisory-opinion-22oct2025/",
-    "notes": "Advisory opinion, distinct from genocide merits proceedings; operative excerpt checked, not entire record.",
-    "language": "English",
-    "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
-  },
-  {
     "id": "I201-005",
     "event_date": "2025-10-22",
     "publication_date": "2025-10-22",
@@ -5863,6 +6084,19 @@
     "status": "Catalogue metadata checked; playback unverified"
   },
   {
+    "id": "I42-021",
+    "event_date": "2025-10-22",
+    "publication_date": "2025-10-22",
+    "source": "International Court of Justice / UN",
+    "kind": "Advisory opinion",
+    "title": "ICJ Advisory Opinion – Obligations of Israel in relation to the Presence and Activities of the United Nations, Other International Organizations and Third States in and in relation to the Occupied Palestinian Territory (A/80/502)",
+    "summary": "The Court stated Israel’s duties to ensure essential supplies and facilitate relief; separate and dissenting opinions are linked.",
+    "url": "https://www.un.org/unispal/document/icj-advisory-opinion-22oct2025/",
+    "notes": "Advisory opinion, distinct from genocide merits proceedings; operative excerpt checked, not entire record.",
+    "language": "English",
+    "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
     "id": "I201-008",
     "event_date": "2025-10-26",
     "publication_date": "2025-10-26",
@@ -5900,6 +6134,19 @@
     "notes": "Official channel metadata; playback pending.",
     "language": "English",
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
+  },
+  {
+    "id": "I201-009",
+    "event_date": "2025-10-29",
+    "publication_date": "2025-10-29",
+    "source": "UN OCHA",
+    "kind": "Statistical snapshot and map",
+    "title": "Reported Impact Snapshot | Gaza Strip — 29 October 2025",
+    "summary": "Visual check of map and access chart: facilitated missions 42/112 October 1–7 and 42/64 October 22–28.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_October_2025.pdf",
+    "notes": "Operational map, not sovereign boundary; multiple statistics refer to earlier dates; mission records not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Original PDF and page image checked; underlying data unaudited"
   },
   {
     "id": "I42-024",
@@ -5954,19 +6201,6 @@
     "status": "Indexed publisher or institutional page metadata and excerpt checked; original-version snapshots and playback not audited"
   },
   {
-    "id": "I201-009",
-    "event_date": "2025-10-29",
-    "publication_date": "2025-10-29",
-    "source": "UN OCHA",
-    "kind": "Statistical snapshot and map",
-    "title": "Reported Impact Snapshot | Gaza Strip — 29 October 2025",
-    "summary": "Visual check of map and access chart: facilitated missions 42/112 October 1–7 and 42/64 October 22–28.",
-    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_29_October_2025.pdf",
-    "notes": "Operational map, not sovereign boundary; multiple statistics refer to earlier dates; mission records not audited.",
-    "language": "English (published text or catalogue)",
-    "status": "Original PDF and page image checked; underlying data unaudited"
-  },
-  {
     "id": "I43-001",
     "event_date": "2025-11-02",
     "publication_date": "2025-11-03",
@@ -5976,19 +6210,6 @@
     "summary": "Israeli officials identified Omer Neutra among remains returned overnight.",
     "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates-search-continues-bodies-missing/?id=126889888",
     "notes": "Transfer Nov 2; entry Nov 3.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
-    "id": "I43-002",
-    "event_date": "2025-11-04",
-    "publication_date": "2025-11-05",
-    "source": "ABC News",
-    "kind": "Liveblog entry",
-    "title": "Remains returned by Hamas are final American Israeli hostage",
-    "summary": "US and Israeli officials confirmed Itay Chen's identity.",
-    "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates-3-hostage-bodies-returned?entryId=127238736&id=127123681",
-    "notes": "Transfer Nov 4; entry Nov 5.",
     "language": "English",
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
@@ -6006,6 +6227,19 @@
     "status": "Published or indexed text checked; underlying evidence not independently audited"
   },
   {
+    "id": "I43-002",
+    "event_date": "2025-11-04",
+    "publication_date": "2025-11-05",
+    "source": "ABC News",
+    "kind": "Liveblog entry",
+    "title": "Remains returned by Hamas are final American Israeli hostage",
+    "summary": "US and Israeli officials confirmed Itay Chen's identity.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates-3-hostage-bodies-returned?entryId=127238736&id=127123681",
+    "notes": "Transfer Nov 4; entry Nov 5.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
     "id": "I43-003",
     "event_date": "2025-11-05",
     "publication_date": "2025-11-05",
@@ -6015,19 +6249,6 @@
     "summary": "NBC describes reporting from a heavily damaged Gaza neighborhood.",
     "url": "https://www.youtube.com/watch?v=NSx51lDwTsM",
     "notes": "Channel metadata only; no playback audit.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
-    "id": "I43-004",
-    "event_date": "2025-11-06",
-    "publication_date": "2025-11-06",
-    "source": "UN OCHA",
-    "kind": "Situation report",
-    "title": "Humanitarian Situation Update #338 | Gaza Strip",
-    "summary": "OCHA warned of winter shelter needs and limited accessible undamaged cropland.",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-338-gaza-strip",
-    "notes": "Report date.",
     "language": "English",
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
@@ -6043,6 +6264,19 @@
     "notes": "October all-category settler attacks and harvest-specific incidents have different denominators. OCHA attributes injuries to both settlers and Israeli forces.",
     "language": "English (published text or catalogue)",
     "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I43-004",
+    "event_date": "2025-11-06",
+    "publication_date": "2025-11-06",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Humanitarian Situation Update #338 | Gaza Strip",
+    "summary": "OCHA warned of winter shelter needs and limited accessible undamaged cropland.",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-update-338-gaza-strip",
+    "notes": "Report date.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
     "id": "I43-005",
@@ -6149,71 +6383,6 @@
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
-    "id": "I43-009",
-    "event_date": "2025-11-17",
-    "publication_date": "2025-11-17",
-    "source": "Fox News",
-    "kind": "Original headline",
-    "title": "UN Security Council backs Trump's Gaza peace plan after Waltz calls territory 'hell on earth'",
-    "summary": "Fox reported adoption and the US ambassador's appeal.",
-    "url": "https://www.foxnews.com/politics/un-security-council-backs-trumps-gaza-peace-plan-after-waltz-calls-territory-hell-earth/",
-    "notes": "Retrieved text erroneously says 14–0 with two abstentions; official tally 13–0–2.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
-    "id": "I43-010",
-    "event_date": "2025-11-17",
-    "publication_date": "2025-11-17",
-    "source": "CNN (syndicated)",
-    "kind": "Original headline via syndication",
-    "title": "Trump’s plan for Gaza endorsed by UN Security Council",
-    "summary": "CNN reported authorization and unresolved questions about governance and statehood.",
-    "url": "https://kvia.com/news/us-world/cnn-world/2025/11/17/un-security-council-approves-us-backed-plan-for-gaza/",
-    "notes": "CNN bylines via KVIA.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
-    "id": "I43-011",
-    "event_date": "2025-11-17",
-    "publication_date": "2025-11-17",
-    "source": "United Nations",
-    "kind": "Primary document",
-    "title": "Security Council Resolution on President Donald J. Trump’s Comprehensive Plan to End the Gaza Conflict [S/RES/2803 (2025)]",
-    "summary": "Council endorsed the plan and authorized transitional arrangements and a temporary force.",
-    "url": "https://www.un.org/unispal/document/security-council-resolution-on-president-donald-j-trumps-comprehensive-plan-to-end-the-gaza-conflict-s-res-2803-2025/",
-    "notes": "Authorization is not implementation.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
-    "id": "I43-012",
-    "event_date": "2025-11-17",
-    "publication_date": "2025-11-17",
-    "source": "United Nations",
-    "kind": "Official vote record",
-    "title": "Security Council resolution 2803 (2025) [on endorsement of the Comprehensive Plan to End the Gaza Conflict]",
-    "summary": "Official vote: 13 in favor, none against, China and Russia abstained.",
-    "url": "https://digitallibrary.un.org/record/4093209?ln=en",
-    "notes": "Primary voting record.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
-    "id": "I43-013",
-    "event_date": "2025-11-17",
-    "publication_date": "2025-11-18",
-    "source": "ABC News",
-    "kind": "Original headline",
-    "title": "What the UN Security Council vote means for Trump's Gaza peace plan",
-    "summary": "ABC explained the vote and authorization of transitional governance.",
-    "url": "https://www-cdn.abcnews.com/International/security-council-vote-means-trumps-gaza-peace-plan/story?id=127623162",
-    "notes": "Published Nov 18.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
     "id": "I202-007",
     "event_date": "2025-11-17",
     "publication_date": "2025-11-17",
@@ -6292,6 +6461,71 @@
     "status": "Published or indexed text checked; underlying evidence not independently audited"
   },
   {
+    "id": "I43-009",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "Fox News",
+    "kind": "Original headline",
+    "title": "UN Security Council backs Trump's Gaza peace plan after Waltz calls territory 'hell on earth'",
+    "summary": "Fox reported adoption and the US ambassador's appeal.",
+    "url": "https://www.foxnews.com/politics/un-security-council-backs-trumps-gaza-peace-plan-after-waltz-calls-territory-hell-earth/",
+    "notes": "Retrieved text erroneously says 14–0 with two abstentions; official tally 13–0–2.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
+    "id": "I43-010",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "CNN (syndicated)",
+    "kind": "Original headline via syndication",
+    "title": "Trump’s plan for Gaza endorsed by UN Security Council",
+    "summary": "CNN reported authorization and unresolved questions about governance and statehood.",
+    "url": "https://kvia.com/news/us-world/cnn-world/2025/11/17/un-security-council-approves-us-backed-plan-for-gaza/",
+    "notes": "CNN bylines via KVIA.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
+    "id": "I43-011",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "United Nations",
+    "kind": "Primary document",
+    "title": "Security Council Resolution on President Donald J. Trump’s Comprehensive Plan to End the Gaza Conflict [S/RES/2803 (2025)]",
+    "summary": "Council endorsed the plan and authorized transitional arrangements and a temporary force.",
+    "url": "https://www.un.org/unispal/document/security-council-resolution-on-president-donald-j-trumps-comprehensive-plan-to-end-the-gaza-conflict-s-res-2803-2025/",
+    "notes": "Authorization is not implementation.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
+    "id": "I43-012",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-17",
+    "source": "United Nations",
+    "kind": "Official vote record",
+    "title": "Security Council resolution 2803 (2025) [on endorsement of the Comprehensive Plan to End the Gaza Conflict]",
+    "summary": "Official vote: 13 in favor, none against, China and Russia abstained.",
+    "url": "https://digitallibrary.un.org/record/4093209?ln=en",
+    "notes": "Primary voting record.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
+    "id": "I43-013",
+    "event_date": "2025-11-17",
+    "publication_date": "2025-11-18",
+    "source": "ABC News",
+    "kind": "Original headline",
+    "title": "What the UN Security Council vote means for Trump's Gaza peace plan",
+    "summary": "ABC explained the vote and authorization of transitional governance.",
+    "url": "https://www-cdn.abcnews.com/International/security-council-vote-means-trumps-gaza-peace-plan/story?id=127623162",
+    "notes": "Published Nov 18.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
+  },
+  {
     "id": "I43-014",
     "event_date": "2025-11-19",
     "publication_date": "2025-11-19",
@@ -6331,6 +6565,19 @@
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
+    "id": "I202-013",
+    "event_date": "2025-11-24",
+    "publication_date": "2025-11-24",
+    "source": "The Times of Israel",
+    "kind": "News article",
+    "title": "Gaza Humanitarian Foundation announces end of operations in Strip after 5 months",
+    "summary": "Reported closure announcement and executive director John Acree’s claim that the new coordination mechanism would take up its approach.",
+    "url": "https://www.timesofisrael.com/gaza-humanitarian-foundation-announces-end-of-operations-in-strip-after-5-months/",
+    "notes": "Attributed claim; independent proof of adoption, recipient outcomes and final financial audit absent.",
+    "language": "English (published text or catalogue)",
+    "status": "Published or indexed text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I43-017",
     "event_date": "2025-11-24",
     "publication_date": "2025-11-24",
@@ -6357,19 +6604,6 @@
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
-    "id": "I202-013",
-    "event_date": "2025-11-24",
-    "publication_date": "2025-11-24",
-    "source": "The Times of Israel",
-    "kind": "News article",
-    "title": "Gaza Humanitarian Foundation announces end of operations in Strip after 5 months",
-    "summary": "Reported closure announcement and executive director John Acree’s claim that the new coordination mechanism would take up its approach.",
-    "url": "https://www.timesofisrael.com/gaza-humanitarian-foundation-announces-end-of-operations-in-strip-after-5-months/",
-    "notes": "Attributed claim; independent proof of adoption, recipient outcomes and final financial audit absent.",
-    "language": "English (published text or catalogue)",
-    "status": "Published or indexed text checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I43-019",
     "event_date": "2025-11-25",
     "publication_date": "2025-11-25",
@@ -6379,19 +6613,6 @@
     "summary": "OCHA reported expanded meal provision and childhood malnutrition detected in screening.",
     "url": "https://www.ochaopt.org/content/gaza-humanitarian-response-situation-report-no-30",
     "notes": "Sample not population-wide prevalence.",
-    "language": "English",
-    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
-  },
-  {
-    "id": "I43-020",
-    "event_date": "2025-11-26",
-    "publication_date": "2025-11-26",
-    "source": "ABC News",
-    "kind": "Liveblog entry",
-    "title": "Israeli forces conduct airstrikes in West Bank operation",
-    "summary": "ABC reported expanded military operations in northern West Bank.",
-    "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates-lebanon-president-condemns-israeli?entryId=127903125&id=127814834&userab=abc_web_player-460%2Avariant_a_abc_control-1900%2Cotv_web_player-461%2Avariant_a_otv_control-1902",
-    "notes": "Military characterization attributed.",
     "language": "English",
     "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
@@ -6407,6 +6628,19 @@
     "notes": "Map distinguishes military presence and crossing classifications; not a legal boundary. Food survey dates November 1–10; no raw survey or mission audit.",
     "language": "English (published text or catalogue)",
     "status": "Original PDF and page image checked; underlying data unaudited"
+  },
+  {
+    "id": "I43-020",
+    "event_date": "2025-11-26",
+    "publication_date": "2025-11-26",
+    "source": "ABC News",
+    "kind": "Liveblog entry",
+    "title": "Israeli forces conduct airstrikes in West Bank operation",
+    "summary": "ABC reported expanded military operations in northern West Bank.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates-lebanon-president-condemns-israeli?entryId=127903125&id=127814834&userab=abc_web_player-460%2Avariant_a_abc_control-1900%2Cotv_web_player-461%2Avariant_a_otv_control-1902",
+    "notes": "Military characterization attributed.",
+    "language": "English",
+    "status": "Publisher or institutional indexed text / metadata checked; no original-version or audiovisual playback audit"
   },
   {
     "id": "I43-021",
@@ -6474,19 +6708,6 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
-    "id": "I44-002",
-    "event_date": "2025-12-03",
-    "publication_date": "2025-12-03",
-    "source": "Fox News",
-    "kind": "Article",
-    "title": "Israel receives coffin believed to contain one of two remaining deceased hostages' bodies",
-    "url": "https://www.foxnews.com/world/israel-receives-coffin-believed-contain-one-two-remaining-deceased-hostages-bodies",
-    "summary": "Israel received remains pending forensic identification.",
-    "notes": "Identification not established at publication.",
-    "language": "English",
-    "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
-  },
-  {
     "id": "I203-001",
     "event_date": "2025-12-03",
     "publication_date": "2025-12-03",
@@ -6498,6 +6719,19 @@
     "notes": "Announcement does not establish that the crossing opened or that return was allowed.",
     "language": "English (published text or catalogue)",
     "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I44-002",
+    "event_date": "2025-12-03",
+    "publication_date": "2025-12-03",
+    "source": "Fox News",
+    "kind": "Article",
+    "title": "Israel receives coffin believed to contain one of two remaining deceased hostages' bodies",
+    "url": "https://www.foxnews.com/world/israel-receives-coffin-believed-contain-one-two-remaining-deceased-hostages-bodies",
+    "summary": "Israel received remains pending forensic identification.",
+    "notes": "Identification not established at publication.",
+    "language": "English",
+    "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
     "id": "I44-003",
@@ -6591,19 +6825,6 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
-    "id": "I44-009",
-    "event_date": "2025-12-12",
-    "publication_date": "2025-12-12",
-    "source": "NBC News",
-    "kind": "Video",
-    "title": "Torrential rain brings more destruction to Gaza Strip",
-    "url": "https://www.youtube.com/watch?v=Uek4vDtvapA",
-    "summary": "Matt Bradley reports on severe weather affecting displaced Palestinians.",
-    "notes": "Publisher description only.",
-    "language": "English",
-    "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
-  },
-  {
     "id": "I203-003",
     "event_date": "2025-12-12",
     "publication_date": "2025-12-12",
@@ -6615,6 +6836,19 @@
     "notes": "Alert-based count is not a census. Bani Suhaila water pipeline still nonfunctional, according to OCHA.",
     "language": "English (published text or catalogue)",
     "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I44-009",
+    "event_date": "2025-12-12",
+    "publication_date": "2025-12-12",
+    "source": "NBC News",
+    "kind": "Video",
+    "title": "Torrential rain brings more destruction to Gaza Strip",
+    "url": "https://www.youtube.com/watch?v=Uek4vDtvapA",
+    "summary": "Matt Bradley reports on severe weather affecting displaced Palestinians.",
+    "notes": "Publisher description only.",
+    "language": "English",
+    "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
     "id": "I44-010",
@@ -6682,6 +6916,32 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
+    "id": "I203-007",
+    "event_date": "2025-12-19",
+    "publication_date": "2025-12-19",
+    "source": "IPC",
+    "kind": "Original assessment and maps",
+    "title": "GAZA STRIP: Famine conditions offset, but situation remains critical",
+    "summary": "IPC assessed 104,000 people in household Phase 5 during Oct 16–Nov 30 and projected 1,900 for Dec 1–Apr 15. About 1.6 million remained Phase 3 or worse.",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Oct2025_Apr2026_Special_Snapshot.pdf",
+    "notes": "Pages 1–2 visually checked; data cutoff Nov 21, Rafah excluded from food security assessment; North Gaza insufficient data for acute malnutrition classification. Same-day amendment noted; earlier version not recovered.",
+    "language": "English (published text or catalogue)",
+    "status": "Original PDF text and pages 1–2 visually checked; underlying data unaudited"
+  },
+  {
+    "id": "I203-008",
+    "event_date": "2025-12-19",
+    "publication_date": "2025-12-19",
+    "source": "WHO / FAO / UNICEF / WFP",
+    "kind": "Joint release",
+    "title": "UN agencies welcome news that famine has been pushed back in the Gaza Strip, but warn fragile gains could be reversed without increased and sustained support",
+    "summary": "Joint release welcomes improved food access but warns of continuing acute hunger and possible reversal.",
+    "url": "https://www.who.int/news/item/19-12-2025-un-agencies-welcome-news-that-famine-has-been-pushed-back-in-the-gaza-strip-but-warn-fragile-gains-could-be-reversed-without-increased-and-sustained-support",
+    "notes": "Institutional interpretation, not an independent replication of IPC.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I44-012",
     "event_date": "2025-12-19",
     "publication_date": "2025-12-19",
@@ -6721,32 +6981,6 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
-    "id": "I203-007",
-    "event_date": "2025-12-19",
-    "publication_date": "2025-12-19",
-    "source": "IPC",
-    "kind": "Original assessment and maps",
-    "title": "GAZA STRIP: Famine conditions offset, but situation remains critical",
-    "summary": "IPC assessed 104,000 people in household Phase 5 during Oct 16–Nov 30 and projected 1,900 for Dec 1–Apr 15. About 1.6 million remained Phase 3 or worse.",
-    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Oct2025_Apr2026_Special_Snapshot.pdf",
-    "notes": "Pages 1–2 visually checked; data cutoff Nov 21, Rafah excluded from food security assessment; North Gaza insufficient data for acute malnutrition classification. Same-day amendment noted; earlier version not recovered.",
-    "language": "English (published text or catalogue)",
-    "status": "Original PDF text and pages 1–2 visually checked; underlying data unaudited"
-  },
-  {
-    "id": "I203-008",
-    "event_date": "2025-12-19",
-    "publication_date": "2025-12-19",
-    "source": "WHO / FAO / UNICEF / WFP",
-    "kind": "Joint release",
-    "title": "UN agencies welcome news that famine has been pushed back in the Gaza Strip, but warn fragile gains could be reversed without increased and sustained support",
-    "summary": "Joint release welcomes improved food access but warns of continuing acute hunger and possible reversal.",
-    "url": "https://www.who.int/news/item/19-12-2025-un-agencies-welcome-news-that-famine-has-been-pushed-back-in-the-gaza-strip-but-warn-fragile-gains-could-be-reversed-without-increased-and-sustained-support",
-    "notes": "Institutional interpretation, not an independent replication of IPC.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I203-009",
     "event_date": "2025-12-21",
     "publication_date": "2025-12-21",
@@ -6784,6 +7018,32 @@
     "notes": "Publication date; retrospective, not one event.",
     "language": "English",
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
+  },
+  {
+    "id": "I203-011",
+    "event_date": "2025-12-29",
+    "publication_date": "2025-12-29",
+    "source": "NBC News",
+    "kind": "Recording catalogue",
+    "title": "Meet the Press NOW - December 29",
+    "summary": "Network catalogue describes a segment about the Trump–Netanyahu meeting and ceasefire plan.",
+    "url": "https://www.youtube.com/watch?v=ztmIspmHSMQ",
+    "notes": "Program also covers unrelated topics; duration and segment boundaries not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Original network catalogue metadata checked; no playback"
+  },
+  {
+    "id": "I203-012",
+    "event_date": "2025-12-29",
+    "publication_date": "2025-12-29",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 56",
+    "summary": "OCHA reported rain affecting over 56,000 families since December 11 and emergency aid to 14,000 families.",
+    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-56",
+    "notes": "Figures are operational estimates; assistance categories and unique recipients not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I44-016",
@@ -6838,28 +7098,28 @@
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
   },
   {
-    "id": "I203-011",
-    "event_date": "2025-12-29",
-    "publication_date": "2025-12-29",
-    "source": "NBC News",
-    "kind": "Recording catalogue",
-    "title": "Meet the Press NOW - December 29",
-    "summary": "Network catalogue describes a segment about the Trump–Netanyahu meeting and ceasefire plan.",
-    "url": "https://www.youtube.com/watch?v=ztmIspmHSMQ",
-    "notes": "Program also covers unrelated topics; duration and segment boundaries not checked.",
+    "id": "I203-013",
+    "event_date": "2025-12-30",
+    "publication_date": "2025-12-30",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Benjamin Netanyahu pushes back on ‘fake spins’ suggesting tension between him and Trump",
+    "summary": "Netanyahu denied reports of disagreements with Trump and discussed obstacles to phase two.",
+    "url": "https://www.foxnews.com/media/benjamin-netanyahu-pushes-back-fake-spins-suggesting-tension-between-him-trump.amp",
+    "notes": "Interview statement does not independently establish absence of disagreements; no full playback.",
     "language": "English (published text or catalogue)",
-    "status": "Original network catalogue metadata checked; no playback"
+    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
-    "id": "I203-012",
-    "event_date": "2025-12-29",
-    "publication_date": "2025-12-29",
+    "id": "I203-014",
+    "event_date": "2025-12-30",
+    "publication_date": "2025-12-30",
     "source": "UN OCHA",
     "kind": "Situation report",
-    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 56",
-    "summary": "OCHA reported rain affecting over 56,000 families since December 11 and emergency aid to 14,000 families.",
-    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-56",
-    "notes": "Figures are operational estimates; assistance categories and unique recipients not audited.",
+    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 57",
+    "summary": "Shelter partners reported assistance to over 7,400 families December 28–29, amid continued rain and health risks.",
+    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-57",
+    "notes": "Do not sum with other reports without recipient deduplication.",
     "language": "English (published text or catalogue)",
     "status": "Published source text checked; underlying evidence not independently audited"
   },
@@ -6901,32 +7161,6 @@
     "notes": "Conditional warning; shared mutable liveblog.",
     "language": "English",
     "status": "Indexed publisher text / catalogue metadata checked; no original-version or playback audit"
-  },
-  {
-    "id": "I203-013",
-    "event_date": "2025-12-30",
-    "publication_date": "2025-12-30",
-    "source": "Fox News",
-    "kind": "News article",
-    "title": "Benjamin Netanyahu pushes back on ‘fake spins’ suggesting tension between him and Trump",
-    "summary": "Netanyahu denied reports of disagreements with Trump and discussed obstacles to phase two.",
-    "url": "https://www.foxnews.com/media/benjamin-netanyahu-pushes-back-fake-spins-suggesting-tension-between-him-trump.amp",
-    "notes": "Interview statement does not independently establish absence of disagreements; no full playback.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text checked; underlying evidence not independently audited"
-  },
-  {
-    "id": "I203-014",
-    "event_date": "2025-12-30",
-    "publication_date": "2025-12-30",
-    "source": "UN OCHA",
-    "kind": "Situation report",
-    "title": "OCHA: Gaza Humanitarian Response - Situation Report No. 57",
-    "summary": "Shelter partners reported assistance to over 7,400 families December 28–29, amid continued rain and health risks.",
-    "url": "https://www.un.org/unispal/en/document/ocha-gaza-humanitarian-response-situation-report-no-57",
-    "notes": "Do not sum with other reports without recipient deduplication.",
-    "language": "English (published text or catalogue)",
-    "status": "Published source text checked; underlying evidence not independently audited"
   },
   {
     "id": "I44-023",
