@@ -338,6 +338,19 @@
     "status": "Source page checked"
   },
   {
+    "event_date": "1967-08-05",
+    "publication_date": "2015-07-24",
+    "source": "AP Archive",
+    "kind": "Newsreel catalogue",
+    "title": "SYND 5 8 67 ARAB REFUGEES CROSS DAMYA BRIDGE",
+    "summary": "AP describes refugees crossing into Jordan; causes of individual departures not determined by the catalogue.",
+    "url": "https://www.youtube.com/watch?v=Vm61Dh2U7jU",
+    "notes": "Catalogue metadata only; no playback; rights subject to AP licensing.",
+    "id": "I447-001",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I3-015",
     "event_date": "1967-09-01",
     "publication_date": "1967-09-01",
@@ -351,6 +364,45 @@
     "status": "Source page checked"
   },
   {
+    "event_date": "1967-09-15",
+    "publication_date": "1967-09-15",
+    "source": "United Nations",
+    "kind": "Official report",
+    "title": "Report of the Secretary-General under General Assembly resolution 2252 (ES-V) and Security Council resolution 237 (1967)",
+    "summary": "Gussing report A/6797 estimates about 350,000 displaced across the regional conflict; about 200,000 moved from West Bank to East Bank, including 95,000 previously registered with UNRWA.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-179249",
+    "notes": "Indexed paragraphs 159 and 190 checked; direct page open failed. Estimates not a census; different Syrian and Israeli estimates.",
+    "id": "I447-002",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1967-09-18",
+    "publication_date": "",
+    "source": "Israel Ministry of Foreign Affairs / English translation",
+    "kind": "Legal memorandum",
+    "title": "Settlement in the Administered Territories",
+    "summary": "Theodor Meron forwarded his September 14 opinion concluding civilian settlement contravened the Fourth Geneva Convention.",
+    "url": "https://www.israelinfo.dk/wp-content/uploads/2021/03/Meron-file48485.pdf",
+    "notes": "English translation page 1 visually inspected; Hebrew original and translation date pending; legal advice, not a judgment.",
+    "id": "I447-003",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1967-11-07",
+    "publication_date": "2003",
+    "source": "US Department of State / FRUS",
+    "kind": "Diplomatic memorandum",
+    "title": "Memorandum From Nathaniel Davis of the National Security Council Staff to the President’s Special Assistant (Rostow)",
+    "summary": "Davis assessed competing drafts and likely votes; footnotes identify S/8227 and S/8229.",
+    "url": "https://history.state.gov/historicaldocuments/frus1964-68v19/d511",
+    "notes": "Original memorandum date distinct from FRUS volume publication; diplomatic estimates are not actual votes.",
+    "id": "I447-004",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I3-016",
     "event_date": "1967-11-17",
     "publication_date": "",
@@ -362,6 +414,19 @@
     "notes": "Original memo dated November 17; later public release. The US official interprets Israeli policy.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "event_date": "1967-11-21",
+    "publication_date": "2003",
+    "source": "US Department of State / FRUS",
+    "kind": "Diplomatic letter",
+    "title": "Letter From President Johnson to Premier Kosygin",
+    "summary": "Johnson endorsed the British draft and urged Soviet cooperation, favoring a negotiated settlement through a UN representative.",
+    "url": "https://history.state.gov/historicaldocuments/frus1964-68v19/d540",
+    "notes": "Full HTML text retrieved; US diplomatic position.",
+    "id": "I447-005",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "F012",
@@ -401,5 +466,31 @@
     "notes": "Retrospective US government synthesis, not a contemporary headline.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "event_date": "1967-11-22",
+    "publication_date": "1967-11-22",
+    "source": "United Nations",
+    "kind": "Meeting record",
+    "title": "Security Council official records, 22nd year, 1382nd meeting, 22 November 1967, New York",
+    "summary": "Official meeting record S/PV.1382 documents adoption of Resolution 242; voting database records 15 in favor, none opposed or abstaining. Contemporary disagreements remained over the scope of withdrawal.",
+    "url": "https://digitallibrary.un.org/record/587211",
+    "notes": "Catalogue checked; vote independently checked at https://digitallibrary.un.org/record/280417?ln=en; full proceedings not read.",
+    "id": "I447-006",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1967-11-22",
+    "publication_date": "2003",
+    "source": "US Department of State / FRUS",
+    "kind": "Editorial note",
+    "title": "Editorial Note (FRUS document 541)",
+    "summary": "FRUS describes India’s understanding of full withdrawal and Caradon’s insistence on the adopted text as a balanced whole.",
+    "url": "https://history.state.gov/historicaldocuments/frus1964-68v19/d541",
+    "notes": "Retrospective archival editorial summary; original statements require full meeting record review.",
+    "id": "I447-007",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   }
 ]
