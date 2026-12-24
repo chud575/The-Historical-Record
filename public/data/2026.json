@@ -5765,6 +5765,32 @@
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I433-001",
+    "event_date": "2026-11-03",
+    "publication_date": "2026-11-03",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Trump says Israel will stop receiving $4B in US aid by year's end, can still buy weapons",
+    "summary": "Trump announced an intended end to US assistance at year-end while describing continued arms purchases.",
+    "url": "https://www.foxnews.com/politics/trump-says-israel-stop-receiving-4b-us-aid-years-end-can-still-buy-weapons/",
+    "notes": "Publisher date and headline checked; policy announcement, not proof of congressional appropriation changes.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I433-002",
+    "event_date": "2026-11-03",
+    "publication_date": "2026-11-03",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "As Americans vote, Trump says US will stop $4 billion in aid to Israel",
+    "summary": "Reuters reported the announcement and noted the existing memorandum extends through FY2028 and annual funding depends on Congress.",
+    "url": "https://www.reuters.com/world/middle-east/trump-says-us-will-stop-paying-israel-after-year-end-2026-11-03/",
+    "notes": "Indexed dispatch checked; no enacted change verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I55-002",
     "event_date": "2026-11-04",
     "publication_date": "2026-11-04",
@@ -5776,6 +5802,19 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I433-003",
+    "event_date": "2026-11-04",
+    "publication_date": "2026-11-04",
+    "source": "Reuters",
+    "kind": "News analysis",
+    "title": "Netanyahu rivals seize on Democrats' sweep of US Congress, seeking his ouster",
+    "summary": "Opposition politicians argued that Netanyahu had damaged bipartisan American support; coalition formation was unsettled.",
+    "url": "https://www.reuters.com/world/middle-east/netanyahu-rivals-seize-democrats-sweep-us-congress-seeking-his-ouster-2026-11-04/",
+    "notes": "Indexed dispatch; political allegations attributed.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I215-001",
@@ -5921,6 +5960,19 @@
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "id": "I433-004",
+    "event_date": "2026-11-08",
+    "publication_date": "2026-11-08",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Heavy rains swamp tens of thousands of tents across Gaza",
+    "summary": "CNN catalog describes flood damage and includes a response from the Board of Peace on reconstruction.",
+    "url": "https://www.youtube.com/watch?v=q_nNbkti5RU",
+    "notes": "Broadcaster catalogue only; underlying counts and playback not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I55-009",
     "event_date": "2026-11-09",
     "publication_date": "2026-11-09",
@@ -5973,6 +6025,19 @@
     "status": "Publisher metadata checked; no playback audit"
   },
   {
+    "id": "I433-005",
+    "event_date": "2026-11-10",
+    "publication_date": "2026-11-10",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Statement by PM Netanyahu on Gaza and the Board of Peace",
+    "summary": "Netanyahu reiterated disarmament as a precondition for reconstruction and alleged Hamas had surrendered no weapons.",
+    "url": "https://www.gov.il/en/pages/statement-by-pm-netanyahu-on-gaza-and-the-board-of-peace-10-nov-2026",
+    "notes": "Official English text; allegation not independently verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I55-013",
     "event_date": "2026-11-11",
     "publication_date": "2026-11-11",
@@ -6010,6 +6075,19 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher metadata checked; no playback audit"
+  },
+  {
+    "id": "I433-006",
+    "event_date": "2026-11-11",
+    "publication_date": "2026-11-11",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Deadly floods sweep through Gaza displacement camps",
+    "summary": "NBC catalogue describes widespread storm damage to displacement shelters.",
+    "url": "https://www.youtube.com/watch?v=UwLBChyM7qA",
+    "notes": "Upload date used as record date; actual filming date and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I55-015",
@@ -6075,6 +6153,19 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I433-007",
+    "event_date": "2026-11-13",
+    "publication_date": "2026-11-13",
+    "source": "ABC Australia",
+    "kind": "News article",
+    "title": "Desperate scramble for materials as 200,000 without dry shelter in Gaza flood 'catastrophe'",
+    "summary": "Australian broadcaster describes families using rubble to reinforce shelters, UN requests and Israeli allegations of aid diversion.",
+    "url": "https://www.abc.net.au/news/2026-11-13/scramble-for-materials-shelter-gaza-flood-storms/107377866",
+    "notes": "Not US ABC News. Estimates and allegations attributed; publisher text checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I55-019",
@@ -6179,6 +6270,19 @@
     "notes": "Condensed publication record; see offline edition for fuller caveats.",
     "language": "English (retrieved source or interpretation)",
     "status": "Publisher text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
+    "id": "I433-008",
+    "event_date": "2026-11-27",
+    "publication_date": "2026-11-28",
+    "source": "MSF",
+    "kind": "Official statement",
+    "title": "MSF condemns Israeli drone strike that killed two staff working in Gaza City clinic",
+    "summary": "MSF reported that two employees working as unarmed watchmen were killed and called for accountability.",
+    "url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+    "notes": "Event Nov 27; statement Nov 28. OCHA Dec 3 also reports incident; incident-specific Israeli response and independent inquiry not obtained.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I55-026",
@@ -6324,6 +6428,19 @@
     "status": "Publisher metadata checked; no playback audit"
   },
   {
+    "id": "I433-009",
+    "event_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "source": "Israeli Ministry of Foreign Affairs / COGAT",
+    "kind": "Official statement",
+    "title": "COGAT continues its winterization efforts in Gaza",
+    "summary": "COGAT reported more than 103,000 tents and 9,400 truckloads of winter supplies entered; more than 60,000 approved tents had yet to enter.",
+    "url": "https://www.gov.il/en/pages/cogat-continues-its-winterization-efforts-in-gaza-30-nov-2026",
+    "notes": "Official self-report; period of accumulation and distribution to households not independently established.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I56-001",
     "event_date": "2026-12-01",
     "publication_date": "2026-12-01",
@@ -6361,6 +6478,19 @@
     "notes": "Dec 1 event; Dec 3 title; Dec 4 publication; original police evidence pending.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I433-010",
+    "event_date": "2026-12-01",
+    "publication_date": "2026-12-01",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "Israel’s Eisenkot nears government deal that could oust Netanyahu",
+    "summary": "Eisenkot announced coalition agreements after the inconclusive election; formation remained contingent on parliamentary backing.",
+    "url": "https://www.investing.com/news/world-news/israels-eisenkot-closer-to-ousting-netanyahu-after-clinching-key-coalition-deal-5058630",
+    "notes": "Syndicated Reuters text; not a confidence vote.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I216-001",
@@ -6426,6 +6556,19 @@
     "notes": "Dec 2 snapshot; Dec 3 publication; PDF not independently inspected.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I433-011",
+    "event_date": "2026-12-02",
+    "publication_date": "2026-12-02",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "Eisenkot’s path to ousting Netanyahu narrows as coalition ally sets new demand",
+    "summary": "Bennett rejected reliance on the Joint List for a minority government, complicating coalition formation.",
+    "url": "https://www.investing.com/news/world-news/eisenkots-path-to-ousting-netanyahu-narrows-coalition-ally-sets-new-demand-5062699",
+    "notes": "Syndicated Reuters text checked; subsequent events after cutoff excluded.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I216-002",
@@ -6530,5 +6673,18 @@
     "notes": "Updated Dec 4; environmental assessment pending.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I433-012",
+    "event_date": "2026-12-04",
+    "publication_date": "2026-12-04",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "U.S.-led force to enter Gaza in small step for Trump's peace plan",
+    "summary": "Reporting describes a proposed initial international deployment and continued uncertainty over disarmament and reconstruction.",
+    "url": "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/",
+    "notes": "Indexed reporting; proposed deployment not established as having occurred.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   }
 ]
