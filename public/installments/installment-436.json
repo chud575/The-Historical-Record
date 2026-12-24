@@ -1,0 +1,240 @@
+{
+  "edition": "4.37",
+  "period": "Historical audit: 1930–1964; Ottoman context; retrospective 1970 source",
+  "records": [
+    {
+      "id": "I436-001",
+      "event_date": "1930-09-02",
+      "publication_date": "1930-09-02",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "News article",
+      "title": "Jewish Agency Makes Plans to Settle 1,000 Families on Palestine Coastal Plain",
+      "summary": "JTA reports a proposed settlement project, probably on Wadi Hawareth land; financing and completion were not demonstrated.",
+      "url": "https://www.jta.org/archive/jewish-agency-makes-plans-to-settle-1000-families-on-palestine-coastal-plain",
+      "notes": "Contemporary archive headline; seek tenant and seller records.",
+      "language": "English (published text or catalogue)",
+      "status": "Published text checked"
+    },
+    {
+      "id": "I436-002",
+      "event_date": "1930-10-21",
+      "publication_date": "1930-10-21",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "News article",
+      "title": "News Brief",
+      "summary": "JTA reports Hope Simpson’s conclusion that agricultural land available for new immigration was limited under prevailing cultivation methods; government land was often occupied.",
+      "url": "https://www.jta.org/archive/with-present-methods-of-arab-cultivation-there-is",
+      "notes": "Contemporary reporting of a report, not a separate field survey.",
+      "language": "English (published text or catalogue)",
+      "status": "Published text checked"
+    },
+    {
+      "id": "I436-003",
+      "event_date": "1940-02-28",
+      "publication_date": "1940-02-28",
+      "source": "UK Parliament / Hansard",
+      "kind": "Official record",
+      "title": "LAND TRANSFER REGULATIONS.",
+      "summary": "Colonial Secretary Malcolm MacDonald announces the regulations restricting certain Arab-to-non-Arab transfers, deemed effective May 18, 1939. Attlee questions the procedure.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1940/feb/28/land-transfer-regulations",
+      "notes": "Statement date versus retroactive effective date; original Gazette not retrieved.",
+      "language": "English (published text or catalogue)",
+      "status": "Published text checked"
+    },
+    {
+      "id": "I436-004",
+      "event_date": "1940-03-06",
+      "publication_date": "1940-03-06",
+      "source": "UK Parliament / Hansard",
+      "kind": "Official record",
+      "title": "PALESTINE.",
+      "summary": "Commons debates land regulations; motion criticizing unequal treatment defeated 129 to 292. Minister describes protected cultivators and permitted transfers; opponents challenge retroactivity and discrimination.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1940/mar/06/palestine",
+      "notes": "Division is not a judicial determination of validity. Rounded sales proposal components total 77,000 versus stated 76,000; underlying returns pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Published text checked"
+    },
+    {
+      "id": "I436-005",
+      "event_date": "1940-03-06",
+      "publication_date": "1940-03-06",
+      "source": "UK Parliament / Hansard",
+      "kind": "Official record",
+      "title": "PALESTINE (LAND REGULATIONS).",
+      "summary": "MacDonald describes Jewish National Fund lease conditions requiring Jewish labour in cultivation.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1940/mar/06/palestine-land-regulations",
+      "notes": "Attributed ministerial statement; original lease samples and actual implementation pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Published text checked"
+    },
+    {
+      "id": "I436-006",
+      "event_date": "1943-10-20",
+      "publication_date": "1943-10-20",
+      "source": "UK Parliament / Hansard",
+      "kind": "Official record",
+      "title": "Land Regulations",
+      "summary": "Question raises possible evasion of transfer restrictions through mortgage foreclosure; government responds that exceptions were confined to qualifying earlier mortgages and promises consultation.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1943/oct/20/land-regulations",
+      "notes": "Allegation not established; parcel records not examined.",
+      "language": "English (published text or catalogue)",
+      "status": "Published text checked"
+    },
+    {
+      "id": "I436-007",
+      "event_date": "1951-11-19",
+      "publication_date": "1951-11-19",
+      "source": "UN Conciliation Commission for Palestine",
+      "kind": "Official report",
+      "title": "UNCCP - 10th Progress Report (From 23 January to 19 November 1951)",
+      "summary": "Commission explains selection of Village Statistics as basis for initial aggregate refugee property valuation rather than relying solely on records supplied by an interested party or incomplete survey returns.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-186738",
+      "notes": "Aggregate valuation is not adjudication.",
+      "language": "English (published text or catalogue)",
+      "status": "Indexed report text checked"
+    },
+    {
+      "id": "I436-008",
+      "event_date": "1964-04-28",
+      "publication_date": "1964-04-28",
+      "source": "UN Conciliation Commission for Palestine",
+      "kind": "Official working paper",
+      "title": "Working paper prepared by the Commission’s Land Expert on the methods and techniques of identification and valuation of Arab refugee immovable property holdings in Israel",
+      "summary": "A/AC.25/W.84 describes parcel identification and valuation using historical transactions, tax categories and regional zones.",
+      "url": "https://digitallibrary.un.org/record/729864?ln=en&v=%5B%27pdf%27%5D",
+      "notes": "English and French catalogue and indexed extracts checked; direct PDF unavailable. Values refer to 29 November 1947; no compensation payment established.",
+      "language": "English (published text or catalogue)",
+      "status": "Catalogue and indexed text checked"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-453",
+        "title": "1945 land ownership by sub-district — 1947 publication and 1950 reissue provenance audit",
+        "period": "1945 data; 1947 original; 1950 reissue",
+        "created": "11 November 1947; August 1950 reissue",
+        "source": "UN General Assembly Ad Hoc Committee, Sub-Committee 2 / UN Geospatial Information Section",
+        "url": "https://www.un.org/unispal/document/auto-insert-196499/",
+        "classification": "Supplemental audit of MAP-015; thematic statistical map, not a new cartographic object",
+        "summary": "Map 94(b) relates to Sub-Committee 2 report. Its 1950 bilingual reprint depicts aggregated ownership categories by district; not a cadastral survey, sovereignty map or land-title register.",
+        "uncertainty": "Direct PDF inaccessible; visual labels not independently checked. Public and other categories cannot be treated as adjudicated government title. See also MAP-015.",
+        "rights": "Institutional link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-618",
+        "title": "Malcolm MacDonald — effective date of land transfer restrictions",
+        "date": "1940-02-28",
+        "source": "UK Parliament / Hansard",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1940/feb/28/land-transfer-regulations",
+        "classification": "Official parliamentary transcript; policy statement",
+        "quote": "will be deemed to have come into force on 18th May, 1939",
+        "language": "English original",
+        "summary": "Announcement made February 28, 1940, but regulations operated retrospectively.",
+        "uncertainty": "Original Gazette and enforcement cases pending."
+      },
+      {
+        "id": "QUOTE-619",
+        "title": "Malcolm MacDonald — Jewish National Fund lease labour condition",
+        "date": "1940-03-06",
+        "source": "UK Parliament / Hansard",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1940/mar/06/palestine-land-regulations",
+        "classification": "Official transcript of attributed ministerial claim",
+        "quote": "he will execute all works connected with the cultivation of the holding only with Jewish labour",
+        "language": "English original",
+        "summary": "Statement concerns JNF leases, not all Jewish-held properties.",
+        "uncertainty": "Original lease terms, variation and enforcement not audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-663",
+        "title": "Palestine Today - Colonisation (1939)",
+        "date": "1939 (catalogue year)",
+        "publication_date": "2014-04-13 (upload)",
+        "source": "British Pathé",
+        "url": "https://www.youtube.com/watch?v=NUDaLuwUiX8",
+        "classification": "Original archive catalogue, film 991.65",
+        "summary": "Footage of building a Jewish village; soundtrack reported missing. Does not establish land title.",
+        "duration": "Not verified",
+        "language": "Soundtrack missing per catalogue",
+        "rights": "Link only; licensing pending",
+        "uncertainty": "Playback and filming date not checked."
+      },
+      {
+        "id": "AV-664",
+        "title": "Collective Adventure",
+        "date": "1939 (catalogue year)",
+        "publication_date": "1939 (film year; upload unknown)",
+        "source": "Jerusalem Film Center / Steven Spielberg Jewish Film Archive",
+        "url": "https://jfc.org.il/en/news_journal/55356-2/",
+        "classification": "Institutional film catalogue; documentary with settlement-advocacy framing",
+        "summary": "Film about establishment of Negba, highlighting agricultural and social development. Selective presentation, not population-wide evidence.",
+        "duration": "29 min (catalogue)",
+        "language": "English; English and Hebrew subtitles listed",
+        "rights": "Link only; licensing pending",
+        "uncertainty": "Playback, original film release day, and spoken-text alignment not checked."
+      },
+      {
+        "id": "AV-665",
+        "title": "Land of Promise (Chayim chadashim)",
+        "date": "1934 (IDFA catalogue year; synopsis refers to 1935)",
+        "publication_date": "1991 festival listing; original release date unresolved",
+        "source": "IDFA Archive",
+        "url": "https://www.idfa.nl/en/film/f3a098dc-ad2e-416c-827a-7718573cb0a1/chayim-chadashim/",
+        "classification": "Festival catalogue; JNF publicity film",
+        "summary": "Film promotes Jewish agricultural and industrial development. Catalogue describes an ideological contrast with Palestinian rural life; not neutral coverage of all communities.",
+        "duration": "55 min (catalogue)",
+        "language": "Not independently checked",
+        "rights": "Link only; archive licensing pending",
+        "uncertainty": "Catalogue year and described year differ; full playback unavailable."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-979",
+        "title": "Ottoman land tenure versus modern ownership",
+        "classification": "Historical legal taxonomy audit; contextual 1858 foundation",
+        "summary": "Mulk, miri, waqf, matruka and mewat denote different tenure forms. Miri could support inheritable and transferable use rights even with ultimate state title. Neither state title nor fiscal classification establishes absence of private or customary interests.",
+        "support": "https://openlibrary.org/books/OL7172046M/The_Ottoman_land_code",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-195116",
+        "uncertainty": "1892 English edition metadata only; original Ottoman Turkish code, article-specific amendments and local practice outstanding."
+      },
+      {
+        "id": "CASE-980",
+        "title": "Village Statistics denominators: land area, cultivable area and unassigned Beersheba land",
+        "classification": "Visually verified 1970 retrospective table; not original 1945 cadastral record",
+        "summary": "Hadawi p.19: total land 26,323,023 dunams, Arab category 12,766,524 (48.50%, including 142,050 Others), Jewish 1,491,699 (5.67%), public 1,491,690 (5.67%), unassigned uncultivable Beersheba 10,573,110 (40.16%). He moves 49,700 dunams from public to Arab because of plantations and hereditary tenancy. Cultivable total 9,205,538; Arab category 7,797,129 (84.70%), Jewish 1,176,745 (12.78%), public 231,664 (2.52%). Different denominators; unassigned land not automatically state land.",
+        "support": "https://www.marxists.org/history/palestine/1970/villagestatistics.pdf#page=9",
+        "counterevidence": "https://www.palquest.org/en/placesabout",
+        "uncertainty": "Hadawi interpretation and adjustments must be compared with original 1945 tables and parcel records; Bedouin claims unresolved."
+      },
+      {
+        "id": "CASE-981",
+        "title": "Legal purchase versus effects on tenants and discriminatory restrictions",
+        "classification": "Competing propositions, preliminary historical policy audit",
+        "summary": "Contemporary JTA coverage and Hansard document proposed sales and restrictions; legal transactions and harmful consequences for cultivators can coexist. British restrictions also curtailed Jewish property disposal and acquisition in certain zones. Neither universal theft nor universal voluntary displacement follows.",
+        "support": "https://api.parliament.uk/historic-hansard/commons/1940/mar/06/palestine",
+        "counterevidence": "https://www.palquest.org/en/historictext/21809/report-immigration-land-settlement-and-development-hope-simpson-report",
+        "uncertainty": "Land deeds, lease agreements, tenant compensation and court records necessary; ministerial sales proposals not completed sales."
+      },
+      {
+        "id": "CASE-982",
+        "title": "UN refugee property valuation: aggregate estimate versus parcel-level methodology",
+        "classification": "Official methodology comparison; no final property judgments",
+        "summary": "1951 UNCCP progress report describes aggregate use of Village Statistics. 1964 expert working paper describes parcel identification and market valuation as of 29 November 1947, using historic transactions and fiscal classifications. A later host-country response questions evidentiary accuracy. Distinguish estimated values, title claims, and compensation actually paid.",
+        "support": "https://digitallibrary.un.org/record/729864?ln=en&v=%5B%27pdf%27%5D",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-212062",
+        "uncertainty": "Direct PDF and original Arabic host-country objections not retrieved; parcel-level records pending."
+      }
+    ]
+  },
+  "newly_represented_dates": 0,
+  "notes": [
+    "Original 1945 statistics not yet independently inspected; 1970 retrospective p.19 checked visually.",
+    "Map entry supplements MAP-015, not a separate physical map.",
+    "All dates before 1993; ledger unchanged."
+  ]
+}
