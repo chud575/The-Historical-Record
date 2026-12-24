@@ -1,1 +1,80 @@
-[{"id":"I222-013","event_date":"1945-04-01","publication_date":"1947-11-11","source":"UN Ad Hoc Committee Sub-Committee 2","kind":"Statistical appendix","title":"Extracts from Village Statistics — 1945, as at 1 April 1945 (A/AC.14/32/Add.1)","summary":"Reproduces mandatory statistics categorized by land use and ownership; separate Arab, Jewish, public and other columns are present.","url":"https://www.un.org/unispal/wp-content/uploads/2022/04/A.AC_.14.32.Add_.1_11111947.pdf","notes":"1947 reproduction of April 1945 reference data; pages partly cropped and screenshot failed. Do not equate public or unsettled land with Jewish or Arab private ownership.","language":"English (published text or reproduction)","status":"PDF extracted text checked; screenshot failed"},{"id":"I222-003","event_date":"1945-04-05","publication_date":"1945-04-05","source":"US State Department / Franklin Roosevelt","kind":"Diplomatic letter","title":"President Roosevelt to the King of Saudi Arabia (Abdul Aziz ibn Saud)","summary":"Roosevelt renewed assurances about consultation with Arabs and Jews and his intention not to act in a manner hostile to the Arab people.","url":"https://history.state.gov/historicaldocuments/frus1945v08/d681","notes":"Date of letter, not modern archival publication. Not a treaty or categorical resolution of all claims.","language":"English (published text or reproduction)","status":"Text or indexed excerpt checked"},{"id":"I222-004","event_date":"1945-08-31","publication_date":"1945-08-31","source":"US State Department / Harry Truman","kind":"Diplomatic letter","title":"President Truman to the British Prime Minister (Attlee)","summary":"Truman supported an additional 100,000 immigration certificates for Jewish displaced persons, citing the Harrison report.","url":"https://history.state.gov/historicaldocuments/frus1945v08/d715","notes":"Letter date; FRUS footnote gives presumed delivery September 10. Request, not actual admissions.","language":"English (published text or reproduction)","status":"Direct official transcription checked"},{"id":"I222-005","event_date":"1945-09-14","publication_date":"1945-09-14","source":"US State Department / Clement Attlee","kind":"Diplomatic letter","title":"The British Prime Minister (Attlee) to President Truman","summary":"Attlee responded to Truman’s August letter, expressing concern over public release of the refugee report and policy proposal.","url":"https://history.state.gov/historicaldocuments/frus1945v08/d716","notes":"Indexed excerpt; full correspondence and admissions outcomes not audited.","language":"English (published text or reproduction)","status":"Text or indexed excerpt checked"}]
+[
+  {
+    "id": "I222-013",
+    "event_date": "1945-04-01",
+    "publication_date": "1947-11-11",
+    "source": "UN Ad Hoc Committee Sub-Committee 2",
+    "kind": "Statistical appendix",
+    "title": "Extracts from Village Statistics — 1945, as at 1 April 1945 (A/AC.14/32/Add.1)",
+    "summary": "Reproduces mandatory statistics categorized by land use and ownership; separate Arab, Jewish, public and other columns are present.",
+    "url": "https://www.un.org/unispal/wp-content/uploads/2022/04/A.AC_.14.32.Add_.1_11111947.pdf",
+    "notes": "1947 reproduction of April 1945 reference data; pages partly cropped and screenshot failed. Do not equate public or unsettled land with Jewish or Arab private ownership.",
+    "language": "English (published text or reproduction)",
+    "status": "PDF extracted text checked; screenshot failed"
+  },
+  {
+    "id": "I222-003",
+    "event_date": "1945-04-05",
+    "publication_date": "1945-04-05",
+    "source": "US State Department / Franklin Roosevelt",
+    "kind": "Diplomatic letter",
+    "title": "President Roosevelt to the King of Saudi Arabia (Abdul Aziz ibn Saud)",
+    "summary": "Roosevelt renewed assurances about consultation with Arabs and Jews and his intention not to act in a manner hostile to the Arab people.",
+    "url": "https://history.state.gov/historicaldocuments/frus1945v08/d681",
+    "notes": "Date of letter, not modern archival publication. Not a treaty or categorical resolution of all claims.",
+    "language": "English (published text or reproduction)",
+    "status": "Text or indexed excerpt checked"
+  },
+  {
+    "id": "I222-004",
+    "event_date": "1945-08-31",
+    "publication_date": "1945-08-31",
+    "source": "US State Department / Harry Truman",
+    "kind": "Diplomatic letter",
+    "title": "President Truman to the British Prime Minister (Attlee)",
+    "summary": "Truman supported an additional 100,000 immigration certificates for Jewish displaced persons, citing the Harrison report.",
+    "url": "https://history.state.gov/historicaldocuments/frus1945v08/d715",
+    "notes": "Letter date; FRUS footnote gives presumed delivery September 10. Request, not actual admissions.",
+    "language": "English (published text or reproduction)",
+    "status": "Direct official transcription checked"
+  },
+  {
+    "id": "I439-001",
+    "event_date": "1945-08-31",
+    "publication_date": "1945-11-13",
+    "source": "Truman Presidential Library",
+    "kind": "Presidential letter",
+    "title": "Letter to Prime Minister Attlee Concerning the Need for Resettlement of Jewish Refugees in Palestine",
+    "summary": "Truman urged Britain to facilitate resettlement of displaced Jews in Palestine following the Harrison investigation.",
+    "url": "https://www.trumanlibrary.gov/library/public-papers/188/letter-prime-minister-attlee-concerning-need-resettlement-jewish-refugees",
+    "notes": "Letter dated August 31; public release November 13. Request not an immigration authorization.",
+    "language": "English (published text or official translation)",
+    "status": "Source text checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I222-005",
+    "event_date": "1945-09-14",
+    "publication_date": "1945-09-14",
+    "source": "US State Department / Clement Attlee",
+    "kind": "Diplomatic letter",
+    "title": "The British Prime Minister (Attlee) to President Truman",
+    "summary": "Attlee responded to Truman’s August letter, expressing concern over public release of the refugee report and policy proposal.",
+    "url": "https://history.state.gov/historicaldocuments/frus1945v08/d716",
+    "notes": "Indexed excerpt; full correspondence and admissions outcomes not audited.",
+    "language": "English (published text or reproduction)",
+    "status": "Text or indexed excerpt checked"
+  },
+  {
+    "id": "I439-002",
+    "event_date": "1945-11-13",
+    "publication_date": "1945-11-13",
+    "source": "Truman Presidential Library",
+    "kind": "Presidential statement",
+    "title": "Statement by the President on the Problem of Jewish Refugees in Europe",
+    "summary": "Truman publicly reaffirmed the request for 100,000 immigration certificates and reported Britain was not prepared to adopt it.",
+    "url": "https://www.trumanlibrary.gov/library/public-papers/187/statement-president-problem-jewish-refugees-europe",
+    "notes": "Statement establishes US position and attributed British response, not actual admissions.",
+    "language": "English (published text or official translation)",
+    "status": "Source text checked; underlying evidence not independently audited"
+  }
+]
