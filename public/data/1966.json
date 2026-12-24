@@ -26,6 +26,32 @@
     "status": "Archival analysis page retrieved"
   },
   {
+    "id": "I444-006",
+    "event_date": "1966-06-30",
+    "publication_date": "1966-06-30",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news report",
+    "title": "Israel to Abolish Military Rule in Areas Inhabited by Arabs",
+    "summary": "JTA reported plans to replace military governors with civilian authorities by December 1.",
+    "url": "https://www.jta.org/archive/israel-to-abolish-military-rule-in-areas-inhabited-by-arabs",
+    "notes": "Publication date; attributed to unnamed informed sources, not yet implementation.",
+    "language": "English",
+    "status": "Publisher archive text checked; print scan not checked"
+  },
+  {
+    "id": "I444-008",
+    "event_date": "1966-10-27",
+    "publication_date": "",
+    "source": "Israel State Archives / Akevot, file GL-17005/6",
+    "kind": "Archival document described in later publication",
+    "title": "Foreign Ministry public diplomacy directives on dismantling military government",
+    "summary": "Akevot describes guidance acknowledging that emergency regulations would continue while civilian agencies took over duties from the military administration.",
+    "url": "https://www.akevot.org.il/en/article/aims-and-means-3-file-gl-17005-6-the-reordering-of-control-over-palestinian-citizens-of-israel-at-the-late-stages-of-the-military-government/",
+    "notes": "Document dated October 27; English archival description checked, original Hebrew document not inspected. Distinct from existing February 1966 file entry.",
+    "language": "Hebrew original; English archival description",
+    "status": "Archival description checked"
+  },
+  {
     "id": "R03-045",
     "event_date": "1966-11-08",
     "publication_date": "1966-11-08",
@@ -76,5 +102,18 @@
     "notes": "Contemporary archive headline and date checked.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I444-007",
+    "event_date": "1966-12-02",
+    "publication_date": "1966-12-02",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news report",
+    "title": "Rule of Israeli Military over Arab Border Areas in the Country Ended",
+    "summary": "JTA reported that the military administration had ended and police would issue permits for sensitive areas.",
+    "url": "https://www.jta.org/archive/rule-of-israeli-military-over-arab-border-areas-in-the-country-ended",
+    "notes": "Publication date December 2; effective abolition December 1 per JFC and ECF. Continued restrictions distinguish administrative from legal change.",
+    "language": "English",
+    "status": "Publisher archive text checked; print scan not checked"
   }
 ]
