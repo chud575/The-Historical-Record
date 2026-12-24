@@ -256,13 +256,18 @@
   },
   {
     "year": "1970",
-    "count": 6,
+    "count": 11,
     "path": "data/1970.json"
   },
   {
     "year": "1971",
-    "count": 9,
+    "count": 10,
     "path": "data/1971.json"
+  },
+  {
+    "year": "1972",
+    "count": 5,
+    "path": "data/1972.json"
   },
   {
     "year": "1973",
