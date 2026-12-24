@@ -1,0 +1,211 @@
+{
+  "edition": "4.41",
+  "period": "1947–1948 UNSCOP, competing plans and implementation",
+  "records": [
+    {
+      "id": "I440-001",
+      "event_date": "1947-05-15",
+      "publication_date": "1947-05-15",
+      "source": "United Nations",
+      "kind": "Recorded vote",
+      "title": "Special Committee on Palestine: resolution A/RES/106(S-1)",
+      "summary": "The General Assembly voted 45–7 with one abstention and two non-voting members to establish UNSCOP.",
+      "url": "https://digitallibrary.un.org/record/616327",
+      "notes": "This vote established an inquiry, not partition.",
+      "language": "English (published record or translation)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I440-002",
+      "event_date": "1947-06-17",
+      "publication_date": "1947-06-17",
+      "source": "United Nations",
+      "kind": "Private meeting summary",
+      "title": "Committee Discusses the Arab Higher Committee boycott of the Proceeding - 7th UNSCOP Meeting - Summary record",
+      "summary": "The committee discussed the Arab Higher Committee refusal to cooperate and sought reconsideration.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-181975",
+      "notes": "Private summary record, not full verbatim audio. Distinguish UNSCOP from the later Ad Hoc Committee.",
+      "language": "English (published record or translation)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I440-003",
+      "event_date": "1947-07-06",
+      "publication_date": "1947-08-12",
+      "source": "United Nations",
+      "kind": "Committee document",
+      "title": "Decisions regarding hearings based on the second, third, and fourth reports of Subcommittee Two",
+      "summary": "A/AC.13/73 records July decisions on requests for testimony, including approval for churches and a Jewish-Arab cooperation league.",
+      "url": "https://digitallibrary.un.org/record/3978099",
+      "notes": "The document is dated August 12; July 6 is the first meeting described. Approval to testify is not proof of actual testimony.",
+      "language": "English (published record or translation)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I440-004",
+      "event_date": "1947-08-27",
+      "publication_date": "1947-08-31",
+      "source": "United Nations",
+      "kind": "Committee report",
+      "title": "A/AC.13/82: federal-state proposal",
+      "summary": "Three UNSCOP members supported a federal plan with Arab and Jewish constituent states and Jerusalem as capital. Seven supported partition; Australia abstained.",
+      "url": "https://digitallibrary.un.org/record/3978100",
+      "notes": "Date of vote from A/364 Chapter VII; report signed August 31. Distinct from November General Assembly vote.",
+      "language": "English (published record or translation)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I440-005",
+      "event_date": "1947-09-29",
+      "publication_date": "1947-09-29",
+      "source": "United Nations Press Division",
+      "kind": "Press release",
+      "title": "The Arab Case Stated by Mr. Jamal Husseini",
+      "summary": "Husseini opposed partition and argued for Palestinian Arab national self-determination; he also advanced historical and political claims.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-197054",
+      "notes": "GA/PAL/3 is a contemporary press summary; claims not endorsed as fact.",
+      "language": "English (published record or translation)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I440-006",
+      "event_date": "1947-10-02",
+      "publication_date": "",
+      "source": "US Department of State / FRUS",
+      "kind": "Retrospective editorial note",
+      "title": "Editorial Note: Arab Higher Committee and Jewish Agency statements",
+      "summary": "Abba Hillel Silver accepted the majority proposal as a basis for a Jewish state, subject to further constitutional and territorial discussion; rejected the minority proposal.",
+      "url": "https://history.state.gov/historicaldocuments/frus1947v05/d809",
+      "notes": "Event date verified in editorial note citing UN summary record; FRUS compilation publication date not established here.",
+      "language": "English (published record or translation)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "id": "I440-007",
+      "event_date": "1948-01-09",
+      "publication_date": "1948-01-09",
+      "source": "United Nations",
+      "kind": "Commission meeting summary",
+      "title": "Mr. Lisicky appointed chairman - UNPC 1st meeting (N.Y.) - Summary record",
+      "summary": "The five-member Palestine Commission convened to begin implementing the General Assembly plan and elected Karel Lisicky chairman.",
+      "url": "https://www.un.org/unispal/document/auto-insert-211813/",
+      "notes": "Commission distinct from UNSCOP. Beginning implementation did not establish completed partition.",
+      "language": "English (published record or translation)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-458",
+        "title": "Palestine- Federal State Plan (Sketch Map)",
+        "period": "1947 minority proposal",
+        "created": "1 September 1947 (UN catalogue date)",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/en/document/palestine-federal-state-plan-sketch-map",
+        "classification": "Contemporary proposal map; catalogue checked",
+        "summary": "Federal-state proposal, not independent sovereign borders or land ownership.",
+        "uncertainty": "Exact image, legend, scale and georeferencing not independently verified.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-629",
+        "title": "UNSCOP minority report — shared historical association",
+        "date": "1947-08-31",
+        "source": "United Nations / A/364, Chapter VII",
+        "url": "https://digitallibrary.un.org/record/703295/files/A_364-EN.pdf#page=69",
+        "classification": "Official English report text; political proposal",
+        "quote": "Palestine is the common country of both indigenous Arabs and Jews",
+        "language": "English (published text)",
+        "summary": "The federal-plan authors explicitly acknowledged both communities. This is a contemporary political finding, not conclusive modern legal or archaeological adjudication.",
+        "uncertainty": "PDF text retrieved; screenshot failed; original drafting language not separately verified."
+      },
+      {
+        "id": "QUOTE-630",
+        "title": "Jamal Husseini — Palestinian Arab case",
+        "date": "1947-09-29",
+        "source": "United Nations Press Division / GA/PAL/3",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-197054",
+        "classification": "Contemporary press summary; attributed quotation",
+        "quote": "The Arabs of Palestine are there where Providence and history have placed them.",
+        "language": "English (published account; original delivery language unverified)",
+        "summary": "Husseini invoked Palestinian Arab historical presence and national rights while rejecting partition. The statement establishes his position, not exclusive historical title.",
+        "uncertainty": "Original speech manuscript and audio not verified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-670",
+        "title": "Jewish Agency Lay Case Before Unscop AKA Jews Put Case To Un (1947)",
+        "date": "1947-06-17 (catalogue description)",
+        "source": "British Pathé",
+        "url": "https://www.youtube.com/watch?v=09Qi4qgCIgg",
+        "classification": "Unused newsreel footage; catalogue metadata checked",
+        "summary": "Catalogue describes Jewish Agency representatives at the YMCA in Jerusalem. Film ID 2401.04; received date 1947-06-23; upload 2014-04-13.",
+        "duration": "Not established",
+        "language": "Not established",
+        "rights": "Link only; licensing required for reuse.",
+        "uncertainty": "No playback; catalogue cautions that dates and identifications may be uncertain. Not a complete speech."
+      },
+      {
+        "id": "AV-671",
+        "title": "United Nations Special Commission on Palestine",
+        "date": "1947 (catalogue year)",
+        "source": "Jerusalem Film Center / Nathan Axelrod",
+        "url": "https://jfc.org.il/en/news_journal/27539-2/92698-2/",
+        "classification": "Contemporary newsreel; later institutional catalogue",
+        "summary": "Catalogue identifies Ben-Gurion, Judah Magnes and Israel Rokach during committee visits.",
+        "duration": "3 minutes (catalogue)",
+        "language": "Subtitles unavailable; original audio not checked",
+        "rights": "Link only; reproduction rights not established.",
+        "uncertainty": "Exact event and upload dates unknown; no playback, not verified as complete speeches."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-995",
+        "title": "UNSCOP participation versus later Ad Hoc Committee testimony",
+        "classification": "Documentary comparison",
+        "summary": "The Arab Higher Committee boycotted UNSCOP, but Jamal Husseini later appeared before the Ad Hoc Committee. The refusal was not a boycott of every UN proceeding.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-181975",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-197054",
+        "uncertainty": "Review full hearing records, Arab Higher Committee communications and reasons for boycott."
+      },
+      {
+        "id": "CASE-996",
+        "title": "Federal minority plan versus partition majority plan",
+        "classification": "Documentary comparison",
+        "summary": "Seven members backed partition and economic union; three backed one federal state with Arab and Jewish constituent states; Australia abstained. These were recommendations, not enacted boundaries.",
+        "support": "https://history.state.gov/historicaldocuments/frus1947v05/d796",
+        "counterevidence": "https://digitallibrary.un.org/record/703295/files/A_364-EN.pdf#page=69",
+        "uncertainty": "Map legend, full constitutional text and contemporary reactions require further review."
+      },
+      {
+        "id": "CASE-997",
+        "title": "Partition acceptance versus agreement on all provisions",
+        "classification": "Documentary comparison",
+        "summary": "The Jewish Agency accepted the majority report subject to further discussion; the Arab Higher Committee rejected division and proposed an Arab state with minority safeguards. Distinguish representatives from entire populations.",
+        "support": "https://history.state.gov/historicaldocuments/frus1947v05/d809",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-197054",
+        "uncertainty": "No independent evidence that stated safeguards would have been implemented; original verbatim records and divergent voices outstanding."
+      },
+      {
+        "id": "CASE-998",
+        "title": "Historical association versus exclusive sovereignty",
+        "classification": "Documentary comparison; modern legal question unresolved",
+        "summary": "The 1947 minority report explicitly recognized historical association of both Arabs and Jews. This undermines claims that contemporary UN inquiry recognized only one community, but does not by itself resolve indigeneity or sovereign title.",
+        "support": "https://digitallibrary.un.org/record/703295/files/A_364-EN.pdf#page=69",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-197054",
+        "uncertainty": "Requires archaeological, demographic and legal evidence; avoid conflating historic ties with private property or modern sovereignty."
+      }
+    ]
+  },
+  "newly_represented_dates": 0,
+  "notes": [
+    "Original UN texts and institutional catalogue metadata checked; PDF screenshots failed.",
+    "No complete audiovisual playback or rights verification.",
+    "Historical supplement; no new post-1993 dates."
+  ]
+}
