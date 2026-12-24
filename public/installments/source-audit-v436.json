@@ -1,0 +1,50 @@
+{
+  "edition": "4.36",
+  "type": "post-publication source audit",
+  "date": "2026-12-24",
+  "related_ids": [
+    "CASE-978",
+    "I435-010"
+  ],
+  "source": {
+    "title": "UN Conciliation Commission for Palestine working paper A/AC.25/W/60",
+    "document_date": "1951-04-12",
+    "url": "https://www.un.org/unispal/document/auto-insert-212004/",
+    "original_language": "French",
+    "inspected_language": "English translation",
+    "visual_check": "PDF page 2 inspected; page 1 and page 3 screenshot attempts failed"
+  },
+  "findings": {
+    "families_total": 84000,
+    "families_claiming_property": 55400,
+    "families_not_claiming_property": 28600,
+    "printed_claimed_dunams": 3508540,
+    "component_dunams": [
+      2000000,
+      138000,
+      315000,
+      5500,
+      1050540
+    ],
+    "component_sum": 3509040,
+    "difference_dunams": 500,
+    "house_claims_prose": 49500,
+    "house_claims_table": 49000,
+    "claim_classes": [
+      42600,
+      8400,
+      1290,
+      110
+    ],
+    "claim_classes_sum": 52400,
+    "difference_from_stated_claim_family_total": 3000
+  },
+  "interpretation": "Printed discrepancies are visible on the English scan, not merely OCR artifacts. The survey states claims were not checked and documentary proof was not required. These are reported claims and estimates, not adjudicated title or a census of all Palestinian refugees. The discrepancies do not demonstrate fraud or invalidate claims. Earlier indexed-text sampling and population discrepancies remain unresolved because pages 1 and 3 were not visually verified.",
+  "supersedes": "The initial installment and CASE-978 indicated original scan unavailable. Partial visual verification was subsequently achieved; preserve the initial record and read this supplement alongside it.",
+  "remaining": [
+    "Original French text",
+    "Original questionnaires and sampling design",
+    "Parcel-level title evidence",
+    "Pages 1 and 3 visual inspection"
+  ]
+}
