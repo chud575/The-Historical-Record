@@ -1,0 +1,158 @@
+{
+  "edition": "4.55",
+  "period": "1976: Land Day and settlement cartography",
+  "records": [
+    {
+      "event_date": "1976-03-01",
+      "publication_date": "1976-03-01",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "News article",
+      "title": "Cabinet to Authorize Requisition of 5000 Acres of Land in Galilee for Housing Project Aimed at Incre",
+      "summary": "JTA reported cabinet approval of a housing-oriented requisition intended to increase the Jewish population of the Galilee. It attributed approximately half the acreage to Arab owners and reported government promises of compensation.",
+      "url": "https://www.jta.org/archive/cabinet-to-authorize-requisition-of-5000-acres-of-land-in-galilee-for-housing-project-aimed-at-incre",
+      "notes": "Digital archive title is truncated; original print scan unavailable. Use publication date as reported event date; acreage and ownership are reported estimates, not cadastral proof.",
+      "status": "Publisher text checked",
+      "id": "I454-001",
+      "language": "English (publisher text or catalogue)"
+    },
+    {
+      "event_date": "1976-03-14",
+      "publication_date": "",
+      "source": "Akevot Institute",
+      "kind": "Archival document commentary",
+      "title": "Preparations for the first Land Day, 1976: Transcripts of consultation meetings convened by Prime Minister Rabin",
+      "summary": "Akevot describes consultations on March 14 and 18 in which Israeli officials debated restraint, pressure on strike organizers and public-order policy.",
+      "url": "https://www.akevot.org.il/en/article/preparations-for-the-first-land-day-1976/",
+      "notes": "Later archival commentary; event dates refer to meetings, not web publication. Hebrew originals and full minutes not independently read.",
+      "status": "Archive commentary checked",
+      "id": "I454-002",
+      "language": "English (publisher text or catalogue)"
+    },
+    {
+      "event_date": "1976-03-29",
+      "publication_date": "1976-03-29",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "News article",
+      "title": "Arab Strike Planned",
+      "summary": "JTA reported preparations for the strike, official warnings and disagreements among Arab municipal leaders.",
+      "url": "https://www.jta.org/archive/arab-strike-planned",
+      "notes": "Publisher digital text; attributed reporting and period terminology, not independent confirmation of every allegation.",
+      "status": "Publisher text checked",
+      "id": "I454-003",
+      "language": "English (publisher text or catalogue)"
+    },
+    {
+      "event_date": "1976-03-30",
+      "publication_date": "1976-03-31",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "News article",
+      "title": "6 Arabs Killed, 35 Israeli Soldiers and Policemen Injured, 200 Arabs Jailed During Arab General Stri",
+      "summary": "JTA reported six deaths and injuries and arrests during the general strike, with labor-exchange figures suggesting uneven participation.",
+      "url": "https://www.jta.org/archive/6-arabs-killed-35-israeli-soldiers-and-policemen-injured-200-arabs-jailed-during-arab-general-stri",
+      "notes": "Digital title is truncated; article dated March 31 says today, while multiple sources date Land Day March 30. Counts are attributed contemporary reporting; print edition not checked.",
+      "status": "Publisher text checked; date discrepancy flagged",
+      "id": "I454-004",
+      "language": "English (publisher text or catalogue)"
+    },
+    {
+      "event_date": "1976-03-30",
+      "publication_date": "1976-03-30",
+      "source": "League of Arab States / University of Exeter",
+      "kind": "Archive catalogue",
+      "title": "Day of the Land in Palestine March 30, 1976",
+      "summary": "Exeter catalogues a League of Arab States English-language text containing maps and images concerning Palestinians under occupation.",
+      "url": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/7646",
+      "notes": "Catalogue date may refer to event rather than actual publication. Content and maps not inspected.",
+      "status": "Catalogue metadata checked",
+      "id": "I454-005",
+      "language": "English (publisher text or catalogue)"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-472",
+        "title": "Map showing Israeli settlements in the territories occupied in June 1967",
+        "period": "September 1976",
+        "created": "September 1976",
+        "source": "UN Geospatial Information Section",
+        "url": "https://digitallibrary.un.org/record/686411",
+        "classification": "Contemporary thematic map; catalogue and indexed PDF description checked",
+        "summary": "UN map 2902, scale approximately 1:1,500,000, shows settlements and armistice demarcation lines in territories captured in 1967. Data provided by Special Committee; some settlements omitted for insufficient data. Not a parcel ownership or sovereign boundary map.",
+        "uncertainty": "Direct PDF retrieval failed; map image and independent georeferencing not verified. Not a map of the Galilee Land Day expropriation.",
+        "rights": "Link only; item-specific reproduction rights pending."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-661",
+        "title": "Shmuel Toledano — restraint before Land Day",
+        "date": "1976-03-14",
+        "source": "Akevot Institute / archival consultation commentary",
+        "url": "https://www.akevot.org.il/en/article/preparations-for-the-first-land-day-1976/",
+        "classification": "Attributed English translation in later archival commentary",
+        "quote": "Decisions must be made, but not provocations",
+        "language": "English translation; Hebrew original not independently checked",
+        "summary": "Prime minister’s adviser urged restraint during internal discussion of upcoming protests.",
+        "uncertainty": "Original Hebrew, full minutes and audio not verified."
+      },
+      {
+        "id": "QUOTE-662",
+        "title": "Nayfeh Diab Khatib — eyewitness account of police conduct",
+        "date": "1976-03-30",
+        "source": "Black Book of Land Day, quoted by Akevot",
+        "url": "https://www.akevot.org.il/en/article/preparations-for-the-first-land-day-1976/",
+        "classification": "Attributed eyewitness testimony via later English reproduction",
+        "quote": "My children didn’t do anything special",
+        "language": "English reproduction; original language and translation chain pending",
+        "summary": "Witness alleged police mistreatment of children at home. Account is evidence of her testimony, not independent adjudication.",
+        "uncertainty": "Original interview and corroborating case records not acquired."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-698",
+        "title": "Yom El Ard / Yawm al-Ard [Land Day]",
+        "date": "1978",
+        "publication_date": "2022-11-11",
+        "source": "AATVarchive / Ghalib Sha’ath",
+        "url": "https://www.youtube.com/watch?v=4KwLFskg624",
+        "classification": "Later documentary, digitized from U-matic copy; uploader metadata checked",
+        "summary": "Documentary revisits 1976 protests and first anniversary with interviews of affected residents and mayors. Uploader reports sound and image defects.",
+        "duration": "Unverified",
+        "language": "Not independently verified",
+        "rights": "Link only; reproduction rights not established",
+        "uncertainty": "No full playback or transcript; original film completeness uncertain."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1045",
+        "title": "Galilee expropriation: development rationale versus demographic policy",
+        "classification": "Competing documentary accounts",
+        "summary": "JTA reported housing development and compensation as well as a stated aim to increase the Jewish population. Akevot reports 20,000 dunams announced, including 6,300 Arab-owned and 4,400 Jewish-owned. These differing ownership estimates require original orders and parcel registers; planned taking differs from completed transfer.",
+        "support": "https://www.jta.org/archive/cabinet-to-authorize-requisition-of-5000-acres-of-land-in-galilee-for-housing-project-aimed-at-incre",
+        "counterevidence": "https://www.akevot.org.il/en/article/preparations-for-the-first-land-day-1976/",
+        "uncertainty": "No cadastral audit; scope, categories and compensation outcomes unresolved."
+      },
+      {
+        "id": "CASE-1046",
+        "title": "Land Day: civic protest versus public-order allegations",
+        "classification": "Comparative reporting and attributed testimony",
+        "summary": "JTA reports violent clashes and uneven strike participation; Akevot describes disagreements among officials and testimony about police conduct. These accounts need not be mutually exclusive. Fatalities are corroborated; responsibility for specific incidents requires individual evidence.",
+        "support": "https://www.jta.org/archive/6-arabs-killed-35-israeli-soldiers-and-policemen-injured-200-arabs-jailed-during-arab-general-stri",
+        "counterevidence": "https://www.akevot.org.il/en/article/preparations-for-the-first-land-day-1976/",
+        "uncertainty": "Police logs, medical records, original witness statements and any legal proceedings not reviewed."
+      },
+      {
+        "id": "CASE-1047",
+        "title": "Land inside Israel versus occupied-territory settlement cartography",
+        "classification": "Territorial and legal category distinction",
+        "summary": "Galilee expropriation concerns land within Israel; UN map 2902 depicts settlements in territories captured in 1967. Neither a settlement symbol nor state administrative control determines individual title or lawful acquisition.",
+        "support": "https://digitallibrary.un.org/record/686411",
+        "counterevidence": "https://www.jta.org/archive/cabinet-to-authorize-requisition-of-5000-acres-of-land-in-galilee-for-housing-project-aimed-at-incre",
+        "uncertainty": "Specific property titles and legal grounds require separate records; no general legal conclusion from map alone."
+      }
+    ]
+  }
+}
