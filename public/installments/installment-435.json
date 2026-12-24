@@ -1,0 +1,253 @@
+{
+  "edition": "4.36",
+  "period": "Historical audit: 1930–1951, with 1988 and earlier map cross-checks",
+  "records": [
+    {
+      "id": "I435-001",
+      "event_date": "1930-01-04",
+      "publication_date": "1930-01-04 (release catalogue)",
+      "source": "Hearst Metrotone News",
+      "kind": "Newsreel catalogue",
+      "title": "MEET THE RULER OF TRANSJORDANIA",
+      "summary": "Catalogue describes Abdullah and Transjordan under British protection; contemporary newsreel editorial language is not neutral historical fact.",
+      "url": "https://newsreels.net/v/3lj94lc",
+      "notes": "HNR-01-229-01; filming date and playback unknown; ruler was emir in 1930 despite catalogue title calling him king.",
+      "language": "English (published record)",
+      "status": "Catalogue checked; playback not checked"
+    },
+    {
+      "id": "I435-002",
+      "event_date": "1946-06-24",
+      "publication_date": "1946-06-24 (production date)",
+      "source": "Imperial War Museums / World Pictorial News",
+      "kind": "Newsreel catalogue",
+      "title": "WORLD PICTORIAL NEWS NO 268 [Main Title]",
+      "summary": "Newsreel includes Abdullah’s coronation and a broadcast to his people, alongside an unrelated story.",
+      "url": "https://film.iwmcollections.org.uk/record/2205",
+      "notes": "Date refers to production, not verified coronation date. Entire reel 8 min, not speech length.",
+      "language": "English soundtrack; Arabic subtitles catalogued",
+      "status": "Institutional catalogue checked; playback not checked"
+    },
+    {
+      "id": "I435-003",
+      "event_date": "1950-03-01",
+      "publication_date": "Later FRUS publication; exact date not checked",
+      "source": "All-Palestine Government via US State Department",
+      "kind": "Primary document (unofficial translation)",
+      "title": "The “Palestine Government Ministry of Foreign Affairs” to the Foreign Ministries of the Arab States",
+      "summary": "The ministry objected to exclusion from an Arab League meeting and asserted exclusive representative authority. This is its claim, not proof of effective control.",
+      "url": "https://history.state.gov/historicaldocuments/frus1950v05/d378",
+      "notes": "Note dated March 1; embassy forwarded translation March 22.",
+      "language": "Arabic original; unofficial English translation",
+      "status": "Diplomatic translation checked; original Arabic not checked"
+    },
+    {
+      "id": "I435-004",
+      "event_date": "1950-04-17",
+      "publication_date": "Later FRUS publication",
+      "source": "US Minister in Jordan / FRUS",
+      "kind": "Primary document",
+      "title": "The Minister in Jordan (Drew) to the Secretary of State",
+      "summary": "Drew reported the prime minister’s question about US recognition and said he could not specify when or how formal recognition might follow.",
+      "url": "https://history.state.gov/historicaldocuments/frus1950v05/d447",
+      "notes": "Diplomatic report; distinguishes anticipated policy from formal recognition.",
+      "language": "English (published record)",
+      "status": "Source text checked; underlying historical claims not independently adjudicated"
+    },
+    {
+      "id": "I435-005",
+      "event_date": "1950-04-24",
+      "publication_date": "1950-04-25",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "Wire report",
+      "title": "Transjordan Defies Arab League; Parliament Decides to Annex Arab Part of Palestine",
+      "summary": "JTA reported union and threatened Arab League sanctions, citing regional reports. Its issue date is April 25; the act was April 24 as established by diplomatic records.",
+      "url": "https://www.jta.org/archive/transjordan-defies-arab-league-parliament-decides-to-annex-arab-part-of-palestine",
+      "notes": "Contemporary secondary report; threats are reported, not evidence that sanctions were implemented.",
+      "language": "English (published record)",
+      "status": "Source text checked; underlying historical claims not independently adjudicated"
+    },
+    {
+      "id": "I435-006",
+      "event_date": "1950-04-27",
+      "publication_date": "1950-04-27 (debate date)",
+      "source": "UK Parliament / Hansard",
+      "kind": "Parliamentary statement",
+      "title": "ARAB PALESTINE, JORDAN AND ISRAEL",
+      "summary": "Lord Henderson announced formal recognition of Jordanian union and de jure recognition of Israel, with reservations about definitive frontiers and Jerusalem sovereignty in both cases.",
+      "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel",
+      "notes": "House of Lords, vol 166 cc1211–13; parallel Commons statement exists.",
+      "language": "English (published record)",
+      "status": "Source text checked; underlying historical claims not independently adjudicated"
+    },
+    {
+      "id": "I435-007",
+      "event_date": "1950-05-22",
+      "publication_date": "Later FRUS publication",
+      "source": "US Embassy Cairo / FRUS",
+      "kind": "Diplomatic report",
+      "title": "The Ambassador in Egypt (Caffery) to the Secretary of State",
+      "summary": "Egyptian foreign minister told the Senate Egypt recognized the All-Palestine Government despite its inability to exercise authority in Palestine; described Egyptian troops in Gaza as defensive.",
+      "url": "https://history.state.gov/historicaldocuments/frus1950v05/d477",
+      "notes": "Speech May 22 inferred from May 23 cable saying last night; Egyptian account is attributed, not independently established.",
+      "language": "English (published record)",
+      "status": "Source text checked; underlying historical claims not independently adjudicated"
+    },
+    {
+      "id": "I435-008",
+      "event_date": "1950-06-19",
+      "publication_date": "Later FRUS publication",
+      "source": "US Embassy Cairo / FRUS",
+      "kind": "Diplomatic report",
+      "title": "The Ambassador in Egypt (Caffery) to the Secretary of State",
+      "summary": "Arab League secretary-general Azzam confirmed a compromise formula treating Jordan’s annexed part of Palestine as held in trust pending a final settlement.",
+      "url": "https://history.state.gov/historicaldocuments/frus1950v05/d497",
+      "notes": "Cable date June 19; not asserted as date of original Arab League vote; full signed minutes pending.",
+      "language": "English (published record)",
+      "status": "Source text checked; underlying historical claims not independently adjudicated"
+    },
+    {
+      "id": "I435-009",
+      "event_date": "1951-04-12",
+      "publication_date": "1951-04-12 (UN metadata)",
+      "source": "UN Conciliation Commission for Palestine",
+      "kind": "Working paper",
+      "title": "Sampling survey of abandoned property – UNCCP – Working paper",
+      "summary": "Survey extrapolated refugee property claims from questionnaires; it explicitly states claims were unchecked and undocumented. The indexed text contains inconsistent denominators and arithmetic.",
+      "url": "https://www.un.org/unispal/document/auto-insert-212004/",
+      "notes": "A/AC.25/W/60; website date 12/04/1951 interpreted as 12 April, consistent with March procedure; original scan needed.",
+      "language": "English (published record)",
+      "status": "Indexed text checked; direct page retrieval failed; date and figures need scan audit"
+    },
+    {
+      "id": "I435-010",
+      "event_date": "1951-07-31",
+      "publication_date": "1951-07-31 (UN catalogue)",
+      "source": "General Refugee Congress, Ramallah / UNCCP",
+      "kind": "Memorandum catalogue",
+      "title": "Views and proposals for settlement of Palestine refugee problem",
+      "summary": "UN catalogue identifies memorandum from the refugee congress secretary including an undertaking to provide East Bank land values.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-211884",
+      "notes": "A/AC.25/Org/39; full text and original language not verified.",
+      "language": "English (published record)",
+      "status": "Indexed catalogue excerpt checked; direct page retrieval failed"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-452",
+        "title": "Palestine during the Mandate and Two of the Partition Proposals (Figure 3)",
+        "period": "1922–1947",
+        "created": "1990 publication; research completed December 1988",
+        "source": "Library of Congress Federal Research Division / Israel: A Country Study, ed. Helen Chapin Metz",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/is/israelcountrystu00metz_0/israelcountrystu00metz_0.pdf#page=88",
+        "classification": "Retrospective comparative cartography; indexed figure description checked",
+        "summary": "Figure compares Mandate-era western Palestine, Peel Commission proposal, and UN 1947 partition. It does not record private title or modern sovereignty.",
+        "uncertainty": "Screenshot request failed; verify map labels directly against original image and legal texts. The indexed visual description contains a questionable Tel Aviv–Jaffa grouping; do not rely on it.",
+        "rights": "Book states all rights reserved; link only, item-specific review pending."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-616",
+        "title": "Lord Henderson — British recognition and Jerusalem",
+        "date": "1950-04-27",
+        "source": "UK Parliament / Hansard",
+        "url": "https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel",
+        "classification": "Verified official English parliamentary transcript; policy statement",
+        "quote": "they are unable to recognise Jordan sovereignty over any part of it",
+        "language": "English original",
+        "summary": "Refers to Jerusalem internationalisation area; UK separately acknowledged Jordan’s effective authority and applied a corresponding reservation to Israeli sovereignty in Jerusalem.",
+        "uncertainty": "Not a ruling about legal sovereignty in the remainder of West Bank; speech audio not located."
+      },
+      {
+        "id": "QUOTE-617",
+        "title": "Arab League compromise formula — trust pending settlement",
+        "date": "1950-06-19 (telegram date)",
+        "source": "US Ambassador Caffery reporting Azzam Pasha / FRUS",
+        "url": "https://history.state.gov/historicaldocuments/frus1950v05/d497",
+        "classification": "Verified diplomatic text attributed to Arab League secretary-general; original minutes not checked",
+        "quote": "Jordan will preserve that part as a trust pending the final settlement of the Palestine problem",
+        "language": "English diplomatic rendering; Arabic text pending",
+        "summary": "Azzam Pasha confirmed the text to the US ambassador; compromise preserved Palestinian final-status issue.",
+        "uncertainty": "Exact Arabic wording, adoption date and official minutes not independently verified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-661",
+        "title": "MEET THE RULER OF TRANSJORDANIA",
+        "date": "1930-01-04 (release catalogue)",
+        "publication_date": "1930-01-04 (release catalogue)",
+        "source": "Hearst Metrotone News",
+        "url": "https://newsreels.net/v/3lj94lc",
+        "classification": "Contemporary newsreel catalogue",
+        "summary": "Catalogue describes Abdullah, Amman and Transjordan under British protection; historical editorial framing preserved as source language, not endorsed.",
+        "duration": "Unknown",
+        "language": "Sound track listed; spoken language not checked",
+        "rights": "Link only; rights unverified",
+        "uncertainty": "Actual shooting date, audio, completeness pending. Abdullah was emir at the time."
+      },
+      {
+        "id": "AV-662",
+        "title": "WORLD PICTORIAL NEWS NO 268 [Main Title]",
+        "date": "1946-06-24 (production date)",
+        "publication_date": "Not established",
+        "source": "Imperial War Museums / World Pictorial News",
+        "url": "https://film.iwmcollections.org.uk/record/2205",
+        "classification": "Institutional film catalogue; digitised",
+        "summary": "WPN 268 includes a coronation sequence and catalogue reference to Abdullah broadcasting to the population. Reel includes other material.",
+        "duration": "8 min (entire reel)",
+        "language": "English soundtrack, Arabic subtitles per catalogue",
+        "rights": "IWM attribution © IWM; link only; licensing pending",
+        "uncertainty": "Playback and full speech availability not checked; exact recording date unknown."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-975",
+        "title": "US attitude toward Jordanian union: policy preference versus formal recognition",
+        "classification": "Preliminary documentary comparison; no verdict",
+        "summary": "April 17 cable records a sympathetic US diplomat who could not state when or how recognition would follow; later policy material indicates US support with timing reservations. UK formal recognition is separately established. Recognition of Jordan as a state in 1949 does not prove recognition of expanded territory in 1950.",
+        "support": "https://history.state.gov/historicaldocuments/frus1950v05/d447; https://history.state.gov/historicaldocuments/frus1950v05/d623",
+        "counterevidence": "https://history.state.gov/countries/jordan; https://api.parliament.uk/historic-hansard/lords/1950/apr/27/arab-palestine-jordan-and-israel",
+        "uncertainty": "Seek subsequent US formal recognition instrument or explicit nonrecognition; do not infer one from sympathy."
+      },
+      {
+        "id": "CASE-976",
+        "title": "Arab League opposition to Jordanian annexation versus subsequent compromise",
+        "classification": "Comparative historical evidence",
+        "summary": "JTA reported threat of sanctions in April; June diplomatic cable records a trust compromise. This rebuts the blanket proposition that Jordan faced no regional opposition. It does not quantify whether later treatment of Israel was proportionate or consistent.",
+        "support": "https://www.jta.org/archive/transjordan-defies-arab-league-parliament-decides-to-annex-arab-part-of-palestine",
+        "counterevidence": "https://history.state.gov/historicaldocuments/frus1950v05/d497",
+        "uncertainty": "Original Arab League resolutions, vote records and actual sanctions implementation needed; Pakistan and Iraq recognition claims require primary verification."
+      },
+      {
+        "id": "CASE-977",
+        "title": "Recognition of All-Palestine Government versus actual administrative control in Gaza",
+        "classification": "Attributed competing diplomatic claims",
+        "summary": "March ministry note claims representative authority; Egyptian foreign minister’s May statement acknowledges inability of that government to exercise authority in Palestine. Diplomatic recognition does not itself establish governance, sovereignty or Palestinian popular consent.",
+        "support": "https://history.state.gov/historicaldocuments/frus1950v05/d378",
+        "counterevidence": "https://history.state.gov/historicaldocuments/frus1950v05/d477",
+        "uncertainty": "Obtain Egyptian administrative orders, Gaza municipal records, and original Arabic statements."
+      },
+      {
+        "id": "CASE-978",
+        "title": "Refugee property claims: survey extrapolation versus parcel-level proof",
+        "classification": "Methodology audit; no property judgment",
+        "summary": "1951 UNCCP working paper estimates 55,400 families reporting property claims and 3,508,540 dunams claimed. Paper says proof was not required. Indexed text also gives 6,400 as ten percent of aggregate while referring to 84,000 questionnaires; later passage gives 340,000 refugees versus 540,000 earlier. Preserve discrepancies; cannot infer fraud or dismiss claims.",
+        "support": "https://www.un.org/unispal/document/auto-insert-212004/",
+        "counterevidence": "The paper itself says claims were undocumented; ownership and compensation require original land registers, deeds, and matching procedures.",
+        "uncertainty": "Original scan and raw survey sampling frame not checked; do not treat totals as adjudicated or verified land area."
+      }
+    ]
+  },
+  "newly_represented_dates": 0,
+  "notes": [
+    "Previously catalogued MAP-282 visually rechecked in UN 2008 book p. 8 (PDF page 15).",
+    "Existing QUOTE-371 and AV-377 rechecked; no duplicate entries added.",
+    "Principal national network archives not expanded in this pass.",
+    "1951 working paper indexed text checked, direct retrieval failed."
+  ]
+}
