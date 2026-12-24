@@ -1,0 +1,185 @@
+{
+  "edition": "4.54",
+  "period": "1975–1976: UN voting, Palestinian statehood, Sinai II; 1991 revocation cross-reference",
+  "records": [
+    {
+      "id": "I453-001",
+      "event_date": "1975-10-24",
+      "publication_date": "1975-10-24",
+      "source": "CBS News / Vanderbilt Television News Archive",
+      "kind": "Broadcast catalogue",
+      "title": "Ford / United Nations Resolution",
+      "summary": "Catalogue describes President Ford opposing the equation of Zionism with racism, following committee action.",
+      "url": "https://tvnews.library.vanderbilt.edu/programs/237345",
+      "notes": "Segment 237359; catalogue label, not on-air headline. No playback.",
+      "language": "English (official text or catalogue)",
+      "status": "Catalogue abstract checked"
+    },
+    {
+      "id": "I453-002",
+      "event_date": "1975-11-10",
+      "publication_date": "1975-11-10",
+      "source": "United Nations General Assembly",
+      "kind": "Resolution",
+      "title": "Elimination of all forms of racial discrimination (A/RES/3379(XXX))",
+      "summary": "Assembly adopted a determination equating Zionism with racism and racial discrimination; 72 in favour, 35 against, 32 abstentions, 3 non-voting.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-181963",
+      "notes": "Vote record: https://digitallibrary.un.org/record/650324?ln=en; decision revoked in 1991. Political resolution, not judicial finding.",
+      "language": "English (official text or catalogue)",
+      "status": "Official resolution and vote record checked"
+    },
+    {
+      "id": "I453-003",
+      "event_date": "1975-11-10",
+      "publication_date": "",
+      "source": "United Nations General Assembly",
+      "kind": "Meeting record",
+      "title": "2400th plenary meeting — explanations of vote",
+      "summary": "Moynihan opposed the resolution; Brazil defended its affirmative vote while distinguishing Zionism from Judaism; Japan abstained.",
+      "url": "https://unispal.un.org/pdfs/apv2400.pdf",
+      "notes": "Paragraphs 307–345; statements attributed; not evidence of universal public opinion. PDF parsed text, not playback.",
+      "language": "English (official text or catalogue)",
+      "status": "Official meeting record text checked"
+    },
+    {
+      "id": "I453-004",
+      "event_date": "1976-01-23",
+      "publication_date": "1976-01-26",
+      "source": "United Nations Security Council",
+      "kind": "Draft resolution",
+      "title": "S/11940 — Palestinian self-determination and withdrawal",
+      "summary": "Six sponsors proposed independent Palestinian statehood, refugee return or compensation, and Israeli withdrawal from all territories occupied since June 1967.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-189673",
+      "notes": "Draft dated January 23; UNISPAL publication date January 26; not adopted.",
+      "language": "English (official text or catalogue)",
+      "status": "Official draft text checked"
+    },
+    {
+      "id": "I453-005",
+      "event_date": "1976-01-26",
+      "publication_date": "",
+      "source": "United Nations Security Council",
+      "kind": "Veto record",
+      "title": "S/11940 vetoed by the United States",
+      "summary": "Nine voted in favour, one against, three abstained; two did not participate. US negative vote prevented adoption.",
+      "url": "https://www.un.org/depts/dhl/resguide/scact_veto_table_en.htm",
+      "notes": "Vote details in UN Security Council repertoire and index; veto is not a judgment on each individual proposition.",
+      "language": "English (official text or catalogue)",
+      "status": "Official veto index and vote details checked"
+    },
+    {
+      "id": "I453-006",
+      "event_date": "1991-12-16",
+      "publication_date": "1991-12-16",
+      "source": "United Nations General Assembly",
+      "kind": "Resolution / voting record",
+      "title": "Elimination of racism and racial discrimination (A/RES/46/86)",
+      "summary": "Assembly revoked the determination in Resolution 3379; 111 in favour, 25 against, 13 abstentions, 17 non-voting.",
+      "url": "https://digitallibrary.un.org/record/282543",
+      "notes": "Cross-reference to 1975; 1991 event not counted in daily ledger beginning 1993. Official resolution text: https://www.un.org/unispal/en/document/auto-insert-180327",
+      "language": "English (official text or catalogue)",
+      "status": "Official vote and resolution checked"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-471",
+        "title": "Sinai Peninsula Disengagement Agreement, September 1975",
+        "period": "September 1975",
+        "created": "September 1975; Ford Library folder dated September 1",
+        "source": "Gerald R. Ford Presidential Library",
+        "url": "https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0331/1553990.pdf#page=6",
+        "classification": "Contemporary diplomatic map; page 6 visually checked",
+        "summary": "Map depicts lines E, F, J, K and M and buffer zones in Sinai. Military separation rather than permanent sovereignty or private ownership.",
+        "uncertainty": "No independent georeferencing; map is in presidential briefing packet, not authenticated signed original.",
+        "rights": "Link only; item-specific reproduction rights pending."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-659",
+        "title": "Moynihan — explanation of US vote",
+        "date": "1975-11-10",
+        "source": "UN General Assembly meeting A/PV.2400 paragraph 309",
+        "url": "https://unispal.un.org/pdfs/apv2400.pdf",
+        "classification": "Official English meeting record, text checked",
+        "quote": "it will never acquiesce in this infamous act",
+        "language": "English",
+        "summary": "US ambassador rejected Resolution 3379; political judgment attributed to speaker.",
+        "uncertainty": "Audio synchronization not checked."
+      },
+      {
+        "id": "QUOTE-660",
+        "title": "Brazil — explanation of affirmative vote",
+        "date": "1975-11-10",
+        "source": "UN General Assembly meeting A/PV.2400 paragraph 337",
+        "url": "https://unispal.un.org/pdfs/apv2400.pdf",
+        "classification": "Official English meeting record, text checked",
+        "quote": "could not be interpreted in any way as against Jews or Judaism",
+        "language": "English official record; original delivery language not independently verified",
+        "summary": "Brazil defended its vote while distinguishing its position on Zionism from hostility to Jews. This is a diplomatic claim about its own position.",
+        "uncertainty": "Original audio and independent examination of the claim pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-696",
+        "title": "United Nations Proceedings: Anti-Zionist Resolution",
+        "date": "1975-11-10",
+        "publication_date": "2010-03-28",
+        "source": "Spielberg Jewish Film Archive / Hebrew University of Jerusalem",
+        "url": "https://www.youtube.com/watch?v=7BxMvnWrmh0",
+        "classification": "Institutional film catalogue description checked",
+        "summary": "Archive describes Herzog and other ambassadors at the General Assembly session; edited archival film.",
+        "duration": "15 minutes (catalogue)",
+        "language": "English (catalogue)",
+        "rights": "Archive and Hebrew University copyright notice; link only.",
+        "uncertainty": "No playback; completeness and transcript alignment unknown."
+      },
+      {
+        "id": "AV-697",
+        "title": "The U.N. resolution on racism",
+        "date": "1975-11-10",
+        "publication_date": "1975 or 1976 (catalogue)",
+        "source": "National Library of Israel / Spoken Arts",
+        "url": "https://www.nli.org.il/en/items/NNL_MUSIC_AL990039168670205171/NLI",
+        "classification": "Institutional commercial recording catalogue checked",
+        "summary": "Disc contains speeches by Herzog and Moynihan, accompanied by booklet; shelf JR 06230.",
+        "duration": "55 minutes (catalogue)",
+        "language": "English",
+        "rights": "Digital access only within library building; no reproduction authorized.",
+        "uncertainty": "No playback; precise release date and completeness unknown."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1042",
+        "title": "Resolution 3379 versus its revocation",
+        "classification": "Comparative institutional decision analysis",
+        "summary": "1975 vote established a political determination; 1991 vote explicitly revoked it. Neither vote is a judicial finding about specific policies or every form of Zionism; contemporary discrimination allegations require separate evidence.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-181963",
+        "counterevidence": "https://digitallibrary.un.org/record/282543",
+        "uncertainty": "Country-level motivations and comparative UN treatment require further examination."
+      },
+      {
+        "id": "CASE-1043",
+        "title": "Criticism of Zionism versus antisemitism in 1975 debate",
+        "classification": "Competing attributed arguments",
+        "summary": "Moynihan argued that the resolution gave antisemitism international sanction. Brazil denied its vote targeted Jews or Judaism. Japan questioned equating Zionism with institutional apartheid. These are political statements; specific discriminatory conduct and intent require independent evidence.",
+        "support": "https://unispal.un.org/pdfs/apv2400.pdf",
+        "counterevidence": "https://digitallibrary.un.org/record/650324?ln=en",
+        "uncertainty": "Original-language speeches and broader comparative evidence remain outstanding."
+      },
+      {
+        "id": "CASE-1044",
+        "title": "1976 proposed Palestinian statehood versus adopted law",
+        "classification": "Draft versus adopted resolution",
+        "summary": "S/11940 proposed Palestinian statehood, refugee remedies and withdrawal. US veto blocked adoption. The vote proves a specific diplomatic decision, not permanent opposition to every possible Palestinian state or agreement.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-189673",
+        "counterevidence": "https://www.un.org/depts/dhl/resguide/scact_veto_table_en.htm",
+        "uncertainty": "US explanation of vote and competing drafts require separate full-text audit."
+      }
+    ]
+  }
+}
