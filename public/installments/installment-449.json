@@ -1,0 +1,198 @@
+{
+  "edition": "4.50",
+  "period": "1970–1971: ceasefire compliance, Jarring diplomacy and Egypt–Israel boundary context",
+  "records": [
+    {
+      "id": "I449-001",
+      "event_date": "1970-08-07",
+      "publication_date": "",
+      "source": "US Department of State / FRUS",
+      "kind": "Agreement text",
+      "title": "Cease-Fire Agreement Between Israel and the United Arab Republic",
+      "summary": "The agreement prohibited renewed hostilities and changes to the military status quo on either side of the ceasefire line.",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v23/d145",
+      "notes": "Document undated; effective date used. Supplements inherited retrospective record I3-021; not a separate ceasefire.",
+      "language": "English",
+      "status": "Archival text checked"
+    },
+    {
+      "id": "I449-002",
+      "event_date": "1970-08-25",
+      "publication_date": "",
+      "source": "US Department of State / FRUS",
+      "kind": "Diplomatic telegram",
+      "title": "Telegram From the Department of State to the Interests Section in the United Arab Republic, the Embassy in Israel, and the White House",
+      "summary": "Washington disputed Egypt's interpretation of the standstill rules and undertook to investigate Egyptian allegations of Israeli violations.",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v23/d154",
+      "notes": "U.S. account of Egyptian position; original Egyptian records and investigation results pending.",
+      "language": "English",
+      "status": "Archival text checked"
+    },
+    {
+      "id": "I449-003",
+      "event_date": "1970-09-03",
+      "publication_date": "",
+      "source": "US Department of State / FRUS",
+      "kind": "Diplomatic telegram",
+      "title": "Telegram From the Department of State to the Interests Section in the United Arab Republic, the Embassies in the Soviet Union and Israel, and the Mission to the United Nations",
+      "summary": "Washington reported that its own evidence established Egyptian violations after August 10 and instructed diplomats to protest in Cairo and Moscow.",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v23/d157",
+      "notes": "Contemporary U.S. intelligence assessment; underlying imagery not retrieved. Does not resolve every allegation at ceasefire inception.",
+      "language": "English",
+      "status": "Archival text checked"
+    },
+    {
+      "id": "I449-004",
+      "event_date": "1970-09-06",
+      "publication_date": "",
+      "source": "US Department of State / FRUS",
+      "kind": "Editorial note",
+      "title": "Israel suspends participation in Jarring talks",
+      "summary": "FRUS records Israel's announcement that it would withdraw from the talks, citing ceasefire violations.",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v23/d161",
+      "notes": "Later editorial note summarizing contemporary telegrams; original Israeli communiqué pending.",
+      "language": "English",
+      "status": "Archival text checked"
+    },
+    {
+      "id": "I449-005",
+      "event_date": "1971-01-11",
+      "publication_date": "1971-01-11",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "Contemporary news archive",
+      "title": "Borders Can Be Discussed in Early Stage of Peace Talks if Arabs Agree to Peace Pact",
+      "summary": "An unnamed source reported willingness to discuss boundaries early if Arab governments committed to permanent peace; official statement was less specific.",
+      "url": "https://www.jta.org/archive/borders-can-be-discussed-in-early-stage-of-peace-talks-if-arabs-agree-to-peace-pact",
+      "notes": "Report date; anonymous-source claim, not confirmed policy or original print scan.",
+      "language": "English",
+      "status": "Indexed publisher text checked"
+    },
+    {
+      "id": "I449-006",
+      "event_date": "1971-03-08",
+      "publication_date": "1971-03-08",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "Contemporary news archive",
+      "title": "Note to Jarring Calls for Negotiations in Concrete Manner Without Prior Conditions",
+      "summary": "Israel released its February 26 response publicly, proposing detailed negotiations while retaining disagreement over withdrawal.",
+      "url": "https://www.jta.org/archive/note-to-jarring-calls-for-negotiations-in-concrete-manner-without-prior-conditions",
+      "notes": "Publication date distinct from diplomatic response date; supplements I226-008.",
+      "language": "English",
+      "status": "Indexed publisher text checked"
+    },
+    {
+      "id": "I449-007",
+      "event_date": "1971-11-30",
+      "publication_date": "",
+      "source": "United Nations / Secretary-General",
+      "kind": "Official report",
+      "title": "Report of the Secretary-General on the activities of his Special Representative to the Middle East (S/10403)",
+      "summary": "The report reproduces the February Jarring initiative and Egyptian and Israeli replies, allowing direct comparison of conditional peace and withdrawal commitments.",
+      "url": "https://digitallibrary.un.org/nanna/record/499687/files/S_10403-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+      "notes": "Annexes I–III, printed pp. 58–59. PDF parsed text checked; screenshot failed. Final sentence of Egyptian response says 1967, unlike apparent 1961 transcription in another UN HTML version.",
+      "language": "English",
+      "status": "PDF text checked; scan not visually verified"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-467",
+        "title": "Map showing Turco-Egyptian boundary of 1 October 1906",
+        "period": "1906 administrative boundary; 1907 report",
+        "created": "British Survey of Egypt 1906; Wade report 1907; later Survey of Israel reproduction",
+        "source": "Gideon Biger / Economic Cooperation Foundation",
+        "url": "https://content.ecf.org.il/files/M00444_SinaiHijazJerusalemBorderMap1906.pdf",
+        "classification": "Reproduction of contemporary administrative map",
+        "summary": "Visually checked map labels the administrative line between Sinai and the Ottoman provinces of Hijaz and Jerusalem. Scale 1:500,000. The line later became the Egypt–Mandate frontier referenced in 1971.",
+        "uncertainty": "Catalogue date 1970-01-17 is inconsistent with map/report dates and cited 2004 book; map does not adjudicate individual boundary pillars or private ownership.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-651",
+        "title": "U.S. assessment of Egyptian standstill violations",
+        "date": "1970-09-03",
+        "source": "US Department of State / FRUS document 157",
+        "url": "https://history.state.gov/historicaldocuments/frus1969-76v23/d157",
+        "classification": "Contemporary internal diplomatic assessment",
+        "quote": "there have been violations in the fifty kilometers zone west of the Suez Canal",
+        "language": "English",
+        "summary": "Washington cited its own evidence for breaches since August 10, distinguishing them from earlier disputed timing.",
+        "uncertainty": "Underlying reconnaissance evidence and Egyptian rebuttal not independently audited."
+      },
+      {
+        "id": "QUOTE-652",
+        "title": "Israel's February 1971 boundary reservation",
+        "date": "1971-02-26",
+        "source": "Government of Israel / UN S/10403 Annex III",
+        "url": "https://digitallibrary.un.org/nanna/record/499687/files/S_10403-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+        "classification": "Official English-language diplomatic text reproduced in UN report",
+        "quote": "Israel will not withdraw to the pre-5 June 1967 lines.",
+        "language": "English (UN reproduction)",
+        "summary": "Israel supported a negotiated peace treaty but explicitly refused to commit to the prewar lines.",
+        "uncertainty": "Original signed diplomatic copy and Hebrew text not audited; screenshot failed."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-689",
+        "title": "Progress in Negotiations Between Israel and Egypt",
+        "date": "1971",
+        "publication_date": "",
+        "source": "Jerusalem Film Center / Geva Newsreel 486",
+        "url": "https://jfc.org.il/en/news_journal/60859-2/98829-2/",
+        "classification": "Contemporary newsreel catalogue",
+        "summary": "Catalogue describes Sadat's ceasefire extension and partial withdrawal proposal, plus Meir's response.",
+        "duration": "2 minutes (catalogue)",
+        "language": "English and Hebrew subtitles listed",
+        "rights": "Link only; rights unverified.",
+        "uncertainty": "Exact filming date, digital upload date, transcript and playback not verified."
+      },
+      {
+        "id": "AV-690",
+        "title": "UPITN 8 3 71 REPORT ON SADAT TELEVISION STATEMENT ON REJECTING CEASEFIRE EXTENSION",
+        "date": "1971-03-07",
+        "publication_date": "2015-07-23",
+        "source": "AP Archive / UPITN",
+        "url": "https://www.youtube.com/watch?v=Bng3OeMWyyc",
+        "classification": "Contemporary report, later digital upload",
+        "summary": "Catalogue describes a report on Sadat's television statement concerning non-extension of the ceasefire.",
+        "duration": "Unverified",
+        "language": "Unverified",
+        "rights": "AP licensing indicated; link only.",
+        "uncertainty": "Title date March 8 differs from description date March 7; both retained. Full speech, playback and translation unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1030",
+        "title": "1970 ceasefire: initial uncertainty versus later U.S. finding",
+        "classification": "Comparative documentary assessment",
+        "summary": "U.S. officials initially lacked a sufficiently precise baseline to resolve the timing of all reported breaches. By September 3 they concluded that breaches had occurred after August 10. Egypt disputed the interpretation of allowed activity and alleged Israeli breaches. The same evidentiary standard applies to both sides.",
+        "support": "https://history.state.gov/historicaldocuments/frus1969-76v23/d157",
+        "counterevidence": "https://history.state.gov/historicaldocuments/frus1969-76v23/d154",
+        "uncertainty": "Original Egyptian evidence, U.S. imagery and results of Israeli-side investigation remain outstanding."
+      },
+      {
+        "id": "CASE-1031",
+        "title": "1971 Jarring initiative: peace treaty commitment versus territorial preconditions",
+        "classification": "Comparative diplomatic text assessment",
+        "summary": "Egypt offered conditional peace and demanded withdrawal from Sinai and Gaza plus a refugee settlement; Israel offered a binding treaty and negotiations while refusing prewar lines. The parties' overlapping language did not settle the boundary or refugee dispute. This was an opportunity for negotiations, not an agreed treaty.",
+        "support": "https://digitallibrary.un.org/nanna/record/499687/files/S_10403-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+        "counterevidence": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973",
+        "uncertainty": "Original signed notes, Arabic and Hebrew versions, and complete negotiating record pending; cannot establish a single counterfactual cause of failure."
+      },
+      {
+        "id": "CASE-1032",
+        "title": "1971 ceasefire extensions versus permanent peace",
+        "classification": "Comparative chronology",
+        "summary": "Sadat's interim canal reopening initiative and Jarring's reciprocal peace commitments were distinct tracks. A ceasefire extension was not a final peace agreement; the March report on non-extension does not establish a rejection of all future peace negotiations.",
+        "support": "https://jfc.org.il/en/news_journal/60859-2/98829-2/",
+        "counterevidence": "https://www.youtube.com/watch?v=Bng3OeMWyyc",
+        "uncertainty": "Original full speeches and exact event dates pending; catalogue labels are not transcripts."
+      }
+    ]
+  }
+}
