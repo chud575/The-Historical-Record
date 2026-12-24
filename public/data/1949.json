@@ -39,6 +39,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I442-003",
+    "event_date": "1949-03-15",
+    "publication_date": "1949-03-15",
+    "source": "US Department of State / FRUS",
+    "kind": "Diplomatic policy paper",
+    "title": "Palestine Refugees",
+    "summary": "US officials estimated roughly 725,000 Arab refugees and examined long-term US policy options.",
+    "url": "https://history.state.gov/historicaldocuments/frus1949v06/d533",
+    "notes": "Contemporary secret policy paper later declassified; date is document date, not original public release.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R03-018",
     "event_date": "1949-04-03",
     "publication_date": "",
@@ -117,6 +130,19 @@
     "language": "English source or English summary; original spoken language not independently verified"
   },
   {
+    "id": "I442-004",
+    "event_date": "1949-06-14",
+    "publication_date": "1949-06-14",
+    "source": "UN Conciliation Commission for Palestine",
+    "kind": "Progress report",
+    "title": "Third progress report (9 April–8 June 1949)",
+    "summary": "The report reproduces the separate May 12 Lausanne protocols and describes their annex map of proposed 1947 territories as a basis for discussions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-209249",
+    "notes": "A/AC.25/PR.3; June 14 report, May 12 signatures already catalogued. No final territorial agreement implied.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R03-023",
     "event_date": "1949-07-20",
     "publication_date": "",
@@ -141,6 +167,19 @@
     "status": "Source text checked",
     "id": "I223-007",
     "language": "English source or English summary; original spoken language not independently verified"
+  },
+  {
+    "id": "I442-005",
+    "event_date": "1949-07-28",
+    "publication_date": "1949-07-28",
+    "source": "US Department of State / FRUS",
+    "kind": "Diplomatic telegram",
+    "title": "The Ambassador in Israel (McDonald) to the Secretary of State",
+    "summary": "Ambassador McDonald reported an Israeli offer to take back a total of 100,000 refugees as part of a general peace settlement, conditional on Arab delegations being prepared to negotiate peace.",
+    "url": "https://history.state.gov/historicaldocuments/frus1949v06/d868",
+    "notes": "Telegram records a conversation the previous day. An offer is not an implemented admission programme.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "event_date": "1949-08-03",
@@ -169,6 +208,19 @@
     "language": "English source or English summary; original spoken language not independently verified"
   },
   {
+    "id": "I442-006",
+    "event_date": "1949-08-15",
+    "publication_date": "1949-08-15",
+    "source": "US Department of State / FRUS",
+    "kind": "Diplomatic telegram",
+    "title": "The Consul at Jerusalem (Burdett) to the Secretary of State",
+    "summary": "The consul reported a Jordanian complaint about expulsions from the Triangle and a UN official’s assessment of Israeli resistance to their return.",
+    "url": "https://history.state.gov/historicaldocuments/frus1949v06/d909",
+    "notes": "Attributed diplomatic reporting; underlying Mixed Armistice Commission minutes and Israeli response not obtained.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "event_date": "1949-08-16",
     "publication_date": "1949-08-16",
     "source": "US State Department / FRUS",
@@ -180,6 +232,19 @@
     "status": "Source text checked",
     "id": "I223-010",
     "language": "English source or English summary; original spoken language not independently verified"
+  },
+  {
+    "id": "I442-007",
+    "event_date": "1949-08-16",
+    "publication_date": "1949-08-16",
+    "source": "US Department of State / FRUS",
+    "kind": "Diplomatic telegram",
+    "title": "The Secretary of State to Certain Diplomatic and Consular Offices",
+    "summary": "State Department analysis described the Lausanne impasse, including disagreement over refugee return and territorial claims.",
+    "url": "https://history.state.gov/historicaldocuments/frus1949v06/d911",
+    "notes": "US assessment, not an agreed account by the parties; compare existing Rockwell telegram d912.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "event_date": "1949-08-25",
@@ -232,5 +297,18 @@
     "notes": "Distinguish humanitarian agency mandate from political resolution of refugee claims.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I442-008",
+    "event_date": "1949-12-28",
+    "publication_date": "1949-12-28",
+    "source": "UN Conciliation Commission / Economic Survey Mission",
+    "kind": "Primary report",
+    "title": "Final report of the United Nations Economic Survey Mission for the Middle East, Part I",
+    "summary": "Reprinted interim estimates of 726,000 people who had fled Israel and 1,019,243 reported relief recipients including recipients in Israel. Estimates adjusted for duplicate entries and other categories.",
+    "url": "https://www.un.org/unispal/sites/default/files/1949/12/NL321438.pdf",
+    "notes": "A/AC.25/6; data as of September 30, 1949; final report date not measurement date. PDF parsed; screenshot failed.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   }
 ]
