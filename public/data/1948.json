@@ -13,6 +13,84 @@
     "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
+    "id": "I441-001",
+    "event_date": "1948-01-29",
+    "publication_date": "1948-01-29",
+    "source": "United Nations Palestine Commission",
+    "kind": "Official report",
+    "title": "[First monthly report to the Security Council]",
+    "summary": "The Commission described its preparatory work after its first meeting; its remit was implementation of the General Assembly plan.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-187994",
+    "notes": "UN indexed excerpt and PalQuest transcription checked; direct UN page retrieval failed. S/663.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I441-002",
+    "event_date": "1948-02-16",
+    "publication_date": "1948-02-16",
+    "source": "United Nations Palestine Commission",
+    "kind": "Official report",
+    "title": "First Special Report to the Security Council: The Problem of Security in Palestine",
+    "summary": "The Commission warned that it could not maintain order without adequate forces. It described organized opposition to partition and violence by certain Jewish groups; British withdrawal complicated both security and administration.",
+    "url": "https://www.un.org/unispal/sites/default/files/archive/FDF734EB76C39D6385256C4C004CDBA7.pdf",
+    "notes": "A/AC.21/9; S/676. Parsed English text checked; screenshot failed. Commission assessment, not an independent judicial finding.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I441-003",
+    "event_date": "1948-02-27",
+    "publication_date": "1948-02-27",
+    "source": "United Nations Press Division",
+    "kind": "Press release",
+    "title": "UK MEMORANDUM NAMES COMMISSION AS SUCCESSOR GOVERNMENT",
+    "summary": "The UK identified the UN commission as successor governmental authority upon termination of the Mandate.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-205676",
+    "notes": "PAL/138. Press release excerpts of UK memorandum, not proof of actual transfer.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I441-004",
+    "event_date": "1948-03-08",
+    "publication_date": "1948-03-08",
+    "source": "United Nations Press Division",
+    "kind": "Press release",
+    "title": "PALESTINE COMMISSION TO REPORT TO SECURITY COUNCIL ON MANDATORY’S UNWILLINGNESS TO PERMIT FORMATION MILITIAS PRIOR TO 15 MAY",
+    "summary": "The Commission reported British refusal to authorize preparatory militia formation before termination of the Mandate.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-193203",
+    "notes": "PAL/141. Indexed institutional text; decision to report does not establish subsequent enforcement.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I441-005",
+    "event_date": "1948-03-19",
+    "publication_date": "1948-03-19",
+    "source": "United States Department of State / FRUS",
+    "kind": "Diplomatic memorandum",
+    "title": "Memorandum by Mr. Robert M. McClintock to the Counselor (Bohlen)",
+    "summary": "An internal memorandum treated the proposed special session and temporary trusteeship as integral components of US policy. Austin presented the trusteeship proposal at the Security Council that day.",
+    "url": "https://history.state.gov/historicaldocuments/frus1948v05p2/d107",
+    "notes": "Date is memorandum date; speech corroborated by UN chronology. Distinguish internal planning from actual UN adoption.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I441-006",
+    "event_date": "1948-03-25",
+    "publication_date": "1948-03-25",
+    "source": "Harry S. Truman Presidential Library",
+    "kind": "Official transcript",
+    "title": "The President’s News Conference",
+    "summary": "Truman said partition could not then be peacefully implemented and described temporary UN administration as a way to avoid a governmental vacuum, not as permanent abandonment of partition.",
+    "url": "https://www.trumanlibrary.gov/library/public-papers/55/presidents-news-conference",
+    "notes": "Full published English transcript accessed; audio not checked. Statement of US policy, not enactment.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R03-001",
     "event_date": "1948-04",
     "publication_date": "2006-08-15",
@@ -24,6 +102,19 @@
     "notes": "Abstract reviewed; full article not audited.",
     "language": "English",
     "status": "Abstract checked"
+  },
+  {
+    "id": "I441-007",
+    "event_date": "1948-04-10",
+    "publication_date": "1948-04-10",
+    "source": "United Nations Palestine Commission",
+    "kind": "Official report catalogue",
+    "title": "United Nations Palestine Commission : report to the General Assembly",
+    "summary": "The Commission submitted report A/532 on its work under Resolution 181.",
+    "url": "https://digitallibrary.un.org/record/837490",
+    "notes": "Catalogue verifies 46-page English file and report date; full report not audited.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "R03-002",
@@ -156,6 +247,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I441-008",
+    "event_date": "1948-05-14",
+    "publication_date": "1948-05-14",
+    "source": "United Nations General Assembly",
+    "kind": "Resolution",
+    "title": "[Resolution 186 (S-2): mediator and end of commission responsibilities]",
+    "summary": "The General Assembly authorized appointment of a mediator and relieved the Palestine Commission of its responsibilities under Resolution 181.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-177701",
+    "notes": "Indexed resolution checked; direct page failed. Does not itself repeal every provision of Resolution 181.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R03-008",
     "event_date": "1948-05-15",
     "publication_date": "1948-05-15",
@@ -180,6 +284,19 @@
     "notes": "ProQuest headline clipping visually checked; full article not available.",
     "language": "English",
     "status": "Scan checked"
+  },
+  {
+    "id": "I441-009",
+    "event_date": "1948-05-20",
+    "publication_date": "1948-09-17",
+    "source": "United Nations Press Division",
+    "kind": "Press release",
+    "title": "COUNT FOLKE BERNADOTTE — ACTIVITIES AS MEDIATOR AND BIOGRAPHY",
+    "summary": "The UN press release retrospectively records Bernadotte’s appointment on 20 May as mediator, distinct from the 14 May resolution authorizing the role.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-199741",
+    "notes": "PAL/290; separate event and release dates; corroborated by UN Peace Operations historical overview.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "event_date": "1948-06-28",
@@ -245,6 +362,19 @@
     "notes": "Compare the Kadish–Sela study; differences concern premeditation and characterization of killings. No exact casualty figures reproduced.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I441-010",
+    "event_date": "1948-07-31",
+    "publication_date": "1948-08-02",
+    "source": "United Nations Press Division",
+    "kind": "Press release",
+    "title": "MEDIATOR DISCUSSES JERUSALEM AND REFUGEES AT PRESS CONFERENCE",
+    "summary": "Bernadotte discussed Jerusalem demilitarization and refugees; he was awaiting a formal Arab League answer on demilitarization.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199220/",
+    "notes": "PAL/234. Indexed excerpt; direct page failed. Statement of negotiations, not proof of agreement.",
+    "language": "English (published record)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "event_date": "1948-08-01",
