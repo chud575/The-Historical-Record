@@ -1,1 +1,106 @@
-[{"id":"V002","event_date":"1936","publication_date":"1936","source":"Israel Film Archive / Nathan Axelrod","kind":"Archival film","title":"Members of the Palestine Royal (Peel) Commission Arrive","summary":"Newsreel excerpt shows the commission arriving in Jerusalem to investigate unrest.","url":"https://jfc.org.il/en/news_journal/27417-2/93909-2/","notes":"Archive catalog checked; duration not supplied.","language":"Unspecified","status":"Catalog checked; playback untested"},{"id":"I221-001","event_date":"1936","publication_date":"1936","source":"Israel Film Archive / Nathan Axelrod","kind":"Film catalogue","title":"Meir Dizengoff Congratulates Carmel Film on the Introduction of Sound","summary":"Archive describes the Tel Aviv mayor addressing the arrival of sound in local newsreels.","url":"https://jfc.org.il/en/news_journal/27416-2/92489-2/","notes":"One minute; exact date, original language and upload date not established. English/Hebrew subtitles listed.","language":"Original audio unverified; English/Hebrew subtitles listed","status":"Indexed institutional catalogue checked"},{"id":"I221-002","event_date":"1936-09-08","publication_date":"1936-10-01","source":"United Kingdom / League of Nations / UNISPAL","kind":"Official policy statement (indexed reproduction)","title":"Statement of the United Kingdom Government Regarding Their Policy in Palestine","summary":"British government described the ongoing political strike and violence as a challenge to mandatory authority, and recounted plans for an inquiry.","url":"https://www.un.org/unispal/en/document/league-of-nations-mandate-for-palestine-statement-of-the-united-kingdom-on-their-policy-on-palestine","notes":"Statement issued September 8; delegation transmitted September 26; League circulation dated October 1 (C.420.1936.VI). Colonial account, not independent finding. PDF search excerpts found; direct retrieval and screenshot failed.","language":"English (original or identified reproduction)","status":"Indexed source text checked; direct access not established"},{"id":"F004","event_date":"1936–1939","publication_date":"","source":"United Nations","kind":"Foundation summary","title":"Arab Revolt","summary":"Palestinian Arab opposition to British rule and immigration.","url":"https://www.un.org/unispal/historical-timeline/","notes":"Imported from edition 0.1; broad chronology link, not individual source verification.","language":"English","status":"Preliminary"}]
+[
+  {
+    "id": "V002",
+    "event_date": "1936",
+    "publication_date": "1936",
+    "source": "Israel Film Archive / Nathan Axelrod",
+    "kind": "Archival film",
+    "title": "Members of the Palestine Royal (Peel) Commission Arrive",
+    "summary": "Newsreel excerpt shows the commission arriving in Jerusalem to investigate unrest.",
+    "url": "https://jfc.org.il/en/news_journal/27417-2/93909-2/",
+    "notes": "Archive catalog checked; duration not supplied.",
+    "language": "Unspecified",
+    "status": "Catalog checked; playback untested"
+  },
+  {
+    "id": "I221-001",
+    "event_date": "1936",
+    "publication_date": "1936",
+    "source": "Israel Film Archive / Nathan Axelrod",
+    "kind": "Film catalogue",
+    "title": "Meir Dizengoff Congratulates Carmel Film on the Introduction of Sound",
+    "summary": "Archive describes the Tel Aviv mayor addressing the arrival of sound in local newsreels.",
+    "url": "https://jfc.org.il/en/news_journal/27416-2/92489-2/",
+    "notes": "One minute; exact date, original language and upload date not established. English/Hebrew subtitles listed.",
+    "language": "Original audio unverified; English/Hebrew subtitles listed",
+    "status": "Indexed institutional catalogue checked"
+  },
+  {
+    "event_date": "1936-07-01",
+    "publication_date": "1936-07-01",
+    "source": "UK Parliament / Hansard",
+    "kind": "Parliamentary answer",
+    "title": "JAFFA (DEMOLITION OF HOUSES).",
+    "summary": "An MP questioned the demolition programme and forecast displacement of 6,000 residents. Ormsby-Gore defended it on security grounds and asserted accommodation had been provided.",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1936/jul/01/jaffa-demolition-of-houses",
+    "notes": "6,000 is a figure in a question, not a verified final displacement count. Government assertions require independent records.",
+    "id": "I438-001",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "event_date": "1936-07-23",
+    "publication_date": "2026-04-22",
+    "source": "Reuters Connect / Gaumont British Newsreel",
+    "kind": "Archive catalogue",
+    "title": "Jaffa demolitions and British patrols (editorial catalogue label)",
+    "summary": "Reuters catalogue describes contemporary footage of demolitions in Jaffa and British security activity in Jerusalem.",
+    "url": "https://www.youtube.com/watch?v=bXUw30yABjg",
+    "notes": "23 July 1936 is archival date; modern upload 22 April 2026. Footage not played; modern location tag differs from described scenes.",
+    "id": "I438-002",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I221-002",
+    "event_date": "1936-09-08",
+    "publication_date": "1936-10-01",
+    "source": "United Kingdom / League of Nations / UNISPAL",
+    "kind": "Official policy statement (indexed reproduction)",
+    "title": "Statement of the United Kingdom Government Regarding Their Policy in Palestine",
+    "summary": "British government described the ongoing political strike and violence as a challenge to mandatory authority, and recounted plans for an inquiry.",
+    "url": "https://www.un.org/unispal/en/document/league-of-nations-mandate-for-palestine-statement-of-the-united-kingdom-on-their-policy-on-palestine",
+    "notes": "Statement issued September 8; delegation transmitted September 26; League circulation dated October 1 (C.420.1936.VI). Colonial account, not independent finding. PDF search excerpts found; direct retrieval and screenshot failed.",
+    "language": "English (original or identified reproduction)",
+    "status": "Indexed source text checked; direct access not established"
+  },
+  {
+    "event_date": "1936-11-13",
+    "publication_date": "1936-11-13",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news report",
+    "title": "Royal Commission Opens Probe: Peel Deplores Absence of Arabs",
+    "summary": "JTA reports opening of the Royal Commission inquiry and an initial Arab boycott of its proceedings.",
+    "url": "https://www.jta.org/archive/royal-commission-opens-probe-peel-deplores-absence-of-arabs",
+    "notes": "Publisher archive headline; broadcast recording not located. Boycott at opening does not prove absence from all later hearings.",
+    "id": "I438-003",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "event_date": "1936-11-18",
+    "publication_date": "1936-11-18",
+    "source": "UK Parliament / Hansard",
+    "kind": "Parliamentary answer",
+    "title": "Palestine — Disturbances (section label)",
+    "summary": "Colonial secretary reported 93 punitive demolitions and denied allegations of aerial bombing of villages. A separate answer described shared recurrent costs of auxiliary constables.",
+    "url": "https://hansard.parliament.uk/Commons/1936-11-18/debates/d785535a-eca5-448d-aa22-9395c5635e3e/OralAnswersToQuestions",
+    "notes": "Government account as of November; independent verification pending.",
+    "id": "I438-004",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "F004",
+    "event_date": "1936–1939",
+    "publication_date": "",
+    "source": "United Nations",
+    "kind": "Foundation summary",
+    "title": "Arab Revolt",
+    "summary": "Palestinian Arab opposition to British rule and immigration.",
+    "url": "https://www.un.org/unispal/historical-timeline/",
+    "notes": "Imported from edition 0.1; broad chronology link, not individual source verification.",
+    "language": "English",
+    "status": "Preliminary"
+  }
+]
