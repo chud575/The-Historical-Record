@@ -1,0 +1,241 @@
+{
+  "edition": "4.46",
+  "period": "1950–1967 Jordanian and Egyptian administration; 1988 disengagement",
+  "records": [
+    {
+      "id": "I445-001",
+      "event_date": "1950-04-24",
+      "publication_date": "",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic memorandum",
+      "title": "Memorandum of Conversation, by Mr. Stuart W. Rockwell of the Office of African and Near Eastern Affairs",
+      "summary": "British officials proposed recognizing the union; US officials preferred a gradual approach and had concerns about Jerusalem and conciliation.",
+      "url": "https://history.state.gov/historicaldocuments/frus1950v05/d453",
+      "notes": "Document date, not modern archival publication date.",
+      "language": "English",
+      "status": "Full archival text opened"
+    },
+    {
+      "id": "I445-002",
+      "event_date": "1950-04-27",
+      "publication_date": "1950-04-27",
+      "source": "UK Parliament / Hansard",
+      "kind": "Parliamentary proceedings",
+      "title": "JORDAN AND ISRAEL (GOVERNMENT DECISION)",
+      "summary": "Britain formally recognized the union but withheld recognition of Jordanian sovereignty in Jerusalem; it also recognized Israel de jure while withholding recognition of Israeli sovereignty in Jerusalem.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1950/apr/27/jordan-and-israel-government-decision",
+      "notes": "HC Deb vol 474 cc1137–41. Armistice lines not final borders.",
+      "language": "English",
+      "status": "Full parliamentary text opened"
+    },
+    {
+      "id": "I445-003",
+      "event_date": "1950-06-05",
+      "publication_date": "",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic memorandum",
+      "title": "Memorandum of Conversations, by Mr. Stuart W. Rockwell of the Office of African and Near Eastern Affairs",
+      "summary": "Rockwell explained US acceptance of extension of Jordanian sovereignty while distinguishing it from a public formal recognition statement; Rifai interpreted this as recognition.",
+      "url": "https://history.state.gov/historicaldocuments/frus1950v05/d484",
+      "notes": "Subject: Status of Jerusalem. Separate US reservations on Jerusalem require attention. Document date.",
+      "language": "English",
+      "status": "Full archival text opened"
+    },
+    {
+      "id": "I445-004",
+      "event_date": "1954",
+      "publication_date": "",
+      "source": "Kingdom of Jordan / Refworld",
+      "kind": "Legislation",
+      "title": "Law No. 6 of 1954 on Nationality (last amended 1987)",
+      "summary": "Article 3(2) extends nationality to qualifying former Palestinian nationals who were not Jewish and met the residence condition.",
+      "url": "https://www.refworld.org/legal/legislation/natlegbod/1954/en/13885",
+      "notes": "Consolidated amended text, not original gazette. Refworld labels Jan 1; exact original enactment/publication date not confirmed. Arabic page 1 visually inspected: https://www.refworld.org/sites/default/files/2025-02/nationality_law_jordan.pdf#page=1",
+      "language": "Arabic and English",
+      "status": "English text and Arabic consolidated PDF page 1 checked"
+    },
+    {
+      "id": "I445-005",
+      "event_date": "1957-03-11",
+      "publication_date": "",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic telegram",
+      "title": "Telegram From the Department of State to the Mission at the United Nations",
+      "summary": "US officials expressed concern about reports of Egypt returning to administer Gaza after Israeli withdrawal, preferring time for UN arrangements.",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v17/d211",
+      "notes": "Reports and policy preferences, not independent confirmation of every event.",
+      "language": "English",
+      "status": "Indexed source text checked"
+    },
+    {
+      "id": "I445-006",
+      "event_date": "1957-03-13",
+      "publication_date": "",
+      "source": "David Ben-Gurion / FRUS",
+      "kind": "Diplomatic letter",
+      "title": "Letter From Prime Minister Ben Gurion to President Eisenhower",
+      "summary": "Ben-Gurion warned about the prospect of renewed Egyptian military administration of Gaza and alleged renewed attacks.",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v17/d218",
+      "notes": "Attributed Israeli claims; independent verification of allegations pending.",
+      "language": "English",
+      "status": "Indexed source text checked"
+    },
+    {
+      "id": "I445-007",
+      "event_date": "1957-03-19",
+      "publication_date": "",
+      "source": "US State Department / FRUS",
+      "kind": "Diplomatic telegram",
+      "title": "Telegram From the Department of State to the Mission at the United Nations",
+      "summary": "US officials relayed press reports of Egyptian administrative takeover in Gaza; the UN Secretary-General reported that UNEF remained highly visible.",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v17/d235",
+      "notes": "Differing contemporaneous reports, not a single confirmed account.",
+      "language": "English",
+      "status": "Indexed source text checked"
+    },
+    {
+      "id": "I445-008",
+      "event_date": "1988-08-01",
+      "publication_date": "2012-07-23",
+      "source": "INA / Antenne 2",
+      "kind": "Broadcast catalogue",
+      "title": "8 p.m. Antenna 2 of August 1, 1988 | King Hussein abandons sovereignty | INA Archive",
+      "summary": "French television archive catalogues a broadcast about Hussein’s disengagement announcement.",
+      "url": "https://www.youtube.com/watch?v=2rTdnULFqzY",
+      "notes": "Catalogue title, not a verified transcript; speech occurred July 31. Upload July 23, 2012.",
+      "language": "French (catalogue)",
+      "status": "Archive metadata checked; playback pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-463",
+        "title": "Jerusalem — Map VIII, The Arab-Israeli Situation",
+        "period": "1948–1961",
+        "created": "1961-12-06 report; release stamp 2000-05-12",
+        "source": "US Intelligence Board / CIA Reading Room",
+        "url": "https://www.cia.gov/readingroom/docs/CIA-RDP79S00427A000400060002-8.pdf#page=45",
+        "classification": "Contemporary thematic cartography of divided Jerusalem",
+        "summary": "Indexed map description distinguishes Israeli and Jordanian areas, neutral areas and religious sites; armistice demarcation is not final sovereignty or ownership.",
+        "uncertainty": "PDF screenshot request failed; scale and legend await direct inspection.",
+        "rights": "US government archival material; item-level reproduction conditions not independently reviewed; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-640",
+        "title": "Stuart W. Rockwell — US acceptance of Jordanian extension",
+        "date": "1950-06-05",
+        "source": "US State Department / FRUS",
+        "url": "https://history.state.gov/historicaldocuments/frus1950v05/d484",
+        "classification": "Contemporary diplomatic memorandum; author reports own words indirectly",
+        "quote": "the US accepted the fact that Jordanian sovereignty had been extended to the new area",
+        "language": "English",
+        "summary": "Rockwell distinguishes acceptance from public formal recognition; Rifai interprets it as recognition.",
+        "uncertainty": "Not an official public recognition proclamation; Jerusalem exception separately documented."
+      },
+      {
+        "id": "QUOTE-641",
+        "title": "Jordan nationality law, Article 3(2) — exclusion",
+        "date": "1954",
+        "source": "Kingdom of Jordan / Refworld",
+        "url": "https://www.refworld.org/sites/default/files/2025-02/nationality_law_jordan.pdf#page=1",
+        "classification": "Legislative text; consolidated Arabic page visually checked",
+        "quote": "كل من كان يحمل الجنسية الفلسطينية من غير اليهود قبل تاريخ 1948/5/15",
+        "language": "Arabic; English: anyone who held Palestinian nationality before 15 May 1948, other than Jews (working translation)",
+        "summary": "Article adds residence between 20 December 1949 and 16 February 1954. Exclusion relates to this specific nationality route.",
+        "uncertainty": "Original 1954 gazette and amendment history not inspected."
+      },
+      {
+        "id": "QUOTE-642",
+        "title": "Kenneth Younger — Jerusalem recognition reservation",
+        "date": "1950-04-27",
+        "source": "UK Parliament / Hansard",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1950/apr/27/jordan-and-israel-government-decision",
+        "classification": "Official English parliamentary transcript",
+        "quote": "they are unable to recognise Jordan sovereignty over any part of it",
+        "language": "English",
+        "summary": "The antecedent is the area proposed for internationalization; Britain acknowledged de facto authority and applied a corresponding reservation to Israeli sovereignty.",
+        "uncertainty": "Not a general judgment of all territory under Jordanian control."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-681",
+        "title": "8 p.m. Antenna 2 of August 1, 1988 | King Hussein abandons sovereignty | INA Archive",
+        "date": "1988-08-01",
+        "publication_date": "2012-07-23",
+        "source": "INA Actu / Antenne 2",
+        "url": "https://www.youtube.com/watch?v=2rTdnULFqzY",
+        "classification": "Contemporary broadcast catalogue",
+        "summary": "French news broadcast on Middle East developments following Hussein’s July 31 announcement.",
+        "duration": "Not established",
+        "language": "French catalogue; audio not checked",
+        "rights": "INA archive; link only; licensing pending",
+        "uncertainty": "Playback and completeness not checked; not classified as full speech."
+      },
+      {
+        "id": "AV-682",
+        "title": "The MacNeil/Lehrer NewsHour — Jordan disengagement segment",
+        "date": "1988-08-01",
+        "publication_date": "Digital posting date not established",
+        "source": "American Archive of Public Broadcasting",
+        "url": "https://americanarchive.org/catalog/cpb-aacip-507-8w3804z60q",
+        "classification": "Indexed broadcast transcript lead",
+        "summary": "Search-indexed transcript includes translated excerpt of Hussein’s July 31 speech and discussion of Jordan’s continuing ties.",
+        "duration": "Not established",
+        "language": "English, translated excerpt",
+        "rights": "Link only; rights pending",
+        "uncertainty": "Direct page returned connection challenge; full broadcast, exact catalogue date and playback require confirmation."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1014",
+        "title": "Formal recognition versus diplomatic acceptance",
+        "classification": "Comparative documentary assessment",
+        "summary": "Britain formally recognized union with Jerusalem reservation. Rockwell privately stated US acceptance of extension of Jordanian sovereignty. The common claim of only two recognizing states depends on the definition of recognition; Pakistan and Iraq require original documentation.",
+        "support": "https://api.parliament.uk/historic-hansard/commons/1950/apr/27/jordan-and-israel-government-decision",
+        "counterevidence": "https://history.state.gov/historicaldocuments/frus1950v05/d484",
+        "uncertainty": "No exhaustive recognition census; US statement not a public proclamation."
+      },
+      {
+        "id": "CASE-1015",
+        "title": "Arab League objection versus compromise",
+        "classification": "Comparative documentary assessment",
+        "summary": "Arab League opposition was real. June 19 US telegram reports a compromise treating Jordanian-held territory as a trust pending settlement. This is inconsistent with universal Arab acceptance or total silence.",
+        "support": "https://history.state.gov/historicaldocuments/frus1950v05/d497",
+        "counterevidence": "https://history.state.gov/historicaldocuments/frus1950v05/d455",
+        "uncertainty": "Original League minutes and Arabic resolution pending."
+      },
+      {
+        "id": "CASE-1016",
+        "title": "Citizenship versus independent self-determination",
+        "classification": "Comparative documentary assessment",
+        "summary": "Jordan granted qualifying non-Jewish former Palestinian nationals citizenship, with residence conditions. Integration and representation do not establish unanimous consent or independently settle sovereignty.",
+        "support": "https://www.refworld.org/legal/legislation/natlegbod/1954/en/13885",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-202739",
+        "uncertainty": "Original gazette, elections and excluded groups require separate review."
+      },
+      {
+        "id": "CASE-1017",
+        "title": "Egyptian Gaza administration versus annexation",
+        "classification": "Comparative documentary assessment",
+        "summary": "Egyptian administration was interrupted during the Suez conflict. US telegrams show dispute about the return of Egyptian administrators in March 1957; later UN survey describes distinct 1955 and 1962 frameworks. Administration was not an Egyptian annexation.",
+        "support": "https://history.state.gov/historicaldocuments/frus1955-57v17/d235",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-206942",
+        "uncertainty": "Original Egyptian statutes and implementation dates pending."
+      },
+      {
+        "id": "CASE-1018",
+        "title": "Jordanian annexation versus Israeli occupation: consistent legal comparison",
+        "classification": "Comparative documentary assessment",
+        "summary": "Both involve control of territory captured in war. Jordan declared union and provided conditional nationality; Israel occupied the West Bank in 1967 and later extended its law to East Jerusalem. The ICJ in 2024 found continued Israeli presence unlawful. Earlier disputed Jordanian title does not negate occupation law or Palestinian self-determination. Differences in response merit study, not a presumption of bias.",
+        "support": "https://history.state.gov/historicaldocuments/frus1950v05/d455",
+        "counterevidence": "https://www.un.org/unispal/en/document/advisory-opinion-icj-19jul24",
+        "uncertainty": "Compare contemporaneous UN votes, diplomatic protests, law at relevant dates, duration and policies; no quantitative double-standard verdict."
+      }
+    ]
+  }
+}
