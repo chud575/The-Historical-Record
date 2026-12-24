@@ -1,0 +1,209 @@
+{
+  "edition": "4.38",
+  "period": "Historical audit: 1929–1937; later testimony",
+  "records": [
+    {
+      "id": "I437-001",
+      "event_date": "1929-05-27",
+      "publication_date": "1930-03",
+      "source": "Shaw Commission (UK)",
+      "kind": "Retrospective official report",
+      "title": "Wadi Hawareth registration of purchased land (editorial label)",
+      "summary": "Commission reports registration on 27 May 1929, approximately 1,200 occupants and substantial grazing use.",
+      "url": "https://britainpalestineproject.org/bp/wp-content/uploads/2021/01/shaw-commission-reducedpdf_compressed-1.pdf#page=122",
+      "notes": "Printed page 119 visually checked; actual title instrument not obtained.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I437-002",
+      "event_date": "1929-11-30",
+      "publication_date": "1930-03",
+      "source": "Shaw Commission (UK)",
+      "kind": "Retrospective official report",
+      "title": "Wadi Hawareth eviction order (editorial label)",
+      "summary": "Commission records an eviction order affecting many occupants; police had not implemented it when commissioners left, citing lack of suitable destination.",
+      "url": "https://britainpalestineproject.org/bp/wp-content/uploads/2021/01/shaw-commission-reducedpdf_compressed-1.pdf#page=122",
+      "notes": "Printed p.119; court order not obtained. Distinct from later orders and eviction episodes.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I437-003",
+      "event_date": "1930-03",
+      "publication_date": "1930-03",
+      "source": "Shaw Commission (UK)",
+      "kind": "Official report",
+      "title": "Report of the Commission on the Palestine Disturbances of August, 1929 — land problem (chapter audit)",
+      "summary": "Commission discusses proposed temporary alternative land near Beisan and problems for cultivators and livestock owners.",
+      "url": "https://britainpalestineproject.org/bp/wp-content/uploads/2021/01/shaw-commission-reducedpdf_compressed-1.pdf#page=122",
+      "notes": "Chapter IX, printed p.119 checked. Report publication precision is month only.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I437-004",
+      "event_date": "1932-12-13",
+      "publication_date": "1932-12-13",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "Contemporary news report",
+      "title": "High Court Recognizes Jewish National Fund’s Right to Disputed 6,000 Dunams",
+      "summary": "JTA reports appellate recognition of JNF claim over disputed parcel, reversing earlier land court finding.",
+      "url": "https://www.jta.org/archive/high-court-recognizes-jewish-national-funds-right-to-disputed-6000-dunams",
+      "notes": "Publisher archive headline checked; original court ruling and bulletin scan not independently checked. Date is report date.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I437-005",
+      "event_date": "1933-03-01",
+      "publication_date": "1933-03-01",
+      "source": "UK Parliament / Hansard",
+      "kind": "Parliamentary answer",
+      "title": "PALESTINE (JEWISH WATCHMAN’S DEATH).",
+      "summary": "Colonial government described court-ordered removal of residents near Nathaniyza and a fatal assault on a Jewish watchman. The answer denied a raid and noted incomplete witness evidence.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1933/mar/01/palestine-jewish-watchmans-death",
+      "notes": "Date of answer, not independently established incident date. Do not equate allegation or arrests with conviction.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I437-006",
+      "event_date": "1933-06",
+      "publication_date": "",
+      "source": "PalQuest / Institute for Palestine Studies",
+      "kind": "Retrospective historical synthesis",
+      "title": "Wadi al-Hawarith — June 1933 expulsion (editorial label)",
+      "summary": "Historical synthesis documents expulsion from the disputed area, compensation for some crops and subsequent return to harvest.",
+      "url": "https://www.palquest.org/en/place/17172/wadi-al-hawarith",
+      "notes": "Month precision; publication date unavailable. Original eviction orders and compensation receipts pending.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "I437-007",
+      "event_date": "1933-07-23",
+      "publication_date": "1933-07-23",
+      "source": "Jewish Telegraphic Agency",
+      "kind": "Contemporary news report",
+      "title": "Bedouns Leave Camp Site Lent Them by National Fund",
+      "summary": "JTA relays officials’ account of a particular group leaving before enforcement and describes a proposed relocation.",
+      "url": "https://www.jta.org/archive/bedouns-leave-camp-site-lent-them-by-national-fund",
+      "notes": "Historical headline spelling retained; report does not establish that all departures were voluntary.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text checked; underlying evidence not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-454",
+        "title": "Section of Survey of Palestine 1:100,000 Series",
+        "period": "1937",
+        "created": "1937",
+        "source": "British Library, India Office Records / Qatar Digital Library",
+        "url": "https://www.qdl.qa/en/archive/81055/vdc_100040649289.0x000001",
+        "classification": "Contemporary topographic survey; catalogue verified",
+        "summary": "Central Palestine sheet with settlements, terrain, cultivation and transport features; IOR/L/MIL/17/16/16, f 143.",
+        "uncertainty": "Map image and georeferencing not audited; topography does not establish property title. Catalogue does not establish specific Wadi parcel coverage.",
+        "rights": "Institutional link only; item-level reproduction terms not checked."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-620",
+        "title": "Hope Simpson — Sursock purchases and administrative responsibility",
+        "date": "1930-10",
+        "source": "UK Government, Cmd. 3686 (reproduced text)",
+        "url": "https://www.jeremyrhammond.com/wp-content/uploads/2016/09/hope-simpson-report.pdf#page=39",
+        "classification": "Attributed official inquiry assessment; rendered reproduction visually checked",
+        "quote": "The Jewish authorities have nothing with which to reproach themselves in the matter of the Sursock lands.",
+        "language": "English",
+        "summary": "The same passage says government should have protected the Arab population under Article 6, and the preceding passage documents landlessness. This is the investigator’s assessment, not an adjudication of every transaction.",
+        "uncertainty": "Original HMSO print scan, payment receipts and tenant records pending."
+      },
+      {
+        "id": "QUOTE-621",
+        "title": "High Commissioner — involuntary removal near Nathaniyza",
+        "date": "1933-03-01",
+        "source": "UK Parliament / Hansard",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1933/mar/01/palestine-jewish-watchmans-death",
+        "classification": "Official answer quoting telegraphic report; attributed statement",
+        "quote": "The Arabs refused to leave voluntarily, claiming that they had no land to which to go.",
+        "language": "English original",
+        "summary": "Government account describes court-ordered removal and a fatal assault. The reported identification of an assailant is not a conviction.",
+        "uncertainty": "Underlying dispatch, witnesses and case outcome pending."
+      },
+      {
+        "id": "QUOTE-622",
+        "title": "Yusra Sarouji (Umm Saleh) — Wadi al-Hawarith memory",
+        "date": "2021-05-15",
+        "source": "WAFA / Huda Habayeb",
+        "url": "https://wafa.ps/Pages/Details/23887",
+        "classification": "Retrospective interview; indexed Arabic article checked; not verbatim quote",
+        "language": "Arabic; English summary",
+        "summary": "Article recalls forced departure and describes earlier evictions. Separate the reporter’s historical account from the interviewee’s personal memories.",
+        "uncertainty": "Full interview and original recording not checked; exact testimony and numbers require corroboration."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-666",
+        "title": "Nakba Oral History Podcast: Interview with Jameil Darsiyeh",
+        "date": "2005-08-03",
+        "publication_date": "Not independently established",
+        "source": "Palestine Remembered Oral History Project",
+        "url": "https://www.palestineremembered.com/Tulkarm/Wadi-al-Hawarith/Story1558.html",
+        "classification": "Retrospective civilian interview; archive catalogue checked",
+        "summary": "Interviewee born 1934; interviewer Fawwaz Salameh. Useful for later village life and displacement memories, not firsthand testimony of 1929 events.",
+        "duration": "350+ minutes, nine episodes (catalogue)",
+        "language": "Not independently checked",
+        "rights": "Link only; permission and playback availability unverified",
+        "uncertainty": "No recording played or transcript aligned."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-983",
+        "title": "Sursock / Esdraelon purchases: compensation and landlessness",
+        "classification": "Competing contemporary institutional evidence",
+        "summary": "Hope Simpson reports that Jewish Agency memorandum tracked 688 tenants, 437 farming including 58 farm servants. Investigator recalculated 379 cultivating and 309 joining landless classes; area officers listed 1,270 displaced farmers. He credited purchaser payments and criticized British administration. Distinguish persons, families, employment and compensation; do not extrapolate.",
+        "support": "https://www.jeremyrhammond.com/wp-content/uploads/2016/09/hope-simpson-report.pdf#page=39",
+        "counterevidence": "https://britainpalestineproject.org/bp/wp-content/uploads/2021/01/shaw-commission-reducedpdf_compressed-1.pdf#page=122",
+        "uncertainty": "Underlying memorandum, district registers and individual payment records not independently obtained."
+      },
+      {
+        "id": "CASE-984",
+        "title": "Wadi al-Hawarith: court recognition versus tenant displacement",
+        "classification": "Contemporary sources and later historical synthesis; case-specific",
+        "summary": "1932 JTA reports JNF prevailing over a disputed 6,000-dunam parcel. Shaw describes earlier orders and unsuitable relocation. PalQuest documents further eviction and crop compensation. A purchase can be upheld while customary cultivation and residence are disrupted.",
+        "support": "https://www.jta.org/archive/high-court-recognizes-jewish-national-funds-right-to-disputed-6000-dunams",
+        "counterevidence": "https://www.palquest.org/en/place/17172/wadi-al-hawarith",
+        "uncertainty": "Court judgments, parcel boundaries, sale and compensation instruments pending; 6,000 dunams is not the whole acquisition."
+      },
+      {
+        "id": "CASE-985",
+        "title": "Wadi al-Hawarith: departure reports and coercion",
+        "classification": "Scope and chronology reconciliation",
+        "summary": "March Hansard reports forced removal near Nathaniyza; July JTA relays officials saying another group left before enforcement. The accounts concern different episodes; neither demonstrates a universal pattern of voluntary or forced departure.",
+        "support": "https://api.parliament.uk/historic-hansard/commons/1933/mar/01/palestine-jewish-watchmans-death",
+        "counterevidence": "https://www.jta.org/archive/bedouns-leave-camp-site-lent-them-by-national-fund",
+        "uncertainty": "Exact group identities, police logs and dates of underlying events need reconstruction."
+      },
+      {
+        "id": "CASE-986",
+        "title": "Mandate Article 6: settlement encouragement and protection obligation",
+        "classification": "Primary legal text and contemporary administrative assessment",
+        "summary": "The Mandate required facilitating Jewish immigration and settlement while protecting the rights and position of other population groups. Hope Simpson attributed responsibility for avoiding adverse effects of Sursock purchases to the administration. These obligations should be evaluated jointly.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-201057",
+        "counterevidence": "https://www.jeremyrhammond.com/wp-content/uploads/2016/09/hope-simpson-report.pdf#page=39",
+        "uncertainty": "Application to individual transactions and subsequent administrative response require further archival study."
+      }
+    ]
+  },
+  "newly_represented_dates": 0,
+  "notes": [
+    "All new timeline records are pre-1993; daily ledger unchanged.",
+    "Catalogue and source text verification does not imply full historical authentication."
+  ]
+}
