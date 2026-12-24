@@ -81,7 +81,7 @@
   },
   {
     "year": "1930",
-    "count": 3,
+    "count": 5,
     "path": "data/1930.json"
   },
   {
@@ -131,13 +131,18 @@
   },
   {
     "year": "1940",
-    "count": 1,
+    "count": 4,
     "path": "data/1940.json"
   },
   {
     "year": "1942",
     "count": 1,
     "path": "data/1942.json"
+  },
+  {
+    "year": "1943",
+    "count": 1,
+    "path": "data/1943.json"
   },
   {
     "year": "1945",
@@ -171,7 +176,7 @@
   },
   {
     "year": "1951",
-    "count": 5,
+    "count": 6,
     "path": "data/1951.json"
   },
   {
@@ -216,7 +221,7 @@
   },
   {
     "year": "1964",
-    "count": 4,
+    "count": 5,
     "path": "data/1964.json"
   },
   {
