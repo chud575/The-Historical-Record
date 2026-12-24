@@ -1,1 +1,54 @@
-[{"id":"I221-006","event_date":"1938-10","publication_date":"1938-10","source":"Palestine Partition Commission / Birzeit University","kind":"Official inquiry (indexed transcription)","title":"Palestine Partition Commission report (Cmd. 5854)","summary":"Technical commission rejected the original Peel scheme and examined alternatives; members disagreed on whether and how partition could work.","url":"https://fada.birzeit.edu/bitstream/20.500.11889/6134/4/Palestine%20Partition%20Commission%20report%201938.html","notes":"Title page October 1938; November public release described in UNSCOP retrospective https://www.un.org/unispal/en/document/auto-insert-186346 . FAO bibliographic record lists Russell and Reid reservations. OCR errors; complete original scan not audited.","language":"English (original or identified reproduction)","status":"Indexed source text checked; direct access not established"},{"id":"I221-007","event_date":"1938-11-09","publication_date":"1938-11","source":"British government / UNISPAL","kind":"Policy statement (indexed reproduction)","title":"Palestine: Statement by His Majesty’s Government (Cmd. 5893)","summary":"Britain moved away from partition and proposed talks with Arab representatives and the Jewish Agency.","url":"https://www.un.org/unispal/en/document/auto-insert-197568","notes":"White Paper Cmd. 6019 itself gives November 9; UN catalogue gives November 11, and title page only November. Do not equate catalogue and issue dates. Direct retrieval failed.","language":"English (original or identified reproduction)","status":"Indexed source text checked; direct access not established"}]
+[
+  {
+    "event_date": "1938-03-09",
+    "publication_date": "1938-03-09",
+    "source": "UK Parliament / Hansard",
+    "kind": "Parliamentary answer",
+    "title": "PALESTINE.",
+    "summary": "Colonial secretary reported 102 punitive house demolitions in 1936 and 14 in 1937, excluding Jaffa clearance. Some were imposed on villages as collective punishment.",
+    "url": "https://api.parliament.uk/historic-hansard/written-answers/1938/mar/09/palestine",
+    "notes": "Official totals, not independently reconstructed; later accounting differs from interim November 1936 figure.",
+    "id": "I438-010",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I221-006",
+    "event_date": "1938-10",
+    "publication_date": "1938-10",
+    "source": "Palestine Partition Commission / Birzeit University",
+    "kind": "Official inquiry (indexed transcription)",
+    "title": "Palestine Partition Commission report (Cmd. 5854)",
+    "summary": "Technical commission rejected the original Peel scheme and examined alternatives; members disagreed on whether and how partition could work.",
+    "url": "https://fada.birzeit.edu/bitstream/20.500.11889/6134/4/Palestine%20Partition%20Commission%20report%201938.html",
+    "notes": "Title page October 1938; November public release described in UNSCOP retrospective https://www.un.org/unispal/en/document/auto-insert-186346 . FAO bibliographic record lists Russell and Reid reservations. OCR errors; complete original scan not audited.",
+    "language": "English (original or identified reproduction)",
+    "status": "Indexed source text checked; direct access not established"
+  },
+  {
+    "id": "I221-007",
+    "event_date": "1938-11-09",
+    "publication_date": "1938-11",
+    "source": "British government / UNISPAL",
+    "kind": "Policy statement (indexed reproduction)",
+    "title": "Palestine: Statement by His Majesty’s Government (Cmd. 5893)",
+    "summary": "Britain moved away from partition and proposed talks with Arab representatives and the Jewish Agency.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-197568",
+    "notes": "White Paper Cmd. 6019 itself gives November 9; UN catalogue gives November 11, and title page only November. Do not equate catalogue and issue dates. Direct retrieval failed.",
+    "language": "English (original or identified reproduction)",
+    "status": "Indexed source text checked; direct access not established"
+  },
+  {
+    "event_date": "1938-11-24",
+    "publication_date": "1938-11-24",
+    "source": "UK Parliament / Hansard",
+    "kind": "Parliamentary debate",
+    "title": "PALESTINE.",
+    "summary": "MacDonald stated the Woodhead Commission had found Peel-style partition impracticable and announced continued British administration with consultations.",
+    "url": "https://api.parliament.uk//historic-hansard/commons/1938/nov/24/palestine",
+    "notes": "Government policy statement and competing parliamentary assessments; distinct from independent economic verification.",
+    "id": "I438-011",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying evidence not independently audited"
+  }
+]
