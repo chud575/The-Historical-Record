@@ -26,6 +26,19 @@
     "status": "Source text or institutional catalogue checked; underlying audit pending"
   },
   {
+    "id": "I440-001",
+    "event_date": "1947-05-15",
+    "publication_date": "1947-05-15",
+    "source": "United Nations",
+    "kind": "Recorded vote",
+    "title": "Special Committee on Palestine: resolution A/RES/106(S-1)",
+    "summary": "The General Assembly voted 45–7 with one abstention and two non-voting members to establish UNSCOP.",
+    "url": "https://digitallibrary.un.org/record/616327",
+    "notes": "This vote established an inquiry, not partition.",
+    "language": "English (published record or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I434-002",
     "event_date": "1947-05-20",
     "publication_date": "1947-05-20",
@@ -65,6 +78,19 @@
     "status": "Source text or institutional catalogue checked; underlying audit pending"
   },
   {
+    "id": "I440-002",
+    "event_date": "1947-06-17",
+    "publication_date": "1947-06-17",
+    "source": "United Nations",
+    "kind": "Private meeting summary",
+    "title": "Committee Discusses the Arab Higher Committee boycott of the Proceeding - 7th UNSCOP Meeting - Summary record",
+    "summary": "The committee discussed the Arab Higher Committee refusal to cooperate and sought reconsideration.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-181975",
+    "notes": "Private summary record, not full verbatim audio. Distinguish UNSCOP from the later Ad Hoc Committee.",
+    "language": "English (published record or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "D014",
     "event_date": "1947-07",
     "publication_date": "",
@@ -76,6 +102,19 @@
     "notes": "Museum account includes archival film; no independent playback review.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I440-003",
+    "event_date": "1947-07-06",
+    "publication_date": "1947-08-12",
+    "source": "United Nations",
+    "kind": "Committee document",
+    "title": "Decisions regarding hearings based on the second, third, and fourth reports of Subcommittee Two",
+    "summary": "A/AC.13/73 records July decisions on requests for testimony, including approval for churches and a Jewish-Arab cooperation league.",
+    "url": "https://digitallibrary.un.org/record/3978099",
+    "notes": "The document is dated August 12; July 6 is the first meeting described. Approval to testify is not proof of actual testimony.",
+    "language": "English (published record or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I222-011",
@@ -104,6 +143,19 @@
     "status": "Source text or institutional catalogue checked; underlying audit pending"
   },
   {
+    "id": "I440-004",
+    "event_date": "1947-08-27",
+    "publication_date": "1947-08-31",
+    "source": "United Nations",
+    "kind": "Committee report",
+    "title": "A/AC.13/82: federal-state proposal",
+    "summary": "Three UNSCOP members supported a federal plan with Arab and Jewish constituent states and Jerusalem as capital. Seven supported partition; Australia abstained.",
+    "url": "https://digitallibrary.un.org/record/3978100",
+    "notes": "Date of vote from A/364 Chapter VII; report signed August 31. Distinct from November General Assembly vote.",
+    "language": "English (published record or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I434-005",
     "event_date": "1947-08-31",
     "publication_date": "Not established (later FRUS publication)",
@@ -128,6 +180,32 @@
     "notes": "Report dated September 3 in UN archive; distinct from the final General Assembly resolution.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I440-005",
+    "event_date": "1947-09-29",
+    "publication_date": "1947-09-29",
+    "source": "United Nations Press Division",
+    "kind": "Press release",
+    "title": "The Arab Case Stated by Mr. Jamal Husseini",
+    "summary": "Husseini opposed partition and argued for Palestinian Arab national self-determination; he also advanced historical and political claims.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-197054",
+    "notes": "GA/PAL/3 is a contemporary press summary; claims not endorsed as fact.",
+    "language": "English (published record or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I440-006",
+    "event_date": "1947-10-02",
+    "publication_date": "",
+    "source": "US Department of State / FRUS",
+    "kind": "Retrospective editorial note",
+    "title": "Editorial Note: Arab Higher Committee and Jewish Agency statements",
+    "summary": "Abba Hillel Silver accepted the majority proposal as a basis for a Jewish state, subject to further constitutional and territorial discussion; rejected the minority proposal.",
+    "url": "https://history.state.gov/historicaldocuments/frus1947v05/d809",
+    "notes": "Event date verified in editorial note citing UN summary record; FRUS compilation publication date not established here.",
+    "language": "English (published record or translation)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I222-012",
