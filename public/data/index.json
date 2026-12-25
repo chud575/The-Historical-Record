@@ -321,8 +321,13 @@
   },
   {
     "year": "1983",
-    "count": 9,
+    "count": 16,
     "path": "data/1983.json"
+  },
+  {
+    "year": "1984",
+    "count": 1,
+    "path": "data/1984.json"
   },
   {
     "year": "1985",
@@ -336,7 +341,7 @@
   },
   {
     "year": "1987",
-    "count": 11,
+    "count": 12,
     "path": "data/1987.json"
   },
   {
