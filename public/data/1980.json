@@ -1,5 +1,57 @@
 [
   {
+    "id": "I457-001",
+    "event_date": "1980-03-01",
+    "publication_date": "1980-03-01",
+    "source": "United Nations",
+    "kind": "Security Council resolution",
+    "title": "Resolution 465 (1980)",
+    "summary": "Unanimous 15–0 resolution rejects settlement policy in occupied territories, calls for ending new settlement activity and dismantling existing settlements, and asks states not to assist settlements specifically.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-183760",
+    "notes": "Text and vote checked against UN catalogue https://digitallibrary.un.org/record/11767/. Prior Resolution 446 retained.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I457-002",
+    "event_date": "1980-03-03",
+    "publication_date": "1980-03-03",
+    "source": "Jimmy Carter / American Presidency Project",
+    "kind": "Presidential statement",
+    "title": "Israeli Settlements and the Status of Jerusalem Statement on the U.S. Vote in the Security Council of the United Nations.",
+    "summary": "Carter acknowledged a communication error over the Jerusalem wording, rejected mandatory dismantling, reiterated opposition to establishment of settlements, and preferred a negotiated determination of Jerusalem status.",
+    "url": "https://www.presidency.ucsb.edu/node/249822",
+    "notes": "Published speech text corroborated by FRUS editorial note https://history.state.gov/historicaldocuments/frus1977-80v09Ed2/d345; original press release scan indexed, not visually checked.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I457-003",
+    "event_date": "1980-03-10",
+    "publication_date": "",
+    "source": "US Department of State / FRUS",
+    "kind": "Attributed diplomatic correspondence",
+    "title": "Begin responds to Carter clarification",
+    "summary": "FRUS editorial note quotes Begin accepting Carter’s account of the mistaken vote. Egyptian Prime Minister Khalil later welcomed the vote itself.",
+    "url": "https://history.state.gov/historicaldocuments/frus1977-80v09Ed2/d345",
+    "notes": "Later editorial reconstruction citing correspondence; original letter not separately inspected; release date unknown.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I457-004",
+    "event_date": "1980-06-13",
+    "publication_date": "1980-06-16",
+    "source": "European Community / United Nations",
+    "kind": "Diplomatic declaration",
+    "title": "Venice Declaration",
+    "summary": "Nine European Community states endorsed Israeli security and Palestinian self-determination, PLO involvement in talks, opposition to unilateral Jerusalem changes and settlement policy.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-182408",
+    "notes": "Declaration adopted June 13; Italian letter to UN June 16. Direct retrieval failed; indexed text cross-checked against https://www.palquest.org/en/historictext/23218/venice-declaration.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
+  },
+  {
     "id": "I3-053",
     "event_date": "1980-07-30",
     "publication_date": "1980-08-05",
@@ -11,6 +63,32 @@
     "notes": "Refworld identifies July 30 passage and August 5 gazette publication. Later Knesset amendments not covered.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I457-005",
+    "event_date": "1980-07-30",
+    "publication_date": "1980-07-30",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Israel / Jerusalem",
+    "summary": "ABC Evening News rundown lists a Jerusalem segment, item 9.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1980-7",
+    "notes": "Indexed catalogue label; on-air wording, clip and transcript unverified.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I457-006",
+    "event_date": "1980-07-30",
+    "publication_date": "1980-08-05",
+    "source": "Knesset / Sefer HaHukkim",
+    "kind": "Original law gazette",
+    "title": "חוק-יסוד: ירושלים בירת ישראל",
+    "summary": "Original Hebrew law declares complete and united Jerusalem the capital and provides for government institutions, holy places and development.",
+    "url": "https://fs.knesset.gov.il/9/law/9_lsr_208452.pdf",
+    "notes": "Original printed page 186 visually verified. Adopted July 30; published August 5, issue 980. English overview incorrectly gives December 13; Hebrew legislative database corroborates July/August dates. Distinct original-language gazette evidence for inherited law entry.",
+    "language": "Hebrew",
+    "status": "Source or indexed catalogue checked; limitations in notes"
   },
   {
     "id": "I3-054",
@@ -37,5 +115,44 @@
     "notes": "Supplement to inherited resolution record; vote does not demonstrate uniform national recognition policy.",
     "language": "English",
     "status": "Indexed official voting record checked"
+  },
+  {
+    "id": "I457-007",
+    "event_date": "1980-08-20",
+    "publication_date": "1980-08-20",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "United Nations / Jerusalem",
+    "summary": "ABC Evening News rundown lists segment 14 concerning the UN and Jerusalem.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1980-8",
+    "notes": "Indexed catalogue only; actual content not verified.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I457-008",
+    "event_date": "1980-08-20",
+    "publication_date": "1980-08-20",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "United Nations / Jerusalem Issue",
+    "summary": "NBC Evening News rundown lists segment 17 on Jerusalem.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1980-8",
+    "notes": "Indexed catalogue only; actual content not verified.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I457-009",
+    "event_date": "1980-08-27",
+    "publication_date": "2015-07-24",
+    "source": "AP Archive",
+    "kind": "Archival video catalogue",
+    "title": "SYND 28 8 80 PRIME MINISTER BEGIN REAFFIRMS POSITION ON JERUSALEM AS CAPITAL OF ISRAEL",
+    "summary": "Catalogue describes Begin reaffirming his position on Jerusalem and regretting US abstention on Resolution 478.",
+    "url": "https://www.youtube.com/watch?v=rPJDX8oz5TI",
+    "notes": "Catalogue title Aug 28 versus description Aug 27; event date provisional, upload date distinct. Playback and duration not checked.",
+    "language": "English",
+    "status": "Source or indexed catalogue checked; limitations in notes"
   }
 ]
