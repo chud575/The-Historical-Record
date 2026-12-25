@@ -26,6 +26,32 @@
     "status": "Source page checked"
   },
   {
+    "id": "I468-001",
+    "event_date": "1988-01-08",
+    "publication_date": "",
+    "source": "Institute for Palestine Studies / PalQuest",
+    "kind": "Retrospective chronology",
+    "title": "Early Unified National Leadership communiqué",
+    "summary": "PalQuest dates the first coordinating communiqué to January 8 and describes the initial leadership as locally organized and linked to PLO factions.",
+    "url": "https://palquest.org/en/node/31119",
+    "notes": "A teaching archive also dates it January 8; Encyclopedia of the Palestinians gives January 4. Exact first circulation date unresolved.",
+    "language": "English",
+    "status": "Indexed retrospective source checked"
+  },
+  {
+    "id": "I468-002",
+    "event_date": "1988-01-08",
+    "publication_date": "1988-01-08",
+    "source": "NBC News / American Jewish Archives",
+    "kind": "Archived broadcast transcript",
+    "title": "NBC Today Show regarding Middle East conflict and American Jewish community",
+    "summary": "Rita Hauser advocated renewed diplomacy and Palestinian civic and political rights; Marc Tanenbaum emphasized regional responsibility and potential Israeli flexibility.",
+    "url": "https://collections.americanjewisharchives.org/ms/ms0603/vt0861.pdf",
+    "notes": "VT-861, six-page transcript; date refers to broadcast, not transcript preparation. Bracketed identifications uncertain. Scan retrieval failed; extracted transcript checked; playback not checked.",
+    "language": "English",
+    "status": "Archived transcript text checked"
+  },
+  {
     "id": "I467-012",
     "event_date": "1988-01-21",
     "publication_date": "1988-01-21",
@@ -156,6 +182,32 @@
     "status": "Indexed source text checked; original scan pending"
   },
   {
+    "id": "I468-003",
+    "event_date": "1988-07-28",
+    "publication_date": "1988-07-29",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary report",
+    "title": "Jordan Announces Cancellation of West Bank Development Plan",
+    "summary": "JTA reported that Jordan cancelled its development plan for the Israeli-controlled territories, attributing the decision to PLO pressure and reporting Israeli officials' reactions.",
+    "url": "https://www.jta.org/archive/jordan-announces-cancellation-of-west-bank-development-plan",
+    "notes": "Event Thursday July 28; bulletin July 29. Attributed claims not independently adjudicated.",
+    "language": "English",
+    "status": "Publisher archive text checked"
+  },
+  {
+    "id": "I468-004",
+    "event_date": "1988-07-30",
+    "publication_date": "1988-07-31",
+    "source": "The Washington Post",
+    "kind": "Contemporary report",
+    "title": "HUSSEIN DISSOLVES JORDAN PARLIAMENT'S LOWER CHAMBER",
+    "summary": "The report describes dissolution of the lower house, which included West Bank representatives, ahead of the king's address.",
+    "url": "https://www.washingtonpost.com/archive/politics/1988/07/31/hussein-dissolves-jordan-parliaments-lower-chamber/b1adf9ea-0e5a-4e94-a23d-a109b61a6e25/",
+    "notes": "Dateline and display July 30; URL July 31. Print date not independently verified.",
+    "language": "English",
+    "status": "Publisher archive excerpt checked"
+  },
+  {
     "id": "I4-015",
     "event_date": "1988-07-31",
     "publication_date": "1988-07-31",
@@ -169,6 +221,45 @@
     "status": "Source page checked"
   },
   {
+    "id": "I468-005",
+    "event_date": "1988-07-31",
+    "publication_date": "1988-07-31",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Jordan / Hussein and West Bank Palestinians",
+    "summary": "Evening news catalogue records coverage of Jordan and West Bank Palestinians.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1988-7",
+    "notes": "Segment 8; indexed excerpt only; not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I468-006",
+    "event_date": "1988-07-31",
+    "publication_date": "1988-07-31",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Jordan / Hussein and West Bank Palestinians",
+    "summary": "Evening news catalogue records coverage of Jordan and West Bank Palestinians.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1988-7",
+    "notes": "Segment 2; indexed excerpt only; not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I468-007",
+    "event_date": "1988-07-31",
+    "publication_date": "1988-07-31",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Outlook (Palestinian Uprising)",
+    "summary": "Evening news catalogue lists an outlook segment on the uprising.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1988-7",
+    "notes": "Segment 3; outlook/analysis label; playback not checked.",
+    "language": "English",
+    "status": "Indexed catalogue checked"
+  },
+  {
     "id": "I445-008",
     "event_date": "1988-08-01",
     "publication_date": "2012-07-23",
@@ -180,6 +271,19 @@
     "notes": "Catalogue title, not a verified transcript; speech occurred July 31. Upload July 23, 2012.",
     "language": "French (catalogue)",
     "status": "Archive metadata checked; playback pending"
+  },
+  {
+    "id": "I468-008",
+    "event_date": "1988-08-04",
+    "publication_date": "1988-08-05",
+    "source": "AFP/AP / taz",
+    "kind": "Contemporary syndicated report",
+    "title": "Jordanien entläßt Palästinenser",
+    "summary": "The report says Jordan announced the retirement or dismissal of public employees working in the occupied West Bank, with measures taking effect later in August.",
+    "url": "https://taz.de/Jordanien-entlaesst-Palaestinenser/!1842374/",
+    "notes": "German report; cabinet announcement August 4, publication August 5, scheduled implementation August 16. Employee totals not independently established.",
+    "language": "German",
+    "status": "Publisher archive excerpt checked"
   },
   {
     "id": "I4-016",
