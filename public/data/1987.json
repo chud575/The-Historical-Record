@@ -195,6 +195,32 @@
     "status": "Source page checked"
   },
   {
+    "id": "I467-001",
+    "event_date": "1987-12-09",
+    "publication_date": "",
+    "source": "Israel Defense Establishment Archive",
+    "kind": "Retrospective institutional chronology",
+    "title": "The First Intifada",
+    "summary": "Israeli institutional chronology dates the outbreak to December 9 and describes it as initially spontaneous, followed by organizational coordination.",
+    "url": "https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/1987-1993.aspx",
+    "notes": "Retrospective; publication date unknown; not contemporaneous reporting.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I467-002",
+    "event_date": "1987-12-09",
+    "publication_date": "",
+    "source": "Institute for Palestine Studies / PalQuest",
+    "kind": "Retrospective chronology",
+    "title": "Start of the Intifada in the Gaza Strip and the West Bank",
+    "summary": "PalQuest distinguishes the December 8 fatal traffic collision from the December 9 uprising; describes protests, strikes, boycotts and coercive responses.",
+    "url": "https://www.palquest.org/en/overallchronology?nid=38363",
+    "notes": "Retrospective; exact publication date unknown. Deliberate collision not established.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
     "id": "I466-013",
     "event_date": "1987-12-11",
     "publication_date": "1987-12-11",
@@ -221,6 +247,19 @@
     "status": "Indexed catalogue checked"
   },
   {
+    "id": "I467-003",
+    "event_date": "1987-12-12",
+    "publication_date": "1987-12-12",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Violence / West Bank / Gaza Strip",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 6; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
+  },
+  {
     "id": "I229-001",
     "event_date": "1987-12-14",
     "publication_date": "1987-12-14",
@@ -232,6 +271,19 @@
     "notes": "Indexed excerpt; not original on-air headline. No footage checked.",
     "language": "English",
     "status": "Catalogue indexed; playback pending"
+  },
+  {
+    "id": "I467-011",
+    "event_date": "1987-12-14",
+    "publication_date": "",
+    "source": "Institute for Palestine Studies / PalQuest",
+    "kind": "Retrospective chronology",
+    "title": "First Hamas communiqué — organizational emergence",
+    "summary": "PalQuest dates the first communiqué to December 14, after the uprising began. It describes the movement as emerging from the Palestinian Muslim Brotherhood.",
+    "url": "https://www.palquest.org/en/overallchronology?nid=31119&synopses%5B0%5D=31119",
+    "notes": "Original leaflet not checked; historical context only, no reproduction of extremist propaganda. Publication date unknown.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
     "id": "I229-002",
@@ -258,6 +310,84 @@
     "notes": "Indexed excerpt; not original on-air headline. No footage checked.",
     "language": "English",
     "status": "Catalogue indexed; playback pending"
+  },
+  {
+    "id": "I467-004",
+    "event_date": "1987-12-17",
+    "publication_date": "1987-12-17",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Violence / Gaza Strip",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 15; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I467-005",
+    "event_date": "1987-12-18",
+    "publication_date": "1987-12-18",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Violence / Gaza Strip",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 7; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I467-006",
+    "event_date": "1987-12-18",
+    "publication_date": "1987-12-18",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Violence / Gaza Strip",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 2; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I467-007",
+    "event_date": "1987-12-19",
+    "publication_date": "1987-12-19",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Violence / Jerusalem / Gaza Strip",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 7; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I467-008",
+    "event_date": "1987-12-20",
+    "publication_date": "1987-12-20",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Violence / Jerusalem / Gaza Strip",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 6; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I467-009",
+    "event_date": "1987-12-21",
+    "publication_date": "1987-12-21",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Violence",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 8; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
   },
   {
     "id": "I4-002",
@@ -336,5 +466,18 @@
     "notes": "Indexed excerpt; not original on-air headline. No footage checked.",
     "language": "English",
     "status": "Catalogue indexed; playback pending"
+  },
+  {
+    "id": "I467-010",
+    "event_date": "1987-12-29",
+    "publication_date": "1987-12-29",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Palestinians",
+    "summary": "Evening news catalogue records coverage of the subject identified in the label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1987-12",
+    "notes": "Segment 8; catalogue label only, not on-air headline. Playback and transcript not verified.",
+    "language": "English (source text or translation)",
+    "status": "Indexed catalogue checked"
   }
 ]
