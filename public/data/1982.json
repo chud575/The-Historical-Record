@@ -429,6 +429,58 @@
     "status": "Catalog metadata checked"
   },
   {
+    "id": "I461-001",
+    "event_date": "1982-09-19",
+    "publication_date": "1982-09-19",
+    "source": "UN Security Council",
+    "kind": "Resolution",
+    "title": "Resolution 521 (1982)",
+    "summary": "Unanimous condemnation of the massacre of Palestinian civilians in Beirut and authorization of additional UN observers.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-187492",
+    "notes": "Official text and UN catalogue checked; not a criminal judgment.",
+    "language": "English (source text or catalogue)",
+    "status": "Source text or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I461-002",
+    "event_date": "1982-09-20",
+    "publication_date": "1982-09-20",
+    "source": "Ronald Reagan Presidential Library",
+    "kind": "Presidential speech",
+    "title": "Address to the Nation Announcing the Formation of a New Multinational Force in Lebanon",
+    "summary": "Reagan announced renewed multinational participation to assist Lebanese authorities and address civilian safety.",
+    "url": "https://www.reaganlibrary.gov/archives/speech/address-nation-announcing-formation-new-multinational-force-lebanon",
+    "notes": "Official transcript; playback pending.",
+    "language": "English (source text or catalogue)",
+    "status": "Source text or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I461-003",
+    "event_date": "1982-09-23",
+    "publication_date": "1982-09-23",
+    "source": "Ronald Reagan Presidential Library",
+    "kind": "Official briefing",
+    "title": "Statement by Deputy Press Secretary Speakes on the Situation in Lebanon",
+    "summary": "The announced mandate was to support restoration of Lebanese authority and civilian safety.",
+    "url": "https://www.reaganlibrary.gov/archives/speech/statement-deputy-press-secretary-speakes-situation-lebanon-2",
+    "notes": "Official transcript; mandate distinct from actual outcomes.",
+    "language": "English (source text or catalogue)",
+    "status": "Source text or indexed catalogue checked; limitations in notes"
+  },
+  {
+    "id": "I461-004",
+    "event_date": "1982-09-29",
+    "publication_date": "1982-09-29",
+    "source": "Ronald Reagan Presidential Library",
+    "kind": "Congressional report",
+    "title": "Letter reporting on United States participation in the Multinational Force in Lebanon",
+    "summary": "Reagan reported renewed US participation at Lebanon’s request.",
+    "url": "https://www.reaganlibrary.gov/archives/speech/letter-speaker-house-and-president-pro-tempore-senate-reporting-united-states",
+    "notes": "Official transcript; not independent assessment of effectiveness.",
+    "language": "English (source text or catalogue)",
+    "status": "Source text or indexed catalogue checked; limitations in notes"
+  },
+  {
     "id": "I3-062",
     "event_date": "1982-10-03",
     "publication_date": "1982-10-03",
@@ -466,5 +518,18 @@
     "notes": "Vanderbilt monthly index; title is an archivist label (or labeled paraphrase), not an authenticated on-air headline. Broadcast not viewed. ",
     "language": "English",
     "status": "Catalog metadata checked"
+  },
+  {
+    "id": "I461-005",
+    "event_date": "1982-12-16",
+    "publication_date": "1982-12-16",
+    "source": "UN General Assembly",
+    "kind": "Resolution",
+    "title": "The situation in the Middle East — A/RES/37/123 D",
+    "summary": "The Assembly condemned the massacre and characterized it as genocide; adopted 123–0–22.",
+    "url": "https://digitallibrary.un.org/record/605859/files/A_RES_37_123%5BA%5D-EN.pdf?ln=fr#page=3",
+    "notes": "Official extracted text and vote catalogue checked: https://digitallibrary.un.org/record/605931; screenshot failed; political resolution, not judicial determination.",
+    "language": "English (source text or catalogue)",
+    "status": "Source text or indexed catalogue checked; limitations in notes"
   }
 ]
