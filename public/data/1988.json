@@ -299,6 +299,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I469-001",
+    "event_date": "1988-08-18",
+    "publication_date": "",
+    "source": "French Senate",
+    "kind": "Retrospective institutional analysis",
+    "title": "Hamas and Fatah: roots of political divergence",
+    "summary": "The Senate report contrasts Hamas’s rejection of territorial compromise with the PLO’s evolving acceptance of partition. Hamas’s 1988 covenant also contained antisemitic incitement (see inherited I4-016).",
+    "url": "https://www.senat.fr/rap/rapport_en_moyen_orient/rapport_en_moyen_orient6.html",
+    "notes": "Retrospective interpretation, not a contemporaneous Hamas statement. Do not equate factional positions with Palestinian public opinion.",
+    "language": "English",
+    "status": "Archive text checked"
+  },
+  {
     "id": "I4-017",
     "event_date": "1988-11-01",
     "publication_date": "",
@@ -364,6 +377,58 @@
     "status": "Source page checked"
   },
   {
+    "id": "I469-002",
+    "event_date": "1988-11-15",
+    "publication_date": "",
+    "source": "PLO Negotiations Affairs Department",
+    "kind": "Primary document reproduction",
+    "title": "وثيقة إعلان الاستقلال الفلسطيني",
+    "summary": "Arabic reproduction of the Palestinian declaration of independence, including references to UN partition and peaceful coexistence.",
+    "url": "https://www.nad.ps/sites/default/files/declaration_of_independence_ar.pdf",
+    "notes": "PDF page 1 visually inspected; later typeset reproduction, not the original signed manuscript. English translation in https://www.un.org/unispal/en/document/auto-insert-178680",
+    "language": "Arabic",
+    "status": "Document image visually checked"
+  },
+  {
+    "id": "I469-003",
+    "event_date": "1988-11-15",
+    "publication_date": "",
+    "source": "United Nations",
+    "kind": "Primary document reproduction",
+    "title": "Declaration of the formation of the provisional Government of the State of Palestine",
+    "summary": "PNC delegates interim responsibilities to the PLO Executive Committee pending formation of a provisional government.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-181782",
+    "notes": "A/43/928; date refers to adoption, not later transmission or publication.",
+    "language": "English",
+    "status": "Archive text checked"
+  },
+  {
+    "id": "I469-004",
+    "event_date": "1988-12-07",
+    "publication_date": "1988-12-08",
+    "source": "UPI",
+    "kind": "Contemporary wire report",
+    "title": "Arafat accepts Israel’s right to exist",
+    "summary": "UPI reported Arafat’s Stockholm clarification, made in conjunction with American Jewish interlocutors; US reaction was cautious and Israel said the statement was not new.",
+    "url": "https://www.upi.com/Archives/1988/12/08/Arafat-accepts-Israels-right-to-exist/2333597560400/",
+    "notes": "Event Wednesday December 7; wire published December 8. Reactions attributed.",
+    "language": "English",
+    "status": "Archive text checked"
+  },
+  {
+    "id": "I469-005",
+    "event_date": "1988-12-12",
+    "publication_date": "1988-12-12",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Arafat Speech to United Nations",
+    "summary": "Catalogued anticipatory report on Arafat’s UN appearance; not the December 13 address itself.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5915, offset 03:12; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
     "id": "I4-022",
     "event_date": "1988-12-13",
     "publication_date": "1988-12-13",
@@ -388,6 +453,45 @@
     "notes": "Archive identifies original date December 13, 1988. Its description compresses the December 13–14 diplomatic sequence; compare transcripts. Catalog/description checked; playback not checked.",
     "language": "Dutch / original speech",
     "status": "Catalog metadata checked"
+  },
+  {
+    "id": "I469-006",
+    "event_date": "1988-12-13",
+    "publication_date": "1988-12-13",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Arafat at the United Nations",
+    "summary": "Catalogue records coverage of Arafat at the UN.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5915, offset 08:33; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
+    "id": "I469-007",
+    "event_date": "1988-12-13",
+    "publication_date": "1988-12-13",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Arafat Speaks to the United Nations",
+    "summary": "Catalogue records coverage of the address.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5915, offset 23:24; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
+    "id": "I469-008",
+    "event_date": "1988-12-13",
+    "publication_date": "1988-12-13",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "United States Reaction to Arafat’s Speech with Vice President Bush",
+    "summary": "Catalogue records US reaction.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5915, offset 27:10; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
   },
   {
     "id": "I4-024",
@@ -416,6 +520,71 @@
     "status": "Source page checked"
   },
   {
+    "id": "I469-009",
+    "event_date": "1988-12-14",
+    "publication_date": "1988-12-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Secretary of State George Shultz’s Speech on PLO",
+    "summary": "Catalogue records Shultz’s announcement.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5915, offset 32:27; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
+    "id": "I469-010",
+    "event_date": "1988-12-14",
+    "publication_date": "1988-12-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Interview with Moshe Arad on the PLO Issue",
+    "summary": "Catalogue records interview with Israeli ambassador.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5915, offset 37:28; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
+    "id": "I469-011",
+    "event_date": "1988-12-14",
+    "publication_date": "1988-12-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israeli Reaction to PLO Issue",
+    "summary": "Catalogue records Israeli reaction.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5915, offset 41:03; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
+    "id": "I469-012",
+    "event_date": "1988-12-14",
+    "publication_date": "1988-12-14",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "United States Dialogue with the PLO",
+    "summary": "Catalogue records coverage of US decision to open dialogue.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5916, offset 06:56; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
+    "id": "I469-014",
+    "event_date": "1988-12-14",
+    "publication_date": "1988-12-14",
+    "source": "UPI / The Washington Post",
+    "kind": "Contemporary statement reproduction",
+    "title": "SECRETARY SHULTZ’S STATEMENT",
+    "summary": "Shultz distinguished direct dialogue with the PLO from US recognition of an independent Palestinian state and reiterated US support for negotiated status.",
+    "url": "https://www.washingtonpost.com/archive/politics/1988/12/15/secretary-shultzs-statement/f8a160df-1f58-4c12-8388-307b01fd6bb9/",
+    "notes": "Publisher display date Dec 14; URL Dec 15; article refers to yesterday. Event independently dated Dec 14 by Reagan statement; print date uncertain.",
+    "language": "English",
+    "status": "Archive text checked"
+  },
+  {
     "id": "I229-007",
     "event_date": "1988-12-15",
     "publication_date": "1988-12-15",
@@ -440,5 +609,44 @@
     "notes": "Not UN membership.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I469-013",
+    "event_date": "1988-12-15",
+    "publication_date": "1988-12-15",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Commentary on PLO Issue",
+    "summary": "Catalogue records commentary by Brokaw/Chancellor; not straight reporting.",
+    "url": "https://www.reaganlibrary.gov/archives/video/white-house-communications-agency-news-summary-videotape-collection-1987-89",
+    "notes": "WHCA tape R5916, offset 45:21; catalogue wording, not authenticated on-air headline. Tape offsets are not running times. Playback not audited.",
+    "language": "English",
+    "status": "Institutional catalogue checked"
+  },
+  {
+    "id": "I469-015",
+    "event_date": "1988-12-15",
+    "publication_date": "1988-12-15",
+    "source": "UPI",
+    "kind": "Contemporary wire report",
+    "title": "The United States made its first official contact with...",
+    "summary": "US ambassador Robert Pelletreau contacted PLO headquarters by telephone; embassy confirmed contact.",
+    "url": "https://www.upi.com/Archives/1988/12/15/The-United-States-made-its-first-official-contact-with/5214598165200/",
+    "notes": "Publisher display title truncated. Telephone contact distinct from face-to-face meeting.",
+    "language": "English",
+    "status": "Archive text checked"
+  },
+  {
+    "id": "I469-016",
+    "event_date": "1988-12-16",
+    "publication_date": "1988-12-19",
+    "source": "AP / Cayman Compass",
+    "kind": "Contemporary wire reproduction",
+    "title": "First official US-PLO meeting",
+    "summary": "AP reported that US and PLO delegations met in Tunisia for their first official face-to-face session following the policy change.",
+    "url": "https://www.caymancompass.com/1988/12/19/first-official-us-plo-meeting",
+    "notes": "Event Friday Dec 16; newspaper publication Dec 19. Corroboration: https://www.un.org/unispal/es/history/origins-and-evolution-of-the-palestine-problem/part-iv-1984-1988. Print scan not verified.",
+    "language": "English",
+    "status": "Archive text checked"
   }
 ]
