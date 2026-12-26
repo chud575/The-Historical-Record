@@ -1,0 +1,180 @@
+{
+  "edition": "4.89",
+  "period": "June–September 1996; January 1997 map audit",
+  "records": [
+    {
+      "event_date": "1996-06-17",
+      "publication_date": "1996-06-17",
+      "source": "Israeli PM-elect bureau / UN DPR",
+      "kind": "Official guidelines excerpts",
+      "title": "Guidelines of the Government of Israel",
+      "summary": "Incoming government sets peace and security objectives and conditions negotiations on Palestinian compliance.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-203674",
+      "notes": "UN reproduction; Hebrew excerpt separately inspected in later government history.",
+      "id": "I488-001",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-04",
+      "publication_date": "1996-09-04",
+      "source": "White House",
+      "kind": "Official statement",
+      "title": "STATEMENT BY THE PRESIDENT",
+      "summary": "Clinton welcomed the first Netanyahu–Arafat meeting and anticipated a September 9 meeting with Netanyahu.",
+      "url": "https://clintonwhitehouse6.archives.gov/1996/09/1996-09-04-president-statement-on-netanyahu-arafat-meeting.html",
+      "notes": "Original archived press release; statement not evidence of implementation.",
+      "id": "I488-002",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-04",
+      "publication_date": "2015-07-21",
+      "source": "AP Archive",
+      "kind": "Edited news footage catalogue",
+      "title": "Israel/Gaza-Benjamin Netanyahu meets Yasser Arafat",
+      "summary": "Catalogue describes both leaders reaffirming cooperation at joint press conference.",
+      "url": "https://www.youtube.com/watch?v=c6ScuF_9Ui0",
+      "notes": "Shot-list transcription only; playback and original Arabic not audited.",
+      "id": "I488-003",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-04",
+      "publication_date": "1996-09-05",
+      "source": "Globes",
+      "kind": "News article",
+      "title": "Arafat, Netanyahu Meet For the First Time",
+      "summary": "Reports meeting and criticism within Likud and from Peres.",
+      "url": "https://en.globes.co.il/en/article-352564",
+      "notes": "Digital headline; print scan not inspected.",
+      "id": "I488-004",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-04",
+      "publication_date": "1996-09-05",
+      "source": "Christian Science Monitor",
+      "kind": "News article",
+      "title": "Israeli Leader Finally Meets Arafat After Pressure Peaks",
+      "summary": "Contemporary report places encounter at Erez and contrasts it with earlier campaign statements.",
+      "url": "https://www.csmonitor.com/1996/0905/090596.intl.intl.4.html",
+      "notes": "Digital headline; no original campaign recording.",
+      "id": "I488-005",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-04",
+      "publication_date": "1996-09-06",
+      "source": "Le Monde",
+      "kind": "News article",
+      "title": "La rencontre entre M.Nétanyahou et M.Arafat n'a pas aplani les divergences",
+      "summary": "Reports mutual commitment to talks despite disagreement over Hebron.",
+      "url": "https://www.lemonde.fr/archives/article/1996/09/06/la-rencontre-entre-m-netanyahou-et-m-arafat-n-a-pas-aplani-les-divergences_3718076_1819218.html",
+      "notes": "French headline; digital archive only.",
+      "id": "I488-006",
+      "language": "French",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-09",
+      "publication_date": "",
+      "source": "US Public Papers / GovInfo",
+      "kind": "Official transcript catalogue",
+      "title": "Remarks Prior to Discussions With Prime Minister Binyamin Netanyahu of Israel and an Exchange With Reporters",
+      "summary": "Presidential remarks before White House discussions.",
+      "url": "https://www.govinfo.gov/app/details/PPP-1996-book2/PPP-1996-book2-doc-pg1513",
+      "notes": "Event date verified; publication date not established. Official notes explicitly say tape unavailable for verification.",
+      "id": "I488-007",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or indexed catalogue checked; underlying audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-506",
+        "title": "Hebron Redeployment Map — Appendix 1, unsigned reproduction",
+        "period": "January 1997",
+        "created": "January 1997; exact day blank on map; Commons dates 17 January; uploaded 24 May 2020",
+        "source": "Government of Israel / PLO; Wikimedia Commons attributes source to Israeli MFA",
+        "url": "https://commons.wikimedia.org/wiki/File:Hebron_Redeployment_Map.jpg",
+        "classification": "Visually inspected reproduction of protocol annex, not signed original",
+        "summary": "Scale 1:20,000; legend identifies H1/H2 division and joint coordination and other administrative/security features. Blank place, day and signature fields prevent treating this image as the executed annex. Interim jurisdiction, not sovereign borders or land ownership.",
+        "uncertainty": "Compare to signed archival counterpart and PA-X agreement; reproduction lineage not independently authenticated.",
+        "rights": "Commons claims public domain; legal basis not established for a 1997 jointly authored map; no reuse clearance."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-728",
+        "title": "27th Israeli government guidelines: conditional negotiations",
+        "date": "1996-06-17",
+        "source": "Israeli government historical compilation, printed p.116",
+        "url": "https://www.gov.il/BlobFolder/generalpage/gov27/he/part27.pdf",
+        "classification": "Original-language excerpt in later official compilation; page visually inspected",
+        "quote": "בתנאי שיקוימו התחייבויות הפלסטיניות במלואן",
+        "language": "Hebrew; translation: provided that the Palestinian commitments are fulfilled in full.",
+        "summary": "Government guidelines set a condition on negotiations toward permanent settlement; UN English reproduction separately dates the guidelines June 17.",
+        "uncertainty": "Not the original signed cabinet text or complete Knesset proceedings."
+      },
+      {
+        "id": "QUOTE-729",
+        "title": "Arafat at first meeting with Netanyahu",
+        "date": "1996-09-04",
+        "source": "AP Archive shot-list transcription",
+        "url": "https://www.youtube.com/watch?v=c6ScuF_9Ui0",
+        "classification": "Attributed English soundbite transcription",
+        "quote": "We will continue to negotiate and co-ordinate",
+        "language": "English according to catalogue",
+        "summary": "Arafat publicly expressed willingness to negotiate; distinct from proof of compliance.",
+        "uncertainty": "No playback; Arabic remarks and translation not independently checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-747",
+        "title": "Israel/Gaza-Benjamin Netanyahu meets Yasser Arafat",
+        "date": "1996-09-04",
+        "publication_date": "2015-07-21",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=c6ScuF_9Ui0",
+        "classification": "Edited press conference footage catalogue",
+        "summary": "Catalogue transcribes both leaders’ remarks at Erez.",
+        "duration": "3:20 (catalogue description)",
+        "rights": "AP licensing; reuse not cleared",
+        "uncertainty": "Playback, Arabic translation and completeness pending."
+      },
+      {
+        "id": "AV-748",
+        "title": "Audio Recording of President Clinton's News Conference with Prime Minister Binyamin Netanyahu of Israel 7/9/1996",
+        "date": "1996-07-09",
+        "source": "Clinton Presidential Library / WHCA",
+        "url": "https://clinton.presidentiallibraries.us/items/show/116013",
+        "classification": "Institutional audio catalogue",
+        "summary": "Original cassette digitized as MP3; item 116013.",
+        "duration": "37:00 (catalogue)",
+        "rights": "Item-specific reuse not established",
+        "uncertainty": "Upload date, playback and synchronization not established."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1114",
+        "title": "1996 transition: conditions on peace talks versus repudiation of Oslo",
+        "date": "1996-09-04",
+        "source": "Israeli government guidelines; UN; AP; White House; contemporary press",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-203674",
+        "classification": "Comparative documentary assessment",
+        "summary": "The incoming government conditioned permanent-status negotiations on Palestinian compliance. The September meeting reaffirmed interim commitments but did not settle Hebron. Public promises are evidence of stated policy, not proof of implementation; unilateral conditions do not themselves amend a bilateral agreement.",
+        "support": "https://clintonwhitehouse6.archives.gov/1996/09/1996-09-04-president-statement-on-netanyahu-arafat-meeting.html ; https://www.youtube.com/watch?v=c6ScuF_9Ui0",
+        "counterevidence": "https://www.irishtimes.com/news/netanyahu-and-arafat-meet-with-an-awkward-handshake-1.83036",
+        "uncertainty": "Original Hebrew guidelines and complete meeting minutes, actual compliance and later implementation remain under research."
+      }
+    ]
+  }
+}
