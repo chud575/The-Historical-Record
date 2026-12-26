@@ -1690,6 +1690,19 @@
     "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
+    "id": "I493-001",
+    "event_date": "1997-06-02",
+    "publication_date": "1997-06-26",
+    "source": "UN Secretary-General",
+    "kind": "Documentary correspondence",
+    "title": "Israeli objections to proposed UN monitoring visit",
+    "summary": "The Secretary-General recounts an Israeli letter disputing the need for an envoy and offering cooperation subject to agreed conditions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189424/",
+    "notes": "Original letter not separately acquired; event date is letter date, report dated June 26.",
+    "language": "English (publisher text or translation)",
+    "status": "Official report text checked; screenshot failed"
+  },
+  {
     "event_date": "1997-06-04",
     "publication_date": "1997-06-30",
     "source": "AFP and Reuters via UN DPR",
@@ -1820,6 +1833,32 @@
     "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
+    "id": "I493-002",
+    "event_date": "1997-07-01",
+    "publication_date": "1997-07-01",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / West Bank",
+    "summary": "Vanderbilt evening-news index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-7",
+    "notes": "Catalogue label, not authenticated on-air headline; playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I493-003",
+    "event_date": "1997-07-01",
+    "publication_date": "1997-07-01",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace / Hebron Unrest",
+    "summary": "Vanderbilt evening-news index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-7",
+    "notes": "Catalogue label, not authenticated on-air headline; playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
     "id": "I255-001",
     "event_date": "1997-07-03",
     "publication_date": "1997-07-31",
@@ -1831,6 +1870,19 @@
     "notes": "Original wire dispatch not recovered; date is digest entry date; publication date not independently established.",
     "language": "English (published text or translation)",
     "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I493-006",
+    "event_date": "1997-07-07",
+    "publication_date": "1997-07-07",
+    "source": "Israel / UN",
+    "kind": "Official diplomatic letter",
+    "title": "Israel responds to Secretary-General report A/ES-10/6",
+    "summary": "David Peleg transmits objections to the report’s substance and tone.",
+    "url": "https://www.un.org/unispal/document/auto-insert-183653/",
+    "notes": "Official Israeli position, not independent evidence of report bias.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "event_date": "1997-07-09",
@@ -1883,6 +1935,32 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I71-012"
+  },
+  {
+    "id": "I493-007",
+    "event_date": "1997-07-15",
+    "publication_date": "1997-07-15",
+    "source": "UN Digital Library",
+    "kind": "Meeting record catalogue",
+    "title": "A/ES-10/PV.5 — fifth plenary meeting",
+    "summary": "Catalogue confirms the meeting date and availability in six UN languages.",
+    "url": "https://digitallibrary.un.org/record/243270?ln=en",
+    "notes": "Full meeting PDF not read; separate from existing resolution record.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I493-008",
+    "event_date": "1997-07-16",
+    "publication_date": "1997-07-16",
+    "source": "UN General Assembly President",
+    "kind": "Official diplomatic letter",
+    "title": "General Assembly president communicates ES-10/3 vote",
+    "summary": "Letter to Security Council president records 131 votes in favor, three against and fourteen abstentions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-179735/",
+    "notes": "Official correspondence; distinct from resolution itself.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "I255-003",
@@ -1948,6 +2026,19 @@
     "notes": "Original wire dispatch not recovered; date is digest entry date; publication date not independently established.",
     "language": "English (published text or translation)",
     "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I493-009",
+    "event_date": "1997-07-22",
+    "publication_date": "1997-07-22",
+    "source": "UN ESCWA",
+    "kind": "Official report",
+    "title": "Economic and social repercussions of Israeli settlements",
+    "summary": "Report prepared by ESCWA covers March 1996–May 1997; transmitted by Secretary-General.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-184769",
+    "notes": "Institutional assessment; underlying data not audited. Corrigendum of September 9 changes agenda headings.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "I255-006",
@@ -2093,6 +2184,19 @@
     "status": "Text checked"
   },
   {
+    "id": "I493-010",
+    "event_date": "1997-07-30",
+    "publication_date": "1997-07-30",
+    "source": "US Public Papers / American Presidency Project",
+    "kind": "Published remarks",
+    "title": "Remarks on the Terrorist Attack in Jerusalem, Israel, and an Exchange With Reporters",
+    "summary": "Clinton condemns attacks against civilians and urges Israeli–Palestinian security cooperation.",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-terrorist-attack-jerusalem-israel-and-exchange-with-reporters",
+    "notes": "Published English transcript; recording separately catalogued, not played.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "event_date": "1997-07-31",
     "publication_date": "1997-07-31",
     "source": "ABC News",
@@ -2130,6 +2234,32 @@
     "language": "English",
     "status": "Catalogue excerpt checked",
     "id": "I71-031"
+  },
+  {
+    "id": "I493-004",
+    "event_date": "1997-07-31",
+    "publication_date": "1997-07-31",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Berger Interview",
+    "summary": "Vanderbilt evening-news index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-7",
+    "notes": "Catalogue label, not authenticated on-air headline; playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I493-005",
+    "event_date": "1997-07-31",
+    "publication_date": "1997-07-31",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Process / Albright / Satloff Interview",
+    "summary": "Vanderbilt evening-news index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-7",
+    "notes": "Catalogue label, not authenticated on-air headline; playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
   },
   {
     "id": "I255-012",
