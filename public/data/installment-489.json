@@ -1,0 +1,206 @@
+{
+  "edition": "4.90",
+  "period": "September–October 1996",
+  "records": [
+    {
+      "event_date": "1996-09-24",
+      "publication_date": "1996-09-25",
+      "source": "AP / Cayman Compass",
+      "kind": "News article",
+      "title": "Israel completes controversial tunnel",
+      "summary": "Contemporary reporting describes protests following the opening of a new exit from an existing archaeological tunnel.",
+      "url": "https://www.caymancompass.com/1996/09/25/israel-completes-controversial-tunnel",
+      "notes": "Digitized print archive; original scan not inspected.",
+      "id": "I489-001",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-24",
+      "publication_date": "1996-09-25",
+      "source": "Irish Times",
+      "kind": "News article",
+      "title": "Palestinians protest as tunnel is opened linking Arab sector",
+      "summary": "Describes Palestinian objections and the mayor’s stated tourism rationale.",
+      "url": "https://www.irishtimes.com/news/palestinians-protest-as-tunnel-is-opened-linking-arab-sector-1.89355",
+      "notes": "Digital headline; print scan not inspected.",
+      "id": "I489-002",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-25",
+      "publication_date": "1996-09-25",
+      "source": "UPI",
+      "kind": "News article",
+      "title": "Jordan raps tunnel at Jerusalem mosque",
+      "summary": "Jordanian government representative calls for reversal of the opening and warns about the peace process.",
+      "url": "https://www.upi.com/Archives/1996/09/25/Jordan-raps-tunnel-at-Jerusalem-mosque/8223843624000/",
+      "notes": "Attributed official reaction.",
+      "id": "I489-003",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-25",
+      "publication_date": "1996-09-25",
+      "source": "Palestine / UN",
+      "kind": "Official diplomatic letter",
+      "title": "A/51/407–S/1996/786: Palestinian report on protests",
+      "summary": "Nasser Al-Kidwa alleges Israeli forces used gunfire against demonstrators.",
+      "url": "https://www.un.org/unispal/document/auto-insert-177535/",
+      "notes": "Original English PDF text checked; screenshot failed; claims not judicial findings.",
+      "id": "I489-004",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-26",
+      "publication_date": "1996-09-26",
+      "source": "Palestine / UN",
+      "kind": "Official diplomatic letter",
+      "title": "A/51/411–S/1996/791: Palestinian report on escalating violence",
+      "summary": "Permanent Observer reports worsening conditions and requests urgent UN action.",
+      "url": "https://www.un.org/unispal/document/auto-insert-179625/",
+      "notes": "Interested-party account; no independent incident audit.",
+      "id": "I489-005",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-26",
+      "publication_date": "1996-09-27",
+      "source": "JTA",
+      "kind": "News article",
+      "title": "Tourists Visit Disputed Tunnel As Palestinians Riot in Old City",
+      "summary": "Contemporary report describes protests, police response, strike and civilian activity in the Old City.",
+      "url": "https://www.jta.org/archive/tourists-visit-disputed-tunnel-as-palestinians-riot-in-old-city",
+      "notes": "Digital archive; original bulletin not inspected.",
+      "id": "I489-006",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-09-29",
+      "publication_date": "1996-09-29",
+      "source": "American Presidency Project",
+      "kind": "Official transcript reproduction",
+      "title": "Remarks Announcing the White House Middle East Summit and an Exchange With Reporters",
+      "summary": "Clinton announces invitation accepted by Netanyahu, Arafat and Hussein.",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-announcing-the-white-house-middle-east-summit-and-exchange-with-reporters",
+      "notes": "Speech transcript reproduction; recording not audited.",
+      "id": "I489-007",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-10-01",
+      "publication_date": "1996-10-02",
+      "source": "AP / Cayman Compass",
+      "kind": "News article",
+      "title": "Emergency Mideast summit opens",
+      "summary": "AP reports the opening of the Washington summit and Clinton’s effort to restore negotiations.",
+      "url": "https://www.caymancompass.com/1996/10/02/emergency-mideast-summit-opens",
+      "notes": "Digitized archive; not original scan.",
+      "id": "I489-008",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    },
+    {
+      "event_date": "1996-10-02",
+      "publication_date": "1996-10-03",
+      "source": "Globes",
+      "kind": "News article",
+      "title": "Failure to Reach Agreement at Washington Summit",
+      "summary": "Reports commitment to renewed negotiations on the Interim Agreement, with Hebron prioritized, without substantive final resolution.",
+      "url": "https://en.globes.co.il/en/article-358500",
+      "notes": "Page identifies web posting October 2; displayed publication October 3.",
+      "id": "I489-009",
+      "language": "English",
+      "status": "Source text or indexed excerpt checked; underlying audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-507",
+        "title": "Western Wall tunnel map attached to Israeli UN letter A/51/416",
+        "period": "September 1996",
+        "created": "By September 26, 1996",
+        "source": "Israeli Permanent Mission / UN index",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-188587",
+        "classification": "Contemporary diplomatic map acquisition lead",
+        "summary": "Israeli letter references an attached map; UN proceedings index independently confirms a diagram. It concerns physical geography, not sovereign borders or land title.",
+        "uncertainty": "Map image not retrieved; author, scale, legend, authentication and engineering accuracy unverified.",
+        "rights": "Not cleared"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-730",
+        "title": "Nasser Al-Kidwa on the tunnel opening",
+        "date": "1996-09-24",
+        "source": "Palestinian Permanent Observer / UN",
+        "url": "https://www.un.org/unispal/document/auto-insert-186758/",
+        "classification": "Official English diplomatic reproduction; attributed political claim",
+        "quote": "creating yet additional facts with regard to the Holy City’s status",
+        "language": "English reproduction",
+        "summary": "Al-Kidwa argued the new entrance would alter the situation in East Jerusalem.",
+        "uncertainty": "Original signed copy not inspected; claim not independently adjudicated."
+      },
+      {
+        "id": "QUOTE-731",
+        "title": "David Peleg on the tunnel restoration",
+        "date": "1996-09-26",
+        "source": "Israeli Permanent Mission / UN",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-188587",
+        "classification": "Official diplomatic statement; indexed excerpt",
+        "quote": "provide visitors with greater comfort and safety",
+        "language": "English reproduction",
+        "summary": "Peleg offered a tourism and safety rationale for the additional entrance.",
+        "uncertainty": "Direct retrieval failed; engineering evidence and motive not independently established."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-749",
+        "title": "Audio Recording of President Clinton’s Remarks Announcing the White House Middle East Summit and an Exchange with Reporters 9/29/1996",
+        "date": "1996-09-29",
+        "source": "Clinton Presidential Library / WHCA",
+        "url": "https://clinton.presidentiallibraries.us/items/show/116166",
+        "classification": "Institutional audio catalogue (indexed)",
+        "summary": "Original cassette digitized as MP3; item 116166. Transcript at https://www.presidency.ucsb.edu/documents/remarks-announcing-the-white-house-middle-east-summit-and-exchange-with-reporters",
+        "duration": "4:00 (catalogue)",
+        "rights": "Item-specific reuse not established",
+        "uncertainty": "Direct item retrieval failed; upload date, playback and synchronization unverified."
+      },
+      {
+        "id": "AV-750",
+        "title": "Pres. Clinton, PM Netanyahu, and Chairman Arafat at White House (1996)(FOIA 2017-0234-F)",
+        "date": "1996-09-29/1996-10-05",
+        "publication_date": "2017-08-30",
+        "source": "Clinton Presidential Library / White House Television",
+        "url": "https://www.youtube.com/watch?v=vOkiHL4Ntcc",
+        "classification": "Institutional video catalogue; date range",
+        "summary": "Local identifier MT06091, separate from existing MT06092. Official record concerning Washington meetings.",
+        "duration": "Not established",
+        "rights": "Catalogue states public domain; credit Clinton Presidential Library",
+        "uncertainty": "Exact scene dates, playback and completeness unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1115",
+        "title": "Washington summit: renewed talks versus resolution of the tunnel and Hebron disputes",
+        "date": "1996-10-02",
+        "source": "US State Department / AP / Globes",
+        "url": "https://1997-2001.state.gov/regions/nea/10-2whme.html",
+        "classification": "Comparative documentary assessment",
+        "summary": "Clinton reported renewed commitments to nonviolence and continuous negotiations, prioritizing Hebron. Contemporary press distinguished process progress from unresolved substantive disputes. Neither a final Hebron agreement nor independent structural findings about the tunnel follow from the summit.",
+        "support": "https://www.caymancompass.com/1996/10/02/emergency-mideast-summit-opens",
+        "counterevidence": "https://en.globes.co.il/en/article-358500",
+        "uncertainty": "Full meeting minutes, original recordings, actual redeployment and engineering evidence pending; supplements CASE-030."
+      }
+    ]
+  }
+}
