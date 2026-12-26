@@ -13,6 +13,19 @@
     "status": "Indexed source text checked; further verification pending"
   },
   {
+    "id": "I485-002",
+    "event_date": "1996-01-01",
+    "publication_date": "1996-01-01",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Rabin’s Grave / Palestinian Elections",
+    "summary": "CNN evening news listing identifies an election-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-1",
+    "notes": "Indexed January 1 listing, segment 9; direct index opening failed; not an on-air headline.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I66-002",
     "event_date": "1996-01-02",
     "source": "UN DPR / AFP",
@@ -78,6 +91,19 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I485-003",
+    "event_date": "1996-01-05",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Edited news footage catalogue",
+    "title": "WEST BANK: LEADING SPOKESWOMAN JOINTS FIGHT AGAINST SEXISM",
+    "summary": "Catalogue describes women campaigning for political participation and allegations of exclusion; includes responses from Hanan Ashrawi and Ikrima Sabri.",
+    "url": "https://www.youtube.com/watch?v=5veRbNJHQ_E",
+    "notes": "Catalogue spelling retained; no playback, original language or duration verification.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I66-003",
     "event_date": "1996-01-13",
     "source": "UN DPR / Reuters",
@@ -117,6 +143,19 @@
     "status": "Indexed source text checked; further verification pending"
   },
   {
+    "id": "I485-004",
+    "event_date": "1996-01-18",
+    "publication_date": "1996-01-18",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "GRANDMOTHER IS ARAFAT’S SOLE OPPONENT",
+    "summary": "Report on Samiha Khalil campaigning in Jerusalem as the only presidential challenger.",
+    "url": "https://www.washingtonpost.com/archive/politics/1996/01/19/grandmother-is-arafats-sole-opponent/de802b0d-4929-432d-b83e-da079918cc70/",
+    "notes": "Digital display January 18; URL January 19; original print date unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "GF247-004",
     "event_date": "1996-01-19",
     "publication_date": "1996-01-19",
@@ -141,6 +180,32 @@
     "notes": "Indexed Vanderbilt excerpt, segment position 8. Editorial paraphrase, not authenticated headline; direct index and playback unavailable.",
     "language": "English (published text or catalogue)",
     "status": "Source text or indexed excerpt checked; further verification pending"
+  },
+  {
+    "id": "I485-005",
+    "event_date": "1996-01-19",
+    "publication_date": "1996-01-19",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Elections",
+    "summary": "CNN evening news indexed election coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1996-1",
+    "notes": "January 19 listing, segment 7; indexed excerpt only.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I485-006",
+    "event_date": "1996-01-19",
+    "publication_date": "1996-01-19",
+    "source": "Christian Science Monitor",
+    "kind": "News article",
+    "title": "NUTS AND BOLTS OF THE ELECTION",
+    "summary": "Pre-election report described the council, the candidates, minority seat reservations and boycott by Hamas and PFLP.",
+    "url": "https://www.csmonitor.com/1996/0119/19102.html",
+    "notes": "Pre-election candidate and registration estimates, not final results.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "GF247-006",
@@ -221,6 +286,19 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I485-007",
+    "event_date": "1996-01-20",
+    "publication_date": "1996-01-20",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Palestinians go to the polls today",
+    "summary": "Election-day report described voting and restrictions on polling arrangements in East Jerusalem.",
+    "url": "https://www.irishtimes.com/news/palestinians-go-to-the-polls-today-1.23625",
+    "notes": "Publisher date and headline checked; pre-election estimates differ from later totals.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "GF247-007",
     "event_date": "1996-01-21",
     "publication_date": "1996-01-21",
@@ -245,6 +323,32 @@
     "notes": "Statement dated January 21; reproduced in 1997 report Appendix D. Screenshot of report failed; text checked.",
     "language": "English (published text or catalogue)",
     "status": "Source text or indexed excerpt checked; further verification pending"
+  },
+  {
+    "id": "I485-008",
+    "event_date": "1996-01-21",
+    "publication_date": "1996-01-22",
+    "source": "Associated Press / Deseret News",
+    "kind": "Syndicated news article",
+    "title": "ARAFAT WINS ELECTION BY A LANDSLIDE",
+    "summary": "Contemporary AP report gives 88.1% for Arafat, 9.3% for Khalil and 2.6% invalid ballots, describing the returns released Sunday.",
+    "url": "https://www.deseret.com/1996/1/22/19220616/arafat-wins-election-by-a-landslide/",
+    "notes": "Published Jan 22; event is announcement on Jan 21; later CEC table differs.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I485-009",
+    "event_date": "1996-01-21",
+    "publication_date": "1996-01-21",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "OBSERVERS ACCLAIM PALESTINIAN VOTE",
+    "summary": "Observers welcomed the election, while the report noted counting errors and delays in legislative results.",
+    "url": "https://www.washingtonpost.com/archive/politics/1996/01/22/observers-acclaim-palestinian-vote/36400e53-26c3-4e24-91d1-b8fea44ad590/",
+    "notes": "Digital date Jan 21; URL Jan 22; print date not verified.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "GF247-009",
@@ -297,6 +401,19 @@
     "notes": "Contemporary UN media digest; original dispatch not retrieved. Attributed claims only.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text checked; further verification pending"
+  },
+  {
+    "id": "I485-010",
+    "event_date": "1996-01-24",
+    "publication_date": "1996-01-24",
+    "source": "US Congressional Record",
+    "kind": "Official remarks",
+    "title": "OBSERVING THE HISTORIC PALESTINIAN ELECTIONS",
+    "summary": "Representative Nick Rahall described his observer delegation and characterized the election positively.",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-1996-01-24/pdf/CREC-1996-01-24-pt1-PgE67-3.pdf",
+    "notes": "Indexed text; original page screenshot not audited; attributed political assessment.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I66-011",
