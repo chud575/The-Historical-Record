@@ -1,0 +1,182 @@
+{
+  "edition": "4.93",
+  "period": "April 1997",
+  "records": [
+    {
+      "id": "I492-001",
+      "event_date": "1997-04-01",
+      "publication_date": "1997-04-01",
+      "source": "ABC News",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Clinton-Hussein Meeting",
+      "summary": "Evening-news catalogue lists this segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+      "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue excerpt checked"
+    },
+    {
+      "id": "I492-002",
+      "event_date": "1997-04-01",
+      "publication_date": "1997-04-01",
+      "source": "ABC News",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Unrest / Suicide Bombers",
+      "summary": "Evening-news catalogue lists this segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+      "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue excerpt checked"
+    },
+    {
+      "id": "I492-003",
+      "event_date": "1997-04-01",
+      "publication_date": "1997-04-01",
+      "source": "CNN",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Violence",
+      "summary": "Evening-news catalogue lists this segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+      "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue excerpt checked"
+    },
+    {
+      "id": "I492-004",
+      "event_date": "1997-04-01",
+      "publication_date": "1997-04-01",
+      "source": "NBC News",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Unrest / Suicide Bombers",
+      "summary": "Evening-news catalogue lists this segment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+      "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue excerpt checked"
+    },
+    {
+      "id": "I492-005",
+      "event_date": "1997-04-07",
+      "publication_date": "1997-04-07",
+      "source": "CNN",
+      "kind": "Broadcast catalog",
+      "title": "Middle East / Clinton-Netanyahu Relationship",
+      "summary": "Evening-news catalogue lists a separate segment from the meeting assessment.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+      "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed catalogue excerpt checked"
+    },
+    {
+      "id": "I492-006",
+      "event_date": "1997-04-07",
+      "publication_date": "2015-07-21",
+      "source": "AP Archive",
+      "kind": "Edited footage catalogue",
+      "title": "USA: ISRAELI PM BENJAMIN NETANYAHU SPEAKS TO JEWISH GROUPS",
+      "summary": "Archived description attributes comments opposing attacks on civilians and defending Har Homa construction to Netanyahu.",
+      "url": "https://www.youtube.com/watch?v=FRHVW1dpT5U",
+      "notes": "Original speech and complete playback not checked. AP licensing applies.",
+      "language": "English (publisher text or translation)",
+      "status": "Catalogue and soundbite text checked"
+    },
+    {
+      "id": "I492-007",
+      "event_date": "1997-04-25",
+      "publication_date": "1997-04-25",
+      "source": "UN Digital Library",
+      "kind": "Voting record",
+      "title": "ES-10/2 recorded vote",
+      "summary": "Official roll-call metadata records 134 yes, 3 no, 11 abstentions and 37 non-voting members out of 185.",
+      "url": "https://digitallibrary.un.org/record/284784",
+      "notes": "Distinct roll-call source supplementing inherited resolution entry R08-058. Press release corroborates vote totals.",
+      "language": "English (publisher text or translation)",
+      "status": "Official vote metadata checked"
+    },
+    {
+      "id": "I492-008",
+      "event_date": "1997-04-25",
+      "publication_date": "1997-04-25",
+      "source": "United Nations",
+      "kind": "Official press release",
+      "title": "GA/9238 — Emergency Special Session of General Assembly demands cessation of settlement construction",
+      "summary": "Contemporary press release identifies the opposing states as Israel, United States and Federated States of Micronesia.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-214096",
+      "notes": "Descriptive title; official summary, not independent legal adjudication.",
+      "language": "English (publisher text or translation)",
+      "status": "Indexed official text checked"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-510",
+        "title": "UN map 3996 — supplementary reproduction audit of MAP-264",
+        "period": "June 1997 map with 1949 and 1967 boundary overlays",
+        "created": "June 1997; reproduced in UN 2014 publication, printed p.26",
+        "source": "UN Department of Public Information, Cartographic Section",
+        "url": "https://digitallibrary.un.org/record/3926347/files/Part_V_-_Question_of_Palestine_E.pdf#page=32",
+        "classification": "Indexed visual description of a contemporary map in a later reproduction; not visually authenticated",
+        "summary": "Legend distinguishes expanded municipal boundary, earlier East Jerusalem municipal boundary, 1949 armistice demarcation line and settlements; map includes Jabal Abu-Ghneim. Catalogue scale approximately 1:142,800.",
+        "uncertainty": "Screenshot failed; not a new independent map. The overlay is not a private title register or adjudication of sovereignty. See MAP-264.",
+        "rights": "UN attribution; link only; reuse not cleared"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-737",
+        "title": "Netanyahu rejects return to 1967 lines",
+        "date": "1997-04-07",
+        "publication_date": "2015-07-21",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=2IDLnY2AE4M",
+        "classification": "Published soundbite transcription from April 8 report; speech dated previous evening",
+        "quote": "we're not going back to the '67 boundaries",
+        "language": "English (archival transcription)",
+        "summary": "Netanyahu sets out his position at an AIPAC gathering; not a negotiated border agreement.",
+        "uncertainty": "Original recording and precise transcription not checked."
+      },
+      {
+        "id": "QUOTE-738",
+        "title": "Hisashi Owada warns of deterioration of peace process",
+        "date": "1997-04-24",
+        "source": "UN General Assembly A/ES-10/PV.2",
+        "url": "https://www.un.org/unispal/document/auto-insert-176824/",
+        "classification": "Official English verbatim record excerpt",
+        "quote": "vicious circle of mistrust and violence",
+        "language": "Official English record; original spoken language not independently verified",
+        "summary": "Japanese representative warns of danger to the Madrid and Oslo peace process.",
+        "uncertainty": "Recording and original spoken language not audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-756",
+        "title": "USA: ISRAELI PM BENJAMIN NETANYAHU SPEAKS TO JEWISH GROUPS",
+        "date": "1997-04-07",
+        "publication_date": "2015-07-21",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=FRHVW1dpT5U",
+        "classification": "Edited archival report; catalogue and soundbite descriptions checked",
+        "summary": "Remarks before Clinton meeting about attacks on civilians, housing and negotiations.",
+        "duration": "Not established",
+        "rights": "AP licensing applies; link only",
+        "uncertainty": "No full playback, exact duration or full speech transcript verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1118",
+        "title": "Emergency session: vote, procedural authority and comparative bias test",
+        "date": "1997-04-25",
+        "source": "UN roll-call, Secretary-General note and resolution 377 A(V)",
+        "url": "https://digitallibrary.un.org/record/284784",
+        "classification": "Procedural and comparative documentary assessment; supplements CASE-033",
+        "summary": "The Assembly vote records broad opposition to settlement construction. Qatar requested the session after two Security Council vetoes, and a majority of members concurred. Under Uniting for Peace the Assembly may make recommendations when the Council fails to act; this does not convert an Assembly vote into a binding Security Council enforcement decision or court judgment. The existence of this session alone does not establish discriminatory treatment or disprove it.",
+        "support": "https://digitallibrary.un.org/record/233271/files/A_ES-10_1-EN.pdf ; https://www.un.org/en/ga/sessions/emergency.shtml",
+        "counterevidence": "https://www.un.org/depts/dhl/resguide/remergency_table_en.html",
+        "uncertainty": "Compare other emergencies using consistent criteria: veto paralysis, threat, membership votes, follow-up, and equivalent time periods. Further legal analysis and implementation evidence pending."
+      }
+    ]
+  }
+}
