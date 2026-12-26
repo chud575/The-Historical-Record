@@ -1755,6 +1755,19 @@
     "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
+    "id": "I494-001",
+    "event_date": "1997-06-12",
+    "publication_date": "1997-06-12",
+    "source": "Palestinian observer / UN",
+    "kind": "Official diplomatic letter",
+    "title": "Palestinian objection to Netanyahu territorial proposals (A/51/923–S/1997/453)",
+    "summary": "Nasser Al-Kidwa disputes territorial ideas attributed to Netanyahu.",
+    "url": "https://www.un.org/unispal/document/auto-insert-178945/",
+    "notes": "Attributed diplomatic position; not authenticated Israeli proposal or map.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official text checked"
+  },
+  {
     "id": "I254-013",
     "event_date": "1997-06-16",
     "publication_date": "1997-06-30",
@@ -2665,6 +2678,19 @@
     "id": "I72-010"
   },
   {
+    "id": "I494-002",
+    "event_date": "1997-09-09",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival video catalogue",
+    "title": "ISRAEL: MADELEINE ALBRIGHT FACES COMPLICATED AGENDA IN MIDDLE EAST",
+    "summary": "AP describes differing Israeli security and Palestinian settlement and closure concerns before Albright’s visit.",
+    "url": "https://www.youtube.com/watch?v=yhqFaQvYrRI",
+    "notes": "Edited news footage; original playback and duration unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Archival description checked"
+  },
+  {
     "event_date": "1997-09-10",
     "publication_date": "1997-09-10",
     "source": "ABC News",
@@ -2756,6 +2782,19 @@
     "id": "I72-017"
   },
   {
+    "id": "I494-003",
+    "event_date": "1997-09-11",
+    "publication_date": "1997-09-12",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "ALBRIGHT CALL FOR 'TIMEOUT' GETS NEGATIVE RESPONSE FROM ISRAEL",
+    "summary": "Report describes Albright’s request to pause unilateral Israeli measures and pressure on Arafat to combat terrorism.",
+    "url": "https://www.washingtonpost.com/archive/politics/1997/09/12/albright-call-for-timeout-gets-negative-response-from-israel/dd9b3797-732a-4174-b53f-d8e75fe8e7cf/",
+    "notes": "Publisher display date September 12; event September 11; print scan not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher headline and excerpt checked"
+  },
+  {
     "event_date": "1997-09-12",
     "publication_date": "1997-10",
     "source": "UN DPR / US State Department",
@@ -2767,6 +2806,110 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I72-018"
+  },
+  {
+    "id": "I494-004",
+    "event_date": "1997-09-12",
+    "publication_date": "1997-09-12",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Process / Albright Visit",
+    "summary": "Vanderbilt lists this evening-news segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-9",
+    "notes": "Catalogue label, not on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I494-005",
+    "event_date": "1997-09-12",
+    "publication_date": "1997-09-12",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Albright Visit",
+    "summary": "Vanderbilt lists this evening-news segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-9",
+    "notes": "Catalogue label, not on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I494-006",
+    "event_date": "1997-09-12",
+    "publication_date": "",
+    "source": "NBC News",
+    "kind": "Interview acquisition lead",
+    "title": "Secretary Albright, NBC-TV, Jerusalem",
+    "summary": "State Department historical index lists an interview on this date.",
+    "url": "https://1997-2001.state.gov/regions/nea/nea_speeches.html",
+    "notes": "Direct index access forbidden; individual transcript, exact airtime, program title and content not verified. Not counted as authenticated broadcast.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional acquisition lead"
+  },
+  {
+    "id": "I494-007",
+    "event_date": "1997-09-12",
+    "publication_date": "",
+    "source": "Fox News",
+    "kind": "Interview acquisition lead",
+    "title": "Secretary Albright, Fox TV, Jerusalem",
+    "summary": "State Department historical index lists an interview on this date.",
+    "url": "https://1997-2001.state.gov/regions/nea/nea_speeches.html",
+    "notes": "Direct index access forbidden; individual transcript, exact airtime, program title and content not verified. Not counted as authenticated broadcast.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional acquisition lead"
+  },
+  {
+    "id": "I494-008",
+    "event_date": "1997-09-12",
+    "publication_date": "",
+    "source": "CNN",
+    "kind": "Interview acquisition lead",
+    "title": "Secretary Albright, CNN-TV, Jerusalem",
+    "summary": "State Department historical index lists an interview on this date.",
+    "url": "https://1997-2001.state.gov/regions/nea/nea_speeches.html",
+    "notes": "Direct index access forbidden; individual transcript, exact airtime, program title and content not verified. Not counted as authenticated broadcast.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional acquisition lead"
+  },
+  {
+    "id": "I494-009",
+    "event_date": "1997-09-12",
+    "publication_date": "",
+    "source": "ABC News",
+    "kind": "Interview acquisition lead",
+    "title": "Secretary Albright, ABC-TV, Jerusalem",
+    "summary": "State Department historical index lists an interview on this date.",
+    "url": "https://1997-2001.state.gov/regions/nea/nea_speeches.html",
+    "notes": "Direct index access forbidden; individual transcript, exact airtime, program title and content not verified. Not counted as authenticated broadcast.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional acquisition lead"
+  },
+  {
+    "id": "I494-010",
+    "event_date": "1997-09-12",
+    "publication_date": "1997-09-12",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Remarks at the Friends Boys School",
+    "summary": "Albright meets Palestinian students in Ramallah following a meeting with Israeli students.",
+    "url": "https://1997-2001.state.gov/statements/970912a.html",
+    "notes": "Published official transcript excerpt; recording and student identities not independently checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official transcript checked"
+  },
+  {
+    "id": "I494-011",
+    "event_date": "1997-09-12",
+    "publication_date": "1997-09-12",
+    "source": "Independent",
+    "kind": "News article",
+    "title": "Hard decisions needed in Mid-East, says Albright",
+    "summary": "Reporting describes limited results and planned further meetings.",
+    "url": "https://www.the-independent.com/news/world/hard-decisions-needed-in-mideast-says-albright-1238861.html",
+    "notes": "Digital archive; print scan not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher headline and excerpt checked"
   },
   {
     "event_date": "1997-09-13",
@@ -2819,6 +2962,19 @@
     "language": "English",
     "status": "Catalogue excerpt checked",
     "id": "I72-022"
+  },
+  {
+    "id": "I494-012",
+    "event_date": "1997-09-15",
+    "publication_date": "1997-09-16",
+    "source": "AP / Cayman Compass",
+    "kind": "News article",
+    "title": "Albright urges new talks",
+    "summary": "AP reports Albright’s appeal in Beirut for renewed negotiations.",
+    "url": "https://www.caymancompass.com/1997/09/16/albright-urges-new-talks",
+    "notes": "Digitized newspaper archive warns of possible transcription errors; original wire not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed syndicated article checked"
   },
   {
     "id": "I256-005",
