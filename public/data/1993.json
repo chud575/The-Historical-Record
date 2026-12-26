@@ -1170,6 +1170,19 @@
     "status": "Source or indexed text checked; underlying evidence and playback pending"
   },
   {
+    "id": "I477-001",
+    "event_date": "1993-08-15",
+    "publication_date": "1993-08-16",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news",
+    "title": "Palestinian Deportees Accept Israeli Plan for Their Return",
+    "summary": "JTA reported that the remaining deportees accepted a phased return plan on Sunday, August 15.",
+    "url": "https://www.jta.org/archive/palestinian-deportees-accept-israeli-plan-for-their-return",
+    "notes": "Proposed 192 in first group; not actual returns. Publisher headline checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
+  },
+  {
     "id": "R06-045",
     "event_date": "1993-08-19",
     "publication_date": "1993-09-17",
@@ -1558,6 +1571,58 @@
     "notes": "Archive display date September 9; URL September 10; print edition date not independently verified.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I477-002",
+    "event_date": "1993-09-09",
+    "publication_date": "1993-09-10",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news",
+    "title": "181 of the Palestinian Deportees Return After Nine Months of Exile",
+    "summary": "Report records 181 returning on Thursday, September 9; eight of 189 permitted to return reportedly stayed behind.",
+    "url": "https://www.jta.org/archive/181-of-the-palestinian-deportees-return-after-nine-months-of-exile",
+    "notes": "Contemporary report; individual affiliation allegations not independently established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I477-003",
+    "event_date": "1993-09-09",
+    "publication_date": "1993-09-10",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "Digitized contemporary news",
+    "title": "ISRAEL Deportees return",
+    "summary": "AP described the return of nearly 200 Palestinians and their subsequent processing by Israeli authorities.",
+    "url": "https://www.caymancompass.com/1993/09/10/israel-deportees-return",
+    "notes": "Digitized newspaper text; print scan not inspected. Separate reporting from JTA.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I477-004",
+    "event_date": "1993-09-09",
+    "publication_date": "1993-09-10",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary documentary reproduction",
+    "title": "Text of Mutual Recognition Letters",
+    "summary": "Contemporary publication reproduces Arafat and Rabin correspondence; wording variants appear in the letter addressed to Holst.",
+    "url": "https://www.jta.org/archive/text-of-mutual-recognition-letters",
+    "notes": "Compare official reproductions; separate publication from existing timeline documents.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
+  },
+  {
+    "id": "I477-005",
+    "event_date": "1993-09-09",
+    "publication_date": "1993-09-09",
+    "source": "PBS / MacNeil/Lehrer NewsHour",
+    "kind": "Broadcast transcript",
+    "title": "The MacNeil/Lehrer NewsHour",
+    "summary": "News summary, ITN reports, and interviews with Itamar Rabinovich and Nabil Shaath address recognition and implementation.",
+    "url": "https://americanarchive.org/catalog/cpb-aacip-507-ns0ks6jx6z",
+    "notes": "Human-corrected archive transcript; full episode 59:10 per catalogue; audio/video not played.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
   },
   {
     "id": "R06-013",
@@ -2002,6 +2067,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I477-006",
+    "event_date": "1993-09-14",
+    "publication_date": "1993-09-14",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Agreements",
+    "summary": "Vanderbilt segment 595149 describes the Israel–Jordan agenda and diplomatic activity following the Oslo ceremony.",
+    "url": "https://tvnews.library.vanderbilt.edu/programs/595138",
+    "notes": "Indexed programme abstract and item ID checked; not verified on-air headline or playback.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
+  },
+  {
     "id": "I233-006",
     "event_date": "1993-09-15",
     "publication_date": "1993-09-15",
@@ -2013,6 +2091,19 @@
     "notes": "Evening news item 12; indexed excerpt only, editorial topic paraphrase, not on-air headline; playback not checked.",
     "language": "English (published text or translation)",
     "status": "Catalog checked (indexed excerpt)"
+  },
+  {
+    "id": "I477-007",
+    "event_date": "1993-09-15",
+    "publication_date": "1993-09-15",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news",
+    "title": "Israel Frees Some of Deportees Allowed to Return from Lebanon",
+    "summary": "JTA reported 57 of the 181 recent returnees had been released from detention.",
+    "url": "https://www.jta.org/archive/israel-frees-some-of-deportees-allowed-to-return-from-lebanon",
+    "notes": "Reporting date; individual release dates not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
   },
   {
     "id": "I233-007",
@@ -2639,6 +2730,19 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I477-008",
+    "event_date": "1993-12-13",
+    "publication_date": "1993-12-13",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news",
+    "title": "200 Deportees Prepare to Return",
+    "summary": "JTA reported preparations for the remaining group to return later in December.",
+    "url": "https://www.jta.org/archive/200-deportees-prepare-to-return",
+    "notes": "Prospective report, not proof of actual repatriation.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
+  },
+  {
     "id": "I60-017",
     "event_date": "1993-12-14",
     "publication_date": "1993-12-14",
@@ -2663,6 +2767,19 @@
     "notes": "Institutional account; Israeli court text and individual case evidence not independently reviewed.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I477-009",
+    "event_date": "1993-12-15",
+    "publication_date": "1993-12-16",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "Contemporary news",
+    "title": "Remaining Deportees Allowed to Return from South Lebanon",
+    "summary": "JTA reported 197 returned on Wednesday; some chose to remain in Lebanon.",
+    "url": "https://www.jta.org/archive/remaining-deportees-allowed-to-return-from-south-lebanon",
+    "notes": "Count corroborated by Israeli UN letter; individual records not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying evidence audit pending"
   },
   {
     "id": "I60-018",
