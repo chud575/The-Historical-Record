@@ -13,6 +13,19 @@
     "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
   },
   {
+    "id": "I490-006",
+    "event_date": "1997-01-05",
+    "publication_date": "1997-01-06",
+    "source": "Reuters / The Independent",
+    "kind": "News article",
+    "title": "US envoy tries again to seal deal on Hebron",
+    "summary": "Dennis Ross met Arafat to narrow disagreements; representatives reported agreement in principle on expanding the observer mission.",
+    "url": "https://www.the-independent.com/news/world/us-envoy-tries-again-to-seal-deal-on-hebron-1282037.html",
+    "notes": "Publisher digital date Jan 6, meeting described as yesterday; original dispatch and print scan not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
     "id": "R08-015",
     "event_date": "1997-01-05",
     "publication_date": "1997-01-05",
@@ -39,19 +52,6 @@
     "status": "Catalog checked"
   },
   {
-    "id": "I490-006",
-    "event_date": "1997-01-05",
-    "publication_date": "1997-01-06",
-    "source": "Reuters / The Independent",
-    "kind": "News article",
-    "title": "US envoy tries again to seal deal on Hebron",
-    "summary": "Dennis Ross met Arafat to narrow disagreements; representatives reported agreement in principle on expanding the observer mission.",
-    "url": "https://www.the-independent.com/news/world/us-envoy-tries-again-to-seal-deal-on-hebron-1282037.html",
-    "notes": "Publisher digital date Jan 6, meeting described as yesterday; original dispatch and print scan not inspected.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed excerpt checked; underlying audit pending"
-  },
-  {
     "event_date": "1997-01-08",
     "publication_date": "1997-01-31",
     "source": "AFP via UN DPR",
@@ -63,6 +63,19 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I70-001"
+  },
+  {
+    "id": "I490-002",
+    "event_date": "1997-01-14",
+    "publication_date": "1997-01-14",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Talks / Hebron / Chalev Interview",
+    "summary": "Vanderbilt evening-news index identifies a Hebron-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Indexed monthly catalogue, item 2; original on-air wording, individual segment ID and playback unverified. Separate interview on Jan 16 from previously collected general Hebron segment.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
   },
   {
     "event_date": "1997-01-14",
@@ -89,19 +102,6 @@
     "notes": "Vanderbilt evening news item(s) 7; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
     "status": "Catalog checked"
-  },
-  {
-    "id": "I490-002",
-    "event_date": "1997-01-14",
-    "publication_date": "1997-01-14",
-    "source": "CNN",
-    "kind": "Broadcast catalog",
-    "title": "Middle East / Peace Talks / Hebron / Chalev Interview",
-    "summary": "Vanderbilt evening-news index identifies a Hebron-related segment.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
-    "notes": "Indexed monthly catalogue, item 2; original on-air wording, individual segment ID and playback unverified. Separate interview on Jan 16 from previously collected general Hebron segment.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
   },
   {
     "id": "R08-018",
@@ -208,32 +208,6 @@
     "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
   },
   {
-    "id": "R08-021",
-    "event_date": "1997-01-16",
-    "publication_date": "1997-01-16",
-    "source": "ABC News",
-    "kind": "Broadcast catalog",
-    "title": "Hebron developments",
-    "summary": "Archive lists coverage of this topic.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
-    "notes": "Vanderbilt evening news item(s) 14; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
-    "language": "English",
-    "status": "Catalog checked"
-  },
-  {
-    "id": "R08-022",
-    "event_date": "1997-01-16",
-    "publication_date": "1997-01-16",
-    "source": "CNN",
-    "kind": "Broadcast catalog",
-    "title": "Hebron developments",
-    "summary": "Archive lists coverage of this topic.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
-    "notes": "Vanderbilt evening news item(s) 2; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
-    "language": "English",
-    "status": "Catalog checked"
-  },
-  {
     "id": "I490-003",
     "event_date": "1997-01-16",
     "publication_date": "1997-01-16",
@@ -260,17 +234,30 @@
     "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
-    "id": "R08-056",
-    "event_date": "1997-01-17",
-    "publication_date": "1997-01-17",
-    "source": "Israel and PLO",
-    "kind": "Primary document",
-    "title": "Protocol Concerning the Redeployment in Hebron",
-    "summary": "The parties agreed on implementation of redeployment and allocation of responsibilities under the Interim Agreement.",
-    "url": "https://www.un.org/unispal/document/auto-insert-196311/",
-    "notes": "Contemporary document reproduced in digital archive; date refers to the document, not digitization.",
+    "id": "R08-021",
+    "event_date": "1997-01-16",
+    "publication_date": "1997-01-16",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Hebron developments",
+    "summary": "Archive lists coverage of this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Vanderbilt evening news item(s) 14; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
-    "status": "Text checked"
+    "status": "Catalog checked"
+  },
+  {
+    "id": "R08-022",
+    "event_date": "1997-01-16",
+    "publication_date": "1997-01-16",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Hebron developments",
+    "summary": "Archive lists coverage of this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Vanderbilt evening news item(s) 2; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
+    "language": "English",
+    "status": "Catalog checked"
   },
   {
     "id": "I490-008",
@@ -312,6 +299,19 @@
     "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
+    "id": "R08-056",
+    "event_date": "1997-01-17",
+    "publication_date": "1997-01-17",
+    "source": "Israel and PLO",
+    "kind": "Primary document",
+    "title": "Protocol Concerning the Redeployment in Hebron",
+    "summary": "The parties agreed on implementation of redeployment and allocation of responsibilities under the Interim Agreement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196311/",
+    "notes": "Contemporary document reproduced in digital archive; date refers to the document, not digitization.",
+    "language": "English",
+    "status": "Text checked"
+  },
+  {
     "id": "I490-004",
     "event_date": "1997-01-18",
     "publication_date": "1997-01-18",
@@ -338,19 +338,6 @@
     "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
   },
   {
-    "id": "R08-023",
-    "event_date": "1997-01-19",
-    "publication_date": "1997-01-19",
-    "source": "CNN",
-    "kind": "Broadcast catalog",
-    "title": "Hebron developments",
-    "summary": "Archive lists coverage of this topic.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
-    "notes": "Vanderbilt evening news item(s) 7; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
-    "language": "English",
-    "status": "Catalog checked"
-  },
-  {
     "id": "I490-011",
     "event_date": "1997-01-19",
     "publication_date": "2015-07-21",
@@ -362,6 +349,19 @@
     "notes": "Event and upload dates distinguished; edited footage; full playback not audited.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "R08-023",
+    "event_date": "1997-01-19",
+    "publication_date": "1997-01-19",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Hebron developments",
+    "summary": "Archive lists coverage of this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Vanderbilt evening news item(s) 7; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
+    "language": "English",
+    "status": "Catalog checked"
   },
   {
     "id": "I252-002",
@@ -663,19 +663,6 @@
     "id": "I70-014"
   },
   {
-    "event_date": "1997-02-26",
-    "publication_date": "",
-    "source": "UN historical study",
-    "kind": "Retrospective analysis",
-    "title": "Har Homa construction decision",
-    "summary": "The UN historical study dates the Israeli construction approval to February 26.",
-    "url": "https://www.un.org/unispal/document/auto-insert-209471/",
-    "notes": "Later institutional account; original cabinet record outstanding.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I70-008"
-  },
-  {
     "id": "I491-002",
     "event_date": "1997-02-26",
     "publication_date": "1997-02-28",
@@ -713,6 +700,19 @@
     "notes": "Later English compilation; PDF screenshot failed; original Hebrew and signed minutes outstanding.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1997-02-26",
+    "publication_date": "",
+    "source": "UN historical study",
+    "kind": "Retrospective analysis",
+    "title": "Har Homa construction decision",
+    "summary": "The UN historical study dates the Israeli construction approval to February 26.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209471/",
+    "notes": "Later institutional account; original cabinet record outstanding.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I70-008"
   },
   {
     "id": "I252-018",
@@ -936,6 +936,19 @@
     "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I491-010",
+    "event_date": "1997-03-18",
+    "publication_date": "1997-03-19",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "News article",
+    "title": "Israel breaks ground for Jewish neighbourhood",
+    "summary": "AP reports construction starting and Palestinian opposition.",
+    "url": "https://www.caymancompass.com/1997/03/19/israel-breaks-ground-for-jewish-neighbourhood",
+    "notes": "Digitized archive; original print scan not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "1997-03-18",
     "publication_date": "1997-03-18",
     "source": "ABC News",
@@ -988,19 +1001,6 @@
     "status": "Text checked"
   },
   {
-    "id": "I491-010",
-    "event_date": "1997-03-18",
-    "publication_date": "1997-03-19",
-    "source": "Associated Press / Cayman Compass",
-    "kind": "News article",
-    "title": "Israel breaks ground for Jewish neighbourhood",
-    "summary": "AP reports construction starting and Palestinian opposition.",
-    "url": "https://www.caymancompass.com/1997/03/19/israel-breaks-ground-for-jewish-neighbourhood",
-    "notes": "Digitized archive; original print scan not inspected.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I253-002",
     "event_date": "1997-03-21",
     "publication_date": "1997-03-21",
@@ -1014,19 +1014,6 @@
     "status": "Catalogue lead; playback pending"
   },
   {
-    "event_date": "1997-03-21",
-    "publication_date": "1997-03-22",
-    "source": "Reuters via Washington Post",
-    "kind": "Original headline",
-    "title": "U.S. VETOES RESOLUTION ON ISRAEL",
-    "summary": "Reuters reported a second US veto; 13 in favor and Costa Rica abstained.",
-    "url": "https://www.washingtonpost.com/archive/politics/1997/03/22/us-vetoes-resolution-on-israel/9326977f-9c08-4c53-9021-7f491a86e3e8/",
-    "notes": "Publisher archive headline; print scan not inspected. UN Council report corroborates vote.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I70-013"
-  },
-  {
     "id": "I491-011",
     "event_date": "1997-03-21",
     "publication_date": "1997-03-21",
@@ -1038,6 +1025,19 @@
     "notes": "Official draft, not an adopted resolution; separate from previously collected Reuters report.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1997-03-21",
+    "publication_date": "1997-03-22",
+    "source": "Reuters via Washington Post",
+    "kind": "Original headline",
+    "title": "U.S. VETOES RESOLUTION ON ISRAEL",
+    "summary": "Reuters reported a second US veto; 13 in favor and Costa Rica abstained.",
+    "url": "https://www.washingtonpost.com/archive/politics/1997/03/22/us-vetoes-resolution-on-israel/9326977f-9c08-4c53-9021-7f491a86e3e8/",
+    "notes": "Publisher archive headline; print scan not inspected. UN Council report corroborates vote.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I70-013"
   },
   {
     "event_date": "1997-03-22",
@@ -1170,6 +1170,58 @@
     "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
   },
   {
+    "id": "I492-001",
+    "event_date": "1997-04-01",
+    "publication_date": "1997-04-01",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Clinton-Hussein Meeting",
+    "summary": "Evening-news catalogue lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+    "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I492-002",
+    "event_date": "1997-04-01",
+    "publication_date": "1997-04-01",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Unrest / Suicide Bombers",
+    "summary": "Evening-news catalogue lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+    "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I492-003",
+    "event_date": "1997-04-01",
+    "publication_date": "1997-04-01",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Violence",
+    "summary": "Evening-news catalogue lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+    "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I492-004",
+    "event_date": "1997-04-01",
+    "publication_date": "1997-04-01",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Unrest / Suicide Bombers",
+    "summary": "Evening-news catalogue lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+    "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
     "id": "I253-015",
     "event_date": "1997-04-02",
     "publication_date": "1997-04",
@@ -1207,6 +1259,32 @@
     "language": "English",
     "status": "Catalogue excerpt checked",
     "id": "I71-014"
+  },
+  {
+    "id": "I492-005",
+    "event_date": "1997-04-07",
+    "publication_date": "1997-04-07",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Clinton-Netanyahu Relationship",
+    "summary": "Evening-news catalogue lists a separate segment from the meeting assessment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-4",
+    "notes": "Indexed Vanderbilt evening-news label; not an authenticated on-air headline. Individual clip and playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
+    "id": "I492-006",
+    "event_date": "1997-04-07",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Edited footage catalogue",
+    "title": "USA: ISRAELI PM BENJAMIN NETANYAHU SPEAKS TO JEWISH GROUPS",
+    "summary": "Archived description attributes comments opposing attacks on civilians and defending Har Homa construction to Netanyahu.",
+    "url": "https://www.youtube.com/watch?v=FRHVW1dpT5U",
+    "notes": "Original speech and complete playback not checked. AP licensing applies.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue and soundbite text checked"
   },
   {
     "event_date": "1997-04-07",
@@ -1365,6 +1443,32 @@
     "id": "I71-003"
   },
   {
+    "id": "I492-007",
+    "event_date": "1997-04-25",
+    "publication_date": "1997-04-25",
+    "source": "UN Digital Library",
+    "kind": "Voting record",
+    "title": "ES-10/2 recorded vote",
+    "summary": "Official roll-call metadata records 134 yes, 3 no, 11 abstentions and 37 non-voting members out of 185.",
+    "url": "https://digitallibrary.un.org/record/284784",
+    "notes": "Distinct roll-call source supplementing inherited resolution entry R08-058. Press release corroborates vote totals.",
+    "language": "English (publisher text or translation)",
+    "status": "Official vote metadata checked"
+  },
+  {
+    "id": "I492-008",
+    "event_date": "1997-04-25",
+    "publication_date": "1997-04-25",
+    "source": "United Nations",
+    "kind": "Official press release",
+    "title": "GA/9238 — Emergency Special Session of General Assembly demands cessation of settlement construction",
+    "summary": "Contemporary press release identifies the opposing states as Israel, United States and Federated States of Micronesia.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-214096",
+    "notes": "Descriptive title; official summary, not independent legal adjudication.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official text checked"
+  },
+  {
     "event_date": "1997-04-25",
     "publication_date": "1997-04-25",
     "source": "United Nations",
@@ -1521,6 +1625,19 @@
     "status": "Catalogue lead; playback pending"
   },
   {
+    "id": "I254-009",
+    "event_date": "1997-05-21",
+    "publication_date": "1997-05-21",
+    "source": "Amnesty International",
+    "kind": "Human rights alert",
+    "title": "Amnesty raises concern over suspected land-sale reprisals",
+    "summary": "Amnesty records killings and a disappearance after the ministerial announcement, noting security service denials.",
+    "url": "https://www.amnesty.org/en/documents/mde15/024/1997/en/",
+    "notes": "Responsibility not independently established; separate index lists May 22: https://www.amnesty.org/ar/wp-content/uploads/2021/06/doc340061997en.pdf#page=22.",
+    "language": "English",
+    "status": "Contemporary NGO alert; allegations and denials distinguished"
+  },
+  {
     "event_date": "1997-05-21",
     "publication_date": "1997-05-21",
     "source": "ABC News",
@@ -1545,19 +1662,6 @@
     "language": "English",
     "status": "Catalogue excerpt checked",
     "id": "I71-021"
-  },
-  {
-    "id": "I254-009",
-    "event_date": "1997-05-21",
-    "publication_date": "1997-05-21",
-    "source": "Amnesty International",
-    "kind": "Human rights alert",
-    "title": "Amnesty raises concern over suspected land-sale reprisals",
-    "summary": "Amnesty records killings and a disappearance after the ministerial announcement, noting security service denials.",
-    "url": "https://www.amnesty.org/en/documents/mde15/024/1997/en/",
-    "notes": "Responsibility not independently established; separate index lists May 22: https://www.amnesty.org/ar/wp-content/uploads/2021/06/doc340061997en.pdf#page=22.",
-    "language": "English",
-    "status": "Contemporary NGO alert; allegations and denials distinguished"
   },
   {
     "event_date": "1997-05-27",
@@ -1898,6 +2002,19 @@
     "id": "I71-023"
   },
   {
+    "id": "I255-009",
+    "event_date": "1997-07-29",
+    "publication_date": "1997-07-29",
+    "source": "White House",
+    "kind": "Official statement",
+    "title": "Ross Trip Announcement",
+    "summary": "White House announces proposed regional visit to convey US ideas.",
+    "url": "https://clintonwhitehouse6.archives.gov/1997/07/1997-07-29-press-secretary-statement-on-dennis-ross-trip-to-middle-east.html",
+    "notes": "Announcement is not proof of travel or outcome.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
+  },
+  {
     "event_date": "1997-07-29",
     "publication_date": "1997-07-29",
     "source": "CNN",
@@ -1922,19 +2039,6 @@
     "language": "English",
     "status": "Catalogue excerpt checked",
     "id": "I71-025"
-  },
-  {
-    "id": "I255-009",
-    "event_date": "1997-07-29",
-    "publication_date": "1997-07-29",
-    "source": "White House",
-    "kind": "Official statement",
-    "title": "Ross Trip Announcement",
-    "summary": "White House announces proposed regional visit to convey US ideas.",
-    "url": "https://clintonwhitehouse6.archives.gov/1997/07/1997-07-29-press-secretary-statement-on-dennis-ross-trip-to-middle-east.html",
-    "notes": "Announcement is not proof of travel or outcome.",
-    "language": "English (published text or translation)",
-    "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
   },
   {
     "event_date": "1997-07-30",
@@ -2080,19 +2184,6 @@
     "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
   },
   {
-    "event_date": "1997-08-06",
-    "publication_date": "1997-08-06",
-    "source": "US State Department",
-    "kind": "Primary document",
-    "title": "Albright remarks at the National Press Club",
-    "summary": "Outlined US principles for renewed direct negotiations, emphasizing mutual security and Palestinian political rights.",
-    "url": "https://1997-2001.state.gov/statements/970806.html",
-    "notes": "Indexed text checked; direct access or full-text audit incomplete. Statement is not evidence of implementation.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I72-001"
-  },
-  {
     "id": "I255-016",
     "event_date": "1997-08-06",
     "publication_date": "1997-08-06",
@@ -2132,6 +2223,19 @@
     "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
   },
   {
+    "event_date": "1997-08-06",
+    "publication_date": "1997-08-06",
+    "source": "US State Department",
+    "kind": "Primary document",
+    "title": "Albright remarks at the National Press Club",
+    "summary": "Outlined US principles for renewed direct negotiations, emphasizing mutual security and Palestinian political rights.",
+    "url": "https://1997-2001.state.gov/statements/970806.html",
+    "notes": "Indexed text checked; direct access or full-text audit incomplete. Statement is not evidence of implementation.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I72-001"
+  },
+  {
     "id": "I255-018",
     "event_date": "1997-08-08",
     "publication_date": "1997-08-08",
@@ -2143,19 +2247,6 @@
     "notes": "Catalogue label, not authenticated on-air headline. Playback and exact duration not checked; repeated same-topic slots grouped.",
     "language": "English (published text or translation)",
     "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
-  },
-  {
-    "event_date": "1997-08-09",
-    "publication_date": "1997-08-31",
-    "source": "AFP / Reuters via UN DPR",
-    "kind": "Press digest",
-    "title": "Dennis Ross arrives in Israel",
-    "summary": "American envoy sought to restore bilateral security cooperation.",
-    "url": "https://www.un.org/unispal/document/auto-insert-185939/",
-    "notes": "Secondary media-monitoring reproduction; original wire dispatch and underlying documents outstanding.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I72-002"
   },
   {
     "id": "I255-019",
@@ -2184,6 +2275,19 @@
     "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
   },
   {
+    "event_date": "1997-08-09",
+    "publication_date": "1997-08-31",
+    "source": "AFP / Reuters via UN DPR",
+    "kind": "Press digest",
+    "title": "Dennis Ross arrives in Israel",
+    "summary": "American envoy sought to restore bilateral security cooperation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185939/",
+    "notes": "Secondary media-monitoring reproduction; original wire dispatch and underlying documents outstanding.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I72-002"
+  },
+  {
     "id": "I255-021",
     "event_date": "1997-08-10",
     "publication_date": "1997-08-10",
@@ -2206,6 +2310,32 @@
     "summary": "Netanyahu defends closure policy and calls for Palestinian security action.",
     "url": "https://www.youtube.com/watch?v=aS7ffMSZayc",
     "notes": "Footage date Aug 11, description header Aug 12; edited recording; playback unverified.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I255-022",
+    "event_date": "1997-08-12",
+    "publication_date": "1997-08-12",
+    "source": "CBS News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Process",
+    "summary": "Indexed Vanderbilt evening-news listing identifies this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-8",
+    "notes": "Catalogue label, not authenticated on-air headline. Playback and exact duration not checked; repeated same-topic slots grouped.",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I255-025",
+    "event_date": "1997-08-12",
+    "publication_date": "1997-08-13",
+    "source": "Washington Post",
+    "kind": "Contemporary reporting",
+    "title": "ISRAEL, PALESTINIANS UNDERTAKE RENEWAL OF SECURITY CONTACTS",
+    "summary": "Ross reports renewed coordination; Palestinian officials seek political progress and lifting of sanctions.",
+    "url": "https://www.washingtonpost.com/archive/politics/1997/08/13/israel-palestinians-undertake-renewal-of-security-contacts/0ea9c662-155e-4c0c-b158-43f8159ad7dc/",
+    "notes": "Digital archive publication Aug 13; event Aug 12; attribution not independent audit.",
     "language": "English (published text or translation)",
     "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
   },
@@ -2234,32 +2364,6 @@
     "language": "English",
     "status": "Catalogue excerpt checked",
     "id": "I72-004"
-  },
-  {
-    "id": "I255-022",
-    "event_date": "1997-08-12",
-    "publication_date": "1997-08-12",
-    "source": "CBS News",
-    "kind": "Broadcast catalogue",
-    "title": "Middle East / Peace Process",
-    "summary": "Indexed Vanderbilt evening-news listing identifies this topic.",
-    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-8",
-    "notes": "Catalogue label, not authenticated on-air headline. Playback and exact duration not checked; repeated same-topic slots grouped.",
-    "language": "English (published text or translation)",
-    "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
-  },
-  {
-    "id": "I255-025",
-    "event_date": "1997-08-12",
-    "publication_date": "1997-08-13",
-    "source": "Washington Post",
-    "kind": "Contemporary reporting",
-    "title": "ISRAEL, PALESTINIANS UNDERTAKE RENEWAL OF SECURITY CONTACTS",
-    "summary": "Ross reports renewed coordination; Palestinian officials seek political progress and lifting of sanctions.",
-    "url": "https://www.washingtonpost.com/archive/politics/1997/08/13/israel-palestinians-undertake-renewal-of-security-contacts/0ea9c662-155e-4c0c-b158-43f8159ad7dc/",
-    "notes": "Digital archive publication Aug 13; event Aug 12; attribution not independent audit.",
-    "language": "English (published text or translation)",
-    "status": "Source text or indexed catalogue excerpt checked; underlying audit pending"
   },
   {
     "event_date": "1997-08-13",
@@ -2600,19 +2704,6 @@
     "status": "Indexed broadcast catalogue excerpt checked; playback pending"
   },
   {
-    "event_date": "1997-09-29",
-    "publication_date": "1997-09-29",
-    "source": "US State Department",
-    "kind": "Primary document",
-    "title": "Albright announces agreement to resume interim committees",
-    "summary": "Announced a four-part negotiating agenda and a planned October 6 joint liaison meeting.",
-    "url": "https://1997-2001.state.gov/statements/970929.html",
-    "notes": "Indexed text checked; direct access or full-text audit incomplete. Statement is not evidence of implementation.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I72-023"
-  },
-  {
     "id": "I256-006",
     "event_date": "1997-09-29",
     "publication_date": "1997-09-29",
@@ -2637,6 +2728,19 @@
     "notes": "Editorial paraphrase of indexed catalogue label, not an on-air headline. Broadcast date is catalogue date; playback and detailed segment contents not verified.",
     "language": "English (published text or translation)",
     "status": "Indexed broadcast catalogue excerpt checked; playback pending"
+  },
+  {
+    "event_date": "1997-09-29",
+    "publication_date": "1997-09-29",
+    "source": "US State Department",
+    "kind": "Primary document",
+    "title": "Albright announces agreement to resume interim committees",
+    "summary": "Announced a four-part negotiating agenda and a planned October 6 joint liaison meeting.",
+    "url": "https://1997-2001.state.gov/statements/970929.html",
+    "notes": "Indexed text checked; direct access or full-text audit incomplete. Statement is not evidence of implementation.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I72-023"
   },
   {
     "event_date": "1997-09-30",
@@ -2730,19 +2834,6 @@
     "status": "Indexed broadcast catalogue excerpt checked; playback pending"
   },
   {
-    "event_date": "1997-10-06",
-    "publication_date": "1998-01",
-    "source": "UN DPR",
-    "kind": "Primary document",
-    "title": "Levy and Abbas remarks on resumed talks",
-    "summary": "UN compilation lists joint opening remarks in Jerusalem.",
-    "url": "https://www.un.org/unispal/document/auto-insert-193564/",
-    "notes": "Contemporary compilation issued January 1998; original recordings and complete independent implementation audit pending.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I72-025"
-  },
-  {
     "id": "I256-013",
     "event_date": "1997-10-06",
     "publication_date": "1997-10-06",
@@ -2806,6 +2897,19 @@
     "notes": "Attributed press digest account; underlying wire reports and official instruments not independently recovered. Date is digest entry date.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1997-10-06",
+    "publication_date": "1998-01",
+    "source": "UN DPR",
+    "kind": "Primary document",
+    "title": "Levy and Abbas remarks on resumed talks",
+    "summary": "UN compilation lists joint opening remarks in Jerusalem.",
+    "url": "https://www.un.org/unispal/document/auto-insert-193564/",
+    "notes": "Contemporary compilation issued January 1998; original recordings and complete independent implementation audit pending.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I72-025"
   },
   {
     "id": "I256-017",
@@ -3133,19 +3237,6 @@
     "id": "I72-030"
   },
   {
-    "event_date": "1997-12-06",
-    "publication_date": "1997-12-06",
-    "source": "US State Department",
-    "kind": "Primary document",
-    "title": "Albright and Arafat joint press availability in Geneva",
-    "summary": "Albright described discussions on the four-part agenda and plans for another meeting.",
-    "url": "https://1997-2001.state.gov/statements/971206.html",
-    "notes": "Indexed text checked; direct access or full-text audit incomplete. Statement is not evidence of implementation.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I72-031"
-  },
-  {
     "id": "I257-008",
     "event_date": "1997-12-06",
     "publication_date": "2015-07-21",
@@ -3157,6 +3248,19 @@
     "notes": "Event dated in description; upload 2015; playback, duration and completeness unverified.",
     "language": "English (published text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1997-12-06",
+    "publication_date": "1997-12-06",
+    "source": "US State Department",
+    "kind": "Primary document",
+    "title": "Albright and Arafat joint press availability in Geneva",
+    "summary": "Albright described discussions on the four-part agenda and plans for another meeting.",
+    "url": "https://1997-2001.state.gov/statements/971206.html",
+    "notes": "Indexed text checked; direct access or full-text audit incomplete. Statement is not evidence of implementation.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I72-031"
   },
   {
     "id": "I257-009",
@@ -3250,19 +3354,6 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
-    "event_date": "1997-12-31",
-    "publication_date": "1997-12-31",
-    "source": "Reuters via UN DPR",
-    "kind": "Press digest",
-    "title": "Opening to Palestinian farm products announced",
-    "summary": "Digest reports Israeli ministry announcement of agricultural access from January 1, 1998; actual implementation unverified.",
-    "url": "https://www.un.org/unispal/document/auto-insert-209834/",
-    "notes": "Secondary reproduction; original dispatch and implementing regulations outstanding.",
-    "language": "English (source text or translation)",
-    "status": "Indexed source text/metadata checked; underlying audit pending",
-    "id": "I72-032"
-  },
-  {
     "id": "I257-016",
     "event_date": "1997-12-31",
     "publication_date": "1997-12-31",
@@ -3274,5 +3365,18 @@
     "notes": "Editorial title; UN DPR secondary monitoring excerpt, original dispatch not recovered.",
     "language": "English (published text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1997-12-31",
+    "publication_date": "1997-12-31",
+    "source": "Reuters via UN DPR",
+    "kind": "Press digest",
+    "title": "Opening to Palestinian farm products announced",
+    "summary": "Digest reports Israeli ministry announcement of agricultural access from January 1, 1998; actual implementation unverified.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209834/",
+    "notes": "Secondary reproduction; original dispatch and implementing regulations outstanding.",
+    "language": "English (source text or translation)",
+    "status": "Indexed source text/metadata checked; underlying audit pending",
+    "id": "I72-032"
   }
 ]
