@@ -1235,6 +1235,19 @@
     "status": "Secondary digest checked; original source pending"
   },
   {
+    "id": "I479-001",
+    "event_date": "1994-06-28",
+    "publication_date": "1994-06-29",
+    "source": "JTA",
+    "kind": "News article",
+    "title": "Rabin, Peres and Arafat to Meet; then Arafat Will Fix Date for Visit",
+    "summary": "JTA reports resumption of formal talks on implementation and extending autonomy, with a Paris summit planned.",
+    "url": "https://www.jta.org/archive/rabin-peres-and-arafat-to-meet-then-arafat-will-fix-date-for-visit",
+    "notes": "Published headline; reported Tuesday meeting, not independently verified.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Published text or digest checked; underlying audit pending"
+  },
+  {
     "id": "I237-014",
     "event_date": "1994-06-30",
     "publication_date": "1994-06-30",
@@ -1246,6 +1259,19 @@
     "notes": "Presidential certification is an official decision, not an independent compliance finding or proof of payment.",
     "language": "English (published text or translation)",
     "status": "Source text checked"
+  },
+  {
+    "id": "I479-002",
+    "event_date": "1994-06-30",
+    "publication_date": "1994-07-01",
+    "source": "JTA",
+    "kind": "News article",
+    "title": "On Eve of Arafat’s Visit to Gaza, Rabin Accuses Right of Overthrow Plot",
+    "summary": "Rabin alleged that political opponents were planning disruptive demonstrations.",
+    "url": "https://www.jta.org/archive/on-eve-of-arafats-visit-to-gaza-rabin-accuses-right-of-overthrow-plot",
+    "notes": "Allegation attributed to Rabin, not established fact; date inferred from reporting on eve of July 1.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Published text or digest checked; underlying audit pending"
   },
   {
     "id": "R07-011",
@@ -1326,6 +1352,32 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I479-003",
+    "event_date": "1994-07-03",
+    "publication_date": "1994-07-03",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Gaza Strip / Arafat’s Return",
+    "summary": "NBC evening bulletin includes a segment on Arafat’s return.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-7",
+    "notes": "Indexed catalogue label; not authenticated on-air wording or playback.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I479-004",
+    "event_date": "1994-07-04",
+    "publication_date": "1994-07-04",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Gaza Strip / Arafat’s Return",
+    "summary": "NBC evening bulletin includes a further segment on Arafat’s return.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-7",
+    "notes": "Indexed catalogue label; direct index opening failed.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
     "id": "R07-016",
     "event_date": "1994-07-05",
     "publication_date": "1994-07-05",
@@ -1337,6 +1389,19 @@
     "notes": "Vanderbilt evening news item 6; editorial topic paraphrase, not on-air wording. Playback not checked.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I479-005",
+    "event_date": "1994-07-05",
+    "publication_date": "1994-07-06",
+    "source": "Christian Science Monitor",
+    "kind": "News article",
+    "title": "Arafat Tries to Rev Up the Machinery Of Government During Visit to Jericho",
+    "summary": "Contemporary report describes Arafat swearing in members of the autonomous authority in Jericho and a government meeting.",
+    "url": "https://www.csmonitor.com/layout/set/amphtml/1994/0706/06013.html",
+    "notes": "Publisher display headline; PLO explanation for low turnout is attributed, not independently proved.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Published text or digest checked; underlying audit pending"
   },
   {
     "id": "R07-017",
@@ -1352,6 +1417,19 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I479-006",
+    "event_date": "1994-07-06",
+    "publication_date": "",
+    "source": "Reuters via UN DPR",
+    "kind": "Press digest",
+    "title": "Paris talks on extension of self-rule",
+    "summary": "UN digest attributes to Reuters reporting of talks on further West Bank autonomy, refugees and prisoners.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-195356",
+    "notes": "Editorial label; original dispatch and publication date not retrieved. Digest gives inconsistent prisoner totals; no number asserted.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Published text or digest checked; underlying audit pending"
+  },
+  {
     "id": "I238-009",
     "event_date": "1994-07-07",
     "publication_date": "",
@@ -1363,6 +1441,19 @@
     "notes": "Digest-entry date; original wire dispatch and publication date not recovered.",
     "language": "English (published text or catalogue)",
     "status": "UN digest text checked; underlying dispatch pending"
+  },
+  {
+    "id": "I479-007",
+    "event_date": "1994-07-09",
+    "publication_date": "1994-07-09",
+    "source": "UPI",
+    "kind": "News article",
+    "title": "Arafat travels to Saudi Arabia",
+    "summary": "UPI reports Arafat traveling to Riyadh and describes efforts to obtain donor disbursements.",
+    "url": "https://www.upi.com/Archives/1994/07/09/Arafat-travels-to-Saudi-Arabia/8244773726400/",
+    "notes": "Publisher archive headline; announced meeting not independently confirmed.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Published text or digest checked; underlying audit pending"
   },
   {
     "id": "I238-010",
@@ -1482,6 +1573,19 @@
     "status": "UN digest text checked; underlying dispatch pending"
   },
   {
+    "id": "I479-008",
+    "event_date": "1994-07-23",
+    "publication_date": "",
+    "source": "Reuters via UN DPR",
+    "kind": "Press digest",
+    "title": "Palestinian Authority endorses operational plan",
+    "summary": "UN digest attributes to Reuters a report of approval of departmental work plans through year end.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-195356",
+    "notes": "Editorial label; original plan and wire dispatch not retrieved. Planned work is not proof of implementation.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Published text or digest checked; underlying audit pending"
+  },
+  {
     "id": "I238-006",
     "event_date": "1994-07-24",
     "publication_date": "1994-07-24",
@@ -1506,6 +1610,19 @@
     "notes": "Indexed catalogue label; on-air wording, individual segment link and playback unverified.",
     "language": "English (published text or catalogue)",
     "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I479-009",
+    "event_date": "1994-07-24",
+    "publication_date": "",
+    "source": "Reuters via UN DPR",
+    "kind": "Press digest",
+    "title": "Israeli and Palestinian finance officials meet in Jericho",
+    "summary": "UN digest reports a meeting between Abraham Shohat and Ahmed Korei and an announced customs revenue transfer.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-195356",
+    "notes": "Editorial label; transfer announcement not proof of receipt; original dispatch not retrieved.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Published text or digest checked; underlying audit pending"
   },
   {
     "id": "I238-007",
