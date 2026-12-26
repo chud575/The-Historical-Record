@@ -1,5 +1,18 @@
 [
   {
+    "id": "I490-001",
+    "event_date": "1997-01-01",
+    "publication_date": "1997-01-01",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Hebron Talks / Shooting Incident",
+    "summary": "Vanderbilt evening-news index identifies a Hebron-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Indexed monthly catalogue, item 2; original on-air wording, individual segment ID and playback unverified. Separate interview on Jan 16 from previously collected general Hebron segment.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
+  },
+  {
     "id": "R08-015",
     "event_date": "1997-01-05",
     "publication_date": "1997-01-05",
@@ -24,6 +37,19 @@
     "notes": "Vanderbilt evening news item(s) 14; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I490-006",
+    "event_date": "1997-01-05",
+    "publication_date": "1997-01-06",
+    "source": "Reuters / The Independent",
+    "kind": "News article",
+    "title": "US envoy tries again to seal deal on Hebron",
+    "summary": "Dennis Ross met Arafat to narrow disagreements; representatives reported agreement in principle on expanding the observer mission.",
+    "url": "https://www.the-independent.com/news/world/us-envoy-tries-again-to-seal-deal-on-hebron-1282037.html",
+    "notes": "Publisher digital date Jan 6, meeting described as yesterday; original dispatch and print scan not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
     "event_date": "1997-01-08",
@@ -63,6 +89,19 @@
     "notes": "Vanderbilt evening news item(s) 7; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I490-002",
+    "event_date": "1997-01-14",
+    "publication_date": "1997-01-14",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Talks / Hebron / Chalev Interview",
+    "summary": "Vanderbilt evening-news index identifies a Hebron-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Indexed monthly catalogue, item 2; original on-air wording, individual segment ID and playback unverified. Separate interview on Jan 16 from previously collected general Hebron segment.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
   },
   {
     "id": "R08-018",
@@ -195,6 +234,32 @@
     "status": "Catalog checked"
   },
   {
+    "id": "I490-003",
+    "event_date": "1997-01-16",
+    "publication_date": "1997-01-16",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Hebron / Netanyahu Interview",
+    "summary": "Vanderbilt evening-news index identifies a Hebron-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Indexed monthly catalogue, item 29; original on-air wording, individual segment ID and playback unverified. Separate interview on Jan 16 from previously collected general Hebron segment.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
+  },
+  {
+    "id": "I490-007",
+    "event_date": "1997-01-16",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival video catalogue",
+    "title": "WEST BANK: HEBRON: ISRAELI FLAGS & CHECKPOINTS DISMANTLED UPDATE",
+    "summary": "Archival description documents preparations for the handover and the separate approval processes.",
+    "url": "https://www.youtube.com/watch?v=G5Yn75lNifQ",
+    "notes": "Event and upload dates distinguished; video not played; edited news footage.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
     "id": "R08-056",
     "event_date": "1997-01-17",
     "publication_date": "1997-01-17",
@@ -208,6 +273,71 @@
     "status": "Text checked"
   },
   {
+    "id": "I490-008",
+    "event_date": "1997-01-17",
+    "publication_date": "1997-01-17",
+    "source": "Inter Press Service",
+    "kind": "News article",
+    "title": "PALESTINE: For Some Palestinians Hebron’s Freedom Is Short Lived",
+    "summary": "Deborah Horan reports celebrations at transferred sites alongside continuing uncertainty for residents of H2.",
+    "url": "https://www.ipsnews.net/1997/01/palestine-for-some-palestinians-hebrons-freedom-is-short-lived/",
+    "notes": "Indexed article excerpt; direct retrieval failed. Attributed reporting, not comprehensive civilian survey.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I490-009",
+    "event_date": "1997-01-17",
+    "publication_date": "1997-01-18",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Palestinians' joy fades after Hebron morning of optimism",
+    "summary": "David Horovitz reports that practical handover preceded the formal signing ceremony on the same date.",
+    "url": "https://www.irishtimes.com/news/palestinians-joy-fades-after-hebron-morning-of-optimism-1.23153",
+    "notes": "Publisher digital text excerpt; original print scan not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I490-010",
+    "event_date": "1997-01-17",
+    "publication_date": "1997-01-18",
+    "source": "The Independent",
+    "kind": "News article",
+    "title": "Palestinians await fruits of Hebron deal",
+    "summary": "Patrick Cockburn reports a curfew in the part remaining under Israeli control and interviews a local shopkeeper.",
+    "url": "https://www.independent.co.uk/news/world/palestinians-await-fruits-of-hebron-deal-1283703.html",
+    "notes": "Attribution to contemporary correspondent; independent incident corroboration pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
+  },
+  {
+    "id": "I490-004",
+    "event_date": "1997-01-18",
+    "publication_date": "1997-01-18",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Hebron",
+    "summary": "Vanderbilt evening-news index identifies a Hebron-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Indexed monthly catalogue, item 8; original on-air wording, individual segment ID and playback unverified. Separate interview on Jan 16 from previously collected general Hebron segment.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
+  },
+  {
+    "id": "I490-005",
+    "event_date": "1997-01-18",
+    "publication_date": "1997-01-18",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Process / Hebron",
+    "summary": "Vanderbilt evening-news index identifies a Hebron-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-1",
+    "notes": "Indexed monthly catalogue, item 14; original on-air wording, individual segment ID and playback unverified. Separate interview on Jan 16 from previously collected general Hebron segment.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; direct index retrieval failed"
+  },
+  {
     "id": "R08-023",
     "event_date": "1997-01-19",
     "publication_date": "1997-01-19",
@@ -219,6 +349,19 @@
     "notes": "Vanderbilt evening news item(s) 7; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I490-011",
+    "event_date": "1997-01-19",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival video catalogue",
+    "title": "West Bank - Arafat arrives in Hebron",
+    "summary": "Catalogue documents Arafat’s visit, public address, and Saeb Erekat’s comments about future negotiations.",
+    "url": "https://www.youtube.com/watch?v=YKut0Q4PBo0",
+    "notes": "Event and upload dates distinguished; edited footage; full playback not audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying audit pending"
   },
   {
     "id": "I252-002",
