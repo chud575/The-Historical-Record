@@ -624,6 +624,19 @@
     "status": "Published text or indexed excerpt checked; underlying claims not independently audited"
   },
   {
+    "id": "I491-001",
+    "event_date": "1997-02-24",
+    "publication_date": "1997-02-24",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Primary document",
+    "title": "Building in Jerusalem - Background",
+    "summary": "Government describes housing plans and reported appropriation of 1,400 dunams from Jewish owners and 450 from Arab owners.",
+    "url": "https://www.gov.il/en/pages/building-in-jerusalem-background",
+    "notes": "Official position; cadastral records and court judgment not independently retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I252-012",
     "event_date": "1997-02-25",
     "publication_date": "1997-02-25",
@@ -663,6 +676,45 @@
     "id": "I70-008"
   },
   {
+    "id": "I491-002",
+    "event_date": "1997-02-26",
+    "publication_date": "1997-02-28",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "News article",
+    "title": "Israel approves controversial Jewish housing project",
+    "summary": "AP reports approval of the 6,500-home project and international criticism.",
+    "url": "https://www.caymancompass.com/1997/02/28/israel-approves-controversial-jewish-housing-project",
+    "notes": "Digitized print archive; original scan not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I491-003",
+    "event_date": "1997-02-26",
+    "publication_date": "1997-02-27",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Palestinian, EU anger at planned Jewish settlement",
+    "summary": "Reports initial approval of 2,456 units and competing positions on Jerusalem.",
+    "url": "https://www.irishtimes.com/news/palestinian-eu-anger-at-planned-jewish-settlement-1.47173",
+    "notes": "Publisher archive; 2,456 differs from rounded official 2,500.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I491-004",
+    "event_date": "1997-02-26",
+    "publication_date": "2007-01",
+    "source": "Israeli ministerial committee / PASSIA",
+    "kind": "Document reproduction",
+    "title": "Communiqué of the Ministerial Committee on Jerusalem Affairs",
+    "summary": "Reproduced decision approves about 6,500 units, 2,500 initially, and about 3,000 units in ten Arab neighbourhoods.",
+    "url": "https://yplus.ps/wp-content/uploads/2021/01/PASSIA-Documents-on-Jerusalem.pdf#page=735",
+    "notes": "Later English compilation; PDF screenshot failed; original Hebrew and signed minutes outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I252-018",
     "event_date": "1997-02-27",
     "publication_date": "1997-02-27",
@@ -689,6 +741,45 @@
     "id": "I70-009"
   },
   {
+    "id": "I491-005",
+    "event_date": "1997-03-03",
+    "publication_date": "1997-03-03",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Arafat Visit / East Jerusalem Housing Construction / Shaath Interview",
+    "summary": "Catalogue identifies a segment and interview.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-3",
+    "notes": "Item 3; indexed excerpt only; original on-air title and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback unverified"
+  },
+  {
+    "id": "I491-006",
+    "event_date": "1997-03-03",
+    "publication_date": "1997-03-03",
+    "source": "US Public Papers / American Presidency Project",
+    "kind": "Primary document",
+    "title": "Remarks Prior to Discussions With Chairman Yasser Arafat of the Palestinian Authority and an Exchange With Reporters",
+    "summary": "Clinton criticizes the housing decision; Arafat alleges harm to Jerusalem and Bethlehem.",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-prior-discussions-with-chairman-yasser-arafat-the-palestinian-authority-and-4",
+    "notes": "Transcript note says tape unavailable for verification; AP edited footage catalogue corroborates the exchange.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I491-007",
+    "event_date": "1997-03-04",
+    "publication_date": "1997-03-04",
+    "source": "UN Secretary-General",
+    "kind": "Official statement",
+    "title": "Secretary-General concerned by Israel's decision to begin construction at Har Homa",
+    "summary": "Annan expresses concern regarding the effect on final-status negotiations.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-212820",
+    "notes": "Document SG/SM/6174; official text.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "1997-03-05",
     "publication_date": "1997-03-05",
     "source": "UN Security Council",
@@ -713,6 +804,19 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I70-011"
+  },
+  {
+    "id": "I491-008",
+    "event_date": "1997-03-08",
+    "publication_date": "1997-03-08",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / East Jerusalem Housing / Israeli Rule",
+    "summary": "Catalogue identifies a segment on housing and Israeli rule.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1997-3",
+    "notes": "Item 7; indexed excerpt only; playback and on-air title unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback unverified"
   },
   {
     "id": "I253-001",
@@ -819,6 +923,19 @@
     "id": "I70-018"
   },
   {
+    "id": "I491-009",
+    "event_date": "1997-03-17",
+    "publication_date": "2026-02-18",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Israel - Steps made to continue peace talks",
+    "summary": "Edited archive describes contacts between negotiators amid the housing dispute.",
+    "url": "https://www.youtube.com/watch?v=aX-TRKOTZuQ",
+    "notes": "Event and upload dates distinct; catalogue shot list only.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "1997-03-18",
     "publication_date": "1997-03-18",
     "source": "ABC News",
@@ -871,6 +988,19 @@
     "status": "Text checked"
   },
   {
+    "id": "I491-010",
+    "event_date": "1997-03-18",
+    "publication_date": "1997-03-19",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "News article",
+    "title": "Israel breaks ground for Jewish neighbourhood",
+    "summary": "AP reports construction starting and Palestinian opposition.",
+    "url": "https://www.caymancompass.com/1997/03/19/israel-breaks-ground-for-jewish-neighbourhood",
+    "notes": "Digitized archive; original print scan not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I253-002",
     "event_date": "1997-03-21",
     "publication_date": "1997-03-21",
@@ -895,6 +1025,19 @@
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending",
     "id": "I70-013"
+  },
+  {
+    "id": "I491-011",
+    "event_date": "1997-03-21",
+    "publication_date": "1997-03-21",
+    "source": "UN Security Council",
+    "kind": "Vetoed draft resolution",
+    "title": "Egypt and Qatar: draft resolution S/1997/241",
+    "summary": "Draft demanding a halt to settlement construction was vetoed by the US: 13 in favour, 1 against, 1 abstention.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-176316",
+    "notes": "Official draft, not an adopted resolution; separate from previously collected Reuters report.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "1997-03-22",
