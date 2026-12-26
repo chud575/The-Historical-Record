@@ -1846,6 +1846,32 @@
     "status": "UN digest text checked; underlying dispatch pending"
   },
   {
+    "id": "I481-001",
+    "event_date": "1994-07-29",
+    "publication_date": "1994-07-29",
+    "source": "PLO / UN",
+    "kind": "Official letter",
+    "title": "Palestinian position concerning Jerusalem (A/49/288–S/1994/903)",
+    "summary": "The PLO welcomed progress on the Jordanian track while objecting to actions that could prejudge Jerusalem’s permanent status.",
+    "url": "https://digitallibrary.un.org/record/193562/files/A_49_288_S_1994_903-EN.pdf",
+    "notes": "Original English UN document text retrieved; scan screenshots failed. Official position, not independent legal ruling.",
+    "language": "English",
+    "status": "Document text or publisher/indexed excerpt checked; underlying recording/print audit pending"
+  },
+  {
+    "id": "I481-002",
+    "event_date": "1994-08-08",
+    "publication_date": "1994-08-12",
+    "source": "JTA",
+    "kind": "News article",
+    "title": "Chief Rabbis Endorse Israeli-jordanian Pact",
+    "summary": "The Chief Rabbinical Council reportedly endorsed the Washington Declaration while requesting participation in future discussion of Muslim holy sites.",
+    "url": "https://www.jta.org/archive/chief-rabbis-endorse-israeli-jordanian-pact",
+    "notes": "Event date inferred from Monday in Friday August 12 report; article misdates declaration July 28; actual date July 25. Digital headline only.",
+    "language": "English",
+    "status": "Document text or publisher/indexed excerpt checked; underlying recording/print audit pending"
+  },
+  {
     "id": "I480-006",
     "event_date": "1994-08-24",
     "publication_date": "1994-08-25",
@@ -2028,6 +2054,19 @@
     "status": "Indexed source text checked; underlying audit pending"
   },
   {
+    "id": "I481-003",
+    "event_date": "1994-09-27",
+    "publication_date": "1994-09-27",
+    "source": "UPI",
+    "kind": "News article",
+    "title": "Jordan abandons link with holy sites",
+    "summary": "Jordan announced the end of remaining legal and administrative religious-affairs links in the West Bank except Jerusalem, according to a cabinet statement.",
+    "url": "https://www.upi.com/Archives/1994/09/27/Jordan-abandons-link-with-holy-sites/8119780638400/",
+    "notes": "Published report checked; original Jordan Television broadcast and cabinet document not retrieved.",
+    "language": "English",
+    "status": "Document text or publisher/indexed excerpt checked; underlying recording/print audit pending"
+  },
+  {
     "id": "I239-009",
     "event_date": "1994-09-30",
     "publication_date": "1994-09-30",
@@ -2130,6 +2169,45 @@
     "notes": "UN review reproduces statement broadcast on Radio Jordan.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I481-004",
+    "event_date": "1994-10-19",
+    "publication_date": "1994-10-19",
+    "source": "PLO / UN",
+    "kind": "Official letter",
+    "title": "Palestinian objection to draft treaty provisions (A/49/549–S/1994/1185)",
+    "summary": "The Palestinian observer welcomed the initialled draft as peace progress but argued that its Jerusalem language violated prior Israeli commitments.",
+    "url": "https://digitallibrary.un.org/record/163229/files/A_49_549_S_1994_1185-EN.pdf",
+    "notes": "Both pages of English document text retrieved; visual screenshot failed. Legal allegation is the author’s position.",
+    "language": "English",
+    "status": "Document text or publisher/indexed excerpt checked; underlying recording/print audit pending"
+  },
+  {
+    "id": "I481-005",
+    "event_date": "1994-10-20",
+    "publication_date": "1994-10-25",
+    "source": "AFP via Le Monde",
+    "kind": "News article (indexed excerpt)",
+    "title": "La polémique s’envenime entre la Jordanie et l’OLP à propos de Jérusalem",
+    "summary": "Arafat asserted Palestinian authority over Jerusalem and rejected the effect of bilateral treaties on his claim.",
+    "url": "https://www.lemonde.fr/archives/article/1994/10/25/la-polemique-s-envenime-entre-la-jordanie-et-l-olp-a-propos-de-jerusalem_3844119_1819218.html",
+    "notes": "Event date inferred from Thursday before October 25. Same dispatch as October 22 record; not independent corroboration. Paywalled full text; French excerpt only.",
+    "language": "French",
+    "status": "Document text or publisher/indexed excerpt checked; underlying recording/print audit pending"
+  },
+  {
+    "id": "I481-006",
+    "event_date": "1994-10-22",
+    "publication_date": "1994-10-25",
+    "source": "AFP via Le Monde",
+    "kind": "News article (indexed excerpt)",
+    "title": "La polémique s’envenime entre la Jordanie et l’OLP à propos de Jérusalem",
+    "summary": "King Hussein reiterated the Hashemite responsibility for Muslim holy sites in remarks to parliament.",
+    "url": "https://www.lemonde.fr/archives/article/1994/10/25/la-polemique-s-envenime-entre-la-jordanie-et-l-olp-a-propos-de-jerusalem_3844119_1819218.html",
+    "notes": "Same report as October 20 record; original Arabic and complete speech not retrieved. French excerpt only.",
+    "language": "French",
+    "status": "Document text or publisher/indexed excerpt checked; underlying recording/print audit pending"
   },
   {
     "id": "I239-014",
@@ -2247,6 +2325,19 @@
     "notes": "Event start and diplomatic letter date separated; declaration is not evidence of investment flows.",
     "language": "English",
     "status": "Indexed source text checked; underlying audit pending"
+  },
+  {
+    "id": "I481-007",
+    "event_date": "1994-11-01",
+    "publication_date": "1994-11-02",
+    "source": "El País / agencies",
+    "kind": "News article",
+    "title": "Jordania devolverá los santuarios de Jerusalén a los palestinos en 1996",
+    "summary": "Crown Prince Hassan reportedly promised to transfer custodianship after a final-status agreement entered into force; the report anticipated 1996.",
+    "url": "https://elpais.com/diario/1994/11/02/internacional/783730803_850215.html",
+    "notes": "Conditional forecast, not proof of transfer. Report erroneously dates treaty September 26 rather than October 26. Spanish reporting; original recording unavailable.",
+    "language": "Spanish",
+    "status": "Document text or publisher/indexed excerpt checked; underlying recording/print audit pending"
   },
   {
     "id": "I480-008",
