@@ -2743,6 +2743,58 @@
     "status": "Indexed source text checked; further verification pending"
   },
   {
+    "id": "I484-001",
+    "event_date": "1995-12-21",
+    "publication_date": "1995-12-21",
+    "source": "Associated Press / Deseret News",
+    "kind": "Syndicated news article",
+    "title": "PALESTINIANS TAKE CHARGE IN BETHLEHEM",
+    "summary": "AP reported arrival of Palestinian police and preparations for the handover of local authority.",
+    "url": "https://www.deseret.com/1995/12/21/19211152/palestinians-take-charge-in-bethlehem/",
+    "notes": "Publisher archive display checked; not original AP dispatch or print scan.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I484-002",
+    "event_date": "1995-12-21",
+    "publication_date": "1995-12-21",
+    "source": "UPI",
+    "kind": "News article",
+    "title": "Israelis hand Bethlehem to Palestinians",
+    "summary": "UPI reported completion of the local handover and celebrations, including comments from the mayor.",
+    "url": "https://www.upi.com/Archives/1995/12/21/Israelis-hand-Bethlehem-to-Palestinians/1749819522000/",
+    "notes": "Publisher archive; mayor’s statements are attributed, not proof of all commitments being fulfilled.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I484-003",
+    "event_date": "1995-12-22",
+    "publication_date": "1995-12-22",
+    "source": "Associated Press / Deseret News",
+    "kind": "Syndicated news article",
+    "title": "BETHLEHEM LOOKS FORWARD TO UNOCCUPIED CHRISTMAS",
+    "summary": "AP reported mayor Elias Freij’s comments about the first Christmas under Palestinian administration and temporary entry restrictions for Israelis.",
+    "url": "https://www.deseret.com/1995/12/22/19211371/bethlehem-looks-forward-to-unoccupied-christmas/",
+    "notes": "Digital archive; distinguish local withdrawal from legal status of the entire West Bank.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I484-004",
+    "event_date": "1995-12-23",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "West Bank - Arrival Yasser Arafat In Bethlehem",
+    "summary": "AP shot list dates Arafat’s arrival and public reception to December 23, ahead of Christmas Eve.",
+    "url": "https://www.youtube.com/watch?v=pvcYr5DiAJo",
+    "notes": "Later upload of contemporary footage; actual playback and speech completeness unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I65-013",
     "event_date": "1995-12-24",
     "source": "UN DPR / AFP",
@@ -2756,6 +2808,19 @@
     "status": "Indexed source text checked; further verification pending"
   },
   {
+    "id": "I484-005",
+    "event_date": "1995-12-24",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "BETHLEHEM: ROMAN CATHOLIC PATRIARCH MICHAEL SABBAH WELCOMED",
+    "summary": "AP description records Patriarch Michel Sabbah’s Christmas Eve arrival and a handover of escort responsibilities to Palestinian police.",
+    "url": "https://www.youtube.com/watch?v=XTB976EFxgA",
+    "notes": "Title uses Michael; description uses Michel. Later upload, playback unaudited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I65-014",
     "event_date": "1995-12-27",
     "source": "UN DPR / AFP",
@@ -2767,6 +2832,32 @@
     "notes": "UN press digest, not original dispatch; further verification pending.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text checked; further verification pending"
+  },
+  {
+    "id": "I484-006",
+    "event_date": "1995-12-27",
+    "publication_date": "1995-12-27",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "News article",
+    "title": "One Day Ahead of Schedule, IDF Withdraws from Ramallah",
+    "summary": "JTA reported the local withdrawal occurred December 27, a day before the scheduled date.",
+    "url": "https://www.jta.org/archive/one-day-ahead-of-schedule-idf-withdraws-from-ramallah",
+    "notes": "Compare inherited UN ESCWA date December 28; distinction between observed departure and schedule.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "id": "I484-007",
+    "event_date": "1995-12-27",
+    "publication_date": "1995-12-28",
+    "source": "The Washington Post",
+    "kind": "News article",
+    "title": "ISRAELI TROOP WITHDRAWAL SETS STAGE FOR ARAB VOTE",
+    "summary": "Barton Gellman reported Ramallah’s handover on December 27 ahead of January elections.",
+    "url": "https://www.washingtonpost.com/archive/politics/1995/12/28/israeli-troop-withdrawal-sets-stage-for-arab-vote/8d4a12f6-0f0e-4120-8895-4938d62e6c56/",
+    "notes": "Event date from dateline; publication date from archive. Other sources list December 28.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying audit pending"
   },
   {
     "id": "I65-017",
