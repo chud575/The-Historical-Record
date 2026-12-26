@@ -910,6 +910,19 @@
     "status": "Headline checked"
   },
   {
+    "id": "I482-001",
+    "event_date": "1994-05-07",
+    "publication_date": "1994-05-07",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Takeover",
+    "summary": "Vanderbilt indexed evening-news segment; content beyond catalogue label not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-5",
+    "notes": "Monthly index excerpt retrieved through search; direct index access failed. Not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
     "id": "I237-001",
     "event_date": "1994-05-08",
     "publication_date": "1994-05-08",
@@ -962,6 +975,32 @@
     "status": "Secondary digest checked; original source pending"
   },
   {
+    "id": "I482-002",
+    "event_date": "1994-05-10",
+    "publication_date": "1994-05-10",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Self-Rule",
+    "summary": "Vanderbilt indexed evening-news segment; content beyond catalogue label not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-5",
+    "notes": "Monthly index excerpt retrieved through search; direct index access failed. Not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I482-005",
+    "event_date": "1994-05-10",
+    "publication_date": "2007-01",
+    "source": "PASSIA",
+    "kind": "Documentary reproduction",
+    "title": "PLO Chairman Yasser Arafat — Johannesburg address",
+    "summary": "Arafat discussed Jerusalem, jihad and the Hudaybiyyah agreement in a mosque address.",
+    "url": "https://passia.org/media/filer_public/b4/c9/b4c92aea-22dc-462a-9860-6d44da796d82/vol-2-documents-on-jerusalem.pdf#page=71",
+    "notes": "Printed pp. 51–52 visually inspected; editorial text in brackets, omissions and wording differences from other transcripts. Original tape not authenticated.",
+    "language": "English",
+    "status": "Documentary reproduction visually checked"
+  },
+  {
     "id": "I237-006",
     "event_date": "1994-05-11",
     "publication_date": "",
@@ -973,6 +1012,32 @@
     "notes": "Date is digest entry, not independently established original dispatch date; source attribution via UN digest.",
     "language": "English (published text or translation)",
     "status": "Secondary digest checked; original source pending"
+  },
+  {
+    "id": "I482-003",
+    "event_date": "1994-05-11",
+    "publication_date": "1994-05-11",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Self-Rule",
+    "summary": "Vanderbilt indexed evening-news segment; content beyond catalogue label not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-5",
+    "notes": "Monthly index excerpt retrieved through search; direct index access failed. Not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I482-004",
+    "event_date": "1994-05-11",
+    "publication_date": "1994-05-11",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Self-Rule",
+    "summary": "Vanderbilt indexed evening-news segment; content beyond catalogue label not established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1994-5",
+    "notes": "Monthly index excerpt retrieved through search; direct index access failed. Not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; playback pending"
   },
   {
     "id": "I237-007",
@@ -1131,6 +1196,19 @@
     "status": "Published text or digest checked; underlying audit pending"
   },
   {
+    "id": "I482-006",
+    "event_date": "1994-05-17",
+    "publication_date": "1994-05-17",
+    "source": "Associated Press / Congressional Record",
+    "kind": "Wire report reproduction",
+    "title": "Arafat Call for Jihad Could Threaten Peace Accord",
+    "summary": "AP reports Israel Radio broadcast the recording and Rabin warned of consequences for autonomy negotiations.",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-1994-05-18/html/CREC-1994-05-18-pt1-PgS21.htm",
+    "notes": "AP dispatch dated May 17 reproduced in May 18 Congressional Record; not proof of the speaker’s private intent.",
+    "language": "English",
+    "status": "Published text checked; underlying recording/print audit pending"
+  },
+  {
     "id": "I478-009",
     "event_date": "1994-05-18",
     "publication_date": "",
@@ -1142,6 +1220,32 @@
     "notes": "Editorial label; original AP dispatch and precise publication date not retrieved.",
     "language": "English (published text or catalogue)",
     "status": "Published text or digest checked; underlying audit pending"
+  },
+  {
+    "id": "I482-007",
+    "event_date": "1994-05-18",
+    "publication_date": "1994-05-18",
+    "source": "US Senate / Congressional Record",
+    "kind": "Primary document",
+    "title": "Yasser Arafat",
+    "summary": "Senator Arlen Specter criticized the recorded speech and called for adherence to the agreements.",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-1994-05-18/html/CREC-1994-05-18-pt1-PgS21.htm",
+    "notes": "Official floor transcript; senator’s assessments and allegations are attributed, not independently established.",
+    "language": "English",
+    "status": "Published text checked; underlying recording/print audit pending"
+  },
+  {
+    "id": "I482-008",
+    "event_date": "1994-05-18",
+    "publication_date": "",
+    "source": "AFP / UN press digest",
+    "kind": "Press digest",
+    "title": "Arafat explains his use of jihad in Oslo",
+    "summary": "UN press review attributes to AFP a statement that his remarks were misinterpreted and that the word was used in a religious sense.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-209843",
+    "notes": "Editorial label, original AFP dispatch and recording pending. Explanation is a reported claim.",
+    "language": "English",
+    "status": "Published text checked; underlying recording/print audit pending"
   },
   {
     "id": "R07-009",
@@ -1168,6 +1272,58 @@
     "notes": "Vanderbilt evening news item 16; editorial topic paraphrase, not on-air wording. Playback not checked.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I482-009",
+    "event_date": "1994-05-22",
+    "publication_date": "1994-05-24",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "News article",
+    "title": "Israeli PM wants written pledge from Arafat",
+    "summary": "AP reports further excerpts aired on Israeli radio on Sunday, including the comparison to a historical truce.",
+    "url": "https://www.caymancompass.com/1994/05/24/israeli-pm-wants-written-pledge-from-arafat",
+    "notes": "Sunday relative to Monday May 23 reporting = May 22. Digitized May 24 print archive; original radio recording pending.",
+    "language": "English",
+    "status": "Published text checked; underlying recording/print audit pending"
+  },
+  {
+    "id": "I482-010",
+    "event_date": "1994-05-23",
+    "publication_date": "1994-05-24",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "News article",
+    "title": "Israeli PM wants written pledge from Arafat",
+    "summary": "Rabin spokesman reportedly demanded written reaffirmation of the accords.",
+    "url": "https://www.caymancompass.com/1994/05/24/israeli-pm-wants-written-pledge-from-arafat",
+    "notes": "Same AP article as May 22 record; distinct event, not independent corroboration.",
+    "language": "English",
+    "status": "Published text checked; underlying recording/print audit pending"
+  },
+  {
+    "id": "I482-011",
+    "event_date": "1994-05-23",
+    "publication_date": "1994-05-23",
+    "source": "Reuters / The Independent",
+    "kind": "News article",
+    "title": "Israel raps Arafat over'jihad' call",
+    "summary": "Reuters reports Israel’s demand and adviser Ahmed Tibi’s objection that further written clarification was unnecessary.",
+    "url": "https://www.the-independent.com/news/world/israel-raps-arafat-over-jihad-call-1438092.html",
+    "notes": "Displayed timestamp May 23 19:02 EDT; text says yesterday, consistent with next-day edition but exact relative date ambiguous. May 23 is reporting date, not definitive event date.",
+    "language": "English",
+    "status": "Published text checked; underlying recording/print audit pending"
+  },
+  {
+    "id": "I482-012",
+    "event_date": "1994-05-25",
+    "publication_date": "1994-05-25",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "News analysis",
+    "title": "News Analysis: Israel Warns PLO on Violating Accord but Remains Optimistic on Autonomy",
+    "summary": "Contemporary analysis describes Israeli warnings and Palestinian explanations of the remarks.",
+    "url": "https://www.jta.org/archive/news-analysis-israel-warns-plo-on-violating-accord-but-remains-optimistic-on-autonomy",
+    "notes": "Publication-date record. Article dates mosque speech May 11, conflicting with May 10 in PASSIA, AP and academic reproduction.",
+    "language": "English",
+    "status": "Published text checked; underlying recording/print audit pending"
   },
   {
     "id": "I237-011",
@@ -1207,6 +1363,19 @@
     "notes": "Date is digest entry, not independently established original dispatch date; source attribution via UN digest.",
     "language": "English (published text or translation)",
     "status": "Secondary digest checked; original source pending"
+  },
+  {
+    "id": "I482-013",
+    "event_date": "1994-06-06",
+    "publication_date": "2007-01",
+    "source": "PASSIA",
+    "kind": "Documentary reproduction",
+    "title": "Statement of Palestinian Representatives on Jerusalem, Orient House",
+    "summary": "Assembly asserts Palestinian rights in Jerusalem and objects to Israeli policies and restrictions.",
+    "url": "https://passia.org/media/filer_public/b4/c9/b4c92aea-22dc-462a-9860-6d44da796d82/vol-2-documents-on-jerusalem.pdf#page=72",
+    "notes": "Printed p.52 visually inspected; opening portion only, not a judicial determination. Original document and complete ending not checked.",
+    "language": "English",
+    "status": "Partial documentary reproduction visually checked"
   },
   {
     "id": "I237-013",
