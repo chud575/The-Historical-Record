@@ -1378,6 +1378,19 @@
     "status": "Indexed source text or catalogue checked; further verification pending"
   },
   {
+    "id": "I483-001",
+    "event_date": "1995-08-22",
+    "publication_date": "1995-08-24",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "Digitized wire report",
+    "title": "Israel, PLO resume autonomy talks",
+    "summary": "Negotiations resumed after a suspension; President Weizman reportedly advocated direct final-status negotiations.",
+    "url": "https://www.caymancompass.com/1995/08/24/israel-plo-resume-autonomy-talks",
+    "notes": "Digitized print archive; original scan and Maariv interview not checked.",
+    "language": "English",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
     "id": "GF244-011",
     "event_date": "1995-08-23",
     "publication_date": "1995-08-23",
@@ -1482,6 +1495,71 @@
     "status": "Indexed source text checked; further verification pending"
   },
   {
+    "id": "I483-002",
+    "event_date": "1995-09-24",
+    "publication_date": "1995-09-24",
+    "source": "White House / GovInfo",
+    "kind": "Official transcript",
+    "title": "Remarks on the Middle East Peace Process",
+    "summary": "Clinton announced agreement on the next phase and invited the parties to sign in Washington on September 28.",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-1995-book2/html/PPP-1995-book2-doc-pg1472.htm",
+    "notes": "Official printed transcript; archival note states tape was unavailable for verification.",
+    "language": "English",
+    "status": "Official transcript checked"
+  },
+  {
+    "id": "I483-003",
+    "event_date": "1995-09-24",
+    "publication_date": "1995-09-25",
+    "source": "Associated Press / Cayman Compass",
+    "kind": "Digitized wire report",
+    "title": "Israel and PLO reach agreement after 14 months",
+    "summary": "AP reported that agreement was reached on expanding West Bank autonomy, following difficult negotiations over police jurisdiction and prisoners.",
+    "url": "https://www.caymancompass.com/1995/09/25/israel-and-plo-reach-agreement-after-14-months",
+    "notes": "Digitized print text; scan not visually audited; date is event versus publication.",
+    "language": "English",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I483-004",
+    "event_date": "1995-09-25",
+    "publication_date": "1995-09-25",
+    "source": "Reuters / Washington Post",
+    "kind": "Wire report reproduction",
+    "title": "SELF-RULE ACCORD DRAWS ACCLAIM, DENUNCIATION",
+    "summary": "Reuters described support from Western governments and regional allies and opposition from Syria, Libya, Iran and Palestinian rejectionist groups.",
+    "url": "https://www.washingtonpost.com/archive/politics/1995/09/26/self-rule-accord-draws-acclaim-denunciation/ee408c63-c6f7-413a-947f-4d3c205930ba/",
+    "notes": "Publisher displays September 25 and dateline September 25; URL contains September 26. Views attributed, not independently established.",
+    "language": "English",
+    "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I483-005",
+    "event_date": "1995-09-26",
+    "publication_date": "1995-09",
+    "source": "Reuters / UN DPR",
+    "kind": "Press digest reproduction",
+    "title": "PLO Executive Committee approval in principle",
+    "summary": "Reuters reported conditional approval of the interim agreement, tied to redeployment timing.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194534/",
+    "notes": "Research label, not original headline; original Reuters dispatch and direct digest page unavailable; indexed excerpt checked.",
+    "language": "English",
+    "status": "Indexed digest checked"
+  },
+  {
+    "id": "I483-006",
+    "event_date": "1995-09-26",
+    "publication_date": "1995-09",
+    "source": "Reuters / UN DPR",
+    "kind": "Press digest reproduction",
+    "title": "UNHCR reports Libyan expulsion orders",
+    "summary": "UNHCR representative reportedly described orders for Palestinians to leave Libya in opposition to the accord; actual departures not established.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194534/",
+    "notes": "Research label; attributed report, not proof of implementation. Original dispatch unavailable.",
+    "language": "English",
+    "status": "Indexed digest checked"
+  },
+  {
     "id": "GF245-002",
     "event_date": "1995-09-27",
     "publication_date": "2015-07-21",
@@ -1493,6 +1571,19 @@
     "notes": "Edited footage; playback and precise duration unverified.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text checked; further verification pending"
+  },
+  {
+    "id": "I483-007",
+    "event_date": "1995-09-27",
+    "publication_date": "1995-09",
+    "source": "AFP / UN DPR",
+    "kind": "Press digest reproduction",
+    "title": "Israeli Cabinet approves interim agreement",
+    "summary": "AFP reported Cabinet approval by 18 votes in favor, none against and two abstentions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194534/",
+    "notes": "Research label; indexed digest checked, original Cabinet minutes and AFP dispatch not retrieved.",
+    "language": "English",
+    "status": "Indexed digest checked"
   },
   {
     "id": "R07-054",
@@ -1584,6 +1675,19 @@
     "notes": "Commitment, not implementation evidence.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text checked; further verification pending"
+  },
+  {
+    "id": "I483-008",
+    "event_date": "1995-09-28",
+    "publication_date": "1995-09-28",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Remarks at reception for heads of state",
+    "summary": "Clinton praised the negotiators and described the detailed map annex work at the signing.",
+    "url": "https://clintonwhitehouse6.archives.gov/1995/09/1995-09-28-remarks-at-reception-for-heads-of-state.html",
+    "notes": "Separate reception from signing ceremony. Clinton referred to 26 maps; counts may distinguish map sheets and numbered attachments.",
+    "language": "English",
+    "status": "Official text checked"
   },
   {
     "id": "I64-024",
