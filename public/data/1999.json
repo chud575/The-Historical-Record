@@ -2626,6 +2626,19 @@
     "status": "Indexed text or catalogue checked; underlying audit pending"
   },
   {
+    "event_date": "1999-10-04",
+    "publication_date": "1999-10-04",
+    "source": "CBS News",
+    "kind": "News article",
+    "title": "Mideast Peace Connection",
+    "summary": "Negotiators agreed on passage terms subject to Arafat approval; actual opening remained pending.",
+    "url": "https://www.cbsnews.com/news/mideast-peace-connection/",
+    "notes": "Publisher text checked; opening forecast not implementation.",
+    "id": "I505-001",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R08-069",
     "event_date": "1999-10-05",
     "publication_date": "",
@@ -2637,6 +2650,19 @@
     "notes": "Text reproduced in UN review covering May 1998–December 1999; original signing date known, later review publication date not established here.",
     "language": "English",
     "status": "Text checked"
+  },
+  {
+    "event_date": "1999-10-05",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "GAZA: FINNISH PRESIDENT AHTISAARI VISIT",
+    "summary": "Arafat and Ahtisaari discuss territorial continuity and EU support for the peace process.",
+    "url": "https://www.youtube.com/watch?v=CxHtJx0CsAs",
+    "notes": "Catalogue and translated soundbite checked; no playback.",
+    "id": "I505-002",
+    "language": "English (AP video description includes translated Arabic)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I78-012",
@@ -2728,6 +2754,45 @@
     "notes": "Publisher display October 25 EDT; URL October 26; original print date not checked.",
     "language": "English (publisher text or translation)",
     "status": "Source evidence as described; underlying factual audit pending"
+  },
+  {
+    "event_date": "1999-10-25",
+    "publication_date": "1999-10-25",
+    "source": "Reuters / Deseret News",
+    "kind": "Wire reproduction",
+    "title": "New 'passage of peace' connects Palestinian lands",
+    "summary": "Reports opening and reactions of Palestinian travelers and Israeli officials.",
+    "url": "https://www.deseret.com/1999/10/25/19472132/new-passage-of-peace-connects-palestinian-lands/",
+    "notes": "Syndicated wire; individual reactions not representative.",
+    "id": "I505-003",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-10-25",
+    "publication_date": "1999-10-26",
+    "source": "Associated Press / Daily Iowan",
+    "kind": "Newspaper scan text",
+    "title": "Passage officially links Gaza, West Bank",
+    "summary": "Dana Budeiri reports passengers using the newly opened link.",
+    "url": "https://dailyiowan.lib.uiowa.edu/DI/1999/di1999-10-26.pdf#page=1",
+    "notes": "Extracted newspaper text checked; screenshot retrieval failed.",
+    "id": "I505-004",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-10-25",
+    "publication_date": "1999-10-26",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Palestinians get `safe passage'",
+    "summary": "Opening corroborated; Mousa Saadeh reports first exit from Gaza in five years.",
+    "url": "https://www.irishtimes.com/news/palestinians-get-safe-passage-1.243031",
+    "notes": "Publication day follows event day; individual testimony attributed.",
+    "id": "I505-005",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I78-015",
@@ -2860,6 +2925,45 @@
     "status": "Source evidence as described; underlying factual audit pending"
   },
   {
+    "event_date": "1999-11-02",
+    "publication_date": "1999-11-02",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Agreement / Oslo Summit",
+    "summary": "Evening news item 11.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-11",
+    "notes": "Indexed catalogue label; on-air wording and playback pending.",
+    "id": "I505-006",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-11-02",
+    "publication_date": "1999-11-02",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Summit / Barak Interview",
+    "summary": "Evening news item 7.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-11",
+    "notes": "Indexed catalogue label; interview transcript and playback pending.",
+    "id": "I505-007",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-11-02",
+    "publication_date": "1999-11-02",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Talks / Oslo Summit",
+    "summary": "Evening news item 10.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-11",
+    "notes": "Indexed catalogue label; on-air wording and playback pending.",
+    "id": "I505-008",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I269-004",
     "event_date": "1999-11-08",
     "publication_date": "",
@@ -2886,6 +2990,32 @@
     "status": "Indexed source text or catalogue checked; underlying audit pending"
   },
   {
+    "event_date": "1999-11-10",
+    "publication_date": "1999-11-10",
+    "source": "Associated Press / Independent",
+    "kind": "Wire reproduction",
+    "title": "Israel's Cabinet approves troops next West Bank troop pullback",
+    "summary": "Cabinet approved proposed second stage 17–1 with one abstention.",
+    "url": "https://www.independent.co.uk/news/world/middle-east/israel-s-cabinet-approves-troops-next-west-bank-troop-pullback-740146.html",
+    "notes": "Approval is not implementation; original roll call not checked.",
+    "id": "I505-009",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-11-11",
+    "publication_date": "",
+    "source": "AFP via UN DPR",
+    "kind": "Press digest",
+    "title": "Palestinian opinion poll on peace process",
+    "summary": "Digest reports 58% support among 1,200 surveyed adults in October.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-210172",
+    "notes": "Report date, not interview date; original questionnaire and sampling details pending.",
+    "id": "I505-010",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I269-007",
     "event_date": "1999-11-13",
     "publication_date": "1999-11-13",
@@ -2910,6 +3040,19 @@
     "notes": "Scheduled milestone, not an actual transfer. Corroboration: https://www.gov.il/en/pages/israel-palestinian-negotiations .",
     "language": "English",
     "status": "Indexed source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-11-16",
+    "publication_date": "1999-11-17",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Delays in West Bank withdrawal",
+    "summary": "Transfer delayed despite Dennis Ross mediation; Arafat opposed unilateral selection of land.",
+    "url": "https://www.irishtimes.com/news/delays-in-west-bank-withdrawal-1.251164",
+    "notes": "Reported date inferred from yesterday in Nov 17 story; competing positions attributed.",
+    "id": "I505-011",
+    "language": "English",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I269-008",
