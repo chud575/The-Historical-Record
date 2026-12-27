@@ -1,0 +1,16 @@
+# Edition 5.20 — October–November 2001
+Selected archival enrichment, not exhaustive daily coverage.
+
+- October 2: Bush publicly backed eventual Palestinian statehood conditioned on Israel's right to exist and renewed negotiations. [White House transcript](https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011002-1.html); [Washington Post, October 3](https://www.washingtonpost.com/archive/politics/2001/10/03/bush-gives-backing-to-palestinian-state/89499c6f-dea8-4428-ac8c-d6ed485b6f44/).
+- October 4: [Guardian](https://www.theguardian.com/world/2001/oct/04/israel.afghanistan) reports renewed talks and mutual ceasefire accusations.
+- October 11: [Fox News conference transcript](https://www.foxnews.com/story/full-text-of-news-conference) was published in 2001 and updated January 13, 2015; original version unverified.
+- October 17: [UN Secretary-General statement](https://www.un.org/unispal/document/auto-insert-213298/) condemns the assassination of Rehavam Ze'evi and welcomes Arafat's reported condemnation; [Israeli diplomatic letter](https://www.un.org/unispal/document/auto-insert-189256/) and [UN Special Coordinator statement](https://www.un.org/unispal/document/auto-insert-197762/) provide additional attributed accounts. Statements of intent do not establish implementation.
+- October 26: [Reuters](https://www.chron.com/news/nation-world/article/new-negotiations-new-violence-in-mideast-2045784.php) reports negotiations over withdrawal and differing conditions.
+- November 10: [Bush UN address](https://georgewbush-whitehouse.archives.gov/news/releases/2001/11/20011110-3.html) sets out two-state objective. [UN webcast index](https://www.un.org/webcast/ga/56/statements/sat011110.htm) lists a video, but playback not verified.
+- November 18: [Powell on ABC This Week](https://2001-2009.state.gov/secretary/former/powell/remarks/2001/6218.htm) discusses Mitchell implementation; transcript released November 19.
+- November 19: [Powell Louisville address](https://avalon.law.yale.edu/sept11/powell_brief39.asp) calls for Palestinian security action and acceptance of Israel, an end to Israeli settlement activity and occupation through negotiation, and announces Anthony Zinni's appointment. [UN reproduction](https://www.un.org/unispal/document/auto-insert-206770/).
+- November 21: [Powell NPR interview](https://2001-2009.state.gov/secretary/former/powell/remarks/2001/6294.htm) distinguishes longstanding US policy from new comprehensive public presentation.
+
+Map recheck: World Bank report's September 15 2001 checkpoint map, printed page 10/PDF page 26, credits Ministry of Planning and International Cooperation, Special Technical Unit. Indexed visual description checked; screenshot failed. [Report](https://unispal.un.org/pdfs/WB_24931.pdf#page=26). Administrative and movement-control features do not determine sovereignty or ownership.
+
+The October–November statements establish a policy objective rather than formal recognition or agreed borders. No claim of exhaustive coverage, complete media playback or live deployment. This supplementary note does not modify existing annual loaders; edition 5.19 integration remains pending unless separately verified.
