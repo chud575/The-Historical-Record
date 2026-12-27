@@ -1,0 +1,891 @@
+{
+  "edition": "5.21",
+  "predecessor": "5.18",
+  "installments": [
+    {
+      "edition": "5.19",
+      "period": "September 2001 (including August 31 context)",
+      "records": [
+        {
+          "id": "I518-001",
+          "event_date": "2001-08-31",
+          "publication_date": "2015-07-21",
+          "source": "AP Archive",
+          "kind": "Edited news footage catalogue",
+          "title": "Reverend says Arafat agrees to remove anti-Israeli language",
+          "summary": "Jackson described his discussion with Arafat; Palestinian minister Nabil Shaath disputed the breadth of Jackson’s interpretation.",
+          "url": "https://www.youtube.com/watch?v=CbWJNsSN5KE",
+          "notes": "Catalogue only; 2015-07-21 upload. No signed undertaking authenticated.",
+          "language": "English publisher text or translation",
+          "status": "Publisher catalogue checked"
+        },
+        {
+          "id": "I518-002",
+          "event_date": "2001-09-01",
+          "publication_date": "2001-09-01",
+          "source": "ABC News",
+          "kind": "News article",
+          "title": "Middle East Tensions Overshadow Conference",
+          "summary": "Reports the NGO declaration and disputes over slavery reparations and the Middle East.",
+          "url": "https://abcnews.com/International/story?id=80566",
+          "notes": "Publisher date and dateline agree; original print/air version unverified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-003",
+          "event_date": "2001-09-01",
+          "publication_date": "2001-09-01",
+          "source": "United Nations Secretary-General",
+          "kind": "Primary transcript",
+          "title": "Press conference at the World Conference Against Racism",
+          "summary": "Annan identifies the Middle East and slavery compensation as obstacles to consensus.",
+          "url": "https://www.un.org/sg/en/content/former-secretary-general/press-events/2001-09-01/press-conference-the-world-conference-against-racism",
+          "notes": "Official English transcript; recording unverified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-004",
+          "event_date": "2001-09-02",
+          "publication_date": "2001-09-02",
+          "source": "ABC News",
+          "kind": "News article",
+          "title": "Racism Conference Turns Into Fight Over Israel, Slavery",
+          "summary": "Reports disputes about the NGO text, objections by Jewish and Christian groups, and threatened Israeli withdrawal.",
+          "url": "https://abcnews.com/International/story?id=80565&page=1",
+          "notes": "",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-005",
+          "event_date": "2001-09-02",
+          "publication_date": "2001-09-02",
+          "source": "NBC News",
+          "kind": "Broadcast catalogue acquisition lead",
+          "title": "South Africa / United Nations Racism Conference",
+          "summary": "Archive lists a segment on the conference or withdrawal. No content beyond the catalogue label inferred.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-9",
+          "notes": "Monthly index excerpt; original broadcast, clip ID and duration unverified.",
+          "language": "English publisher text or translation",
+          "status": "Indexed Vanderbilt catalogue label checked"
+        },
+        {
+          "id": "I518-006",
+          "event_date": "2001-09-03",
+          "publication_date": "2001-09-03",
+          "source": "ABC News",
+          "kind": "Broadcast catalogue acquisition lead",
+          "title": "South Africa / Racism Conference",
+          "summary": "Archive lists a segment on the conference or withdrawal. No content beyond the catalogue label inferred.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-9",
+          "notes": "Monthly index excerpt; original broadcast, clip ID and duration unverified.",
+          "language": "English publisher text or translation",
+          "status": "Indexed Vanderbilt catalogue label checked"
+        },
+        {
+          "id": "I518-007",
+          "event_date": "2001-09-03",
+          "publication_date": "2001-09-03",
+          "source": "CNN",
+          "kind": "Broadcast catalogue acquisition lead",
+          "title": "South Africa / Racism Conference",
+          "summary": "Archive lists a segment on the conference or withdrawal. No content beyond the catalogue label inferred.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-9",
+          "notes": "Monthly index excerpt; original broadcast, clip ID and duration unverified.",
+          "language": "English publisher text or translation",
+          "status": "Indexed Vanderbilt catalogue label checked"
+        },
+        {
+          "id": "I518-008",
+          "event_date": "2001-09-03",
+          "publication_date": "2001-09-03",
+          "source": "NBC News",
+          "kind": "Broadcast catalogue acquisition lead",
+          "title": "Bush / Union Workers / United Nations Conference Withdrawal",
+          "summary": "Archive lists a segment on the conference or withdrawal. No content beyond the catalogue label inferred.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-9",
+          "notes": "Monthly index excerpt; original broadcast, clip ID and duration unverified.",
+          "language": "English publisher text or translation",
+          "status": "Indexed Vanderbilt catalogue label checked"
+        },
+        {
+          "id": "I518-009",
+          "event_date": "2001-09-03",
+          "publication_date": "2001-09-03",
+          "source": "Fox News",
+          "kind": "News article",
+          "title": "U.S. Pulls Out of Racism Conference",
+          "summary": "Reports the US and Israeli withdrawal over proposed language concerning Israel and Zionism.",
+          "url": "https://www.foxnews.com/story/u-s-pulls-out-of-racism-conference.amp",
+          "notes": "Publisher published September 3; updated January 13, 2015. AMP page; initial snapshot unavailable.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-010",
+          "event_date": "2001-09-03",
+          "publication_date": "2001-09-03",
+          "source": "US State Department / USINFO reproduction",
+          "kind": "Primary document reproduction",
+          "title": "Statement on Withdrawal of the U.S. Delegation from the World Conference Against Racism",
+          "summary": "Powell explains the US withdrawal and objections to draft language.",
+          "url": "https://usinfo.org/usia/usinfo.state.gov/usa/race/cp030901.htm",
+          "notes": "English written statement; reproduced by Reuters independently.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-011",
+          "event_date": "2001-09-03",
+          "publication_date": "2001-09-03",
+          "source": "NGO Forum / HURIGHTS Osaka",
+          "kind": "Primary advocacy document reproduction",
+          "title": "WCAR NGO FORUM DECLARATION",
+          "summary": "Paragraphs 160–165 allege genocide, apartheid, dispossession and discriminatory practices; these are advocacy allegations, not UN findings.",
+          "url": "https://www.hurights.or.jp/wcar/E/ngofinaldc.htm",
+          "notes": "Reproduction dated September 3; contemporary reports describe adoption September 1–2. Distinct from intergovernmental text.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-012",
+          "event_date": "2001-09-04",
+          "publication_date": "2001-09-04",
+          "source": "Fox News",
+          "kind": "News article",
+          "title": "U.S. Defends Withdrawal From Racism Conference",
+          "summary": "White House defends withdrawal; remaining delegations continue compromise efforts.",
+          "url": "https://www.foxnews.com/story/u-s-defends-withdrawal-from-racism-conference",
+          "notes": "Publisher updated January 13, 2015; original version unverified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-013",
+          "event_date": "2001-09-05",
+          "publication_date": "2001-11-07",
+          "source": "European Roma Rights Centre",
+          "kind": "Primary organizational statement",
+          "title": "ERRC dissociates itself from WCAR NGO Forum",
+          "summary": "ERRC disavows the NGO declaration, citing exclusion of Jewish delegates and antisemitic conduct.",
+          "url": "https://www.errc.org/roma-rights-journal/errc-dissociates-itself-from-wcar-ngo-forum",
+          "notes": "Statement dated September 5; page dated November 7, 2001. Evidence of organization’s stated experience and assessment.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-014",
+          "event_date": "2001-09-08",
+          "publication_date": "2001-09-08",
+          "source": "United Nations",
+          "kind": "Primary document excerpt",
+          "title": "World Conference against Racism, Racial Discrimination, Xenophobia and Related Intolerance - Report (excerpts)",
+          "summary": "Final declaration paragraph 63 recognizes Palestinian self-determination and regional security including Israel; programme paragraph 151 calls for negotiations and an end to violence.",
+          "url": "https://www.un.org/unispal/en/document/auto-insert-206934",
+          "notes": "Indexed UN excerpt; direct page retrieval failed. Scheduled end September 7; proceedings continued to September 8.",
+          "language": "English publisher text or translation",
+          "status": "Indexed official text checked"
+        },
+        {
+          "id": "I518-015",
+          "event_date": "2001-09-11",
+          "publication_date": "2015-07-21",
+          "source": "AP Archive",
+          "kind": "Edited news footage catalogue",
+          "title": "Jenin daytime + Arafat visits wounded",
+          "summary": "Edited footage catalogue describes civilian hardship and Arafat’s hospital visit; includes an attributed Arabic soundbite about closures.",
+          "url": "https://www.youtube.com/watch?v=rlf_-WU-uw8",
+          "notes": "Upload July 21, 2015; playback and original Arabic transcript not checked.",
+          "language": "English publisher text or translation",
+          "status": "Publisher catalogue checked"
+        },
+        {
+          "id": "I518-016",
+          "event_date": "2001-09-26",
+          "publication_date": "2001-09-26",
+          "source": "Reuters / Houston Chronicle",
+          "kind": "News article",
+          "title": "Israelis, Palestinians cement cease-fire plan",
+          "summary": "Reports renewed commitments to the Tenet and Mitchell plans and continued violence during the diplomatic initiative.",
+          "url": "https://www.chron.com/news/nation-world/article/israelis-palestinians-cement-cease-fire-plan-2032500.php",
+          "notes": "Syndicated Reuters article; agreement not proof of implementation.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-017",
+          "event_date": "2001-09-26",
+          "publication_date": "2001-09-26",
+          "source": "The Washington Post",
+          "kind": "News article",
+          "title": "Cease-Fire Talks Resume",
+          "summary": "Reports renewed negotiations under American pressure following September 11.",
+          "url": "https://www.washingtonpost.com/archive/politics/2001/09/27/cease-fire-talks-resume/ed27d8f2-4a59-4ce4-bbb4-ce27ddb65b31/",
+          "notes": "Displayed date September 26; URL September 27; print date not verified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        },
+        {
+          "id": "I518-018",
+          "event_date": "2001-09-30",
+          "publication_date": "2001-09-30",
+          "source": "Human Rights Watch",
+          "kind": "Organizational retrospective",
+          "title": "Advocacy at the UN World Conference Against Racism",
+          "summary": "Organization’s retrospective account describes its work at the conference on racism and related rights issues.",
+          "url": "https://www.hrw.org/news/2001/09/30/advocacy-un-world-conference-against-racism",
+          "notes": "Organization’s own account; not independent verification of every incident.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text checked"
+        }
+      ],
+      "collections": {
+        "The Land Through Time": [
+          {
+            "id": "MAP-537",
+            "title": "Etat ou bantoustans ? La Palestine à la veille de la seconde Intifada en septembre 2000",
+            "period": "September 2000",
+            "created": "Published 2002; reproduced in 2023 OIC submission",
+            "source": "Alain Gresh / Fayard; OIC submission reproduced by UN",
+            "url": "https://www.un.org/unispal/sites/default/files/2024/07/186-20230724-wri-13-00-en.pdf#page=57",
+            "classification": "Retrospective cartographic reconstruction / acquisition lead",
+            "summary": "French-language map distinguishes Oslo administrative and security categories, settlements and the 1949 armistice line. Published in Gresh’s Israël, Palestine. Vérités sur un conflit (2002); reproduced as map 10 in OIC legal submission. This is a representation of control, not a sovereign boundary or property register.",
+            "uncertainty": "Indexed figure description only; direct PDF open and screenshot failed. Original book page and cartographer attribution unverified; OIC submission is advocacy, not judicial finding.",
+            "rights": "Copyright and reuse terms unverified; link only"
+          }
+        ],
+        "In Their Own Words": [
+          {
+            "id": "QUOTE-785",
+            "title": "Kofi Annan — obstacles to consensus",
+            "date": "2001-09-01",
+            "source": "UN Secretary-General",
+            "url": "https://www.un.org/sg/en/content/former-secretary-general/press-events/2001-09-01/press-conference-the-world-conference-against-racism",
+            "classification": "Official English press transcript",
+            "quote": "Two issues threaten consensus -- the Middle East and compensation for slavery.",
+            "language": "English; audio not checked",
+            "summary": "Annan identifies negotiating obstacles, not culpability for the conflict.",
+            "uncertainty": "Full audiovisual verification outstanding."
+          },
+          {
+            "id": "QUOTE-786",
+            "title": "Colin Powell — withdrawal from Durban",
+            "date": "2001-09-03",
+            "source": "US State Department / USINFO reproduction",
+            "url": "https://usinfo.org/usia/usinfo.state.gov/usa/race/cp030901.htm",
+            "classification": "Reproduced official English statement",
+            "quote": "I have taken this decision with regret",
+            "language": "English written statement",
+            "summary": "Powell cites draft language targeting Israel; Reuters reproduces the statement independently.",
+            "uncertainty": "Does not describe the final declaration, which was adopted later."
+          },
+          {
+            "id": "QUOTE-787",
+            "title": "Jesse Jackson — disputed account of Arafat discussion",
+            "date": "2001-08-31",
+            "source": "AP Archive",
+            "url": "https://www.youtube.com/watch?v=CbWJNsSN5KE",
+            "classification": "Attributed interview and disputed secondhand claim",
+            "quote": "Well I have not signed anything.",
+            "language": "English soundbite catalogue; Arabic Arafat excerpts in same report",
+            "summary": "Jackson described an apparent agreement to avoid condemning Israel and Zionism; Shaath disputed that interpretation and said his document did not rule out condemnation of alleged Israeli practices.",
+            "uncertainty": "No authenticated signed document; original playback unverified. Do not treat Jackson’s account as proof of Arafat’s commitment."
+          }
+        ],
+        "Video & Audio Archive": [
+          {
+            "id": "AV-787",
+            "title": "Reverend says Arafat agrees to remove anti-Israeli language",
+            "date": "2001-08-31",
+            "publication_date": "2015-07-21 (digital upload)",
+            "source": "Associated Press Archive",
+            "url": "https://www.youtube.com/watch?v=CbWJNsSN5KE",
+            "classification": "Edited news footage; catalogue verified",
+            "summary": "Includes Jackson, Shaath and Arafat excerpts; disagreement over the Palestinian delegation’s position.",
+            "language": "English and Arabic; AP English translation",
+            "duration": "Not independently established",
+            "rights": "AP licensing applies; link only",
+            "uncertainty": "Catalogue and selected soundbite descriptions checked; complete playback, raw footage, original language transcription and synchronization outstanding."
+          },
+          {
+            "id": "AV-788",
+            "title": "Jenin daytime + Arafat visits wounded",
+            "date": "2001-09-11",
+            "publication_date": "2015-07-21 (digital upload)",
+            "source": "Associated Press Archive",
+            "url": "https://www.youtube.com/watch?v=rlf_-WU-uw8",
+            "classification": "Edited news footage; catalogue verified",
+            "summary": "Edited reporting on civilian conditions and Arafat’s hospital visit.",
+            "language": "Arabic and AP English translation",
+            "duration": "Not independently established",
+            "rights": "AP licensing applies; link only",
+            "uncertainty": "Catalogue and selected soundbite descriptions checked; complete playback, raw footage, original language transcription and synchronization outstanding."
+          }
+        ],
+        "Building the Case...": [
+          {
+            "id": "CASE-1146",
+            "title": "Durban 2001: NGO accusations versus the intergovernmental declaration",
+            "date": "2001-09-08",
+            "source": "UN; NGO Forum; ABC News; Fox News; ERRC",
+            "url": "https://www.un.org/unispal/en/document/auto-insert-206934",
+            "classification": "Comparative documentary assessment",
+            "summary": "The NGO declaration accused Israel of genocide and apartheid. The final intergovernmental declaration did not adopt those characterizations; it recognized Palestinian self-determination and security for all regional states including Israel. Paragraph 61 expressed concern about antisemitism and Islamophobia. The US and Israel withdrew over draft language, while ERRC criticized exclusion of Jews and antisemitism within the NGO forum. Distinguish documented antisemitic conduct, criticism of government policy, advocacy allegations and legal adjudication. Neither text adjudicates genocide or apartheid.",
+            "support": "https://www.hurights.or.jp/wcar/E/ngofinaldc.htm ; https://abcnews.com/International/story?id=80566 ; https://abcnews.com/International/story?id=80565&page=1 ; https://www.foxnews.com/story/u-s-pulls-out-of-racism-conference.amp ; https://usinfo.org/usia/usinfo.state.gov/usa/race/cp030901.htm ; https://www.errc.org/roma-rights-journal/errc-dissociates-itself-from-wcar-ngo-forum",
+            "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-206934 ; https://www.un.org/unispal/en/document/auto-insert-208663 ; https://www.hrw.org/news/2001/09/30/advocacy-un-world-conference-against-racism",
+            "uncertainty": "Full draft negotiation history, NGO roll call, individual allegations and comparative treatment of other states remain unaudited. No inference of collective culpability or legal finding."
+          },
+          {
+            "id": "CASE-1147",
+            "title": "September 26 Peres–Arafat talks: diplomatic commitment and implementation",
+            "date": "2001-09-26",
+            "source": "Reuters; Washington Post; UN Secretary-General",
+            "url": "https://www.chron.com/news/nation-world/article/israelis-palestinians-cement-cease-fire-plan-2032500.php",
+            "classification": "Comparative documentary assessment",
+            "summary": "Renewed commitment to Mitchell and Tenet was documented; the parties promised security cooperation and Israel pledged to begin lifting closures and redeploying forces. Contemporary reporting describes continued violence. US coalition-building was reported as context after September 11, not proof of the private motives of every participant.",
+            "support": "https://www.chron.com/news/nation-world/article/israelis-palestinians-cement-cease-fire-plan-2032500.php ; https://www.un.org/unispal/document/auto-insert-213377/ ; https://www.un.org/unispal/en/document/auto-insert-195901",
+            "counterevidence": "https://www.washingtonpost.com/archive/politics/2001/09/27/cease-fire-talks-resume/ed27d8f2-4a59-4ce4-bbb4-ce27ddb65b31/",
+            "uncertainty": "Signed original communiqué and implementation logs not independently authenticated; existing communiqué reproduction retained. No claim that ceasefire was durable."
+          }
+        ]
+      }
+    },
+    {
+      "edition": "5.20",
+      "period": "October–November 2001",
+      "records": [
+        {
+          "id": "I519-001",
+          "event_date": "2001-10-02",
+          "publication_date": "2001-10-03",
+          "source": "Washington Post",
+          "kind": "News article",
+          "title": "Bush Gives Backing To Palestinian State",
+          "summary": "Reports Bush’s conditional endorsement of eventual statehood, rather than formal recognition.",
+          "url": "https://www.washingtonpost.com/archive/politics/2001/10/03/bush-gives-backing-to-palestinian-state/89499c6f-dea8-4428-ac8c-d6ed485b6f44/",
+          "notes": "",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-002",
+          "event_date": "2001-10-02",
+          "publication_date": "2001-10-02",
+          "source": "Guardian",
+          "kind": "News article",
+          "title": "Bush: we want Palestinian state",
+          "summary": "Reports public statehood support and continued emphasis on reducing violence before negotiations.",
+          "url": "https://www.theguardian.com/world/2001/oct/02/israel1",
+          "notes": "",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-003",
+          "event_date": "2001-10-04",
+          "publication_date": "2001-10-04",
+          "source": "Guardian",
+          "kind": "News article",
+          "title": "Middle East peace talks resume despite violence",
+          "summary": "Reports renewed negotiations and mutual allegations of noncompliance with the ceasefire; claims attributed to their respective parties.",
+          "url": "https://www.theguardian.com/world/2001/oct/04/israel.afghanistan",
+          "notes": "",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-004",
+          "event_date": "2001-10-11",
+          "publication_date": "2001-10-11",
+          "source": "Fox News",
+          "kind": "Published transcript",
+          "title": "Full Text of News Conference",
+          "summary": "Publisher reproduction of Bush’s first prime-time press conference; companion to the previously collected White House transcript.",
+          "url": "https://www.foxnews.com/story/full-text-of-news-conference",
+          "notes": "Publisher date October 11, 2001; updated January 13, 2015. Original version and audio unverified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-005",
+          "event_date": "2001-10-17",
+          "publication_date": "2001-10-17",
+          "source": "United Nations Secretary-General",
+          "kind": "Official statement",
+          "title": "SECRETARY-GENERAL CONDEMNS ASSASSINATION OF ISRAELI CABINET MEMBER",
+          "summary": "Condemns the assassination of Rehavam Ze’evi and welcomes Arafat’s reported condemnation and promise of accountability.",
+          "url": "https://www.un.org/unispal/document/auto-insert-213298/",
+          "notes": "SG/SM/8001; evidence of expressed positions, not proof of enforcement.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-006",
+          "event_date": "2001-10-17",
+          "publication_date": "2001-10-17",
+          "source": "Israel / United Nations",
+          "kind": "Diplomatic letter",
+          "title": "Measures to eliminate international terrorism – Letter from Israel",
+          "summary": "Israeli diplomatic representative reports assassination and PFLP claim of responsibility; broader accusations remain attributed to the government.",
+          "url": "https://www.un.org/unispal/document/auto-insert-189256/",
+          "notes": "A/56/483-S/2001/975. Document reproduced by UN; claims distinguished from adjudicated findings.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-007",
+          "event_date": "2001-10-17",
+          "publication_date": "2001-10-17",
+          "source": "UNSCO",
+          "kind": "Official statement",
+          "title": "Statement by the U.N. Special Co-ordinator",
+          "summary": "Roed-Larsen condemns the assassination and describes his meeting with Arafat; reports that recent de-escalation efforts were jeopardized.",
+          "url": "https://www.un.org/unispal/document/auto-insert-197762/",
+          "notes": "Arafat’s comments are reported by the coordinator, not an independently authenticated original recording.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-008",
+          "event_date": "2001-10-26",
+          "publication_date": "2001-10-26",
+          "source": "Reuters",
+          "kind": "News article",
+          "title": "New negotiations, new violence in Mideast",
+          "summary": "Reports renewed security negotiations and disagreement about whether Israeli withdrawal should be conditional.",
+          "url": "https://www.chron.com/news/nation-world/article/new-negotiations-new-violence-in-mideast-2045784.php",
+          "notes": "Reuters syndication in Houston Chronicle; original wire timestamp unverified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-009",
+          "event_date": "2001-11-10",
+          "publication_date": "2001-11-10",
+          "source": "NBC News",
+          "kind": "Broadcast catalogue acquisition lead",
+          "title": "The War / Bush United Nations Address / Mazar-I-Sharif",
+          "summary": "Individual archival abstract describes coverage of Bush’s UN address, principally on the wider anti-terrorism campaign. Abstract does not confirm whether the Palestine passage was aired.",
+          "url": "https://tvnews.library.vanderbilt.edu/broadcasts/653353",
+          "notes": "Vanderbilt segment 653353; educational research access only; no playback.",
+          "language": "English publisher text or translation",
+          "status": "Individual catalogue abstract checked"
+        },
+        {
+          "id": "I519-010",
+          "event_date": "2001-11-18",
+          "publication_date": "2001-11-19",
+          "source": "ABC News",
+          "kind": "Official transcript of network interview",
+          "title": "Interview On ABC’s \"This Week\"",
+          "summary": "Powell discusses the seven-day calm condition and emphasizes implementation of Mitchell rather than introducing a new plan.",
+          "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/6218.htm",
+          "notes": "State Department transcript released November 19; original broadcast November 18; transcript begins in progress.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I519-011",
+          "event_date": "2001-11-19",
+          "publication_date": "2001-11-19",
+          "source": "ABC News",
+          "kind": "Broadcast catalogue acquisition lead",
+          "title": "Middle East / Peace / Powell Stance",
+          "summary": "Catalogue lists a segment about Powell’s Middle East policy; no content beyond label inferred.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-11",
+          "notes": "Monthly index excerpt only; clip identifier and duration unverified.",
+          "language": "English publisher text or translation",
+          "status": "Indexed catalogue label checked"
+        },
+        {
+          "id": "I519-012",
+          "event_date": "2001-11-21",
+          "publication_date": "2001-11-21",
+          "source": "NPR / US Department of State",
+          "kind": "Official transcript of broadcast interview",
+          "title": "Interview on National Public Radio",
+          "summary": "Powell explains his Louisville address as a comprehensive restatement of longstanding US positions, including the status of the West Bank and Gaza as occupied territory.",
+          "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/6294.htm",
+          "notes": "Original audio and programme duration unverified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        }
+      ],
+      "collections": {
+        "The Land Through Time": [],
+        "In Their Own Words": [
+          {
+            "id": "QUOTE-788",
+            "title": "George W. Bush — October 2 statehood objective",
+            "date": "2001-10-02",
+            "source": "White House",
+            "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011002-1.html",
+            "classification": "Official English-language transcript",
+            "quote": "The idea of a Palestinian state has always been part of a vision",
+            "language": "English original",
+            "summary": "Bush conditioned the objective on respect for Israel’s existence and stressed implementation of Mitchell; a diplomatic vision is not formal recognition.",
+            "uncertainty": "Transcript wording differs slightly from some press reproductions; audiovisual synchronization outstanding."
+          },
+          {
+            "id": "QUOTE-789",
+            "title": "Colin Powell — Israeli occupation and negotiations",
+            "date": "2001-11-19",
+            "source": "Yale Avalon / US State Department",
+            "url": "https://avalon.law.yale.edu/sept11/powell_brief39.asp",
+            "classification": "Reproduced official English-language transcript",
+            "quote": "For the sake of Palestinians and Israelis alike, the occupation must end.",
+            "language": "English original",
+            "summary": "Powell called for negotiated termination of occupation, cessation of settlement activity and Palestinian acceptance of Israel’s legitimacy and security.",
+            "uncertainty": "Full original speech recording not authenticated; UN reproduction corroborates the speech."
+          }
+        ],
+        "Video & Audio Archive": [
+          {
+            "id": "AV-789",
+            "title": "President Meets with Congressional Leaders — official media links",
+            "date": "2001-10-02",
+            "publication_date": "2001-10-02 (archived transcript; upload date unknown)",
+            "source": "White House",
+            "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011002-1.html",
+            "classification": "Institutional audiovisual acquisition lead",
+            "summary": "Official page displays audio and video links for the remarks in which Bush discussed Palestinian statehood.",
+            "language": "English",
+            "duration": "Transcript time span 9 minutes; actual media duration unverified",
+            "rights": "Government transcript; recording-specific terms not audited; link only",
+            "uncertainty": "Legacy media links listed, actual playback not verified."
+          },
+          {
+            "id": "AV-790",
+            "title": "UN General Assembly 56th session — George W. Bush address",
+            "date": "2001-11-10",
+            "publication_date": "Digital upload date unverified",
+            "source": "United Nations webcast archive",
+            "url": "https://www.un.org/webcast/ga/56/statements/sat011110.htm",
+            "classification": "Institutional webcast catalogue acquisition lead",
+            "summary": "Morning-session index lists video and English text for the United States president. White House transcript confirms the two-state passage.",
+            "language": "English",
+            "duration": "Unverified",
+            "rights": "UN media rights and access terms unverified; link only",
+            "uncertainty": "Indexed catalogue checked; direct access failed. No full recording or playback verified."
+          }
+        ],
+        "Building the Case...": [
+          {
+            "id": "CASE-1148",
+            "title": "October–November 2001 — what changed in US two-state diplomacy?",
+            "date": "2001-11-19",
+            "source": "White House; US State Department; Yale Avalon; United Nations",
+            "url": "https://avalon.law.yale.edu/sept11/powell_brief39.asp",
+            "classification": "Comparative documentary assessment",
+            "summary": "October 2 endorsement was conditional. November 10 UN speech named Israel and Palestine as the two-state objective. November 19 Powell called for Palestinian security enforcement and acceptance of Israel, an end to Israeli settlement activity, negotiated termination of occupation and renewed diplomacy; announced Zinni as senior adviser. These statements do not amount to formal recognition, a finalized map or an implemented treaty.",
+            "support": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011002-1.html ; https://georgewbush-whitehouse.archives.gov/news/releases/2001/11/20011110-3.html ; https://www.un.org/unispal/document/auto-insert-206770/",
+            "counterevidence": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/6294.htm ; Powell described the policy as a restatement of existing positions rather than wholly new policy.",
+            "uncertainty": "No internal policy deliberations, agreed borders or implementation record established by these speeches."
+          }
+        ]
+      },
+      "rechecked": [
+        "MAP-535 rechecked: World Bank March 2002 report, PDF page 26 (printed page 10), September 15 2001 West Bank checkpoint map credits Ministry of Planning and International Cooperation, Special Technical Unit. Indexed visual description checked; screenshot failed. Movement controls do not establish sovereignty or ownership. Existing map retained unchanged; no duplicate acquisition."
+      ]
+    },
+    {
+      "edition": "5.21",
+      "period": "December 2001",
+      "records": [
+        {
+          "id": "I520-001",
+          "event_date": "2001-12-02",
+          "publication_date": "2001-12-02",
+          "source": "ABC News",
+          "kind": "News article",
+          "title": "Israel Wracked by Bus, Mall Bombings",
+          "summary": "ABC reports deadly attacks against Israeli civilians, Palestinian Authority condemnation and announced arrests, and Israeli movement restrictions.",
+          "url": "https://abcnews.com/International/story?id=80367&page=1",
+          "notes": "Display date Dec 2; article dateline Dec 3. Report covers Dec 1–2 and later developments; exact version history unknown.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I520-002",
+          "event_date": "2001-12-03",
+          "publication_date": "2001-12-03",
+          "source": "ABC News",
+          "kind": "News article",
+          "title": "Sharon: Arafat to Blame for Mideast Violence",
+          "summary": "Sharon assigns responsibility to Arafat in a televised address; ABC reports Israeli military response and cabinet decisions. Attribution not proof of personal responsibility.",
+          "url": "https://abcnews.com/International/story?id=80364&page=1",
+          "notes": "Related Dec 4 version id=80362 not counted independently.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I520-003",
+          "event_date": "2001-12-08",
+          "publication_date": "2015-07-21",
+          "source": "AP Archive",
+          "kind": "Edited news video catalogue",
+          "title": "APTN interview with Palestinian leader",
+          "summary": "Arafat claims enforcement efforts and seeks American pressure on Israel; AP reports Israeli skepticism about the arrests.",
+          "url": "https://www.youtube.com/watch?v=M5mY6-ohllQ",
+          "notes": "Historical event Dec 8; digital upload July 21 2015. Catalogue only; no playback.",
+          "language": "English original soundbites",
+          "status": "Catalogue description checked"
+        },
+        {
+          "id": "I520-004",
+          "event_date": "2001-12-14",
+          "publication_date": "2001-12-14",
+          "source": "UN Security Council / Egypt and Tunisia",
+          "kind": "Draft resolution",
+          "title": "Egypt and Tunisia: draft resolution (S/2001/1199)",
+          "summary": "Draft condemns terror targeting civilians, calls for ending violence and encourages monitoring and renewed negotiations. Not adopted.",
+          "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2001%2F1199&t=pdf",
+          "notes": "Both PDF pages extracted; screenshots failed. Existing veto event retained separately.",
+          "language": "English original",
+          "status": "Official document text checked; screenshot failed"
+        },
+        {
+          "id": "I520-005",
+          "event_date": "2001-12-15",
+          "publication_date": "2001-12-14",
+          "source": "United Nations",
+          "kind": "Official press release",
+          "title": "Security Council fails to adopt resolution on Middle East situation, to condemn use of force, encourage monitoring mechanism",
+          "summary": "UN summary records US veto (12–1–2) and US objection to political imbalance. Debate continued into Dec 15.",
+          "url": "https://www.un.org/unispal/en/document/auto-insert-212302",
+          "notes": "Archive date Dec 14; text says early morning Dec 15. Distinct from existing vote record.",
+          "language": "English",
+          "status": "Indexed official press release checked"
+        },
+        {
+          "id": "I520-006",
+          "event_date": "2001-12-16",
+          "publication_date": "2001-12-16",
+          "source": "ABC News",
+          "kind": "Broadcast catalogue record",
+          "title": "Middle East / Israelis vs. Palestinians / Violence / Arafat",
+          "summary": "Vanderbilt evening-news rundown lists this segment; original wording, footage and factual content not independently checked.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-12",
+          "notes": "Indexed monthly excerpt; direct index retrieval failed. Catalogue title, not on-air headline.",
+          "language": "English",
+          "status": "Catalogue label checked via indexed excerpt"
+        },
+        {
+          "id": "I520-007",
+          "event_date": "2001-12-16",
+          "publication_date": "2001-12-16",
+          "source": "NBC News",
+          "kind": "Broadcast catalogue record",
+          "title": "Middle East / Israelis vs. Palestinians / Violence / Arafat",
+          "summary": "Vanderbilt evening-news rundown lists this segment; original wording, footage and factual content not independently checked.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-12",
+          "notes": "Indexed monthly excerpt; direct index retrieval failed. Catalogue title, not on-air headline.",
+          "language": "English",
+          "status": "Catalogue label checked via indexed excerpt"
+        },
+        {
+          "id": "I520-008",
+          "event_date": "2001-12-16",
+          "publication_date": "2001-12-16",
+          "source": "Associated Press / WIRED",
+          "kind": "Syndicated news article",
+          "title": "Arafat: End Suicide Bombings",
+          "summary": "AP reports Arafat’s Eid address urging cessation of attacks and renewed negotiations; Israeli officials question enforcement.",
+          "url": "https://www.wired.com/2001/12/arafat-end-suicide-bombings/",
+          "notes": "Contemporary English rendering of Arabic address; original full recording and Arabic transcript not recovered.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I520-009",
+          "event_date": "2001-12-19",
+          "publication_date": "2001-12",
+          "source": "United Nations DPR / AFP and other agencies",
+          "kind": "Press digest entry",
+          "title": "Fatah reaffirms ceasefire (editorial label)",
+          "summary": "UN monthly digest reports a Fatah leaflet affirming the Dec 16 speech and ceasefire. The original leaflet was not recovered.",
+          "url": "https://www.un.org/unispal/en/document/auto-insert-195071",
+          "notes": "Secondary digest, not a verified original leaflet. Exact digest release day not established.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I520-010",
+          "event_date": "2001-12-21",
+          "publication_date": "2001-12-21",
+          "source": "ABC News",
+          "kind": "Broadcast catalogue record",
+          "title": "Middle East / Israelis vs. Palestinians / Violence",
+          "summary": "Vanderbilt evening-news rundown lists this segment; original wording, footage and factual content not independently checked.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-12",
+          "notes": "Indexed monthly excerpt; direct index retrieval failed. Catalogue title, not on-air headline.",
+          "language": "English",
+          "status": "Catalogue label checked via indexed excerpt"
+        },
+        {
+          "id": "I520-011",
+          "event_date": "2001-12-21",
+          "publication_date": "2001-12-21",
+          "source": "NBC News",
+          "kind": "Broadcast catalogue record",
+          "title": "Middle East / Israelis vs. Palestinians / Violence / Cease-Fire",
+          "summary": "Vanderbilt evening-news rundown lists this segment; original wording, footage and factual content not independently checked.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-12",
+          "notes": "Indexed monthly excerpt; direct index retrieval failed. Catalogue title, not on-air headline.",
+          "language": "English",
+          "status": "Catalogue label checked via indexed excerpt"
+        },
+        {
+          "id": "I520-012",
+          "event_date": "2001-12-21",
+          "publication_date": "2001-12-21",
+          "source": "Associated Press / The Independent",
+          "kind": "Syndicated news article",
+          "title": "Hamas orders halt to suicide bomb attacks",
+          "summary": "AP reports an announced suspension of selected attacks by Hamas. This is a declared position, not evidence of durable compliance.",
+          "url": "https://www.independent.co.uk/news/world/middle-east/hamas-orders-halt-to-suicide-bomb-attacks-9204064.html",
+          "notes": "Corroborated by UPI; original leaflet not obtained; avoid treating as universal renunciation of violence.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I520-013",
+          "event_date": "2001-12-21",
+          "publication_date": "2001-12-21",
+          "source": "UPI",
+          "kind": "News article",
+          "title": "Hamas stops suicide attacks",
+          "summary": "UPI reports the announced suspension and attributes the decision to political pressures and internal Palestinian interests.",
+          "url": "https://www.upi.com/Archives/2001/12/21/Hamas-stops-suicide-attacks/4671008910800/",
+          "notes": "Scope and implementation remain unresolved; original statement not authenticated.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        },
+        {
+          "id": "I520-014",
+          "event_date": "2001-12-24",
+          "publication_date": "2001-12-24",
+          "source": "CNN",
+          "kind": "Broadcast catalogue record",
+          "title": "Christmas / Bethlehem, Vatican",
+          "summary": "Vanderbilt evening-news rundown lists this segment; original wording, footage and factual content not independently checked.",
+          "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-12",
+          "notes": "Indexed monthly excerpt; direct index retrieval failed. Catalogue title, not on-air headline.",
+          "language": "English",
+          "status": "Catalogue label checked via indexed excerpt"
+        },
+        {
+          "id": "I520-015",
+          "event_date": "2001-12-24",
+          "publication_date": "2001-12-25",
+          "source": "Palestine Media Center / PAC reproduction",
+          "kind": "Speech transcript reproduction",
+          "title": "President Arafat Addresses the Palestinian People On Christmas",
+          "summary": "Reproduced English text of Arafat’s Christmas address protests restrictions on travel to Bethlehem and reiterates commitment to a negotiated peace.",
+          "url": "https://www.pac-usa.org/president_arafat1.htm",
+          "notes": "Event Dec 24, reproduction dated Dec 25. Claims about restrictions attributed; original Arabic and recording unverified.",
+          "language": "English publisher text or translation",
+          "status": "Publisher text or indexed excerpt checked"
+        }
+      ],
+      "collections": {
+        "The Land Through Time": [
+          {
+            "id": "MAP-538",
+            "title": "Corpus Separatum, 1947 — OCHA Bethlehem report reproduction",
+            "period": "1947 proposed international regime; reproduced May 2009",
+            "created": "Original map date attributed to 1947 by OCHA; reproduction May 2009",
+            "source": "UN OCHA, Shrinking Space: Urban Contraction and Rural Fragmentation in the Bethlehem Governorate",
+            "url": "https://unispal.un.org/pdfs/BETHLAND_May01.pdf#page=2",
+            "classification": "Later reproduction of proposed boundary map; acquisition lead",
+            "summary": "Page 2 reproduces a map of the proposed international Jerusalem–Bethlehem area with proposed boundary, road and rail legend. Not an implemented boundary, ownership map or 2001 closure map.",
+            "uncertainty": "Indexed figure description and surrounding text checked; screenshot failed. Original map imprint, cartographer and reproduction lineage not independently authenticated.",
+            "rights": "Original map and reproduction terms unverified; link only"
+          }
+        ],
+        "In Their Own Words": [
+          {
+            "id": "QUOTE-790",
+            "title": "Yasser Arafat — effort versus results",
+            "date": "2001-12-08",
+            "source": "AP Archive",
+            "url": "https://www.youtube.com/watch?v=M5mY6-ohllQ",
+            "classification": "Original English soundbite as transcribed by AP; claim",
+            "quote": "No one can get 100 per cent results.",
+            "language": "English original",
+            "summary": "Arafat argued that enforcement results could not be guaranteed while asserting his willingness to make efforts. Israeli officials disputed the adequacy of the arrests described by AP.",
+            "uncertainty": "Edited catalogue transcription, not full interview or independently verified enforcement statistics."
+          },
+          {
+            "id": "QUOTE-791",
+            "title": "Yasser Arafat — Eid address calling for cessation of attacks",
+            "date": "2001-12-16",
+            "source": "Associated Press / WIRED",
+            "url": "https://www.wired.com/2001/12/arafat-end-suicide-bombings/",
+            "classification": "Contemporary English translation in syndicated report",
+            "quote": "I call for a complete stop to all activities, especially the suicide attacks that we condemn always.",
+            "language": "Arabic original not recovered; AP English translation",
+            "summary": "Televised address urged cessation and a return to negotiations. Contemporary Guardian and Irish Times reports corroborate the substance but use differing English phrasing.",
+            "uncertainty": "Original Arabic text and complete recording not verified; claim of compliance remains unproved."
+          }
+        ],
+        "Video & Audio Archive": [
+          {
+            "id": "AV-791",
+            "title": "APTN interview with Palestinian leader",
+            "date": "2001-12-08",
+            "publication_date": "2015-07-21",
+            "source": "AP Archive",
+            "url": "https://www.youtube.com/watch?v=M5mY6-ohllQ",
+            "classification": "Edited news footage catalogue; soundbites transcribed",
+            "summary": "AP interview with Arafat discussing international diplomacy, arrests, enforcement and negotiations. Includes disputed claims about Israeli and Palestinian conduct.",
+            "language": "English",
+            "duration": "Unverified",
+            "rights": "AP licensing; linked only",
+            "uncertainty": "Publisher catalogue and selected soundbites checked; full interview and playback unavailable."
+          }
+        ],
+        "Building the Case...": [
+          {
+            "id": "CASE-1149",
+            "title": "December 2001 veto: did the draft omit terrorism?",
+            "date": "2001-12-14",
+            "source": "UN Security Council S/2001/1199 and SC/7242",
+            "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2001%2F1199&t=pdf",
+            "classification": "Textual comparative audit of a vetoed draft and diplomatic objections",
+            "summary": "Draft preamble mentions terror harming Israeli and Palestinian civilians; operative paragraph 2 condemns terror targeting civilians. United States argued text isolated Israel and inadequately addressed terrorism against it. 12 in favor, US against, UK and Norway abstained. Text does not specifically identify Hamas or Islamic Jihad. Draft was not adopted. Distinguish the literal wording from judgments about balance.",
+            "support": "https://www.un.org/unispal/en/document/auto-insert-212302 ; https://www.un.org/unispal/document/auto-insert-179450/",
+            "counterevidence": "US diplomatic objection concerns specificity and political balance; text expressly condemns terror. Neither a veto nor a draft proves individual culpability.",
+            "uncertainty": "Full meeting transcript and visual PDF inspection pending; broader comparative double-standard analysis requires a matched sample."
+          },
+          {
+            "id": "CASE-1150",
+            "title": "December 16–21 2001: public ceasefire commitment versus verified enforcement",
+            "date": "2001-12-21",
+            "source": "AP / WIRED; UN DPR digest; AP / Independent; UPI",
+            "url": "https://www.wired.com/2001/12/arafat-end-suicide-bombings/",
+            "classification": "Comparative documentary assessment",
+            "summary": "Arafat publicly urged an end to attacks on Dec 16. UN digest reported Fatah affirmation on Dec 19; AP and UPI reported Hamas announced limited suspension on Dec 21. These establish declarations and reported developments, not comprehensive compliance or a permanent end to violence.",
+            "support": "https://www.un.org/unispal/en/document/auto-insert-195071 ; https://www.independent.co.uk/news/world/middle-east/hamas-orders-halt-to-suicide-bomb-attacks-9204064.html ; https://www.upi.com/Archives/2001/12/21/Hamas-stops-suicide-attacks/4671008910800/",
+            "counterevidence": "https://www.irishtimes.com/news/hamas-suspends-suicide-attacks-on-israel-1.408137 ; Israel doubted the suspension and Islamic Jihad reportedly opposed it.",
+            "uncertainty": "Original Arabic speech and faction statements, enforcement logs and complete daily incident evidence outstanding."
+          }
+        ]
+      },
+      "rechecked": [
+        {
+          "id": "R09-045",
+          "url": "https://www.foxnews.com/story/fox-news-interview-with-yasser-arafat",
+          "finding": "Partial Fox transcript rechecked; Dec 28 2001 publication, Jan 13 2015 update; original interview date and playback unverified."
+        },
+        {
+          "id": "CASE-572",
+          "url": "https://www.un.org/unispal/en/document/auto-insert-212302",
+          "finding": "Existing monitoring case retained; new case narrowly audits literal draft wording versus US rationale."
+        }
+      ]
+    }
+  ]
+}
