@@ -39,6 +39,58 @@
     "status": "Source page checked"
   },
   {
+    "id": "I512-009",
+    "event_date": "2001-01-03",
+    "publication_date": "2001-01-03",
+    "source": "White House",
+    "kind": "Official press briefing",
+    "title": "Press briefing by Jake Siewert",
+    "summary": "Spokesman reported that both sides had accepted the parameters with reservations and that US officials would try to reconcile differing interpretations.",
+    "url": "https://clintonwhitehouse6.archives.gov/2001/01/2001-01-03-press-briefing-by-jake-siewert.html",
+    "notes": "Public assessment; private reservations not fully disclosed.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I512-010",
+    "event_date": "2001-01-03",
+    "publication_date": "2001-01-03",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Cabinet Approves Trilateral Anti-Terrorism Apparatus",
+    "summary": "Israeli peace cabinet approved a proposed joint security mechanism, and said dispatch of negotiating teams had not yet been decided.",
+    "url": "https://www.gov.il/en/pages/cabinet-approves-trilateral-anti-terrorism-apparatus",
+    "notes": "Official decision; implementation not established.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I512-011",
+    "event_date": "2001-01-03",
+    "publication_date": "2001-01-04",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "Arafat Accepts Clinton Proposal To Renew Talks",
+    "summary": "Report attributed to US officials Arafat’s conditional acceptance after his White House meeting; maps and several final-status questions remained disputed.",
+    "url": "https://www.washingtonpost.com/archive/politics/2001/01/04/arafat-accepts-clinton-proposal-to-renew-talks/a6a8d26e-47b8-47bb-a708-5f0330fb6210/",
+    "notes": "Event date inferred from dated reporting; official Jan 3 briefing corroborates conditional acceptance.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I512-012",
+    "event_date": "2001-01-07",
+    "publication_date": "2001-01-15",
+    "source": "Office of the Federal Register / NARA",
+    "kind": "Official transcript catalogue",
+    "title": "Remarks at an Israel Policy Forum Dinner in New York City",
+    "summary": "Weekly Compilation, volume 37 issue 2, pp. 28–36; editorial note identifies an incomplete tape.",
+    "url": "https://www.govinfo.gov/app/details/WCPD-2001-01-15/WCPD-2001-01-15-Pg28/context",
+    "notes": "Distinct official edition of previously collected speech; publication date January 15, event January 7.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
     "id": "I83-002",
     "event_date": "2001-01-07",
     "publication_date": "2001-01-07",
@@ -130,6 +182,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I513-001",
+    "event_date": "2001-01-20",
+    "publication_date": "2001-01-11",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Israel Agrees to Marathon Peace Talks",
+    "summary": "Reports Israeli cabinet approval of accelerated talks in Egypt.",
+    "url": "https://abcnews.com/International/story?id=81653&page=1",
+    "notes": "Displayed date Jan 11 conflicts with Jan 20 dateline; event date corroborated by UN monthly review; original publication date unresolved.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
     "id": "I83-007",
     "event_date": "2001-01-20",
     "publication_date": "2001-01-31",
@@ -169,6 +234,84 @@
     "status": "Source page checked"
   },
   {
+    "id": "I513-002",
+    "event_date": "2001-01-23",
+    "publication_date": "2001-01-23",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Two Slayings Suspend Mideast Peace Talks",
+    "summary": "Reports suspension after the deaths of two Israelis and competing accounts of their identities.",
+    "url": "https://abcnews.com/International/story?id=81639&page=1",
+    "notes": "Israeli officials identified the men as civilians; a claim by Hamas disputed that identification. Claims not independently adjudicated.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I513-003",
+    "event_date": "2001-01-23",
+    "publication_date": "2001-01-24",
+    "source": "Reuters / Cayman Compass",
+    "kind": "News article",
+    "title": "Barak suspends talks",
+    "summary": "Reuters reports the recall of Israeli negotiators following the deaths.",
+    "url": "https://www.caymancompass.com/2001/01/24/barak-suspends-talks",
+    "notes": "Syndicated digitized print archive; original scan not inspected.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I513-006",
+    "event_date": "2001-01-23",
+    "publication_date": "2001-01-23",
+    "source": "AP / Independent",
+    "kind": "News article",
+    "title": "Middle East peace talks suspended",
+    "summary": "AP reports discovery of two bodies and recall of Israeli ministers.",
+    "url": "https://www.independent.co.uk/news/world/middle-east/middle-east-peace-talks-suspended-5366407.html",
+    "notes": "Contemporary syndicated report; publisher encoding errors. Anonymous accounts remain attributed.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I513-007",
+    "event_date": "2001-01-23",
+    "publication_date": "2001-01-23",
+    "source": "Guardian",
+    "kind": "News article",
+    "title": "Israel suspends talks after new killings",
+    "summary": "Reports interruption of talks and Qureia condemnation of the deaths.",
+    "url": "https://www.theguardian.com/world/2001/jan/24/israel",
+    "notes": "Publisher displays Jan 23 EST, URL Jan 24; printed date not verified.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I513-004",
+    "event_date": "2001-01-24",
+    "publication_date": "2001-01-24",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "News article",
+    "title": "Talks off again, on again",
+    "summary": "Reports Barak decided Wednesday to resume negotiations Thursday.",
+    "url": "https://www.jta.org/2001/01/24/lifestyle/talks-off-again-on-again",
+    "notes": "Contemporary reporting, not original government decision.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I513-005",
+    "event_date": "2001-01-24",
+    "publication_date": "2001-01-25",
+    "source": "Reuters / Cayman Compass",
+    "kind": "News article",
+    "title": "Israelis expected to return to talks",
+    "summary": "Reports Palestinian negotiator Yasser Abed Rabbo expected the Israeli delegation to return Thursday.",
+    "url": "https://www.caymancompass.com/2001/01/25/israelis-expected-to-return-to-talks",
+    "notes": "Prediction reported Jan 25; event is Wednesday statement, not actual return. UN review corroborates Jan 25 resumption.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
+  },
+  {
     "id": "I83-009",
     "event_date": "2001-01-25",
     "publication_date": "2001-01-31",
@@ -206,6 +349,19 @@
     "notes": "Possibility not confirmation; English soundbites indexed; playback and original transmission date unverified.",
     "language": "English (publisher text or translation)",
     "status": "Catalogue text checked; playback pending"
+  },
+  {
+    "id": "I513-008",
+    "event_date": "2001-01-27",
+    "publication_date": "2001-01-28",
+    "source": "PLO Negotiations Affairs Department",
+    "kind": "Official statement reproduction",
+    "title": "Final Statement at Taba",
+    "summary": "Institutional reproduction of the joint conclusion that progress was made but no comprehensive agreement reached.",
+    "url": "https://www.nad.ps/en/media-room/statements/final-statement-taba",
+    "notes": "Distinct institutional edition of existing joint statement record R09-055; page date Jan 28, event Jan 27.",
+    "language": "English publisher text or translation",
+    "status": "Publisher or institutional text checked"
   },
   {
     "id": "I83-011",
@@ -325,6 +481,19 @@
     "status": "Digest text checked; underlying reports pending"
   },
   {
+    "id": "I514-001",
+    "event_date": "2001-02-04",
+    "publication_date": "2001-02-04",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Israeli Elections Loom",
+    "summary": "Reports pre-election polling and endorsements, distinguishing polls from results.",
+    "url": "https://abcnews.com/Politics/story?id=121890&page=1",
+    "notes": "",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
     "id": "I83-013",
     "event_date": "2001-02-04",
     "publication_date": "2001-02-04",
@@ -336,6 +505,58 @@
     "notes": "Indexed catalogue label; not an authenticated on-air headline. Individual link, duration and playback unverified.",
     "language": "Catalogue English; spoken language unverified",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I514-002",
+    "event_date": "2001-02-06",
+    "publication_date": "2001-02-06",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Barak Concedes Defeat in Israel",
+    "summary": "Reports Barak conceded and announced intention to leave party leadership and parliamentary seat.",
+    "url": "https://abcnews.com/International/story?id=81537&page=1",
+    "notes": "",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-003",
+    "event_date": "2001-02-06",
+    "publication_date": "2001-02-06",
+    "source": "UPI",
+    "kind": "News article",
+    "title": "Sharon wins elections for prime minister",
+    "summary": "Election-night reporting based on exit polls, not the certified count.",
+    "url": "https://www.upi.com/amp/Archives/2001/02/06/Sharon-wins-elections-for-prime-minister/4207981435600/",
+    "notes": "",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-004",
+    "event_date": "2001-02-06",
+    "publication_date": "2001-02-12",
+    "source": "Israel Central Elections Committee",
+    "kind": "Primary gazette document",
+    "title": "הודעה על תוצאות בחירות מיוחדות לראש הממשלה",
+    "summary": "Certified notice records 1,698,077 votes for Sharon, 1,023,944 for Barak, 83,917 invalid votes and 4,504,769 registered electors.",
+    "url": "https://www.gov.il/BlobFolder/guide/election-committee-history/he/history_election-dates_special-results.pdf#page=2",
+    "notes": "Distinct original gazette scan, supplement to I83-014 and I276-011. Signed Feb 11, published Feb 12; screenshot clearly says election Feb 6, contrary to indexed extraction. Printed percentages 62.39 and 37.61; raw counts imply 62.38 and 37.62 rounded.",
+    "language": "Hebrew; English summary",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-005",
+    "event_date": "2001-02-06",
+    "publication_date": "2001-02-07",
+    "source": "Houston Chronicle",
+    "kind": "News article",
+    "title": "Sharon wins by landslide",
+    "summary": "Reports election outcome and Sharon’s invitation to Labor for a unity government; preliminary vote figures.",
+    "url": "https://www.chron.com/news/article/sharon-wins-by-landslide-2011575.php",
+    "notes": "",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
   },
   {
     "id": "I83-014",
@@ -468,6 +689,19 @@
     "status": "Institutional index checked; underlying document pending"
   },
   {
+    "id": "I514-006",
+    "event_date": "2001-02-08",
+    "publication_date": "2001-02-08",
+    "source": "AFP via Irish Times",
+    "kind": "Syndicated news article",
+    "title": "New government not bound by Clinton proposals: Barak",
+    "summary": "Reports outgoing prime minister’s letter to Bush disavowing binding effect of unsigned negotiating proposals.",
+    "url": "https://www.irishtimes.com/news/new-government-not-bound-by-clinton-proposals-barak-1.373912",
+    "notes": "AFP dispatch quoting statement; signed original letter not recovered.",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
     "id": "I276-010",
     "event_date": "2001-02-09",
     "publication_date": "2002-01-02",
@@ -520,6 +754,19 @@
     "status": "Reproduced statement checked; original dispatch pending"
   },
   {
+    "id": "I514-007",
+    "event_date": "2001-02-13",
+    "publication_date": "2001-02-13",
+    "source": "UNSCO",
+    "kind": "Official press release",
+    "title": "Impact on the Palestinian Economy of the Recent Confrontations",
+    "summary": "UN estimates accumulated losses at $1.15 billion and reports World Bank poverty estimate of 32%.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199698/",
+    "notes": "Contemporaneous model estimates, not final audited accounts; full underlying methodology not checked.",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
     "id": "I83-016",
     "event_date": "2001-02-24",
     "publication_date": "2001-02-28",
@@ -544,6 +791,45 @@
     "notes": "Indexed catalogue label; not authenticated on-air headline. Playback and segment identifier pending.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I514-008",
+    "event_date": "2001-02-25",
+    "publication_date": "2001-02-25",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Press Availability with Palestinian Authority Chairman Yasir Arafat",
+    "summary": "Arafat reiterates commitment to peace process; Powell addresses economic conditions and violence.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/934.htm",
+    "notes": "Arabic remarks interpreted in official transcript.",
+    "language": "English and interpreted Arabic",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-009",
+    "event_date": "2001-02-25",
+    "publication_date": "2001-02-26",
+    "source": "US State Department Washington File (mirror)",
+    "kind": "Official transcript reproduction",
+    "title": "Transcript: Powell-Sharon on Israeli-Palestinian Conflict",
+    "summary": "Powell urges reciprocal de-escalation; Sharon conditions talks on reduction in violence.",
+    "url": "https://usinfo.org/wf-archive/2001/010226/epf123.htm",
+    "notes": "Reproduction dated Feb 26 of Feb 25 briefing; not original video.",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-010",
+    "event_date": "2001-02-25",
+    "publication_date": "2001-02-25",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Press Remarks En Route to Kuwait",
+    "summary": "Powell assesses meetings with Barak, Sharon and Arafat.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/937.htm",
+    "notes": "",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
   },
   {
     "id": "I83-017",
@@ -622,6 +908,84 @@
     "notes": "Indexed catalogue label; not an authenticated on-air headline. Individual link, duration and playback unverified.",
     "language": "Catalogue English; spoken language unverified",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I514-011",
+    "event_date": "2001-03-06",
+    "publication_date": "2001-03-06",
+    "source": "Knesset",
+    "kind": "Primary government document",
+    "title": "קווי היסוד של הממשלה בראשות אריאל שרון",
+    "summary": "Government policy guidelines list security, peace, Jerusalem, settlement development and equality among citizens.",
+    "url": "https://m.knesset.gov.il/mk/government/documents/kaveiyesod2001.pdf",
+    "notes": "PDF text retrieved; screenshot failed. Document date separate from digitization.",
+    "language": "Hebrew; English summary",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-012",
+    "event_date": "2001-03-06",
+    "publication_date": "2001-03-06",
+    "source": "Knesset",
+    "kind": "Primary coalition agreement",
+    "title": "הסכם קואליציוני",
+    "summary": "Likud and One Israel agree to a unity coalition; annexed government guidelines incorporated.",
+    "url": "https://m.knesset.gov.il/mk/government/documents/coal2001oneis.pdf",
+    "notes": "PDF text retrieved; screenshot failed.",
+    "language": "Hebrew; English summary",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-013",
+    "event_date": "2001-03-07",
+    "publication_date": "2001-03-07",
+    "source": "CBS News",
+    "kind": "News article",
+    "title": "Sharon: Peace, But Not At Any Price",
+    "summary": "Reports swearing-in and Knesset confidence vote of 72–21, with Sharon linking talks to cessation of violence.",
+    "url": "https://www.cbsnews.com/news/sharon-peace-but-not-at-any-price/",
+    "notes": "Contemporary reported vote; original roll call pending.",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-014",
+    "event_date": "2001-03-07",
+    "publication_date": "2001-03-08",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "Sharon Sworn In as Israeli Premier",
+    "summary": "Reports unity government, security preconditions and Palestinian response.",
+    "url": "https://www.washingtonpost.com/archive/politics/2001/03/08/sharon-sworn-in-as-israeli-premier/355d48a5-2971-4bd8-af22-81d3c268a8c3/",
+    "notes": "",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I514-015",
+    "event_date": "2001-03-07",
+    "publication_date": "2001-03-07",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Sharon",
+    "summary": "CNN Evening News segment listed in Vanderbilt monthly index.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-3",
+    "notes": "Catalogue label, not a verified on-air headline.",
+    "language": "English publisher text",
+    "status": "Indexed catalogue checked; original on-air wording and playback unaudited"
+  },
+  {
+    "id": "I514-016",
+    "event_date": "2001-03-07",
+    "publication_date": "",
+    "source": "Knesset",
+    "kind": "Official legislative history",
+    "title": "Basic-Law: The Government (2001)",
+    "summary": "Amendment passed March 7 reversing direct election of prime minister, effective at 16th Knesset election.",
+    "url": "https://main.knesset.gov.il/en/activity/pages/basiclaws.aspx?os=..",
+    "notes": "Retrospective institutional description; publication date field denotes legislative event, page publication date unknown.",
+    "language": "English publisher text",
+    "status": "Publisher or institutional text checked"
   },
   {
     "id": "I83-022",
@@ -2548,6 +2912,19 @@
     "status": "Indexed source text checked; playback or underlying claims not independently audited"
   },
   {
+    "id": "I281-002",
+    "event_date": "2001-11-19",
+    "publication_date": "2001-11-19",
+    "source": "US Department of State",
+    "kind": "Press briefing",
+    "title": "On-The-Record Briefing En Route From Louisville, Kentucky, to Washington, DC",
+    "summary": "Powell discussed proposed security committee meetings and the anticipated travel of US envoys.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/6227.htm",
+    "notes": "Indexed transcript; announced meetings are not evidence of implementation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; playback or underlying claims not independently audited"
+  },
+  {
     "id": "R09-060",
     "event_date": "2001-11-19",
     "publication_date": "2001-11-19",
@@ -2598,19 +2975,6 @@
     "notes": "Publisher description indexed; footage not playback audited; duration unknown; AP licensing.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I281-002",
-    "event_date": "2001-11-19",
-    "publication_date": "2001-11-19",
-    "source": "US Department of State",
-    "kind": "Press briefing",
-    "title": "On-The-Record Briefing En Route From Louisville, Kentucky, to Washington, DC",
-    "summary": "Powell discussed proposed security committee meetings and the anticipated travel of US envoys.",
-    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/6227.htm",
-    "notes": "Indexed transcript; announced meetings are not evidence of implementation.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source text checked; playback or underlying claims not independently audited"
   },
   {
     "id": "R87-005",
@@ -2691,6 +3055,19 @@
     "status": "Publisher search excerpt checked"
   },
   {
+    "id": "I281-004",
+    "event_date": "2001-12-04",
+    "publication_date": "2001-12-04",
+    "source": "US White House",
+    "kind": "Official statement",
+    "title": "President Announces Progress on Financial Fight Against Terror",
+    "summary": "Bush announced asset blocking against the Holy Land Foundation and other entities alleged to support Hamas.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/12/20011204-8.html",
+    "notes": "Executive action and allegation at this date; later criminal convictions are distinct.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; playback or underlying claims not independently audited"
+  },
+  {
     "id": "R09-047",
     "event_date": "2001-12-04",
     "publication_date": "2001-12-04",
@@ -2715,19 +3092,6 @@
     "notes": "Item 2; indexed excerpt, not an authenticated on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I281-004",
-    "event_date": "2001-12-04",
-    "publication_date": "2001-12-04",
-    "source": "US White House",
-    "kind": "Official statement",
-    "title": "President Announces Progress on Financial Fight Against Terror",
-    "summary": "Bush announced asset blocking against the Holy Land Foundation and other entities alleged to support Hamas.",
-    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/12/20011204-8.html",
-    "notes": "Executive action and allegation at this date; later criminal convictions are distinct.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source text checked; playback or underlying claims not independently audited"
   },
   {
     "id": "I281-005",
@@ -2795,19 +3159,6 @@
     "status": "Indexed source metadata checked; underlying factual audit pending"
   },
   {
-    "id": "R87-018",
-    "event_date": "2001-12-16",
-    "publication_date": "2001-12",
-    "source": "United Nations / Palestinian representative",
-    "kind": "Attributed speech excerpt",
-    "title": "Arafat calls for cessation of violence",
-    "summary": "A Palestinian representative subsequently quoted Arafat’s Eid address urging cessation of attacks and accountability.",
-    "url": "https://www.un.org/unispal/document/auto-insert-184445/",
-    "notes": "Attributed English rendering in General Assembly debate; original Arabic and recording outstanding.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "I281-009",
     "event_date": "2001-12-16",
     "publication_date": "2001-12-16",
@@ -2843,6 +3194,32 @@
     "summary": "CNN reported reactions to Arafat’s call for a ceasefire.",
     "url": "https://transcripts.cnn.com/show/sm/date/2001-12-16/segment/25",
     "notes": "Publisher marks transcript provisional; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; playback or underlying claims not independently audited"
+  },
+  {
+    "id": "R87-018",
+    "event_date": "2001-12-16",
+    "publication_date": "2001-12",
+    "source": "United Nations / Palestinian representative",
+    "kind": "Attributed speech excerpt",
+    "title": "Arafat calls for cessation of violence",
+    "summary": "A Palestinian representative subsequently quoted Arafat’s Eid address urging cessation of attacks and accountability.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184445/",
+    "notes": "Attributed English rendering in General Assembly debate; original Arabic and recording outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I281-012",
+    "event_date": "2001-12-17",
+    "publication_date": "2001-12-17",
+    "source": "CNN",
+    "kind": "Rush transcript",
+    "title": "PLO Leader Yasser Arafat Yesterday Called for an End to Suicide Bombings",
+    "summary": "CNN reported US and Israeli reactions to the previous day’s address.",
+    "url": "https://transcripts.cnn.com/show/ltm/date/2001-12-17/segment/03",
+    "notes": "Publication/broadcast date distinct from speech date; provisional transcript.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; playback or underlying claims not independently audited"
   },
@@ -2884,19 +3261,6 @@
     "notes": "December 18 Washington File release describes December 17 remarks; original recording unavailable.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I281-012",
-    "event_date": "2001-12-17",
-    "publication_date": "2001-12-17",
-    "source": "CNN",
-    "kind": "Rush transcript",
-    "title": "PLO Leader Yasser Arafat Yesterday Called for an End to Suicide Bombings",
-    "summary": "CNN reported US and Israeli reactions to the previous day’s address.",
-    "url": "https://transcripts.cnn.com/show/ltm/date/2001-12-17/segment/03",
-    "notes": "Publication/broadcast date distinct from speech date; provisional transcript.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed source text checked; playback or underlying claims not independently audited"
   },
   {
     "id": "I281-013",
