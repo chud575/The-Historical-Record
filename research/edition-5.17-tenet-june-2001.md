@@ -1,0 +1,10 @@
+# Edition 5.17 — June 2001: Tenet ceasefire implementation
+Supplementary source audit, not a replacement for existing annual loaders.
+- June 3: NBC Meet the Press and CNN Late Edition interviews with Colin Powell: https://2001-2009.state.gov/secretary/former/powell/remarks/2001/3255.htm and https://2001-2009.state.gov/secretary/former/powell/remarks/2001/3245.htm (indexed transcript excerpts only; direct access blocked).
+- June 5: ABC, CIA Director Heads to Mideast: https://abcnews.com/International/story?id=80983&page=1 (publisher text checked).
+- June 8: security talks, reported June 9: https://www.arabnews.com/archive/212524 (publisher text checked).
+- June 14: Israeli briefing asserts both sides accepted the agreement: https://www.gov.il/en/pages/press-briefing-by-maj-gen-eiland-on-the-tenet-cease-fire-agreement-14-jun-2001 (indexed text; direct access failed).
+- June 28: Powell and Peres press conference: https://usinfo.org/wf-archive/2001/010628/epf404.htm (reproduced State Department transcript).
+The work plan provided reciprocal immediate security measures and a process for Israeli redeployment and easing closures, rather than a final settlement. The ECF date June 10, PalQuest date June 11, June 13 entry into effect and Haaretz publication June 14 are distinct metadata: https://www.ecf.org.il/issues/issue/166 ; https://www.palquest.org/en/node/13491 ; https://unispal.un.org/pdfs/798C5B335068EBBA85256CF00075CB6E.pdf . PDF text checked; screenshot failed. The UN June chronology records conditional Palestinian assent and objections; distinguish these from the Israeli briefing's characterization: https://www.un.org/unispal/document/auto-insert-197145/ .
+September 15 checkpoint maps, published March 2002, provide later movement-restriction context, not evidence of June compliance: https://unispal.un.org/pdfs/WB_24931.pdf (contents checked; map images unavailable).
+No claim of exhaustive coverage, playback, signed original or live deployment.
