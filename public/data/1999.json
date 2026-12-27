@@ -3055,6 +3055,19 @@
     "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
+    "event_date": "1999-11-21",
+    "publication_date": "1999-11-21",
+    "source": "Fox News Sunday (unofficial guide)",
+    "kind": "Programme acquisition lead",
+    "title": "Middle East peace process — Barak interview lead",
+    "summary": "Episode 186 lists Ehud Barak as guest on the peace process.",
+    "url": "https://www.cs.cmu.edu/~aarong/from-andrew/fox/titles/foxnews4.html",
+    "notes": "Independent episode guide; not proof of actual Fox News Channel transmission.",
+    "id": "I506-001",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I269-008",
     "event_date": "1999-12-01",
     "publication_date": "1999-12-01",
@@ -3105,6 +3118,19 @@
     "notes": "Official compilation; individual roll-call record not separately retrieved. Institutional position.",
     "language": "English",
     "status": "Indexed source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-12-06",
+    "publication_date": "1999-12-06",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "Dispute Stalls Middle East Talks",
+    "summary": "Abed Rabbo said talks would focus on settlements; U.S. called for restraint.",
+    "url": "https://www.washingtonpost.com/archive/politics/1999/12/07/dispute-stalls-middle-east-talks/a0ea6854-61d7-455a-aeea-1d4d9f1a5723/",
+    "notes": "Digital display Dec 6; URL Dec 7. Original print date unverified.",
+    "id": "I506-002",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I269-011",
@@ -3172,6 +3198,19 @@
     "status": "Source evidence as described; underlying factual audit pending"
   },
   {
+    "event_date": "1999-12-08",
+    "publication_date": "1999-12-08",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Israel-Syrian Peace Negotiations",
+    "summary": "Clinton announces resumption from where the talks had ended; Palestinian track remains a stated priority.",
+    "url": "https://1997-2001.state.gov/statements/1999/991208_clinton_isr_syr.html",
+    "notes": "Excerpt of press conference; agreement to negotiate is not agreement on borders.",
+    "id": "I506-003",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I78-029",
     "event_date": "1999-12-10",
     "publication_date": "1999-12-10",
@@ -3211,6 +3250,19 @@
     "status": "Source evidence as described; underlying factual audit pending"
   },
   {
+    "event_date": "1999-12-13",
+    "publication_date": "1999-12-14",
+    "source": "RTÉ",
+    "kind": "News article",
+    "title": "Israel and Syria hold peace talks in Washington",
+    "summary": "RTÉ reports a parliamentary vote of 47 in favour, 31 against and 24 abstentions on the talks.",
+    "url": "https://www.rte.ie/news/1999/1214/4682-israel/",
+    "notes": "Date inferred from last night; 18 other members unclassified; original roll call not checked.",
+    "id": "I506-004",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I78-032",
     "event_date": "1999-12-15",
     "publication_date": "2000-07-11",
@@ -3224,6 +3276,32 @@
     "status": "Source evidence as described; underlying factual audit pending"
   },
   {
+    "event_date": "1999-12-15",
+    "publication_date": "1999-12-15",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Remarks by President Clinton, Prime Minister Barak and Foreign Minister Al-Shara",
+    "summary": "All three speakers outline positions; al-Shara demands return of occupied Syrian territory.",
+    "url": "https://clintonwhitehouse4.archives.gov/textonly/WH/New/html/19991215_1.html",
+    "notes": "Full public remarks, not transcript of closed negotiations. Claims not independently established.",
+    "id": "I506-005",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-12-15",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival news footage",
+    "title": "USA: ISRAELI/SYRIAN PEACE TALKS UNDERWAY",
+    "summary": "Edited footage documents opening ceremony and positions of the parties.",
+    "url": "https://www.youtube.com/watch?v=resNjVewIZE",
+    "notes": "Description checked; actual playback and duration not established.",
+    "id": "I506-006",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I269-012",
     "event_date": "1999-12-16",
     "publication_date": "1999-12-16",
@@ -3235,6 +3313,45 @@
     "notes": "Diplomatic statement; no peace treaty concluded.",
     "language": "English",
     "status": "Indexed source text or catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-12-16",
+    "publication_date": "1999-12-16",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Press Briefing, The Briefing Room",
+    "summary": "Albright describes two days of discussions and next round planned for January 3.",
+    "url": "https://1997-2001.state.gov/statements/1999/991216.html",
+    "notes": "Attributed assessment; not a signed treaty.",
+    "id": "I506-007",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-12-16",
+    "publication_date": "1999-12-17",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "Syria and Israel Are Set to Meet Again in January",
+    "summary": "Report on the conclusion of the Washington meetings and planned January round.",
+    "url": "https://www.washingtonpost.com/archive/politics/1999/12/17/syria-and-israel-are-set-to-meet-again-in-january/384aaab9-1d7e-4fd0-a137-e2d9da3b3926/",
+    "notes": "Separate event and publication dates.",
+    "id": "I506-008",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-12-21",
+    "publication_date": "1999-12-21",
+    "source": "US State Department",
+    "kind": "Official statement",
+    "title": "Statement on the Site for Israeli-Syrian Negotiations",
+    "summary": "Albright confirms Shepherdstown as the location for January negotiations.",
+    "url": "https://1997-2001.state.gov/statements/1999/991221.html",
+    "notes": "Announced venue; not evidence of final outcome.",
+    "id": "I506-009",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I269-013",
