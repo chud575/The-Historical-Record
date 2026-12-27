@@ -3029,6 +3029,45 @@
     "status": "Indexed catalogue checked; original broadcast not viewed"
   },
   {
+    "event_date": "1998-11-01",
+    "publication_date": "1998-11-01",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Unrest / Israel",
+    "summary": "Catalogue identifies a related evening-news segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Item 11; indexed catalogue, not authenticated on-air headline or playback.",
+    "id": "I500-001",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1998-11-01",
+    "publication_date": "1998-11-01",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Hamas Threats / Israeli Settlements",
+    "summary": "Catalogue identifies a segment on threats and settlements.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Item 3; indexed catalogue only.",
+    "id": "I500-002",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1998-11-01",
+    "publication_date": "1998-11-01",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Agreement / Palestinians / Unrest",
+    "summary": "Catalogue identifies a segment concerning the agreement and unrest.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Item 14; indexed catalogue only.",
+    "id": "I500-003",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I263-001",
     "event_date": "1998-11-02",
     "publication_date": "1998-10-23",
@@ -3092,6 +3131,32 @@
     "notes": "Contemporary secondary press reproduction; original dispatch not retrieved. Digest month-end metadata (October page also displays December 2 header).",
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "event_date": "1998-11-11",
+    "publication_date": "1998-11-11",
+    "source": "Israel Foreign Ministry via Jewish Virtual Library",
+    "kind": "Government decision reproduction",
+    "title": "Israel Cabinet Decision On Wye Accord",
+    "summary": "Cabinet approval 8–4, five abstentions; further stages subject to cabinet review.",
+    "url": "https://jewishvirtuallibrary.org/jsource/Peace/wyecab.html",
+    "notes": "English reproduction; original signed Hebrew minutes not recovered.",
+    "id": "I500-004",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1998-11-11",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "ISRAEL: CABINET APPROVE WYE RIVER ACCORD (2)",
+    "summary": "Edited report includes Netanyahu, Yuli Edelstein and protesters.",
+    "url": "https://www.youtube.com/watch?v=DrbUYKDEwoY",
+    "notes": "Catalogue and English soundbite checked; playback, duration and rights clearance pending.",
+    "id": "I500-005",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I75-006",
@@ -3159,6 +3224,32 @@
     "status": "Indexed catalog metadata checked; playback pending"
   },
   {
+    "event_date": "1998-11-17",
+    "publication_date": "1998-11-17",
+    "source": "Israel Foreign Ministry via Jewish Virtual Library",
+    "kind": "Official result reproduction",
+    "title": "Knesset Approves Wye Memorandum",
+    "summary": "Recorded vote 75 in favor, 19 against and nine abstentions.",
+    "url": "https://jewishvirtuallibrary.org/knesset-approves-wye-memorandum-november-1998",
+    "notes": "Corroborated by UN contemporary press digest; original roll call pending.",
+    "id": "I500-006",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1998-11-17",
+    "publication_date": "1998-11-18",
+    "source": "JTA",
+    "kind": "News article",
+    "title": "News Brief",
+    "summary": "Reports parliamentary review of withdrawal maps and vote after two days of debate.",
+    "url": "https://www.jta.org/archive/israels-parliament-approved-the-wye-peace-accord-by",
+    "notes": "Publisher archive checked; individual vote list not recovered.",
+    "id": "I500-007",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I75-008",
     "event_date": "1998-11-18",
     "publication_date": "1998-11-30",
@@ -3222,6 +3313,58 @@
     "notes": "Contemporary secondary press reproduction; original dispatch not retrieved. Digest month-end metadata (October page also displays December 2 header).",
     "language": "English (source text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "event_date": "1998-11-20",
+    "publication_date": "1998-11-20",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Agreement",
+    "summary": "Evening news catalogue records peace agreement coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Item 10; indexed catalogue only.",
+    "id": "I500-008",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1998-11-20",
+    "publication_date": "1998-11-20",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / West Bank / Peace Agreement",
+    "summary": "Evening news catalogue records West Bank agreement coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1998-11",
+    "notes": "Item 12; indexed catalogue only.",
+    "id": "I500-009",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1998-11-20",
+    "publication_date": "1998-11-20",
+    "source": "AP via CBS News",
+    "kind": "News article",
+    "title": "Israeli Pullback On Schedule",
+    "summary": "AP reports completion of initial withdrawal following a dispute over maps.",
+    "url": "https://www.cbsnews.com/news/israeli-pullback-on-schedule/",
+    "notes": "Publisher text checked; geographic quantities not independently surveyed.",
+    "id": "I500-010",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "1998-11-20",
+    "publication_date": "1998-11-20",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "ISRAEL WITHDRAWS FROM 200 SQUARE MILES",
+    "summary": "Contemporary reporting describes changes in jurisdiction in 28 communities and civilian reaction.",
+    "url": "https://www.washingtonpost.com/archive/politics/1998/11/21/israel-withdraws-from-200-square-miles/21669fa7-dd4e-4d7b-85c2-2fab41a6f3cb/",
+    "notes": "Displayed date Nov 20; URL Nov 21. Print date not independently established.",
+    "id": "I500-011",
+    "language": "English (published text or translation)",
+    "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I75-013",
