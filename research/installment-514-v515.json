@@ -1,0 +1,286 @@
+{
+  "edition": "5.15",
+  "period": "February 4–March 7, 2001",
+  "records": [
+    {
+      "id": "I514-001",
+      "event_date": "2001-02-04",
+      "publication_date": "2001-02-04",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Israeli Elections Loom",
+      "summary": "Reports pre-election polling and endorsements, distinguishing polls from results.",
+      "url": "https://abcnews.com/Politics/story?id=121890&page=1",
+      "notes": "",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-002",
+      "event_date": "2001-02-06",
+      "publication_date": "2001-02-06",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Barak Concedes Defeat in Israel",
+      "summary": "Reports Barak conceded and announced intention to leave party leadership and parliamentary seat.",
+      "url": "https://abcnews.com/International/story?id=81537&page=1",
+      "notes": "",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-003",
+      "event_date": "2001-02-06",
+      "publication_date": "2001-02-06",
+      "source": "UPI",
+      "kind": "News article",
+      "title": "Sharon wins elections for prime minister",
+      "summary": "Election-night reporting based on exit polls, not the certified count.",
+      "url": "https://www.upi.com/amp/Archives/2001/02/06/Sharon-wins-elections-for-prime-minister/4207981435600/",
+      "notes": "",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-004",
+      "event_date": "2001-02-06",
+      "publication_date": "2001-02-12",
+      "source": "Israel Central Elections Committee",
+      "kind": "Primary gazette document",
+      "title": "הודעה על תוצאות בחירות מיוחדות לראש הממשלה",
+      "summary": "Certified notice records 1,698,077 votes for Sharon, 1,023,944 for Barak, 83,917 invalid votes and 4,504,769 registered electors.",
+      "url": "https://www.gov.il/BlobFolder/guide/election-committee-history/he/history_election-dates_special-results.pdf#page=2",
+      "notes": "Distinct original gazette scan, supplement to I83-014 and I276-011. Signed Feb 11, published Feb 12; screenshot clearly says election Feb 6, contrary to indexed extraction. Printed percentages 62.39 and 37.61; raw counts imply 62.38 and 37.62 rounded.",
+      "language": "Hebrew; English summary",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-005",
+      "event_date": "2001-02-06",
+      "publication_date": "2001-02-07",
+      "source": "Houston Chronicle",
+      "kind": "News article",
+      "title": "Sharon wins by landslide",
+      "summary": "Reports election outcome and Sharon’s invitation to Labor for a unity government; preliminary vote figures.",
+      "url": "https://www.chron.com/news/article/sharon-wins-by-landslide-2011575.php",
+      "notes": "",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-006",
+      "event_date": "2001-02-08",
+      "publication_date": "2001-02-08",
+      "source": "AFP via Irish Times",
+      "kind": "Syndicated news article",
+      "title": "New government not bound by Clinton proposals: Barak",
+      "summary": "Reports outgoing prime minister’s letter to Bush disavowing binding effect of unsigned negotiating proposals.",
+      "url": "https://www.irishtimes.com/news/new-government-not-bound-by-clinton-proposals-barak-1.373912",
+      "notes": "AFP dispatch quoting statement; signed original letter not recovered.",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-007",
+      "event_date": "2001-02-13",
+      "publication_date": "2001-02-13",
+      "source": "UNSCO",
+      "kind": "Official press release",
+      "title": "Impact on the Palestinian Economy of the Recent Confrontations",
+      "summary": "UN estimates accumulated losses at $1.15 billion and reports World Bank poverty estimate of 32%.",
+      "url": "https://www.un.org/unispal/document/auto-insert-199698/",
+      "notes": "Contemporaneous model estimates, not final audited accounts; full underlying methodology not checked.",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-008",
+      "event_date": "2001-02-25",
+      "publication_date": "2001-02-25",
+      "source": "US State Department",
+      "kind": "Official transcript",
+      "title": "Press Availability with Palestinian Authority Chairman Yasir Arafat",
+      "summary": "Arafat reiterates commitment to peace process; Powell addresses economic conditions and violence.",
+      "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/934.htm",
+      "notes": "Arabic remarks interpreted in official transcript.",
+      "language": "English and interpreted Arabic",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-009",
+      "event_date": "2001-02-25",
+      "publication_date": "2001-02-26",
+      "source": "US State Department Washington File (mirror)",
+      "kind": "Official transcript reproduction",
+      "title": "Transcript: Powell-Sharon on Israeli-Palestinian Conflict",
+      "summary": "Powell urges reciprocal de-escalation; Sharon conditions talks on reduction in violence.",
+      "url": "https://usinfo.org/wf-archive/2001/010226/epf123.htm",
+      "notes": "Reproduction dated Feb 26 of Feb 25 briefing; not original video.",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-010",
+      "event_date": "2001-02-25",
+      "publication_date": "2001-02-25",
+      "source": "US State Department",
+      "kind": "Official transcript",
+      "title": "Press Remarks En Route to Kuwait",
+      "summary": "Powell assesses meetings with Barak, Sharon and Arafat.",
+      "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/937.htm",
+      "notes": "",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-011",
+      "event_date": "2001-03-06",
+      "publication_date": "2001-03-06",
+      "source": "Knesset",
+      "kind": "Primary government document",
+      "title": "קווי היסוד של הממשלה בראשות אריאל שרון",
+      "summary": "Government policy guidelines list security, peace, Jerusalem, settlement development and equality among citizens.",
+      "url": "https://m.knesset.gov.il/mk/government/documents/kaveiyesod2001.pdf",
+      "notes": "PDF text retrieved; screenshot failed. Document date separate from digitization.",
+      "language": "Hebrew; English summary",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-012",
+      "event_date": "2001-03-06",
+      "publication_date": "2001-03-06",
+      "source": "Knesset",
+      "kind": "Primary coalition agreement",
+      "title": "הסכם קואליציוני",
+      "summary": "Likud and One Israel agree to a unity coalition; annexed government guidelines incorporated.",
+      "url": "https://m.knesset.gov.il/mk/government/documents/coal2001oneis.pdf",
+      "notes": "PDF text retrieved; screenshot failed.",
+      "language": "Hebrew; English summary",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-013",
+      "event_date": "2001-03-07",
+      "publication_date": "2001-03-07",
+      "source": "CBS News",
+      "kind": "News article",
+      "title": "Sharon: Peace, But Not At Any Price",
+      "summary": "Reports swearing-in and Knesset confidence vote of 72–21, with Sharon linking talks to cessation of violence.",
+      "url": "https://www.cbsnews.com/news/sharon-peace-but-not-at-any-price/",
+      "notes": "Contemporary reported vote; original roll call pending.",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-014",
+      "event_date": "2001-03-07",
+      "publication_date": "2001-03-08",
+      "source": "Washington Post",
+      "kind": "News article",
+      "title": "Sharon Sworn In as Israeli Premier",
+      "summary": "Reports unity government, security preconditions and Palestinian response.",
+      "url": "https://www.washingtonpost.com/archive/politics/2001/03/08/sharon-sworn-in-as-israeli-premier/355d48a5-2971-4bd8-af22-81d3c268a8c3/",
+      "notes": "",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    },
+    {
+      "id": "I514-015",
+      "event_date": "2001-03-07",
+      "publication_date": "2001-03-07",
+      "source": "CNN",
+      "kind": "Broadcast catalogue",
+      "title": "Middle East / Sharon",
+      "summary": "CNN Evening News segment listed in Vanderbilt monthly index.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2001-3",
+      "notes": "Catalogue label, not a verified on-air headline.",
+      "language": "English publisher text",
+      "status": "Indexed catalogue checked; original on-air wording and playback unaudited"
+    },
+    {
+      "id": "I514-016",
+      "event_date": "2001-03-07",
+      "publication_date": "",
+      "source": "Knesset",
+      "kind": "Official legislative history",
+      "title": "Basic-Law: The Government (2001)",
+      "summary": "Amendment passed March 7 reversing direct election of prime minister, effective at 16th Knesset election.",
+      "url": "https://main.knesset.gov.il/en/activity/pages/basiclaws.aspx?os=..",
+      "notes": "Retrospective institutional description; publication date field denotes legislative event, page publication date unknown.",
+      "language": "English publisher text",
+      "status": "Publisher or institutional text checked"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-533",
+        "title": "Map of Poverty (as of 1997)",
+        "period": "1997 baseline",
+        "created": "Published March 2002; creation date not established",
+        "source": "World Bank report 24931, printed p.35 (PDF p.51)",
+        "url": "https://unispal.un.org/pdfs/WB_24931.pdf#page=51",
+        "classification": "Retrospective socioeconomic thematic map",
+        "summary": "Report identifies map as pre-intifada poverty baseline and distinguishes income and consumption measures. Not a map of February 2001 poverty.",
+        "uncertainty": "Indexed page text and table of contents recovered; screenshot failed, legend and geographical geometry unverified. Does not determine sovereignty or ownership.",
+        "rights": "World Bank public disclosure; reproduction rights unverified; link only"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-777",
+        "title": "Ariel Sharon — election victory address",
+        "date": "2001-02-06",
+        "source": "AP Archive report dated Feb 7",
+        "url": "https://www.youtube.com/watch?v=k_nWPXVvNw4",
+        "classification": "Publisher soundbite transcription",
+        "quote": "I will work to unify the people of Israel.",
+        "language": "English soundbite per AP",
+        "summary": "Sharon calls for Labor participation in a unity government and prioritizes security.",
+        "uncertainty": "Report date Feb 7; speech on election night; full playback unavailable."
+      },
+      {
+        "id": "QUOTE-778",
+        "title": "Yasser Arafat — Powell press availability",
+        "date": "2001-02-25",
+        "source": "US State Department",
+        "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/934.htm",
+        "classification": "Official interpreted transcript; public declaration",
+        "quote": "We are committed to the Peace Process as a strategic choice for the Palestinian people.",
+        "language": "Arabic interpreted into English; original Arabic audio not checked",
+        "summary": "Arafat publicly reiterates his commitment; statement does not independently establish implementation.",
+        "uncertainty": "Official interpretation checked; original Arabic wording and audiovisual recording not verified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-783",
+        "title": "ISRAEL: SHARON VICTORY ACCEPTANCE SPEECH",
+        "date": "2001-02-06",
+        "publication_date": "2015-07-21",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=k_nWPXVvNw4",
+        "classification": "Edited archival news footage; catalogue verified",
+        "summary": "AP report dated Feb 7 contains Hebrew and English soundbites from Sharon’s victory address.",
+        "language": "Hebrew, English, natural sound",
+        "duration": "Unknown",
+        "rights": "AP licensing applies; link only",
+        "uncertainty": "Event date vs report date distinguished; full recording and playback not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1142",
+        "title": "February 2001 electoral transition: were Clinton and Taba proposals binding?",
+        "date": "2001-02-08",
+        "source": "AFP / Israeli MFA / Clinton White House / State Department / Knesset",
+        "url": "https://www.irishtimes.com/news/new-government-not-bound-by-clinton-proposals-barak-1.373912",
+        "classification": "Comparative documentary assessment",
+        "summary": "Clinton described conditional acceptance as a basis for further efforts on Jan 7. Barak’s Feb 8 letter as reported by AFP says the unsigned proposals did not bind the incoming government. This differs from signed prior agreements. Sharon made renewed negotiations contingent on de-escalation; Powell met both sides Feb 25. Election result did not itself demonstrate a mandate on every individual proposal or terminate all obligations.",
+        "support": "https://clintonwhitehouse6.archives.gov/2001/01/2001-01-07-remarks-by-the-president-at-the-israel-forum-gala-dinner.html ; https://usinfo.org/wf-archive/2001/010226/epf123.htm",
+        "counterevidence": "https://2001-2009.state.gov/secretary/former/powell/remarks/2001/934.htm ; https://m.knesset.gov.il/mk/government/documents/coal2001oneis.pdf",
+        "uncertainty": "Original signed letter not recovered; no comprehensive assessment of existing treaty obligations. Public positions not proof of implementation."
+      }
+    ]
+  }
+}
