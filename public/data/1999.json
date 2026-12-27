@@ -1703,6 +1703,19 @@
     "status": "Indexed source text or catalogue checked; underlying audit pending"
   },
   {
+    "event_date": "1999-07-05",
+    "publication_date": "",
+    "source": "Knesset",
+    "kind": "Document reproduction",
+    "title": "Coalition agreement — One Israel and Ehud Barak",
+    "summary": "Hebrew text sets out coalition governance and a ministerial committee for settlements.",
+    "url": "https://m.knesset.gov.il/mk/government/documents/coalition99.pdf",
+    "notes": "Extracted text checked; screenshot blocked by geographic restriction; signature lines in copy blank.",
+    "language": "Hebrew",
+    "id": "I504-001",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I77-015",
     "event_date": "1999-07-06",
     "publication_date": "",
@@ -1714,6 +1727,19 @@
     "notes": "Retrospective institutional election summary; publication date unestablished.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-07-06",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "ISRAEL: KNESSET: EHUD BARAK SWORN IN AS PRIME MINISTER (4)",
+    "summary": "Catalogue reports parliamentary approval 75–29 with 11 abstentions.",
+    "url": "https://www.youtube.com/watch?v=bBdUnMi_pGw",
+    "notes": "AP description checked; roll call and playback pending.",
+    "language": "English description; Hebrew speech",
+    "id": "I504-002",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I77-016",
@@ -1753,6 +1779,45 @@
     "notes": "Contemporary secondary reproduction; original dispatch not retrieved.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-07-11",
+    "publication_date": "1999-07-11",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Talks / Barak-Arafat Meeting",
+    "summary": "Evening news item 3.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-7",
+    "notes": "Indexed label, not on-air headline; playback pending.",
+    "language": "English",
+    "id": "I504-003",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-07-11",
+    "publication_date": "1999-07-11",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Talks / Barak-Arafat Meeting",
+    "summary": "Evening news item 3.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-7",
+    "notes": "Indexed label, not on-air headline; playback pending.",
+    "language": "English",
+    "id": "I504-004",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-07-11",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "JERUSALEM/GAZA: BARAK/ARAFAT PEACE SUMMIT (V)",
+    "summary": "Edited voice-over report records leaders’ public commitments and differing public reactions.",
+    "url": "https://www.youtube.com/watch?v=WlA5llW7vqs",
+    "notes": "Distinct from AV-071 wrap; catalogue ends at 01:44, playback not checked.",
+    "language": "English and Arabic",
+    "id": "I504-005",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I77-018",
@@ -1935,6 +2000,19 @@
     "notes": "Publisher description only; duration and playback unverified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-07-27",
+    "publication_date": "1999-07-27",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Peace Process / Barak-Arafat Meeting",
+    "summary": "Evening news item 11.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-7",
+    "notes": "Indexed label; playback pending.",
+    "language": "English",
+    "id": "I504-006",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I77-028",
@@ -2223,6 +2301,19 @@
     "status": "Text checked"
   },
   {
+    "event_date": "1999-09-04",
+    "publication_date": "",
+    "source": "UN DPR via AP / AFP / BBC / Reuters",
+    "kind": "Press digest",
+    "title": "Israeli cabinet endorsement of Sharm agreement",
+    "summary": "Digest entry under September 4 reports endorsement by 21–2; another chronology dates vote September 5.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-194433",
+    "notes": "Date discrepancy retained; original minutes not recovered. Event date provisional (digest date).",
+    "language": "English",
+    "id": "I504-007",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R08-042",
     "event_date": "1999-09-05",
     "publication_date": "1999-09-05",
@@ -2249,6 +2340,19 @@
     "status": "Catalog checked"
   },
   {
+    "event_date": "1999-09-06",
+    "publication_date": "",
+    "source": "UN DPR via AFP / Reuters",
+    "kind": "Press digest",
+    "title": "Palestinian cabinet approves new agreement",
+    "summary": "Digest reports cabinet approval and opposition to attempts to undermine the accord through violence.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-194433",
+    "notes": "Underlying wires and original minutes not recovered.",
+    "language": "English",
+    "id": "I504-008",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I268-002",
     "event_date": "1999-09-08",
     "publication_date": "1999-09-08",
@@ -2260,6 +2364,19 @@
     "notes": "State Department transcript indexed; direct retrieval returned forbidden. Assessment attributed to Albright; broadcast playback unverified.",
     "language": "English",
     "status": "Indexed text or catalogue checked; underlying audit pending"
+  },
+  {
+    "event_date": "1999-09-08",
+    "publication_date": "1999-09-09",
+    "source": "JTA",
+    "kind": "News article",
+    "title": "News Brief",
+    "summary": "Cabinet approves first withdrawal on Wednesday; reported 7% transfer was expected soon.",
+    "url": "https://www.jta.org/archive/israels-cabinet-overwhelmingly-approved-on-wednesday-the-first",
+    "notes": "Prediction in report distinguished from actual September 10 transfer.",
+    "language": "English",
+    "id": "I504-009",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "I268-003",
@@ -2301,6 +2418,19 @@
     "status": "Catalog checked"
   },
   {
+    "event_date": "1999-09-09",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "ISRAEL: RELEASE OF PALESTINIAN PRISONERS (3)",
+    "summary": "AP reports 199 releases and continuing discussions of transfer maps.",
+    "url": "https://www.youtube.com/watch?v=9CogwvSErXo",
+    "notes": "Catalogue checked; exact prisoner list, original maps and playback unavailable.",
+    "language": "English, Hebrew, Arabic",
+    "id": "I504-010",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "I78-007",
     "event_date": "1999-09-10",
     "publication_date": "unknown (page displays 1999-09-04)",
@@ -2327,6 +2457,19 @@
     "status": "Catalog checked"
   },
   {
+    "event_date": "1999-09-10",
+    "publication_date": "1999-09-11",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Israel hands over 7% of West Bank",
+    "summary": "Contemporary report confirms transfer to partial Palestinian rule while Israel retains overall security authority.",
+    "url": "https://www.irishtimes.com/news/israel-hands-over-7-of-west-bank-1.226289",
+    "notes": "Transfer of administration, not withdrawal of all security forces or sovereignty.",
+    "language": "English",
+    "id": "I504-011",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
+  },
+  {
     "id": "R08-046",
     "event_date": "1999-09-13",
     "publication_date": "1999-09-13",
@@ -2338,6 +2481,19 @@
     "notes": "Vanderbilt evening news item(s) 5; topic paraphrase, not on-air headline. Search-index excerpt checked; playback not checked. Same-day segments may be grouped.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "event_date": "1999-09-13",
+    "publication_date": "1999-09-13",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "Palestinians, Israel Resume Long-Stalled Negotiations",
+    "summary": "Talks reopen; borders, statehood, Jerusalem, refugees and settlements unresolved.",
+    "url": "https://www.washingtonpost.com/archive/politics/1999/09/14/palestinians-israel-resume-long-stalled-negotiations/bc9a5ce2-07c9-4b66-a747-08809a9927cd/",
+    "notes": "Page gives Sept 13; URL path Sept 14; no final agreement.",
+    "language": "English",
+    "id": "I504-012",
+    "status": "Source text or indexed catalogue checked; underlying audit pending"
   },
   {
     "id": "R08-047",
