@@ -1,5 +1,31 @@
 [
   {
+    "id": "I502-001",
+    "event_date": "1999-01-19",
+    "publication_date": "1999-01-19",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Jordan / King Hussein's Return",
+    "summary": "Evening news catalogue records coverage of Jordanian royal succession and the health of the monarch involved in Wye mediation.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-1",
+    "notes": "Indexed Vanderbilt item 11; not an on-air headline. Full broadcast and individual segment link not checked.",
+    "language": "English (published text or translation)",
+    "status": "Catalog excerpt checked"
+  },
+  {
+    "id": "I502-002",
+    "event_date": "1999-01-19",
+    "publication_date": "1999-01-19",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Jordan / King Hussein's Return",
+    "summary": "Evening news catalogue records coverage of Jordanian royal succession and the health of the monarch involved in Wye mediation.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-1",
+    "notes": "Indexed Vanderbilt item 8; not an on-air headline. Full broadcast and individual segment link not checked.",
+    "language": "English (published text or translation)",
+    "status": "Catalog excerpt checked"
+  },
+  {
     "id": "I76-001",
     "event_date": "1999-01-21",
     "publication_date": "1999-01-31",
@@ -11,6 +37,19 @@
     "notes": "Contemporary secondary press reproduction; original dispatch not retrieved.",
     "language": "English",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I502-003",
+    "event_date": "1999-01-22",
+    "publication_date": "1999-01-22",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Jordan / Hussein's Successor",
+    "summary": "Evening news catalogue records coverage of Jordanian royal succession and the health of the monarch involved in Wye mediation.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-1",
+    "notes": "Indexed Vanderbilt item 13; not an on-air headline. Full broadcast and individual segment link not checked.",
+    "language": "English (published text or translation)",
+    "status": "Catalog excerpt checked"
   },
   {
     "id": "I76-002",
@@ -37,6 +76,32 @@
     "notes": "Contemporary secondary press reproduction; original dispatch not retrieved.",
     "language": "English",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I502-005",
+    "event_date": "1999-01-25",
+    "publication_date": "1999-01-26",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "JORDANIAN MONARCH NAMES SON AS HEIR",
+    "summary": "Reports appointment of Abdullah as heir and a CNN interview in which Hussein discussed succession.",
+    "url": "https://www.washingtonpost.com/archive/politics/1999/01/26/jordanian-monarch-names-son-as-heir/44e39005-c1f7-4577-9397-de981b22136f/",
+    "notes": "Event date from Amman dateline; publication date from publisher. CNN interview aired Jan 25 according to article; recording unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I502-012",
+    "event_date": "1999-01-25",
+    "publication_date": "1999-01-26",
+    "source": "CNN (via Washington Post)",
+    "kind": "Interview acquisition lead",
+    "title": "King Hussein interview concerning succession",
+    "summary": "Contemporary newspaper identifies a CNN interview taped the preceding week and aired Jan 25.",
+    "url": "https://www.washingtonpost.com/archive/politics/1999/01/26/jordanian-monarch-names-son-as-heir/44e39005-c1f7-4577-9397-de981b22136f/",
+    "notes": "Same reporting source as I502-005, not independent corroboration; exact tape date, show and original audio unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Indirect acquisition lead"
   },
   {
     "id": "I76-004",
@@ -76,6 +141,19 @@
     "notes": "Vanderbilt evening news item 7; indexed catalogue label, not an on-air headline. Playback and individual segment URL unverified.",
     "language": "English",
     "status": "Catalog checked"
+  },
+  {
+    "id": "I502-004",
+    "event_date": "1999-01-27",
+    "publication_date": "1999-01-27",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Jordan / King Hussein",
+    "summary": "Evening news catalogue records coverage of Jordanian royal succession and the health of the monarch involved in Wye mediation.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/1999-1",
+    "notes": "Indexed Vanderbilt item 7; not an on-air headline. Full broadcast and individual segment link not checked.",
+    "language": "English (published text or translation)",
+    "status": "Catalog excerpt checked"
   },
   {
     "id": "I76-007",
@@ -221,6 +299,19 @@
     "status": "Source text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I502-006",
+    "event_date": "1999-02-06",
+    "publication_date": "1999-02-06",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "HUSSEIN'S POWER TRANSFERRED TO SON",
+    "summary": "Jordanian cabinet declared Hussein incapacitated and transferred authority temporarily to Abdullah.",
+    "url": "https://www.washingtonpost.com/archive/politics/1999/02/07/husseins-power-transferred-to-son/1a417dd0-98ca-43b1-a15a-1d6d77a2cd2b/",
+    "notes": "Publisher displays Feb 6; URL Feb 7; print date not verified.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
     "id": "I264-009",
     "event_date": "1999-02-07",
     "publication_date": "1999-02-07",
@@ -258,6 +349,32 @@
     "notes": "Release date February 7; archived email header February 8.",
     "language": "English",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I502-007",
+    "event_date": "1999-02-07",
+    "publication_date": "1999-02-07",
+    "source": "CBS News",
+    "kind": "News article",
+    "title": "Jordan's New King",
+    "summary": "Abdullah was sworn in before parliament following Hussein’s death; reported pledge to maintain his father’s policies.",
+    "url": "https://www.cbsnews.com/news/jordans-new-king-07-02-1999/",
+    "notes": "Pledge is reported, not proof of later compliance; exact original Arabic unavailable.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I502-008",
+    "event_date": "1999-02-07",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "MIDDLE EAST: DEATH OF KING HUSSEIN OF JORDAN OFFICIALLY MOURNED",
+    "summary": "Edited report describes Israeli and Palestinian reactions to death of the king; includes Netanyahu, Weizman, Peres, Leah Rabin and Yasser Abed Rabbo.",
+    "url": "https://www.youtube.com/watch?v=OPJ5jn7NXh4",
+    "notes": "Catalogue and English soundbite descriptions checked; actual playback and duration unverified.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
   },
   {
     "id": "I264-010",
@@ -349,6 +466,32 @@
     "notes": "Publisher description only; AP rights and playback limitations.",
     "language": "English",
     "status": "Indexed source text/metadata checked; underlying audit pending"
+  },
+  {
+    "id": "I502-009",
+    "event_date": "1999-02-08",
+    "publication_date": "1999-02-08",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "REMARKS BY PRESIDENT CLINTON, PRESIDENT GERALD FORD, PRESIDENT JIMMY CARTER, AND PRESIDENT GEORGE BUSH, AND THE FIRST LADY TO EMBASSY STAFF",
+    "summary": "Presidential delegation expressed condolences and support for continuity of Jordanian-American relations.",
+    "url": "https://clintonwhitehouse6.archives.gov/1999/02/1999-02-08-remarks-by-the-president-to-embassy-staff.html",
+    "notes": "Transcript heading includes Carter; retrieved body does not label a Carter speech. No inference of missing remarks. Ford’s personal recollection is attributed testimony.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I502-010",
+    "event_date": "1999-02-08",
+    "publication_date": "1999-02-08",
+    "source": "AP via Deseret News",
+    "kind": "News article",
+    "title": "A beloved king takes his final journey",
+    "summary": "Contemporary account of public mourning and international attendance at Hussein’s funeral.",
+    "url": "https://www.deseret.com/1999/2/8/19422812/a-beloved-king-takes-his-final-journey-br-jordan-world-pay-respects-to-hussein/",
+    "notes": "Reported crowd estimates not independently verified; original AP dispatch not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
   },
   {
     "id": "I76-013",
@@ -661,6 +804,19 @@
     "notes": "Original joint meeting transcript outstanding. Original dispatch not recovered.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I502-011",
+    "event_date": "1999-03-23",
+    "publication_date": "",
+    "source": "Clinton Presidential Library",
+    "kind": "Presidential meeting register",
+    "title": "Clinton–Arafat meeting, March 23, 1999",
+    "summary": "Institutional register records meeting with Arafat at the White House; State Department chronology identifies American opposition to unilateral statehood declaration.",
+    "url": "https://www.clintonlibrary.gov/research/meetings-and-telephone-calls-foreign-leaders",
+    "notes": "Register does not provide minutes; supplement https://1997-2001.state.gov/regions/nea/peace_chron.html. Publication date not established.",
+    "language": "English (published text or translation)",
+    "status": "Source text checked; underlying factual audit pending"
   },
   {
     "id": "I76-018",
