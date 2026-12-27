@@ -1,0 +1,300 @@
+{
+  "edition": "5.09",
+  "predecessor_hashes": "11/11 pass",
+  "source_notes": [
+    {
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-4",
+      "verification": "Search-index excerpts only; original footage unavailable"
+    },
+    {
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "verification": "Search-index excerpts only; original footage unavailable"
+    },
+    {
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "verification": "Search-index excerpts only; original footage unavailable"
+    }
+  ],
+  "discrepancies": [
+    {
+      "subject": "March 21, 2000 reclassification",
+      "source": "https://www.gov.il/en/pages/israel-palestinian-negotiations",
+      "finding": "Retrospective MFA timeline gives 1% C–B; specific cabinet statement from prior edition and Sharm text give C–A. Preserve both; signed parcel records needed."
+    },
+    {
+      "subject": "UN withdrawal map",
+      "finding": "4142 replaced by 4143 on June 21; later 4143 Rev.1 already present; original PDFs/screenshot unavailable."
+    },
+    {
+      "subject": "Albright trip",
+      "url": "https://1997-2001.state.gov/travels/2000/000627_boucher.html",
+      "finding": "Heading June 27, body bracket July 27; do not treat as separate July event."
+    }
+  ],
+  "records": [
+    {
+      "id": "I508-036",
+      "url": "https://1997-2001.state.gov/regions/nea/peace_chron.html",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Contemporary July 11 chronology; exact meeting minutes not obtained."
+    },
+    {
+      "id": "I508-001",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-4",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-002",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-4",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-003",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-004",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-005",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-006",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-007",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-008",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-009",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-010",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-037",
+      "url": "https://jewishvirtuallibrary.org/prime-minister-barak-s-statement-to-the-cabinet-regarding-abu-dis",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Original Hebrew minutes not recovered; cabinet and Knesset votes reported separately."
+    },
+    {
+      "id": "I508-038",
+      "url": "https://www.un.org/unispal/document/auto-insert-204841/",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Approval is not implementation; original roll calls and parcel maps outstanding."
+    },
+    {
+      "id": "I508-011",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-012",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-013",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-014",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-015",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-016",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-017",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-018",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-019",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-020",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-039",
+      "url": "https://www.youtube.com/watch?v=V8QxMhllzg0",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "No full playback or duration verification."
+    },
+    {
+      "id": "I508-021",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-5",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-022",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-023",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-024",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-025",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-040",
+      "url": "https://www.gov.il/en/pages/israel-palestinian-negotiations",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Original signed economic agreement not recovered."
+    },
+    {
+      "id": "I508-026",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-027",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-028",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-029",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-041",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-186854",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Presidential statement, not a new numbered resolution or bilateral border treaty."
+    },
+    {
+      "id": "I508-030",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-031",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-042",
+      "url": "https://www.un.org/unispal/document/auto-insert-183708/",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Map 4142 replaced by 4143; image retrieval failed."
+    },
+    {
+      "id": "I508-032",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-033",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-034",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-035",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2000-6",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Indexed Vanderbilt catalogue; playback and on-air headline not authenticated."
+    },
+    {
+      "id": "I508-043",
+      "url": "https://1997-2001.state.gov/statements/2000/000628b.html",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Hebrew translated by official source; Barak also speaks English."
+    },
+    {
+      "id": "I508-044",
+      "url": "https://palestineonline.net/sites/pna.net/peace/secretary_visit.htm",
+      "status": "Source text or indexed catalogue checked; underlying audit pending",
+      "notes": "Arabic remarks in English translation; US State Department register corroborates event; original Arabic audio not checked."
+    }
+  ]
+}
