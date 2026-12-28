@@ -1,5 +1,18 @@
 [
   {
+    "id": "I534-001",
+    "event_date": "2004-01",
+    "publication_date": "2004-01-01 (catalogue date)",
+    "source": "UN OCHA",
+    "kind": "Map",
+    "title": "North Gaza – Beit Lahiya sewage treatment plant locations",
+    "summary": "Contemporary infrastructure map distinguishes proposed and existing facilities, settlement and built-up categories, and access restrictions.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Beit_lahia_Jan04.pdf",
+    "notes": "Map imprint January 2004; catalogue date may be a month placeholder; no exact day inferred. Base data PA MoPIC July 2000, OCHA update 2003.",
+    "language": "English",
+    "status": "PDF screenshot and text checked"
+  },
+  {
     "id": "R96-001",
     "event_date": "2004-01-04",
     "publication_date": "2004-01-04",
@@ -78,6 +91,32 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I534-002",
+    "event_date": "2004-01-29",
+    "publication_date": "2004-01-29",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Experts ID Israeli Bodies, Prisoner Swap Begins",
+    "summary": "German-mediated exchange between Israel and Hezbollah was underway; Israeli authorities reported identification of soldiers’ remains.",
+    "url": "https://www.foxnews.com/story/experts-id-israeli-bodies-prisoner-swap-begins",
+    "notes": "Contemporary AP dispatch; anonymous officials quoted, individual records not audited. Publisher updated January 2015.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I534-003",
+    "event_date": "2004-01-29",
+    "publication_date": "2004-01-29",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Hezbollah Makes Threat After Prisoner Swap",
+    "summary": "Later AP account reports the exchange and Palestinian prisoners returning to the West Bank and Gaza.",
+    "url": "https://www.foxnews.com/story/hezbollah-makes-threat-after-prisoner-swap",
+    "notes": "Same wire service as preceding dispatch; not independent corroboration. Release roster pending; threats not reproduced.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I294-002",
     "event_date": "2004-01-30",
     "publication_date": "2004-02-23",
@@ -117,6 +156,32 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I534-004",
+    "event_date": "2004-01-30",
+    "publication_date": "Unknown (reporting period ends January 30)",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "OCHA Humanitarian update OPT (19-30 Jan 2004)",
+    "summary": "Report documents damage to homes in Rafah, displacement and violence affecting civilians.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207933/",
+    "notes": "Agency reporting; period end used for indexing, not date of each event. No independent adjudication.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I534-005",
+    "event_date": "2004-01-30",
+    "publication_date": "2004-02-03",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Press release",
+    "title": "Separation wall/ICJ proceedings - Composition of the Court - ICJ Press release",
+    "summary": "Court announced that its January 30 order did not preclude Judge Elaraby’s participation despite Israel’s objections.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-205297",
+    "notes": "Correct source for I294-002, whose inherited URL points to a different hearing. Order itself not separately retrieved.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "R96-006",
     "event_date": "2004-02-01",
     "publication_date": "2015-07-21",
@@ -141,6 +206,19 @@
     "notes": "Original Haaretz interview and meeting record not retrieved; party comments attributed to unnamed participant.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I534-006",
+    "event_date": "2004-02-02",
+    "publication_date": "2004-02-03",
+    "source": "Australian Broadcasting Corporation / Reuters",
+    "kind": "News article",
+    "title": "Sharon drops Gaza settlements bombshell",
+    "summary": "Reuters reports Sharon’s initial planning proposal and objections from Israeli and Palestinian figures.",
+    "url": "https://www.abc.net.au/news/2004-02-03/sharon-drops-gaza-settlements-bombshell/129622",
+    "notes": "Australian ABC is not US ABC News. February 3 Australian publication describes February 2 announcement; original Haaretz interview not retrieved.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "R96-007",
@@ -221,6 +299,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I534-007",
+    "event_date": "2004-02-18",
+    "publication_date": "2004-02-18",
+    "source": "ICRC / UNISPAL",
+    "kind": "Press release",
+    "title": "Separation barrier - ICRC press release/Non-UN document",
+    "summary": "ICRC recognized Israel’s security rights but considered the route inside occupied territory contrary to humanitarian law.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-201929",
+    "notes": "Institutional legal assessment; not an ICJ judgment. Indexed excerpt only; direct retrieval unsuccessful.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I294-009",
     "event_date": "2004-02-19",
     "publication_date": "2004-02-19",
@@ -273,6 +364,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I534-008",
+    "event_date": "2004-02-22",
+    "publication_date": "2004-02-22",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Jerusalem Bus Blast Kills Eight",
+    "summary": "Contemporary reporting documents a deadly attack on Israeli civilians and Israeli officials’ security argument before the ICJ hearings.",
+    "url": "https://www.foxnews.com/story/jerusalem-bus-blast-kills-eight",
+    "notes": "Article headline preserved. No tactical details reproduced; claims attributed; later updates January 2015.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I294-012",
     "event_date": "2004-02-23",
     "publication_date": "2004-02-23",
@@ -312,6 +416,19 @@
     "status": "Publisher page retrieved"
   },
   {
+    "id": "I534-009",
+    "event_date": "2004-02-23",
+    "publication_date": "2004-02-23",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Verbatim hearing record",
+    "title": "Public hearing before ICJ on separation wall - Verbatim record (CR 2004/2)",
+    "summary": "Afternoon hearing contains submissions by South Africa, Algeria, Saudi Arabia and Bangladesh.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204341",
+    "notes": "Official transcript; arguments are not court findings. No recording checked.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I294-014",
     "event_date": "2004-02-24",
     "publication_date": "2004-02-24",
@@ -325,6 +442,32 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I534-010",
+    "event_date": "2004-02-24",
+    "publication_date": "2004-02-24",
+    "source": "International Court of Justice / UNISPAL",
+    "kind": "Verbatim hearing record",
+    "title": "Public hearing before ICJ on separation wall - Verbatim record (CR 2004/4)",
+    "summary": "Afternoon sitting on legal consequences of barrier construction.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-203180",
+    "notes": "Official record identified; indexed title and document symbol verified; full reading pending.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I534-011",
+    "event_date": "2004-02-24",
+    "publication_date": "2004-02-24",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "OCHA Weekly Briefing Notes - OPT (18-24 Feb 2004)",
+    "summary": "Field report records civilian harm, land clearing, access restrictions, demonstrations and changes to work permits.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-194843",
+    "notes": "Agency report; underlying individual allegations and military records not independently audited.",
+    "language": "English",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "R96-011",
     "event_date": "2004-02-25",
     "publication_date": "2004-02-25",
@@ -336,6 +479,19 @@
     "notes": "Release identifies participants and historic video archive route. Not final opinion.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I535-006",
+    "event_date": "2004-03",
+    "publication_date": "2004-04 (cartographic imprint)",
+    "source": "UN OCHA OPT",
+    "kind": "Map",
+    "title": "West Bank Checkpoints — March 2004",
+    "summary": "OCHA field survey identifies 57 checkpoints and 10 partial checkpoints, 67 in total.",
+    "url": "https://www.ochaopt.org/sites/default/files/WB_checkpoints_march04.pdf",
+    "notes": "March represented month; April cartographic imprint. No exact event day. Base PA MoPIC July 2000, OCHA update 2004. Not a complete inventory of all closure obstacles.",
+    "language": "English (publisher text or translation)",
+    "status": "PDF screenshot and text checked"
   },
   {
     "id": "R96-012",
@@ -468,6 +624,45 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I535-001",
+    "event_date": "2004-03-22",
+    "publication_date": "2004-03-22",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Yassin Assassination",
+    "summary": "Evening news catalogue records coverage of the killing of Hamas founder Ahmed Yassin.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-3",
+    "notes": "Vanderbilt indexed excerpt; catalogue label, not authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalog excerpt checked; playback unverified"
+  },
+  {
+    "id": "I535-002",
+    "event_date": "2004-03-22",
+    "publication_date": "2004-03-22",
+    "source": "CNN",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Yassin Assassination",
+    "summary": "Evening news catalogue records coverage of the killing of Hamas founder Ahmed Yassin.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-3",
+    "notes": "Vanderbilt indexed excerpt; catalogue label, not authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalog excerpt checked; playback unverified"
+  },
+  {
+    "id": "I535-003",
+    "event_date": "2004-03-22",
+    "publication_date": "2004-03-22",
+    "source": "NBC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Israelis vs. Palestinians / Yassin Assassination",
+    "summary": "Evening news catalogue records coverage of the killing of Hamas founder Ahmed Yassin.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-3",
+    "notes": "Vanderbilt indexed excerpt; catalogue label, not authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalog excerpt checked; playback unverified"
+  },
+  {
     "id": "I295-004",
     "event_date": "2004-03-24",
     "publication_date": "2004-03-24",
@@ -494,6 +689,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I535-004",
+    "event_date": "2004-03-25",
+    "publication_date": "2004-03-25",
+    "source": "United Nations Security Council",
+    "kind": "Press release",
+    "title": "Assassination of Hamas leader - SecCo debate, action - Press release",
+    "summary": "Draft condemning the killing and terrorist attacks against civilians failed after US veto; 11 in favor, one against, three abstentions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-213409",
+    "notes": "Germany, Romania and United Kingdom abstained. Draft S/2004/240 and verbatim meeting already in database; this adds vote press release.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I296-002",
     "event_date": "2004-03-26",
     "publication_date": "2004-03-26",
@@ -518,6 +726,19 @@
     "notes": "Not contemporary reporting; recommendation is not indictment or conviction. Original prosecution record pending; publication date from prior archive metadata.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I535-005",
+    "event_date": "2004-03-28",
+    "publication_date": "2004-03-28",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Israel Boosts Security After Yassin Assassination",
+    "summary": "AP reports security concerns and threatening rhetoric by the succeeding Hamas leader; no threatening language reproduced.",
+    "url": "https://www.foxnews.com/story/israel-boosts-security-after-yassin-assassination",
+    "notes": "Publisher updated January 2015. Attributed claims not independent findings.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I296-004",
@@ -583,6 +804,19 @@
     "notes": "Updated January 14, 2015. Reported policy position, not agreed boundary.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I535-007",
+    "event_date": "2004-04-13",
+    "publication_date": "2004-04-13",
+    "source": "UN Secretary-General",
+    "kind": "Press transcript",
+    "title": "Transcript of SecGen press encounter at UNHQ (13 April 2004) - Press transcript (excerpts)",
+    "summary": "Annan supports withdrawal as a step within the Roadmap, cautioning against harm to viable Palestinian statehood.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210274/",
+    "notes": "UN labels the transcript unofficial; excerpts only.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I09-027",
@@ -689,6 +923,45 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I535-008",
+    "event_date": "2004-04-14",
+    "publication_date": "2004-04-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalog",
+    "title": "Middle East / Bush-Sharon Meeting",
+    "summary": "ABC Evening News catalogue lists coverage of the White House meeting.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-4",
+    "notes": "Indexed catalogue label; on-air headline and footage not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalog excerpt checked; playback unverified"
+  },
+  {
+    "id": "I535-009",
+    "event_date": "2004-04-14",
+    "publication_date": "2004-04-14",
+    "source": "Fox News",
+    "kind": "Broadcast catalog",
+    "title": "George W. Bush & Ariel Sharon Press Conference",
+    "summary": "Vanderbilt lists a Fox News special covering the joint press conference.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-4",
+    "notes": "FNC special; not the same as existing Fox transcript. No on-air wording or playback verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalog excerpt checked; playback unverified"
+  },
+  {
+    "id": "I535-010",
+    "event_date": "2004-04-14",
+    "publication_date": "2004-04-14",
+    "source": "White House",
+    "kind": "Press briefing",
+    "title": "Press Background Briefing by Senior Administration Officials on the President’s Meeting with Israeli Prime Minister Ariel Sharon",
+    "summary": "Unidentified US officials maintain final borders and refugee arrangements require agreement and dispute interpretation that US settlement policy changed.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/04/20040414-6.html",
+    "notes": "Official transcript; speakers not named; interpretation is administration position, not legal determination.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I295-009",
     "event_date": "2004-04-15",
     "publication_date": "2004-04-15",
@@ -767,6 +1040,32 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I535-011",
+    "event_date": "2004-04-17",
+    "publication_date": "2004-04-17",
+    "source": "White House",
+    "kind": "Press statement",
+    "title": "Statement Regarding Abdel Aziz Rantisi",
+    "summary": "US reiterates Israel’s right to self-defense, expresses concern about regional stability and urges restraint.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/04/20040417-3.html",
+    "notes": "Official policy statement; not a legal adjudication of the killing.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I535-012",
+    "event_date": "2004-04-17",
+    "publication_date": "2004-04-18",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Hamas Leader Killed in Israeli Missile Strike",
+    "summary": "AP reports the death of Hamas leader Abdel Aziz Rantisi and subsequent public reactions.",
+    "url": "https://www.foxnews.com/story/hamas-leader-killed-in-israeli-missile-strike.amp",
+    "notes": "Event April 17; article April 18; updated January 2015. No operational details retained.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I295-012",
     "event_date": "2004-04-18",
     "publication_date": "2004-04-18",
@@ -791,6 +1090,19 @@
     "notes": "Broadcast date, not event date of the killing; catalogue label only.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I535-013",
+    "event_date": "2004-04-18",
+    "publication_date": "2004-04-18",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Profile: Abdel Aziz Rantisi",
+    "summary": "AP retrospective profile describes Rantisi’s role and rejection of accommodation with Israel.",
+    "url": "https://www.foxnews.com/story/profile-abdel-aziz-rantisi",
+    "notes": "Profile published after death; not an original interview. Updated January 2015.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I295-013",
@@ -830,6 +1142,19 @@
     "notes": "Search-indexed PDF content and legend retrieved; direct PDF screenshot attempts failed. Not an authenticated visual inspection.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I535-014",
+    "event_date": "2004-04-26",
+    "publication_date": "2004-04-26",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "Israeli Officials ID Possible Hamas Leader",
+    "summary": "Israeli officials speculated about the leadership succession; Hamas denied the claim.",
+    "url": "https://www.foxnews.com/story/israeli-officials-id-possible-hamas-leader.amp",
+    "notes": "Both attributed claims; no confirmation of appointment. Updated January 2015.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I296-013",
@@ -895,6 +1220,58 @@
     "notes": "Vanderbilt indexed monthly catalogue; not verified on-air headline. Video, individual item ID, exact content and duration unverified.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I536-001",
+    "event_date": "2004-05-02",
+    "publication_date": "2004-05-02",
+    "source": "Reuters / Al Jazeera",
+    "kind": "News article",
+    "title": "Gaza pullout vote hangs in the balance",
+    "summary": "Pre-result report on opposition to Sharon’s withdrawal proposal; polling was not a final result.",
+    "url": "https://www.aljazeera.com/news/2004/5/2/gaza-pullout-vote-hangs-in-the-balance",
+    "notes": "",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I536-002",
+    "event_date": "2004-05-02",
+    "publication_date": "2004-05-03",
+    "source": "Globes",
+    "kind": "News article",
+    "title": "60% Likud majority against disengagement",
+    "summary": "Final result reported as approximately 60% against, 40% for, with 51.6% turnout among party members.",
+    "url": "https://en.globes.co.il/en/article-792721",
+    "notes": "Party-member referendum, not a national poll; original electoral returns not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I536-003",
+    "event_date": "2004-05-03",
+    "publication_date": "2004-05-03",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Gaza Pullout Likely Despite Defeat",
+    "summary": "Sharon signaled that withdrawal remained on the agenda following the internal party vote.",
+    "url": "https://www.cbsnews.com/news/gaza-pullout-likely-despite-defeat/",
+    "notes": "",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I536-004",
+    "event_date": "2004-05-03",
+    "publication_date": "2004-05-03",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Pullout Plan",
+    "summary": "Indexed evening-news segment; contents not independently reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-5",
+    "notes": "Vanderbilt segment 7; catalogue label, not verified on-air headline. Playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
   },
   {
     "id": "R97-007",
@@ -988,6 +1365,32 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I536-005",
+    "event_date": "2004-05-15",
+    "publication_date": "2004-05-15",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Attacks / Powell Visit / Terrorism",
+    "summary": "Indexed evening-news segment; contents not independently reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-5",
+    "notes": "Vanderbilt segment 4; catalogue label, not verified on-air headline. Playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
+    "id": "I536-006",
+    "event_date": "2004-05-16",
+    "publication_date": "2004-05-16",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Attacks",
+    "summary": "Indexed evening-news segment; contents not independently reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-5",
+    "notes": "Vanderbilt segment 4; catalogue label, not verified on-air headline. Playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
     "id": "R97-012",
     "event_date": "2004-05-18",
     "publication_date": "2004-05-18",
@@ -1066,6 +1469,58 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I536-007",
+    "event_date": "2004-05-19",
+    "publication_date": "2004-05-19",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza / US Response",
+    "summary": "Indexed evening-news segment; contents not independently reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-5",
+    "notes": "Vanderbilt segment 3; catalogue label, not verified on-air headline. Playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
+    "id": "I536-008",
+    "event_date": "2004-05-19",
+    "publication_date": "2004-05-19",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza / Response",
+    "summary": "Indexed evening-news segment; contents not independently reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-5",
+    "notes": "Vanderbilt segment 8; catalogue label, not verified on-air headline. Playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
+    "id": "I536-009",
+    "event_date": "2004-05-19",
+    "publication_date": "2004-05-19",
+    "source": "United Nations News",
+    "kind": "News article",
+    "title": "Security Council calls on Israel to stop demolition of Palestinian homes",
+    "summary": "UN news report describes adoption of Resolution 1544 and humanitarian concerns.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195282/",
+    "notes": "Secondary institutional report; resolution already in database; not independent corroboration of Council proceedings.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I536-010",
+    "event_date": "2004-05-19",
+    "publication_date": "2004-05-20",
+    "source": "Fox News / Associated Press",
+    "kind": "News article",
+    "title": "At Least 10 Dead as Gaza Crowd Hit by Gunfire",
+    "summary": "AP reported fatal violence affecting Palestinian demonstrators in Rafah amid military operations.",
+    "url": "https://www.foxnews.com/story/at-least-10-dead-as-gaza-crowd-hit-by-gunfire/",
+    "notes": "Original publisher headline as indexed; article updated January 2015. Reported incident not independently reconstructed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I297-006",
     "event_date": "2004-05-21",
     "publication_date": "2004-05-21",
@@ -1077,6 +1532,19 @@
     "notes": "Vanderbilt indexed monthly catalogue; not verified on-air headline. Video, individual item ID, exact content and duration unverified.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I536-011",
+    "event_date": "2004-05-21",
+    "publication_date": "2004-06",
+    "source": "UN OCHA",
+    "kind": "Contemporary thematic map",
+    "title": "Rafah - Demolished and Cleared Areas Index Map",
+    "summary": "Satellite imagery dated May 21; June map differentiates areas cleared before and after the end of 2003.",
+    "url": "https://www.ochaopt.org/sites/default/files/Rafahindex020604.pdf",
+    "notes": "Event date is imagery date, not single demolition date; screenshot attempt failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed cartographic description checked; visual verification pending"
   },
   {
     "id": "I297-007",
@@ -1183,6 +1651,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I536-012",
+    "event_date": "2004-06-07",
+    "publication_date": "2004-06-07",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians",
+    "summary": "Indexed evening-news segment; contents not independently reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-6",
+    "notes": "Vanderbilt segment 4; catalogue label, not verified on-air headline. Playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
     "id": "I297-014",
     "event_date": "2004-06-08",
     "publication_date": "2004-06-08",
@@ -1194,6 +1675,19 @@
     "notes": "Official published English text; practical implementation not yet established.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I536-013",
+    "event_date": "2004-06-15",
+    "publication_date": "2004-06-15",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Israel / Sharon",
+    "summary": "Indexed evening-news segment; contents not independently reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-6",
+    "notes": "Vanderbilt segment 14; catalogue label, not verified on-air headline. Playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
   },
   {
     "id": "I297-015",
@@ -1391,6 +1885,32 @@
     "status": "Primary PDF text checked; screenshot failed"
   },
   {
+    "id": "I537-010",
+    "event_date": "2004-07-09",
+    "publication_date": "2004-07-09",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Report: Court Pans Israel Barrier",
+    "summary": "Report ahead of formal delivery cites leaked information about the anticipated opinion and Israeli and Palestinian reactions. Not the judicial document itself.",
+    "url": "https://www.cbsnews.com/news/report-court-pans-israel-barrier/",
+    "notes": "Pre-delivery reporting; compare official opinion.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I537-001",
+    "event_date": "2004-07-10",
+    "publication_date": "2004-07-10",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza Security",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+    "notes": "Verified search-index excerpt, segment 9; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
+  },
+  {
     "id": "R98-008",
     "event_date": "2004-07-13",
     "publication_date": "2004-07-13",
@@ -1417,6 +1937,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I537-011",
+    "event_date": "2004-07-13",
+    "publication_date": "2004-07-13",
+    "source": "United Nations / ICJ",
+    "kind": "Official document catalogue",
+    "title": "Advisory opinion of the International Court of Justice on the legal consequences of the construction of a wall in the Occupied Palestinian Territory : note",
+    "summary": "Secretary-General transmits the July 9 opinion and separate judicial writings.",
+    "url": "https://digitallibrary.un.org/record/525940?ln=en&v=pdf",
+    "notes": "A/ES-10/273; 103 pages; catalogue checked, not full PDF audit.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I298-004",
     "event_date": "2004-07-16",
     "publication_date": "2004-07-16",
@@ -1428,6 +1961,19 @@
     "notes": "A/ES-10/PV.24; meeting distinct from July 20 adoption; indexed excerpt only.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I537-012",
+    "event_date": "2004-07-16",
+    "publication_date": "2004-07-16",
+    "source": "United Nations",
+    "kind": "Institutional document",
+    "title": "ICJ Advisory opinion on the Legal Consequences of the Construction of a Wall in the OPT - SecGen note (Corrigendum)",
+    "summary": "Corrigendum clarifies that the original language of the appended judicial writings was English.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-190188",
+    "notes": "A/ES-10/273/Corr.1.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I298-005",
@@ -1443,6 +1989,32 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I537-002",
+    "event_date": "2004-07-17",
+    "publication_date": "2004-07-17",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / The Palestinians / Arafat",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+    "notes": "Verified search-index excerpt, segment 4; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
+  },
+  {
+    "id": "I537-003",
+    "event_date": "2004-07-17",
+    "publication_date": "2004-07-17",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / West Bank, Gaza / The Palestinians",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+    "notes": "Verified search-index excerpt, segment 5; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
+  },
+  {
     "id": "I298-006",
     "event_date": "2004-07-18",
     "publication_date": "2004-07-18",
@@ -1454,6 +2026,19 @@
     "notes": "Publication date; separate from initial submission as dated in later Fox profile. Underlying resignation letter unavailable.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I537-004",
+    "event_date": "2004-07-18",
+    "publication_date": "2004-07-18",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Palestinians / Arafat",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+    "notes": "Verified search-index excerpt, segment 5; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
   },
   {
     "id": "I298-007",
@@ -1482,6 +2067,45 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I537-005",
+    "event_date": "2004-07-19",
+    "publication_date": "2004-07-19",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Palestinians / Gaza Chaos",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+    "notes": "Verified search-index excerpt, segment 5; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
+  },
+  {
+    "id": "I537-006",
+    "event_date": "2004-07-19",
+    "publication_date": "2004-07-19",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Palestinians / Arafat / Gaza",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+    "notes": "Verified search-index excerpt, segment 6; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
+  },
+  {
+    "id": "I537-007",
+    "event_date": "2004-07-19",
+    "publication_date": "2004-07-19",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Missile Strike",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-7",
+    "notes": "Verified search-index excerpt, segment 4; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
+  },
+  {
     "id": "R98-009",
     "event_date": "2004-07-20",
     "publication_date": "2004-07-20",
@@ -1506,6 +2130,19 @@
     "notes": "Publisher displays July 20; URL July 21. Original print version not inspected.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; not full archival audit"
+  },
+  {
+    "id": "I537-013",
+    "event_date": "2004-07-20",
+    "publication_date": "2004-07-20",
+    "source": "United Nations General Assembly",
+    "kind": "Official meeting record",
+    "title": "Separation wall/ICJ Advisory Opinion – GA ESS debate, Action – Verbatim record",
+    "summary": "Record of the 27th plenary meeting where Jordan introduced the draft and the Assembly adopted ES-10/15.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184219/",
+    "notes": "Vote 150–6–10 confirmed by UN Digital Library https://digitallibrary.un.org/record/526395?v=pdf (document issued August 2).",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I298-009",
@@ -1558,6 +2195,32 @@
     "notes": "Report month, not verified release day. OCHA attributes security rationale to Israel; closure onset differs in July and August reports (11 vs 18 July), not resolved.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I537-008",
+    "event_date": "2004-08-06",
+    "publication_date": "2004-08-06",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Border",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-8",
+    "notes": "Verified search-index excerpt, segment 30; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
+  },
+  {
+    "id": "I537-009",
+    "event_date": "2004-08-07",
+    "publication_date": "2004-08-07",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Arafat",
+    "summary": "Indexed evening-news topic; actual wording and contents not reviewed.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2004-8",
+    "notes": "Verified search-index excerpt, segment 37; not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue acquisition lead; playback not checked"
   },
   {
     "id": "I298-013",
@@ -1651,6 +2314,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I537-014",
+    "event_date": "2004-08-27",
+    "publication_date": "2004-08-27",
+    "source": "United Nations",
+    "kind": "Institutional news item",
+    "title": "UN institutions concerned for Palestinian prisoners on hunger strike - UN news item",
+    "summary": "UN agencies raised concerns about treatment of detainees and called for a resolution to the hunger strike begun August 15. Participant estimate attributed to Israeli Prison Service.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-195034",
+    "notes": "Not an independent count or adjudication of each grievance.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "R98-013",
     "event_date": "2004-08-30",
     "publication_date": "2004-08-31",
@@ -1714,6 +2390,19 @@
     "notes": "SG/2091; stated policy, not compliance evidence.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; not full archival audit"
+  },
+  {
+    "id": "I538-001",
+    "event_date": "2004-09-22",
+    "publication_date": "2004-09-23",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "'Quartet' Decries Lack of Progress in Mideast",
+    "summary": "Reports lack of Roadmap progress and the Quartet meeting in New York.",
+    "url": "https://www.washingtonpost.com/archive/politics/2004/09/23/quartet-decries-lack-of-progress-in-mideast/91dc06c8-273c-4c21-9ed7-27d06007dff3/",
+    "notes": "Contemporary independent reporting; compare existing R98-017 official statement.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
   },
   {
     "id": "I299-001",
@@ -1781,6 +2470,19 @@
     "status": "Primary PDF text checked; map page visually inspected"
   },
   {
+    "id": "I538-002",
+    "event_date": "2004-10-02",
+    "publication_date": "2004-10-02",
+    "source": "UNRWA",
+    "kind": "Press release",
+    "title": "Response by Commissioner-General Peter Hansen to allegations regarding misuse of a UN vehicle",
+    "summary": "UNRWA disputed Israel’s interpretation of ambulance footage and initiated an inquiry.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202896/",
+    "notes": "Initial response; later correction recorded separately. Original video not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
     "id": "I299-004",
     "event_date": "2004-10-03",
     "publication_date": "2004-10-03",
@@ -1820,6 +2522,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I538-003",
+    "event_date": "2004-10-04",
+    "publication_date": "2004-10-04",
+    "source": "UNRWA",
+    "kind": "Press release",
+    "title": "Israel’s ‘malicious propaganda’ endangers UN staff",
+    "summary": "UNRWA asserted that the object was a stretcher and requested a retraction and apology.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203209/",
+    "notes": "Headline is agency characterization; allegation of deliberate intent not independently established.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
     "id": "I299-007",
     "event_date": "2004-10-05",
     "publication_date": "2004-10-05",
@@ -1844,6 +2559,19 @@
     "notes": "S/2004/20/Add.40; publication October 9, event October 5. Political vote, not judicial determination.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I538-004",
+    "event_date": "2004-10-06",
+    "publication_date": "2004-10-06",
+    "source": "UN News",
+    "kind": "News item",
+    "title": "UN team arrives to probe charges that UN vehicle was used to carry rocket",
+    "summary": "A UN team arrived to investigate the allegation and seek cooperation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198461/",
+    "notes": "Body says probe; page heading says prove. Preserve discrepancy.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
   },
   {
     "id": "R99-001",
@@ -1885,6 +2613,45 @@
     "status": "Publisher or indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I538-005",
+    "event_date": "2004-10-13",
+    "publication_date": "2004-10-13",
+    "source": "UN Secretary-General",
+    "kind": "Press release",
+    "title": "Secretary-General committed to preventing illegal use of UN vehicles or facilities by armed militia",
+    "summary": "UN announced that Israel acknowledged the object shown was a stretcher, not a rocket.",
+    "url": "https://www.un.org/unispal/document/auto-insert-212732/",
+    "notes": "SG/SM/9540; PAL/2014; Israeli original retraction not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
+    "id": "I538-006",
+    "event_date": "2004-10-15",
+    "publication_date": "2004-10-15",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel Ends Gaza Offensive",
+    "summary": "AP reported Israeli withdrawal from populated areas of northern Gaza and substantial civilian harm.",
+    "url": "https://www.foxnews.com/story/israel-ends-gaza-offensive",
+    "notes": "AP syndication, later updated January 14 2015. Operational dates differ slightly from OCHA reporting; not the 2005 disengagement.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
+    "id": "I538-007",
+    "event_date": "2004-10-20",
+    "publication_date": "2004-10-20",
+    "source": "UNRWA",
+    "kind": "Field assessment",
+    "title": "UNRWA Gaza Field assessment of IDF Operation Days of Penitence",
+    "summary": "Documents damage, displacement and constraints on civilian and humanitarian access during the northern Gaza operation.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204286",
+    "notes": "Agency assessment; not an incident-level legal judgment.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
     "id": "I299-010",
     "event_date": "2004-10-22",
     "publication_date": "2004-10-22",
@@ -1896,6 +2663,19 @@
     "notes": "Indexed catalogue label; not authenticated on-air headline. Individual clip, playback, duration and full content unverified.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I538-008",
+    "event_date": "2004-10-25",
+    "publication_date": "2004-10-25",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Speech",
+    "title": "Prime Minister Ariel Sharon’s Address to the Knesset-The Vote on the Disengagement Plan",
+    "summary": "Sharon defended unilateral withdrawal, acknowledged settler opposition and asserted that negotiations lacked a viable partner.",
+    "url": "https://www.gov.il/en/pages/prime-minister-ariel-sharon-s-address-to-the-knesset-the-vote-on-the-disengagement-plan-25-oct-2004",
+    "notes": "Official English version; allegations about Arafat are attributed claims, not independently established. Speech precedes vote.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
   },
   {
     "id": "I09-032",
@@ -1976,6 +2756,45 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I538-009",
+    "event_date": "2004-10-26",
+    "publication_date": "2004-10-26",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Israeli parliament ratifies Gaza withdrawal plan",
+    "summary": "Reports 67 votes in favor, 45 opposed, seven abstentions, and need for subsequent cabinet decisions.",
+    "url": "https://www.irishtimes.com/news/israeli-parliament-ratifies-gaza-withdrawal-plan-1.993357",
+    "notes": "Contemporary article; roll call not independently obtained.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
+    "id": "I538-010",
+    "event_date": "2004-10-26",
+    "publication_date": "2004-10-27",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Israel Parliament OKs Gaza Pullout",
+    "summary": "Reports parliamentary approval with 67 in favor, 45 opposed, seven abstentions and one absent.",
+    "url": "https://www.cbsnews.com/news/israel-parliament-oks-gaza-pullout/",
+    "notes": "Event October 26; publication October 27; AP not independent of other AP syndications.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
+    "id": "I538-014",
+    "event_date": "2004-10-26",
+    "publication_date": "2004-10-26 (claimed)",
+    "source": "CNN",
+    "kind": "Reproduced article acquisition lead",
+    "title": "Knesset approves Gaza pullout plan",
+    "summary": "Third-party reproduction attributes an AP dispatch to CNN; the vote is independently reported in contemporary sources.",
+    "url": "https://newsmine.org/content.php?ol=war-on-terror%2Fisrael%2Fnegotiations%2Fknesset-approves-gaza-pullout-plan.txt",
+    "notes": "Original URL http://www.cnn.com/2004/WORLD/meast/10/26/israel.gaza.ap/ inaccessible; CNN publication not authenticated. Not counted as verified publisher article.",
+    "language": "English (publisher text or translation)",
+    "status": "Acquisition lead only; third-party reproduction checked, original CNN page unverified"
+  },
+  {
     "id": "I299-013",
     "event_date": "2004-10-27",
     "publication_date": "2004-10-27",
@@ -2013,6 +2832,19 @@
     "notes": "Indexed catalogue label; not authenticated on-air headline. Individual clip, playback, duration and full content unverified.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I538-011",
+    "event_date": "2004-10-27",
+    "publication_date": "2004-10-27",
+    "source": "UN Secretary-General",
+    "kind": "Statement",
+    "title": "Statement Attributable to the Spokesman for the Secretary-General on UNRWA",
+    "summary": "UN investigation found the specific ambulance allegation unjustified, and noted Israel’s withdrawal of it.",
+    "url": "https://www.un.org/sg/ar/node/188938",
+    "notes": "English text on Arabic-locale institutional page; underlying investigation report and original footage not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
   },
   {
     "id": "I299-016",
@@ -2067,6 +2899,32 @@
     "status": "Publisher or indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I538-012",
+    "event_date": "2004-10-29",
+    "publication_date": "2004-10-29",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Arafat Examined at French Hospital",
+    "summary": "AP reports Arafat’s arrival at a French military hospital with serious illness of uncertain cause.",
+    "url": "https://www.foxnews.com/story/arafat-examined-at-french-hospital",
+    "notes": "AP syndication; updated January 14 2015; speculative diagnoses not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
+    "id": "I538-013",
+    "event_date": "2004-10-29",
+    "publication_date": "2004-10-29",
+    "source": "Australian Broadcasting Corporation",
+    "kind": "Broadcast transcript",
+    "title": "Arafat arrives in France for treatment",
+    "summary": "Lateline transcript documents the arrival and concerns about Palestinian political succession.",
+    "url": "https://www.abc.net.au/lateline/archive/articles/2004/10/29/s1231170.htm",
+    "notes": "Australian ABC, not US ABC News. Transcript notes temporary interruption; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit not exhaustive"
+  },
+  {
     "id": "I299-019",
     "event_date": "2004-10-30",
     "publication_date": "2004-10-30",
@@ -2091,6 +2949,19 @@
     "notes": "AP byline; updated 2015; initial legislative vote, not final enactment.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I539-001",
+    "event_date": "2004-11-04",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival news footage",
+    "title": "Hospital official says Arafat still alive",
+    "summary": "French military hospital spokesperson publicly rejected premature reports of Arafat’s death.",
+    "url": "https://www.youtube.com/watch?v=pugnOKGOZ-Y",
+    "notes": "Historical event date from catalogue; French soundbite translated by AP; not full playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue checked; playback pending"
   },
   {
     "id": "I300-001",
@@ -2288,6 +3159,45 @@
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
   },
   {
+    "id": "I539-002",
+    "event_date": "2004-11-11",
+    "publication_date": "2004-11-11",
+    "source": "Fox News / AP",
+    "kind": "Contemporary wire report",
+    "title": "No Obvious Successor to Arafat",
+    "summary": "AP distinguishes the interim presidency from Arafat’s broader political influence.",
+    "url": "https://www.foxnews.com/story/no-obvious-successor-to-arafat.amp",
+    "notes": "Publisher page updated January 14, 2015. Headline is a political assessment, not absence of a constitutional successor.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I539-003",
+    "event_date": "2004-11-11",
+    "publication_date": "2004-11-11",
+    "source": "United Nations",
+    "kind": "Official briefing",
+    "title": "Noon briefing of 11 November 2004",
+    "summary": "UN spokesperson relayed Annan’s condolences and interpretation of Arafat’s political legacy.",
+    "url": "https://www.un.org/sg/en/content/highlight/2004-11-11.html",
+    "notes": "Official briefing text, not an independent adjudication of Arafat’s conduct.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I539-004",
+    "event_date": "2004-11-11",
+    "publication_date": "2004-11-12",
+    "source": "Fox News",
+    "kind": "Partial broadcast transcript",
+    "title": "Gen. Haig on Future of Mideast Peace Talks",
+    "summary": "Hannity & Colmes discussed potential renewed diplomacy with former Secretary of State Alexander Haig.",
+    "url": "https://www.foxnews.com/story/gen-haig-on-future-of-mideast-peace-talks",
+    "notes": "Publisher explicitly identifies edited partial transcript of November 11 broadcast; updated January 14, 2015; full playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "R99-009",
     "event_date": "2004-11-12",
     "publication_date": "2004-11-12",
@@ -2312,6 +3222,19 @@
     "notes": "Official transcript; 11:25–11:59 EST interval, not verified media duration.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I539-005",
+    "event_date": "2004-11-12",
+    "publication_date": "2004-11-13",
+    "source": "Fox News / AP",
+    "kind": "Contemporary wire report",
+    "title": "Palestinians Lay Arafat to Rest",
+    "summary": "AP reports Arafat’s Friday burial in Ramallah and contemporary public reactions.",
+    "url": "https://www.foxnews.com/story/palestinians-lay-arafat-to-rest",
+    "notes": "Publication Saturday; event Friday. Updated January 14, 2015.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I300-006",
@@ -2340,6 +3263,19 @@
     "status": "Source page checked"
   },
   {
+    "id": "I539-006",
+    "event_date": "2004-11-16",
+    "publication_date": "2004-11-16",
+    "source": "UK Parliament",
+    "kind": "Official parliamentary written answer",
+    "title": "Chairman Arafat",
+    "summary": "Bill Rammell describes British contact with Palestinian officials and the 60-day presidential election requirement.",
+    "url": "https://hansard.parliament.uk/Commons/2004-11-16/debates/1e6c320e-0428-46a6-9603-f7435dfdb370/ChairmanArafat",
+    "notes": "Official Hansard response, not original Palestinian legal text.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I09-043",
     "event_date": "2004-11-20",
     "publication_date": "2004-11-20",
@@ -2364,6 +3300,19 @@
     "notes": "Document reprint published in 2004, not a contemporary April 2003 report; compare original UN document.",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I539-007",
+    "event_date": "2004-11-20",
+    "publication_date": "2004-11-20",
+    "source": "Fox News",
+    "kind": "Retrospective biography",
+    "title": "Bio: Yasser Arafat",
+    "summary": "Publisher profiles Arafat’s life and notes competing claims over birthplace.",
+    "url": "https://www.foxnews.com/story/bio-yasser-arafat",
+    "notes": "Updated January 14, 2015; biographical claims not independently corroborated; report date, not birth date.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I300-007",
@@ -2431,6 +3380,19 @@
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
   },
   {
+    "id": "I539-008",
+    "event_date": "2004-11-26",
+    "publication_date": "2004-11-27",
+    "source": "Fox News / AP",
+    "kind": "Contemporary wire report",
+    "title": "Palestinian Authority Sets Elections Date",
+    "summary": "Article body reports Fatah’s proposed internal leadership election, rather than a new PA presidential election date.",
+    "url": "https://www.foxnews.com/story/palestinian-authority-sets-elections-date",
+    "notes": "Publisher headline broader than body. Proposed date is not verified implementation. Updated January 14, 2015.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I09-046",
     "event_date": "2004-11-28",
     "publication_date": "2004-11-28",
@@ -2455,6 +3417,19 @@
     "notes": "Retrospective publication date unknown; not itself disengagement legislation.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I539-009",
+    "event_date": "2004-12-01",
+    "publication_date": "2004-12-01",
+    "source": "The Independent",
+    "kind": "Contemporary news article",
+    "title": "New splits among Palestinians and Israelis deal blow to peace hopes",
+    "summary": "Reports defeat of Sharon’s budget and Barghouti’s decision to contest the presidential election.",
+    "url": "https://www.the-independent.com/news/world/middle-east/new-splits-among-palestinians-and-israelis-deal-blow-to-peace-hopes-673391.html",
+    "notes": "Publisher display date; separate parliamentary roll call pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I300-011",
@@ -2522,6 +3497,19 @@
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
   },
   {
+    "id": "I539-010",
+    "event_date": "2004-12-12",
+    "publication_date": "2004-12-13",
+    "source": "The Washington Post",
+    "kind": "Contemporary news article",
+    "title": "Barghouti Again Quitting Palestinian Election Race",
+    "summary": "Associates announced his withdrawal from the January presidential race for the second time.",
+    "url": "https://www.washingtonpost.com/archive/politics/2004/12/13/barghouti-again-quitting-palestinian-election-race/95b4c328-6057-4671-a0e6-e7340dda5ebb/",
+    "notes": "Event date in dateline, publication next day; attributed to associates.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I300-015",
     "event_date": "2004-12-22",
     "publication_date": "2005",
@@ -2572,5 +3560,18 @@
     "notes": "December 26 issue reports Saturday’s events. Distinguish candidacy, campaigning and election outcome.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I539-011",
+    "event_date": "2004-12-30",
+    "publication_date": "2004-12-30",
+    "source": "Reuters / Houston Chronicle",
+    "kind": "Contemporary wire report",
+    "title": "Sharon, Peres end wrangling over titles",
+    "summary": "A compromise over leadership positions cleared an obstacle to forming a coalition supporting disengagement.",
+    "url": "https://www.chron.com/news/nation-world/article/sharon-peres-end-wrangling-over-titles-1482902.php",
+    "notes": "Agreement to form government, not date of completed withdrawal or formal coalition installation.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   }
 ]
