@@ -3029,6 +3029,19 @@
     "status": "Indexed catalogue checked; original playback pending"
   },
   {
+    "id": "I526-001",
+    "event_date": "2002-09-10",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Palestinian leader condemns Sept. 11 attacks",
+    "summary": "Arafat publicly condemned the attacks and expressed solidarity with Americans.",
+    "url": "https://www.youtube.com/watch?v=q9nn012PmKU",
+    "notes": "Arabic soundbite translated by Saeb Erekat; playback not checked; upload distinct from event.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "R90-009",
     "event_date": "2002-09-11",
     "publication_date": "2002-09-12",
@@ -3107,6 +3120,19 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I526-002",
+    "event_date": "2002-09-17",
+    "publication_date": "2002-09-17",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Press Availability at United Nations Headquarters",
+    "summary": "Official reproduction of Quartet press conference, including Annan’s description of reciprocal benchmarks and provisional statehood.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/13523.htm",
+    "notes": "Corroborates existing UN transcript R90-013; separate archival copy, not a separate event; legacy media links not tested.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "R90-014",
     "event_date": "2002-09-19",
     "publication_date": "2003-09-12",
@@ -3146,6 +3172,19 @@
     "status": "Indexed source text checked; original and underlying claims not fully audited"
   },
   {
+    "id": "I526-003",
+    "event_date": "2002-09-22",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "WRAP Arafat’s compound, Palestinian protests, reactions",
+    "summary": "Edited news footage catalogue documents siege damage and Palestinian reactions.",
+    "url": "https://www.youtube.com/watch?v=uoyPTN7PDnI",
+    "notes": "Catalogue checked; playback, exact duration and original broadcast date unknown.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I286-002",
     "event_date": "2002-09-23",
     "publication_date": "2002-09-23",
@@ -3172,6 +3211,19 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I526-004",
+    "event_date": "2002-09-23",
+    "publication_date": "2002-09-24",
+    "source": "Fox News",
+    "kind": "Partial interview transcript",
+    "title": "Hanan Ashwari, Palestinian Lawmaker &Benjamin Netanyahu, Fmr. Israeli Prime Minister",
+    "summary": "Neil Cavuto interviewed Hanan Ashrawi and Benjamin Netanyahu concerning the standoff.",
+    "url": "https://www.foxnews.com/story/hanan-ashwari-palestinian-lawmaker-benjamin-netanyahu-fmr-israeli-prime-minister",
+    "notes": "Publisher misspelling retained in title; edited partial transcript of Sept 23; updated Jan 13, 2015. Indexed excerpt only.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "R90-017",
     "event_date": "2002-09-24",
     "publication_date": "2002-09-24",
@@ -3196,6 +3248,19 @@
     "notes": "Displayed date September 24; URL September 25; print date unverified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; original and underlying claims not fully audited"
+  },
+  {
+    "id": "I526-005",
+    "event_date": "2002-09-24",
+    "publication_date": "2002-09-24",
+    "source": "United Nations",
+    "kind": "Official press release",
+    "title": "Israeli measures in Ramallah – SecCo meeting, action – Press release",
+    "summary": "Council adopted resolution 1435 with 14 votes in favor and US abstention; US explained objections to the wording.",
+    "url": "https://www.un.org/unispal/document/auto-insert-212319/",
+    "notes": "Press release and explanation of vote; distinct from resolution text already held.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "R90-019",
@@ -3235,6 +3300,19 @@
     "notes": "Decision to lift siege does not establish full withdrawal or compliance.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; original and underlying claims not fully audited"
+  },
+  {
+    "id": "I526-006",
+    "event_date": "2002-09-29",
+    "publication_date": "2002-09-29",
+    "source": "The Washington Post",
+    "kind": "News article",
+    "title": "Israelis Pull Back After 10-Day Siege Of Arafat’s Complex",
+    "summary": "Reported Israeli pullback under US pressure and Arafat’s objection that it was incomplete.",
+    "url": "https://www.washingtonpost.com/archive/politics/2002/09/30/israelis-pull-back-after-10-day-siege-of-arafats-complex/348a82c6-301e-43e8-98f3-310e736b6984/",
+    "notes": "Display date Sept 29; URL Sept 30; print edition date not authenticated.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I286-004",
@@ -3302,6 +3380,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I526-007",
+    "event_date": "2002-10-06",
+    "publication_date": "2002-10-06",
+    "source": "B’Tselem",
+    "kind": "Advocacy / primary statement",
+    "title": "Protect the Olive Harvest, Enforce the Law on Violent Settlers",
+    "summary": "Israeli rights group urged military and police officials to protect Palestinian farmers and enforce the law.",
+    "url": "https://www.btselem.org/press_releases/20021006",
+    "notes": "Advocacy organization’s own account and allegations; individual investigations outstanding.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I286-008",
     "event_date": "2002-10-07",
     "publication_date": "2002-10-07",
@@ -3326,6 +3417,45 @@
     "notes": "Editorial paraphrase of indexed topic; direct index opening failed; playback pending.",
     "language": "English published text or catalogue; spoken language not independently verified",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I526-008",
+    "event_date": "2002-10-08",
+    "publication_date": "2002-10-08",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / West Bank / Gaza Raid",
+    "summary": "Vanderbilt evening news catalogue lists a conflict-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-10",
+    "notes": "Indexed programme item 6; label is catalogue metadata, not on-air headline. Playback and full abstract not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I526-009",
+    "event_date": "2002-10-09",
+    "publication_date": "2002-10-09",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Saddam",
+    "summary": "Vanderbilt evening news catalogue lists a conflict-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-10",
+    "notes": "Indexed programme item 5; label is catalogue metadata, not on-air headline. Playback and full abstract not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
+    "id": "I526-010",
+    "event_date": "2002-10-10",
+    "publication_date": "2002-10-10",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Foiled Bus Bombing",
+    "summary": "Vanderbilt evening news catalogue lists a conflict-related segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-10",
+    "notes": "Indexed programme item 12; label is catalogue metadata, not on-air headline. Playback and full abstract not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I286-010",
@@ -3367,6 +3497,19 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I526-011",
+    "event_date": "2002-10-22",
+    "publication_date": "2002-10-22",
+    "source": "The Washington Post",
+    "kind": "News article",
+    "title": "Palestinians See New Threat to Livelihoods",
+    "summary": "Reported testimony by Palestinian olive farmers and settlers’ stated security justification.",
+    "url": "https://www.washingtonpost.com/archive/politics/2002/10/23/palestinians-see-new-threat-to-livelihoods/7f696e57-a791-4861-8a1a-5e1bff8318a6/",
+    "notes": "Display Oct 22, URL Oct 23; attributed accounts not individual adjudications.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
+  },
+  {
     "id": "I286-013",
     "event_date": "2002-10-23",
     "publication_date": "2002-10-23",
@@ -3378,6 +3521,19 @@
     "notes": "Analysis of reported draft; not authoritative text or adopted agreement.",
     "language": "English published text or catalogue; spoken language not independently verified",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I526-012",
+    "event_date": "2002-10-23",
+    "publication_date": "2002-10-23",
+    "source": "San Francisco Chronicle",
+    "kind": "News article",
+    "title": "Settlers’ attacks disrupt harvest in West Bank / Palestinian farmers say olive trees have been destroyed",
+    "summary": "Reported disruption of the harvest and Palestinian and Israeli rights-group allegations of settler attacks.",
+    "url": "https://www.sfgate.com/news/article/Settlers-attacks-disrupt-harvest-in-West-Bank-2780944.php",
+    "notes": "Contemporary reporting; original print scan not inspected.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "id": "I286-014",
@@ -3443,6 +3599,19 @@
     "notes": "Displayed October 30; URL October 31; print date not verified.",
     "language": "English published text or catalogue; spoken language not independently verified",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I526-013",
+    "event_date": "2002-10-31",
+    "publication_date": "2002-11-06",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "OCHA Humanitarian Update OPT (1–31 October 2002)",
+    "summary": "Monthly assessment reports continuing access restrictions, harvest disruption and Palestinian institutional developments.",
+    "url": "https://www.ochaopt.org/sites/default/files/OCHA_Oct_update.pdf",
+    "notes": "Period end used as event-date index, not day of publication; report dated Nov 6. PDF text retrieved, map screenshot failed.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed source text and metadata checked"
   },
   {
     "event_date": "2002-11-01",
@@ -3640,6 +3809,32 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I527-001",
+    "event_date": "2002-11-28",
+    "publication_date": "2002-11-28",
+    "source": "Fox News",
+    "kind": "AP syndicated news article",
+    "title": "Sharon Beats Netanyahu in Likud Primary",
+    "summary": "AP reported that Sharon retained Likud leadership and Netanyahu conceded. Initial returns and projections were not certified totals.",
+    "url": "https://www.foxnews.com/story/sharon-beats-netanyahu-in-likud-primary",
+    "notes": "Publisher updated January 13, 2015. Distinguish party primary from January 2003 national election.",
+    "language": "English (published text or translation)",
+    "status": "Publisher indexed text checked; underlying assertions not independently adjudicated"
+  },
+  {
+    "id": "I527-002",
+    "event_date": "2002-11-28",
+    "publication_date": "2002-11-29",
+    "source": "Fox News",
+    "kind": "AP syndicated follow-up article",
+    "title": "Sharon Wins Primary, Vows to Hunt Down Kenya Terrorists",
+    "summary": "Follow-up reported Sharon’s victory and prospective contest against Labor leader Amram Mitzna.",
+    "url": "https://www.foxnews.com/story/sharon-wins-primary-vows-to-hunt-down-kenya-terrorists",
+    "notes": "Same primary as previous article; not independent corroboration. Updated January 13, 2015.",
+    "language": "English (published text or translation)",
+    "status": "Publisher indexed text checked; underlying assertions not independently adjudicated"
+  },
+  {
     "event_date": "2002-12-02",
     "publication_date": "2002-12-31",
     "source": "UN DPR",
@@ -3703,6 +3898,19 @@
     "notes": "Hansard uses Ian in title, other sources Iain. Assurances do not establish investigation outcome.",
     "language": "English published text or catalogue; spoken language not independently verified",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I527-005",
+    "event_date": "2002-12-18",
+    "publication_date": "2002-12-18",
+    "source": "US State Department",
+    "kind": "Diplomatic transcript acquisition lead",
+    "title": "Press Availability With Danish Foreign Minister Per Stig Moeller, EU High Representative Javier Solana, and European Union Commissioner Chris Patten",
+    "summary": "Powell welcomed EU officials at a semiannual meeting before the Quartet meeting.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/16100.htm",
+    "notes": "Indexed opening remarks recovered; direct page returned forbidden. Detailed conflict-related remarks still to be verified.",
+    "language": "English (published text or translation)",
+    "status": "Indexed official transcript excerpt; acquisition lead"
   },
   {
     "id": "I287-014",
@@ -3770,6 +3978,45 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I527-004",
+    "event_date": "2002-12-20",
+    "publication_date": "2002-12-17",
+    "source": "ABC News",
+    "kind": "Digital cultural reporting",
+    "title": "No Room for Palestinian Film at the Oscars",
+    "summary": "Leela Jacinto reported on Elia Suleiman’s film Divine Intervention and the controversy over its Academy Awards eligibility.",
+    "url": "https://abcnews.com/amp/International/room-palestinian-film-oscars/story?id=79485",
+    "notes": "Displayed Dec 17; article dateline Dec 20. Film scenes are artistic depictions, not independent documentation of specific events.",
+    "language": "English (published text or translation)",
+    "status": "Publisher indexed text checked; underlying assertions not independently adjudicated"
+  },
+  {
+    "id": "I527-006",
+    "event_date": "2002-12-20",
+    "publication_date": "2002-12-20",
+    "source": "UN News",
+    "kind": "Official news item",
+    "title": "SecGen reports on Quartet progress on Mideast plan",
+    "summary": "UN news summary reported that Annan described the roadmap as close to finalization and that the Quartet called for humanitarian relief and reciprocal steps.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-199197",
+    "notes": "Contemporary secondary report; related to previously catalogued joint statement and White House remarks.",
+    "language": "English (published text or translation)",
+    "status": "Publisher indexed text checked; underlying assertions not independently adjudicated"
+  },
+  {
+    "id": "I527-007",
+    "event_date": "2002-12-20",
+    "publication_date": "2002-12-22",
+    "source": "CBS News",
+    "kind": "Digital news article",
+    "title": "Quartet Tries To Mediate Mideast",
+    "summary": "CBS reported on the Washington Quartet meeting and Arafat’s wish to attend Christmas services in Bethlehem, which Israel said would not be permitted.",
+    "url": "https://www.cbsnews.com/news/quartet-tries-to-mediate-mideast/",
+    "notes": "Displayed Dec 22; report refers to Friday Dec 20. Underlying access decisions and actual travel not independently verified.",
+    "language": "English (published text or translation)",
+    "status": "Publisher indexed text checked; underlying assertions not independently adjudicated"
+  },
+  {
     "id": "I287-016",
     "event_date": "2002-12-22",
     "publication_date": "2002-12-23",
@@ -3794,5 +4041,18 @@
     "notes": "Publisher displays December 22, URL December 23; December 24 correction says 100 days after withdrawal to pre-uprising positions.",
     "language": "English published text or catalogue; spoken language not independently verified",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I527-003",
+    "event_date": "2002-12-29",
+    "publication_date": "2002-12-12",
+    "source": "ABC News",
+    "kind": "Nightline article",
+    "title": "Martyr Mindset Growing Among Palestinians",
+    "summary": "Ron Claiborne interviewed a Palestinian psychiatrist and students about political violence, trauma and revenge. Interview views are not representative survey evidence.",
+    "url": "https://abcnews.com/Nightline/story?id=128515",
+    "notes": "Displayed publication date Dec 12; body dateline Dec 29. Event-date index uses body dateline, interview dates unknown. Original playback not verified.",
+    "language": "English (published text or translation)",
+    "status": "Publisher indexed text checked; underlying assertions not independently adjudicated"
   }
 ]
