@@ -1807,6 +1807,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I531-001",
+    "event_date": "2003-07-01",
+    "publication_date": "2003-07-01",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Mideast Meet Amid Tenuous Truce",
+    "summary": "Sharon and Abbas discussed prisoner releases and security arrangements; the Bethlehem transfer was still prospective in this report.",
+    "url": "https://www.cbsnews.com/news/mideast-meet-amid-tenuous-truce/",
+    "notes": "Contemporary published report; distinguish planned handover from implementation.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
+  },
+  {
     "id": "I291-002",
     "event_date": "2003-07-15",
     "publication_date": "",
@@ -1844,6 +1857,19 @@
     "notes": "Statements of policy and reported commitments, not independent evidence of implementation. Transcript interval 20 minutes.",
     "language": "English",
     "status": "Direct official transcript retrieved"
+  },
+  {
+    "id": "I531-002",
+    "event_date": "2003-07-27",
+    "publication_date": "2003-07-27",
+    "source": "Amnesty International UK",
+    "kind": "Advocacy statement",
+    "title": "Israel/Occupied Territories: The Knesset should reject discriminatory family reunion law",
+    "summary": "Amnesty argued the proposed legislation discriminated against families involving Palestinian spouses and urged rejection.",
+    "url": "https://www.amnesty.org.uk/knowledge-hub/all-resources/israeloccupied-territories-knesset-should-reject-discriminatory-family-reunion-law/",
+    "notes": "Contemporary advocacy, not judicial ruling; draft preceded enactment.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
   },
   {
     "id": "R94-004",
@@ -1898,6 +1924,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I531-003",
+    "event_date": "2003-07-31",
+    "publication_date": "2003-08-06",
+    "source": "Knesset / Official Gazette",
+    "kind": "Primary legislation",
+    "title": "חוק האזרחות והכניסה לישראל (הוראת שעה), התשס״ג-2003",
+    "summary": "Citizenship and Entry into Israel Law (Temporary Provision), 5763-2003 restricted citizenship and residence for residents of the West Bank and Gaza, exempting residents of Israeli settlements from that definition; limited exceptions and transitional provisions applied.",
+    "url": "https://fs.knesset.gov.il/16/law/16_lsr_299811.pdf",
+    "notes": "Hebrew gazette text extracted; official book 1901 pp. 544–545, adopted July 31 and published August 6. Screenshot redirected to geographic maintenance page. Original text, not amended later version.",
+    "language": "Hebrew; editorial English summary",
+    "status": "Source text checked; underlying factual assertions attributed"
+  },
+  {
+    "id": "I531-004",
+    "event_date": "2003-07-31",
+    "publication_date": "2003-07-31",
+    "source": "Adalah",
+    "kind": "Advocacy statement",
+    "title": "Knesset Passes Racist Law Barring Family Unification of Palestinians Married to Israeli Citizens: Adalah to Petition Supreme Court",
+    "summary": "Adalah announced legal opposition and reported the parliamentary vote as 53 in favor, 25 against and one abstention.",
+    "url": "https://www.adalah.org/en/content/view/6248",
+    "notes": "Publisher text checked; title is the organization’s characterization, not independent legal finding. Official roll call not checked.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
+  },
+  {
     "id": "I291-004",
     "event_date": "2003-08-03",
     "publication_date": "2003-08-04",
@@ -1924,6 +1976,58 @@
     "status": "Direct source text checked; underlying evidence not independently audited"
   },
   {
+    "id": "I531-005",
+    "event_date": "2003-08-06",
+    "publication_date": "2003-08-06",
+    "source": "Associated Press / The Guardian",
+    "kind": "News article",
+    "title": "Israel releases hundreds of Palestinian prisoners",
+    "summary": "AP reported that more than 300 prisoners were freed and described family reunions and Palestinian officials’ dissatisfaction with the scale of release.",
+    "url": "https://www.theguardian.com/world/2003/aug/06/israel1",
+    "notes": "AP syndication, not independent of other AP versions; exact individual release list outstanding.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
+  },
+  {
+    "id": "I531-006",
+    "event_date": "2003-08-06",
+    "publication_date": "2003-08-06",
+    "source": "Addameer",
+    "kind": "Advocacy statement",
+    "title": "Update on Prisoner Releases",
+    "summary": "Addameer reported 338 releases, comprising 157 administrative detainees and 181 sentenced prisoners.",
+    "url": "https://ftp.addameer.ps/news/update-prisoner-releases",
+    "notes": "Indexed excerpt only; direct retrieval failed. Counts attributed, not independently reconciled against prison roster.",
+    "language": "English",
+    "status": "Publisher or indexed text checked; underlying factual assertions attributed"
+  },
+  {
+    "id": "I531-007",
+    "event_date": "2003-08-08",
+    "publication_date": "2003-08-08",
+    "source": "UN Human Rights Committee",
+    "kind": "Press release",
+    "title": "Human Rights Cttee concludes review of Israel’s report at its 78th session",
+    "summary": "Committee expressed concerns over the family reunification restrictions under ICCPR articles 17, 23 and 26 and recommended repeal.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-213891",
+    "notes": "Press release date used; treaty body assessment, not criminal judgment.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
+  },
+  {
+    "id": "I531-008",
+    "event_date": "2003-08-11",
+    "publication_date": "Unverified",
+    "source": "UN CERD",
+    "kind": "Meeting summary",
+    "title": "Racial Discrimination Convention - Discrimination - Summary record",
+    "summary": "Committee discussed urgent procedure on the new family reunification law and whether to invite an Israeli representative.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184068/",
+    "notes": "Meeting body dates August 11, 2003; catalogue displays 11/08/2002, inconsistent. Actual document issue date not verified.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
+  },
+  {
     "id": "I291-006",
     "event_date": "2003-08-12",
     "publication_date": "2003-08-12",
@@ -1935,6 +2039,32 @@
     "notes": "Vanderbilt segment 735150; catalogue duration 2:10. Original broadcast not viewed.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I531-009",
+    "event_date": "2003-08-14",
+    "publication_date": "2003-08-22",
+    "source": "UN CERD",
+    "kind": "Treaty body decision",
+    "title": "Racial Discrimination Convention – Israel’s Temporary Suspension Order – CERD decision",
+    "summary": "Committee called for revocation and non-discriminatory family reunification; it described limited discretionary exceptions to the restriction.",
+    "url": "https://www.un.org/unispal/document/auto-insert-184111/",
+    "notes": "Decision 2(63), adopted August 14, catalogue August 22. Not a judicial finding of apartheid or genocide.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
+  },
+  {
+    "id": "I531-010",
+    "event_date": "2003-08-18",
+    "publication_date": "2003-08-22",
+    "source": "UN CERD / Permanent Mission of Israel",
+    "kind": "Diplomatic correspondence",
+    "title": "Racial Discrimination Convention - Supplement/Decisions - CERD report (excerpts)",
+    "summary": "Israel’s ambassador questioned the committee’s procedure and consistency compared with other countries; the chair rejected the procedural and impartiality objection in his August 18 reply.",
+    "url": "https://www.un.org/unispal/document/auto-insert-180879/",
+    "notes": "Indexed excerpt; direct retrieval failed. Includes August 14 letter and August 18 reply. Comparative allegations not independently tested.",
+    "language": "English",
+    "status": "Publisher or indexed text checked; underlying factual assertions attributed"
   },
   {
     "id": "R94-007",
@@ -1987,6 +2117,19 @@
     "notes": "Evening news item 3; indexed catalogue wording, not authenticated on-air headline. No playback.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I531-011",
+    "event_date": "2003-08-20",
+    "publication_date": "2003-08-20",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Abbas Cuts Off Contact With Islamic Militants After Massive Homicide Bombing",
+    "summary": "Fox reported Abbas condemned the August 19 attack and announced a break in contact with Hamas and Islamic Jihad. Further security action was reported as prospective.",
+    "url": "https://www.foxnews.com/story/abbas-cuts-off-contact-with-islamic-militants-after-massive-homicide-bombing",
+    "notes": "Publisher byline Fox News, updated January 13, 2015. Contemporary reporting; some PA statements attributed to an anonymous official.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
   },
   {
     "id": "I291-007",
@@ -2078,6 +2221,19 @@
     "notes": "Evening news item 2; indexed catalogue wording, not authenticated on-air headline. No playback.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I531-012",
+    "event_date": "2003-08-22",
+    "publication_date": "2003-08-22",
+    "source": "White House",
+    "kind": "Primary document",
+    "title": "Statement on Executive Order 13224",
+    "summary": "Bush announced financial sanctions against six Hamas leaders and five organizations alleged to provide financial support to Hamas, following the breakdown of the ceasefire.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/08/text/20030822-2.html",
+    "notes": "Official statement establishes announced policy; individual Treasury designation files not checked.",
+    "language": "English",
+    "status": "Source text checked; underlying factual assertions attributed"
   },
   {
     "id": "I291-011",
@@ -2210,6 +2366,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I532-001",
+    "event_date": "2003-09-06",
+    "publication_date": "Unverified",
+    "source": "Jewish Virtual Library",
+    "kind": "Speech reproduction",
+    "title": "Mahmoud Abbas: Speech Announcing Resignation from the Palestinian Legislative Council",
+    "summary": "English reproduction of Abbas’s address describing disputes over institutional authority and accusations directed at his government.",
+    "url": "https://jewishvirtuallibrary.org/abbas-speech-announcing-resignation-from-the-palestinian-legislative-council-september-2003",
+    "notes": "Original Arabic text and recording not recovered; speech contains allegations, not independently established facts.",
+    "language": "English (published text or translation)",
+    "status": "Reproduced text directly inspected; original authentication pending"
+  },
+  {
     "id": "R94-017",
     "event_date": "2003-09-07",
     "publication_date": "2003-09-07",
@@ -2234,6 +2403,19 @@
     "notes": "Evening news item 4; indexed catalogue wording, not authenticated on-air headline. No playback.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I532-002",
+    "event_date": "2003-09-07",
+    "publication_date": "2003-09-07",
+    "source": "RTÉ",
+    "kind": "News article",
+    "title": "Abbas confirms resignation as final",
+    "summary": "Abbas reaffirmed his departure; Fatah leaders considered Qurei as successor.",
+    "url": "https://www.rte.ie/news/2003/0907/41995-mideast/",
+    "notes": "Nomination, acceptance of resignation and swearing-in are distinct; reports differed on acceptance timing.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying factual claims attributed"
   },
   {
     "id": "I292-003",
@@ -2288,6 +2470,19 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
+    "id": "I532-003",
+    "event_date": "2003-09-11",
+    "publication_date": "2003-09-12",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli Cabinet Decides in Principle for Arafat Expulsion",
+    "summary": "Report on the security cabinet decision and Arafat’s opposition to removal.",
+    "url": "https://www.foxnews.com/story/israeli-cabinet-decides-in-principle-for-arafat-expulsion",
+    "notes": "Publisher updated 2015-01-13; decision in principle was not an executed expulsion.",
+    "language": "English (published text or translation)",
+    "status": "Publisher page and indexed article checked"
+  },
+  {
     "id": "I09-024",
     "event_date": "2003-09-12",
     "publication_date": "2003-09-12",
@@ -2327,6 +2522,19 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
+    "id": "I532-004",
+    "event_date": "2003-09-15",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "WRAP Arafat, supporters, Shalom, funeral",
+    "summary": "Edited report on Palestinian protests and Israeli foreign minister’s denial of a formal policy of killing Arafat.",
+    "url": "https://www.youtube.com/watch?v=tx62_z7Ch-M",
+    "notes": "Catalogue explicitly notes incorrect tape slate; playback unverified.",
+    "language": "English (published text or translation)",
+    "status": "Archive description and soundbite checked"
+  },
+  {
     "id": "R94-021",
     "event_date": "2003-09-16",
     "publication_date": "2003-09 (digest; exact date unverified)",
@@ -2351,6 +2559,19 @@
     "notes": "Adoption date; catalogue records document issue on September 25 and vote 133–4–15. Not a judicial finding.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I532-005",
+    "event_date": "2003-09-19",
+    "publication_date": "2003-09-19",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Arafat",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-9",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
   },
   {
     "id": "R94-022",
@@ -2405,6 +2626,19 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
+    "id": "I532-006",
+    "event_date": "2003-10-04",
+    "publication_date": "2003-10-04",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Haifa Bombing / Yahv Interview",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
     "id": "I292-010",
     "event_date": "2003-10-05",
     "publication_date": "2003-10-05",
@@ -2416,6 +2650,58 @@
     "notes": "Catalogue topic paraphrased; original broadcast pending.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I532-007",
+    "event_date": "2003-10-05",
+    "publication_date": "2003-10-05",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Haifa Bombing / Retaliation in Syria",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-008",
+    "event_date": "2003-10-05",
+    "publication_date": "2003-10-05",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Bombing / Retaliation in Syria",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-009",
+    "event_date": "2003-10-06",
+    "publication_date": "2003-10-06",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Syria",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-010",
+    "event_date": "2003-10-06",
+    "publication_date": "2003-10-06",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Retaliation in Syria",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
   },
   {
     "id": "I292-011",
@@ -2457,6 +2743,19 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
+    "id": "I532-011",
+    "event_date": "2003-10-10",
+    "publication_date": "2003-10-10",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence, Arafat",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
     "id": "R95-001",
     "event_date": "2003-10-12",
     "publication_date": "2003-10-12",
@@ -2468,6 +2767,32 @@
     "notes": "UN catalogue dates October 12; PalQuest lists Amman October 12 and Geneva December 1. Not government adoption.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I532-012",
+    "event_date": "2003-10-12",
+    "publication_date": "2003-10-13",
+    "source": "Le Temps",
+    "kind": "News article",
+    "title": "Les pourparlers suisses concrétisés en Jordanie",
+    "summary": "Reports completion of an unofficial draft by Israeli and Palestinian negotiators in Jordan.",
+    "url": "https://www.letemps.ch/monde/pourparlers-suisses-concretises-jordanie",
+    "notes": "French original; numerical territorial claims not independently checked against annex maps.",
+    "language": "French (publisher text)",
+    "status": "Indexed source text checked; underlying factual claims attributed"
+  },
+  {
+    "id": "I532-013",
+    "event_date": "2003-10-13",
+    "publication_date": "2009-10-30 (displayed archive timestamp)",
+    "source": "Voice of America",
+    "kind": "News article",
+    "title": "Israeli Opposition Group Drafts Peace Agreement with Palestinian Activists - 2003-10-13",
+    "summary": "Describes unofficial negotiations and Sharon’s objection to their authority.",
+    "url": "https://www.voanews.com/amp/a-13-a-2003-10-13-15-israeli-67584842/288827.html",
+    "notes": "Title indicates 2003-10-13; later timestamp may reflect migration. Preserve both.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying factual claims attributed"
   },
   {
     "id": "I292-014",
@@ -2509,6 +2834,32 @@
     "status": "Indexed source text or metadata checked; original evidence pending"
   },
   {
+    "id": "I532-014",
+    "event_date": "2003-10-19",
+    "publication_date": "2003-10-19",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-015",
+    "event_date": "2003-10-19",
+    "publication_date": "2003-10-19",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
     "id": "R95-002",
     "event_date": "2003-10-20",
     "publication_date": "2003-10-20",
@@ -2520,6 +2871,32 @@
     "notes": "A/ES-10/PV.21; catalogue metadata, not audio.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I532-016",
+    "event_date": "2003-10-20",
+    "publication_date": "2003-10-20",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-017",
+    "event_date": "2003-10-20",
+    "publication_date": "2003-10-20",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
   },
   {
     "id": "R95-003",
@@ -2548,6 +2925,45 @@
     "status": "Indexed source text or metadata checked"
   },
   {
+    "id": "I532-018",
+    "event_date": "2003-10-21",
+    "publication_date": "2003-10-21",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-019",
+    "event_date": "2003-10-22",
+    "publication_date": "2003-10-22",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Gaza",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-020",
+    "event_date": "2003-10-22",
+    "publication_date": "2003-10-24",
+    "source": "Australian Broadcasting Corporation / AFP",
+    "kind": "News article",
+    "title": "Israeli, Palestinian meet for alternative peace plan",
+    "summary": "Swiss-facilitated follow-up discussions on the Geneva Initiative.",
+    "url": "https://www.abc.net.au/news/2003-10-24/israeli-palestinian-meet-for-alternative-peace-plan/1498168",
+    "notes": "Australian broadcaster, not US ABC; article dates meeting to Wednesday local time.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying factual claims attributed"
+  },
+  {
     "id": "I292-017",
     "event_date": "2003-10-23",
     "publication_date": "",
@@ -2559,6 +2975,32 @@
     "notes": "Later report under ES-10/13; original ministry map and implementation data pending.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I532-021",
+    "event_date": "2003-10-30",
+    "publication_date": "2003-10-30",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians",
+    "summary": "Evening news segment catalogued under this label; no independent playback or transcript verification.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-10",
+    "notes": "Vanderbilt monthly index; catalogue label, not authenticated on-air headline.",
+    "language": "English (published text or translation)",
+    "status": "Indexed archive listing checked"
+  },
+  {
+    "id": "I532-022",
+    "event_date": "2003-10-31",
+    "publication_date": "Unverified; reporting period 2003-10-16–31",
+    "source": "UN OCHA",
+    "kind": "Agency report",
+    "title": "OCHA Humanitarian update OPT (16-31 Oct 2003)",
+    "summary": "Agency reports continued access restrictions, harvest disruption and revised projected barrier geography.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198770/",
+    "notes": "Indexed text checked; direct access failed. Preliminary projection is not actual built footprint or land ownership.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; underlying factual claims attributed"
   },
   {
     "id": "I293-001",
@@ -2585,6 +3027,19 @@
     "notes": "The later DPR bulletin erroneously gives 2004; original release and same-day UN news item give 2003. https://www.un.org/unispal/document/auto-insert-196965/",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I533-001",
+    "event_date": "2003-11-08",
+    "publication_date": "2003-11-09",
+    "source": "UN OCHA",
+    "kind": "Map",
+    "title": "Enclaves and Closed Areas between the Wall and the Green Line",
+    "summary": "Map distinguishes existing and projected barrier sections; preliminary spatial and demographic estimates.",
+    "url": "https://unispal.un.org/pdfs/ocha_wall_opt091103.pdf",
+    "notes": "Map imprint Nov 8; UN catalogue Nov 9. Original page visually inspected.",
+    "language": "English",
+    "status": "PDF text and screenshot checked"
   },
   {
     "id": "I293-003",
@@ -2624,6 +3079,19 @@
     "notes": "Statement dated November 12 in later bulletin; bulletin publication date not established here.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; underlying evidence pending"
+  },
+  {
+    "id": "I533-002",
+    "event_date": "2003-11-15",
+    "publication_date": "Unknown (reporting period ends November 15)",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "OCHA Humanitarian update OPT (1-15 November 2003)",
+    "summary": "Field report documents easing of some travel restrictions and continuing disruption.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197141/",
+    "notes": "Period end used as event date; publication date not independently established.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
   },
   {
     "id": "R95-005",
@@ -2702,6 +3170,45 @@
     "notes": "Distinguish public launch from earlier drafting and signing; not a government treaty.",
     "language": "English (published text or translation)",
     "status": "Publisher page retrieved; headline and metadata checked"
+  },
+  {
+    "id": "I533-003",
+    "event_date": "2003-12-01",
+    "publication_date": "2003-12-01",
+    "source": "Carter Center",
+    "kind": "Speech transcript",
+    "title": "Geneva Initiative Public Commitment Event",
+    "summary": "Carter endorsed the proposed settlement and acknowledged changes could occur in official talks.",
+    "url": "https://www.cartercenter.org/news/geneva-initiative-public-commitment-event/",
+    "notes": "Standalone speech transcript; related trip report already retained as R95-007. No recording checked.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I533-004",
+    "event_date": "2003-12-01",
+    "publication_date": "2003-12-01",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Arafat OK With Peace Plan Launch",
+    "summary": "Contemporary AP account reports Arafat permitted Palestinian participation in the unofficial initiative.",
+    "url": "https://www.cbsnews.com/news/arafat-ok-with-peace-plan-launch/",
+    "notes": "Participation approval is not formal ratification; original dispatch and underlying claims not independently checked.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I533-005",
+    "event_date": "2003-12-02",
+    "publication_date": "2003-12-02",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "OCHA Weekly Briefing Notes - OPT (25 November-2 December 2003)",
+    "summary": "Field reporting documents civilian harm, military operations and movement restrictions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202742/",
+    "notes": "Period end used; claims attributed to OCHA and its listed sources.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
   },
   {
     "id": "I293-008",
@@ -2808,6 +3315,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I533-006",
+    "event_date": "2003-12-15",
+    "publication_date": "2003-12-18",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "OCHA Weekly Briefing Notes - OPT (10-15 December 2003)",
+    "summary": "Field reports describe continued restrictions and specific improvements in travel access.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199859/",
+    "notes": "Period end distinct from publication date; underlying incidents not independently adjudicated.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
+  },
+  {
     "id": "R95-010",
     "event_date": "2003-12-18",
     "publication_date": "2003-12-18",
@@ -2886,6 +3406,19 @@
     "status": "Indexed source text or metadata checked; underlying evidence pending"
   },
   {
+    "id": "I533-007",
+    "event_date": "2003-12-18",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "GNS NEW Israeli PM gives speech on Mideast peace plan",
+    "summary": "Edited package contains excerpts of Sharon’s Herzliya speech and archival footage.",
+    "url": "https://www.youtube.com/watch?v=3pcU6Ev8vYI",
+    "notes": "Existing AV-096 collection entry rechecked; new timeline cross-reference only. Package dated Dec 21; speech Dec 18; no playback.",
+    "language": "Hebrew; English catalogue translation",
+    "status": "Archive description checked"
+  },
+  {
     "id": "R95-017",
     "event_date": "2003-12-19",
     "publication_date": "2003-12-19",
@@ -2895,6 +3428,45 @@
     "summary": "Court initiates procedural arrangements in response to the Assembly request.",
     "url": "https://www.un.org/unispal/document/auto-insert-199551/",
     "notes": "General List 131; not the July 2004 advisory opinion.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I533-008",
+    "event_date": "2003-12-19",
+    "publication_date": "Unknown (week of December 15–19)",
+    "source": "Fox News",
+    "kind": "Commentary transcript lead",
+    "title": "Ups and Downs for the Week of December 15 - 19",
+    "summary": "Commentators discuss Sharon’s conditional disengagement and disagree over its political feasibility.",
+    "url": "https://www.foxnews.com/story/ups-and-downs-for-the-week-of-december-15-19.amp",
+    "notes": "Week-end date used as provisional catalogue anchor, not verified broadcast date. Indexed excerpt only; direct access failed.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I533-009",
+    "event_date": "2003-12-29",
+    "publication_date": "2003-12-29",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue acquisition lead",
+    "title": "Middle East / The Pianist",
+    "summary": "Vanderbilt lists this segment; specific relevance to conflict remains to be established.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-12",
+    "notes": "Catalogue label, not authenticated on-air headline. No playback; do not infer subject from title alone.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked"
+  },
+  {
+    "id": "I533-010",
+    "event_date": "2003-12-30",
+    "publication_date": "2003-12-30",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israeli Problems",
+    "summary": "Vanderbilt lists a segment under this label.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-12",
+    "notes": "Search-index excerpt only; direct index retrieval failed. No full transcript or playback.",
     "language": "English",
     "status": "Indexed source text or metadata checked"
   }
