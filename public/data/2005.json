@@ -3107,6 +3107,32 @@
     "status": "Indexed catalogue entry checked; playback pending"
   },
   {
+    "id": "I545-001",
+    "event_date": "2005-11-21",
+    "publication_date": "2005-11-21",
+    "source": "Reuters / Ynetnews",
+    "kind": "News article",
+    "title": "PM shocks political arena",
+    "summary": "Sharon informed President Katsav that he sought dissolution of the Knesset following loss of a workable parliamentary majority.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3172356%2C00.html",
+    "notes": "Contemporary account of request, not final dissolution; government chronology independently corroborates date.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
+  },
+  {
+    "id": "I545-002",
+    "event_date": "2005-11-21",
+    "publication_date": "2005-11-21",
+    "source": "Reuters / Ynetnews",
+    "kind": "News article",
+    "title": "Sharon: Staying in Likud waste of time",
+    "summary": "Sharon explained his decision to leave Likud at an evening press conference.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3172527%2C00.html",
+    "notes": "English report of Hebrew remarks; original recording not inspected.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
+  },
+  {
     "id": "R103-009",
     "event_date": "2005-11-25",
     "publication_date": "2005-11-25",
@@ -3159,6 +3185,19 @@
     "status": "Indexed source text and metadata checked; direct page or original version pending"
   },
   {
+    "id": "I545-003",
+    "event_date": "2005-11-25",
+    "publication_date": "2005-11-26",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Gaza-Egypt Border Crossing Opened",
+    "summary": "Rafah inauguration on Friday drew Palestinian and international officials; traveler Fathia Najar described expectations of increased freedom.",
+    "url": "https://www.cbsnews.com/news/gaza-egypt-border-crossing-opened/",
+    "notes": "Ceremonial opening Nov 25, regular passenger processing Nov 26; CBS is supplementary, not NBC or ABC.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
+  },
+  {
     "id": "R103-012",
     "event_date": "2005-11-26",
     "publication_date": "2005-12-31",
@@ -3170,6 +3209,19 @@
     "notes": "Report covers December; UN catalogue gives December 31; exact original posting date uncertain. Page 2 visually inspected.",
     "language": "English (publisher text or translation)",
     "status": "Source page visually checked; underlying data audit pending"
+  },
+  {
+    "id": "I545-004",
+    "event_date": "2005-11-26",
+    "publication_date": "2005-11-26",
+    "source": "AFP / The Daily Star",
+    "kind": "News article",
+    "title": "Gaza border crossing opens for Palestinians",
+    "summary": "AFP described passengers waiting for the first day of normal Rafah service.",
+    "url": "https://www.thedailystar.net/2005/11/27/d51127130689.html",
+    "notes": "Publisher marks Nov 26 publication and Nov 27 update; archived article uses relative dating.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
   },
   {
     "id": "I306-006",
@@ -3237,6 +3289,19 @@
     "status": "Indexed source text and metadata checked; direct page or original version pending"
   },
   {
+    "id": "I545-005",
+    "event_date": "2005-12-13",
+    "publication_date": "2005-12",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Institutional bulletin",
+    "title": "DPR Monthly Bulletin - Vol. XXVIII, No. 12",
+    "summary": "Electoral preparations were disrupted by internal Fatah disputes; election offices closed on December 13 and reopened December 14 under police protection.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-209072",
+    "notes": "Monthly bulletin reports events retrospectively within the month; not a daily network headline.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
+  },
+  {
     "id": "R103-014",
     "event_date": "2005-12-15",
     "publication_date": "2005-12-23",
@@ -3263,6 +3328,32 @@
     "status": "Indexed source text and metadata checked; direct page or original version pending"
   },
   {
+    "id": "I545-006",
+    "event_date": "2005-12-15",
+    "publication_date": "2005-12-16",
+    "source": "Reuters / Al Jazeera",
+    "kind": "News article",
+    "title": "Hamas wins al-Bireh, Nablus councils",
+    "summary": "Preliminary results indicated Hamas gains in larger West Bank cities; Ramallah remained a Fatah stronghold.",
+    "url": "https://www.aljazeera.com/news/2005/12/16/hamas-wins-al-bireh-nablus-councils",
+    "notes": "Early Jenin estimates were close; preliminary seat projections are not certified final returns.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
+  },
+  {
+    "id": "I545-007",
+    "event_date": "2005-12-15",
+    "publication_date": "2005-12-16",
+    "source": "AFP / Australian ABC",
+    "kind": "News article",
+    "title": "Hamas scores election win in West Bank cities",
+    "summary": "AFP reported Hamas majorities in three large cities, with Fatah ahead in smaller towns and villages.",
+    "url": "https://www.abc.net.au/news/2005-12-16/hamas-scores-election-win-in-west-bank-cities/763262",
+    "notes": "Anonymous election official; reports 42 municipalities versus CEC retrospective 40 population centers; reconciliation pending. Australian ABC, not US ABC News.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
+  },
+  {
     "id": "I306-011",
     "event_date": "2005-12-18",
     "publication_date": "2005-12-18",
@@ -3274,6 +3365,19 @@
     "notes": "Not final list; original Arabic materials pending.",
     "language": "English (published text or translation)",
     "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I545-008",
+    "event_date": "2005-12-18",
+    "publication_date": "2005-12-18",
+    "source": "Reuters / Ynetnews",
+    "kind": "News article",
+    "title": "Sharon suffers mild stroke",
+    "summary": "Sharon was hospitalized in Jerusalem following a stroke described as mild by contemporary hospital sources.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3186378%2C00.html",
+    "notes": "Medical reports attributed; not the January 4, 2006 hemorrhage.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
   },
   {
     "id": "R103-015",
@@ -3300,6 +3404,19 @@
     "notes": "Temporal discrepancy retained; verify original Arabic decree and gazette.",
     "language": "English (published text or translation)",
     "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I545-009",
+    "event_date": "2005-12-20",
+    "publication_date": "2006-01-04",
+    "source": "Fox News",
+    "kind": "Retrospective timeline",
+    "title": "Timeline: Ariel Sharon",
+    "summary": "Fox chronology dates Sharon’s release from hospital to December 20 after his first stroke.",
+    "url": "https://www.foxnews.com/story/timeline-ariel-sharon",
+    "notes": "Published January 4, 2006 and updated in 2015; same source used elsewhere for other events, not an independent contemporary report.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
   },
   {
     "id": "I306-013",
@@ -3339,6 +3456,19 @@
     "notes": "Diplomatic conditions and recommendations, not an election observation verdict.",
     "language": "English (published text or translation)",
     "status": "Indexed source text and metadata checked; direct page or original version pending"
+  },
+  {
+    "id": "I545-010",
+    "event_date": "2005-12-28",
+    "publication_date": "2005-12-31",
+    "source": "UN OCHA / UNISPAL",
+    "kind": "Institutional report",
+    "title": "Humanitarian update - OPT (Nov-Dec 2005) - The Gaza Strip after disengagement",
+    "summary": "OCHA reported improved internal movement after disengagement but persistent external access restrictions, including a new restricted zone declared December 28.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-192849",
+    "notes": "UN catalogue dates report Dec 31; exact publication lag uncertain. Humanitarian field observations, not a sovereignty ruling.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual claims remain attributed"
   },
   {
     "id": "I306-016",
