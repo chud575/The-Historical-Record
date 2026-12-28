@@ -1170,6 +1170,45 @@
     "status": "Indexed source text checked; direct access or original evidence pending"
   },
   {
+    "id": "I542-002",
+    "event_date": "2005-05-05",
+    "publication_date": "2005-05-06",
+    "source": "Reuters / The Daily Star",
+    "kind": "News article",
+    "title": "Fatah survives Hamas challenge in polls",
+    "summary": "Reuters reported provisional council outcomes: Fatah 52, Hamas 24, smaller factions 4, undecided 4; Hamas disputed the tally.",
+    "url": "https://www.thedailystar.net/2005/05/07/d505071305105.html",
+    "notes": "Display date May 6, update May 7. 84 councils in contemporary report vs 82 localities in CEC retrospective; results are not certified or national vote shares.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "I542-001",
+    "event_date": "2005-05-06",
+    "publication_date": "2005-05-06",
+    "source": "National Democratic Institute",
+    "kind": "Institutional catalogue",
+    "title": "Preliminary Statement of the NDI International Election Observer Delegation to the May 5, 2005 Palestinian Local Elections",
+    "summary": "NDI catalogue identifies preliminary observer statement on May 5 local elections.",
+    "url": "https://ndi.org/node/22127",
+    "notes": "Underlying downloadable statement and observer findings not recovered. Date refers to release, not voting.",
+    "language": "English",
+    "status": "Indexed metadata only"
+  },
+  {
+    "id": "I542-003",
+    "event_date": "2005-05-07",
+    "publication_date": "2005-05-07",
+    "source": "UN OCHA",
+    "kind": "Official report",
+    "title": "The Gaza Strip: Access Report — April 2005",
+    "summary": "OCHA documented improved access followed by renewed restrictions in late April; attached map distinguishes settlement areas and Palestinian enclaves.",
+    "url": "https://www.ochaopt.org/sites/default/files/ochaSR_GazaAccess_Apr05.pdf",
+    "notes": "Report signed May 7; map updated May 2005 with July 2004 closure inset. Map page visually checked; reported security rationale attributed to Israel.",
+    "language": "English",
+    "status": "Source text and map page checked"
+  },
+  {
     "id": "I303-002",
     "event_date": "2005-05-09",
     "publication_date": "2005-05-09",
@@ -1233,6 +1272,19 @@
     "notes": "Catalogue item 2; indexed only; not authenticated on-air headline.",
     "language": "English (published text or translation)",
     "status": "Indexed source text checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I542-004",
+    "event_date": "2005-05-22",
+    "publication_date": "2005-05-23",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel, Palestinians Vow Changes at Forum",
+    "summary": "Regional forum reporting described Israeli and Palestinian pledges concerning access and security ahead of withdrawal.",
+    "url": "https://www.foxnews.com/story/israel-palestinians-vow-changes-at-forum.amp",
+    "notes": "Publisher date May 23, 2015 update; forum on preceding Sunday. Direct retrieval failed; promises not implementation.",
+    "language": "English",
+    "status": "Indexed publisher text checked; direct access failed"
   },
   {
     "id": "R101-004",
@@ -1313,6 +1365,19 @@
     "status": "Indexed source excerpt checked; further verification pending"
   },
   {
+    "id": "I542-005",
+    "event_date": "2005-05-26",
+    "publication_date": "2005-05-26",
+    "source": "KXAS-TV / NBC affiliate",
+    "kind": "Video catalogue",
+    "title": "[News Clip: Bush Abbas]",
+    "summary": "UNT catalogue identifies early morning NBC-affiliate news footage concerning Bush and Abbas.",
+    "url": "https://digital.library.unt.edu/ark:/67531/metadc1459075/",
+    "notes": "Creation 5 a.m.; 1:35 duration; added March 13 2019. Not a verified national NBC broadcast or complete press conference.",
+    "language": "English",
+    "status": "Indexed institutional catalogue checked; no playback"
+  },
+  {
     "id": "I303-007",
     "event_date": "2005-05-27",
     "publication_date": "2005-05-27",
@@ -1324,6 +1389,45 @@
     "notes": "Australian ABC, not American ABC News. The report gives $65 million without clarifying currency; US transcript specifies US$50 million. No assumed conversion. Date is broadcast date.",
     "language": "English (published text or translation)",
     "status": "Publisher transcript directly checked; audio not tested"
+  },
+  {
+    "id": "I542-006",
+    "event_date": "2005-06-02",
+    "publication_date": "2005-06-02",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Israel Frees Palestinian Prisoners",
+    "summary": "CBS/AP reported the release of 398 prisoners and Palestinian demands for more releases.",
+    "url": "https://www.cbsnews.com/news/israel-frees-palestinian-prisoners-02-06-2005/",
+    "notes": "Prior tranche reported as 500; 898 reported releases against 900 pledged. Individual release files not audited.",
+    "language": "English",
+    "status": "Source text checked"
+  },
+  {
+    "id": "I542-007",
+    "event_date": "2005-06-02",
+    "publication_date": "2005-06-02",
+    "source": "Australian Broadcasting Corporation / AFP",
+    "kind": "News article",
+    "title": "Israel releases 400 Palestinian detainees",
+    "summary": "AFP reported that two of 400 scheduled releases were declined, explaining the reported actual count of 398.",
+    "url": "https://www.abc.net.au/news/2005-06-02/israel-releases-400-palestinian-detainees/1584574",
+    "notes": "Headline rounded; updated June 3. Australian ABC, not US ABC News. Individual reasons not independently verified.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "I542-008",
+    "event_date": "2005-06-02",
+    "publication_date": "2005-06-03",
+    "source": "Australian Broadcasting Corporation (Radio)",
+    "kind": "Broadcast transcript",
+    "title": "Israel releases 400 Palestinian prisoners",
+    "summary": "Radio transcript describes the release and competing views of its adequacy and purpose.",
+    "url": "https://www.abc.net.au/worldtoday/archive/articles/2005/06/03/s1384090.htm",
+    "notes": "Broadcast June 3; release June 2. Transcript checked, audio not played. Australian ABC, not US ABC News.",
+    "language": "English",
+    "status": "Indexed transcript checked"
   },
   {
     "id": "I303-008",
@@ -1454,6 +1558,19 @@
     "notes": "Indexed contemporary reporting; separate assessments are not a joint agreement.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; further verification pending"
+  },
+  {
+    "id": "I542-009",
+    "event_date": "2005-06-21",
+    "publication_date": "2005-06-21",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Secretary-General welcomes meeting between Israeli Prime Minister and Palestinian Authority President",
+    "summary": "SG/SM/9945 welcomed the Sharon–Abbas meeting ahead of scheduled withdrawal.",
+    "url": "https://www.un.org/unispal/document/auto-insert-212700/",
+    "notes": "Diplomatic statement; not a report of agreement or completion.",
+    "language": "English",
+    "status": "Indexed official text checked"
   },
   {
     "id": "R101-014",
