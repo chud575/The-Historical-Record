@@ -26,6 +26,19 @@
     "status": "Publisher indexed transcript checked; publication date used"
   },
   {
+    "id": "I521-001",
+    "event_date": "2002-01-03",
+    "publication_date": "2002-01-04",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Seizing of the Palestinian weapons ship Karine A",
+    "summary": "Israel announced seizure of a ship carrying arms and alleged senior Palestinian Authority involvement. The release attributes its account to preliminary investigation.",
+    "url": "https://www.gov.il/en/pages/seizing-of-the-palestinian-weapons-ship-karine-a-4-jan-2002",
+    "notes": "Official party account, not independently released interrogation or judicial findings.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "R88-001",
     "event_date": "2002-01-04",
     "publication_date": "2002-01-04",
@@ -52,6 +65,19 @@
     "status": "Indexed catalogue label checked"
   },
   {
+    "id": "I521-002",
+    "event_date": "2002-01-06",
+    "publication_date": "2002-01-07",
+    "source": "Fox News",
+    "kind": "News article (AP syndication)",
+    "title": "Israel Displays Captured Weaponry; U.S. Envoy Wraps Up Talks Without Cease-Fire",
+    "summary": "AP reported the Israeli public display and Sharon’s accusation of Arafat’s direct involvement; Zinni’s talks ended without formal truce.",
+    "url": "https://www.foxnews.com/story/israel-displays-captured-weaponry-u-s-envoy-wraps-up-talks-without-cease-fire",
+    "notes": "Publication January 7, updated January 13, 2015; original version not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I282-011",
     "event_date": "2002-01-09",
     "publication_date": "2002-01-31",
@@ -63,6 +89,19 @@
     "notes": "Original wire dispatches outstanding; UNRWA press release PAL/1902 is dated January 31; not two independently established funding requests.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I521-003",
+    "event_date": "2002-01-09",
+    "publication_date": "2002-01-09",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Press Briefing by Ari Fleischer",
+    "summary": "Fleischer said the administration was still reviewing the facts and did not settle whether the intended recipient was the PA.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020109-5.html",
+    "notes": "Evidence of public US position at that date, not independent intelligence.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I282-003",
@@ -78,6 +117,19 @@
     "status": "Indexed catalogue label checked"
   },
   {
+    "id": "I521-004",
+    "event_date": "2002-01-10",
+    "publication_date": "2002-01-10",
+    "source": "Le Monde",
+    "kind": "News article catalogue",
+    "title": "Les Etats-Unis sont convaincus de l’implication de l’Autorité palestinienne dans l’affaire du \"Karine-A\"",
+    "summary": "Archive synopsis reported US belief in PA involvement while distinguishing Arafat personally.",
+    "url": "https://www.lemonde.fr/archives-du-monde/10-01-2002/2/",
+    "notes": "French headline; English summary. Full article paywalled.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher archive synopsis checked; full text pending"
+  },
+  {
     "id": "I282-004",
     "event_date": "2002-01-11",
     "publication_date": "2002-01-11",
@@ -91,6 +143,19 @@
     "status": "Indexed catalogue label checked"
   },
   {
+    "id": "I521-005",
+    "event_date": "2002-01-11",
+    "publication_date": "2002-01-13",
+    "source": "Le Monde",
+    "kind": "News article catalogue",
+    "title": "L’armée israélienne a engagé de lourdes représailles dans la bande de Gaza",
+    "summary": "Archive synopsis describes Palestinian officials arrested in connection with the ship and Israeli military actions in Gaza; exact arrest records not obtained.",
+    "url": "https://www.lemonde.fr/archives-du-monde/13-01-2002/4/",
+    "notes": "French headline; article dated January 13, describes January 11 events. Full text paywalled.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher archive synopsis checked; full text pending"
+  },
+  {
     "id": "I282-005",
     "event_date": "2002-01-14",
     "publication_date": "2002-01-14",
@@ -102,6 +167,19 @@
     "notes": "Editorial paraphrase; segment 6; not an on-air headline. Playback and exact wording not checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue label checked"
+  },
+  {
+    "id": "I521-006",
+    "event_date": "2002-01-17",
+    "publication_date": "2002-01-17",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "CNN evening news catalogue lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-1",
+    "notes": "Indexed catalogue label; not original on-air wording. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
   },
   {
     "id": "I282-006",
@@ -143,6 +221,19 @@
     "status": "Indexed catalogue label checked"
   },
   {
+    "id": "I521-007",
+    "event_date": "2002-01-23",
+    "publication_date": "2002-01-23",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Press Briefing by Ari Fleischer",
+    "summary": "Fleischer explicitly attributed payment for the shipment to the PA and said the affair undermined diplomatic progress.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020123-18.html",
+    "notes": "Official claim; primary financial records not obtained.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I282-009",
     "event_date": "2002-01-25",
     "publication_date": "2002-01-25",
@@ -169,6 +260,32 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "I521-008",
+    "event_date": "2002-01-27",
+    "publication_date": "2002-01-27",
+    "source": "Fox News",
+    "kind": "Interview transcript",
+    "title": "The Vice President Appears on Fox News Sunday",
+    "summary": "Cheney challenged Arafat’s denial of knowledge, citing intelligence and proximity of implicated officials.",
+    "url": "https://georgewbush-whitehouse.archives.gov/vicepresident/news-speeches/speeches/vp20020127-1.html",
+    "notes": "White House reproduction corroborated by Fox transcript; not proof of personal authorization. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I521-009",
+    "event_date": "2002-01-27",
+    "publication_date": "2002-01-27",
+    "source": "ABC News",
+    "kind": "Interview transcript",
+    "title": "The Vice President Appears on ABC’s This Week",
+    "summary": "Interview includes questions about Arafat and possible termination of ties; Cheney declined to disclose his advice to Bush.",
+    "url": "https://georgewbush-whitehouse.archives.gov/vicepresident/news-speeches/speeches/vp20020127.html",
+    "notes": "White House transcript; not a new independent source of intelligence. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I282-010",
     "event_date": "2002-01-28",
     "publication_date": "2002-01-28",
@@ -182,6 +299,19 @@
     "status": "Indexed catalogue label checked"
   },
   {
+    "id": "I521-010",
+    "event_date": "2002-01-28",
+    "publication_date": "2002-01-28",
+    "source": "NBC News",
+    "kind": "Interview transcript",
+    "title": "Interview of the Vice President by Campbell Brown, NBC News",
+    "summary": "Cheney characterized Arafat’s knowledge as his personal view based on involvement of close associates.",
+    "url": "https://georgewbush-whitehouse.archives.gov/vicepresident/news-speeches/speeches/vp20020128.html",
+    "notes": "Reproduction of interview; enriches existing NBC catalogue record rather than a separate broadcast. No playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "R88-021",
     "event_date": "2002-01-30",
     "publication_date": "2002-01-31",
@@ -193,6 +323,19 @@
     "notes": "SC/7287 dated January 30, reproduced in monthly review. Original press release not retrieved.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I521-011",
+    "event_date": "2002-01-30",
+    "publication_date": "2002-01-30",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Interview by Moroccan Television",
+    "summary": "Powell demanded an accounting for the arms ship and maintained both parties needed to work toward a ceasefire.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/7717.htm",
+    "notes": "English official transcript; original broadcast unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "I282-013",
@@ -312,6 +455,19 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I521-012",
+    "event_date": "2002-02-11",
+    "publication_date": "2002-02-11",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Daily Press Briefing of February 11 --- Transcript",
+    "summary": "Boucher acknowledged receipt of a letter from Arafat concerning the Karine A.",
+    "url": "https://2001-2009.state.gov/r/pa/prs/dpb/2002/7949.htm",
+    "notes": "Letter text not recovered; do not infer its precise contents.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I282-017",
     "event_date": "2002-02-14",
     "publication_date": "2002-03",
@@ -351,6 +507,19 @@
     "status": "Bibliographic lead; secondary corroboration only"
   },
   {
+    "id": "I521-013",
+    "event_date": "2002-02-18",
+    "publication_date": "2002-02-18",
+    "source": "Arab News",
+    "kind": "News article",
+    "title": "End occupation for ties, Abdullah tells Israel",
+    "summary": "Arab News reported Friedman’s February 17 account of the Saudi crown prince’s proposal for normalization in exchange for withdrawal.",
+    "url": "https://www.arabnews.com/archive/218620",
+    "notes": "Secondary report of interview; original language and draft speech not obtained.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "R88-005",
     "event_date": "2002-02-19",
     "publication_date": "2002-02-19",
@@ -362,6 +531,19 @@
     "notes": "Vanderbilt evening-news item 4; indexed catalogue label, not authenticated on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Catalogue excerpt checked; original broadcast pending"
+  },
+  {
+    "id": "I521-014",
+    "event_date": "2002-02-19",
+    "publication_date": "2002-02-19",
+    "source": "US State Department / USINFO reproduction",
+    "kind": "Official briefing reproduction",
+    "title": "U.S. Sees Saudi Mideast Peace Plan as Positive Step",
+    "summary": "Boucher welcomed possible normalization and reiterated land-for-peace diplomacy and Palestinian security obligations.",
+    "url": "https://usinfo.org/usia/usinfo.state.gov/topical/pol/terror/02021905.htm",
+    "notes": "Reproduced diplomatic briefing; not signed agreement.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
   },
   {
     "id": "R88-006",
@@ -520,6 +702,32 @@
     "status": "Catalogue excerpt checked; original broadcast pending"
   },
   {
+    "id": "I521-015",
+    "event_date": "2002-02-26",
+    "publication_date": "2002-02-26",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Press Briefing by By Ari Fleischer",
+    "summary": "White House reported Bush’s call to Abdullah and praise for normalization after a comprehensive peace agreement.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/02/text/20020226-5.html",
+    "notes": "Official readout, not actual call transcript. UPI published February 26 but dates the call Monday; unresolved difference.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I521-016",
+    "event_date": "2002-02-26",
+    "publication_date": "2002-02-26",
+    "source": "UPI",
+    "kind": "News article",
+    "title": "Bush, Saudi prince discuss peace offer",
+    "summary": "UPI reported Saudi Press Agency’s account of the discussion and European diplomatic engagement.",
+    "url": "https://www.upi.com/Archives/2002/02/26/Bush-Saudi-prince-discuss-peace-offer/3351014699600/",
+    "notes": "Report date used; describes call on Monday February 25; White House dates call February 26.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed excerpt checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I282-023",
     "event_date": "2002-02-27",
     "publication_date": "2002",
@@ -544,6 +752,45 @@
     "notes": "Vanderbilt evening-news item 8; indexed catalogue label, not authenticated on-air headline. No playback.",
     "language": "English (publisher text or translation)",
     "status": "Catalogue excerpt checked; original broadcast pending"
+  },
+  {
+    "id": "I522-001",
+    "event_date": "2002-03-02",
+    "publication_date": "2002-03-02",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Evening news catalogue includes a segment on the escalation and an attack against civilians.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-002",
+    "event_date": "2002-03-02",
+    "publication_date": "2002-03-02",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Evening news catalogue includes a segment on the escalation and an attack against civilians.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-003",
+    "event_date": "2002-03-02",
+    "publication_date": "2002-03-02",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Evening news catalogue includes a segment on the escalation and an attack against civilians.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "R88-016",
@@ -583,6 +830,110 @@
     "notes": "14 in favor, Syria abstained; UN official catalogue and US State Department indexed reproduction: https://2001-2009.state.gov/p/nea/rt/11134.htm. No signed scan examined.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I522-004",
+    "event_date": "2002-03-12",
+    "publication_date": "2002-03-12",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Evening news rundown lists regional violence.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-005",
+    "event_date": "2002-03-12",
+    "publication_date": "2002-03-12",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Israeli–Palestinian violence",
+    "summary": "Evening news rundown lists regional violence.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-006",
+    "event_date": "2002-03-12",
+    "publication_date": "2002-03-12",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Israeli–Palestinian violence and Israeli crackdown",
+    "summary": "Evening news rundown lists the escalation separately from coverage of Cheney’s trip.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-011",
+    "event_date": "2002-03-12",
+    "publication_date": "2002-03-12",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "S/PV.4489 — consideration of Resolution 1397",
+    "summary": "The recorded vote was 14 in favor, no opposition and one abstention by Syria. This is supplementary evidence for existing R88-026.",
+    "url": "https://www.un.org/unispal/document/auto-insert-186985/",
+    "notes": "Meeting record indexed; distinct from adopted resolution.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-007",
+    "event_date": "2002-03-13",
+    "publication_date": "2002-03-13",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Palestinian perspective: Rahman interview",
+    "summary": "Rundown identifies an interview; identity and words not independently checked.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-008",
+    "event_date": "2002-03-13",
+    "publication_date": "2002-03-13",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Barak interview",
+    "summary": "Rundown identifies a Barak interview under a Palestinian viewpoint label; the label is not an assertion about his political identity.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-009",
+    "event_date": "2002-03-16",
+    "publication_date": "2002-03-16",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Cheney trip and Saudi crown prince interview",
+    "summary": "Rundown identifies a segment about Saudi Arabia and Iraq with a crown prince interview; no words recovered.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-010",
+    "event_date": "2002-03-16",
+    "publication_date": "2002-03-16",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label (editorial paraphrase)",
+    "title": "Peace talks and American diplomacy",
+    "summary": "Rundown lists regional violence and American involvement in peace talks.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-3",
+    "notes": "Vanderbilt indexed evening news rundown; date is air date; original on-air title, recording and duration not verified.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "R88-018",
@@ -663,6 +1014,45 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I522-012",
+    "event_date": "2002-03-27",
+    "publication_date": "2002-03-27",
+    "source": "Al Jazeera Arabic",
+    "kind": "Published speech excerpts",
+    "title": "مقتطفات من كلمة الأمير عبد الله أمام قمة بيروت",
+    "summary": "Abdullah presents a conditional normalization and security offer, tied to withdrawal, Palestinian statehood and refugee return.",
+    "url": "https://www.aljazeera.net/news/2002/3/27/%D9%85%D9%82%D8%AA%D8%B7%D9%81%D8%A7%D8%AA-%D9%85%D9%86-%D9%83%D9%84%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D8%A3%D9%85%D8%A7%D9%85",
+    "notes": "Full publisher page opened; excerpts credited to agencies, not a complete official verbatim transcript.",
+    "language": "Arabic",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-013",
+    "event_date": "2002-03-27",
+    "publication_date": "2002-03-27",
+    "source": "United Nations Secretary-General",
+    "kind": "Official speech",
+    "title": "SG/SM/8177 — address to Arab League summit",
+    "summary": "Annan urges a negotiated settlement and warns of extremism and mutual mistrust.",
+    "url": "https://www.un.org/unispal/document/auto-insert-212577/",
+    "notes": "Indexed official speech; alternate UN bulletin https://www.un.org/unispal/en/document/auto-insert-207030; direct open failed.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-014",
+    "event_date": "2002-03-27",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Audiovisual catalogue",
+    "title": "Opening of Arab League Middle East summit in Beirut",
+    "summary": "AP catalogue records the opening and an Arabic statement by Jordan’s prime minister; full playback unavailable.",
+    "url": "https://www.youtube.com/watch?v=rChQXjsiGl8",
+    "notes": "Edited historical footage; AP licensing; duration unknown.",
+    "language": "Arabic; English catalogue translation",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I09-005",
     "event_date": "2002-03-28",
     "publication_date": "",
@@ -700,6 +1090,32 @@
     "notes": "Arabic and English soundbites per publisher; duration and playback unverified; AP rights.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I522-015",
+    "event_date": "2002-03-28",
+    "publication_date": "2002-03-28",
+    "source": "Associated Press / Global Policy archive",
+    "kind": "Reproduced wire report",
+    "title": "Arab Leaders Endorse Mideast Peace Plan",
+    "summary": "AP reports collective endorsement and mixed Israeli reactions, including an adviser’s interest in pursuing talks.",
+    "url": "https://archive.globalpolicy.org/security/issues/israel-palestine/2002/0328saudi.htm",
+    "notes": "Reproduction, not original AP dispatch; indexed text.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-016",
+    "event_date": "2002-03-28",
+    "publication_date": "2002-03-28",
+    "source": "Irish Times",
+    "kind": "News article",
+    "title": "Israel military mobilises after peace plan rejected",
+    "summary": "Contemporary reporting says Israel rejected the plan in its then-current form and considered a military response to violence.",
+    "url": "https://www.irishtimes.com/news/israel-military-mobilises-after-peace-plan-rejected-1.418220",
+    "notes": "Indexed digital headline and excerpt; original print snapshot not recovered.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "I09-006",
@@ -793,6 +1209,32 @@
     "status": "Catalogue excerpt checked; original broadcast pending"
   },
   {
+    "id": "I522-017",
+    "event_date": "2002-03-29",
+    "publication_date": "2002-03-29",
+    "source": "Fox News",
+    "kind": "News article (AP syndication)",
+    "title": "Israeli Cabinet Declares Arafat 'Enemy'",
+    "summary": "AP reports the cabinet’s decision to isolate Arafat and expand its military response.",
+    "url": "https://www.foxnews.com/story/israeli-cabinet-declares-arafat-enemy",
+    "notes": "Published March 29, updated January 13, 2015; original version not recovered.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I522-018",
+    "event_date": "2002-03-29",
+    "publication_date": "2002-03-29",
+    "source": "Fox News",
+    "kind": "News article (AP syndication)",
+    "title": "Arab World Demands Intervention",
+    "summary": "AP reports regional criticism of the Israeli offensive, including Abdullah’s insistence that the initiative would continue.",
+    "url": "https://www.foxnews.com/story/arab-world-demands-intervention",
+    "notes": "Published March 29, updated January 13, 2015; original version not recovered.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
+  },
+  {
     "id": "R88-028",
     "event_date": "2002-03-30",
     "publication_date": "2002-03-30",
@@ -804,6 +1246,19 @@
     "notes": "14 in favor; Syria did not participate, unlike its abstention on 1397. Official voting data; resolution catalogue https://digitallibrary.un.org/record/460899.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I522-019",
+    "event_date": "2002-03-30",
+    "publication_date": "2002-03-30",
+    "source": "UN Security Council",
+    "kind": "Official meeting press release",
+    "title": "Security Council calls on both Middle East parties to move immediately to meaningful ceasefire",
+    "summary": "UN release records passage of Resolution 1402 and its call for Israeli withdrawal from Palestinian cities and mutual cessation of violence.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-213339",
+    "notes": "14 in favor, none against; Syria did not participate. Distinct from existing resolution R88-028.",
+    "language": "English",
+    "status": "Indexed source text or metadata checked; underlying evidence not independently audited"
   },
   {
     "id": "R88-029",
@@ -845,6 +1300,58 @@
     "status": "Indexed catalogue checked"
   },
   {
+    "id": "I523-001",
+    "event_date": "2002-04-02",
+    "publication_date": "2002-04-02",
+    "source": "NBC News",
+    "kind": "Interview transcript",
+    "title": "Interview by Matt Lauer on NBC's Today Show",
+    "summary": "Powell described continued US engagement and distinguished proposed civilian monitors from deployment of US troops.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/9107.htm",
+    "notes": "State Department reproduction; indexed text; original recording and direct archive retrieval unverified. Fox interviewer portions marked unrecorded.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
+    "id": "I523-002",
+    "event_date": "2002-04-02",
+    "publication_date": "2002-04-02",
+    "source": "ABC News",
+    "kind": "Interview transcript",
+    "title": "Interview by Diane Sawyer on ABC's Good Morning America",
+    "summary": "Powell opposed treating Arafat’s exile as a solution and urged unconditional commitment to the Tenet plan.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/9110.htm",
+    "notes": "State Department reproduction; indexed text; original recording and direct archive retrieval unverified. Fox interviewer portions marked unrecorded.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
+    "id": "I523-003",
+    "event_date": "2002-04-02",
+    "publication_date": "2002-04-02",
+    "source": "CNN",
+    "kind": "Interview transcript",
+    "title": "Interview by Paula Zahn on CNN's American Morning",
+    "summary": "Powell said Arafat still had a political role and emphasized the existing diplomatic framework.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/9111.htm",
+    "notes": "State Department reproduction; indexed text; original recording and direct archive retrieval unverified. Fox interviewer portions marked unrecorded.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
+    "id": "I523-004",
+    "event_date": "2002-04-02",
+    "publication_date": "2002-04-02",
+    "source": "Fox News",
+    "kind": "Interview transcript",
+    "title": "Interview by E.D. Donahey on Fox News Channel",
+    "summary": "Powell explained why Washington maintained channels to Arafat.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/9112.htm",
+    "notes": "State Department reproduction; indexed text; original recording and direct archive retrieval unverified. Fox interviewer portions marked unrecorded.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
     "id": "I283-004",
     "event_date": "2002-04-03",
     "publication_date": "2002-04-03",
@@ -856,6 +1363,19 @@
     "notes": "Editorial paraphrase of multi-topic listing; broadcast playback and full transcript outstanding.",
     "language": "English (published text or translation)",
     "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I523-005",
+    "event_date": "2002-04-03",
+    "publication_date": "2002-04-04",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli Tanks Roll Into Nablus",
+    "summary": "Reports widening military operations and unresolved Bethlehem standoff.",
+    "url": "https://www.foxnews.com/story/israeli-tanks-roll-into-nablus.amp",
+    "notes": "Published April 4; reports April 3; updated January 13, 2015.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
   },
   {
     "id": "I283-019",
@@ -910,6 +1430,19 @@
     "status": "Indexed catalogue checked"
   },
   {
+    "id": "I523-006",
+    "event_date": "2002-04-09",
+    "publication_date": "2002-04-09",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Netanyahu: Jenin Suicide Bomber 10 Years Old",
+    "summary": "Netanyahu alleged involvement of a child in a fatal incident; Fox noted no independent confirmation and quoted a skeptical US official.",
+    "url": "https://www.foxnews.com/story/netanyahu-jenin-suicide-bomber-10-years-old",
+    "notes": "Claim, not established fact; headline preserved as archival metadata. Updated January 13, 2015.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
     "id": "R89-001",
     "event_date": "2002-04-10",
     "publication_date": "2002-04-10",
@@ -921,6 +1454,58 @@
     "notes": "Indexed institutional transcript; formal coordination distinct from 2001 antecedents.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed metadata examined; see notes"
+  },
+  {
+    "id": "I523-007",
+    "event_date": "2002-04-10",
+    "publication_date": "2002-04-10",
+    "source": "UNRWA",
+    "kind": "Agency press release",
+    "title": "Situation in the OPT/Conditions in Jenin/Ramallah/Nablus",
+    "summary": "Agency warned of humanitarian crisis and reported unsuccessful efforts to reach civilians.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204605/",
+    "notes": "Contemporary agency reports; restricted access limited direct verification.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
+    "id": "I523-008",
+    "event_date": "2002-04-12",
+    "publication_date": "2002-04-12",
+    "source": "UN Commission on Human Rights",
+    "kind": "Official press release",
+    "title": "Situation in the OPT/Jenin - UNCHR Special Rapporteur on extrajudicial executions",
+    "summary": "Special Rapporteur called for urgent investigation of disputed allegations of unlawful killings.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-210106",
+    "notes": "Allegations explicitly distinguished from findings.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
+    "id": "I523-009",
+    "event_date": "2002-04-12",
+    "publication_date": "2002-04-12",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israelis Report Thousands of Militants Captured",
+    "summary": "Reported Israeli military detention claims and Powell’s arrival.",
+    "url": "https://www.foxnews.com/story/israelis-report-thousands-of-militants-captured",
+    "notes": "Detention classifications and figures attributed to military; update January 13, 2015.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
+    "id": "I523-010",
+    "event_date": "2002-04-12",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "AV catalogue",
+    "title": "VOICER Israel to bury Jenin dead, Annan calls for protection force",
+    "summary": "Edited report preserves conflicting official statements and humanitarian concerns.",
+    "url": "https://www.youtube.com/watch?v=dJRiz7fJ_Gc",
+    "notes": "Historical date April 12; includes footage dated April 11; digital upload July 21, 2015; full playback not checked.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
   },
   {
     "id": "I09-008",
@@ -947,6 +1532,19 @@
     "notes": "Full interviews and playback not checked.",
     "language": "English (published text or translation)",
     "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I523-011",
+    "event_date": "2002-04-15",
+    "publication_date": "2002-04-15",
+    "source": "Amnesty International UK",
+    "kind": "NGO statement",
+    "title": "Israel/Occupied Territories: Amnesty International calls on the UN Security Council to immediately deploy an independent investigation into human rights abuses in Jenin",
+    "summary": "Called for impartial investigation into disputed deaths and humanitarian-law allegations.",
+    "url": "https://www.amnesty.org.uk/knowledge-hub/all-resources/israeloccupied-territories-amnesty-international-calls-un-security-council/",
+    "notes": "Publisher text indexed; recording not audited.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
   },
   {
     "id": "I283-007",
@@ -1014,6 +1612,19 @@
     "status": "Source text or indexed metadata examined; see notes"
   },
   {
+    "id": "I523-012",
+    "event_date": "2002-04-20",
+    "publication_date": "2002-04-20",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "Israel Sets Conditions For Jenin Camp Probe",
+    "summary": "Reported Israeli conditions for the UN inquiry and competing claims.",
+    "url": "https://www.washingtonpost.com/archive/politics/2002/04/21/israel-sets-conditions-for-jenin-camp-probe/f690cfe8-0613-4b61-b0ad-b2d3c12d006e/",
+    "notes": "Publisher date April 20; URL path April 21. Claims not independently substantiated.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
     "id": "I283-013",
     "event_date": "2002-04-21",
     "publication_date": "2002-04-21",
@@ -1038,6 +1649,19 @@
     "notes": "Government transcript indexed; direct access forbidden. Date inferred from Sunday and contemporaneous interview chronology; verify header.",
     "language": "English (published text or translation)",
     "status": "Indexed transcript excerpt; date provisional"
+  },
+  {
+    "id": "I523-013",
+    "event_date": "2002-04-21",
+    "publication_date": "2002-04-21",
+    "source": "NBC News",
+    "kind": "Interview transcript",
+    "title": "Interview on NBC's Meet the Press",
+    "summary": "Powell described the results of his mission and unresolved Ramallah and Bethlehem standoffs.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/9602.htm",
+    "notes": "State Department indexed reproduction; recording unverified.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
   },
   {
     "id": "R89-005",
@@ -1077,6 +1701,32 @@
     "notes": "Indexed publisher listing; direct CNN access blocked.",
     "language": "English (published text or translation)",
     "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I523-014",
+    "event_date": "2002-04-23",
+    "publication_date": "2002-04-23",
+    "source": "Amnesty International UK",
+    "kind": "NGO statement",
+    "title": "Israel/OT: Statement to the United Nations about the fact-finding team to inquire into the events in Jenin",
+    "summary": "Delegates reported evidence of serious abuses and called for further independent investigation.",
+    "url": "https://www.amnesty.org.uk/knowledge-hub/all-resources/israelot-statement-united-nations-about-fact-finding-team-inquire-events-jenin/",
+    "notes": "Investigative assessment; not a judicial judgment.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
+  },
+  {
+    "id": "I523-015",
+    "event_date": "2002-04-23",
+    "publication_date": "2002-04-23",
+    "source": "UPI",
+    "kind": "News article",
+    "title": "Talks, no deal, at Church of Nativity",
+    "summary": "Talks failed to resolve the standoff; disputed trial and surrender arrangements.",
+    "url": "https://www.upi.com/Defense-News/2002/04/23/Talks-no-deal-at-Church-of-Nativity/55651019599913/",
+    "notes": "Publisher text indexed; recording not audited.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
   },
   {
     "id": "I283-010",
@@ -1142,6 +1792,19 @@
     "notes": "Index published May 3, 2002; updated Jan 13, 2015. Segment playback, duration and original headline not checked.",
     "language": "English (published text or translation)",
     "status": "Publisher indexed catalogue checked"
+  },
+  {
+    "id": "I523-016",
+    "event_date": "2002-04-25",
+    "publication_date": "2002-04-25",
+    "source": "Washington Post",
+    "kind": "News article",
+    "title": "Youths Leave Besieged Church In Bethlehem",
+    "summary": "Reported departures from the church but no negotiated breakthrough.",
+    "url": "https://www.washingtonpost.com/archive/politics/2002/04/26/youths-leave-besieged-church-in-bethlehem/07574b2a-fb15-438f-a891-56864f9f09b9/",
+    "notes": "Displayed date and dateline April 25; URL April 26.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
   },
   {
     "id": "I283-017",
@@ -1220,6 +1883,19 @@
     "notes": "Interested-party archive; underlying statements not directly inspected.",
     "language": "English (published text or translation)",
     "status": "Indexed acquisition lead"
+  },
+  {
+    "id": "I523-017",
+    "event_date": "2002-04-30",
+    "publication_date": "2002-04-30",
+    "source": "Human Rights Watch",
+    "kind": "NGO statement",
+    "title": "Violence in Israel, The Occupied West Bank and Gaza Strip, and Palestinian Authority Territories",
+    "summary": "Reported field research and serious alleged humanitarian-law violations.",
+    "url": "https://www.hrw.org/news/2002/04/30/violence-israel-occupied-west-bank-and-gaza-strip-and-palestinian-authority",
+    "notes": "Field interviews conducted April 19–28; full report dated May 2.",
+    "language": "English",
+    "status": "Indexed source text checked; underlying claims distinguished"
   },
   {
     "id": "I09-009",
@@ -1365,6 +2041,32 @@
     "status": "Source text or indexed metadata examined; see notes"
   },
   {
+    "id": "I524-001",
+    "event_date": "2002-05-10",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "AV catalogue",
+    "title": "WRAP Palestinians leave the Church of the Nativity, relatives watching",
+    "summary": "AP documents the negotiated end of the siege and relatives watching the departures.",
+    "url": "https://www.youtube.com/watch?v=q6CsW8uIrf0",
+    "notes": "Edited archival posting; publisher account distinguishes categories of people.",
+    "language": "English",
+    "status": "Catalogue checked; playback unverified"
+  },
+  {
+    "id": "I524-002",
+    "event_date": "2002-05-10",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "AV catalogue",
+    "title": "Bethlehem police chief announces deal to end stand-off",
+    "summary": "Alaa Hosni describes the agreed evacuation and destination arrangements.",
+    "url": "https://www.youtube.com/watch?v=10L06tUa7_o",
+    "notes": "Publisher translation of Arabic soundbite; original Arabic transcription unavailable.",
+    "language": "Arabic; AP English translation",
+    "status": "Catalogue checked; playback unverified"
+  },
+  {
     "id": "I284-005",
     "event_date": "2002-05-12",
     "publication_date": "2002-06-02",
@@ -1378,6 +2080,32 @@
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I524-003",
+    "event_date": "2002-05-13",
+    "publication_date": "2002-05-13",
+    "source": "B’Tselem / Electronic Intifada",
+    "kind": "Press release reproduction",
+    "title": "Settlements are built on 1.7% of West Bank land and control 41.9%",
+    "summary": "B’Tselem presents its Land Grab report and differentiates developed land from larger administrative jurisdictions.",
+    "url": "https://electronicintifada.net/content/settlements-are-built-17-west-bank-land-and-control-419/55",
+    "notes": "Attributed NGO release; original May report table 9 corroborates stated categories; not title or sovereignty.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
+    "id": "I524-004",
+    "event_date": "2002-05-21",
+    "publication_date": "2002-05-28",
+    "source": "Council of the European Union",
+    "kind": "Official legal document",
+    "title": "Council Common Position 2002/400/CFSP concerning temporary reception of certain Palestinians",
+    "summary": "Original instrument covers 12 of 13 individuals after a May 5 understanding; temporary reception in six EU member states.",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32002E0400",
+    "notes": "Original act distinguished from 2018 consolidation extending scope to 13. Signed May 5 memorandum not recovered.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
     "id": "I284-006",
     "event_date": "2002-05-22",
     "publication_date": "2002-05",
@@ -1389,6 +2117,19 @@
     "notes": "Original AFP dispatch and direct digest opening unavailable; indexed excerpt only.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I524-005",
+    "event_date": "2002-05-24",
+    "publication_date": "2002-05-24",
+    "source": "White House",
+    "kind": "Joint statement",
+    "title": "President Bush, President Putin Release Joint Statement on Middle East",
+    "summary": "Both presidents endorse negotiated two states and renewed international efforts.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/05/20020524-4.html",
+    "notes": "Official archive indexed statement; declared policy, not agreement between parties.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying claims attributed"
   },
   {
     "id": "I284-007",
@@ -1415,6 +2156,19 @@
     "notes": "Procedural order not ruling on merits; original order outstanding.",
     "language": "English (published text or translation)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I524-006",
+    "event_date": "2002-06-08",
+    "publication_date": "2002-06-08",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "President Bush Meets with Egyptian President Mubarak",
+    "summary": "Bush and Mubarak discuss shared two-state objective and diplomatic cooperation at Camp David.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/06/20020608-4.html",
+    "notes": "Official transcript; playback not checked.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying claims attributed"
   },
   {
     "id": "I284-009",
@@ -1586,6 +2340,58 @@
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I524-007",
+    "event_date": "2002-06-25",
+    "publication_date": "2002-06-25",
+    "source": "ABC News",
+    "kind": "Interview transcript",
+    "title": "Interview by Peter Jennings on ABC's World News Tonight",
+    "summary": "Powell declines to prejudge Palestinian elections or specify the American response in advance.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/11428.htm",
+    "notes": "State Department indexed reproduction; broadcast playback and original network wording not independently checked.",
+    "language": "English",
+    "status": "Indexed official transcript checked"
+  },
+  {
+    "id": "I524-008",
+    "event_date": "2002-06-25",
+    "publication_date": "2002-06-25",
+    "source": "Fox News",
+    "kind": "Interview transcript",
+    "title": "Interview by Brit Hume on Fox's Special Report",
+    "summary": "Powell favors distributing governmental power instead of concentration in a single executive.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/11429.htm",
+    "notes": "State Department indexed reproduction; broadcast playback and original network wording not independently checked.",
+    "language": "English",
+    "status": "Indexed official transcript checked"
+  },
+  {
+    "id": "I524-009",
+    "event_date": "2002-06-25",
+    "publication_date": "2002-06-25",
+    "source": "NBC News",
+    "kind": "Interview transcript",
+    "title": "Interview by Tom Brokaw on NBC's Nightly News",
+    "summary": "Powell confirms that the unnamed leadership criticized by Bush included Arafat’s leadership.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/11430.htm",
+    "notes": "State Department indexed reproduction; broadcast playback and original network wording not independently checked.",
+    "language": "English",
+    "status": "Indexed official transcript checked"
+  },
+  {
+    "id": "I524-010",
+    "event_date": "2002-06-25",
+    "publication_date": "2002-06-25",
+    "source": "CNN",
+    "kind": "Interview transcript",
+    "title": "Interview on CNN's Connie Chung Tonight",
+    "summary": "Powell reports internal Palestinian debate and says no leadership arrangement had been privately communicated to him.",
+    "url": "https://2001-2009.state.gov/secretary/former/powell/remarks/2002/11432.htm",
+    "notes": "State Department indexed reproduction; broadcast playback and original network wording not independently checked.",
+    "language": "English",
+    "status": "Indexed official transcript checked"
+  },
+  {
     "id": "I284-016",
     "event_date": "2002-06-26",
     "publication_date": "2002-06-26",
@@ -1599,6 +2405,32 @@
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I524-011",
+    "event_date": "2002-06-26",
+    "publication_date": "2002-06-26",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "President Reiterates Path for Peace in Middle East",
+    "summary": "Bush and Blair discuss US policy at the G8 summit in Canada.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/06/20020626.html",
+    "notes": "Publisher indexed transcript and archive listing; original media not played.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
+    "id": "I524-012",
+    "event_date": "2002-06-28",
+    "publication_date": "2002-06-28 (report period end; actual release unconfirmed)",
+    "source": "UN OCHA",
+    "kind": "Humanitarian update",
+    "title": "OCHA Weekly Humanitarian Update OPT (21-28 June 2002)",
+    "summary": "OCHA describes extensive movement restrictions and resulting difficulties for residents and humanitarian services.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207468/",
+    "notes": "Week ending June 28 used as event-date index; exact original posting date not independently established. OCHA attributed observations.",
+    "language": "English",
+    "status": "Source text or indexed excerpt checked; underlying claims attributed"
+  },
+  {
     "id": "I285-001",
     "event_date": "2002-07-10",
     "publication_date": "2002-07-16",
@@ -1610,6 +2442,19 @@
     "notes": "Meeting date distinguished from statement release; original July 10 minutes not obtained.",
     "language": "English (published text or catalogue; spoken language not independently verified)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I525-001",
+    "event_date": "2002-07-12",
+    "publication_date": "2002-07-12",
+    "source": "US Department of State",
+    "kind": "Press notice",
+    "title": "Secretary of State Colin L. Powell Meeting with the Quartet and Foreign Ministers of Jordan and Egypt in New York",
+    "summary": "Washington announced the July 16 meeting on two states and Palestinian reform.",
+    "url": "https://2001-2009.state.gov/r/pa/prs/ps/2002/11839.htm",
+    "notes": "Advance announcement, not proof of attendance or outcome.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed official text checked"
   },
   {
     "id": "I285-002",
@@ -1662,6 +2507,45 @@
     "notes": "Separate later press conference, not a second Quartet meeting; recording not authenticated.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; original and underlying claims not fully audited"
+  },
+  {
+    "id": "I525-002",
+    "event_date": "2002-07-16",
+    "publication_date": "2002-07-16",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / West Bank",
+    "summary": "Vanderbilt evening-news catalogue identifies regional conflict coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-7",
+    "notes": "Item 6; CNN label abbreviated; no claim that segment covers Quartet diplomacy.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed catalogue checked; original on-air title and playback unverified"
+  },
+  {
+    "id": "I525-003",
+    "event_date": "2002-07-16",
+    "publication_date": "2002-07-16",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Vanderbilt evening-news catalogue identifies regional conflict coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-7",
+    "notes": "Item 6; CNN label abbreviated; no claim that segment covers Quartet diplomacy.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed catalogue checked; original on-air title and playback unverified"
+  },
+  {
+    "id": "I525-004",
+    "event_date": "2002-07-16",
+    "publication_date": "2002-07-16",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israeli vs. Palestinians / Violence / West Bank",
+    "summary": "Vanderbilt evening-news catalogue identifies regional conflict coverage.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-7",
+    "notes": "Item 12; CNN label abbreviated; no claim that segment covers Quartet diplomacy.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed catalogue checked; original on-air title and playback unverified"
   },
   {
     "id": "I285-003",
@@ -1755,6 +2639,45 @@
     "status": "Indexed source text checked; original and underlying claims not fully audited"
   },
   {
+    "id": "I525-005",
+    "event_date": "2002-08-01",
+    "publication_date": "2002-08-01",
+    "source": "United Nations",
+    "kind": "Official press release",
+    "title": "Report of Secretary-General on Recent Events in Jenin, Other Palestinian Cities",
+    "summary": "UN announced publication of the July 30 report and described the absence of an on-site visit.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-213815",
+    "notes": "SG/2077; distinct from existing UN News story and July 30 report.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed official text checked"
+  },
+  {
+    "id": "I525-006",
+    "event_date": "2002-08-01",
+    "publication_date": "2002-08-01",
+    "source": "Amnesty International UK",
+    "kind": "NGO press statement",
+    "title": "Israel/Occupied Territories/Palestinian Authority: UN Secretary-General’s report on Jenin underscores the need for a full inquiry",
+    "summary": "Amnesty called for an independent inquiry and criticized impediments to investigation.",
+    "url": "https://www.amnesty.org.uk/knowledge-hub/all-resources/israeloccupied-territoriespalestinian-authority-un-secretary-generals-report-jenin/",
+    "notes": "Contemporary advocacy assessment, not adjudication.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher indexed text checked"
+  },
+  {
+    "id": "I525-007",
+    "event_date": "2002-08-01",
+    "publication_date": "2002-08-01",
+    "source": "Associated Press / Global Policy Forum",
+    "kind": "Wire reproduction",
+    "title": "UN Report Rejects Massacre Claim",
+    "summary": "AP reported that the UN did not substantiate the large-scale massacre allegation, while documenting civilian risks.",
+    "url": "https://www.archive.globalpolicy.org/component/content/article/189-israel-palestine/38047.html",
+    "notes": "Wire reproduction, original AP dispatch not obtained; headline stronger than report wording.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed reproduction checked"
+  },
+  {
     "id": "I285-006",
     "event_date": "2002-08-02",
     "publication_date": "2002-08-02",
@@ -1781,6 +2704,19 @@
     "status": "Indexed source text checked; original and underlying claims not fully audited"
   },
   {
+    "id": "I525-008",
+    "event_date": "2002-08-02",
+    "publication_date": "2002-08-02",
+    "source": "Australian Broadcasting Corporation",
+    "kind": "Radio transcript",
+    "title": "UN releases report on Jenin battle",
+    "summary": "Mark Willacy reported on the UN findings and limitations of the inquiry.",
+    "url": "https://www.abc.net.au/am/archive/articles/2002/08/02/s638122.htm",
+    "notes": "Australian ABC, not US ABC; broadcast date per publisher; audio not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher transcript excerpt checked"
+  },
+  {
     "id": "I285-007",
     "event_date": "2002-08-04",
     "publication_date": "2002-08-04",
@@ -1805,6 +2741,32 @@
     "notes": "",
     "language": "English",
     "status": "Source page checked"
+  },
+  {
+    "id": "I525-009",
+    "event_date": "2002-08-05",
+    "publication_date": "2002-08-05",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Vanderbilt indexes a conflict segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Item 2, NBC Evening News.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed catalogue checked; original on-air title and playback unverified"
+  },
+  {
+    "id": "I525-010",
+    "event_date": "2002-08-06",
+    "publication_date": "2002-08-06",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Vanderbilt indexes a conflict segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2002-8",
+    "notes": "Item 12, NBC Evening News.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed catalogue checked; original on-air title and playback unverified"
   },
   {
     "id": "I285-008",
@@ -1857,6 +2819,58 @@
     "notes": "Cover and field-travel dates differ; no inference of error needed.",
     "language": "English (published text or catalogue; spoken language not independently verified)",
     "status": "Indexed publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I525-011",
+    "event_date": "2002-08-14",
+    "publication_date": "2002-08-14",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Top Palestinian on Trial: ‘Uprising Will Be Victorious’",
+    "summary": "AP reported the opening of Marwan Barghouti’s trial and competing prosecutorial and defense positions.",
+    "url": "https://www.foxnews.com/story/top-palestinian-on-trial-uprising-will-be-victorious",
+    "notes": "AP syndication; updated January 13, 2015; allegations at trial opening are not convictions.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher headline and excerpt checked"
+  },
+  {
+    "id": "I525-012",
+    "event_date": "2002-08-14",
+    "publication_date": "2002-08-14",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Support for Homicide Bombers May Be Dwindling",
+    "summary": "Jennifer Griffin reported Palestinian opposition to suicide attacks, including the account of a bereaved father, and the impact of demolition policy.",
+    "url": "https://www.foxnews.com/story/support-for-homicide-bombers-may-be-dwindling",
+    "notes": "Updated May 20, 2015; interview evidence does not establish prevalence or a trend.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher headline and excerpt checked"
+  },
+  {
+    "id": "I525-013",
+    "event_date": "2002-08-14",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "AV catalogue",
+    "title": "First day of trial of Marwan Barghouti",
+    "summary": "Edited report includes Barghouti, Shimon Peres and Saeb Erekat presenting contrasting positions.",
+    "url": "https://www.youtube.com/watch?v=iqpZW-W__mk",
+    "notes": "Catalogue describes historical footage and file material; playback not checked.",
+    "language": "English soundbites; publisher catalogue",
+    "status": "Catalogue checked; playback unverified"
+  },
+  {
+    "id": "I525-014",
+    "event_date": "2002-08-14",
+    "publication_date": "2003-11-24",
+    "source": "United Nations",
+    "kind": "Retrospective official report",
+    "title": "Phase A barrier route approval (editorial label)",
+    "summary": "The November 2003 Secretary-General report dates final Phase A approval to August 14, 2002.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-188747",
+    "notes": "Later report; not a 2002 headline or independently authenticated cabinet minute.",
+    "language": "English (published text or catalogue)",
+    "status": "Indexed retrospective official text checked"
   },
   {
     "id": "I285-012",
@@ -1974,6 +2988,19 @@
     "notes": "Indexed catalogue topic; not on-air headline; playback unavailable.",
     "language": "English (published text or catalogue; spoken language not independently verified)",
     "status": "Indexed catalogue checked; original playback pending"
+  },
+  {
+    "id": "I525-015",
+    "event_date": "2002-08-27",
+    "publication_date": "2002-08-27",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Palestinians to Journalists: No More Pictures of Kids With Guns",
+    "summary": "AP described a Palestinian journalists union directive, its call to factions to stop involving children, and opposition from a foreign press association.",
+    "url": "https://www.foxnews.com/story/palestinians-to-journalists-no-more-pictures-of-kids-with-guns.amp",
+    "notes": "Publication date; directive announced previous day per AP. Updated January 13, 2015; original directive not recovered.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher headline and excerpt checked"
   },
   {
     "id": "I285-020",
