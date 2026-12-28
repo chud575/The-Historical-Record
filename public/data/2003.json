@@ -468,6 +468,19 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I529-001",
+    "event_date": "2003-03-05",
+    "publication_date": "2003-03-05",
+    "source": "World Bank / UNISPAL",
+    "kind": "Press release",
+    "title": "World Bank report highlights poverty level in West Bank & Gaza",
+    "summary": "World Bank estimated 60% of the population below its stated $2/day threshold and linked economic contraction to conflict and closures.",
+    "url": "https://www.un.org/unispal/document/auto-insert-204963/",
+    "notes": "Agency estimates; methodology and underlying survey not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
     "id": "I289-001",
     "event_date": "2003-03-07",
     "publication_date": "2003-06-12",
@@ -518,6 +531,45 @@
     "notes": "Direct original English transcript; legacy media unavailable.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I529-002",
+    "event_date": "2003-03-16",
+    "publication_date": "2003-03-16",
+    "source": "Associated Press / Global Policy Forum archive",
+    "kind": "Syndicated news article",
+    "title": "American Woman Peace Activist Killed by Israeli Army",
+    "summary": "AP reported the death of Rachel Corrie in Rafah and attributed circumstances to witnesses and hospital officials.",
+    "url": "https://www.archive.globalpolicy.org/security/issues/israel-palestine/2003/0316killed.htm",
+    "notes": "Reproduction, not AP original; witness accounts are attributed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
+    "id": "I529-003",
+    "event_date": "2003-03-16",
+    "publication_date": "2003-03-17",
+    "source": "Fox News",
+    "kind": "News article (AP)",
+    "title": "U.S. Woman Killed by Israeli Bulldozer Becomes Martyr",
+    "summary": "AP reports memorials and conflicting assessments of Corrie’s death. The military characterized it as accidental.",
+    "url": "https://www.foxnews.com/story/u-s-woman-killed-by-israeli-bulldozer-becomes-martyr",
+    "notes": "Updated 2015-01-13; headline is publisher wording, not archive endorsement.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
+    "id": "I529-004",
+    "event_date": "2003-03-16",
+    "publication_date": "2003-03-17",
+    "source": "CBS News",
+    "kind": "News article (AP)",
+    "title": "U.S. Protester Killed In Gaza",
+    "summary": "AP reports Corrie’s death, witness accounts and Israeli military response.",
+    "url": "https://www.cbsnews.com/news/us-protester-killed-in-gaza/",
+    "notes": "AP syndication overlaps other AP reports; not independent corroboration.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
   },
   {
     "id": "R92-014",
@@ -572,6 +624,19 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I529-005",
+    "event_date": "2003-03-19",
+    "publication_date": "2003-03-20",
+    "source": "Arab News / AFP",
+    "kind": "Syndicated news article",
+    "title": "Arafat Officially Asks Abbas to Take Over as PM",
+    "summary": "AFP reported the formal request after passage of amendments; a spokesman attributed the request to Arafat.",
+    "url": "https://www.arabnews.com/archive/229477",
+    "notes": "Distinguish early designation, formal request and cabinet confirmation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
     "id": "I289-002",
     "event_date": "2003-03-21",
     "publication_date": "2003-03-31",
@@ -611,6 +676,19 @@
     "status": "Indexed source text checked; original evidence pending"
   },
   {
+    "id": "I529-006",
+    "event_date": "2003-04-09",
+    "publication_date": "2003-04-09",
+    "source": "UK Parliament / Hansard",
+    "kind": "Parliamentary transcript",
+    "title": "Israeli-Palestinian Dispute",
+    "summary": "Baroness Symons described the expected release of the Roadmap after Abbas was confirmed and referenced Bush’s Belfast remarks.",
+    "url": "https://api.parliament.uk/historic-hansard/lords/2003/apr/09/israeli-palestinian-dispute",
+    "notes": "Official debate record; minister referred to March 10 announcement, not swearing-in.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
     "id": "I289-005",
     "event_date": "2003-04-14",
     "publication_date": "2003-06-12",
@@ -635,6 +713,19 @@
     "notes": "Indexed resolution text; political organ decision, not a judicial judgment.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text checked; original evidence pending"
+  },
+  {
+    "id": "I529-007",
+    "event_date": "2003-04-21",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Arafat and Abbas struggle over new Palestinian cabinet",
+    "summary": "AP catalogue records disagreements over cabinet membership and remarks by Palestinian officials and street interviewees.",
+    "url": "https://www.youtube.com/watch?v=MKKhvmFfcVw",
+    "notes": "Edited footage; includes undated file footage; playback and original broadcast date unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
   },
   {
     "id": "I289-007",
@@ -687,6 +778,19 @@
     "notes": "Indexed text; exact publication date not established, not contemporary reporting.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text checked; original evidence pending"
+  },
+  {
+    "id": "I529-008",
+    "event_date": "2003-04-29",
+    "publication_date": "2003-04-28",
+    "source": "The Guardian",
+    "kind": "News article",
+    "title": "Mahmoud Abbas named as Palestinian PM",
+    "summary": "Reported legislative approval of Abbas and cabinet, 51–18 with three abstentions.",
+    "url": "https://www.theguardian.com/world/2003/apr/29/israel2",
+    "notes": "Publisher timestamp April 28 EDT differs from April 29 URL and UN event chronology; original roll call outstanding.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
   },
   {
     "id": "I09-015",
@@ -793,6 +897,45 @@
     "status": "Direct publisher page checked; revision date uncertain"
   },
   {
+    "id": "I529-009",
+    "event_date": "2003-04-30",
+    "publication_date": "2003-04-30",
+    "source": "The Irish Times",
+    "kind": "News article",
+    "title": "New Palestinian prime minister sworn in",
+    "summary": "Reported the swearing-in and anticipated delivery of the Roadmap.",
+    "url": "https://www.irishtimes.com/news/new-palestinian-prime-minister-sworn-in-1.474685",
+    "notes": "Report precedes confirmed delivery; UN separately confirms delivery.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
+    "id": "I529-010",
+    "event_date": "2003-04-30",
+    "publication_date": "2003-04-30",
+    "source": "United Nations",
+    "kind": "Press encounter transcript",
+    "title": "Road Map to Mideast peace – SecGen press encounter",
+    "summary": "Annan confirmed the delivery and urged both parties to review and implement the proposal.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199512/",
+    "notes": "Publisher identifies transcript as unofficial; recording not authenticated.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
+    "id": "I529-011",
+    "event_date": "2003-04-30",
+    "publication_date": "2003-04-30",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official document reproduction",
+    "title": "A Performance-Based Roadmap to a Permanent Two-State Solution to the Israeli-Palestinian Conflict",
+    "summary": "Israeli government archive reproduces US State Department text.",
+    "url": "https://www.gov.il/en/pages/a-performance-based-roadmap-to-a-permanent-two-state-solution-to-the-israeli-palestinian-conflict",
+    "notes": "Publication of text is not evidence of cabinet acceptance; same underlying document as I09-015.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; underlying factual claims separately attributed"
+  },
+  {
     "id": "R93-001",
     "event_date": "2003-05-04",
     "publication_date": "2003-05-04",
@@ -830,6 +973,32 @@
     "notes": "Meeting dates established; exact online release date unknown.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I530-015",
+    "event_date": "2003-05-15",
+    "publication_date": "2003-05 (exact release date unverified)",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian update: 1–15 May 2003",
+    "summary": "OCHA reported severe restrictions on access by humanitarian personnel and disruption to assistance; Israeli security concerns were acknowledged.",
+    "url": "https://www.ochaopt.org/sites/default/files/OCHAHU_01_15May.pdf",
+    "notes": "Reporting-period end; exact release date not established. PDF text retrieved, screenshot failed. Agency findings and quoted claims distinguished.",
+    "language": "English (publisher text or translation)",
+    "status": "PDF text retrieved; visual check failed"
+  },
+  {
+    "id": "I530-016",
+    "event_date": "2003-05-20",
+    "publication_date": "2003-05-21",
+    "source": "White House",
+    "kind": "Official document",
+    "title": "Global Message",
+    "summary": "White House reports first Bush–Abbas telephone conversation on Tuesday, reaffirming two-state policy.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/05/20030521.html",
+    "notes": "May 21 release; event date inferred from weekday.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
   },
   {
     "id": "I290-002",
@@ -884,6 +1053,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I530-001",
+    "event_date": "2003-05-25",
+    "publication_date": "2003-05-25",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Road Map to Peace",
+    "summary": "Vanderbilt evening news rundown lists item 2 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-002",
+    "event_date": "2003-05-25",
+    "publication_date": "2003-05-25",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Road Map to Peace",
+    "summary": "Vanderbilt evening news rundown lists item 6 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-003",
+    "event_date": "2003-05-25",
+    "publication_date": "2003-05-25",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Road Map to Peace",
+    "summary": "Vanderbilt evening news rundown lists item 4 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
     "id": "R93-004",
     "event_date": "2003-05-26",
     "publication_date": "2003-05-26",
@@ -895,6 +1103,19 @@
     "notes": "Indexed catalogue label; direct retrieval failed; no playback.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I530-004",
+    "event_date": "2003-05-26",
+    "publication_date": "2003-05-26",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Summit Meetings",
+    "summary": "Vanderbilt evening news rundown lists item 4 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
   },
   {
     "id": "R93-005",
@@ -910,6 +1131,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I530-005",
+    "event_date": "2003-05-27",
+    "publication_date": "2003-05-27",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Road Map to Peace / Summit Meetings",
+    "summary": "Vanderbilt evening news rundown lists item 3 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-006",
+    "event_date": "2003-05-27",
+    "publication_date": "2003-05-27",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Moves / \"Occupation\"",
+    "summary": "Vanderbilt evening news rundown lists item 6 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-007",
+    "event_date": "2003-05-27",
+    "publication_date": "2003-05-27",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Road Map to Peace / Palestinians",
+    "summary": "Vanderbilt evening news rundown lists item 4 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
     "id": "R93-006",
     "event_date": "2003-05-28",
     "publication_date": "2003-05-28",
@@ -921,6 +1181,71 @@
     "notes": "Announcement distinct from occurrence.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I530-008",
+    "event_date": "2003-05-28",
+    "publication_date": "2003-05-28",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Moves / Summit / A Fenced-In Village",
+    "summary": "Vanderbilt evening news rundown lists item 3 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-009",
+    "event_date": "2003-05-29",
+    "publication_date": "2003-05-29",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Peace Moves / Sharon-Abbas Meeting",
+    "summary": "Vanderbilt evening news rundown lists item 4 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-010",
+    "event_date": "2003-05-29",
+    "publication_date": "2003-05-29",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Road Map to Peace",
+    "summary": "Vanderbilt evening news rundown lists item 12 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-017",
+    "event_date": "2003-05-29",
+    "publication_date": "2003-05-29",
+    "source": "White House",
+    "kind": "Official document",
+    "title": "Global Message",
+    "summary": "Administration reiterates that Israeli concerns would be considered during implementation and that both parties must act.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/05/20030529-9.html",
+    "notes": "Statement of diplomatic position, not evidence that the Quartet adopted every Israeli reservation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
+  },
+  {
+    "id": "I530-011",
+    "event_date": "2003-05-30",
+    "publication_date": "2003-05-30",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Settlements",
+    "summary": "Vanderbilt evening news rundown lists item 4 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-5",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
   },
   {
     "id": "I290-004",
@@ -973,6 +1298,32 @@
     "notes": "Displayed June 3; URL June 4; print date not verified.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I530-018",
+    "event_date": "2003-06-03",
+    "publication_date": "2003-06-03",
+    "source": "White House",
+    "kind": "Official document",
+    "title": "President Bush Meets with President Mubarak of Egypt",
+    "summary": "Mubarak welcomed the two-state framework and called for both sides to meet obligations.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/06/text/20030603-1.html",
+    "notes": "Official transcript; playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
+  },
+  {
+    "id": "I530-019",
+    "event_date": "2003-06-03",
+    "publication_date": "2003-06-03",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Occupied Palestinian Territory - Mid-year review of humanitarian action plan",
+    "summary": "May review reported ongoing deprivation despite lower average curfew exposure; published June 3.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-206419",
+    "notes": "Agency indicators; underlying microdata and methodology not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
   },
   {
     "id": "I09-017",
@@ -1105,6 +1456,32 @@
     "status": "Direct programme page retrieved"
   },
   {
+    "id": "I530-020",
+    "event_date": "2003-06-04",
+    "publication_date": "2003-06-04",
+    "source": "United Nations",
+    "kind": "Official document",
+    "title": "Acceptance of Road Map/Aqaba Summit (Abbas, Sharon, Bush, King Abdullah) - SecGen statement",
+    "summary": "Annan welcomed the summit and urged concrete steps toward implementation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-212913/",
+    "notes": "SG/SM/8736; acceptance and implementation distinguished.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
+  },
+  {
+    "id": "I530-012",
+    "event_date": "2003-06-10",
+    "publication_date": "2003-06-10",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence",
+    "summary": "Vanderbilt evening news rundown lists item 2 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
     "id": "I290-007",
     "event_date": "2003-06-11",
     "publication_date": "2003-06-11",
@@ -1116,6 +1493,32 @@
     "notes": "NBC Evening News item 2; catalogue paraphrase; playback pending.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I530-013",
+    "event_date": "2003-06-11",
+    "publication_date": "2003-06-11",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Jerusalem, Gaza / US Response",
+    "summary": "Vanderbilt evening news rundown lists item 2 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I530-014",
+    "event_date": "2003-06-11",
+    "publication_date": "2003-06-11",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Jerusalem / Gaza",
+    "summary": "Vanderbilt evening news rundown lists item 4 on this topic.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2003-6",
+    "notes": "Search-index excerpt only; catalogue wording, not authenticated on-air headline. Playback and exact segment URL not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked; playback pending"
   },
   {
     "id": "R93-012",
@@ -1183,6 +1586,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I530-021",
+    "event_date": "2003-06-13",
+    "publication_date": "2003-06-13",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Powell Urges Syria to Stop Terror Groups",
+    "summary": "AP reports US diplomatic requests to Syria and other regional governments alongside calls for Israeli restraint.",
+    "url": "https://www.foxnews.com/story/powell-urges-syria-to-stop-terror-groups",
+    "notes": "AP syndication; updated Jan 13, 2015. Statements attributed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
+  },
+  {
     "id": "I290-008",
     "event_date": "2003-06-14",
     "publication_date": "2003-06-14",
@@ -1220,6 +1636,19 @@
     "notes": "NBC Evening News item 5; catalogue paraphrase; playback pending.",
     "language": "English (published text or catalogue)",
     "status": "Indexed source text or metadata checked; original evidence pending"
+  },
+  {
+    "id": "I530-022",
+    "event_date": "2003-06-20",
+    "publication_date": "2003-06-20",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli-American Motorist Shot and Killed in West Bank",
+    "summary": "AP reports death of Israeli-American civilian Tzvi Goldstein and Powell’s talks with Sharon and Abbas. Hamas claimed responsibility.",
+    "url": "https://www.foxnews.com/story/israeli-american-motorist-shot-and-killed-in-west-bank",
+    "notes": "AP syndication; updated Jan 13, 2015. Claim of responsibility attributed; no original investigation recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
   },
   {
     "id": "R93-017",
@@ -1298,6 +1727,32 @@
     "notes": "Later AP chronology, not contemporary June reporting; terms and implementation require separate verification.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I530-023",
+    "event_date": "2003-06-29",
+    "publication_date": "2003-06-29",
+    "source": "CBS News",
+    "kind": "News article",
+    "title": "U.S. Backs Mideast Progress",
+    "summary": "AP reports Rice’s visit amid anticipated truce and partial withdrawal negotiations.",
+    "url": "https://www.cbsnews.com/news/us-backs-mideast-progress/",
+    "notes": "Report precedes formal announcement; not proof of implementation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
+  },
+  {
+    "id": "I530-024",
+    "event_date": "2003-06-29",
+    "publication_date": "2003-06-29",
+    "source": "ABC Australia",
+    "kind": "News article",
+    "title": "Rice talks with Palestinians, Israelis about latest ceasefire",
+    "summary": "Australian broadcaster reports talks and anticipated three-month truce; Israel sought assurances against violence.",
+    "url": "https://www.abc.net.au/news/2003-06-29/rice-talks-with-palestinians-israelis-about-latest/1877982",
+    "notes": "Not American ABC News; updated same day; prospective language preserved.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked; factual assertions attributed"
   },
   {
     "id": "I290-014",
