@@ -117,6 +117,19 @@
     "status": "Indexed source text checked; original evidence pending"
   },
   {
+    "id": "I528-001",
+    "event_date": "2003-01-27",
+    "publication_date": "2003-01-28",
+    "source": "Arab News",
+    "kind": "Contemporary news article",
+    "title": "Israeli Army seals off Palestinian territories",
+    "summary": "Reporting described a closure ahead of the Knesset election and increased tensions following violence in Gaza.",
+    "url": "https://www.arabnews.com/archive/227869",
+    "notes": "Article dateline Jan 28; reports restrictions imposed on the preceding days. Exact start of each restriction not independently checked.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
+  },
+  {
     "id": "R92-001",
     "event_date": "2003-01-28",
     "publication_date": "2003-02-05",
@@ -195,6 +208,19 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I528-002",
+    "event_date": "2003-01-28",
+    "publication_date": "Unverified",
+    "source": "Israel Democracy Institute",
+    "kind": "Retrospective election results",
+    "title": "Elections for the 16th Knesset",
+    "summary": "Likud received 38 seats with 29.4% of valid votes; Labor 19 and Shinui 15. Turnout reported as 67.8%.",
+    "url": "https://en.idi.org.il/israeli-elections-and-parties/elections/2003/",
+    "notes": "Compare existing IPU record R92-002 and official gazette catalogue R92-001. IDI and IPU have a four-person discrepancy in registered voters; valid ballot and leading party figures agree.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
+  },
+  {
     "id": "I288-009",
     "event_date": "2003-02-07",
     "publication_date": "",
@@ -221,6 +247,45 @@
     "status": "Direct report text retrieved"
   },
   {
+    "id": "I528-003",
+    "event_date": "2003-02-12",
+    "publication_date": "2003-02-13",
+    "source": "Human Rights Watch",
+    "kind": "Contemporary advocacy statement",
+    "title": "Belgian Ruling Key Precedent for Human Rights",
+    "summary": "HRW welcomed the Belgian court ruling that permitted proceedings concerning Amos Yaron while recognizing the immunity of serving prime minister Ariel Sharon.",
+    "url": "https://www.hrw.org/news/2003/02/13/belgian-ruling-key-precedent-human-rights",
+    "notes": "Advocacy response, not the original judgment. Jurisdiction and immunity decisions are not determinations of guilt.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
+  },
+  {
+    "id": "I528-004",
+    "event_date": "2003-02-12",
+    "publication_date": "2003-02-13",
+    "source": "New York Times / San Francisco Chronicle",
+    "kind": "Syndicated news article",
+    "title": "Court spurns Sharon war-crimes trial",
+    "summary": "Marlise Simons reported that the ruling barred prosecution of Sharon while in office but allowed proceedings concerning Yaron.",
+    "url": "https://www.sfgate.com/politics/article/Court-spurns-Sharon-war-crimes-trial-2634999.php",
+    "notes": "Historical event date and next-day article distinguished; original court text outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
+  },
+  {
+    "id": "I528-005",
+    "event_date": "2003-02-13",
+    "publication_date": "2015-07-23",
+    "source": "AP Archive",
+    "kind": "Edited news footage catalogue",
+    "title": "Netanyahu and Arafat on Sharon ruling",
+    "summary": "Catalogue records opposing reactions to the Belgian jurisdiction ruling. The clip contains archival footage from other dates.",
+    "url": "https://www.youtube.com/watch?v=V4paik7ig2M",
+    "notes": "Historical event date distinct from upload; complete playback not verified.",
+    "language": "English (published text or translation)",
+    "status": "Publisher catalogue and soundbite descriptions checked"
+  },
+  {
     "id": "R92-007",
     "event_date": "2003-02-14",
     "publication_date": "2003-02-14",
@@ -232,6 +297,71 @@
     "notes": "Indexed official statement SG/SM/8605; intention not appointment.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I528-006",
+    "event_date": "2003-02-14",
+    "publication_date": "2003-02-14",
+    "source": "Irish Times",
+    "kind": "Contemporary news article",
+    "title": "Arafat agrees to appoint prime minister",
+    "summary": "Arafat announced plans to appoint a prime minister after international diplomatic contacts. No nominee or timing specified.",
+    "url": "https://www.irishtimes.com/news/arafat-agrees-to-appoint-prime-minister-1.461698",
+    "notes": "Indexed article text checked; direct open failed. Existing UN statement R92-007 corroborates announcement, not actual appointment.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
+  },
+  {
+    "id": "I528-007",
+    "event_date": "2003-02-14",
+    "publication_date": "2003-02-17",
+    "source": "CBS News / AP",
+    "kind": "Syndicated news article",
+    "title": "Arafat Says He’ll Do It",
+    "summary": "AP reported the proposed office and continuing disagreements over the division of executive powers.",
+    "url": "https://www.cbsnews.com/news/arafat-says-hell-do-it/",
+    "notes": "Friday event, Monday publication. No appointment date or transfer of powers established.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
+  },
+  {
+    "id": "I528-008",
+    "event_date": "2003-02-15",
+    "publication_date": "2003-02-15",
+    "source": "Fox News",
+    "kind": "AP syndicated news article",
+    "title": "Four Israeli Soldiers Killed in Bomb Attack on Tank",
+    "summary": "AP reported an attack on Israeli soldiers in Gaza, ongoing restrictions, and anticipated diplomatic contacts.",
+    "url": "https://www.foxnews.com/story/four-israeli-soldiers-killed-in-bomb-attack-on-tank",
+    "notes": "Publisher page directly opened; original date Feb 15, 2003; updated Jan 13, 2015. Military and witness allegations remain attributed.",
+    "language": "English (published text or translation)",
+    "status": "Publisher article directly checked; claims attributed"
+  },
+  {
+    "id": "I528-009",
+    "event_date": "2003-02-15",
+    "publication_date": "Unverified",
+    "source": "UN OCHA",
+    "kind": "Humanitarian situation report",
+    "title": "OCHA Humanitarian Update OPT (22 Jan - 15 Feb 2003)",
+    "summary": "OCHA reported curfews across dozens of localities, school and clinic interruptions and destruction of property.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207964",
+    "notes": "Event date is reporting-period endpoint, not publication date or date of all incidents. Indexed text checked; direct access failed.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
+  },
+  {
+    "id": "I528-010",
+    "event_date": "2003-02-17",
+    "publication_date": "2003-02-17",
+    "source": "The Guardian",
+    "kind": "Contemporary news article",
+    "title": "Palestinians head for UK talks after travel ban is lifted",
+    "summary": "Chris McGreal reported that Israel lifted a travel restriction ahead of London discussions on reform and diplomacy.",
+    "url": "https://www.theguardian.com/world/2003/feb/18/israel",
+    "notes": "Displayed publication date Feb 17; URL dates article Feb 18. Actual date of lifting not independently established; event date uses reporting date.",
+    "language": "English (published text or translation)",
+    "status": "Indexed source text checked; claims attributed"
   },
   {
     "id": "R92-008",
