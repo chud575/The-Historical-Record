@@ -1,0 +1,235 @@
+{
+  "edition": "5.29",
+  "period": "January–February 2003",
+  "records": [
+    {
+      "id": "I528-001",
+      "event_date": "2003-01-27",
+      "publication_date": "2003-01-28",
+      "source": "Arab News",
+      "kind": "Contemporary news article",
+      "title": "Israeli Army seals off Palestinian territories",
+      "summary": "Reporting described a closure ahead of the Knesset election and increased tensions following violence in Gaza.",
+      "url": "https://www.arabnews.com/archive/227869",
+      "notes": "Article dateline Jan 28; reports restrictions imposed on the preceding days. Exact start of each restriction not independently checked.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    },
+    {
+      "id": "I528-002",
+      "event_date": "2003-01-28",
+      "publication_date": "Unverified",
+      "source": "Israel Democracy Institute",
+      "kind": "Retrospective election results",
+      "title": "Elections for the 16th Knesset",
+      "summary": "Likud received 38 seats with 29.4% of valid votes; Labor 19 and Shinui 15. Turnout reported as 67.8%.",
+      "url": "https://en.idi.org.il/israeli-elections-and-parties/elections/2003/",
+      "notes": "Compare existing IPU record R92-002 and official gazette catalogue R92-001. IDI and IPU have a four-person discrepancy in registered voters; valid ballot and leading party figures agree.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    },
+    {
+      "id": "I528-003",
+      "event_date": "2003-02-12",
+      "publication_date": "2003-02-13",
+      "source": "Human Rights Watch",
+      "kind": "Contemporary advocacy statement",
+      "title": "Belgian Ruling Key Precedent for Human Rights",
+      "summary": "HRW welcomed the Belgian court ruling that permitted proceedings concerning Amos Yaron while recognizing the immunity of serving prime minister Ariel Sharon.",
+      "url": "https://www.hrw.org/news/2003/02/13/belgian-ruling-key-precedent-human-rights",
+      "notes": "Advocacy response, not the original judgment. Jurisdiction and immunity decisions are not determinations of guilt.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    },
+    {
+      "id": "I528-004",
+      "event_date": "2003-02-12",
+      "publication_date": "2003-02-13",
+      "source": "New York Times / San Francisco Chronicle",
+      "kind": "Syndicated news article",
+      "title": "Court spurns Sharon war-crimes trial",
+      "summary": "Marlise Simons reported that the ruling barred prosecution of Sharon while in office but allowed proceedings concerning Yaron.",
+      "url": "https://www.sfgate.com/politics/article/Court-spurns-Sharon-war-crimes-trial-2634999.php",
+      "notes": "Historical event date and next-day article distinguished; original court text outstanding.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    },
+    {
+      "id": "I528-005",
+      "event_date": "2003-02-13",
+      "publication_date": "2015-07-23",
+      "source": "AP Archive",
+      "kind": "Edited news footage catalogue",
+      "title": "Netanyahu and Arafat on Sharon ruling",
+      "summary": "Catalogue records opposing reactions to the Belgian jurisdiction ruling. The clip contains archival footage from other dates.",
+      "url": "https://www.youtube.com/watch?v=V4paik7ig2M",
+      "notes": "Historical event date distinct from upload; complete playback not verified.",
+      "language": "English (published text or translation)",
+      "status": "Publisher catalogue and soundbite descriptions checked"
+    },
+    {
+      "id": "I528-006",
+      "event_date": "2003-02-14",
+      "publication_date": "2003-02-14",
+      "source": "Irish Times",
+      "kind": "Contemporary news article",
+      "title": "Arafat agrees to appoint prime minister",
+      "summary": "Arafat announced plans to appoint a prime minister after international diplomatic contacts. No nominee or timing specified.",
+      "url": "https://www.irishtimes.com/news/arafat-agrees-to-appoint-prime-minister-1.461698",
+      "notes": "Indexed article text checked; direct open failed. Existing UN statement R92-007 corroborates announcement, not actual appointment.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    },
+    {
+      "id": "I528-007",
+      "event_date": "2003-02-14",
+      "publication_date": "2003-02-17",
+      "source": "CBS News / AP",
+      "kind": "Syndicated news article",
+      "title": "Arafat Says He’ll Do It",
+      "summary": "AP reported the proposed office and continuing disagreements over the division of executive powers.",
+      "url": "https://www.cbsnews.com/news/arafat-says-hell-do-it/",
+      "notes": "Friday event, Monday publication. No appointment date or transfer of powers established.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    },
+    {
+      "id": "I528-008",
+      "event_date": "2003-02-15",
+      "publication_date": "2003-02-15",
+      "source": "Fox News",
+      "kind": "AP syndicated news article",
+      "title": "Four Israeli Soldiers Killed in Bomb Attack on Tank",
+      "summary": "AP reported an attack on Israeli soldiers in Gaza, ongoing restrictions, and anticipated diplomatic contacts.",
+      "url": "https://www.foxnews.com/story/four-israeli-soldiers-killed-in-bomb-attack-on-tank",
+      "notes": "Publisher page directly opened; original date Feb 15, 2003; updated Jan 13, 2015. Military and witness allegations remain attributed.",
+      "language": "English (published text or translation)",
+      "status": "Publisher article directly checked; claims attributed"
+    },
+    {
+      "id": "I528-009",
+      "event_date": "2003-02-15",
+      "publication_date": "Unverified",
+      "source": "UN OCHA",
+      "kind": "Humanitarian situation report",
+      "title": "OCHA Humanitarian Update OPT (22 Jan - 15 Feb 2003)",
+      "summary": "OCHA reported curfews across dozens of localities, school and clinic interruptions and destruction of property.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-207964",
+      "notes": "Event date is reporting-period endpoint, not publication date or date of all incidents. Indexed text checked; direct access failed.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    },
+    {
+      "id": "I528-010",
+      "event_date": "2003-02-17",
+      "publication_date": "2003-02-17",
+      "source": "The Guardian",
+      "kind": "Contemporary news article",
+      "title": "Palestinians head for UK talks after travel ban is lifted",
+      "summary": "Chris McGreal reported that Israel lifted a travel restriction ahead of London discussions on reform and diplomacy.",
+      "url": "https://www.theguardian.com/world/2003/feb/18/israel",
+      "notes": "Displayed publication date Feb 17; URL dates article Feb 18. Actual date of lifting not independently established; event date uses reporting date.",
+      "language": "English (published text or translation)",
+      "status": "Indexed source text checked; claims attributed"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-546",
+        "title": "West Bank closures – OCHA map",
+        "period": "2003; not established as January–February snapshot",
+        "created": "Catalogue date 05/10/2003; date convention not independently verified",
+        "source": "UN OCHA / UNISPAL",
+        "url": "https://www.un.org/unispal/document/auto-insert-207329/",
+        "classification": "Contemporary-period thematic map catalogue; acquisition lead",
+        "summary": "Catalogue symbol nablus_cap; concerns movement restrictions and settlements. Administrative or military movement restrictions do not determine sovereignty or private property title.",
+        "uncertainty": "Direct catalogue opening failed; indexed metadata checked. Map image, individual features, exact data snapshot, cartographer and scholarly comparisons outstanding.",
+        "rights": "Reproduction terms unverified; link only"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-807",
+        "title": "Yasser Arafat — intention to appoint a prime minister",
+        "date": "2003-02-14",
+        "source": "Irish Times",
+        "url": "https://www.irishtimes.com/news/arafat-agrees-to-appoint-prime-minister-1.461698",
+        "classification": "Contemporary attributed quotation in English; original speech not verified",
+        "quote": "I decided to appoint a prime minister",
+        "language": "English published quotation; original spoken language and translator unverified",
+        "summary": "Statement followed contacts with Quartet diplomats. The UN welcomed the declaration that day; announcement does not establish a completed appointment.",
+        "uncertainty": "Original recording, full original language and exact translation outstanding. UN corroborates substance: https://www.un.org/unispal/document/auto-insert-213544/"
+      },
+      {
+        "id": "QUOTE-808",
+        "title": "Benjamin Netanyahu — response to Belgian ruling",
+        "date": "2003-02-13",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=V4paik7ig2M",
+        "classification": "English soundbite in archival catalogue; political characterization",
+        "quote": "an affront to justice",
+        "language": "English, per AP catalogue",
+        "summary": "Netanyahu objected to the Belgian court decision in the case involving Sharon and Yaron. This is a political assessment, not an adjudicated finding.",
+        "uncertainty": "Full playback outstanding; quotation verified only against catalogue transcription. Opposing views documented in same catalogue."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-802",
+        "title": "Netanyahu and Arafat on Sharon ruling",
+        "date": "2003-02-13",
+        "publication_date": "2015-07-23 (digital upload); original broadcast unverified",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=V4paik7ig2M",
+        "classification": "Edited news footage with catalogue and transcribed soundbites",
+        "summary": "Contrasting political responses to the Belgian court ruling; earlier archival footage is included and must not be assigned the 2003 event date.",
+        "language": "Arabic (Arafat, AP English translation) and English (Netanyahu)",
+        "duration": "Unverified",
+        "rights": "AP licensing applies; link only",
+        "uncertainty": "Catalogue checked; full playback and original Arabic transcript not verified. Includes historical aftermath footage which may be distressing."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1167",
+        "title": "Belgian universal jurisdiction: immunity, admissibility and individual responsibility",
+        "date": "2003-02-12",
+        "source": "ULB Centre de droit international / HRW / contemporary press",
+        "url": "https://cdi.ulb.ac.be/ressources-documentaires/competence-universelle/jurisprudence-belge/",
+        "classification": "Legal chronology and contemporary corroboration; not a new criminal finding",
+        "summary": "The Belgian Court of Cassation distinguished the serving prime minister’s immunity from proceedings against Amos Yaron. The decision addressed whether proceedings could be brought, not guilt. Subsequent legislation changed jurisdiction and the case was removed from Belgian courts in September 2003.",
+        "support": "https://www.hrw.org/news/2003/02/13/belgian-ruling-key-precedent-human-rights ; https://www.sfgate.com/politics/article/Court-spurns-Sharon-war-crimes-trial-2634999.php",
+        "counterevidence": "https://www.youtube.com/watch?v=V4paik7ig2M (competing political reactions); procedural admissibility is not proof of wrongdoing, and immunity is not an exoneration.",
+        "uncertainty": "Full original judgment and later jurisdiction decisions remain to be obtained; no conclusion of selective enforcement without comparative case evidence."
+      },
+      {
+        "id": "CASE-1168",
+        "title": "Arafat’s February reform announcement versus completed transfer of authority",
+        "date": "2003-02-14",
+        "source": "UN Secretary-General / Irish Times / AP",
+        "url": "https://www.un.org/unispal/document/auto-insert-213544/",
+        "classification": "Official announcement with contemporary press corroboration",
+        "summary": "The February 14 statement indicated intention to create a prime minister post and acceptance of the Quartet roadmap in principle. It did not name the officeholder, specify a division of powers or establish implementation. Legislative action and cabinet confirmation occurred later.",
+        "support": "https://www.irishtimes.com/news/arafat-agrees-to-appoint-prime-minister-1.461698 ; https://www.cbsnews.com/news/arafat-says-hell-do-it/",
+        "counterevidence": "https://www.theguardian.com/world/2003/feb/18/israel (reports skepticism about the actual transfer of authority); https://www.palquest.org/en/overallchronology-grid?nid=23462 (later chronology separates March legislation and April cabinet formation).",
+        "uncertainty": "Original Arabic announcement, signed legal instruments and full implementation record not checked in this installment."
+      }
+    ]
+  },
+  "stats": {
+    "timeline_records": 9426,
+    "collection_counts": {
+      "The Land Through Time": 546,
+      "In Their Own Words": 808,
+      "Video & Audio Archive": 802,
+      "Building the Case...": 1168
+    },
+    "new_timeline_records": 10,
+    "new_collection_records": 6,
+    "represented_dates": 4876,
+    "ledger_dates": 12391,
+    "newly_represented_dates": 5,
+    "predecessor_hashes": "11/11 passed"
+  }
+}
