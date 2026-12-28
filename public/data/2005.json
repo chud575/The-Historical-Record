@@ -169,6 +169,32 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I540-001",
+    "event_date": "2005-01-10",
+    "publication_date": "2005-01-10",
+    "source": "Council of Europe / UNISPAL",
+    "kind": "Observer statement",
+    "title": "PACE satisfied with the election of the President of the Palestinian Authority",
+    "summary": "The parliamentary delegation commended election administration under occupation.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202223/",
+    "notes": "Observer assessment, not an audit of every ballot.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text checked"
+  },
+  {
+    "id": "I540-002",
+    "event_date": "2005-01-11",
+    "publication_date": "2005-01-11",
+    "source": "Carter Center",
+    "kind": "First-person observer report",
+    "title": "Trip Report by Former U.S. President Jimmy Carter on the Palestinian Presidential Election, Jan. 2005",
+    "summary": "Carter described election observation and impediments to registration, campaigning and voting in East Jerusalem.",
+    "url": "https://www.cartercenter.org/publication/president-carters-trip-report-on-the-palestinian-presidential-election/",
+    "notes": "Personal report; attributed private conversations not independently authenticated.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text checked"
+  },
+  {
     "id": "I301-005",
     "event_date": "2005-01-12",
     "publication_date": "2005-03-30",
@@ -193,6 +219,19 @@
     "notes": "Separate publication milestone from inherited Jan 9 election record. Later CRS table gives 65.52%, inconsistent with the official numerator and denominator; valid-candidate votes yield approximately 67.38%. CRS: https://www.everycrsreport.com/files/20060228_RL33269_1082ef74e70d86774472434721b6e7ee85d3fac3.html",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I540-003",
+    "event_date": "2005-01-12",
+    "publication_date": "Unknown; results announced 2005-01-12",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official results table",
+    "title": "Table No. (1): Presidential Elections Final Results",
+    "summary": "Abbas received 501,448 of 802,077 ballots (62.52%); 30,672 invalid and 27,159 blank. Valid candidate ballots total 744,246.",
+    "url": "https://www.elections.ps/Portals/0/pdf/SummaryPresidentialElectionsFinalResults2005.pdf",
+    "notes": "PDF page 1 visually checked. 67.38% of candidate ballots; distinct denominator. Related to existing I301-005 and R100-004; separate primary table.",
+    "language": "English (publisher text or translation)",
+    "status": "PDF screenshot verified"
   },
   {
     "id": "I301-006",
@@ -273,6 +312,45 @@
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
   },
   {
+    "id": "I540-004",
+    "event_date": "2005-01-27",
+    "publication_date": "2005-01-27",
+    "source": "Washington Post",
+    "kind": "Contemporary article",
+    "title": "Thousands Vote in Gaza as Peace Hopes Rise",
+    "summary": "Contemporary reporting described voting in Gaza local elections and preliminary exit polls favorable to Hamas.",
+    "url": "https://www.washingtonpost.com/archive/politics/2005/01/28/thousands-vote-in-gaza-as-peace-hopes-rise/cb82256b-fdda-4b6d-a359-c400abbfe0c6/",
+    "notes": "Display date January 27; URL January 28. Exit polls not final results; text excerpt checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher excerpt checked"
+  },
+  {
+    "id": "I540-006",
+    "event_date": "2005-01-27",
+    "publication_date": "2005-09-29 or later",
+    "source": "NDI / UNISPAL",
+    "kind": "Retrospective observer statement",
+    "title": "Palestinian local elections (29 Sept. 2005) – NDI International Election Observer Delegation statement",
+    "summary": "NDI retrospectively identified 10 Gaza districts in January and 26 West Bank districts in December 2004.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-202274",
+    "notes": "Event date distinct from later statement; confirms geographical scope but not national vote totals.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text checked"
+  },
+  {
+    "id": "I540-005",
+    "event_date": "2005-01-28",
+    "publication_date": "2005-01-28",
+    "source": "Reuters / NewsMine",
+    "kind": "Third-party reproduction lead",
+    "title": "Hamas Wins Major Victory in Gaza Local Elections",
+    "summary": "Attributed Reuters dispatch described unofficial results favoring Hamas in the ten Gaza councils.",
+    "url": "https://newsmine.org/content.php?ol=war-on-terror%2Fisrael%2Fnegotiations%2F2005-progress%2Felections%2Fhamas-wins-major-victory-in-gaza-elections.txt",
+    "notes": "Original Reuters link not verified; compare UN January press digest; figures preliminary.",
+    "language": "English (publisher text or translation)",
+    "status": "Acquisition lead; reproduction only"
+  },
+  {
     "id": "I301-012",
     "event_date": "2005-02-02",
     "publication_date": "2005-02-02",
@@ -312,6 +390,19 @@
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
   },
   {
+    "id": "I540-007",
+    "event_date": "2005-02-06",
+    "publication_date": "2005-02-06",
+    "source": "CNN",
+    "kind": "Broadcast catalogue listing",
+    "title": "Middle East / Israelis vs. Palestinians / Peace Process",
+    "summary": "Vanderbilt evening news index lists a segment on the Israeli–Palestinian peace process or disengagement vote.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-2",
+    "notes": "Network and date checked in search-index excerpt; catalogue label is not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue excerpt checked; playback pending"
+  },
+  {
     "id": "I301-015",
     "event_date": "2005-02-07",
     "publication_date": "2005-02-07",
@@ -336,6 +427,19 @@
     "notes": "Indexed text checked; direct source retrieval or underlying evidence pending.",
     "language": "English (published text or translation)",
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
+  },
+  {
+    "id": "I540-011",
+    "event_date": "2005-02-07",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Archival news footage",
+    "title": "Rice meets Abbas, excerpts of presser, arrives in Italy",
+    "summary": "AP package includes remarks by Rice and Abbas ahead of the summit, and announcement of a US security coordinator.",
+    "url": "https://www.youtube.com/watch?v=_0Gupu3oAtM",
+    "notes": "Edited package; Arabic and English soundbites; catalogue date checked; playback pending. Related AV-102 is a separate URL; footage overlap possible.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue checked; playback pending"
   },
   {
     "id": "I10-003",
@@ -455,6 +559,32 @@
     "status": "Indexed source text or metadata checked; direct access or original evidence pending"
   },
   {
+    "id": "I540-012",
+    "event_date": "2005-02-12",
+    "publication_date": "2005-02-12",
+    "source": "Fox News / AP",
+    "kind": "Contemporary syndicated report",
+    "title": "Palestinian Groups Agree to Stop Attacks",
+    "summary": "Hamas and Islamic Jihad indicated temporary restraint without formally joining the February summit ceasefire.",
+    "url": "https://www.foxnews.com/story/palestinian-groups-agree-to-stop-attacks",
+    "notes": "Publisher date and later update 2015-01-13; faction statements attributed, not proof of compliance.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text checked"
+  },
+  {
+    "id": "I540-013",
+    "event_date": "2005-02-13",
+    "publication_date": "2005-02-13",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Official decision",
+    "title": "The Ministerial Committee on the Release of Palestinian Prisoners",
+    "summary": "Ministerial committee recommended release of 500 prisoners and detainees; some exceptions to the existing sentence criterion required cabinet approval.",
+    "url": "https://www.gov.il/en/pages/spokemes130205",
+    "notes": "Recommendation distinct from release; individual list not verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text checked"
+  },
+  {
     "id": "I301-019",
     "event_date": "2005-02-15",
     "publication_date": "2005-02-15",
@@ -468,6 +598,19 @@
     "status": "Publisher page retrieved; underlying claims attributed"
   },
   {
+    "id": "I540-008",
+    "event_date": "2005-02-15",
+    "publication_date": "2005-02-15",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue listing",
+    "title": "Middle East / Israelis vs. Palestinians / Peace",
+    "summary": "Vanderbilt evening news index lists a segment on the Israeli–Palestinian peace process or disengagement vote.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-2",
+    "notes": "Network and date checked in search-index excerpt; catalogue label is not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue excerpt checked; playback pending"
+  },
+  {
     "id": "R100-010",
     "event_date": "2005-02-16",
     "publication_date": "2005-02-16",
@@ -479,6 +622,19 @@
     "notes": "S/PRST/2005/6; presidential statement, not a resolution or treaty.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I540-014",
+    "event_date": "2005-02-16",
+    "publication_date": "2005-04 (summary date)",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Retrospective official account",
+    "title": "Israel’s Disengagement Plan: Renewing the Peace Process",
+    "summary": "Israeli government summary dates passage of the implementation law to February 16 and cabinet implementation vote to February 20.",
+    "url": "https://www.gov.il/en/pages/israel-s-disengagement-plan-renewing-the-peace-process-apr-2005",
+    "notes": "Government account, not original statute or independently audited opinion polling.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text checked"
   },
   {
     "id": "I10-002",
@@ -505,6 +661,58 @@
     "notes": "Government position and decision, not proof of actual withdrawal. Route decision expressly distinguishes barrier from a political border.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I540-009",
+    "event_date": "2005-02-20",
+    "publication_date": "2005-02-20",
+    "source": "CNN",
+    "kind": "Broadcast catalogue listing",
+    "title": "Middle East / Israelis vs. Palestinians / Peace Process",
+    "summary": "Vanderbilt evening news index lists a segment on the Israeli–Palestinian peace process or disengagement vote.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-2",
+    "notes": "Network and date checked in search-index excerpt; catalogue label is not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I540-010",
+    "event_date": "2005-02-20",
+    "publication_date": "2005-02-20",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue listing",
+    "title": "Middle East / Israelis vs. Palestinians / The Vote",
+    "summary": "Vanderbilt evening news index lists a segment on the Israeli–Palestinian peace process or disengagement vote.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2005-2",
+    "notes": "Network and date checked in search-index excerpt; catalogue label is not an authenticated on-air headline.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue excerpt checked; playback pending"
+  },
+  {
+    "id": "I540-015",
+    "event_date": "2005-02-21",
+    "publication_date": "2005-02-21",
+    "source": "Reuters / Ynetnews",
+    "kind": "Contemporary syndicated report",
+    "title": "500 Palestinian prisoners released",
+    "summary": "Reuters reported release of about 500 prisoners, the initial tranche of a planned 900.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3048589%2C00.html",
+    "notes": "Report date and event date match; individual release records not inspected.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text checked"
+  },
+  {
+    "id": "I540-016",
+    "event_date": "2005-02-21",
+    "publication_date": "2005-02-21",
+    "source": "BBC News / ECOI",
+    "kind": "Archival catalogue lead",
+    "title": "Israel begins prisoner releases",
+    "summary": "ECOI catalogue attributes BBC report on release of 500 prisoners.",
+    "url": "https://www.ecoi.net/en/document/1294941.html",
+    "notes": "BBC original link not directly retrieved; only bibliographic record checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Catalogue lead"
   },
   {
     "id": "I301-020",
