@@ -1742,6 +1742,58 @@
     "status": "Indexed source excerpt checked; full source or playback not audited"
   },
   {
+    "id": "I549-001",
+    "event_date": "2006-07-17",
+    "publication_date": "2006-07-17",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israel & Lebanon / Violence / Livni Interview",
+    "summary": "Evening news catalogue lists an interview with Israeli foreign minister Livni.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-7",
+    "notes": "Catalogue label, not verified on-air wording; no playback.",
+    "language": "English",
+    "status": "Indexed Vanderbilt catalogue checked"
+  },
+  {
+    "id": "I549-002",
+    "event_date": "2006-07-17",
+    "publication_date": "2006-07-17",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "In Depth (Middle East Crisis)",
+    "summary": "Evening news catalogue lists a special in-depth segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-7",
+    "notes": "Catalogue label, not verified on-air wording; no playback.",
+    "language": "English",
+    "status": "Indexed Vanderbilt catalogue checked"
+  },
+  {
+    "id": "I549-003",
+    "event_date": "2006-07-17",
+    "publication_date": "2006-07-17",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israel & Lebanon / Albright Interview",
+    "summary": "Evening news catalogue lists an interview with former US Secretary of State Madeleine Albright.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-7",
+    "notes": "Catalogue label, not verified on-air wording; no playback.",
+    "language": "English",
+    "status": "Indexed Vanderbilt catalogue checked"
+  },
+  {
+    "id": "I549-004",
+    "event_date": "2006-07-17",
+    "publication_date": "2006-07-17",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israel and Lebanon / Violence / Bush Remarks",
+    "summary": "FNC evening news catalogue lists a segment on Bush remarks.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-7",
+    "notes": "Catalogue label, not verified on-air wording; no playback.",
+    "language": "English",
+    "status": "Indexed Vanderbilt catalogue checked"
+  },
+  {
     "id": "I310-001",
     "event_date": "2006-07-19",
     "publication_date": "2006-07-19",
@@ -1805,6 +1857,19 @@
     "notes": "Rome speech; not the conference’s collective decision.",
     "status": "Indexed institutional speech text checked",
     "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I549-006",
+    "event_date": "2006-07-26",
+    "publication_date": "2006-08-14",
+    "source": "Lebanese Government / United Nations",
+    "kind": "Primary diplomatic document",
+    "title": "Seven-Point Plan (A/60/974–S/2006/639)",
+    "summary": "Siniora proposed a ceasefire, mutual release of prisoners and detainees, Israeli withdrawal, Lebanese state authority and a UN role in the disputed Shebaa Farms area.",
+    "url": "https://digitallibrary.un.org/record/581032/files/A_60_974--S_2006_639-EN.pdf",
+    "notes": "Plan presented July 26; letters dated August 11; UN document dated August 14. Indexed text checked; direct PDF access failed. Proposal, not agreement.",
+    "language": "English",
+    "status": "Publisher or institutional text checked via indexed source"
   },
   {
     "id": "I310-006",
@@ -1885,6 +1950,19 @@
     "language": "English (publisher text or translation)"
   },
   {
+    "id": "I549-005",
+    "event_date": "2006-08-06",
+    "publication_date": "2006-08-06",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israel & Lebanon / Violence",
+    "summary": "Evening news catalogue lists a conflict segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-8",
+    "notes": "Catalogue label, not verified on-air wording; no playback.",
+    "language": "English",
+    "status": "Indexed Vanderbilt catalogue checked"
+  },
+  {
     "id": "I310-010",
     "event_date": "2006-08-07",
     "publication_date": "2006-08-07",
@@ -1911,6 +1989,19 @@
     "language": "English (publisher text or translation)"
   },
   {
+    "id": "I549-008",
+    "event_date": "2006-08-08",
+    "publication_date": "2006-08-08",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Situation Report | 8 August 2006",
+    "summary": "OCHA warned that humanitarian conditions in Gaza were deteriorating as the operation continued.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-situation-report-8-august-2006",
+    "notes": "Institutional landing page checked; may overlap August 7 situation report. Not independent corroboration.",
+    "language": "English",
+    "status": "Publisher or institutional text checked via indexed source"
+  },
+  {
     "id": "R106-004",
     "event_date": "2006-08-11",
     "publication_date": "2006-08-11",
@@ -1935,6 +2026,19 @@
     "notes": "Agreement announcement distinct from commencement.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source excerpt checked; full source or playback not audited"
+  },
+  {
+    "id": "I549-007",
+    "event_date": "2006-08-12",
+    "publication_date": "2006-08-12",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli Army Triples Number of Troops in Lebanon",
+    "summary": "AP reported that military operations continued after the Security Council adopted a cessation framework; cabinet approval was still pending.",
+    "url": "https://www.foxnews.com/story/israeli-army-triples-number-of-troops-in-lebanon",
+    "notes": "Publisher updated January 13, 2015. Military statements attributed; no original snapshot audited.",
+    "language": "English",
+    "status": "Publisher or institutional text checked via indexed source"
   },
   {
     "id": "R106-006",
@@ -2080,6 +2184,19 @@
     "language": "English (publisher text or translation)"
   },
   {
+    "id": "I549-009",
+    "event_date": "2006-08-22",
+    "publication_date": "Unverified (period ends 2006-08-22)",
+    "source": "UN OCHA",
+    "kind": "Implementation report",
+    "title": "Agreement on Movement and Access (AMA) - Twentieth bi-weekly implementation report (OCHA)",
+    "summary": "OCHA reported selective Rafah openings during August 9–22; on August 19, 310 arrivals and 2,470 departures were reported.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202022/",
+    "notes": "Event date is end of reporting period; publication date uses period end as provisional until original cover confirmed; passenger figures attributed to passport police via UNRWA.",
+    "language": "English",
+    "status": "Publisher or institutional text checked via indexed source"
+  },
+  {
     "id": "I310-014",
     "event_date": "2006-08-24",
     "publication_date": "2006-08-24; updated 2015-01-13",
@@ -2093,6 +2210,19 @@
     "language": "English (publisher text or translation)"
   },
   {
+    "id": "I549-010",
+    "event_date": "2006-08-24",
+    "publication_date": "2006-08-24",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Strip: Situation Report (24 August 2006) - OCHA report",
+    "summary": "OCHA reported interruptions to humanitarian imports at Karni and an alternative aid crossing opening on August 23.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-208904",
+    "notes": "Israeli security justification attributed; report covers period August 7–24.",
+    "language": "English",
+    "status": "Publisher or institutional text checked via indexed source"
+  },
+  {
     "id": "I10-058",
     "event_date": "2006-08-28",
     "publication_date": "2006-08-28",
@@ -2104,6 +2234,19 @@
     "notes": "Fox News; publisher shows January 2015 modification. Original contemporaneous snapshot not recovered. Contemporary retrospective timeline.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I549-011",
+    "event_date": "2006-08-31",
+    "publication_date": "2006-08-31",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Humanitarian update (August 2006) – OCHA report",
+    "summary": "OCHA reported continued military operations in Gaza and 20 days of external closure in the West Bank.",
+    "url": "https://www.un.org/unispal/document/auto-insert-205497/",
+    "notes": "Institutional summary checked; full report not independently audited.",
+    "language": "English",
+    "status": "Publisher or institutional text checked via indexed source"
   },
   {
     "id": "I311-001",
