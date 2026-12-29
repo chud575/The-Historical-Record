@@ -1,0 +1,104 @@
+{
+  "edition": "5.66",
+  "period": "March–April 2009",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-583",
+        "title": "East Jerusalem Demolition Sites 2009",
+        "period": "1 January–23 April 2009",
+        "created": "April 2009",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_planning_crisis_east_jerusalem_april_2009_english.pdf#page=5",
+        "classification": "Contemporary thematic displacement map",
+        "summary": "Page 5 shows reported demolition sites, displacement counts, Green Line, municipal boundary, barrier status, settlements and built-up areas.",
+        "uncertainty": "Screenshot verified; report estimates 109 displaced. Map is not a cadastral or sovereignty determination; original municipal permit and property records outstanding.",
+        "rights": "Link only; item reproduction permissions unverified"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-883",
+        "title": "Abbas on the two-state vision",
+        "date": "2009-03-04",
+        "publication_date": "2009-03-04",
+        "source": "US State Department",
+        "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2009a/03/120021.htm",
+        "classification": "Official interpreted public remarks",
+        "quote": "the Roadmap plan and the two-state vision",
+        "language": "Arabic via interpreter; English transcript",
+        "summary": "Abbas publicly reiterated his diplomatic position.",
+        "uncertainty": "Original Arabic wording and playback unverified; statement is not a signed treaty."
+      },
+      {
+        "id": "QUOTE-884",
+        "title": "Goldstone on investigating allegations on all sides",
+        "date": "2009-04-03",
+        "publication_date": "2009-04-03",
+        "source": "UN Human Rights Council",
+        "url": "https://www.un.org/unispal/document/auto-insert-208739/",
+        "classification": "Institutional press release; attributed statement",
+        "quote": "on all sides be investigated",
+        "language": "English press release; original delivery unverified",
+        "summary": "Goldstone expressed support for investigating alleged serious violations by all parties.",
+        "uncertainty": "Press release is not verbatim meeting record; original recording outstanding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-857",
+        "title": "Clinton–Abbas remarks in Ramallah",
+        "date": "2009-03-04",
+        "publication_date": "2009-03-04",
+        "source": "US State Department",
+        "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2009a/03/120021.htm",
+        "classification": "Institutional transcript-only acquisition lead",
+        "summary": "English transcript of bilateral remarks including interpreted Abbas remarks.",
+        "language": "English and Arabic via interpreter",
+        "duration": "Unverified",
+        "rights": "Link only; recording rights unverified",
+        "uncertainty": "No recording or upload date verified."
+      },
+      {
+        "id": "AV-858",
+        "title": "Channel 2: swearing-in of Netanyahu’s second government",
+        "date": "2009-03-31",
+        "publication_date": "2021-05-30",
+        "source": "Old News Israel / YouTube",
+        "url": "https://www.youtube.com/watch?v=ynnWhsL_ysU",
+        "classification": "Unofficial archival repost; acquisition lead",
+        "summary": "Uploader describes Channel 2 coverage of the ceremony.",
+        "language": "Hebrew (catalogue description)",
+        "duration": "Unverified",
+        "rights": "Link only; rights unverified",
+        "uncertainty": "No full playback, original broadcast authentication, or completeness check."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1245",
+        "title": "Gaza reconstruction conference: pledges versus disbursements",
+        "date": "2009-03-02",
+        "source": "Egypt/Norway; Reuters; AP; UN DPR",
+        "url": "https://www.un.org/unispal/document/auto-insert-209980/",
+        "classification": "Contemporary source comparison",
+        "summary": "Reuters reported $4.481bn, UN DPR $4.48bn, AP $5.2bn. Chair text uses ambiguous comma notation. Intended channels include PA treasury and multilateral funds. Pledges are not disbursements or proof of final beneficiaries.",
+        "support": "https://www.ibtimes.com/donors-pledge-448-billion-rebuild-gaza-shun-hamas-236318 | https://www.un.org/unispal/document/auto-insert-198590/",
+        "counterevidence": "https://www.cbsnews.com/news/gaza-aid-money-wont-go-to-wrong-hands/",
+        "uncertainty": "Underlying donor roster, exchange rates, scope and audited payments outstanding."
+      },
+      {
+        "id": "CASE-1246",
+        "title": "Goldstone inquiry: original resolution versus operational scope",
+        "date": "2009-04-03",
+        "source": "UN Human Rights Council; Israel diplomatic correspondence; B’Tselem",
+        "url": "https://www.un.org/unispal/document/auto-insert-208739/",
+        "classification": "Mandate and competing institutional positions",
+        "summary": "The original January resolution focused on Israeli violations; April appointment described all-side investigation. Israel declined cooperation April 7 citing prejudgment in original resolution. B’Tselem supported broader scope and cooperation.",
+        "support": "https://digitallibrary.un.org/record/666096 | https://www.btselem.org/press_releases/20090406",
+        "counterevidence": "https://www.un.org/unispal/wp-content/uploads/2009/09/A.HRC_.12.48_250909.pdf#page=436",
+        "uncertainty": "Original resolution and annex screenshot not verified here; appointment neither determines procedural fairness nor establishes guilt; later report and 2011 reassessment require separate research."
+      }
+    ]
+  }
+}
