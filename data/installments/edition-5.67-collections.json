@@ -1,0 +1,104 @@
+{
+  "edition": "5.67",
+  "period": "May–June 2009",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-584",
+        "title": "Access and Movement to and from The Gaza Strip — June 2009",
+        "period": "June 2009",
+        "created": "June 2009; OCHA site 7 July 2009 (alternate catalogue 6 July)",
+        "source": "UN OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_map_of_gaza_strip_june_2009_english.pdf",
+        "classification": "Contemporary thematic access map; screenshot inspected",
+        "summary": "Shows differentiated crossing access and fishing limits (6 nautical miles from October 2006, 3 from January 2009), plus restricted land areas. Base data: OCHA, JRC, PA-MOP, PCBS, CMWU.",
+        "uncertainty": "Reported access is time-specific; legal entitlement, ownership and sovereignty are not established by this map. Exact geometry unaudited.",
+        "rights": "Marked free of charge, not for sale; reuse permissions unverified; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-885",
+        "title": "Mahmoud Abbas on Road Map obligations",
+        "date": "2009-05-28",
+        "publication_date": "2009-05-28",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/the_press_office/Remarks-by-President-Obama-and-President-Abbas-of-the-Palestinian-Authority-in-press-availability",
+        "classification": "Official English interpretation",
+        "quote": "fully committed to all of our obligations under the road map, from A to Z.",
+        "language": "Arabic presumed; English interpretation explicitly marked",
+        "summary": "Abbas professed commitment to the Road Map and called for resuming permanent-status discussions.",
+        "uncertainty": "Original Arabic and audiovisual alignment unverified; statement of policy is not proof of compliance."
+      },
+      {
+        "id": "QUOTE-886",
+        "title": "Robert Gibbs on Netanyahu’s Bar-Ilan speech",
+        "date": "2009-06-14",
+        "publication_date": "2009-06-14",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/the_press_office/Statement-from-Press-Secretary-Robert-Gibbs-on-Prime-Minister-Netanyahus-speech",
+        "classification": "Original English official written statement",
+        "quote": "The President welcomes the important step forward in Prime Minister Netanyahu’s speech.",
+        "language": "English; curly apostrophe typographically normalized",
+        "summary": "US welcomed the endorsement of two states without endorsing all conditions.",
+        "uncertainty": "Written statement, not an audio quotation; no implication of signed agreement."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-859",
+        "title": "Images of Abbas — Obama–Abbas press availability",
+        "date": "2009-05-28",
+        "publication_date": "2009-05-28",
+        "source": "White House archive",
+        "url": "https://obamawhitehouse.archives.gov/blog/Images-of-Abbas",
+        "classification": "Institutional audiovisual catalogue with MP4 listing and transcript",
+        "summary": "Lists a 244.6 MB MP4 for public remarks after meeting. Transcript: https://obamawhitehouse.archives.gov/the_press_office/Remarks-by-President-Obama-and-President-Abbas-of-the-Palestinian-Authority-in-press-availability",
+        "language": "English and interpreted remarks",
+        "duration": "Unverified; transcript time range is 24 minutes, not confirmed media runtime",
+        "rights": "Item-specific reuse rights not verified; link only",
+        "uncertainty": "MP4 endpoint, full playback and transcript alignment untested; separate upload timestamp unknown."
+      },
+      {
+        "id": "AV-860",
+        "title": "Goldstone mission public hearings in Gaza — recording acquisition lead",
+        "date": "2009-06-28",
+        "publication_date": "2009-06-25 (announcement); 2009-06-29 (completion release)",
+        "source": "UNOG",
+        "url": "https://www.un.org/unispal/document/auto-insert-196905/",
+        "classification": "Institutional announcement and confirmation; recording not recovered",
+        "summary": "Witnesses, victims and experts appeared June 28–29. Completion release: https://www.un.org/unispal/en/document/auto-insert-201545",
+        "language": "Original testimony languages and interpretation unverified",
+        "duration": "Unverified; schedule not recording runtime",
+        "rights": "No media recovered; rights unverified",
+        "uncertainty": "No recording or verbatim witness transcript authenticated; do not treat testimony as independently corroborated."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1247",
+        "title": "May 2009: declared Road Map obligations versus compliance",
+        "date": "2009-05-28",
+        "source": "White House; Israeli MFA; ABC News",
+        "url": "https://obamawhitehouse.archives.gov/the_press_office/Remarks-by-President-Obama-and-President-Abbas-of-the-Palestinian-Authority-in-press-availability",
+        "classification": "Comparative primary-document assessment",
+        "summary": "Obama called for a settlement halt, Palestinian security improvements and reduced incitement. Abbas professed commitment to the Road Map. Netanyahu subsequently accepted statehood conditionally. These statements neither settle borders nor demonstrate performance.",
+        "support": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/remarks-president-cairo-university-6-04-09 | https://obamawhitehouse.archives.gov/the_press_office/Statement-from-Press-Secretary-Robert-Gibbs-on-Prime-Minister-Netanyahus-speech",
+        "counterevidence": "https://www.gov.il/en/pages/address-by-pm-netanyahu-at-bar-ilan-university-14-jun-2009 | https://abcnews.com/Politics/story?id=7838189&page=1",
+        "uncertainty": "Original Arabic/Hebrew, independent compliance measures and subsequent negotiation record outstanding."
+      },
+      {
+        "id": "CASE-1248",
+        "title": "Israeli cooperation with UN Board versus Goldstone mission",
+        "date": "2009-06-29",
+        "source": "UN Secretary-General; UNOG",
+        "url": "https://digitallibrary.un.org/record/655912/files/A_63_855--S_2009_250-EN.pdf",
+        "classification": "Comparative institutional scope and cooperation",
+        "summary": "The Secretary-General credited Israel with facilitating the narrower Board inquiry; the published summary noted Israeli objections. The broader Goldstone mission encountered noncooperation. Distinct mandates, dates and institutional records preclude treating these positions as inconsistent without further evidence.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-201545 | https://www.un.org/unispal/document/auto-insert-196845/",
+        "counterevidence": "https://www.un.org/unispal/document/auto-insert-210161/",
+        "uncertainty": "Confidential Board evidence inaccessible; publication date July 6 for Geneva corroboration; neither inquiry is a court. Board screenshot failed."
+      }
+    ]
+  }
+}
