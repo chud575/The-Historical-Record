@@ -1,0 +1,104 @@
+{
+  "edition": "5.64",
+  "period": "November–December 2008: breakdown of the Gaza ceasefire, humanitarian restrictions and opening of Operation Cast Lead",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-581",
+        "title": "West Bank: Access and Closure — September 2008, visual verification",
+        "period": "September 2008",
+        "created": "Map imprint September 2008; catalogue December 22, 2008",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_west_bank_closure_map_a3_2008_09_11.pdf",
+        "classification": "Contemporary thematic access map; reinspection of MAP-099",
+        "summary": "Screenshot confirms distinct closure symbols, Oslo Areas A/B/C, settlements, and barrier construction versus planned route.",
+        "uncertainty": "Map is not cadastral title or a sovereignty determination; access data can change. Catalogue says A0 while linked filename says A3; print size unverified.",
+        "rights": "Map marked not for sale; linked only; reproduction permission unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-879",
+        "title": "Security Council resolution 1850 — negotiating framework",
+        "date": "2008-12-16",
+        "publication_date": "2008-12-16",
+        "source": "UN Security Council",
+        "url": "https://digitallibrary.un.org/record/643820",
+        "classification": "Official English catalogue summary of adopted resolution",
+        "quote": "commitment to the irreversibility of the bilateral negotiations",
+        "language": "English catalogue summary; official multilingual resolution available",
+        "summary": "Council backed continued Annapolis negotiations; no completed treaty established.",
+        "uncertainty": "Quoted wording is from catalogue summary, not independently transcribed from the signed resolution."
+      },
+      {
+        "id": "QUOTE-880",
+        "title": "Ayman Taha on expiry of Gaza truce",
+        "date": "2008-12-18",
+        "publication_date": "2008-12-18",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2008/dec/18/hamas-israel-truce-end",
+        "classification": "Attributed translated statement; original recording unverified",
+        "quote": "the enemy did not abide by its obligations",
+        "language": "English reporting; original language not verified",
+        "summary": "Hamas official asserted Israeli noncompliance as reason for ending truce.",
+        "uncertainty": "Statement establishes attributed position only; exact original words and private intent unverified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-853",
+        "title": "Secretary Rice Addresses Middle East Situation",
+        "date": "2008-12-16",
+        "publication_date": "2008-12-16",
+        "source": "US State Department",
+        "url": "https://2001-2009.state.gov/secretary/trvl/2008/113187.htm",
+        "classification": "Institutional audiovisual acquisition lead",
+        "summary": "Indexed travel archive lists video and full text of Rice remarks; direct page now returns technical difficulties.",
+        "language": "English",
+        "duration": "Unverified",
+        "rights": "Link only; recording-specific permissions unverified",
+        "uncertainty": "Playback, recording completeness and upload date unverified."
+      },
+      {
+        "id": "AV-854",
+        "title": "Robert Serry briefs Security Council, debate",
+        "date": "2008-12-18",
+        "publication_date": "2008-12-18",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/document/auto-insert-199307/",
+        "classification": "Institutional webcast catalogue acquisition lead",
+        "summary": "SC/9544 is tagged video/webcast. Meeting record S/PV.6049: https://www.un.org/unispal/document/auto-insert-184276/",
+        "language": "Original and interpretation tracks unverified",
+        "duration": "Unverified",
+        "rights": "Link only; recording-specific rights unverified",
+        "uncertainty": "Complete playback, upload date and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1241",
+        "title": "2008 truce: resumption of violence versus formal expiry",
+        "date": "2008-11-04",
+        "source": "OCHA; UK House of Commons Library; AP/Fox; Amnesty",
+        "url": "https://researchbriefings.files.parliament.uk/documents/SN04946/SN04946.pdf",
+        "classification": "Comparative documentary analysis; retrospective parliamentary source",
+        "summary": "The truce began June 19, violence sharply escalated November 4–5, and Hamas announced nonrenewal December 18–19. The Israeli offensive began December 27. Earlier violations and the scope of unpublished terms complicate exclusive blame.",
+        "support": "https://www.amnesty.org/en/latest/news/2008/11/gaza-ceasefire-risk-20081105/ | https://www.foxnews.com/story/israeli-airstrike-on-gaza-threatens-truce-with-hamas",
+        "counterevidence": "https://www.gov.il/en/pages/humanitarian-assistance-to-gaza-during-the-period-of-calm-june-19-dec-18-2008 | https://www.un.org/unispal/en/document/auto-insert-193324 — Israel cited threats to its citizens; Hamas cited continued restrictions; OCHA documented humanitarian deterioration.",
+        "uncertainty": "No authenticated common signed text; precise obligations regarding rearmament disputed; no inference of legality from sequence alone."
+      },
+      {
+        "id": "CASE-1242",
+        "title": "Gaza truckload figures: denominators and humanitarian access",
+        "date": "2008-12-15",
+        "source": "UN OCHA; Israeli Ministry of Foreign Affairs",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-209698",
+        "classification": "Quantitative source comparison",
+        "summary": "OCHA December 15 report gives six daily truckloads after escalation through November end; December monthly report gives November 23, October 123, May 2007 475, and December through 26th 30. The post-escalation window and full month differ. 716/26=27.54, not 30; 716/24=29.83, a possible but unconfirmed denominator.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-193324",
+        "counterevidence": "https://www.gov.il/en/pages/humanitarian-assistance-to-gaza-during-the-period-of-calm-june-19-dec-18-2008 — Israeli ministry reported conditional reopening and selected weekly deliveries; different categories and periods do not directly reconcile.",
+        "uncertainty": "Daily crossing ledger and denominator definitions needed; numbers not independently audited."
+      }
+    ]
+  }
+}
