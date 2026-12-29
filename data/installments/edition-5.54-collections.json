@@ -1,0 +1,101 @@
+{
+  "edition": "5.54",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-571",
+        "title": "West Bank: Access and Closure — April 2007",
+        "period": "April 2007",
+        "created": "April 2007; catalogue 18 April",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/WestBank_April07.pdf",
+        "classification": "Contemporary thematic access map; PDF screenshot checked",
+        "summary": "Map distinguishes physical obstacles, constructed and planned barrier, closed areas, settlements, Oslo areas and movement corridors.",
+        "uncertainty": "Different map layers have different data dates; access restrictions and administrative areas do not establish sovereignty or private ownership.",
+        "rights": "OCHA attribution; linked only; reproduction permission unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-858",
+        "title": "Quartet — response to Palestinian unity government",
+        "date": "2007-03-21",
+        "source": "Quartet / UN",
+        "url": "https://www.un.org/unispal/document/auto-insert-205752/",
+        "classification": "Official English-language written statement; indexed text checked",
+        "quote": "respect for Palestinian democracy",
+        "language": "English",
+        "summary": "The Quartet acknowledged the Mecca agreement but assessed the government against its existing principles.",
+        "uncertainty": "Direct page retrieval failed; indexed text and April UN briefing corroborate context."
+      },
+      {
+        "id": "QUOTE-859",
+        "title": "Arab League — activation of Arab Peace Initiative",
+        "date": "2007-03-29",
+        "source": "Saudi Arabia / UN",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-179040",
+        "classification": "Official English diplomatic reproduction",
+        "quote": "a just solution to the problem of the Palestinian refugees agreed",
+        "language": "Arabic original; UN English version",
+        "summary": "The refugee clause requires an agreed solution in accordance with Resolution 194; the summit also rejects resettlement. Neither specifies a final implementation arrangement.",
+        "uncertainty": "Arabic original not independently compared; not a signed bilateral treaty."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-832",
+        "title": "Palestinian official says BBC TV reporter kidnapped in Gaza",
+        "date": "2007-03-12",
+        "publication_date": "2015-07-21",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=wJKMrpdyM8k",
+        "classification": "Edited news footage; catalogue checked",
+        "summary": "AP’s catalogue describes contemporary responses to Alan Johnston’s abduction; attribution to unidentified officials is not independently verified.",
+        "language": "English soundbite; other audio unverified",
+        "duration": "Unverified",
+        "rights": "AP licensing; link only",
+        "uncertainty": "Full playback and duration not verified."
+      },
+      {
+        "id": "AV-833",
+        "title": "Joint international broadcast seeking Alan Johnston’s release",
+        "date": "2007-04-12",
+        "publication_date": "2007-04-12",
+        "source": "Association for International Broadcasting / UN DPR",
+        "url": "https://aib.org.uk/unprecedented-co-operation-among-news-networks/",
+        "classification": "Broadcast acquisition lead; announcement checked",
+        "summary": "BBC, Al Jazeera and Sky planned a joint programme with CNN material; UN April media review confirms broadcast.",
+        "language": "English; actual audio unverified",
+        "duration": "30 minutes planned; 25 minutes reported by UN DPR",
+        "rights": "Multiple broadcasters; rights unverified",
+        "uncertainty": "No recording located; planned and reported duration differ."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1221",
+        "title": "Palestinian unity government — parliamentary confidence versus Quartet conditions",
+        "date": "2007-03-17",
+        "source": "Palestinian Authority / UN / AP",
+        "url": "https://www.un.org/unispal/document/auto-insert-194818/",
+        "classification": "Comparative documentary assessment",
+        "summary": "The 83–3 confidence vote establishes legislative approval, not explicit recognition of Israel or an unconditional renunciation of violence. The platform and subsequent Quartet response must be read separately.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-202651 | https://www.un.org/unispal/document/auto-insert-205752/",
+        "counterevidence": "The platform acknowledged prior agreements; this was a potential diplomatic opening but fell short of explicit acceptance of all three conditions.",
+        "uncertainty": "Original Arabic and complete roll call outstanding."
+      },
+      {
+        "id": "CASE-1222",
+        "title": "Riyadh 2007 — normalization offer versus agreed settlement",
+        "date": "2007-03-29",
+        "source": "Arab League / Saudi Arabia / UN",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-179040",
+        "classification": "Comparative peace proposal assessment",
+        "summary": "The summit reaffirmed the land-for-peace framework, including withdrawal, Palestinian statehood with East Jerusalem as capital, and an agreed refugee solution. A regional offer is substantive evidence of diplomatic willingness, not a negotiated treaty.",
+        "support": "https://www.un.org/unispal/document/auto-insert-188425/",
+        "counterevidence": "The 1967 lines and refugee language remained contested; the rejection of resettlement complicates implementation. Neither acceptance by Israel nor a final agreed return arrangement is established.",
+        "uncertainty": "Arabic text, Israeli cabinet deliberations and implementation terms require further research."
+      }
+    ]
+  }
+}
