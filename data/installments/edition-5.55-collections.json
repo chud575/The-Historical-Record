@@ -1,0 +1,102 @@
+{
+  "edition": "5.55",
+  "period": "May–June 2007",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-572",
+        "title": "Gaza Strip – Access (April 2007 atlas, page 16)",
+        "period": "April 2007; pre-takeover baseline",
+        "created": "April 2007; catalogue 8 May 2007",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Booklet_Gov_A3_Maps_March07.pdf#page=19",
+        "classification": "Contemporary thematic access map; PDF page 19 visually inspected",
+        "summary": "Shows differentiated fishing limits, built-up areas, crossings and perimeter restrictions before the June split. The map distinguishes 20 nautical miles under Oslo, 12 under the 2002 Bertini commitment, and a reported 6-mile enforced limit since October 2006.",
+        "uncertainty": "Not evidence of June crossing operations, private ownership, or maritime sovereignty. Catalogue page count and physical PDF page count differ.",
+        "rights": "Map permits reproduction/use with express attribution to UN OCHA oPt; linked only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-860",
+        "title": "Condoleezza Rice – resumption of assistance",
+        "date": "2007-06-18",
+        "source": "US State Department / UN",
+        "url": "https://www.un.org/unispal/document/auto-insert-195640/",
+        "classification": "Official English transcript; indexed text checked",
+        "quote": "resume full assistance to the Palestinian Government",
+        "language": "English original",
+        "summary": "Rice announced renewed official contacts and assistance to the Fayyad government; this is a policy announcement rather than audited disbursement.",
+        "uncertainty": "Original recording not verified; direct UN page retrieval failed, indexed transcript available."
+      },
+      {
+        "id": "QUOTE-861",
+        "title": "Salam Fayyad – televised address on rule of law",
+        "date": "2007-06-17",
+        "source": "Reuters / Times of Malta",
+        "url": "https://timesofmalta.com/article/new-palestinian-government-opens-door-to-aid.14110",
+        "classification": "Attributed translated speech excerpt",
+        "quote": "Security of the citizen is the priority on the basis of the sovereignty of the law",
+        "language": "Arabic presumed; Reuters English rendering",
+        "summary": "Fayyad described a law-and-order priority upon taking office; not proof of implementation.",
+        "uncertainty": "Original language recording/transcript not recovered; Reuters syndications are not independent."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-834",
+        "title": "People on streets following Hamas takeover of Gaza Strip",
+        "date": "2007-06-16",
+        "publication_date": "2015-07-21",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=j1kZ5Oz-Xss",
+        "classification": "Edited contemporary news footage; catalogue checked",
+        "summary": "AP catalogue describes civilians and market traders returning to streets after factional violence. Does not measure overall security or public support.",
+        "language": "Audio language unverified",
+        "duration": "Unverified",
+        "rights": "AP licensing applies; link only",
+        "uncertainty": "Playback and completeness not checked."
+      },
+      {
+        "id": "AV-835",
+        "title": "Special Briefing by Secretary of State Condoleezza Rice",
+        "date": "2007-06-18",
+        "publication_date": "2007-06-18",
+        "source": "US State Department / UN",
+        "url": "https://www.un.org/unispal/document/auto-insert-195640/",
+        "classification": "Transcript with video reference; acquisition lead",
+        "summary": "Official transcript of US decision to resume contacts and assistance to new PA government.",
+        "language": "English",
+        "duration": "Unverified",
+        "rights": "Recording rights not checked; link only",
+        "uncertainty": "Indexed transcript contains video reference; direct page open failed; no playable recording authenticated."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1223",
+        "title": "June 2007: emergency powers versus legislative confidence",
+        "date": "2007-06-17",
+        "source": "Palestinian Basic Law / Reuters / Quartet",
+        "url": "https://www.elections.ps/Portals/0/pdf/The_Amended_Basic_Law_2003_EN.pdf",
+        "classification": "Comparative constitutional assessment",
+        "summary": "Article 45 permits dismissal of the prime minister; article 110 permits a limited emergency declaration. Articles 65–67 require cabinet formation and legislative confidence; article 113 prohibits dissolution or obstruction of the legislature during emergency. Abbas suspended confidence provisions by decree; Hamas disputed legality.",
+        "support": "https://mjr.ogb.gov.ps/MergedLegislations/ViewText/91 | https://www.un.org/unispal/document/auto-insert-194296/",
+        "counterevidence": "Quartet recognized Abbas’s decisions as legitimate, but diplomatic endorsement is not a court ruling. The circumstances and decree authority under Article 43 require separate assessment.",
+        "uncertainty": "Original decrees in predecessor retained; no final binding judicial determination authenticated."
+      },
+      {
+        "id": "CASE-1224",
+        "title": "June 2007: electoral mandate, armed takeover and separate administrations",
+        "date": "2007-06-14",
+        "source": "UN / Reuters / Human Rights Watch",
+        "url": "https://www.un.org/sg/en/content/highlight/2007-06-20.html",
+        "classification": "Comparative governance and human rights assessment",
+        "summary": "The 2006 legislative election and June 2007 armed takeover are separate events. The takeover produced rival administrations; UN maintained that Gaza and the West Bank formed one Palestinian territory. Neither effective control nor diplomatic support by itself resolves sovereignty or constitutional authority.",
+        "support": "https://www.hrw.org/reports/2008/iopt0708/3.htm | https://www.unocha.org/publications/report/israel/humanitarian-monitor-occupied-palestinian-territory-no-14-jun-2007",
+        "counterevidence": "Hamas disputed dismissal and asserted its electoral mandate; Fatah and Hamas forces were both accused by HRW of serious abuses. This does not imply equal responsibility for every incident.",
+        "uncertainty": "Underlying incident files and individual responsibility require further investigation."
+      }
+    ]
+  }
+}
