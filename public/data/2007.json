@@ -1534,6 +1534,19 @@
     "status": "Indexed institutional text checked"
   },
   {
+    "id": "I555-001",
+    "event_date": "2007-07-03",
+    "publication_date": "2007-07-03",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Johnston Release",
+    "summary": "Vanderbilt lists CNN coverage of Johnston’s release on the US broadcast date.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-7",
+    "notes": "US broadcast date; release locally dated July 4. On-air wording and playback unverified.",
+    "language": "English",
+    "status": "Indexed catalogue checked"
+  },
+  {
     "id": "R110-001",
     "event_date": "2007-07-04",
     "publication_date": "2007-07-04",
@@ -1545,6 +1558,58 @@
     "notes": "UK statement refers to 114 days without seeing family; French statement describes 113 days in captivity. Counting conventions unresolved. See https://www.un.org/unispal/document/auto-insert-204013/",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I555-002",
+    "event_date": "2007-07-04",
+    "publication_date": "2007-07-04",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Hostage Release",
+    "summary": "Vanderbilt lists an evening-news segment consistent with the Johnston release.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-7",
+    "notes": "Catalogue label, not a verified on-air headline. Segment playback outstanding.",
+    "language": "English",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I555-003",
+    "event_date": "2007-07-04",
+    "publication_date": "2007-07-04",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Hostage Release",
+    "summary": "Vanderbilt lists an evening-news segment consistent with the Johnston release.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-7",
+    "notes": "Catalogue label, not a verified on-air headline. Segment playback outstanding.",
+    "language": "English",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I555-004",
+    "event_date": "2007-07-04",
+    "publication_date": "2007-07-04",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Hostage Release",
+    "summary": "Vanderbilt lists an evening-news segment consistent with the Johnston release.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-7",
+    "notes": "Catalogue label, not a verified on-air headline. Segment playback outstanding.",
+    "language": "English",
+    "status": "Indexed catalogue checked"
+  },
+  {
+    "id": "I555-005",
+    "event_date": "2007-07-04",
+    "publication_date": "2007-07-04",
+    "source": "Australian Broadcasting Corporation",
+    "kind": "Radio programme / transcript",
+    "title": "Militants free BBC reporter Johnston",
+    "summary": "The World Today carries Johnston’s account after release and analysis of Hamas pressure on his captors.",
+    "url": "https://www.abc.net.au/listen/programs/worldtoday/militants-free-bbc-reporter-johnston/89666",
+    "notes": "Australian ABC, not US ABC News. Page lists 6:34; actual playback and negotiation terms not checked.",
+    "language": "English",
+    "status": "Opened original broadcaster transcript and audio catalogue"
   },
   {
     "id": "I10-070",
@@ -1584,6 +1649,19 @@
     "notes": "Text extracted; map screenshot failed. Survey methodology not independently audited.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I555-006",
+    "event_date": "2007-07-09",
+    "publication_date": "2007-07-10",
+    "source": "UN OCHA",
+    "kind": "Map catalogue",
+    "title": "North Tulkarm: Villages affected by the Barrier | July 2007",
+    "summary": "Map shows communities, completed barrier, closed areas, Green Line and differentiated gates.",
+    "url": "https://www.ochaopt.org/content/north-tulkarm-villages-affected-barrier-july-2007",
+    "notes": "Map imprint July 9; catalogue July 10. Standalone PDF visually inspected; related MAP-095 is not independent evidence.",
+    "language": "English",
+    "status": "Opened catalogue excerpt; PDF screenshot checked"
   },
   {
     "id": "I316-002",
@@ -1677,6 +1755,19 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
+    "id": "I555-007",
+    "event_date": "2007-07-19",
+    "publication_date": "2007-07-20",
+    "source": "US State Department / Quartet",
+    "kind": "Official statement",
+    "title": "Quartet Statement Following July 19 Meeting",
+    "summary": "Quartet supports continued negotiations, Palestinian institutional development, movement and access, humanitarian assistance and mutual Roadmap obligations.",
+    "url": "https://2001-2009.state.gov/r/pa/prs/ps/2007/88716.htm",
+    "notes": "Statement released July 19; State Department header July 20. Indexed full text available; direct opening returned Technical Difficulties.",
+    "language": "English",
+    "status": "Indexed official text checked; direct access failed"
+  },
+  {
     "id": "I316-003",
     "event_date": "2007-07-20",
     "publication_date": "2007-07-20",
@@ -1768,6 +1859,19 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I555-008",
+    "event_date": "2007-08-01",
+    "publication_date": "2007-08-01",
+    "source": "Reuters / Oneindia",
+    "kind": "Contemporary syndicated report",
+    "title": "Rice seeks peace momentum in Middle East visit",
+    "summary": "Reuters reports Saudi support for the proposed conference, without a commitment to attend, and ongoing Israeli–Palestinian discussions.",
+    "url": "https://www.oneindia.com/2007/08/01/rice-seeks-peace-momentum-in-middle-east-visit-1185982866.html",
+    "notes": "Syndicated Reuters text; statements attributed; attendance not yet established.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
+  },
+  {
     "id": "I316-008",
     "event_date": "2007-08-02",
     "publication_date": "2007-08-02",
@@ -1779,6 +1883,19 @@
     "notes": "Interpreter transcript; August 19 US announcement corroborates framework signing. Not proof of actual disbursements.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked"
+  },
+  {
+    "id": "I555-009",
+    "event_date": "2007-08-02",
+    "publication_date": "2007-08-02",
+    "source": "CBS News / AP",
+    "kind": "Contemporary syndicated report",
+    "title": "Rice To Palestinians: Israel Ready To Talk",
+    "summary": "AP reports Rice’s meeting with Abbas and an $80 million security reform agreement.",
+    "url": "https://www.cbsnews.com/news/rice-to-palestinians-israel-ready-to-talk/",
+    "notes": "Signed assistance agreement is not a disbursement record. Statements about negotiating readiness attributed.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
   },
   {
     "id": "I316-009",
@@ -1818,6 +1935,19 @@
     "notes": "Report period ends August 7; publication day not independently established.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I555-010",
+    "event_date": "2007-08-14",
+    "publication_date": "",
+    "source": "UN OCHA",
+    "kind": "Weekly situation report",
+    "title": "OPT: Protection of civilians – OCHA Weekly report (8-14 August 2007)",
+    "summary": "OCHA reports that 6,374 Palestinians stranded in Egypt entered Gaza via Erez between July 29 and August 12, alongside continuing hostilities.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197202/",
+    "notes": "Event date is report period end; publication date not established. Agency figures not independently audited.",
+    "language": "English",
+    "status": "Indexed institutional text checked"
   },
   {
     "id": "I316-010",
@@ -1896,6 +2026,19 @@
     "notes": "S/PV.5736; meeting August 29, bulletin August 31. Excerpts rather than complete verbatim record.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked"
+  },
+  {
+    "id": "I555-011",
+    "event_date": "2007-08-31",
+    "publication_date": "2007-08-31",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Monthly media monitoring review",
+    "title": "Chronological Review of Events/August 2007- DPR review",
+    "summary": "Monthly highlights include Rice’s regional diplomacy, Abbas–Olmert meeting and Israeli–Palestinian security contacts.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204342",
+    "notes": "August 31 is report date, not the date of all events summarized. Media digest is not independent corroboration of its underlying reports.",
+    "language": "English",
+    "status": "Indexed institutional text checked"
   },
   {
     "id": "I317-001",
