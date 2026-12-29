@@ -13,6 +13,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I546-001",
+    "event_date": "2006-01-04",
+    "publication_date": "2006-01-04",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Sharon Health",
+    "summary": "Evening news catalogue includes a segment on Sharon’s health.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-1",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
+    "id": "I546-002",
+    "event_date": "2006-01-04",
+    "publication_date": "2006-01-04",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Sharon Health",
+    "summary": "Evening news catalogue includes a segment on Sharon’s health.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-1",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
+    "id": "I546-003",
+    "event_date": "2006-01-05",
+    "publication_date": "2006-01-05",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Sharon's Health",
+    "summary": "Evening news catalogue lists continued coverage of Sharon’s illness.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-1",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
     "id": "R104-002",
     "event_date": "2006-01-06",
     "publication_date": "2006-01-06",
@@ -24,6 +63,45 @@
     "notes": "Institutional reproduction; preliminary assessment, not final results.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I546-004",
+    "event_date": "2006-01-06",
+    "publication_date": "2006-01-06",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Sharon's Health / Politics",
+    "summary": "Evening news catalogue lists a segment concerning political implications of Sharon’s illness.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-1",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
+    "id": "I546-005",
+    "event_date": "2006-01-06",
+    "publication_date": "2006-01-06",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Sharon Lies in Coma",
+    "summary": "AP reported that Sharon remained in a medically induced coma and that Ehud Olmert was acting prime minister.",
+    "url": "https://www.foxnews.com/story/sharon-lies-in-coma",
+    "notes": "Publisher date January 6; updated January 13, 2015. Medical statements attributed to hospital.",
+    "language": "English",
+    "status": "Publisher indexed text checked"
+  },
+  {
+    "id": "I546-006",
+    "event_date": "2006-01-09",
+    "publication_date": "2006-01-10",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Doctors Start to Bring Sharon Out of Coma",
+    "summary": "Doctors reported spontaneous breathing and movement on stimulation, which did not establish neurological recovery.",
+    "url": "https://www.foxnews.com/story/doctors-start-to-bring-sharon-out-of-coma",
+    "notes": "Monday January 9 event; January 10 article; updated January 13, 2015.",
+    "language": "English",
+    "status": "Publisher indexed text checked"
   },
   {
     "id": "R104-003",
@@ -52,6 +130,19 @@
     "status": "Indexed catalog excerpt checked"
   },
   {
+    "id": "I546-007",
+    "event_date": "2006-01-18",
+    "publication_date": "2006-01-18",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Sharon Has Surgery to Replace Breathing Tube",
+    "summary": "AP reported that the hospital replaced Sharon’s breathing tube and described his condition as critical but stable.",
+    "url": "https://www.foxnews.com/story/sharon-has-surgery-to-replace-breathing-tube",
+    "notes": "Updated January 13, 2015; hospital report, not independent clinical assessment.",
+    "language": "English",
+    "status": "Publisher indexed text checked"
+  },
+  {
     "id": "I307-001",
     "event_date": "2006-01-22",
     "publication_date": "2006-01-22",
@@ -78,6 +169,19 @@
     "status": "Indexed catalog excerpt checked"
   },
   {
+    "id": "I546-008",
+    "event_date": "2006-01-22",
+    "publication_date": "2006-01-22",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Elections",
+    "summary": "Evening news catalogue lists pre-election reporting.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-1",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
     "id": "R104-005",
     "event_date": "2006-01-24",
     "publication_date": "2006-01-24",
@@ -102,6 +206,19 @@
     "notes": "Item 5; catalogue label, not authenticated on-air headline. Playback not checked.",
     "language": "English",
     "status": "Indexed catalog excerpt checked"
+  },
+  {
+    "id": "I546-009",
+    "event_date": "2006-01-24",
+    "publication_date": "2006-01-24",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Institutional statement",
+    "title": "NDI/Carter Center observation delegation visits the CEC",
+    "summary": "The CEC reported a meeting concerning preparations and the mixed electoral system.",
+    "url": "https://www.elections.ps/tabid/146/ArtMID/9115/ArticleID/884/language/en-US/Default.aspx",
+    "notes": "Delegation size reported by CEC; not necessarily number deployed on election day.",
+    "language": "English",
+    "status": "Institutional indexed text checked"
   },
   {
     "id": "I10-047",
@@ -154,6 +271,19 @@
     "notes": "Item 5; catalogue label, not authenticated on-air headline. Playback not checked.",
     "language": "English",
     "status": "Indexed catalog excerpt checked"
+  },
+  {
+    "id": "I546-010",
+    "event_date": "2006-01-25",
+    "publication_date": "2006-01-25",
+    "source": "CNN",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Elections",
+    "summary": "Evening news catalogue lists coverage of the legislative election.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-1",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
   },
   {
     "id": "I10-039",
@@ -351,6 +481,19 @@
     "status": "Original institutional page directly retrieved"
   },
   {
+    "id": "I546-011",
+    "event_date": "2006-01-29",
+    "publication_date": "Unknown",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official results table",
+    "title": "The Final Results for the Electoral Lists",
+    "summary": "Final valid list votes: Change and Reform 440,409 (44.45%), Fatah 410,554 (41.43%). 990,873 valid list votes; 1,042,424 ballots including blank and invalid.",
+    "url": "https://www.elections.ps/Portals/0/pdf/Final%20results%20for%20the%20electoral%20lists.pdf",
+    "notes": "Event date is final results announcement; PDF publication date not established. Separate table from inherited announcement.",
+    "language": "English",
+    "status": "Original PDF text and page screenshot checked"
+  },
+  {
     "id": "I10-048",
     "event_date": "2006-01-30",
     "publication_date": "2006-01-30",
@@ -403,6 +546,19 @@
     "status": "Indexed official document text checked"
   },
   {
+    "id": "I546-012",
+    "event_date": "2006-02-05",
+    "publication_date": "2006-02-05",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Institutional statement",
+    "title": "The Election Cases Court dismisses all appeals on the final election results",
+    "summary": "CEC reported dismissal of Fatah district challenges and Change and Reform’s request for an additional list seat; final distribution unchanged.",
+    "url": "https://www.elections.ps/TabId/146/ArtMID/9115/ArticleID/891/Default.aspx",
+    "notes": "CEC account of ruling; original judicial decisions not retrieved.",
+    "language": "English",
+    "status": "Institutional indexed text checked"
+  },
+  {
     "id": "I307-008",
     "event_date": "2006-02-18",
     "publication_date": "2006-02-18",
@@ -442,6 +598,32 @@
     "status": "Indexed source text checked; direct retrieval not established"
   },
   {
+    "id": "I546-013",
+    "event_date": "2006-02-18",
+    "publication_date": "2006-02-18",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Parliament / Hamas",
+    "summary": "Evening news catalogue lists reporting on the inauguration of the legislative council.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-2",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
+    "id": "I546-014",
+    "event_date": "2006-02-18",
+    "publication_date": "2006-02-18",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Middle East / Palestinian Government / Hamas",
+    "summary": "Evening news catalogue lists reporting on the new Palestinian political situation.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-2",
+    "notes": "Vanderbilt indexed evening-news rundown; label is not an authenticated on-air headline. No playback.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
     "id": "R104-014",
     "event_date": "2006-02-19",
     "publication_date": "2006-02-19",
@@ -466,6 +648,19 @@
     "notes": "Attributed legal and financial claim; independent audit not completed.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I546-015",
+    "event_date": "2006-02-20",
+    "publication_date": "2012-04-05",
+    "source": "Fox News",
+    "kind": "Edited partial transcript",
+    "title": "Hamas Takes a Financial Hit",
+    "summary": "Brit Hume and Dennis Ross discussed Israeli withholding of Palestinian customs and tax revenue, distinguishing the money from Israeli aid.",
+    "url": "https://www.foxnews.com/transcript/hamas-takes-a-financial-hit",
+    "notes": "Broadcast February 20, 2006; digital publication April 5, 2012; updated January 25, 2017. Edited partial transcript; no playback.",
+    "language": "English",
+    "status": "Publisher indexed text checked"
   },
   {
     "id": "I307-011",
