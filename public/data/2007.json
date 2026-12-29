@@ -26,6 +26,19 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I552-001",
+    "event_date": "2007-01-14",
+    "publication_date": "2007-01-14",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Rice Visit / Rage",
+    "summary": "Vanderbilt lists an ABC evening news segment on Rice's regional visit.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-1",
+    "notes": "Indexed catalogue, not authenticated on-air wording; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I10-059",
     "event_date": "2007-01-19",
     "publication_date": "2007-01-19",
@@ -37,6 +50,32 @@
     "notes": "FNC item 918619; 20 seconds; abstract only; no playback.",
     "language": "English",
     "status": "Indexed catalog excerpt checked"
+  },
+  {
+    "id": "I552-002",
+    "event_date": "2007-01-19",
+    "publication_date": "2007-01-20",
+    "source": "Reuters / The Irish Times",
+    "kind": "Contemporary wire report",
+    "title": "Israel frees frozen taxes to bolster Abbas",
+    "summary": "Reuters reported the transfer of $100 million in withheld Palestinian tax receipts, citing Israeli officials; Hamas objected to conditions.",
+    "url": "https://www.irishtimes.com/news/israel-frees-frozen-taxes-to-bolster-abbas-1.1290872",
+    "notes": "Publication follows event; earmarking attributed to unnamed officials, not audited disbursement.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I552-003",
+    "event_date": "2007-01-19",
+    "publication_date": "2007-01-20",
+    "source": "The Washington Post",
+    "kind": "Contemporary reporting",
+    "title": "Israel Sends Promised $100 Million To Abbas",
+    "summary": "Scott Wilson reported the January 19 transfer under Olmert's December pledge, routed to accounts controlled by Abbas.",
+    "url": "https://www.washingtonpost.com/archive/politics/2007/01/20/israel-sends-promised-100-million-to-abbas/ce026095-0d37-44cd-ba87-dada3882336f/",
+    "notes": "Separate reporting; not bank records. Remaining balance is a reported estimate.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I313-003",
@@ -63,6 +102,32 @@
     "notes": "Vanderbilt indexed catalog label; not authenticated on-air wording. Playback not checked. ",
     "language": "English",
     "status": "Indexed catalog excerpt checked"
+  },
+  {
+    "id": "I552-004",
+    "event_date": "2007-01-31",
+    "publication_date": "2007-02-18",
+    "source": "UN OCHA",
+    "kind": "Contemporary monthly report",
+    "title": "The Humanitarian Monitor — January 2007",
+    "summary": "OCHA reported a $136 million January clearance revenue transfer, including $36 million for Jerusalem hospital bills, and the January 14 return of public employees to work. It also reported escalating factional violence and persistent access restrictions.",
+    "url": "https://www.ochaopt.org/sites/default/files/oPt_Humanitarian_Monitor_Jan_07.pdf",
+    "notes": "Event date is reporting-period end; catalogue publication February 18. PDF text pp. 1–2 checked; screenshot p. 2 failed. Not an audited account.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I552-005",
+    "event_date": "2007-02-01",
+    "publication_date": "2007-02-01",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Raids",
+    "summary": "Vanderbilt lists a Fox evening news segment about the conflict in Gaza.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-2",
+    "notes": "Indexed catalogue, not authenticated on-air wording; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "R108-001",
@@ -130,6 +195,19 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I552-006",
+    "event_date": "2007-02-07",
+    "publication_date": "2007-02-07",
+    "source": "Reuters / ReliefWeb via ecoi.net",
+    "kind": "Wire catalogue lead",
+    "title": "Palestinian rivals hold crisis talks in Mecca",
+    "summary": "A dated archive abstract identifies Saudi-hosted reconciliation talks between Abbas and Hamas.",
+    "url": "https://www.ecoi.net/en/document/1019201.html",
+    "notes": "Abstract and metadata only; original ReliefWeb dispatch not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I10-061",
     "event_date": "2007-02-08",
     "publication_date": "2007-02-09",
@@ -169,6 +247,19 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I552-007",
+    "event_date": "2007-02-08",
+    "publication_date": "2007-02-08",
+    "source": "WAFA",
+    "kind": "Arabic documentary reproduction",
+    "title": "نص اتفاق مكة للوفاق الوطني مكة المكرمة 8/2/2007",
+    "summary": "Arabic text records commitments to intra-Palestinian reconciliation, a unity cabinet, PLO reform and political pluralism.",
+    "url": "https://info.wafa.ps/pages/details/33375",
+    "notes": "Document date February 8; web upload date unknown, publication field denotes document date. Not the signed manuscript. English version already in archive.",
+    "language": "Arabic",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "R108-003",
     "event_date": "2007-02-08",
     "publication_date": "2007-02-08",
@@ -206,6 +297,32 @@
     "notes": "Publisher date checked; signed original not audited.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I552-008",
+    "event_date": "2007-02-09",
+    "publication_date": "2007-02-09",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Jerusalem Violence",
+    "summary": "Vanderbilt lists an ABC evening news segment concerning violence in Jerusalem.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-2",
+    "notes": "Indexed catalogue, not authenticated on-air wording; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I552-009",
+    "event_date": "2007-02-09",
+    "publication_date": "2007-02-09",
+    "source": "US State Department / Quartet",
+    "kind": "Official statement",
+    "title": "Quartet Statement on the Agreement to Form a Palestinian National Unity Government",
+    "summary": "The Quartet welcomed Saudi mediation but reaffirmed its conditions for support of a Palestinian government.",
+    "url": "https://2001-2009.state.gov/r/pa/prs/ps/2007/february/80368.htm",
+    "notes": "Official text, not evidence that the conditions were accepted or implemented.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "R108-006",
@@ -258,6 +375,32 @@
     "notes": "Published February 16; updated May 18, 2015. Contemporary analysis, not a record of summit outcome.",
     "language": "English (publisher text or translation)",
     "status": "Publisher page directly checked"
+  },
+  {
+    "id": "I552-010",
+    "event_date": "2007-02-18",
+    "publication_date": "2007-02-18",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Rice",
+    "summary": "Vanderbilt lists an NBC evening news segment concerning Rice and the Israeli–Palestinian conflict.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-2",
+    "notes": "Indexed catalogue, not authenticated on-air wording; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I552-011",
+    "event_date": "2007-02-18",
+    "publication_date": "2007-02-18",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Remarks With Palestinian President Mahmoud Abbas",
+    "summary": "Abbas and Rice discussed the next day's trilateral meeting and the Mecca agreement in Ramallah.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200687/",
+    "notes": "Abbas via interpreter; official transcript excerpt, audio not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I313-011",
@@ -1508,6 +1651,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I317-003",
+    "event_date": "2007-09-19",
+    "publication_date": "2007-09-19",
+    "source": "CBS News / AP",
+    "kind": "Contemporary reporting",
+    "title": "Rice: We Won’t Abandon \"Innocent\" In Gaza",
+    "summary": "Rice differentiated opposition to Hamas from support for Palestinian civilians after Israel announced additional restrictions.",
+    "url": "https://www.cbsnews.com/news/rice-we-wont-abandon-innocent-in-gaza/",
+    "notes": "CBS is supplementary, not one of the four principal networks; announced policy not proof of implementation.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
+  },
+  {
     "id": "R110-015",
     "event_date": "2007-09-19",
     "publication_date": "2007-09-19",
@@ -1532,19 +1688,6 @@
     "notes": "Legal position, not a judicial determination. Israeli decision already present as I10-071.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
-  },
-  {
-    "id": "I317-003",
-    "event_date": "2007-09-19",
-    "publication_date": "2007-09-19",
-    "source": "CBS News / AP",
-    "kind": "Contemporary reporting",
-    "title": "Rice: We Won’t Abandon \"Innocent\" In Gaza",
-    "summary": "Rice differentiated opposition to Hamas from support for Palestinian civilians after Israel announced additional restrictions.",
-    "url": "https://www.cbsnews.com/news/rice-we-wont-abandon-innocent-in-gaza/",
-    "notes": "CBS is supplementary, not one of the four principal networks; announced policy not proof of implementation.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed publisher text checked"
   },
   {
     "id": "R110-017",
@@ -1586,19 +1729,6 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
-    "id": "R110-019",
-    "event_date": "2007-09-24",
-    "publication_date": "2007-09-24",
-    "source": "White House",
-    "kind": "Official transcript",
-    "title": "President Bush Meets with President Abbas of the Palestinian Authority",
-    "summary": "Bush and Abbas publicly endorsed negotiations; Abbas described the proposed November meeting and bilateral teams.",
-    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/09/text/20070924-6.html",
-    "notes": "Abbas interpreted into English; public remarks not full private meeting minutes.",
-    "language": "English (publisher text or translation)",
-    "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
-  },
-  {
     "id": "I317-005",
     "event_date": "2007-09-24",
     "publication_date": "2007-09-24",
@@ -1610,6 +1740,19 @@
     "notes": "AHLC meeting report; estimates rather than audited individual transfers.",
     "language": "English (publisher text or translation)",
     "status": "Indexed institutional text checked"
+  },
+  {
+    "id": "R110-019",
+    "event_date": "2007-09-24",
+    "publication_date": "2007-09-24",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "President Bush Meets with President Abbas of the Palestinian Authority",
+    "summary": "Bush and Abbas publicly endorsed negotiations; Abbas described the proposed November meeting and bilateral teams.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/09/text/20070924-6.html",
+    "notes": "Abbas interpreted into English; public remarks not full private meeting minutes.",
+    "language": "English (publisher text or translation)",
+    "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
     "id": "R110-020",
@@ -1729,19 +1872,6 @@
     "status": "Indexed source text checked"
   },
   {
-    "id": "R111-002",
-    "event_date": "2007-10-26",
-    "publication_date": "2007-10",
-    "source": "UN DPR",
-    "kind": "Monthly media review",
-    "title": "Abbas–Olmert meeting before proposed peace conference",
-    "summary": "The digest reports efforts to narrow differences ahead of the US-sponsored conference.",
-    "url": "https://www.un.org/unispal/document/auto-insert-194978/",
-    "notes": "Event dated in review; original dispatch not retrieved.",
-    "language": "English (publisher text or translation)",
-    "status": "Secondary digest; indexed text checked"
-  },
-  {
     "id": "I317-013",
     "event_date": "2007-10-26",
     "publication_date": "2007-10-26",
@@ -1753,6 +1883,19 @@
     "notes": "Label only; precise conflict-specific content, original headline and playback require individual segment review.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue lead"
+  },
+  {
+    "id": "R111-002",
+    "event_date": "2007-10-26",
+    "publication_date": "2007-10",
+    "source": "UN DPR",
+    "kind": "Monthly media review",
+    "title": "Abbas–Olmert meeting before proposed peace conference",
+    "summary": "The digest reports efforts to narrow differences ahead of the US-sponsored conference.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194978/",
+    "notes": "Event dated in review; original dispatch not retrieved.",
+    "language": "English (publisher text or translation)",
+    "status": "Secondary digest; indexed text checked"
   },
   {
     "id": "R111-003",
@@ -2015,6 +2158,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "I318-006",
+    "event_date": "2007-11-27",
+    "publication_date": "2007-11-27",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Closing Remarks at the Annapolis Conference",
+    "summary": "Rice described planned follow-up negotiations and shared diplomatic objectives.",
+    "url": "https://2001-2009.state.gov/secretary/rm/2007/11/95755.htm",
+    "notes": "Separate speech from the already catalogued joint understanding. Recording not aligned.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official text checked"
+  },
+  {
     "id": "R111-013",
     "event_date": "2007-11-27",
     "publication_date": "2007-11-27",
@@ -2041,15 +2197,28 @@
     "status": "Publisher text checked"
   },
   {
-    "id": "I318-006",
-    "event_date": "2007-11-27",
-    "publication_date": "2007-11-27",
-    "source": "US State Department",
+    "id": "I318-007",
+    "event_date": "2007-11-28",
+    "publication_date": "2007-11-28",
+    "source": "White House",
     "kind": "Official transcript",
-    "title": "Closing Remarks at the Annapolis Conference",
-    "summary": "Rice described planned follow-up negotiations and shared diplomatic objectives.",
-    "url": "https://2001-2009.state.gov/secretary/rm/2007/11/95755.htm",
-    "notes": "Separate speech from the already catalogued joint understanding. Recording not aligned.",
+    "title": "President Bush Makes Remarks on Annapolis Conference",
+    "summary": "Bush described US facilitation following meetings with Abbas and Olmert.",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/11/20071128-11.html",
+    "notes": "Original release retrieved; legacy video/audio links not played.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text retrieved"
+  },
+  {
+    "id": "I318-008",
+    "event_date": "2007-11-28",
+    "publication_date": "2007-12-04",
+    "source": "US State Department",
+    "kind": "Official fact sheet",
+    "title": "Appointment of Special Envoy for Middle East Security",
+    "summary": "Rice appointed James Jones to work on Israeli-Palestinian and regional security issues.",
+    "url": "https://2001-2009.state.gov/r/pa/scp/97548.htm",
+    "notes": "Event date differs from later fact sheet; appointment does not establish results.",
     "language": "English (publisher text or translation)",
     "status": "Indexed official text checked"
   },
@@ -2078,32 +2247,6 @@
     "notes": "Item 4; indexed catalogue label only, not verified on-air headline. Direct index retrieval failed; playback pending.",
     "language": "English (publisher text or translation)",
     "status": "Indexed catalogue checked"
-  },
-  {
-    "id": "I318-007",
-    "event_date": "2007-11-28",
-    "publication_date": "2007-11-28",
-    "source": "White House",
-    "kind": "Official transcript",
-    "title": "President Bush Makes Remarks on Annapolis Conference",
-    "summary": "Bush described US facilitation following meetings with Abbas and Olmert.",
-    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/11/20071128-11.html",
-    "notes": "Original release retrieved; legacy video/audio links not played.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher text retrieved"
-  },
-  {
-    "id": "I318-008",
-    "event_date": "2007-11-28",
-    "publication_date": "2007-12-04",
-    "source": "US State Department",
-    "kind": "Official fact sheet",
-    "title": "Appointment of Special Envoy for Middle East Security",
-    "summary": "Rice appointed James Jones to work on Israeli-Palestinian and regional security issues.",
-    "url": "https://2001-2009.state.gov/r/pa/scp/97548.htm",
-    "notes": "Event date differs from later fact sheet; appointment does not establish results.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed official text checked"
   },
   {
     "id": "I318-009",
@@ -2158,19 +2301,6 @@
     "status": "Indexed report text checked"
   },
   {
-    "id": "R111-016",
-    "event_date": "2007-12-12",
-    "publication_date": "2007-12-21",
-    "source": "UN Security Council",
-    "kind": "Verbatim meeting record",
-    "title": "Mideast situation/Palestinian question – Pascoe briefing",
-    "summary": "Pascoe reported that the joint steering committee headed by Livni and Qureia began formal negotiations on December 12.",
-    "url": "https://www.un.org/unispal/document/auto-insert-181449/",
-    "notes": "Event date differs from later briefing. Steering committee meeting is not a peace treaty.",
-    "language": "English (publisher text or translation)",
-    "status": "Official meeting record checked"
-  },
-  {
     "id": "I318-012",
     "event_date": "2007-12-12",
     "publication_date": "2007-12-12",
@@ -2184,6 +2314,19 @@
     "status": "Publisher text retrieved"
   },
   {
+    "id": "R111-016",
+    "event_date": "2007-12-12",
+    "publication_date": "2007-12-21",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "Mideast situation/Palestinian question – Pascoe briefing",
+    "summary": "Pascoe reported that the joint steering committee headed by Livni and Qureia began formal negotiations on December 12.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181449/",
+    "notes": "Event date differs from later briefing. Steering committee meeting is not a peace treaty.",
+    "language": "English (publisher text or translation)",
+    "status": "Official meeting record checked"
+  },
+  {
     "id": "R111-017",
     "event_date": "2007-12-13",
     "publication_date": "2007-12-13",
@@ -2195,6 +2338,19 @@
     "notes": "Institutional assessment; underlying field data and necessity of individual restrictions not independently audited.",
     "language": "English (publisher text or translation)",
     "status": "Institutional text checked"
+  },
+  {
+    "id": "I318-013",
+    "event_date": "2007-12-17",
+    "publication_date": "2007-12-17",
+    "source": "European Commission / UN reproduction",
+    "kind": "Official press release",
+    "title": "European Commission co-chairs Palestinian Donors conference and announces €440 million pledge",
+    "summary": "Commission announced an intended 2008 contribution and a new aid mechanism.",
+    "url": "https://www.un.org/unispal/document/auto-insert-202585/",
+    "notes": "Pledge is not audited payment; planned mechanism not yet operational at announcement.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
   },
   {
     "id": "R111-018",
@@ -2234,19 +2390,6 @@
     "notes": "Catalogue December 18; December 21 Council briefing dates the meeting to December 17. Distinguish statement publication from meeting.",
     "language": "English (publisher text or translation)",
     "status": "Official press release and briefing checked"
-  },
-  {
-    "id": "I318-013",
-    "event_date": "2007-12-17",
-    "publication_date": "2007-12-17",
-    "source": "European Commission / UN reproduction",
-    "kind": "Official press release",
-    "title": "European Commission co-chairs Palestinian Donors conference and announces €440 million pledge",
-    "summary": "Commission announced an intended 2008 contribution and a new aid mechanism.",
-    "url": "https://www.un.org/unispal/document/auto-insert-202585/",
-    "notes": "Pledge is not audited payment; planned mechanism not yet operational at announcement.",
-    "language": "English (publisher text or translation)",
-    "status": "Indexed institutional text checked"
   },
   {
     "id": "R111-021",
