@@ -871,6 +871,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I554-001",
+    "event_date": "2007-05-08",
+    "publication_date": "2007-05-08",
+    "source": "UN OCHA",
+    "kind": "Map atlas catalogue",
+    "title": "Atlas: West Bank & Gaza Strip Closure Maps | April 2007",
+    "summary": "Atlas issued in May, documenting April access conditions and projected barrier routes.",
+    "url": "https://www.ochaopt.org/content/atlas-west-bank-gaza-strip-closure-maps-april-2007",
+    "notes": "Catalogue says 17 pages; linked PDF has 20 physical pages; map on PDF page 19.",
+    "language": "English (publisher text or translation)",
+    "status": "Opened catalogue and visually inspected map page"
+  },
+  {
     "id": "I315-001",
     "event_date": "2007-05-09",
     "publication_date": null,
@@ -923,6 +936,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I554-002",
+    "event_date": "2007-05-16",
+    "publication_date": "2007-05-16",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Strip: rising death toll – OCHA Situation Report (16 May 2007)",
+    "summary": "OCHA describes renewed factional conflict, failed truces and civilian disruption, alongside cross-border violence.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201510/",
+    "notes": "Agency reporting; underlying incident records not independently audited.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
+  },
+  {
     "id": "R109-003",
     "event_date": "2007-05-17",
     "publication_date": "2007-05-18",
@@ -934,6 +960,19 @@
     "notes": "Thursday event reported Friday; updated January 13, 2015.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I554-003",
+    "event_date": "2007-05-17",
+    "publication_date": "2007-05-17",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Strip: intra-Palestinian and Palestinian-Israeli violence – OCHA Situation Report (17 May 2007)",
+    "summary": "OCHA reports a partial easing of factional violence, continuing cross-border violence and restrictions at crossings.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207399/",
+    "notes": "Report describes restrictions at Karni requested by Palestinians; Erez remained open to some categories.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
   },
   {
     "id": "I315-004",
@@ -1131,6 +1170,32 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I554-004",
+    "event_date": "2007-06-14",
+    "publication_date": "2007-06-14",
+    "source": "Associated Press / Seattle Post-Intelligencer",
+    "kind": "Contemporary syndicated report",
+    "title": "Hamas militants take control of Gaza Strip",
+    "summary": "AP reports Hamas took control of Gaza and Abbas dismissed the unity cabinet.",
+    "url": "https://www.seattlepi.com/national/article/hamas-militants-take-control-of-gaza-strip-1240785.php",
+    "notes": "AP syndication, not independent corroboration of other AP versions.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "I554-005",
+    "event_date": "2007-06-14",
+    "publication_date": "2007-06-15",
+    "source": "Reuters / Times of Malta",
+    "kind": "Contemporary syndicated report",
+    "title": "Abbas declares state of emergency",
+    "summary": "Reuters reports the June 14 dismissal and declaration of emergency in its June 15 publication.",
+    "url": "https://timesofmalta.com/article/abbas-declares-state-of-emergency.14500",
+    "notes": "Separate event and publication dates. Attributions in dispatch remain claims.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
+  },
+  {
     "id": "I10-067",
     "event_date": "2007-06-15",
     "publication_date": "2007-06-15",
@@ -1248,6 +1313,32 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I554-006",
+    "event_date": "2007-06-17",
+    "publication_date": "2007-06-17",
+    "source": "Reuters / Ynet",
+    "kind": "Contemporary syndicated report",
+    "title": "Palestinian emergency cabinet sworn in",
+    "summary": "Reuters reports Abbas installed Fayyad’s cabinet and Hamas disputed its legitimacy.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3413880%2C00.html",
+    "notes": "Not a judicial ruling.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "I554-007",
+    "event_date": "2007-06-17",
+    "publication_date": "2007-06-18",
+    "source": "Russian Foreign Ministry / UN",
+    "kind": "Official statement",
+    "title": "Developments in the OPT, PA emergency cabinet – Russian Foreign Ministry statement",
+    "summary": "Russia supports the emergency government and acknowledges Hamas’s rejection.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200908/",
+    "notes": "June 18 statement describes June 17 cabinet. Official position, not independent legal adjudication.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official text checked"
+  },
+  {
     "id": "R109-012",
     "event_date": "2007-06-18",
     "publication_date": "2007-06-18",
@@ -1300,6 +1391,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I554-008",
+    "event_date": "2007-06-18",
+    "publication_date": "2007-06-19",
+    "source": "UK Foreign Office / UN",
+    "kind": "Official parliamentary response",
+    "title": "Situation in the Gaza Strip – UK Foreign Office reply to a House of Commons question",
+    "summary": "UK minister condemns abuses and emphasizes humanitarian access.",
+    "url": "https://www.un.org/unispal/document/auto-insert-203759/",
+    "notes": "June 18 parliamentary response, June 19 publication.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official text checked"
+  },
+  {
     "id": "I315-013",
     "event_date": "2007-06-20",
     "publication_date": "2007-06-20",
@@ -1324,6 +1428,19 @@
     "notes": "Contemporary humanitarian assessment; forecast not confirmed outcome.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I554-009",
+    "event_date": "2007-06-20",
+    "publication_date": "2007-06-20",
+    "source": "United Nations",
+    "kind": "Official briefing",
+    "title": "Noon briefing of 20 June 2007",
+    "summary": "UN supports the Abbas-appointed administration while describing Gaza and the West Bank as one Palestinian territory.",
+    "url": "https://www.un.org/sg/en/content/highlight/2007-06-20.html",
+    "notes": "Diplomatic position, not proof of effective control in both territories.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
   },
   {
     "id": "I10-069",
@@ -1389,6 +1506,32 @@
     "notes": "Announcement date confirmed; not proof of successful implementation.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I554-010",
+    "event_date": "2007-06-27",
+    "publication_date": "2007-06-27",
+    "source": "US State Department / UN",
+    "kind": "Official statement",
+    "title": "Statement of Secretary of State Rice welcoming Blair as Quartet Representative",
+    "summary": "Rice welcomes Blair’s new role in institution-building and economic development.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194457/",
+    "notes": "Official statement dated June 27; UN monthly bulletin dates appointment statement June 26, other official sources June 27.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed official text checked"
+  },
+  {
+    "id": "I554-011",
+    "event_date": "2007-06-30",
+    "publication_date": "",
+    "source": "UN OCHA",
+    "kind": "Monthly humanitarian report",
+    "title": "The Humanitarian Monitor occupied Palestinian territory No. 14, Jun 2007",
+    "summary": "OCHA describes the June factional violence, takeover and humanitarian impact.",
+    "url": "https://www.unocha.org/publications/report/israel/humanitarian-monitor-occupied-palestinian-territory-no-14-jun-2007",
+    "notes": "Event date is end of reporting period; exact publication day not established.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
   },
   {
     "id": "R110-001",
