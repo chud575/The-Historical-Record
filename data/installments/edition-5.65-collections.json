@@ -1,0 +1,104 @@
+{
+  "edition": "5.65",
+  "period": "January–February 2009: ceasefires, investigations and Israeli elections",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-582",
+        "title": "Gaza North damage assessment — UNOSAT Update 4",
+        "period": "January 2009 imagery; February 2009 assessment",
+        "created": "26 February 2009; satellite images January 6, 10, 16, 19",
+        "source": "UNITAR / UNOSAT; PALIS mirror",
+        "url": "https://palis-d.de/archive/pal/UNOSAT_DamageAssessmentOverview_GazaStrip_Feb2009_Highres.pdf",
+        "classification": "Contemporary thematic damage assessment; third-party archival PDF",
+        "summary": "Gaza North table identifies 523 likely destroyed buildings, 63 likely severely damaged buildings, 58 damaged greenhouses, 66 road craters and 256 field craters (966 total features).",
+        "uncertainty": "2 m reduced-resolution imagery may undercount damage. Screenshot failed; text table checked. Not a sovereignty or ownership map; cause, intent and legality cannot be inferred from damage symbols alone.",
+        "rights": "DigitalGlobe imagery copyright 2008; linked only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-881",
+        "title": "Ban Ki-moon urges cessation of violence",
+        "date": "2009-01-12",
+        "publication_date": "2009-01-12",
+        "source": "UN Secretary-General",
+        "url": "https://www.un.org/unispal/document/auto-insert-197339/",
+        "classification": "Institutional English transcript excerpt",
+        "quote": "To both sides, I say: Just stop, now.",
+        "language": "English transcript; delivery not played",
+        "summary": "Appeal addressed to both sides during the conflict.",
+        "uncertainty": "Transcript excerpt; audio and interpretation alignment unverified."
+      },
+      {
+        "id": "QUOTE-882",
+        "title": "Ban Ki-moon on protection of civilians",
+        "date": "2009-01-20",
+        "publication_date": "2009-01-20",
+        "source": "UN Secretary-General",
+        "url": "https://unispal.un.org/pdfs/B0FE4E2B1FEB0E8A85257545004F0F6F.pdf",
+        "classification": "Institutional unofficial transcript; public statement",
+        "quote": "We need to restore a basic respect for civilians.",
+        "language": "English transcript; original delivery not checked",
+        "summary": "Ban condemned both excessive Israeli force and rocket attacks into Israel, and called for investigation and accountability.",
+        "uncertainty": "PDF text retrieved; screenshot failed. Statement is not a judicial finding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-855",
+        "title": "Secretary-General Ban Ki-moon calls on Israel and Hamas to immediately stop fighting",
+        "date": "2009-01-12",
+        "publication_date": "2009-01-13",
+        "source": "United Nations official YouTube channel",
+        "url": "https://www.youtube.com/watch?v=BE_n-Eld9-Q",
+        "classification": "Institutional video catalogue checked",
+        "summary": "Official posting of remarks at first 2009 press conference; related transcript excerpt at https://www.un.org/unispal/document/auto-insert-197339/.",
+        "language": "English; actual tracks unverified",
+        "duration": "Unverified",
+        "rights": "Link only; item rights unverified",
+        "uncertainty": "Complete playback and whether clip is full conference unverified."
+      },
+      {
+        "id": "AV-856",
+        "title": "Secretary-General’s press conference in Gaza (unofficial transcript)",
+        "date": "2009-01-20",
+        "publication_date": "2009-01-20",
+        "source": "United Nations",
+        "url": "https://unispal.un.org/pdfs/B0FE4E2B1FEB0E8A85257545004F0F6F.pdf",
+        "classification": "Transcript-only audiovisual acquisition lead",
+        "summary": "Institutional reproduction of remarks during Gaza visit. Original recording not recovered.",
+        "language": "English transcript",
+        "duration": "Unverified",
+        "rights": "Link only; item rights unverified",
+        "uncertainty": "Screenshot failed; indexed text retrieved; no media playback or upload date verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1243",
+        "title": "Resolution 1860 and the separate January ceasefires",
+        "date": "2009-01-08",
+        "source": "UN Security Council; OCHA",
+        "url": "https://digitallibrary.un.org/record/645525",
+        "classification": "Primary resolution and contemporaneous implementation comparison",
+        "summary": "Resolution adopted 14–0–1 called for ceasefire, withdrawal, relief, preventing illicit arms trafficking and sustained reopening of crossings. Separate unilateral ceasefires followed January 18; OCHA reports withdrawal completed January 21. Resolution adoption is not a signed bilateral ceasefire.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-193527",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-195434 — humanitarian needs persisted after withdrawal.",
+        "uncertainty": "Resolution pages visually verified; compliance and legal responsibility require further incident-level evidence."
+      },
+      {
+        "id": "CASE-1244",
+        "title": "Israeli election plurality versus coalition mandate",
+        "date": "2009-02-10",
+        "source": "Israel Democracy Institute; IPU; Fox News/AP",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/elections/2009",
+        "classification": "Electoral result and constitutional process comparison",
+        "summary": "Kadima won 28 seats, Likud 27, Yisrael Beiteinu 15, Labor 13, Shas 11. No party had a majority. President Peres tasked Netanyahu with forming a government on February 20; his later coalition was endorsed March 31.",
+        "support": "https://data.ipu.org/election-summary/HTML/2155_09.htm",
+        "counterevidence": "https://www.foxnews.com/story/netanyahu-chosen-to-form-new-israeli-government — contemporary AP report establishes appointment to form a coalition rather than immediate assumption of office.",
+        "uncertainty": "Official election bulletin listed at https://www.gov.il/en/pages/election-committee-history; original Hebrew results scan not checked. IDI reports 64.8% turnout; IPU reports 65.2%; cast votes / registered voters = 64.72%."
+      }
+    ]
+  }
+}
