@@ -494,6 +494,19 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I553-001",
+    "event_date": "2007-03-12",
+    "publication_date": "2015-07-21",
+    "source": "AP Archive",
+    "kind": "Edited news footage catalogue",
+    "title": "Palestinian official says BBC TV reporter kidnapped in Gaza",
+    "summary": "AP catalogue records the abduction of Alan Johnston; early attribution based on unnamed officials, not a finding of perpetrator identity.",
+    "url": "https://www.youtube.com/watch?v=wJKMrpdyM8k",
+    "notes": "Catalogue only; no playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I314-002",
     "event_date": "2007-03-14",
     "publication_date": "2007-03-14",
@@ -520,6 +533,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I553-002",
+    "event_date": "2007-03-15",
+    "publication_date": "2007-03-15",
+    "source": "CBS News / AP",
+    "kind": "Contemporary article",
+    "title": "Palestinians Form Unity Government",
+    "summary": "Hamas and Fatah announced a coalition before the parliamentary confidence vote; Israel said its conditions were not met.",
+    "url": "https://www.cbsnews.com/news/palestinians-form-unity-government/",
+    "notes": "Distinguish announcement from inauguration.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "R108-012",
     "event_date": "2007-03-17",
     "publication_date": "2007-03-17",
@@ -544,6 +570,32 @@
     "notes": "Publisher identifies embedded video; playback untested.",
     "language": "English (publisher text or translation)",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I553-003",
+    "event_date": "2007-03-17",
+    "publication_date": "2007-03-17",
+    "source": "Palestinian Authority / UNISPAL",
+    "kind": "Translated primary document",
+    "title": "Programme of Palestinian Unity Government",
+    "summary": "Government platform sets out political priorities and positions on prior agreements and resistance.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194818/",
+    "notes": "JMCC English translation of Al-Ayyam Arabic publication; indexed text; original Arabic not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I553-004",
+    "event_date": "2007-03-17",
+    "publication_date": "2015-12-31",
+    "source": "WAFA",
+    "kind": "Archived contemporary report",
+    "title": "New Unity Government Sworn in",
+    "summary": "WAFA reports simultaneous ceremonies in Gaza and Ramallah following legislative approval.",
+    "url": "https://english.wafa.ps/Pages/Details/105387",
+    "notes": "Displayed archive date 2015-12-31; dateline March 17, 2007.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I314-003",
@@ -650,6 +702,97 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "I553-005",
+    "event_date": "2007-03-29",
+    "publication_date": "2007-05-03",
+    "source": "Saudi Arabia / UN",
+    "kind": "Official document transmission",
+    "title": "Activation of the Arab Peace Initiative — Summit resolution 368",
+    "summary": "Riyadh summit reaffirmed the 2002 initiative; letter transmitting resolutions dated May 3.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-179040",
+    "notes": "Event date from resolution; letter date not necessarily web publication date.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I553-006",
+    "event_date": "2007-03-31",
+    "publication_date": "2007-03-31",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Pelosi Visit",
+    "summary": "Vanderbilt lists an ABC evening news segment on Pelosi’s regional visit.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-3",
+    "notes": "Indexed catalogue label; on-air wording and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I553-007",
+    "event_date": "2007-04-01",
+    "publication_date": "2007-04-01",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Peace / Pelosi",
+    "summary": "Vanderbilt lists the segment on regional peace diplomacy.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-4",
+    "notes": "Indexed catalogue label; on-air wording and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I553-008",
+    "event_date": "2007-04-01",
+    "publication_date": "2007-04-01",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Pelosi Visit",
+    "summary": "Vanderbilt lists the NBC evening news segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-4",
+    "notes": "Indexed catalogue label; on-air wording and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I553-009",
+    "event_date": "2007-04-03",
+    "publication_date": "2007-04-03",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Syria / Pelosi Visit / A Discussion",
+    "summary": "Vanderbilt lists a discussion of Pelosi’s regional diplomacy.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-4",
+    "notes": "Indexed catalogue label; on-air wording and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I553-010",
+    "event_date": "2007-04-05",
+    "publication_date": "2007-04-05",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Pelosi Visit / Saudi Arabia",
+    "summary": "Vanderbilt lists the Fox evening news segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-4",
+    "notes": "Indexed catalogue label; on-air wording and playback unverified.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I553-011",
+    "event_date": "2007-04-12",
+    "publication_date": "2007-04-12",
+    "source": "Association for International Broadcasting",
+    "kind": "Contemporary announcement",
+    "title": "Unprecedented co-operation among news networks",
+    "summary": "AIB announces a joint programme on the abduction of Alan Johnston; CNN contributed material.",
+    "url": "https://aib.org.uk/unprecedented-co-operation-among-news-networks/",
+    "notes": "Planned duration 30 minutes; UN monthly review reports 25 minutes; full recording unlocated.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I314-008",
     "event_date": "2007-04-15",
     "publication_date": "2007-04-30",
@@ -687,6 +830,19 @@
     "notes": "Meeting April 16–18; closing date used, exact vote date not established; not independent sovereignty or ownership judgment.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked"
+  },
+  {
+    "id": "I553-012",
+    "event_date": "2007-04-25",
+    "publication_date": "2007-05-14",
+    "source": "United Kingdom / UN",
+    "kind": "Official diplomatic retrospective",
+    "title": "Security Council - Work assessment under United Kingdom presidency (April 2007) - Letter from the United Kingdom (excerpts)",
+    "summary": "British assessment records discussion of the revived Arab initiative and deteriorating security.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-177651",
+    "notes": "Letter published May 14; event April 25.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text or official metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I314-011",
