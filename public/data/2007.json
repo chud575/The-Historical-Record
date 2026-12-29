@@ -2054,6 +2054,19 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I556-001",
+    "event_date": "2007-09-04",
+    "publication_date": "2007-09-30",
+    "source": "UN DPR / AP",
+    "kind": "Media monitoring digest",
+    "title": "Bil’in barrier route ruling reported",
+    "summary": "The UN monthly digest attributes to AP the Israeli Supreme Court order to revise the barrier route near Bil’in.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-198967",
+    "notes": "Event date differs from digest date; original AP dispatch and court decision not recovered.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
+  },
+  {
     "id": "I317-002",
     "event_date": "2007-09-05",
     "publication_date": "2007-09-30",
@@ -2078,6 +2091,19 @@
     "notes": "Secondary report; corroborated by Quartet September 23 statement.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I556-002",
+    "event_date": "2007-09-10",
+    "publication_date": "2007-09-10",
+    "source": "UN OCHA",
+    "kind": "Humanitarian fact sheet",
+    "title": "Increasing needs, decreasing access — West Bank humanitarian access (Hebrew edition; translated title)",
+    "summary": "Describes planned changes to humanitarian freight crossings and staff access; includes a September access map.",
+    "url": "https://www.ochaopt.org/sites/default/files/Fact-sheet-10Sept07_Hebrew.pdf",
+    "notes": "Hebrew PDF text checked; screenshot failed; proposed changes are not implementation evidence.",
+    "language": "Hebrew",
+    "status": "Indexed source text or catalogue checked"
   },
   {
     "id": "I10-071",
@@ -2132,6 +2158,32 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
+    "id": "I556-003",
+    "event_date": "2007-09-19",
+    "publication_date": "2007-09-19",
+    "source": "Reuters / Oneindia",
+    "kind": "Syndicated news article",
+    "title": "Israel declares Gaza 'enemy entity' as Rice visits",
+    "summary": "Reports cabinet decision to restrict imports and utilities in response to rocket attacks, and diplomatic reactions.",
+    "url": "https://www.oneindia.com/2007/09/19/israel-declares-gaza-enemy-entity-as-rice-visits-1190214336.html",
+    "notes": "Publisher display and dateline match; proposed measures not immediate cutoff.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
+  },
+  {
+    "id": "I556-004",
+    "event_date": "2007-09-19",
+    "publication_date": "2007-09-20",
+    "source": "The Washington Post",
+    "kind": "Publisher news article",
+    "title": "Israeli Panel Declares Gaza a 'Hostile Entity'",
+    "summary": "Scott Wilson reports Israeli cabinet decision and implications for civilians and US diplomacy.",
+    "url": "https://www.washingtonpost.com/archive/national/2007/09/20/israeli-panel-declares-gaza-a-hostile-entity/00bf21b6-dce0-4b1b-aea2-da145b71996a/",
+    "notes": "Publisher date differs from event date; predicted consequences are not documented implementation.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
+  },
+  {
     "id": "R110-017",
     "event_date": "2007-09-20",
     "publication_date": "2007-09-20",
@@ -2171,6 +2223,32 @@
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
   },
   {
+    "id": "I556-005",
+    "event_date": "2007-09-23",
+    "publication_date": "2007-09-23",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israeli Raid",
+    "summary": "Vanderbilt index lists a Fox evening news segment on an Israeli raid.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2007-9",
+    "notes": "Indexed catalogue excerpt only; direct retrieval failed. No on-air headline or playback verified; archive guide describes Fox segmentation gaps.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
+  },
+  {
+    "id": "I556-006",
+    "event_date": "2007-09-23",
+    "publication_date": "2007-09-23",
+    "source": "Quartet / United Nations",
+    "kind": "Official statement",
+    "title": "Quartet principals meeting, statement (23 Sept 2007) - Press release",
+    "summary": "Supports bilateral talks, Road Map commitments and humanitarian services in Gaza; expresses concern about rocket fire and restrictions on expression.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-206493",
+    "notes": "Official diplomatic position, not evidence that obligations were fulfilled.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
+  },
+  {
     "id": "I317-005",
     "event_date": "2007-09-24",
     "publication_date": "2007-09-24",
@@ -2195,6 +2273,19 @@
     "notes": "Abbas interpreted into English; public remarks not full private meeting minutes.",
     "language": "English (publisher text or translation)",
     "status": "Institutional or publisher text retrieved; underlying claims not independently audited"
+  },
+  {
+    "id": "I556-007",
+    "event_date": "2007-09-28",
+    "publication_date": "2007-09-28",
+    "source": "UN General Assembly",
+    "kind": "Verbatim record excerpt",
+    "title": "Middle East situation – GA general debate, PA President Abbas statement – Verbatim record (excerpts)",
+    "summary": "Official record A/62/PV.10 identifies Abbas’s address to the General Assembly.",
+    "url": "https://www.un.org/unispal/document/auto-insert-189898/",
+    "notes": "Indexed institutional excerpt and archive metadata; direct opening failed; original Arabic delivery unverified.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
   },
   {
     "id": "R110-020",
@@ -2223,6 +2314,19 @@
     "status": "Indexed source text checked"
   },
   {
+    "id": "I556-008",
+    "event_date": "2007-10-01",
+    "publication_date": "2007-10-01",
+    "source": "UN General Assembly",
+    "kind": "Verbatim record excerpt",
+    "title": "Middle East situation – GA general debate, Israel’s FM Livni statement – Verbatim record (excerpts)",
+    "summary": "Official record identifies Livni’s General Assembly address; opening refers to Jewish religious and historical tradition.",
+    "url": "https://www.un.org/unispal/document/auto-insert-181427/",
+    "notes": "Indexed excerpt only; direct opening failed; rhetorical historical account not archaeological proof.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
+  },
+  {
     "id": "R111-001",
     "event_date": "2007-10-03",
     "publication_date": "2007-10",
@@ -2247,6 +2351,19 @@
     "notes": "Report date is not necessarily issuance date; original orders and ownership registers not checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked"
+  },
+  {
+    "id": "I556-009",
+    "event_date": "2007-10-09",
+    "publication_date": "2007-10-11",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Humanitarian Situation Report | 09 October 2007",
+    "summary": "Reports decreased goods entry and medical referrals since September 19, alongside higher food prices.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-situation-report-09-october-2007",
+    "notes": "Report date and catalogue publication date distinguished; not a full daily audit.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
   },
   {
     "id": "I317-008",
@@ -2353,6 +2470,19 @@
     "status": "Institutional text checked"
   },
   {
+    "id": "I556-010",
+    "event_date": "2007-10-28",
+    "publication_date": "2007-10-28",
+    "source": "Reuters / Ynet",
+    "kind": "Syndicated news article",
+    "title": "Report: Israel reduces fuel supplies to Gaza",
+    "summary": "Palestinian official reported reductions; Israel initially denied implementation.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3464869%2C00.html",
+    "notes": "Contemporary competing claims; later OCHA report confirms fuel restrictions started October 28.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
+  },
+  {
     "id": "I317-014",
     "event_date": "2007-10-29",
     "publication_date": "2007-10-29",
@@ -2377,6 +2507,19 @@
     "notes": "Declaration does not determine the legality of each measure.",
     "language": "English (publisher text or translation)",
     "status": "Indexed institutional text checked"
+  },
+  {
+    "id": "I556-011",
+    "event_date": "2007-10-31",
+    "publication_date": "2007-11-06",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Gaza Humanitarian Situation Report | 01-31 October 2007",
+    "summary": "Reports average 74 incoming truckloads per day in October compared with 253 in April, and crossing restrictions.",
+    "url": "https://www.ochaopt.org/content/gaza-humanitarian-situation-report-01-31-october-2007",
+    "notes": "Reporting period end vs catalogue date; related UN reproduction already indexed, not independent corroboration.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked"
   },
   {
     "id": "I318-001",
