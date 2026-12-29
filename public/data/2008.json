@@ -2262,6 +2262,32 @@
     "status": "Indexed publisher headline and date checked"
   },
   {
+    "id": "I563-008",
+    "event_date": "2008-11-05",
+    "publication_date": "2008-11-05",
+    "source": "Amnesty International",
+    "kind": "Contemporary institutional statement",
+    "title": "Gaza ceasefire at risk",
+    "summary": "Amnesty warned of renewed harm to civilians after the November 4 Israeli incursion and Palestinian rocket fire.",
+    "url": "https://www.amnesty.org/en/latest/news/2008/11/gaza-ceasefire-risk-20081105/",
+    "notes": "Advocacy statement; no independent legal adjudication.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I563-009",
+    "event_date": "2008-11-05",
+    "publication_date": "2008-11-05",
+    "source": "The Guardian",
+    "kind": "News article",
+    "title": "Gaza truce broken as Israeli raid kills six Hamas gunmen",
+    "summary": "Contemporary reporting describes renewed violence and indications that both parties initially sought to restore calm.",
+    "url": "https://www.theguardian.com/world/2008/nov/05/israelandthepalestinians",
+    "notes": "Headline is publisher wording; event began November 4.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
     "id": "R115-004",
     "event_date": "2008-11-07",
     "publication_date": "2008-11-07",
@@ -2312,6 +2338,19 @@
     "notes": "Indexed excerpt; direct retrieval failed.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source or institutional text; claims attributed"
+  },
+  {
+    "id": "I563-010",
+    "event_date": "2008-11-11",
+    "publication_date": "2008-11",
+    "source": "UN OCHA",
+    "kind": "Weekly report",
+    "title": "OPT: Protection of civilians - OCHA Weekly report (5-11 Nov 2008)",
+    "summary": "OCHA records closure-related disruption of electricity and humanitarian supply.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207397",
+    "notes": "Date is reporting period end; exact release day unverified; direct page failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
   },
   {
     "id": "I324-003",
@@ -2457,6 +2496,19 @@
     "status": "Indexed source text; original recording or underlying records not checked"
   },
   {
+    "id": "I563-011",
+    "event_date": "2008-12-16",
+    "publication_date": "2008-12-16",
+    "source": "UN Security Council",
+    "kind": "Verbatim meeting record",
+    "title": "Mideast situation/Palestinian question – SecCo ministerial meeting, adoption of resolution 1850 (2008)- Verbatim record",
+    "summary": "Meeting 6045 documents adoption of resolution 1850 and diplomatic statements.",
+    "url": "https://www.un.org/unispal/document/auto-insert-185944/",
+    "notes": "Distinct from the resolution itself; direct access to alternate mirror failed.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed institutional text checked"
+  },
+  {
     "id": "I324-011",
     "event_date": "2008-12-17",
     "publication_date": "2008-12-17",
@@ -2494,6 +2546,32 @@
     "notes": "Includes updates through December 18; exact publication date not established.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I563-012",
+    "event_date": "2008-12-18",
+    "publication_date": "2008-12-18",
+    "source": "UN Secretary-General",
+    "kind": "Institutional briefing",
+    "title": "Noon briefing of 18 December 2008",
+    "summary": "UN reports Serry condemned rocket attacks and urged attention to settlement expansion; UNRWA suspended food distribution.",
+    "url": "https://www.un.org/sg/en/content/highlight/2008-12-18.html",
+    "notes": "Institutional account of statements, not audiovisual playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed source text checked"
+  },
+  {
+    "id": "I563-013",
+    "event_date": "2008-12-18",
+    "publication_date": "2008-12-18",
+    "source": "The Guardian",
+    "kind": "News article",
+    "title": "Hamas ends Israel truce early",
+    "summary": "Reports Hamas declared the truce finished before the scheduled expiry, citing Israeli noncompliance.",
+    "url": "https://www.theguardian.com/world/2008/dec/18/hamas-israel-truce-end",
+    "notes": "Attributed claims; distinguish declaration from scheduled expiry December 19.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
   },
   {
     "id": "R115-009",
@@ -2546,6 +2624,19 @@
     "notes": "Catalogue label, not authenticated on-air headline; playback untested.",
     "language": "English (publisher text or translation)",
     "status": "Indexed broadcast catalogue; playback unverified"
+  },
+  {
+    "id": "I563-014",
+    "event_date": "2008-12-26",
+    "publication_date": "2008-12-27",
+    "source": "AFP / Australian Broadcasting Corporation",
+    "kind": "News article",
+    "title": "Gaza braces for Israeli offensive",
+    "summary": "Reports ongoing civilian hardship and warnings of escalation before the offensive.",
+    "url": "https://www.abc.net.au/news/2008-12-27/gaza-braces-for-israeli-offensive/250522",
+    "notes": "Australian ABC, not US ABC; Australian publication date.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed publisher text checked"
   },
   {
     "id": "I11-014",
@@ -2756,6 +2847,19 @@
     "status": "Indexed publisher headline and date checked"
   },
   {
+    "id": "I563-007",
+    "event_date": "2008-12-29",
+    "publication_date": "2008-12-30",
+    "source": "Fox News",
+    "kind": "Rush transcript",
+    "title": "Former U.N. Ambassador John Bolton Gauges Global Impact of Gaza Crisis",
+    "summary": "Bolton discussed the Israeli campaign and its political objectives in an interview.",
+    "url": "https://www.foxnews.com/story/former-u-n-ambassador-john-bolton-gauges-global-impact-of-gaza-crisis.amp",
+    "notes": "Hannity & Colmes; updated 2015-01-13. Analysis, not independent evidence of motives.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher indexed transcript checked"
+  },
+  {
     "id": "R115-016",
     "event_date": "2008-12-30",
     "publication_date": "2008-12-30",
@@ -2780,6 +2884,58 @@
     "notes": "Statement, not evidence of implementation.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text; original recording or underlying records not checked"
+  },
+  {
+    "id": "I563-001",
+    "event_date": "2008-12-30",
+    "publication_date": "2008-12-30",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Violence",
+    "summary": "Vanderbilt evening broadcast index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-12",
+    "notes": "Search-index excerpt checked; direct monthly index failed. Label is not an authenticated on-air headline; playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I563-002",
+    "event_date": "2008-12-30",
+    "publication_date": "2008-12-30",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Violence",
+    "summary": "Vanderbilt evening broadcast index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-12",
+    "notes": "Search-index excerpt checked; direct monthly index failed. Label is not an authenticated on-air headline; playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I563-003",
+    "event_date": "2008-12-30",
+    "publication_date": "2008-12-30",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Violence / Boat Ramming",
+    "summary": "Vanderbilt evening broadcast index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-12",
+    "notes": "Search-index excerpt checked; direct monthly index failed. Label is not an authenticated on-air headline; playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I563-004",
+    "event_date": "2008-12-30",
+    "publication_date": "2008-12-30",
+    "source": "CNN",
+    "kind": "Broadcast catalogue label",
+    "title": "Obama / Middle East / A Discussion",
+    "summary": "Vanderbilt evening broadcast index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-12",
+    "notes": "Search-index excerpt checked; direct monthly index failed. Label is not an authenticated on-air headline; playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
   },
   {
     "id": "I11-026",
@@ -2819,5 +2975,31 @@
     "notes": "Catalogue duration 2h 2m; media playback and upload date unverified.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source or institutional text; claims attributed"
+  },
+  {
+    "id": "I563-005",
+    "event_date": "2008-12-31",
+    "publication_date": "2008-12-31",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Violence",
+    "summary": "Vanderbilt evening broadcast index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-12",
+    "notes": "Search-index excerpt checked; direct monthly index failed. Label is not an authenticated on-air headline; playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
+  },
+  {
+    "id": "I563-006",
+    "event_date": "2008-12-31",
+    "publication_date": "2008-12-31",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Violence",
+    "summary": "Vanderbilt evening broadcast index lists this segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-12",
+    "notes": "Search-index excerpt checked; direct monthly index failed. Label is not an authenticated on-air headline; playback unavailable.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue checked; playback pending"
   }
 ]
