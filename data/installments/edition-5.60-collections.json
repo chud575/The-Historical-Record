@@ -1,0 +1,101 @@
+{
+  "edition": "5.60",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-577",
+        "title": "West Bank Closure — Hebron, April 2008",
+        "period": "April 2008",
+        "created": "April 2008; UN catalogue April 30",
+        "source": "UN OCHA",
+        "url": "https://www.un.org/unispal/document/auto-insert-207736/",
+        "classification": "Contemporary thematic map; catalogue and indexed PDF page checked",
+        "summary": "Printed page 12 (PDF page 15) lists 227 obstacles in Hebron governorate, excluding 89 additional Old City H2 obstacles reported for April 2007. Map differentiates roads, barriers, settlements, restricted areas and the Green Line.",
+        "uncertainty": "PDF direct retrieval and screenshot failed. Different observation dates and geographic scopes; do not sum as a contemporaneous total or infer ownership or sovereignty.",
+        "rights": "Map marked free of charge, not for sale; linked only; reuse permissions unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-871",
+        "title": "Jimmy Carter — account of Hamas private discussions",
+        "date": "2008-04-21",
+        "source": "AP Archive / Carter Center",
+        "url": "https://www.youtube.com/watch?v=p7cCvNiOc9Q",
+        "classification": "Attributed English soundbite in archive shotlist; nested attribution, private exchange unverified",
+        "quote": "if approved by Palestinians",
+        "language": "English; underlying dialogue language and exact words unverified",
+        "summary": "Carter reported conditional acceptance of a state within the 1967 lines and a negotiated agreement subject to Palestinian approval.",
+        "uncertainty": "Carter’s account is not a recording of Hamas leaders. CRS records Mashaal’s subsequent explicit nonrecognition clarification. https://www.everycrsreport.com/files/20080606_RL33530_444a3e296b4ba92da54a08eade79316244760d26.html"
+      },
+      {
+        "id": "QUOTE-872",
+        "title": "Filippo Grandi — UNRWA logistical uncertainty",
+        "date": "2008-04-24",
+        "source": "UN Radio / UNRWA",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-203086",
+        "classification": "Institutional transcript excerpt; attributed firsthand administrative testimony",
+        "quote": "it is unthinkable to continue to do so in a situation of logistical uncertainty",
+        "language": "English transcript; original audio language unconfirmed",
+        "summary": "Grandi discusses the strain on aid operations due to uncertain fuel supply.",
+        "uncertainty": "Audio not played; excerpt is not a full transcript. Agency report corroborates disruption, not every claim."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-845",
+        "title": "Carter: Peace process has regressed (AP story 562033)",
+        "date": "2008-04-21",
+        "publication_date": "2015-07-21 upload",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=p7cCvNiOc9Q",
+        "classification": "Archive catalogue and shotlist checked; edited news footage",
+        "summary": "Carter publicly describes his private meetings and argues for diplomatic engagement.",
+        "language": "English soundbites",
+        "duration": "Unverified",
+        "rights": "AP licensing applies; link only.",
+        "uncertainty": "No full playback or private meeting recording recovered."
+      },
+      {
+        "id": "AV-846",
+        "title": "Fuel crisis in Gaza forces suspension of UN food aid delivery",
+        "date": "2008-04-24",
+        "publication_date": "2008-04-24 catalogue",
+        "source": "UN Radio / UNRWA / DPI",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-203086",
+        "classification": "Institutional audio feed acquisition lead; excerpt checked",
+        "summary": "Interview excerpt from Filippo Grandi and report on food distribution suspension.",
+        "language": "English text; audio language unverified",
+        "duration": "Unverified",
+        "rights": "UN terms; link only.",
+        "uncertainty": "Legacy feed playback, complete recording, upload date and rights unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1233",
+        "title": "Carter diplomacy: conditional acceptance versus recognition — supplement to CASE-080",
+        "date": "2008-04-21",
+        "source": "Carter Center / AP / Congressional Research Service",
+        "url": "https://www.cartercenter.org/publication/middle_east_2008/",
+        "classification": "Comparative documentary assessment; enriches existing case",
+        "summary": "Carter reported willingness to accept a referendum-approved agreement; his own report acknowledges Hamas had not accepted Israel’s peaceful existence, renounced violence or accepted prior agreements. CRS records Mashaal’s public clarification that recognition was excluded.",
+        "support": "https://www.youtube.com/watch?v=p7cCvNiOc9Q | https://www.everycrsreport.com/files/20080606_RL33530_444a3e296b4ba92da54a08eade79316244760d26.html",
+        "counterevidence": "Conditional accommodation and a long truce are meaningful diplomatic signals, but not equivalent to recognition or permanent peace.",
+        "uncertainty": "Private dialogue and complete original-language clarification remain unverified; no collective attribution to Palestinians."
+      },
+      {
+        "id": "CASE-1234",
+        "title": "April 2008 Gaza fuel crisis: restrictions, attacks, distribution and humanitarian impact",
+        "date": "2008-04-24",
+        "source": "UN OCHA / UNRWA / Reuters",
+        "url": "https://www.un.org/unispal/document/auto-insert-208703/",
+        "classification": "Comparative causal and humanitarian assessment",
+        "summary": "OCHA identifies Israeli restrictions since October 2007, suspension after the April 9 attack on the fuel terminal, and a distributors’ strike as contributing factors. UNRWA suspended food distribution; OCHA documents resumption April 29.",
+        "support": "https://www.un.org/unispal/document/auto-insert-195999/ | https://www.un.org/unispal/document/auto-insert-208613/ | https://www.independent.co.uk/news/world/middle-east/emergency-supplies-to-fuel-un-aid-efforts-in-gaza-815013.html",
+        "counterevidence": "Israel cited security concerns; Reuters reports an Israeli official accused Hamas of obstructing fuel distribution, an attributed allegation. Distributors described a protest against Israeli cuts.",
+        "uncertainty": "No audited fuel inventories or definitive allocation of causal responsibility. April 24 announcement versus April 25–29 actual service interruption must be distinguished."
+      }
+    ]
+  }
+}
