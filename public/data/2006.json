@@ -715,6 +715,32 @@
     "status": "Indexed source text checked; direct retrieval not established"
   },
   {
+    "id": "I547-001",
+    "event_date": "2006-03-09",
+    "publication_date": "2006-03-09",
+    "source": "The Independent",
+    "kind": "News article",
+    "title": "Olmert to redraw Israel's borders 'within four years'",
+    "summary": "Olmert proposed further West Bank withdrawals while retaining major settlement areas and advancing a contested expansion near Jerusalem.",
+    "url": "https://www.the-independent.com/news/world/middle-east/olmert-to-redraw-israel-s-borders-within-four-years-6107057.html",
+    "notes": "Report on interviews; proposed policy, not an implemented border.",
+    "language": "English",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I547-002",
+    "event_date": "2006-03-09",
+    "publication_date": "2015-07-30",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "Karni crossing reopens; PA on reports that Isr to resume settlement building",
+    "summary": "Palestinian spokesman Nabil Abu Rdeneh called for negotiations in response to Olmert’s border proposals. The archive also documents the crossing reopening.",
+    "url": "https://www.youtube.com/watch?v=m5_1lGUp10U",
+    "notes": "Historical footage; upload date differs from event date. No playback.",
+    "language": "English",
+    "status": "Catalogue checked; acquisition lead"
+  },
+  {
     "id": "I308-001",
     "event_date": "2006-03-13",
     "publication_date": "2006-03-13",
@@ -739,6 +765,19 @@
     "notes": "Catalogue description, not verified on-air headline or transcript.",
     "language": "English",
     "status": "Indexed source text checked; direct page and original snapshot not established"
+  },
+  {
+    "id": "I547-003",
+    "event_date": "2006-03-27",
+    "publication_date": "2006-03-27",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Elections",
+    "summary": "Fox evening-news catalogue lists election coverage on the eve of voting.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-3",
+    "notes": "Vanderbilt indexed rundown, not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
   },
   {
     "id": "R104-017",
@@ -806,6 +845,19 @@
     "status": "Indexed results checked"
   },
   {
+    "id": "I547-004",
+    "event_date": "2006-03-28",
+    "publication_date": "2006-03-29",
+    "source": "Arab News",
+    "kind": "News article",
+    "title": "Parliament Approves Haniyeh Cabinet",
+    "summary": "The Palestinian legislature approved Haniyeh’s cabinet by 71 votes to 36 with two abstentions, according to the report.",
+    "url": "https://www.arabnews.com/archive/282483",
+    "notes": "Original legislative roll call not checked; distinguish vote of confidence from swearing-in on March 29.",
+    "language": "English",
+    "status": "Publisher or institutional text checked"
+  },
+  {
     "id": "I308-003",
     "event_date": "2006-03-29",
     "publication_date": "2006-03-29",
@@ -843,6 +895,19 @@
     "notes": "Annual report; not a contemporaneous March publication. March 30 Quartet statement corroborates government programme approval March 28.",
     "language": "English",
     "status": "Indexed institutional report checked"
+  },
+  {
+    "id": "I547-005",
+    "event_date": "2006-03-29",
+    "publication_date": "2006-03-29",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Gaza Strip: Situation Report (29 March 2006)",
+    "summary": "OCHA reported 46 closure days at Karni in 2006 through March 29, citing Israeli security explanations, and described partial restoration of imports and exports.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-198269",
+    "notes": "Closure calculation uses reporting methodology; not calendar-day percentage recalculated independently.",
+    "language": "English",
+    "status": "Publisher or institutional text checked"
   },
   {
     "id": "I10-049",
@@ -884,6 +949,32 @@
     "status": "Indexed source text checked; direct page and original snapshot not established"
   },
   {
+    "id": "I547-006",
+    "event_date": "2006-04-05",
+    "publication_date": "2006-04-05",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Hamas: Palestinian Government Is Broke",
+    "summary": "Haniyeh reported serious cash constraints affecting the government payroll.",
+    "url": "https://www.cbsnews.com/news/hamas-palestinian-government-is-broke/",
+    "notes": "Attributed official claim; audited treasury balances unavailable.",
+    "language": "English",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I547-007",
+    "event_date": "2006-04-06",
+    "publication_date": "2015-07-30",
+    "source": "AP Archive",
+    "kind": "Video catalogue",
+    "title": "AP interview with Palestinian PM Haniyeh",
+    "summary": "AP interviewed Haniyeh about Olmert’s proposed borders and recognition of Israel. His answer emphasized Palestinian rights and access but did not explicitly accept recognition.",
+    "url": "https://www.youtube.com/watch?v=QQXdWHA_2Sc",
+    "notes": "Arabic soundbites with English catalogue translation; full playback not checked.",
+    "language": "English and Arabic",
+    "status": "Catalogue checked; acquisition lead"
+  },
+  {
     "id": "I308-007",
     "event_date": "2006-04-07",
     "publication_date": "2006-04-07",
@@ -897,6 +988,45 @@
     "status": "Indexed source text checked; direct page and original snapshot not established"
   },
   {
+    "id": "I547-008",
+    "event_date": "2006-04-07",
+    "publication_date": "2006-04-07",
+    "source": "EUobserver",
+    "kind": "News article",
+    "title": "EU freezes aid to Hamas-led Palestinian Authority",
+    "summary": "European Commission paused aid to or through the PA pending member-state consideration.",
+    "url": "https://euobserver.com/31119/eu-freezes-aid-to-hamas-led-palestinian-authority/",
+    "notes": "Distinct from April 10 Council endorsement; article excerpt only.",
+    "language": "English",
+    "status": "Indexed publisher excerpt checked"
+  },
+  {
+    "id": "I547-009",
+    "event_date": "2006-04-08",
+    "publication_date": "2006-04-08",
+    "source": "Reuters / Al Jazeera",
+    "kind": "News article",
+    "title": "Haniya stands firm in face of aid cuts",
+    "summary": "Reuters reported Haniyeh rejecting pressure to make concessions following the suspension of direct government aid.",
+    "url": "https://www.aljazeera.com/news/2006/4/8/haniya-stands-firm-in-face-of-aid-cuts",
+    "notes": "Syndicated Reuters; attributed political position, not independent fiscal audit.",
+    "language": "English",
+    "status": "Publisher or institutional text checked"
+  },
+  {
+    "id": "I547-010",
+    "event_date": "2006-04-09",
+    "publication_date": "2006-04-09",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "Israel / Sharon Health / Palestinian Government",
+    "summary": "Fox evening-news index lists a segment covering Sharon’s health and the Palestinian government.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2006-4",
+    "notes": "Vanderbilt indexed rundown, not an authenticated on-air headline.",
+    "language": "English",
+    "status": "Indexed catalogue excerpt checked; acquisition lead"
+  },
+  {
     "id": "I308-008",
     "event_date": "2006-04-10",
     "publication_date": "2006-04-10–11",
@@ -908,6 +1038,19 @@
     "notes": "Two-day meeting; indexed to opening date. Original EU document and implementation records outstanding.",
     "language": "English",
     "status": "Indexed source text checked; direct page and original snapshot not established"
+  },
+  {
+    "id": "I547-011",
+    "event_date": "2006-04-12",
+    "publication_date": "2006-04-12",
+    "source": "UN OCHA",
+    "kind": "Access report",
+    "title": "Gaza Strip: March access report (12 April 2006) - Closure at Karni closing - OCHA report",
+    "summary": "OCHA reported 53 closure days at Karni through April 12 and attributed Israeli authorities’ stated justification to security concerns; the agency also documented depleted food buffers.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-201996",
+    "notes": "Report covers March with April updates; denominator excludes certain weekend days. Separate from April monthly access report.",
+    "language": "English",
+    "status": "Publisher or institutional text checked"
   },
   {
     "id": "I308-009",
