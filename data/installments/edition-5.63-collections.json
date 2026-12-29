@@ -1,0 +1,103 @@
+{
+  "edition": "5.63",
+  "period": "September–October 2008: Olmert proposal, conflicting maps and Israeli political transition",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-580",
+        "title": "Palestinian swap map and Israeli negotiating positions — INSS Figure 7 and Figure 12",
+        "period": "2008 negotiations",
+        "created": "Published June 2021",
+        "source": "INSS; Udi Dekel and Lia Moran-Gilad",
+        "url": "https://www.inss.org.il/wp-content/uploads/2021/05/Memo212_e.pdf#page=45",
+        "classification": "Retrospective published reproduction and comparison of proposed borders",
+        "summary": "Figure 7 labels a Palestinian proposal 1.9%; its callout gives 113 km² (about 2%). Figure 12 contrasts Israeli 6.5% annexation, 5.8% exchange and corridor valued at 0.7% with Palestinian preferences. The 2025 disclosed-map account gives a different figure; see MAP-100.",
+        "uncertainty": "PDF text and figure descriptions retrieved; screenshot failed. Original map drafts, scale, GIS geometry and sovereignty over corridor remain unverified. Not implemented borders or land title.",
+        "rights": "INSS copyright; map rights item-specific; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-877",
+        "title": "Mahmoud Abbas — retrospective account of the map",
+        "date": "2015-11-17",
+        "publication_date": "2015-11-19",
+        "source": "AP / Times of Israel; Channel 10 interview",
+        "url": "https://www.timesofisrael.com/abbas-admits-he-rejected-2008-peace-offer-from-olmert/",
+        "classification": "Attributed retrospective participant testimony; English rendering",
+        "quote": "He showed me a map. He didn’t give me a map.",
+        "language": "Original interview wording not independently checked; published English rendering",
+        "summary": "Abbas explained his refusal to assent at the meeting by citing lack of access to the map and unresolved refugee issues.",
+        "uncertainty": "Separate interview, not recording of the 2008 meeting; full playback and original language unverified."
+      },
+      {
+        "id": "QUOTE-878",
+        "title": "Ehud Olmert — later characterization of Abbas’s response",
+        "date": "2021-06-24",
+        "publication_date": "2021-06-25",
+        "source": "Times of Israel / Sherry Sufi interview",
+        "url": "https://www.timesofisrael.com/abbas-never-said-no-to-2008-peace-deal-says-former-pm-olmert/amp/",
+        "classification": "Attributed retrospective participant testimony",
+        "quote": "Abbas never said no",
+        "language": "English as reported; original recording not checked",
+        "summary": "Olmert distinguished lack of assent from categorical rejection. This contrasts with the reported 2015 Abbas wording and is not proof of Abbas’s private intentions.",
+        "uncertainty": "Retrospective characterization; full recording and exact language unverified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-851",
+        "title": "Mahmoud Abbas — UN General Assembly, 63rd session",
+        "date": "2008-09-26",
+        "source": "United Nations",
+        "url": "https://www.un.org/en/ga/63/generaldebate/palestinianauthority.shtml",
+        "classification": "Original institutional audiovisual catalogue and statement link",
+        "summary": "UN lists Arabic and English RealPlayer video and an English statement; Abbas advocated a comprehensive agreement and discussed settlements.",
+        "language": "Arabic and English interpretation",
+        "duration": "20 minutes (UN catalogue)",
+        "rights": "UN recording terms unverified; link only",
+        "uncertainty": "Legacy playback, full transcription and upload date not verified; supplements existing timeline R114-018."
+      },
+      {
+        "id": "AV-852",
+        "title": "Israel and the Palestinians: The Road to 7th October — episode 1",
+        "date": "2025-02-24",
+        "publication_date": "2025-02-24",
+        "source": "BBC / Brook Lapping; series director and Apple TV catalogue",
+        "url": "https://www.timstirzaker.com/work/israel-and-the-palestinians",
+        "classification": "Retrospective edited documentary; acquisition lead",
+        "summary": "Director lists participant interviews; reports describe the map disclosure in the documentary. Episode listing: https://tv.apple.com/gb/episode/episode-1/umc.cmc.5x4udna2ktlhrjp6vr9m1tvww?showId=umc.cmc.445xvq0hp6efyhxdsb9gadk3m",
+        "language": "English and French listed by Apple TV; original interview languages unverified",
+        "duration": "57 minutes per Apple episode page; series catalogue 59 minutes",
+        "rights": "© Brook-Lapping Productions; link only",
+        "uncertainty": "Historical events 2003–2009; interview filming dates, complete footage, map chain of custody and playback unverified. BBC direct article inaccessible."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1239",
+        "title": "Olmert proposal — competing territorial denominators and corridor sovereignty",
+        "date": "2008-09-16",
+        "source": "INSS; AP; Times of Israel / BBC reporting",
+        "url": "https://www.inss.org.il/wp-content/uploads/2021/05/Memo212_e.pdf",
+        "classification": "Comparative documentary assessment; supplements CASE-082 and MAP-100",
+        "summary": "INSS describes 6.5% annexation, 5.8% exchange and a corridor valued at 0.7%. AP’s 2015 account gives 6.3% and 5.8% plus link. A 2025 report gives 4.9% and equivalent exchange. Preserve variants, not a single verified percentage.",
+        "support": "https://www.timesofisrael.com/abbas-admits-he-rejected-2008-peace-offer-from-olmert/ | https://www.timesofisrael.com/olmert-reveals-for-first-time-map-of-palestinian-state-he-offered-abbas/amp/",
+        "counterevidence": "Equal aggregate area does not establish equal land quality, contiguity or sovereignty. INSS describes Palestinian objections to territory and corridor jurisdiction; its author participated on Israeli side.",
+        "uncertainty": "No authenticated common geospatial denominator or signed proposal; exact maps and refugee/security provisions require original evidence."
+      },
+      {
+        "id": "CASE-1240",
+        "title": "September 2008 nonacceptance versus categorical rejection of peace",
+        "date": "2008-09-16",
+        "source": "Reuters; AP; Olmert interview; Chatham House",
+        "url": "https://www.chathamhouse.org/2018/07/israeli-palestinian-peacemaking/abbas-and-olmert-annapolis-and-after",
+        "classification": "Competing historical accounts; supplements CASE-082",
+        "summary": "September 15 partial-deal opposition and September 16 package were distinct. Both leaders’ later accounts establish no signature; Abbas cites map and refugee issues, while Olmert later disputed categorical rejection.",
+        "support": "https://eurasia.ro/2008/09/15/olmerts-11th-hour-pitch-to-palestinians-rebuffed/ | https://www.timesofisrael.com/abbas-admits-he-rejected-2008-peace-offer-from-olmert/ | https://www.cfr.org/articles/abbas-admits-he-said-no-israels-peace-offer",
+        "counterevidence": "https://www.timesofisrael.com/abbas-never-said-no-to-2008-peace-deal-says-former-pm-olmert/amp/ | https://www.gov.il/en/pages/gov31 | https://www.everycrsreport.com/files/20081030_RL33476_2c81a577e1f6d687cbc06a936d646e4681dec52d.html — later political transition and continued diplomatic contacts complicate sole-cause claims; neither leader’s recollection establishes the other’s private motive.",
+        "uncertainty": "Original signed or dated drafts, full interview recordings, meeting minutes and complete implementation terms unavailable."
+      }
+    ]
+  }
+}
