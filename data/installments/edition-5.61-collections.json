@@ -1,0 +1,98 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-578",
+      "title": "West Bank Closure — Jerusalem, April 2008",
+      "period": "April 2008; May closure update context",
+      "created": "April 2008; atlas catalogue April 30, 2008",
+      "source": "UN OCHA",
+      "url": "https://unispal.un.org/pdfs/MapBookletApr08_WBGS.pdf#page=13",
+      "classification": "Contemporary thematic access map; indexed page checked",
+      "summary": "Printed page 10 (PDF page 13) reports 36 closure obstacles in Jerusalem governorate and distinguishes Green Line, barrier, settlements, restricted areas and Oslo administrative categories.",
+      "uncertainty": "Direct PDF open and screenshot failed; indexed page and legend only. Not a cadastral or sovereign boundary map; part of same atlas as MAP-098 and MAP-577, not independent corroboration.",
+      "rights": "Linked only; item-specific reuse terms unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-873",
+      "title": "George W. Bush — Knesset speech on appeasement",
+      "date": "2008-05-15",
+      "source": "White House",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2008/05/20080515-1.html",
+      "classification": "Official original English transcript; policy rhetoric",
+      "quote": "the false comfort of appeasement",
+      "language": "English; original transcript",
+      "summary": "Bush used the analogy in opposing negotiation with violent extremists; the phrase does not establish a legal or historical equivalence.",
+      "uncertainty": "Complete audio playback not checked; verify embedded historical attributions independently."
+    },
+    {
+      "id": "QUOTE-874",
+      "title": "Israeli–Syrian joint statement — Turkish mediator reproduction",
+      "date": "2008-05-21",
+      "source": "Türkiye Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gov.tr/no-81---21-mayis-2008_-israil-ile-suriye-arasinda-aracili-baris-gorusmeleri-hk_.tr.mfa",
+      "classification": "Official Turkish-language reproduction; unofficial English translation available",
+      "quote": "Suriye ve İsrail, Türkiye’nin nezaretinde aracılı barış görüşmelerine başlamışlardır.",
+      "language": "Turkish reproduction; English rendering: Syria and Israel have begun mediated peace talks under Turkish supervision.",
+      "summary": "The coordinated statement announces indirect negotiations; neither final borders nor a peace treaty were announced.",
+      "uncertainty": "Original Hebrew and Arabic versions and signed originals not checked; English ministry translation labelled unofficial."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-847",
+      "title": "President Bush Addresses Members of the Knesset",
+      "date": "2008-05-15",
+      "publication_date": "2008-05-15 transcript; upload date unknown",
+      "source": "White House",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2008/05/20080515-1.html",
+      "classification": "Official transcript with institutional legacy video and audio references",
+      "summary": "Anniversary address; archived transcript checked. Public Papers reproduction corroborates the speech.",
+      "language": "English; brief Hebrew greeting",
+      "duration": "Unverified",
+      "rights": "Linked only; recording-specific permissions not checked.",
+      "uncertainty": "Full playback not tested; Knesset Hebrew interpretation indexed but PDF screenshot failed."
+    },
+    {
+      "id": "AV-848",
+      "title": "Interview With Richard Engel of NBC News in Sharm el-Sheikh",
+      "date": "2008-05-18",
+      "publication_date": "Transcript release May 19; GPO issue May 26; upload unknown",
+      "source": "NBC News / GPO / Vanderbilt",
+      "url": "https://www.govinfo.gov/app/details/WCPD-2008-05-26/WCPD-2008-05-26-Pg725",
+      "classification": "Corroborated broadcast and transcript catalogue acquisition lead",
+      "summary": "Vanderbilt lists the May 18 NBC segment; GPO identifies interview date and later transcript release.",
+      "language": "English",
+      "duration": "Unverified",
+      "rights": "NBC rights apply; link only.",
+      "uncertainty": "Complete original NBC recording and transcript alignment unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1235",
+      "title": "June 2008 Gaza truce: easing versus removal of restrictions",
+      "date": "2008-06-19",
+      "source": "UN OCHA / AP / ITIC",
+      "url": "https://www.ochaopt.org/sites/default/files/HM_June_2008.pdf",
+      "classification": "Comparative quantitative assessment; supplements CASE-650",
+      "summary": "OCHA reports 2,103 incoming truckloads in June versus 1,821 in May 2008 and 12,378 in May 2007; June fuel imports were 14.1 million litres versus estimated monthly requirements of 26 million. Easing occurred without restoration of earlier trade levels.",
+      "support": "https://www.un.org/unispal/document/auto-insert-193801/ | https://vindyarchives.com/news/2008/jun/18/hamas-reaches-cease-fire-with-israel/ | https://www.terrorism-info.org.il/en/18366/",
+      "counterevidence": "Israeli security concerns and differing accounts of truce duration remain relevant; ITIC December 2008 analysis is retrospective and identifies an unwritten arrangement.",
+      "uncertainty": "No official published terms retrieved; month-wide changes cannot isolate the effect of the June 19 ceasefire; no audited trade records."
+    },
+    {
+      "id": "CASE-1236",
+      "title": "West Bank closure counts: contemporaneous total versus revised baseline",
+      "date": "2008-05-22",
+      "source": "UN OCHA",
+      "url": "https://www.un.org/unispal/document/auto-insert-209731/",
+      "classification": "Comparative source reconciliation; September retrospective correction explicitly marked",
+      "summary": "May update reports 566 obstacles in September 2007 and 607 in April 2008, with 144 additions and 103 removals. September 2008 update corrects April count to 610 after reclassifying three checkpoints.",
+      "support": "https://www.un.org/unispal/en/document/auto-insert-195097 | https://unispal.un.org/pdfs/MapBookletApr08_WBGS.pdf#page=13",
+      "counterevidence": "OCHA itself cautions that obstacle counts do not measure actual severity, and some removed obstacles are replaced or reclassified. Israel cites security protection as justification.",
+      "uncertainty": "Corrected baseline does not justify silently changing contemporaneous records; detailed field audit and independent Israeli records outstanding."
+    }
+  ]
+}
