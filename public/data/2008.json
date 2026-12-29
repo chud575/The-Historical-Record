@@ -1417,6 +1417,19 @@
     "status": "Institutional text or catalogue checked; underlying evidence not independently audited"
   },
   {
+    "id": "I561-002",
+    "event_date": "2008-06-30",
+    "publication_date": "2008-07-09",
+    "source": "UN OCHA",
+    "kind": "Humanitarian fact sheet",
+    "title": "Gaza Strip Inter-Agency Humanitarian Fact Sheet | June 2008",
+    "summary": "Reports initial changes in agricultural access and continuing commodity shortages after the truce.",
+    "url": "https://www.ochaopt.org/content/gaza-strip-inter-agency-humanitarian-fact-sheet-june-2008",
+    "notes": "Reporting-period end, not a discrete event; published July 9.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2008-07-02",
     "publication_date": "2008-07-02",
     "source": "OCHA",
@@ -1428,6 +1441,19 @@
     "status": "Indexed institutional text",
     "id": "I322-001",
     "language": "English (publisher text or translation)"
+  },
+  {
+    "id": "I561-001",
+    "event_date": "2008-07-08",
+    "publication_date": "2008-07-08",
+    "source": "UN OCHA / UNRWA",
+    "kind": "Map catalogue",
+    "title": "Barrier Projections | July 2008",
+    "summary": "Map and gate table document conditional access and projected barrier route.",
+    "url": "https://www.ochaopt.org/content/barrier-projections-july-2008",
+    "notes": "Map imprint December 2007; July 2008 table and catalogue. PDF text retrieved, both screenshot routes failed.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2008-07-09",
@@ -1534,6 +1560,32 @@
     "language": "English (publisher text or translation)"
   },
   {
+    "id": "I561-003",
+    "event_date": "2008-07-22",
+    "publication_date": "2008-07-22",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Violence / Jerusalem",
+    "summary": "Vanderbilt lists a segment on the Jerusalem violence.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-7",
+    "notes": "Indexed label, not an on-air headline; playback unverified.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I561-004",
+    "event_date": "2008-07-22",
+    "publication_date": "2008-07-25",
+    "source": "UN OCHA",
+    "kind": "Weekly report",
+    "title": "Protection of Civilians Weekly Report (16–22 July 2008)",
+    "summary": "Reports reduced conflict casualties alongside continuing economic and access constraints.",
+    "url": "https://www.un.org/unispal/document/auto-insert-198340/",
+    "notes": "Report-period end; OCHA catalogue publication July 25.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2008-07-23",
     "publication_date": null,
     "source": "UN Division for Palestinian Rights",
@@ -1597,6 +1649,71 @@
     "notes": "Separate broadcast; indexed rush transcript only; direct retrieval blocked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed archive excerpt checked; original broadcast pending"
+  },
+  {
+    "id": "I561-005",
+    "event_date": "2008-07-30",
+    "publication_date": "2008-07-30",
+    "source": "CBS News / AP",
+    "kind": "Wire report",
+    "title": "Israeli Prime Minister To Resign",
+    "summary": "Olmert announced he would leave office after his party chose a successor; corruption allegations were contested at the time.",
+    "url": "https://www.cbsnews.com/news/israeli-prime-minister-to-resign/",
+    "notes": "Publisher text; announcement not actual resignation.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I561-006",
+    "event_date": "2008-07-30",
+    "publication_date": "2008-07-31",
+    "source": "Reuters / Ynetnews",
+    "kind": "Wire report",
+    "title": "Olmert announces will step down after Kadima primaries",
+    "summary": "Reuters reported Olmert would not seek reelection as party leader.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3575560%2C00.html",
+    "notes": "Announcement July 30; syndicated publication July 31.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I561-007",
+    "event_date": "2008-07-31",
+    "publication_date": "2008-08-12",
+    "source": "UN OCHA",
+    "kind": "Monthly report",
+    "title": "The Humanitarian Monitor: OPT, Number 27 (July 2008)",
+    "summary": "Reports continuing economic disruption and inconsistent percentages for imports relative to May 2007.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-210240",
+    "notes": "July period end; OCHA catalogue August 12. Overview says 46% below May 2007; body says 46% of May 2007.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I561-008",
+    "event_date": "2008-08-03",
+    "publication_date": "2008-08-03",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Gaza / Tunnel Children",
+    "summary": "Vanderbilt lists a Gaza-focused segment.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2008-8",
+    "notes": "Indexed label, not an on-air headline; playback unverified.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I561-009",
+    "event_date": "2008-08-05",
+    "publication_date": "2008-08-07",
+    "source": "UN OCHA",
+    "kind": "Weekly report",
+    "title": "Protection of Civilians Weekly Report (30 July–5 Aug 2008)",
+    "summary": "Documents continued restrictions and reported incidents during the ceasefire.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-193036",
+    "notes": "Reporting-period end; OCHA catalogue August 7.",
+    "language": "English",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2008-08-20",
