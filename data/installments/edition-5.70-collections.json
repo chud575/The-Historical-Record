@@ -1,0 +1,134 @@
+{
+  "edition": "5.70",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-587",
+      "title": "Palestinian Communities Vulnerable to Settler Violence",
+      "period": "West Bank, November 2009",
+      "created": "November 2009; OCHA publication November 16; UN mirror November 1",
+      "source": "UN OCHA",
+      "url": "https://unispal.un.org/pdfs/A7011E4C91AA013B85257670005DECB0.pdf#page=5",
+      "classification": "Contemporary thematic risk map; conditional scenario",
+      "summary": "Risk categories, Oslo administrative areas and 1949 armistice line; OCHA identified 83 communities and about 250,000 residents as vulnerable in a hypothetical substantial outpost evacuation. Not actual incident counts, sovereign borders or land title.",
+      "uncertainty": "Indexed figure description retrieved; screenshot failed. Risk model, underlying data and cartographic geometry not independently verified.",
+      "rights": "Link only; reproduction rights not established.",
+      "notes": "Indexed figure description retrieved; screenshot failed. Risk model, underlying data and cartographic geometry not independently verified."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-891",
+      "title": "George Mitchell — limits of settlement moratorium",
+      "date": "2009-11-25",
+      "source": "US Department of State",
+      "url": "https://2009-2017.state.gov/r/pa/prs/ps/2009/nov/132447.htm",
+      "classification": "Official English briefing transcript",
+      "quote": "It falls short of a full settlement freeze",
+      "language": "English original",
+      "summary": "Mitchell welcomed the unilateral measure while recognizing exclusions and retaining existing US settlement policy.",
+      "uncertainty": "No recording alignment or complete playback.",
+      "notes": "No recording alignment or complete playback."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-892",
+      "title": "EU Council — negotiated territorial changes",
+      "date": "2009-12-08",
+      "source": "Council of the European Union / UN reproduction",
+      "url": "https://www.un.org/unispal/document/auto-insert-199195/",
+      "classification": "Official English written statement reproduced by UN",
+      "quote": "other than those agreed by the parties",
+      "language": "English official version",
+      "summary": "Qualification of the EU position against recognizing changes to pre-1967 borders, including Jerusalem; expresses policy, not a binding final-status agreement.",
+      "uncertainty": "Original Council PDF screenshot failed; other official language versions not compared.",
+      "notes": "Original Council PDF screenshot failed; other official language versions not compared."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-865",
+      "title": "Channel 2 — Netanyahu announces construction moratorium",
+      "date": "2009-11-25",
+      "publication_date": "2021-11-24",
+      "source": "Old News Israel / YouTube",
+      "url": "https://www.youtube.com/watch?v=nhwNmKf7DHk",
+      "classification": "Unofficial Hebrew archival repost, acquisition lead",
+      "summary": "Uploader identifies Channel 2 coverage of the announcement; contemporary Reuters and government text corroborate the event, not completeness of this upload.",
+      "duration": "Unverified",
+      "language": "Hebrew per catalogue",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "Full playback, original broadcast and upload completeness not authenticated.",
+      "notes": "Full playback, original broadcast and upload completeness not authenticated."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-866",
+      "title": "George Mitchell — briefing on settlement restraint",
+      "date": "2009-11-25",
+      "source": "US Department of State",
+      "url": "https://2009-2017.state.gov/r/pa/prs/ps/2009/nov/132447.htm",
+      "classification": "Official transcript; recording acquisition lead",
+      "summary": "Special envoy gives remarks and answers questions about the Israeli moratorium. No audiovisual recording authenticated.",
+      "duration": "Unverified",
+      "language": "English",
+      "rights": "Transcript link; recording rights unverified",
+      "uncertainty": "Original audio/video, duration and recording upload date outstanding.",
+      "notes": "Original audio/video, duration and recording upload date outstanding."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1253",
+      "title": "Settlement moratorium: partial restraint versus comprehensive freeze",
+      "classification": "Comparative documentary assessment",
+      "summary": "The ten-month measure was unilateral and limited to new permits and starts outside East Jerusalem, with existing construction and public buildings exempt. Israel described it as a peace initiative; Palestinian officials deemed it insufficient; Mitchell welcomed it while acknowledging exclusions. Distinguish commitments, implementation and outcome.",
+      "timeline": [
+        {
+          "date": "2009-11-25",
+          "detail": "Israeli announcement",
+          "url": "https://www.un.org/unispal/document/auto-insert-208952/"
+        },
+        {
+          "date": "2009-11-25",
+          "detail": "Palestinian response reported by Reuters",
+          "url": "https://www.swissinfo.ch/eng/israel-halts-some-settlement-urges-abbas-to-talk/7754704"
+        },
+        {
+          "date": "2009-11-25",
+          "detail": "US briefing",
+          "url": "https://2009-2017.state.gov/r/pa/prs/ps/2009/nov/132447.htm"
+        },
+        {
+          "date": "2009-12-08",
+          "detail": "EU welcomes partial freeze but calls for full halt",
+          "url": "https://www.un.org/unispal/document/auto-insert-199195/"
+        }
+      ],
+      "support": "Official Israeli statement, ABC reporting and Mitchell briefing support existence of partial moratorium.",
+      "counterevidence": "Exemptions and continued construction undermine any claim of a full freeze. Neither the decision nor its criticism establishes sole responsibility for stalled negotiations.",
+      "uncertainty": "Original signed military order, compliance series and 2010 outcome require separate audit.",
+      "notes": "Original signed military order, compliance series and 2010 outcome require separate audit."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1254",
+      "title": "Goldstone follow-up and two-state resolution: distinguish votes and legal effect",
+      "classification": "Comparative documentary assessment",
+      "summary": "November 5 resolution 64/10 called for independent investigations by Israel and the Palestinian side; December 2 resolution 64/19 addressed peaceful settlement. Their vote totals and subjects differ. Political resolutions do not constitute criminal judgments or independently verify every allegation.",
+      "timeline": [
+        {
+          "date": "2009-11-05",
+          "detail": "114 yes, 18 no, 44 abstentions, 16 non-voting",
+          "url": "https://digitallibrary.un.org/record/672037"
+        },
+        {
+          "date": "2009-12-02",
+          "detail": "164 yes, 7 no, 4 abstentions, 17 non-voting",
+          "url": "https://digitallibrary.un.org/record/672938"
+        }
+      ],
+      "support": "Official UN vote registers and operative text establish positions and calls for investigation.",
+      "counterevidence": "Israel’s objections to Goldstone and the October HRC resolution remain relevant; neither voting pattern alone determines truth or bias.",
+      "uncertainty": "Country explanations and subsequent investigation outcomes require separate assessment.",
+      "notes": "Country explanations and subsequent investigation outcomes require separate assessment."
+    }
+  ]
+}
