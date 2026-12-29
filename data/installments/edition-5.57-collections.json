@@ -1,0 +1,102 @@
+{
+  "edition": "5.57",
+  "period": "September–October 2007",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-574",
+        "title": "West Bank Humanitarian Goods Access — September 2007",
+        "period": "September 2007",
+        "created": "10 September 2007 fact sheet",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Fact-sheet-10Sept07_Hebrew.pdf",
+        "classification": "Contemporary thematic access map; indexed visual description and Hebrew PDF text checked; screenshot failed",
+        "summary": "Map in Hebrew fact sheet shows freight crossings and barrier route; separates planned crossing from existing access. Fact sheet anticipates reducing freight crossings from 12 to five, then adding a sixth.",
+        "uncertainty": "Proposed access arrangements are not verified implementation. Underlying route survey, ownership and boundaries not independently checked. Screenshot failed.",
+        "rights": "Item-level reproduction rights unverified; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-865",
+        "title": "Israeli Security Cabinet — humanitarian qualification",
+        "date": "2007-09-19",
+        "source": "Israeli Foreign Ministry / UN reproduction",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-195603",
+        "classification": "Official English press release reproduction; original Hebrew not checked",
+        "quote": "the intention to avoid a humanitarian crisis",
+        "language": "English official rendering; original Hebrew outstanding",
+        "summary": "Cabinet announced sanctions after legal examination with stated humanitarian considerations.",
+        "uncertainty": "Statement establishes announced intent, not actual humanitarian outcome."
+      },
+      {
+        "id": "QUOTE-866",
+        "title": "Ali Abu Jubah — Gaza fuel supply testimony",
+        "date": "2007-10-28",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=apnzr1uNYBM",
+        "classification": "Attributed firsthand testimony; AP catalogue translation; no playback",
+        "quote": "Half of the amount (of fuel) has been supplied and the army stopped it.",
+        "language": "Arabic; AP English translation",
+        "summary": "Gas station owner describes his reported experience of reduced fuel supply; says he does not know why.",
+        "uncertainty": "Original Arabic and complete interview not checked; individual report does not establish Gaza-wide percentages."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-839",
+        "title": "GA General Debate – Israel’s FM Livni address – Webcast",
+        "date": "2007-10-01",
+        "publication_date": "2007-10-01 (catalogue date); upload unknown",
+        "source": "UN General Assembly",
+        "url": "https://www.un.org/unispal/document/auto-insert-205479/",
+        "classification": "Institutional webcast acquisition lead; English listed",
+        "summary": "UN lists Livni’s General Assembly address; linked official record excerpt available via separate catalogue.",
+        "language": "English option listed; original delivery not checked",
+        "duration": "Unverified",
+        "rights": "UN terms; link only",
+        "uncertainty": "Legacy stream playback and completeness unverified; transcript excerpt at https://www.un.org/unispal/document/auto-insert-181427/"
+      },
+      {
+        "id": "AV-840",
+        "title": "Israel begins cuts in fuel supplies to Gaza Strip",
+        "date": "2007-10-28",
+        "publication_date": "2015-07-21 (digital upload)",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=apnzr1uNYBM",
+        "classification": "Edited contemporary news footage; catalogue and shotlist checked",
+        "summary": "Contains attributed civilian interviews about fuel restrictions and Israeli cabinet footage.",
+        "language": "Arabic interviews; AP English translations",
+        "duration": "Unverified",
+        "rights": "AP licensing; link only",
+        "uncertainty": "No full playback, Arabic transcription or runtime verification."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1227",
+        "title": "Gaza hostile-territory designation: policy, legal objections and implementation",
+        "date": "2007-09-19",
+        "source": "Israeli Foreign Ministry / UN / Reuters / OCHA",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-195603",
+        "classification": "Comparative legal and humanitarian evidence assessment",
+        "summary": "September 19 decision announced restrictions following rocket attacks; October 28 fuel measures implemented according to OCHA, electricity sanctions initially deferred for legal review. UN officials challenged legality and warned of harm.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-206493 | https://www.un.org/unispal/document/auto-insert-207163/ | https://www.un.org/unispal/document/auto-insert-196463/",
+        "counterevidence": "Israel cited protection of its civilians and intended to avoid humanitarian crisis; UN officials condemned indiscriminate rocket attacks while opposing disproportionate measures. Designation alone does not determine legal status.",
+        "uncertainty": "Original legal review, actual daily supply data and judicial rulings require separate acquisition."
+      },
+      {
+        "id": "CASE-1228",
+        "title": "Gaza fuel and freight data: conflicting denominators, September–October 2007",
+        "date": "2007-10-28",
+        "source": "OCHA / Reuters / AP",
+        "url": "https://www.un.org/unispal/document/auto-insert-207163/",
+        "classification": "Quantitative source reconciliation",
+        "summary": "OCHA reports 47% regular diesel and 9% industrial fuel decreases, but listed weekly quantities imply declines of 34.95% and 11.81%. Freight daily averages 253 vs 74 imply 70.75% decrease, consistent with rounded 71%.",
+        "support": "https://www.ochaopt.org/content/gaza-humanitarian-situation-report-01-31-october-2007 | https://www.ynetnews.com/articles/0%2C7340%2CL-3464869%2C00.html | https://www.youtube.com/watch?v=apnzr1uNYBM",
+        "counterevidence": "Weekly windows differ in length (20–26 Oct and 28 Oct–3 Nov are both seven days); unspecified baseline or denominator may explain stated fuel percentages. Initial Reuters report records Israeli denial.",
+        "uncertainty": "Do not resolve numerical inconsistency without underlying records; AP daily estimates not interchangeable with weekly totals."
+      }
+    ]
+  }
+}
