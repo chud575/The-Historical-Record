@@ -1,0 +1,98 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-576",
+      "title": "Gaza crossing functions — January 2008 contextual annotation to MAP-575",
+      "period": "December 2007 map; January 18–February 3, 2008 changes",
+      "created": "Map December 2007; catalogue January 23, 2008; annotation 2026-12-29",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Strip_Closure_Map_A3_December_2007.pdf",
+      "classification": "Contemporary thematic map rechecked visually; contextual annotation, not independent map",
+      "summary": "Map distinguishes Rafah passenger crossing, Erez passenger/humanitarian access, Nahal Oz fuel and alternative freight crossings. January 18–22 restrictions and January 23 temporary breach changed operating conditions; border resealed February 3.",
+      "uncertainty": "Map is a December snapshot; not a map of the breach or evidence of sovereign title, ownership or daily passage. See January 29 and February 13 OCHA reports.",
+      "rights": "Map marked free of charge, not for sale; linked only."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-869",
+      "title": "George W. Bush — Jerusalem statement",
+      "date": "2008-01-10",
+      "source": "White House",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2008/01/text/20080110-3.html",
+      "classification": "Official original English transcript",
+      "quote": "mutually agreed adjustments to the armistice lines of 1949",
+      "language": "English",
+      "summary": "Bush presented negotiated territorial adjustments as his policy view, alongside security and a viable Palestinian state.",
+      "uncertainty": "No agreed border map or signed treaty established by this speech."
+    },
+    {
+      "id": "QUOTE-870",
+      "title": "Matan Vilnai — disputed translation of shoah",
+      "date": "2008-02-29",
+      "source": "Fox News / Times of London; Reuters via UN DPR",
+      "url": "https://www.foxnews.com/story/israel-warns-of-unleashing-holocaust-in-gaza-if-rocket-attacks-continue",
+      "classification": "Attributed translated radio excerpt; original audio unverified",
+      "quote": "shoah (שואה)",
+      "language": "Hebrew term; English rendered as holocaust, disaster or catastrophe",
+      "summary": "Vilnai warned of severe consequences amid rocket fire. His spokesman denied a reference to genocide; the UN media digest preserves the Reuters account and clarification.",
+      "uncertainty": "Full Hebrew utterance and radio recording not recovered. Translation and speaker intent should not be inferred solely from headline; no legal finding of genocide follows from this isolated report."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-843",
+      "title": "President Bush and Palestinian Authority President Abbas Participate in Joint Press Availability",
+      "date": "2008-01-10",
+      "publication_date": "2008-01-10 transcript; media upload unknown",
+      "source": "White House archive",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2008/01/20080110.html",
+      "classification": "Official transcript with institutional legacy audio/video references",
+      "summary": "Joint Ramallah press availability; archive monthly index lists audio and video; transcript notes interpretation difficulties.",
+      "language": "English and Arabic interpreted into English",
+      "duration": "Unverified",
+      "rights": "Item-level rights and playback not verified; link only.",
+      "uncertainty": "Full audiovisual stream and original Arabic transcript not recovered."
+    },
+    {
+      "id": "AV-844",
+      "title": "Raw video: Bush arrives in Israel",
+      "date": "2008-01-09",
+      "publication_date": "2015-07-31 upload",
+      "source": "AP Archive",
+      "url": "https://www.youtube.com/watch?v=XCasUTXtRN8",
+      "classification": "Archive catalogue checked; edited/raw news item as labelled",
+      "summary": "AP archive catalogues presidential arrival at the beginning of diplomatic visit.",
+      "language": "Unverified",
+      "duration": "Unverified",
+      "rights": "AP licensing applies; link only.",
+      "uncertainty": "Full playback and duration not checked."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1231",
+      "title": "Gaza closure, effective control and humanitarian duty — HCJ 9132/07",
+      "date": "2008-01-30",
+      "source": "Israeli Supreme Court / Cardozo / OCHA / ICRC",
+      "url": "https://versa.cardozo.yu.edu/node/175",
+      "classification": "Comparative legal and humanitarian assessment",
+      "summary": "Israeli court rejected challenge to fuel/electricity restrictions, reasoning Israel no longer exercised general internal control after disengagement but retained obligations for essential humanitarian needs. ICRC’s later statement maintains occupation-law obligations based on retained external control. OCHA reports concrete disruption.",
+      "support": "https://www.un.org/unispal/document/auto-insert-202734/ | https://www.icrc.org/en/document/ihl-occupying-power-responsibilities-occupied-palestinian-territories",
+      "counterevidence": "Security rationale includes rocket fire; humanitarian needs and legal limits remain even under the court’s approach. ICRC source is retrospective, not a contemporaneous 2008 ruling.",
+      "uncertainty": "Original Hebrew judgment and contemporaneous underlying data outstanding. Court date metadata January 30; English reproduction contains January 27 heading. Domestic judgment is not universal adjudication."
+    },
+    {
+      "id": "CASE-1232",
+      "title": "February 2008: shoah translation and inference of intent",
+      "date": "2008-02-29",
+      "source": "Fox News / Reuters via UN DPR",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-198534",
+      "classification": "Rhetoric and competing translation assessment",
+      "summary": "Fox headline translates shoah as Holocaust; Reuters account in UN digest notes disaster meaning and spokesman’s denial of genocidal reference. The term has strong historical associations in modern Hebrew. The warning merits scrutiny, but a translation dispute is not a determination of specific intent.",
+      "support": "https://www.foxnews.com/story/israel-warns-of-unleashing-holocaust-in-gaza-if-rocket-attacks-continue | https://tunisnews.net/ar/29-fevrier-2008/",
+      "counterevidence": "Spokesman’s explanation is an attributed claim, not proof of intent; original recording and broader conduct evidence required.",
+      "uncertainty": "No verified full audio or independently established intent; do not treat headline as legal finding."
+    }
+  ]
+}
