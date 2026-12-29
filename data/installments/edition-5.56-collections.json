@@ -1,0 +1,128 @@
+{
+  "edition": "5.56",
+  "period": "July–August 2007",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-573",
+        "title": "North Tulkarm: Villages affected by the Barrier — standalone map verification",
+        "period": "July 2007",
+        "created": "July 9, 2007 imprint; July 10 catalogue",
+        "source": "UN OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/Zeita2-02072007.pdf",
+        "classification": "Contemporary thematic cartography; standalone PDF visually inspected; enrichment of MAP-095",
+        "summary": "Aerial-image map distinguishes Green Line, completed barrier, agricultural and military gates, closed areas, and four villages. Legend reports 45 of 84 barrier gates open to Palestinians with appropriate permits (53.57%).",
+        "uncertainty": "Same cartographic item as MAP-095, not independent evidence. Gate statistic is system-wide and historical, not a count for the four villages. Aerial-image capture date, underlying ownership and field data not audited.",
+        "rights": "Reproduction requires express source attribution to UN OCHA oPt; linked only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-862",
+        "title": "Alan Johnston — relief after release",
+        "date": "2007-07-04",
+        "source": "Australian Broadcasting Corporation / BBC World",
+        "url": "https://www.abc.net.au/listen/programs/worldtoday/militants-free-bbc-reporter-johnston/89666",
+        "classification": "Attributed firsthand testimony; original-language broadcaster transcript",
+        "quote": "It is just the most fantastic thing to be free.",
+        "language": "English",
+        "summary": "Johnston describes his experience in captivity and relief after release; the ABC transcript reproduces a BBC World excerpt.",
+        "uncertainty": "AP and Washington Post accounts corroborate release; full original BBC recording not verified. Personal testimony is not a reconstruction of private negotiations."
+      },
+      {
+        "id": "QUOTE-863",
+        "title": "George W. Bush — contiguous Palestinian state",
+        "date": "2007-07-16",
+        "source": "White House",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/07/text/20070716-7.html",
+        "classification": "Official original-language written transcript",
+        "quote": "They must guarantee that a Palestinian state is viable and contiguous.",
+        "language": "English",
+        "summary": "Bush describes requirements for future negotiations, including Israeli security and mutually agreed borders.",
+        "uncertainty": "Policy position, not a completed territorial agreement. Transcript checked; delivery not independently played."
+      },
+      {
+        "id": "QUOTE-864",
+        "title": "Unnamed Gaza teenager — quotation attributed by Bush",
+        "date": "2007-07-16",
+        "source": "White House",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/07/text/20070716-7.html",
+        "classification": "Hearsay / nested attributed quotation; original witness source not recovered",
+        "quote": "I’m saying it’s enough killing. Enough.",
+        "language": "English rendering in presidential transcript; witness original language unverified",
+        "summary": "Bush attributes a plea to end violence to a 16-year-old Gaza resident who reportedly spoke to a journalist.",
+        "uncertainty": "Speech confirms Bush made the attribution, not that the unnamed witness used these exact words. Original interview, date, speaker identity, translation and independent corroboration outstanding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-836",
+        "title": "Militants free BBC reporter Johnston — The World Today",
+        "date": "2007-07-04",
+        "publication_date": "2007-07-04 (broadcast); digital upload unknown",
+        "source": "Australian Broadcasting Corporation",
+        "url": "https://www.abc.net.au/listen/programs/worldtoday/militants-free-bbc-reporter-johnston/89666",
+        "classification": "Original broadcaster audio catalogue and transcript",
+        "summary": "Radio segment includes Johnston’s BBC World statement and a correspondent interview.",
+        "language": "English",
+        "duration": "6 minutes 34 seconds (catalogue)",
+        "rights": "Broadcaster rights; link only",
+        "uncertainty": "Audio player and transcript visible; playback, completeness relative to original BBC interview and transcript alignment unverified."
+      },
+      {
+        "id": "AV-837",
+        "title": "Gaza - The Release of Alan Johnston",
+        "date": "2007-07-04",
+        "publication_date": "2015-07-21 (digital upload)",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=oHTQXXzDYLA",
+        "classification": "Edited archival news footage; catalogue checked",
+        "summary": "Contemporary images of Johnston following release, including public appearances in Gaza and Jerusalem.",
+        "language": "Catalogue English; footage languages not independently checked",
+        "duration": "Unverified",
+        "rights": "AP licensing applies; link only",
+        "uncertainty": "Original shot catalogue checked; full playback and duration outstanding. Not a complete press conference."
+      },
+      {
+        "id": "AV-838",
+        "title": "President Bush Discusses the Middle East",
+        "date": "2007-07-16",
+        "publication_date": "2007-07-16 (transcript); digital upload unknown",
+        "source": "White House archive",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/07/text/20070716-7.html",
+        "classification": "Original institutional transcript with video and audio links; acquisition lead",
+        "summary": "Presidential policy address proposing an international meeting and outlining institutional and diplomatic support.",
+        "language": "English",
+        "duration": "17 minutes from transcript start/end (not verified media runtime)",
+        "rights": "Recording-specific rights not checked; link only",
+        "uncertainty": "Transcript and legacy media references checked; actual playback not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1225",
+        "title": "July 2007: Alan Johnston release, Hamas pressure and press freedom",
+        "date": "2007-07-04",
+        "source": "Australian Broadcasting Corporation / AP / Washington Post",
+        "url": "https://www.abc.net.au/listen/programs/worldtoday/militants-free-bbc-reporter-johnston/89666",
+        "classification": "Comparative testimony and governance assessment",
+        "summary": "The release of a journalist held by Army of Islam is documented; multiple accounts attribute pressure to Hamas. This episode cannot establish that Hamas guaranteed press freedom or that the broader armed takeover was lawful.",
+        "support": "https://www.youtube.com/watch?v=oHTQXXzDYLA | https://www.washingtonpost.com/archive/national/2007/07/04/bbc-reporter-released-to-hamas/362a79f7-f751-4eef-bf8b-494d3da8136b/",
+        "counterevidence": "Johnston credits public solidarity; contemporary commentary also emphasizes local political leverage. Private bargaining terms and comparative press-freedom conditions are not established.",
+        "uncertainty": "No full negotiation record or original complete BBC interview recovered."
+      },
+      {
+        "id": "CASE-1226",
+        "title": "July–August 2007: proposed international meeting, aid and final-status negotiations",
+        "date": "2007-07-16",
+        "source": "White House / Quartet / Reuters / AP",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/07/text/20070716-7.html",
+        "classification": "Comparative diplomatic and financial evidence assessment",
+        "summary": "Bush proposes a fall meeting, Palestinian institutional assistance and mutually agreed borders; Quartet reinforces reciprocal obligations. By August Rice and Abbas discuss security aid and principles, while terms of final-status talks remain contested.",
+        "support": "https://2001-2009.state.gov/r/pa/prs/ps/2007/88716.htm | https://www.oneindia.com/2007/08/01/rice-seeks-peace-momentum-in-middle-east-visit-1185982866.html | https://www.cbsnews.com/news/rice-to-palestinians-israel-ready-to-talk/ | https://www.foxnews.com/story/abbas-olmert-meet-to-discuss-restarting-peace-talks",
+        "counterevidence": "Abbas expresses concern that a meeting without a final-status framework would fail; Reuters reports Saudi support without a confirmed attendance commitment. A signed aid agreement is not proof of actual expenditure.",
+        "uncertainty": "Original negotiation minutes, financial disbursement ledgers and agreed final borders outstanding. Announced $190m assistance, $228m lending and $80m security contribution are distinct categories; do not aggregate as cash disbursed."
+      }
+    ]
+  }
+}
