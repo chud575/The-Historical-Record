@@ -1,0 +1,101 @@
+{
+  "edition": "5.62",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-579",
+        "title": "West Bank Barrier Route Projections — July 2008",
+        "period": "July 2008 table; December 2007 map imprint",
+        "created": "July 8, 2008 catalogue; December 2007 map",
+        "source": "UN OCHA / UNRWA",
+        "url": "https://www.ochaopt.org/sites/default/files/BarrierRouteProjections_July_2008.pdf",
+        "classification": "Contemporary thematic map and conditional-access table",
+        "summary": "Table lists 66 gates across six categories. Projected route: 723 km, 87% within the West Bank; 9.8% of West Bank area between barrier and Green Line, including East Jerusalem and No Man’s Land.",
+        "uncertainty": "Both PDF screenshot routes failed; text and institutional catalogue checked. Projections are not completed route, cadastral title or sovereign borders.",
+        "rights": "Reproduction requires express reference to United Nations OCHA oPt; linked only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-875",
+        "title": "Ehud Olmert — announcement of intended departure",
+        "date": "2008-07-30",
+        "source": "Reuters / Ynetnews",
+        "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3575560%2C00.html",
+        "classification": "Translated attributed public address; corroborated by AP",
+        "quote": "I will resign as prime minister",
+        "language": "Hebrew delivery; English Reuters rendering; original Hebrew not transcribed",
+        "summary": "Conditional future resignation after selection of new Kadima leader; not immediate departure.",
+        "uncertainty": "Full original speech and translation alignment not verified."
+      },
+      {
+        "id": "QUOTE-876",
+        "title": "OCHA — assessment of ceasefire dividends",
+        "date": "2008-07-31",
+        "source": "UN OCHA",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-210240",
+        "classification": "Contemporary institutional assessment; not eyewitness quotation",
+        "quote": "little tangible dividend from the truce",
+        "language": "English",
+        "summary": "OCHA characterized July humanitarian conditions despite lower direct-conflict casualties.",
+        "uncertainty": "Underlying data require reconciliation; percentage inconsistency in report; publication August 12."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-849",
+        "title": "Israel PM Olmert announces resignation",
+        "date": "2008-07-30",
+        "publication_date": "Broadcast July 31, 2008; digital upload unknown",
+        "source": "Australian Broadcasting Corporation / Lateline",
+        "url": "https://www.abc.net.au/lateline/archive/articles/2008/07/31/s2320880.htm",
+        "classification": "Original broadcaster transcript; recording unavailable",
+        "summary": "Matt Brown report includes translated excerpts from Olmert’s televised announcement.",
+        "language": "English; Hebrew speech in translation",
+        "duration": "Unverified",
+        "rights": "ABC Australia rights; link only",
+        "uncertainty": "Broadcaster states legacy media no longer available. Not US ABC News."
+      },
+      {
+        "id": "AV-850",
+        "title": "Olmert retirement announcement — Channel 2 archival repost",
+        "date": "2008-07-30",
+        "publication_date": "2021-07-30",
+        "source": "Old News Israel (unofficial archive repost)",
+        "url": "https://www.youtube.com/watch?v=fvlx0lS3xeU",
+        "classification": "Third-party audiovisual acquisition lead",
+        "summary": "Catalogue describes televised announcement of intention to leave office after party leadership contest.",
+        "language": "Hebrew per catalogue; not independently transcribed",
+        "duration": "Unverified",
+        "rights": "Original broadcaster and uploader rights unverified; link only",
+        "uncertainty": "Not official archive; complete playback, integrity and rights unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1237",
+        "title": "Gaza truce: July–August imports and inconsistent baselines",
+        "date": "2008-08-31",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/content/humanitarian-monitor-august-2008",
+        "classification": "Quantitative source reconciliation; report periods separated from publication dates",
+        "summary": "August report lists 5,028 truckloads in July and 3,565 in August (29.10% decline). July report gives both 46% below and 46% of May 2007; August report says 23% of May 2007, inconsistent with the July percentage and monthly ratio if same baseline.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-210240 | https://www.ochaopt.org/sites/default/files/ocha_opt_humanitarian_monitor_08_2008_english.pdf",
+        "counterevidence": "Truce coincided with lower direct-conflict casualties; continued rocket incidents and crossing restrictions, as well as Palestinian factional disputes, affected conditions. Imports alone cannot determine legal responsibility.",
+        "uncertainty": "Raw crossing data, comparable May 2007 denominator and definitions outstanding; August report published September 12."
+      },
+      {
+        "id": "CASE-1238",
+        "title": "Olmert’s July announcement versus continuity of negotiations",
+        "date": "2008-07-30",
+        "source": "CBS News / AP; Reuters",
+        "url": "https://www.cbsnews.com/news/israeli-prime-minister-to-resign/",
+        "classification": "Comparative chronology; attributed statements",
+        "summary": "July 30 announcement concerned future departure after Kadima leadership election. It did not itself terminate negotiations or transfer office. The September territorial proposal requires separate evidence.",
+        "support": "https://www.ynetnews.com/articles/0%2C7340%2CL-3575560%2C00.html | https://www.abc.net.au/lateline/archive/articles/2008/07/31/s2320880.htm",
+        "counterevidence": "Political instability and corruption investigations complicated prospects; neither the announcement nor subsequent discussions alone establish why no treaty resulted.",
+        "uncertainty": "Original Hebrew speech, negotiating records and full recordings outstanding."
+      }
+    ]
+  }
+}
