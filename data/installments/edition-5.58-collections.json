@@ -1,0 +1,102 @@
+{
+  "edition": "5.58",
+  "period": "November–December 2007: Annapolis, Paris and implementation disputes",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-575",
+        "title": "Access and Closure – Gaza Strip, December 2007",
+        "period": "December 2007",
+        "created": "December 2007; catalogue January 22/23, 2008",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/Gaza_Strip_Closure_Map_A3_December_2007.pdf",
+        "classification": "Contemporary thematic access map; PDF screenshot visually checked",
+        "summary": "Shows crossing categories, restricted areas, perimeter barriers and fishing limits. Negotiated fishing limit 20 nautical miles, Bertini commitment 12, reported enforcement 6. Airport marked nonfunctional.",
+        "uncertainty": "Catalogue versions differ by one day; snapshot not daily operations ledger or evidence of sovereign title or private ownership.",
+        "rights": "Map marked free of charge, not for sale; item-level reuse terms not independently audited; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-867",
+        "title": "Joint Understanding — negotiation target",
+        "date": "2007-11-27",
+        "source": "White House",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/11/text/20071127.html",
+        "classification": "Official English-language written joint understanding read by Bush",
+        "quote": "shall make every effort to conclude an agreement before the end of 2008",
+        "language": "English",
+        "summary": "Effort commitment rather than completed treaty or guarantee of deadline.",
+        "uncertainty": "Original recording not played; common text reproduced by Israel MFA."
+      },
+      {
+        "id": "QUOTE-868",
+        "title": "Condoleezza Rice — Nightline interview",
+        "date": "2007-11-28",
+        "source": "ABC News",
+        "url": "https://abcnews.com/Nightline/story?id=3927741&page=1",
+        "classification": "Attributed interview excerpt, publisher text checked",
+        "quote": "But inaction’s also not an option.",
+        "language": "English; typographic apostrophe normalized",
+        "summary": "Rice argues for continued engagement despite uncertainty.",
+        "uncertainty": "2009 displayed date differs from 2007 internal dateline; full playback unavailable."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-841",
+        "title": "WHTV 6850 — Remarks at Annapolis Conference (cut camera)",
+        "date": "2007-11-27",
+        "publication_date": "Finding aid modified 2020-07-08; upload date of recording unknown",
+        "source": "George W. Bush Presidential Library / NARA",
+        "url": "https://www.georgewbushlibrary.gov/s3fs-public/2020-08/20160082f-findingaid.pdf",
+        "classification": "Institutional archival item-level acquisition lead; related AV-481",
+        "summary": "FOIA 2016-0082-F lists White House Television recording WHTV 6850; item-level locator improves existing collection-level entry.",
+        "language": "English and possible interpreted remarks; recording unverified",
+        "duration": "Unverified",
+        "rights": "Official US government works generally public domain; item-specific rights not checked",
+        "uncertainty": "Indexed finding aid checked, screenshot failed, recording not played; not independent corroboration of AV-481."
+      },
+      {
+        "id": "AV-842",
+        "title": "V 7425 — Secretary Rice Closing Remarks at the Annapolis Conference on Mideast peace",
+        "date": "2007-11-27",
+        "publication_date": "Finding aid modified 2020-07-08; upload unknown",
+        "source": "George W. Bush Presidential Library / NARA",
+        "url": "https://www.georgewbushlibrary.gov/s3fs-public/2020-08/20160082f-findingaid.pdf",
+        "classification": "Institutional archival item-level acquisition lead; related AV-481",
+        "summary": "Item V 7425 listed in FOIA finding aid; official State Department transcript and legacy video reference: https://2001-2009.state.gov/secretary/rm/2007/11/95755.htm",
+        "language": "English",
+        "duration": "Unverified",
+        "rights": "Government works generally public domain; item-specific rights not checked",
+        "uncertainty": "Playback and transcript alignment unverified; finding aid screenshot failed."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1229",
+        "title": "Annapolis follow-through — steering meeting and Har Homa tenders",
+        "date": "2007-12-12",
+        "source": "Reuters / White House / UN Security Council",
+        "url": "https://www.un.org/unispal/document/auto-insert-181449/",
+        "classification": "Comparative documentary assessment",
+        "summary": "Joint Understanding initiated talks and Road Map implementation. Steering committee met December 12 despite reported December 4 tenders for 307 homes at Har Homa. A tender is not a completed dwelling; diplomacy is not proof of compliance.",
+        "support": "https://georgewbush-whitehouse.archives.gov/news/releases/2007/11/text/20071127.html | https://www.ynetnews.com/articles/0%2C7340%2CL-3482011%2C00.html",
+        "counterevidence": "Quartet also condemned rocket attacks and called for Palestinian action against violence and incitement. Israel disputed treatment of Jerusalem neighborhoods as settlements; the underlying tender and original Israeli legal justification remain outstanding.",
+        "uncertainty": "No final treaty or independent determination of responsibility for later failure established."
+      },
+      {
+        "id": "CASE-1230",
+        "title": "Paris donor conference — 87 delegations versus 68 and pledge scope",
+        "date": "2007-12-17",
+        "source": "Paris conference chairs / UN / French Foreign Ministry",
+        "url": "https://www.un.org/unispal/document/auto-insert-199724/",
+        "classification": "Quantitative documentary reconciliation",
+        "summary": "Chair statement reports 87 countries and organizations and $7.4bn pledged, $3.4bn for 2008; December 21 UN briefing reports 68 States and international institutions. French 2008 retrospective gives $7.7bn and nearly $3bn disbursed. Different counts and later pledge revision not reconciled.",
+        "support": "https://www.un.org/unispal/document/auto-insert-181449/ | https://www.un.org/unispal/document/auto-insert-197713/",
+        "counterevidence": "Original participant roster and audited donor-by-donor payments outstanding; figures may use different definitions and dates.",
+        "uncertainty": "Do not treat pledges as transfers or infer diversion from totals."
+      }
+    ]
+  }
+}
