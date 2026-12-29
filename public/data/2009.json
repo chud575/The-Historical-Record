@@ -2262,6 +2262,19 @@
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "id": "I568-001",
+    "event_date": "2009-09-22",
+    "publication_date": "2009-09-22",
+    "source": "White House",
+    "kind": "Audiovisual catalogue",
+    "title": "President Obama, PM Netanyahu, and President Abbas Speak to the Press",
+    "summary": "Official public remarks before trilateral talks, following separate bilateral meetings.",
+    "url": "https://obamawhitehouse.archives.gov/video/President-Obama-PM-Netanyahu-and-President-Abbas-Speak-to-the-Press/index__q_page%3D43.html",
+    "notes": "Listed 4:13; MP4 and MP3; public domain. Private negotiation not captured; playback untested.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
     "event_date": "2009-09-23",
     "publication_date": "2009-09-23",
     "source": "Israel Ministry of Foreign Affairs",
@@ -2340,6 +2353,19 @@
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
   },
   {
+    "id": "I568-002",
+    "event_date": "2009-09-29",
+    "publication_date": "2009-09-29",
+    "source": "United Nations Office at Geneva",
+    "kind": "Press release",
+    "title": "Head of UN Fact Finding Mission on Gaza Conflict Urges Accountability for War Crimes; Insists Impunity Undermines Peace Process",
+    "summary": "Goldstone presented findings alleging serious violations by Israel and Palestinian armed groups and sought accountability.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-194554",
+    "notes": "Institutional summary, not verbatim speech or judicial verdict.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
     "event_date": "2009-10-02",
     "publication_date": null,
     "source": "UN OCHA / DPR",
@@ -2353,6 +2379,45 @@
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "id": "I568-003",
+    "event_date": "2009-10-02",
+    "publication_date": "2009-10-02",
+    "source": "Reuters / Ynet",
+    "kind": "Wire report",
+    "title": "UN rights body defers vote on Gaza war crime report",
+    "summary": "Sponsors requested deferral amid reported US diplomatic pressure.",
+    "url": "https://www.ynet.co.il/articles/0%2C7340%2CL-3784590%2C00.html",
+    "notes": "Syndicated Reuters; motivations attributed, not independently established.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "I568-004",
+    "event_date": "2009-10-02",
+    "publication_date": "2009-10-02",
+    "source": "CBS News / AP",
+    "kind": "Wire report",
+    "title": "Palestinians Drop Support For War Crimes Report",
+    "summary": "AP reported Palestinian leadership backed postponement and faced domestic criticism.",
+    "url": "https://www.cbsnews.com/news/palestinians-drop-support-for-war-crimes-report/",
+    "notes": "Syndication; contemporary reporting, not a principal network.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "I568-005",
+    "event_date": "2009-10-04",
+    "publication_date": "2009-10-04",
+    "source": "Reuters / Ynetnews",
+    "kind": "Wire report",
+    "title": "Abbas orders probe into Goldstone Report vote deferral",
+    "summary": "Reuters reported Abbas ordered an inquiry into the decision to defer.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-3785417%2C00.html",
+    "notes": "Inquiry outcome not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
     "event_date": "2009-10-07",
     "publication_date": "2009-10-07",
     "source": "Egypt / Non-Aligned Movement",
@@ -2364,6 +2429,19 @@
     "id": "I329-008",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I568-006",
+    "event_date": "2009-10-08",
+    "publication_date": "2009-10-08",
+    "source": "United Nations",
+    "kind": "Institutional news",
+    "title": "UN official seeks to defuse tension at holy site in Jerusalem",
+    "summary": "Robert Serry visited the compound sacred to Muslims and Jews and urged an end to provocations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208823/",
+    "notes": "Institutional account; no adjudication of underlying disputes.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
   },
   {
     "event_date": "2009-10-14",
@@ -2403,6 +2481,32 @@
     "notes": "Distinct decision from recorded vote on resolution S-12/1.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I568-007",
+    "event_date": "2009-10-16",
+    "publication_date": "2009-10-16",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Israel's reaction to the decision of the UN Human Rights Council",
+    "summary": "Israel rejected the resolution as biased and defended its security and civilian-protection policies.",
+    "url": "https://www.gov.il/en/pages/israel-reaction-to-the-decision-of-the-un-human-rights-council",
+    "notes": "Government position; claims about precautions and conduct require independent verification.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "I568-008",
+    "event_date": "2009-10-16",
+    "publication_date": "2009-10-16",
+    "source": "Amnesty International",
+    "kind": "Institutional statement",
+    "title": "Israel/Occupied Palestinian Territories: Human Rights Council divisions must not obstruct Gaza accountability",
+    "summary": "Amnesty criticized the resolution for failing to explicitly name violations by Palestinian armed groups while supporting investigations.",
+    "url": "https://www.amnesty.org/en/latest/news/2009/10/israel-tpo-divisiones-consejo-derechos-humanos-impedir-responder-gaza-20091016/",
+    "notes": "Advocacy assessment; distinguishes wording from mission findings.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
   },
   {
     "id": "I118-003",
@@ -2470,6 +2574,19 @@
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "id": "I568-009",
+    "event_date": "2009-10-25",
+    "publication_date": "2009-10-25",
+    "source": "ABC News",
+    "kind": "Broadcast catalogue label",
+    "title": "Middle East / Israelis vs. Palestinians / Jerusalem",
+    "summary": "Vanderbilt indexes an ABC evening news segment on Jerusalem.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2009-10",
+    "notes": "Indexed excerpt only; direct index failed; not on-air headline or playback.",
+    "language": "English (publisher text or translation)",
+    "status": "Indexed catalogue excerpt checked"
+  },
+  {
     "event_date": "2009-10-28",
     "publication_date": null,
     "source": "UN DPR",
@@ -2481,6 +2598,19 @@
     "id": "I329-014",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I568-010",
+    "event_date": "2009-10-29",
+    "publication_date": "2009-10-29",
+    "source": "United Nations General Assembly",
+    "kind": "Official document catalogue",
+    "title": "Report of the Independent International Fact-Finding Mission : note / by the President of the General Assembly",
+    "summary": "A/64/490 transmitted the report to the Assembly.",
+    "url": "https://digitallibrary.un.org/record/669889?v=pdf",
+    "notes": "Catalogue date October 29; report annex 452 pages; not adoption or criminal judgment.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue checked; underlying factual claims not independently adjudicated"
   },
   {
     "id": "I118-004",
