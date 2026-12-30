@@ -1,0 +1,101 @@
+{
+  "edition": "5.72",
+  "period": "April–May 2010",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-589",
+        "title": "Israeli authorities overseeing permanently staffed checkpoints and crossing points",
+        "period": "May 2010",
+        "created": "May 2010; OCHA Special Focus, PDF page 10",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_special_focus_2010_05_27_english.pdf#page=10",
+        "classification": "Contemporary thematic administrative and movement map",
+        "summary": "Indexed legend distinguishes overseeing authorities, Oslo areas, Green Line, barrier and settlement limits. Not private ownership or sovereign boundaries.",
+        "uncertainty": "Indexed figure description retrieved; screenshot attempt failed. Individual locations and image not visually verified.",
+        "rights": "Link only; reproduction permissions unverified"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-895",
+        "title": "US Department of State — Ramat Shlomo assurance",
+        "date": "2010-05-09",
+        "source": "US Department of State",
+        "url": "https://2009-2017.state.gov/r/pa/prs/ps/2010/05/141637.htm",
+        "classification": "Official English press statement attributing commitment to Netanyahu",
+        "quote": "there will be no construction at the Ramat Shlomo project for two years",
+        "language": "English; underlying Netanyahu wording not retrieved",
+        "summary": "US reported a project-specific commitment, not an East Jerusalem-wide moratorium.",
+        "uncertainty": "Original private terms, Israeli wording and implementation unverified."
+      },
+      {
+        "id": "QUOTE-896",
+        "title": "Arthur Avnon — reported allegation concerning flotilla organizers",
+        "date": "2010-05-31",
+        "source": "Fox News citing Danish broadcaster DR",
+        "url": "https://www.foxnews.com/world/israeli-officials-claim-aid-flotilla-had-ties-to-al-qaeda-pm-gives-military-full-support",
+        "classification": "Attributed hearsay / uncorroborated allegation",
+        "quote": "rumor had it",
+        "language": "English as reported by Fox; original language unknown",
+        "summary": "Fox attributed an allegation of al-Qaeda ties to the Israeli ambassador, who characterized the information as rumor. This does not establish a connection.",
+        "uncertainty": "Original DR interview and independent corroboration not retrieved."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-869",
+        "title": "UN Security Council meeting — May 18, 2010",
+        "date": "2010-05-18",
+        "source": "UN Security Council",
+        "url": "https://www.un.org/unispal/document/auto-insert-183464/",
+        "classification": "Official verbatim transcript; audiovisual acquisition lead",
+        "summary": "Public briefing by Robert Serry; original institutional meeting record.",
+        "duration": "Recording not retrieved",
+        "language": "Official English and interpretation",
+        "rights": "Link only; recording rights unverified",
+        "uncertainty": "Original recording, upload date and playback outstanding."
+      },
+      {
+        "id": "AV-870",
+        "title": "Storming of Gaza aid convoy",
+        "date": "2010-05-31",
+        "publication_date": "2010-05-31",
+        "source": "Al Jazeera English",
+        "url": "https://www.youtube.com/watch?v=pmhgPUXnzBU",
+        "classification": "Original broadcaster upload; description checked",
+        "summary": "Contemporary news report on the flotilla incident and conflicting accounts.",
+        "duration": "Unverified",
+        "language": "English catalogue description; audio not checked",
+        "rights": "Link only; reproduction rights unverified",
+        "uncertainty": "No full playback; source footage provenance and completeness unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1257",
+        "title": "May proximity talks: commitments versus implementation",
+        "date": "2010-05-09",
+        "source": "US Department of State; AP/Fox News; OCHA",
+        "url": "https://2009-2017.state.gov/r/pa/prs/ps/2010/05/141637.htm",
+        "classification": "Comparative documentary assessment",
+        "summary": "The US described assurances on Ramat Shlomo and incitement but withheld the complete terms. Later announcements of movement easing do not establish full implementation.",
+        "support": "https://2009-2017.state.gov/r/pa/prs/dpb/2010/05/141670.htm | https://www.foxnews.com/world/israeli-military-says-it-will-further-ease-restrictions-on-palestinian-travel-in-west-bank",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-201098 — OCHA reports limited implementation by month end and continued restrictions.",
+        "uncertainty": "Private mediation terms, project implementation and comprehensive movement changes remain unverified."
+      },
+      {
+        "id": "CASE-1258",
+        "title": "Gaza flotilla: naval blockade legality versus enforcement and civilian effects",
+        "date": "2010-05-31",
+        "source": "UN HRC fact-finding mission; UN Secretary-General panel; UN independent experts",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-187595",
+        "classification": "Comparative retrospective legal assessment; nonjudicial findings",
+        "summary": "September 2010 HRC mission viewed naval restrictions within the broader closure and found interception unlawful. September 2011 Palmer panel treated naval blockade separately and found it lawful, while criticizing the force used. Neither inquiry was a criminal court.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-205969",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-205143 — September 13, 2011 UN experts rejected the separation of blockade from broader closure.",
+        "uncertainty": "Original national investigation exhibits, conflicting testimony and full audiovisual evidence outstanding. Reports dated separately from incident."
+      }
+    ]
+  }
+}
