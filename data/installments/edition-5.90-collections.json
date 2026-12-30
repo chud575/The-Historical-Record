@@ -1,0 +1,96 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-608",
+      "title": "West Bank Access Restrictions — Nablus, Humanitarian Atlas sheet",
+      "period": "December 2012",
+      "created": "December 2012 data; atlas overview credits March 2013 production",
+      "source": "UN OCHA",
+      "url": "https://unispal.un.org/pdfs/OCHA_HumanitarianAtlas.pdf#page=8",
+      "classification": "Contemporary thematic map; indexed text retrieved; visual screenshot failed",
+      "summary": "Nablus sheet reports 77 closure obstacles in multiple categories. The atlas distinguishes administrative areas, movement restrictions and territorial lines.",
+      "uncertainty": "Historical data, not current; no cadastral or sovereignty determination. Exact sheet production date and image not verified.",
+      "rights": "Atlas states reproduction requires express UN OCHA oPt attribution; linked only."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-935",
+      "title": "China’s four-point proposal — peaceful coexistence",
+      "date": "2013-05-06",
+      "source": "Chinese Ministry of Foreign Affairs",
+      "url": "https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_676332/xgxw_676338/201305/t20130506_7972799.shtml",
+      "classification": "Original-language institutional summary; not independently verified recording",
+      "quote": "巴以两国和平共处",
+      "language": "Chinese; translation: peaceful coexistence of Palestine and Israel",
+      "summary": "The official account supports Palestinian statehood while recognizing Israel’s existence and legitimate security concerns.",
+      "uncertainty": "Not a signed bilateral agreement or verbatim recording; compare official English rendering at https://ir.china-embassy.gov.cn/eng/dtxw/201305/t20130508_1893995.htm."
+    },
+    {
+      "id": "QUOTE-936",
+      "title": "Kerry — progress on negotiations",
+      "date": "2013-06-30",
+      "source": "US State Department / UN reproduction",
+      "url": "https://www.un.org/unispal/document/auto-insert-204794/",
+      "classification": "Official English transcript excerpt reproduced by UN",
+      "quote": "the start of final status negotiations could be within reach",
+      "language": "English",
+      "summary": "Kerry described a potential resumption of negotiations, not an agreement already reached.",
+      "uncertainty": "Private terms and full playback unverified."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-905",
+      "title": "Jordan 2013 - Press Conference Breaking the Impasse",
+      "date": "2013-05-26",
+      "publication_date": "2013-05-26",
+      "source": "World Economic Forum",
+      "url": "https://www.youtube.com/watch?v=vgQ_89sjNb0",
+      "classification": "Original institutional publisher catalogue; press conference",
+      "summary": "Catalogue lists Israeli and Palestinian business figures discussing the initiative; distinct from the main plenary already catalogued as AV-514.",
+      "duration": "Unverified",
+      "language": "Not independently verified",
+      "rights": "Link only; reuse rights unverified",
+      "uncertainty": "Playback and transcript alignment not checked."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1301",
+      "title": "The $4 billion economic initiative: proposed investment versus aid disbursement",
+      "date": "2013-05-26",
+      "source": "AFP / Ahram Online",
+      "url": "https://english.ahram.org.eg/NewsPrint/72388.aspx",
+      "classification": "Comparative documentary assessment",
+      "summary": "The plan aimed to mobilize private capital; projected benefits were not realized outcomes or a US grant commitment.",
+      "support": "https://www.voanews.com/a/israeli-president-says-israelipalestinian-peace-possible/1668498.html",
+      "counterevidence": "Economic measures could complement negotiations, but the Guardian report notes Kerry distinguished them from a political solution: https://www.theguardian.com/world/2013/may/26/john-kerry-plan-palestinian-economy",
+      "uncertainty": "Investment pledges, actual disbursements and later economic outcomes not audited."
+    },
+    {
+      "id": "CASE-1302",
+      "title": "Palestinian reconciliation timetable versus governmental implementation",
+      "date": "2013-05-14",
+      "source": "AFP / Business Standard",
+      "url": "https://www.business-standard.com/article/pti-stories/fatah-hamas-agree-to-form-palestinian-unity-government-113051500850_1.html",
+      "classification": "Comparative documentary assessment",
+      "summary": "The Cairo timetable did not itself unify the Palestinian authorities. Hamdallah took office in June and his resignation was accepted June 23.",
+      "support": "https://www.foxnews.com/world/abbas-accepts-resignation-of-palestinian-pm",
+      "counterevidence": "June cabinet succession concerns the PA, not proof of a unity cabinet including Hamas.",
+      "uncertainty": "Original signed Cairo agreement and PA appointment and resignation instruments not inspected."
+    },
+    {
+      "id": "CASE-1303",
+      "title": "June shuttle diplomacy versus a negotiated agreement",
+      "date": "2013-06-30",
+      "source": "Reuters / IOL",
+      "url": "https://iol.co.za/news/world/2013-06-30-no-deal-in-kerry-middle-east-visit/",
+      "classification": "Comparative documentary assessment",
+      "summary": "Kerry assessed progress, but formal negotiations had not resumed by June 30. Settlement approval was reported just before the visit.",
+      "support": "https://www.un.org/unispal/document/auto-insert-204794/",
+      "counterevidence": "The parties’ willingness to continue diplomatic contacts is not proof of acceptance of terms; https://www.timesofisrael.com/israel-approves-new-east-jerusalem-construction/",
+      "uncertainty": "Confidential proposals and precise remaining differences unverified."
+    }
+  ]
+}
