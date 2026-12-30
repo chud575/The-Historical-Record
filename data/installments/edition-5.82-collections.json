@@ -1,0 +1,115 @@
+{
+  "edition": "5.82",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-599",
+        "title": "Land Allocated to Israeli Settlements",
+        "period": "January 2012",
+        "created": "January 2012; catalogued January 23, 2012",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_land_allocated_for_settlements_January_2012_english.pdf",
+        "classification": "Contemporary thematic administrative and land-use map",
+        "summary": "Legend differentiates fenced or patrolled areas and cultivated land, municipal boundaries, regional councils, barrier status and 1949 armistice line. Base data OCHA and Palestinian planning ministry; settlement data Peace Now and OCHA update 2008.",
+        "uncertainty": "PDF screenshot visually inspected; administrative allocation is not equivalent to privately owned land, built-up footprint or sovereign title. Underlying cadastral data and competing estimates not audited.",
+        "rights": "Link only; reproduction rights not independently established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-916",
+        "title": "King Abdullah II — Amman mediation",
+        "date": "2012-01-17",
+        "publication_date": "2012-01-17",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2012/01/17/president-obamas-bilateral-meeting-king-abdullah-jordan/index__q_page%3D28.html",
+        "classification": "Official English transcript of public remarks",
+        "quote": "this is still in the very early stages",
+        "language": "English (official transcript)",
+        "summary": "Abdullah cautioned that mediation was preliminary, in public remarks alongside Obama.",
+        "uncertainty": "Not evidence of confidential territorial offers; recording not played."
+      },
+      {
+        "id": "QUOTE-917",
+        "title": "Mahmoud Abbas — Doha agreement implementation",
+        "date": "2012-02-06",
+        "publication_date": "2012-02-06",
+        "source": "WAFA",
+        "url": "https://english.wafa.ps/page.aspx?id=NeNuVKa17992890465aNeNuVK",
+        "classification": "Attributed quotation, published English rendering",
+        "quote": "We did not sign this agreement for the sake of signing it",
+        "language": "English translation; original spoken Arabic outstanding",
+        "summary": "Abbas described the agreement as intended for implementation rather than publicity.",
+        "uncertainty": "Original recording and translation alignment not recovered; intention does not establish implementation."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-888",
+        "title": "President Obama's Bilateral Meeting with King Abdullah of Jordan",
+        "date": "2012-01-17",
+        "publication_date": "2012-01-17",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2012/01/17/president-obamas-bilateral-meeting-king-abdullah-jordan/index__q_page%3D28.html",
+        "classification": "Official institutional audiovisual catalogue and transcript",
+        "summary": "Obama and Abdullah discuss regional diplomacy including efforts to resume negotiations; MP4 and MP3 listed.",
+        "duration": "6:27 (publisher)",
+        "language": "English",
+        "rights": "Public domain according to publisher",
+        "uncertainty": "Catalogue and transcript checked; complete playback, download and alignment outstanding."
+      },
+      {
+        "id": "AV-889",
+        "title": "Abbas, Meshaal delay Palestinian unity talks: Fatah",
+        "date": "2012-02-23",
+        "publication_date": "2012-02-23",
+        "source": "AFP News Agency",
+        "url": "https://www.youtube.com/watch?v=OfqrPSSppqQ",
+        "classification": "Contemporary edited news video catalogue",
+        "summary": "AFP describes postponed Cairo talks based on a Fatah official’s statement.",
+        "duration": "0:27 (agency description)",
+        "language": "Not independently verified",
+        "rights": "AFP; link only, reuse permissions not verified",
+        "uncertainty": "Agency catalogue verified; playback and original transcript outstanding."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1279",
+        "title": "Amman 2012 — preparatory contacts versus formal negotiations",
+        "date": "2012-01-25",
+        "source": "Royal Hashemite Court / UN / Washington Post",
+        "url": "https://rhc.jo/en/news/king-holds-talks-palestinian-president",
+        "classification": "Comparative diplomatic assessment",
+        "summary": "Direct preparatory meetings resumed in January but no formal final-status negotiation or agreed borders resulted. Palestinian leadership sought a settlement halt and a 1967-lines framework; Netanyahu sought talks without preconditions.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-209940 | https://www.washingtonpost.com/world/abbas-weighs-next-moves-after-talks-with-israel-falter/2012/01/25/gIQAKbo7QQ_story.html",
+        "counterevidence": "Direct contact resumed, so absence of formal negotiations does not establish absence of dialogue; positions alone do not prove exclusive responsibility.",
+        "uncertainty": "Private proposals and meeting minutes not recovered; UN September summary is retrospective."
+      },
+      {
+        "id": "CASE-1280",
+        "title": "Doha 2012 — political bureau approval versus implementation",
+        "date": "2012-02-23",
+        "source": "PA-X / WAFA / Reuters / AP / AFP",
+        "url": "https://www.peaceagreements.org/media/documents/ag1410_566adc11d1eb2.pdf",
+        "classification": "Comparative diplomatic assessment; translated agreement visually checked",
+        "summary": "Declaration envisaged a technocratic interim cabinet under Abbas and elections. February 8 objections, February 22 reported approval and February 23 reported postponement show implementation remained contested.",
+        "support": "https://english.wafa.ps/page.aspx?id=NeNuVKa17992890465aNeNuVK | https://english.ahram.org.eg/NewsContent/2/0/34037/World/0/Hamas-split-threatens-Palestinian-unity-deal.aspx | https://english.ahram.org.eg/NewsPrint/35257.aspx",
+        "counterevidence": "https://www.timesofisrael.com/hamas-solves-internal-rift-approves-fatah-deal/amp/ — reported political bureau approval does not establish a functioning cabinet; competing anonymous or attributed accounts require corroboration.",
+        "uncertainty": "Original Arabic signed copy, internal minutes and election implementation outstanding."
+      },
+      {
+        "id": "CASE-1281",
+        "title": "Khader Adnan — conditional non-renewal versus merits ruling",
+        "date": "2012-02-21",
+        "source": "AP / WAFA / B’Tselem",
+        "url": "https://www.cbsnews.com/news/israel-to-free-palestinian-hunger-striker/",
+        "classification": "Comparative detention and due-process assessment",
+        "summary": "The agreement ended a hunger strike of 66 days and contemplated April release subject to no new substantial evidence. Adnan was reported as an Islamic Jihad member but was held under administrative detention rather than convicted in this proceeding.",
+        "support": "https://www.btselem.org/administrative_devention/20120223_adnan_ends_hunger_strike | https://english.wafa.ps/Pages/Details/113989",
+        "counterevidence": "Security authorities treated him as a threat; those assertions do not establish guilt or necessity of detention. Agreement avoided the scheduled judicial hearing; not a judicial finding of legality or illegality.",
+        "uncertainty": "Detention order, intelligence, original agreement and eventual April release require separate verification."
+      }
+    ]
+  }
+}
