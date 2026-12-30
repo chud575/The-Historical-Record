@@ -1,0 +1,114 @@
+{
+  "edition": "5.94",
+  "period": "January–February 2014",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-612",
+        "title": "Emergency Response Fund — February 2014, funds disbursed per cluster and location",
+        "period": "February 2014 reporting period",
+        "created": "Exact production/publication date unverified",
+        "source": "UN OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/hrf_2014_february_monthly_update_report.pdf#page=1",
+        "classification": "Contemporary thematic humanitarian funding map; indexed content only",
+        "summary": "Indexed first-page map depicts West Bank and Gaza locations and the 1949 armistice line alongside funding allocation charts. No ownership or sovereign-title inference.",
+        "uncertainty": "PDF direct access and screenshot failed; no numerical values or boundary details independently transcribed.",
+        "rights": "Reproduction terms unverified; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-943",
+        "title": "John Kerry — pursuit of peace at Munich",
+        "date": "2014-02-01",
+        "source": "US State Department / UN reproduction",
+        "url": "https://www.un.org/unispal/document/auto-insert-201437/",
+        "classification": "Indexed official English transcript excerpt",
+        "quote": "a long-sought and much-needed peace between Israelis and Palestinians",
+        "language": "English",
+        "summary": "Kerry described the diplomatic objective at the Munich Security Conference.",
+        "uncertainty": "Direct retrieval failed; indexed excerpt checked; no audio alignment."
+      },
+      {
+        "id": "QUOTE-944",
+        "title": "Mahmoud Abbas — third-party security force",
+        "date": "2014-02-03",
+        "source": "AFP / Ahram Online, reporting New York Times interview",
+        "url": "https://english.ahram.org.eg/NewsContentP/2/93359/World/Abbas-says-Israeli-pullout-over--years-if-NATO-dep.aspx",
+        "classification": "Attributed interview quotation via secondary reporting",
+        "quote": "They can stay to reassure the Israelis, and to protect us.",
+        "language": "English reported wording; original spoken language unverified",
+        "summary": "Abbas discussed a possible international force and a five-year withdrawal transition; the original interview was not retrieved.",
+        "uncertainty": "Interview date unclear; February 2/3 publication reporting differs; date here is AFP report date. JTA and UPI repeat the NYT account, not independent interviews."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-911",
+        "title": "Secretary Kerry Delivers Remarks at the Munich Security Conference",
+        "date": "2014-02-01",
+        "publication_date": "2014-02-01",
+        "source": "US Department of State verified YouTube channel",
+        "url": "https://www.youtube.com/watch?v=Ybavivi-rLI",
+        "classification": "Original institutional video catalogue",
+        "summary": "Joint Kerry and Hagel address; transcript indexed separately. https://2009-2017.state.gov/secretary/remarks/2014/02/221134.htm",
+        "duration": "Unverified",
+        "language": "English per transcript",
+        "rights": "Link only; item rights unverified",
+        "uncertainty": "Full playback, duration, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-912",
+        "title": "The Middle East Peace Process — breakout session",
+        "date": "2014-01-31",
+        "publication_date": "2014-01-31 (UN catalogue)",
+        "source": "Munich Security Conference / UN catalogue",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-207440",
+        "classification": "Institutional catalogue reference to original conference video",
+        "summary": "Panel with Tzipi Livni, Saeb Erekat, Martin Indyk and Tony Blair, moderated by Philip Stephens.",
+        "duration": "Unverified",
+        "language": "Unverified",
+        "rights": "Link only; reproduction terms unverified",
+        "uncertainty": "Legacy conference link listed by UN; playback and original upload date not authenticated."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1315",
+        "title": "Recognition of Israel versus recognition as Jewish nation-state",
+        "date": "2014-02-20",
+        "source": "AP / Fox News",
+        "url": "https://www.foxnews.com/world/israel-sets-off-awkward-debate-by-demanding-recognition-as-a-jewish-state",
+        "classification": "Comparative documentary assessment",
+        "summary": "The recognition dispute concerns the explicit national character demanded in the proposed agreement; it is analytically distinct from recognition of Israel itself.",
+        "support": "AP reports Netanyahu’s demand for mutual national-state recognition.",
+        "counterevidence": "Palestinian objections and the prior 1993 mutual recognition distinguish state recognition from endorsement of a specific national designation; concerns over refugees and minority rights require separate assessment.",
+        "uncertainty": "Original confidential framework and full statements not recovered; no verdict on responsibility for breakdown."
+      },
+      {
+        "id": "CASE-1316",
+        "title": "Warning about boycotts versus supporting boycotts",
+        "date": "2014-02-02",
+        "source": "AP / Fox News; ABC News",
+        "url": "https://www.foxnews.com/world/netanyahu-dismisses-kerry-warning-about-boycott-threat",
+        "classification": "Comparative rhetoric assessment",
+        "summary": "Kerry’s warning generated objections from Israeli ministers; ABC later reported his brother’s rebuttal to allegations of antisemitism.",
+        "support": "https://abcnews.com/blogs/headlines/2014/02/john-kerrys-brother-defends-him-against-anti-semitism-charges",
+        "counterevidence": "Describing a possible future campaign does not itself constitute endorsement; criticism of a government or official does not alone establish antisemitic motive.",
+        "uncertainty": "Full recording not played; intent cannot be inferred solely from contested quotations."
+      },
+      {
+        "id": "CASE-1317",
+        "title": "International security force versus Israeli permanent presence",
+        "date": "2014-02-03",
+        "source": "AFP / Ahram Online; JTA",
+        "url": "https://english.ahram.org.eg/NewsContentP/2/93359/World/Abbas-says-Israeli-pullout-over--years-if-NATO-dep.aspx",
+        "classification": "Comparative documentary assessment",
+        "summary": "Abbas reportedly offered a temporary Israeli military presence followed by a US-led NATO security arrangement. This was a conditional proposal, not an accepted deployment.",
+        "support": "https://www.jta.org/2014/02/03/israel/abbas-to-nyt-nato-force-can-patrol-palestinian-state",
+        "counterevidence": "Israel’s concern about independent security capability does not establish that it accepted an international force, nor does the proposal resolve Palestinian sovereignty or implementation.",
+        "uncertainty": "Original NYT interview and confidential proposal unavailable; NATO consent and mandate unverified."
+      }
+    ]
+  }
+}
