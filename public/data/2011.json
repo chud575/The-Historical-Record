@@ -988,6 +988,19 @@
     "status": "Source text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
+    "event_date": "2011-05-03",
+    "publication_date": "2011-05-03",
+    "source": "CBS News / AP",
+    "kind": "Syndicated news article",
+    "title": "Palestinian groups agree to reconciliation deal",
+    "summary": "Endorsement preceded the Cairo ceremony; draft left security and relations with Israel unresolved.",
+    "url": "https://www.cbsnews.com/news/palestinian-groups-agree-to-reconciliation-deal/",
+    "notes": "AP reported 15 factions; UN digest citing AFP reported 13 plus independent figures. Counting conventions unresolved.",
+    "id": "E578-001",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I124-005",
     "event_date": "2011-05-04",
     "publication_date": "2011-05-04",
@@ -1014,6 +1027,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-05-04",
+    "publication_date": "2011-05-04",
+    "source": "WAFA",
+    "kind": "Official Palestinian news agency report",
+    "title": "Abbas, Misha’al Announce End to Division at Reconciliation Ceremonies",
+    "summary": "Agency records Abbas’s declaration of unity and intended September UN approach.",
+    "url": "https://english.wafa.ps/Pages/Details/110971",
+    "notes": "Body dateline May 4; archive header December 31, 2015. Declaration not evidence of implemented reunification.",
+    "id": "E578-002",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2011-05-06",
     "publication_date": "2011-05-31",
     "source": "UN DPR / news digest",
@@ -1025,6 +1051,19 @@
     "id": "I339-003",
     "language": "English (published text or translation)",
     "status": "Source text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-05-06",
+    "publication_date": "2011-05-06",
+    "source": "UN News",
+    "kind": "Institutional news item",
+    "title": "Ban calls on Israel to take ‘decisive moves’ towards two-State solution",
+    "summary": "Ban urged resumption of talks and continued transfer of Palestinian tax revenues, and evaluated unity against existing international commitments.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-197798",
+    "notes": "UN summary of telephone discussion; not verbatim call.",
+    "id": "E578-003",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2011-05-09",
@@ -1077,6 +1116,19 @@
     "notes": "Headline wording should be read alongside the qualified speech.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-05-19",
+    "publication_date": "2011-05-19",
+    "source": "White House",
+    "kind": "Institutional audiovisual catalogue",
+    "title": "Open for Questions: The President’s Speech on the Middle East and North Africa",
+    "summary": "Ben Rhodes answered public questions after the speech.",
+    "url": "https://obamawhitehouse.archives.gov/node/44371",
+    "notes": "Listed 42:31, public domain; no playback.",
+    "id": "E578-004",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I124-010",
@@ -1261,6 +1313,19 @@
     "status": "Source text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
+    "event_date": "2011-06-02",
+    "publication_date": "2011-06-02",
+    "source": "AFP / Ahram Online",
+    "kind": "Syndicated news article",
+    "title": "France invites Israel, Palestinians to peace talks",
+    "summary": "French foreign minister Alain Juppé proposed renewed talks in Paris; acceptance not established.",
+    "url": "https://english.ahram.org.eg/NewsContent/2/8/13480/World/Region/France-invites-Israel%2C-Palestinians-to-peace-talks.aspx",
+    "notes": "Contemporary reporting, separate from existing UN digest.",
+    "id": "E578-005",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2011-06-04",
     "publication_date": "2011-06-07",
     "source": "OCHA",
@@ -1300,6 +1365,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-06-12",
+    "publication_date": "2011-06-12",
+    "source": "Al Jazeera / News Agencies",
+    "kind": "News article",
+    "title": "Hamas rejects Fayyad as unity government head",
+    "summary": "Reported Hamas opposition to the Fatah nominee for transitional prime minister.",
+    "url": "https://www.aljazeera.com/news/2011/6/12/hamas-rejects-fayyad-as-unity-government-head",
+    "notes": "Article attributes allegations against Fayyad to Hamas; not independently established.",
+    "id": "E578-006",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2011-06-13",
     "publication_date": "2011-06-30",
     "source": "UN DPR / news digest",
@@ -1311,6 +1389,19 @@
     "id": "I339-012",
     "language": "English (published text or translation)",
     "status": "Source text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-06-14",
+    "publication_date": "2011-06-14",
+    "source": "Al Jazeera / News Agencies",
+    "kind": "News article",
+    "title": "Fatah and Hamas to hold talks in Cairo",
+    "summary": "Negotiators reported progress on prisoners while the prime minister remained unresolved.",
+    "url": "https://www.aljazeera.com/news/2011/6/14/fatah-and-hamas-to-hold-talks-in-cairo",
+    "notes": "Predicted announcement the following week was not an accomplished outcome.",
+    "id": "E578-007",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I124-020",
@@ -1326,6 +1417,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-06-20",
+    "publication_date": "2011-06-20",
+    "source": "Reuters / DefenceWeb",
+    "kind": "Syndicated news article",
+    "title": "Fatah calls off Cairo unity meeting with Hamas",
+    "summary": "Reuters reported delay in announcing a cabinet amid disagreement on the prime minister.",
+    "url": "https://defenceweb.co.za/governance/governance-governance/fatah-calls-off-cairo-unity-meeting-with-hamas/",
+    "notes": "Publication date; separate from June 19 UN digest. Fatah officials’ explanation attributed.",
+    "id": "E578-008",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2011-06-23",
     "publication_date": "2011-06-23",
     "source": "UN CEIRPP",
@@ -1337,6 +1441,19 @@
     "id": "I339-013",
     "language": "English (published text or translation)",
     "status": "Source text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-06-24",
+    "publication_date": "2011-06-24",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report catalogue",
+    "title": "Protection of Civilians Weekly Report | 8 - 21 June 2011",
+    "summary": "OCHA reported continuing Rafah movement restrictions and displacement, among other humanitarian concerns.",
+    "url": "https://www.ochaopt.org/content/protection-civilians-weekly-report-8-21-june-2011",
+    "notes": "Publication date, reporting window June 8–21; catalogue text, not full report audit.",
+    "id": "E578-009",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I124-021",
