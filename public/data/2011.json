@@ -156,6 +156,45 @@
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "id": "E576-001",
+    "event_date": "2011-01-23",
+    "publication_date": "2011-01-23",
+    "source": "Al Jazeera",
+    "kind": "Publisher FAQ",
+    "title": "FAQ: The Palestine Papers",
+    "summary": "Publisher reports 1,684 files and explains that PDFs were regenerated and some personal information redacted. Document categories differ in evidentiary weight.",
+    "url": "https://www.aljazeera.com/news/2011/1/23/faq-the-palestine-papers",
+    "notes": "Publisher provenance claim; individual originals and metadata not independently authenticated.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E576-002",
+    "event_date": "2011-01-23",
+    "publication_date": "2011-01-23",
+    "source": "The Guardian",
+    "kind": "Published negotiating document",
+    "title": "The Palestine papers: Olmert’s offer to the Palestinians",
+    "summary": "Published Palestinian record of Israeli proposals involving territorial exchanges and limited refugee admissions.",
+    "url": "https://www.theguardian.com/world/palestine-papers-documents/4736",
+    "notes": "Published January 23, 2011; underlying 2008 negotiations; not a signed agreement.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E576-003",
+    "event_date": "2011-01-23",
+    "publication_date": "2011-01-23",
+    "source": "Al Jazeera",
+    "kind": "Publisher analysis",
+    "title": "The “napkin map” revealed",
+    "summary": "Describes a Palestinian rendering of an Israeli territorial proposal; not the original Israeli map or agreed borders.",
+    "url": "https://www.aljazeera.com/amp/news/2011/1/23/the-napkin-map-revealed",
+    "notes": "2011 publication; 2008 proposal. Do not equate different drafts.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I123-006",
     "event_date": "2011-01-24",
     "publication_date": "2011-01-24",
@@ -193,6 +232,32 @@
     "id": "I337-008",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E576-004",
+    "event_date": "2011-01-25",
+    "publication_date": "2011-01-25",
+    "source": "Australian Broadcasting Corporation",
+    "kind": "Publisher report",
+    "title": "Abbas furious over explosive Jerusalem leaks",
+    "summary": "Reports Palestinian leaders disputing the interpretation and accuracy of leaked negotiating documents.",
+    "url": "https://www.abc.net.au/news/2011-01-25/abbas-furious-over-explosive-jerusalem-leaks/1916628",
+    "notes": "Australian ABC, not US ABC; article dated January 25 local time; reactions earlier.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E576-005",
+    "event_date": "2011-01-26",
+    "publication_date": "2011-01-26",
+    "source": "The Guardian / Saeb Erekat",
+    "kind": "First-person opinion",
+    "title": "The Palestine papers are a distraction from the real issue",
+    "summary": "Erekat denies concluded concessions and describes negotiations as conditional on a comprehensive agreement and referendum.",
+    "url": "https://www.theguardian.com/commentisfree/2011/jan/26/palestine-papers-are-a-distraction?INTCMP=SRCH",
+    "notes": "Author’s public defense, not independent proof of all claims.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I123-007",
@@ -299,6 +364,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "E576-006",
+    "event_date": "2011-02-12",
+    "publication_date": "2011-02-12",
+    "source": "McClatchy / Vindy Archives",
+    "kind": "Syndicated publisher report",
+    "title": "Chief Palestinian negotiator resigns in wake of Egyptian upheaval",
+    "summary": "Reports Erekat tendered resignation and PA election announcement after Egyptian upheaval.",
+    "url": "https://vindyarchives.com/news/2011/feb/12/chief-palestinian-negotiator-resigns-wake-egyptian/",
+    "notes": "Acceptance of resignation was unclear at publication.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I123-011",
     "event_date": "2011-02-14",
     "publication_date": "2011-02",
@@ -310,6 +388,32 @@
     "notes": "Descriptive label; underlying original news reports and official orders not checked.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E576-007",
+    "event_date": "2011-02-14",
+    "publication_date": "2011-02-14",
+    "source": "The Guardian",
+    "kind": "Publisher report",
+    "title": "Palestinian Authority cabinet resigns",
+    "summary": "Reports cabinet resignation and Fayyad’s government formation plans amid calls for elections.",
+    "url": "https://www.theguardian.com/world/2011/feb/14/palestinian-authority-cabinet-resigns",
+    "notes": "Contemporaneous interpretation of Egypt’s role disputed by Hanan Ashrawi.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E576-008",
+    "event_date": "2011-02-14",
+    "publication_date": "2011-02-14",
+    "source": "Fox News / AP",
+    "kind": "Syndicated publisher report",
+    "title": "Israel fears a more hostile regime in Egypt",
+    "summary": "Reports Israeli concerns following Mubarak’s departure despite Egyptian military reassurance about the peace treaty.",
+    "url": "https://www.foxnews.com/world/israel-fears-a-more-hostile-regime-in-egypt",
+    "notes": "Updated November 17, 2014; contemporary concerns, not a prediction established as fact.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I123-012",
@@ -388,6 +492,32 @@
     "notes": "Official English transcript; policy rationale is attributed, not independently proven.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E576-009",
+    "event_date": "2011-02-18",
+    "publication_date": "2011-02-18",
+    "source": "ABC News",
+    "kind": "Publisher interview report",
+    "title": "Hillary Clinton: Israeli Settlements 'Illegitimate'",
+    "summary": "Clinton stated US opposition to settlements in an interview taped before the Security Council veto.",
+    "url": "https://abcnews.com/Politics/hillary-clinton-israeli-settlements-illegitimate/story?id=12952834",
+    "notes": "US ABC interview report; original recording not played.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E576-010",
+    "event_date": "2011-02-18",
+    "publication_date": "2011-02-18",
+    "source": "UN Security Council",
+    "kind": "Official meeting press summary",
+    "title": "SECURITY COUNCIL FAILS TO ADOPT TEXT DEMANDING THAT ISRAEL HALT SETTLEMENT ACTIVITY",
+    "summary": "Reports vote of 14 in favor and US veto of draft S/2011/24; summary distinct from existing verbatim record.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197816/",
+    "notes": "Official summary; rejected draft is not adopted resolution.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I123-018",
