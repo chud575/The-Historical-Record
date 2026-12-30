@@ -1,0 +1,98 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-605",
+      "title": "Land Allocated to Israeli Settlements — December 2012 factsheet",
+      "period": "December 2012",
+      "created": "Map credit January 2012; factsheet December 2012",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_settlements_FactSheet_December_2012_english.pdf#page=2",
+      "classification": "Contemporary thematic map, later update of earlier cartography",
+      "summary": "Separates fenced or patrolled land, municipal boundaries, regional councils and barrier status; includes incident statistics. Not a parcel ownership or sovereign-title map.",
+      "uncertainty": "Indexed PDF labels checked, screenshot failed. Earlier cartographic base and December statistical update are distinct; exact geometry and incident revisions unaudited.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-929",
+      "title": "Mahmoud Abbas — International Day of Solidarity message",
+      "date": "2012-11-29",
+      "source": "PA statement / UN reproduction",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-199183",
+      "classification": "Institutional English rendering of written statement",
+      "quote": "we remain committed to the two-State solution",
+      "language": "English published rendering; Arabic original unverified",
+      "summary": "Message issued before vote, read by foreign minister according to contemporary reporting; distinct from General Assembly speech.",
+      "uncertainty": "Original signed or Arabic text and delivery alignment outstanding."
+    },
+    {
+      "id": "QUOTE-930",
+      "title": "Michael Oren — settlement announcement as preliminary plan",
+      "date": "2012-12-17",
+      "source": "ABC News / Jake Tapper",
+      "url": "https://abcnews.com/blogs/politics/2012/12/man-in-the-middle-israeli-ambassadors-inside-account-of-obama-netanyahu-relationship",
+      "classification": "Attributed interview quotation in publisher article",
+      "quote": "this was just a preliminary plan",
+      "language": "English",
+      "summary": "Oren characterized plans as a response to the UN initiative and not current construction. This is his account, not a permitting audit.",
+      "uncertainty": "Full video playback and project-level records outstanding."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-899",
+      "title": "Full Speech: Mahmoud Abbas addresses the UN",
+      "date": "2012-11-29",
+      "publication_date": "2012-11-29",
+      "source": "Al Jazeera English",
+      "url": "https://www.youtube.com/watch?v=Hsv0GUNcGG8",
+      "classification": "Original broadcaster upload; full speech per catalogue title",
+      "summary": "Abbas addresses General Assembly concerning status upgrade. Distinct from solidarity-day written message.",
+      "duration": "Unverified",
+      "language": "Original speech language and interpretation track not independently audited",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "Publisher catalogue checked; full playback and transcript alignment outstanding."
+    },
+    {
+      "id": "AV-900",
+      "title": "La ONU vota a favor de que Palestina se convierta en Estado observador no miembro",
+      "date": "2012-11-29",
+      "publication_date": "2012-11-29",
+      "source": "RTVE",
+      "url": "https://www.rtve.es/play/videos/la-noche-en-24h/onu-vota-favor-palestina-se-convierta-estado-observador-no-miembro/1595268/",
+      "classification": "Contemporary broadcaster report, not full proceedings",
+      "summary": "Spanish television report on vote and status change.",
+      "duration": "00:03:27 (publisher catalogue)",
+      "language": "Spanish",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "Catalogue checked; playback and transcript outstanding."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1293",
+      "title": "Observer State vote and Palestinian factional positions",
+      "date": "2012-12-08",
+      "source": "PLO / UN / Reuters",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-204728",
+      "classification": "Comparative documentary assessment",
+      "summary": "Compare the PLO diplomatic initiative with Meshaal’s rejection of recognition of Israel. A vote for observer status does not demonstrate a unified Palestinian negotiating position.",
+      "support": "https://www.un.org/unispal/en/document/auto-insert-194067 | https://news.co.cr/feted-in-gaza-hamas-leader-hits-out-at-israel/20931/",
+      "counterevidence": "Abbas explicitly advocated a two-state settlement; Meshaal’s statement cannot be attributed to all Palestinians. Israel and the US opposed the upgrade, arguing for direct negotiations.",
+      "uncertainty": "Original Arabic texts and factional implementation records outstanding."
+    },
+    {
+      "id": "CASE-1294",
+      "title": "E1 planning, construction and territorial continuity",
+      "date": "2012-12-17",
+      "source": "UN OCHA / ABC News",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_settlements_FactSheet_December_2012_english.pdf",
+      "classification": "Comparative documentary assessment",
+      "summary": "The UN warned of effects of planned settlement expansion on Palestinian territorial continuity. Oren described preliminary plans rather than ongoing building.",
+      "support": "https://www.un.org/unispal/en/document/auto-insert-195288 | https://www.un.org/unispal/en/document/auto-insert-202004",
+      "counterevidence": "https://abcnews.com/blogs/politics/2012/12/man-in-the-middle-israeli-ambassadors-inside-account-of-obama-netanyahu-relationship | An announcement is distinct from approval, tender, construction or legal title; domestic characterization does not settle international legality.",
+      "uncertainty": "Original E1 project documents, parcel records and transport scenario analysis outstanding."
+    }
+  ]
+}
