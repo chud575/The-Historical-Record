@@ -1,0 +1,115 @@
+{
+  "edition": "5.83",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-600",
+        "title": "Gaza Strip: Access and Movement",
+        "period": "April 2012",
+        "created": "April 2012; published in May 2012 report, printed p. 28",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_fragmented_lives_annual_report_2012_05_29_english.pdf#page=28",
+        "classification": "Contemporary thematic access-restriction map",
+        "summary": "Map distinguishes built-up areas, open/closed crossing classifications, armistice line and land/maritime access restrictions. The legend labels the armistice line 1950; this is the cartographer’s wording, not a new sovereignty determination.",
+        "uncertainty": "Screenshot visually inspected; underlying spatial data and legal conclusions not independently audited. Historical snapshot only; not a cadastral or sovereign boundary map.",
+        "rights": "Link only; reproduction rights not independently established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-918",
+        "title": "Middle East Quartet — unilateral actions",
+        "date": "2012-04-11",
+        "publication_date": "2012-04-11",
+        "source": "UN / Quartet",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-207661",
+        "classification": "Original institutional English-language press release",
+        "quote": "unilateral and provocative actions by either party",
+        "language": "English published statement; French listed",
+        "summary": "Quartet expressed concern about unilateral acts including settlement activity and supported renewed negotiations.",
+        "uncertainty": "Joint diplomatic position, not a finding about every incident."
+      },
+      {
+        "id": "QUOTE-919",
+        "title": "Hanin Zoabi — Land Day and indigeneity",
+        "date": "2012-03-30",
+        "publication_date": "2015-07-30",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=ZIqxDWmZKtc",
+        "classification": "Attributed soundbite in original agency shotlist",
+        "quote": "We are the indigenous people.",
+        "language": "English, according to AP shotlist",
+        "summary": "Israeli Arab Knesset member asserted Palestinian indigeneity during a Land Day demonstration.",
+        "uncertainty": "Playback and transcript alignment outstanding; political self-identification does not adjudicate competing historical claims."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-890",
+        "title": "Clashes, funerals, reaction after day of protest in Middle East",
+        "date": "2012-03-30",
+        "publication_date": "2015-07-30",
+        "source": "AP Archive",
+        "url": "https://www.youtube.com/watch?v=ZIqxDWmZKtc",
+        "classification": "Original agency edited footage and shotlist catalogue",
+        "summary": "Land Day protests and statements from Israeli military spokeswoman Avital Leibovich and Knesset members Hanin Zoabi and Mohammad Barakeh.",
+        "duration": "Not verified",
+        "language": "English and Hebrew soundbites (AP shotlist); Hebrew translation published by AP",
+        "rights": "AP licensing required for reuse; link only",
+        "uncertainty": "Catalogue and shotlist checked; complete playback not performed."
+      },
+      {
+        "id": "AV-891",
+        "title": "Israel releases Sheikh Khader Adnan",
+        "date": "2012-04-17",
+        "publication_date": "2012-04-18",
+        "source": "Al Jazeera Arabic",
+        "url": "https://www.youtube.com/watch?v=HFsUqEr5vv4",
+        "classification": "Original broadcaster news video catalogue; English-rendered listing title",
+        "summary": "Shireen Abu Akleh reports Adnan’s release after the prior hunger strike and other detainees’ protests.",
+        "duration": "Not verified",
+        "language": "Arabic broadcaster; original spoken text not transcribed",
+        "rights": "Link only; reuse rights unverified",
+        "uncertainty": "Catalogue lists April 18 broadcast; release April 17 corroborated by Amnesty and Times of Israel. Playback not performed."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1282",
+        "title": "March ceasefire — reported de-escalation versus formal agreement",
+        "date": "2012-03-13",
+        "source": "Fox News / AP; UN DPR",
+        "url": "https://www.foxnews.com/world/israel-gaza-violence-ebbs-as-reported-truce-takes-effect",
+        "classification": "Comparative conflict reporting assessment",
+        "summary": "AP reported easing hostilities following Egyptian mediation. Earlier AP reporting documented civilian harm and disruption on both sides. A reported truce differs from a signed agreement or lasting cessation.",
+        "support": "https://www.foxnews.com/world/israeli-airstrikes-kill-3-palestinian-civilians-2-militants.amp | https://www.un.org/unispal/en/document/auto-insert-210176",
+        "counterevidence": "AP noted no official announcement by Israel or Gaza’s Hamas rulers at publication. Egyptian mediation attribution does not settle terms or subsequent compliance.",
+        "uncertainty": "Signed text, independently audited incident data and ceasefire monitoring outstanding."
+      },
+      {
+        "id": "CASE-1283",
+        "title": "Abbas–Netanyahu letters — diplomatic contact versus substantive agreement",
+        "date": "2012-04-17",
+        "source": "UN News / Quartet / UN DPR",
+        "url": "https://www.un.org/unispal/document/auto-insert-192918/",
+        "classification": "Comparative diplomatic assessment",
+        "summary": "April dialogue and delivery of Abbas’s letter confirm renewed diplomatic contact. The September UN retrospective records a May 12 response and confidential correspondence.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-207661 | https://www.un.org/unispal/en/document/auto-insert-209940",
+        "counterevidence": "Quartet cited fragility and unilateral activity; no public agreed final-status text or evidence of resumption of full talks.",
+        "uncertainty": "Private correspondence and negotiating minutes outstanding; May response cross-reference retrospective."
+      },
+      {
+        "id": "CASE-1284",
+        "title": "Outpost authorization — domestic status versus international legality",
+        "date": "2012-04-24",
+        "source": "JTA / Reuters / Washington Post",
+        "url": "https://www.jta.org/2012/04/24/israel/israeli-govt-committee-legalizes-three-outposts",
+        "classification": "Comparative legal and territorial assessment",
+        "summary": "The Israeli ministerial committee authorized three previously unauthorized communities under domestic administrative arrangements. The UN and United States objected.",
+        "support": "https://www.ynetnews.com/articles/www.ynetnews.com/articles/0%2C7340%2CL-4220794%2C00.html | https://www.washingtonpost.com/world/middle_east/israel-legalizes-three-settlement-outposts/2012/04/24/gIQAbpfieT_story.html",
+        "counterevidence": "Israel differentiates authorized settlements and unauthorized outposts; international opposition applies more broadly. Domestic authorization neither resolves sovereignty nor proves private ownership.",
+        "uncertainty": "Original committee decision, cadastral files and relevant court rulings outstanding."
+      }
+    ]
+  }
+}
