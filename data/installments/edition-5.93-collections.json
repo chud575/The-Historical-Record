@@ -1,0 +1,126 @@
+{
+  "edition": "5.93",
+  "period": "November–December 2013",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-611",
+        "title": "Red Sea–Dead Sea Water Conveyance Study Program — proposed layout (IBRD 38265)",
+        "period": "Proposal discussed in 2013; displayed September 2014",
+        "created": "Map date not established; presentation September 7–9, 2014",
+        "source": "World Bank Map Design Unit / Yacov Tsur, IWREC",
+        "url": "https://www.worldbank.org/content/dam/Worldbank/Feature%20Story/SDN/Water/events/IWREC2014-Session1A-Water-Needs-Jordan-YacovTsur-Sept8.pdf#page=14",
+        "classification": "Engineering proposal map; visual PDF page 14 verified",
+        "summary": "Shows proposed infrastructure in the Wadi Araba corridor from Aqaba toward the Dead Sea, alongside geographic and boundary labels. Distinguish the larger feasibility proposal from the smaller December 2013 memorandum.",
+        "uncertainty": "Original map production date and relationship of each engineering feature to signed MOU not verified; no inference of sovereign title or ownership.",
+        "rights": "Link only; reproduction rights not verified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-941",
+        "title": "Benjamin Netanyahu — two states and security",
+        "date": "2013-12-05",
+        "source": "US State Department",
+        "url": "https://2009-2017.state.gov/secretary/remarks/2013/12/218347.htm",
+        "classification": "Official English-language transcript",
+        "quote": "a peace based on two states for two peoples",
+        "language": "English (official transcript)",
+        "summary": "Public statement of a two-state objective with Israeli security conditions.",
+        "uncertainty": "Not acceptance of particular borders or a signed agreement; recording not aligned."
+      },
+      {
+        "id": "QUOTE-942",
+        "title": "Israeli ministerial team — third prisoner release authorization",
+        "date": "2013-12-28",
+        "source": "Israeli Prime Minister’s Office",
+        "url": "https://www.gov.il/he/pages/spokepales281213",
+        "classification": "Original Hebrew institutional statement; researcher translation",
+        "quote": "אושר הערב שחרור של 26 אסירים פלסטינים.",
+        "language": "Hebrew; English translation: The release of 26 Palestinian prisoners was approved this evening.",
+        "summary": "The statement explicitly dates the underlying cabinet decision to July 28, 2013.",
+        "uncertainty": "Approval distinct from release; individual case records not audited."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-909",
+        "title": "Secretary Kerry Delivers Remarks With Israeli Prime Minister Benjamin Netanyahu",
+        "date": "2013-12-05",
+        "publication_date": "2013-12-05",
+        "source": "US Department of State verified channel",
+        "url": "https://www.youtube.com/watch?v=eVz1DlyQGds",
+        "classification": "Official upload; catalogue checked",
+        "summary": "Jerusalem remarks; official transcript separately recovered.",
+        "duration": "Unverified",
+        "language": "English per transcript",
+        "rights": "Link only; rights unverified",
+        "uncertainty": "Full playback, duration, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-910",
+        "title": "Secretary Kerry Delivers Remarks With President Mahmoud Abbas",
+        "date": "2013-12-05",
+        "publication_date": "2013-12-06",
+        "source": "US Department of State verified channel",
+        "url": "https://www.youtube.com/watch?v=go1HwfZxaE4",
+        "classification": "Official upload; catalogue checked",
+        "summary": "Kerry’s public remarks in Ramallah; title does not establish that Abbas spoke in the recording.",
+        "duration": "Unverified",
+        "language": "English per transcript",
+        "rights": "Link only; rights unverified",
+        "uncertainty": "Event and upload dates differ; playback and alignment pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1311",
+        "title": "Security discussions versus a mutually accepted Jordan Valley plan",
+        "date": "2013-12-05",
+        "source": "US State Department",
+        "url": "https://2009-2017.state.gov/r/pa/prs/dpb/2013/12/218388.htm",
+        "classification": "Comparative documentary assessment",
+        "summary": "The US briefing identifies ongoing security work. Netanyahu emphasized Israeli self-defense; Kerry’s account of the Abbas meeting identifies sovereignty as a key issue.",
+        "support": "https://2009-2017.state.gov/secretary/remarks/2013/12/218347.htm ; https://2009-2017.state.gov/secretary/remarks/2013/12/218371.htm",
+        "counterevidence": "Public statements do not show agreed force deployment, duration, or sovereignty. The December UN digest reports Palestinian objection to a proposed Israeli presence.",
+        "uncertainty": "Confidential drafts and original Palestinian statements required."
+      },
+      {
+        "id": "CASE-1312",
+        "title": "Trilateral water cooperation versus final-status agreement or completed project",
+        "date": "2013-12-09",
+        "source": "World Bank / UN reproduction",
+        "url": "https://www.un.org/unispal/document/auto-insert-206691/",
+        "classification": "Comparative documentary assessment",
+        "summary": "World Bank confirms a water-sharing memorandum signed December 9. This is specific sectoral cooperation, not an Israeli-Palestinian final peace agreement.",
+        "support": "https://www.jta.org/2013/12/09/israel/agreement-will-connect-red-sea-dead-sea",
+        "counterevidence": "Larger feasibility scheme and smaller memorandum differ; environmental concerns and implementation require separate study.",
+        "uncertainty": "Signed text, engineering contracts, environmental review, later actual water delivery not audited."
+      },
+      {
+        "id": "CASE-1313",
+        "title": "Prisoner release: July cabinet decision, December approval and implementation",
+        "date": "2013-12-31",
+        "source": "Israeli Prime Minister’s Office / AP",
+        "url": "https://www.gov.il/he/pages/spokepales281213",
+        "classification": "Comparative documentary assessment",
+        "summary": "Original July 28 government statement and December 28 Hebrew statement resolve the earlier July 28/29 dating discrepancy. AP reports third tranche completion, making 78 of 104 planned releases.",
+        "support": "https://www.gov.il/en/pages/spokemasa280713 ; https://www.foxnews.com/world/palestinians-convicted-in-terror-attacks-released-as-part-of-peace-deal.amp",
+        "counterevidence": "Release does not establish innocence or guilt beyond underlying judgments; neither official statements nor celebrations establish positions of whole populations.",
+        "uncertainty": "Individual case histories and fourth tranche remain separate research questions."
+      },
+      {
+        "id": "CASE-1314",
+        "title": "Framework negotiations versus final settlement",
+        "date": "2013-12-23",
+        "source": "AP / Times of Israel",
+        "url": "https://www.timesofisrael.com/for-first-time-palestinians-back-framework-peace-agreement/",
+        "classification": "Comparative documentary assessment",
+        "summary": "December reporting documents Palestinian criticism of an outline followed by Erekat’s conditional willingness to extend talks if a framework existed.",
+        "support": "https://www.foxnews.com/world/senior-palestinian-blasts-us-push-for-framework-agreement-with-israel-says-its-too-vague ; https://www.timesofisrael.com/erekat-no-direct-talks-with-israel-in-weeks/",
+        "counterevidence": "A conditional willingness to extend negotiations does not establish agreement on the framework or on substantive issues.",
+        "uncertainty": "Confidential drafts, original interviews, and formal acceptance records not retrieved."
+      }
+    ]
+  }
+}
