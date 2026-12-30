@@ -65,6 +65,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "E594-001",
+    "event_date": "2014-01-06",
+    "publication_date": "2014-01-06",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian officials express concerns about US ideas on Jerusalem in peace deal with Israel",
+    "summary": "AP reports Palestinian objections to possible language on Jerusalem in the US framework.",
+    "url": "https://www.foxnews.com/world/palestinian-officials-express-concerns-about-us-ideas-on-jerusalem-in-peace-deal-with-israel",
+    "notes": "Unnamed official; confidential draft not recovered. Updated December 4, 2015.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I355-001",
     "event_date": "2014-01-08",
     "publication_date": "2014-01-31",
@@ -76,6 +89,19 @@
     "notes": "Original report and event details require authentication.",
     "language": "English (published text or translation)",
     "status": "Secondary chronology checked; original source pending"
+  },
+  {
+    "id": "E594-002",
+    "event_date": "2014-01-10",
+    "publication_date": "2014-01-10",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli official's population swap proposal to Palestinians angers Israel's Arab minority",
+    "summary": "AP reports Avigdor Lieberman’s proposal to redraw borders and objections among Arab citizens of Israel.",
+    "url": "https://www.foxnews.com/world/israeli-officials-population-swap-proposal-to-palestinians-angers-israels-arab-minority",
+    "notes": "Proposal, not a signed agreement or executed transfer; updated December 5, 2015.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I135-004",
@@ -195,6 +221,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "E594-003",
+    "event_date": "2014-01-31",
+    "publication_date": "2014-01-31",
+    "source": "Munich Security Conference / UN archive",
+    "kind": "Video catalogue",
+    "title": "Munich Security Conference - The Middle East Peace Process - Breakout session/Non-UN document",
+    "summary": "Institutional catalogue identifies a panel featuring Livni, Erekat, Indyk and Blair.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207440",
+    "notes": "Catalogue label, not a broadcast headline; recording date and listed publication date January 31; duration and playback unverified.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I135-007",
     "event_date": "2014-02-01",
     "publication_date": "2014",
@@ -219,6 +258,32 @@
     "notes": "Retrospective official briefing, not a verbatim record of Quartet discussions.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E594-004",
+    "event_date": "2014-02-01",
+    "publication_date": "2014-02-01",
+    "source": "US Department of Defense",
+    "kind": "Official transcript",
+    "title": "Secretary Kerry and Secretary Hagel Question and Answer at the Munich Security Conference",
+    "summary": "The discussion followed a panel with Israeli and Palestinian negotiators.",
+    "url": "https://content.govdelivery.com/accounts/USDOD/bulletins/a2c73e?reqfrom=share",
+    "notes": "Official English transcript bulletin; not evidence of final agreement.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E594-005",
+    "event_date": "2014-02-02",
+    "publication_date": "2014-02-02",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Netanyahu dismisses Kerry warning about boycott threat",
+    "summary": "AP reports Netanyahu’s rejection of the boycott warnings and criticism by Israeli ministers.",
+    "url": "https://www.foxnews.com/world/netanyahu-dismisses-kerry-warning-about-boycott-threat",
+    "notes": "Distinguish warning about others’ possible actions from advocacy of a boycott. Updated December 10, 2015.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I355-009",
@@ -273,6 +338,32 @@
     "status": "Secondary chronology checked; original source pending"
   },
   {
+    "id": "E594-006",
+    "event_date": "2014-02-14",
+    "publication_date": "2014-02-14",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "John Kerry's Brother Defends Him Against Anti-Semitism Charges",
+    "summary": "Ali Weinberg reports Cameron Kerry’s response to allegations made by Israeli politicians.",
+    "url": "https://abcnews.com/blogs/headlines/2014/02/john-kerrys-brother-defends-him-against-anti-semitism-charges",
+    "notes": "Allegations and rebuttal are attributed; neither establishes motive independently.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E594-007",
+    "event_date": "2014-02-18",
+    "publication_date": "2014-02-18",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli-Arab demographic balance takes center stage as Kerry pushes partition deal",
+    "summary": "AP discusses demographic projections as a factor in Israeli arguments for partition.",
+    "url": "https://www.foxnews.com/world/israeli-arab-demographic-balance-takes-center-stage-as-kerry-pushes-partition-deal",
+    "notes": "Demographic projections are not proof of future outcomes or exclusive land rights; updated December 3, 2015.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I355-013",
     "event_date": "2014-02-19",
     "publication_date": "2014-02-19",
@@ -297,6 +388,19 @@
     "notes": "Publisher displays December 5, 2015 update; original snapshot unavailable.",
     "language": "English (published text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E594-008",
+    "event_date": "2014-02-20",
+    "publication_date": "2014-02-20",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel sets off awkward debate by demanding recognition as a 'Jewish state'",
+    "summary": "AP reports Netanyahu’s explicit recognition demand and Palestinian opposition.",
+    "url": "https://www.foxnews.com/world/israel-sets-off-awkward-debate-by-demanding-recognition-as-a-jewish-state",
+    "notes": "Date is reporting date; speech cited from earlier that week, exact date unverified. Updated December 3, 2015.",
+    "language": "English (publisher text)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I355-015",
