@@ -1,5 +1,18 @@
 [
   {
+    "event_date": "2013-01-04",
+    "publication_date": "2013-01-04",
+    "source": "Reuters / Ynetnews",
+    "kind": "Wire report",
+    "title": "Gaza marks Fatah's 48th anniversary",
+    "summary": "Hamas permitted a mass Fatah rally in Gaza, the first since the 2007 split according to Reuters.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4328486%2C00.html",
+    "notes": "Attendance estimate not independently audited.",
+    "id": "E588-001",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I131-001",
     "event_date": "2013-01-06",
     "publication_date": "2013-01-31",
@@ -37,6 +50,19 @@
     "notes": "Later institutional account; not a contemporary headline.",
     "language": "English (published text or translation)",
     "status": "Source text checked; original evidence or playback not fully audited"
+  },
+  {
+    "event_date": "2013-01-11",
+    "publication_date": "2013-01-11",
+    "source": "Reuters / Ynetnews",
+    "kind": "Wire report",
+    "title": "Palestinians erect outpost in E1 zone",
+    "summary": "Activists established the Bab al-Shams tent encampment to protest settlement plans.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4331277%2C00.html",
+    "notes": "No cadastral ownership determination. Al Jazeera reported a different tent count.",
+    "id": "E588-002",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I131-002",
@@ -91,6 +117,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2013-01-22",
+    "publication_date": "2013-01-22",
+    "source": "CBS News / AP",
+    "kind": "Wire report",
+    "title": "Exit polls show Netanyahu win, but with stunning setbacks",
+    "summary": "Exit polls indicated that the Likud-Yisrael Beiteinu alliance lost seats, requiring coalition negotiations.",
+    "url": "https://www.cbsnews.com/news/exit-polls-show-netanyahu-win-but-with-stunning-setbacks/",
+    "notes": "Exit polls, not final results; supplementary US network.",
+    "id": "E588-003",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I349-004",
     "event_date": "2013-01-23",
     "publication_date": "2013-01-23",
@@ -102,6 +141,19 @@
     "notes": "SC/10895; press summary, not full verbatim record.",
     "language": "English (published text or translation)",
     "status": "Source text checked; original evidence or playback not fully audited"
+  },
+  {
+    "event_date": "2013-01-23",
+    "publication_date": "2013-01-23",
+    "source": "Fox News / AP",
+    "kind": "Wire report",
+    "title": "Rise of Israeli centrist raises hopes for resuming peace talks with the Palestinians",
+    "summary": "AP described Yesh Atid’s electoral gains and possible influence on negotiations.",
+    "url": "https://www.foxnews.com/world/rise-of-israeli-centrist-raises-hopes-for-resuming-peace-talks-with-the-palestinians",
+    "notes": "Publisher displays update December 8, 2015. Political prospects are analysis, not a result.",
+    "id": "E588-004",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I349-005",
@@ -154,6 +206,19 @@
     "notes": "Syndicated article; original Reuters dispatch not separately recovered.",
     "language": "English",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2013-01-31",
+    "publication_date": "2013-01-31",
+    "source": "Reuters / Irish Times",
+    "kind": "Wire report",
+    "title": "UN urges Israel to end settlement",
+    "summary": "UN investigators recommended ending settlements and withdrawal of settlers. Reuters also reported Israeli objections to the Council and refusal to cooperate.",
+    "url": "https://www.irishtimes.com/news/un-urges-israel-to-end-settlement-1.1072434",
+    "notes": "Mission findings are not a criminal conviction; existing UN report record retained.",
+    "id": "E588-005",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I349-006",
@@ -221,6 +286,19 @@
     "status": "Source text checked; original evidence or playback not fully audited"
   },
   {
+    "event_date": "2013-02-19",
+    "publication_date": "2013-02-19",
+    "source": "Reuters / Ynetnews",
+    "kind": "Wire report",
+    "title": "Coalition deal: Livni to serve as justice minister; head peace talks",
+    "summary": "Hatnua agreed to join the emerging coalition, with Livni designated to lead negotiations under Netanyahu’s oversight.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4346942%2C00.html",
+    "notes": "Prospective mandate; government formation and resumption of talks separate.",
+    "id": "E588-006",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I131-008",
     "event_date": "2013-02-22",
     "publication_date": "2013-02-22",
@@ -258,6 +336,19 @@
     "notes": "Cause and responsibility not adjudicated in statement.",
     "language": "English (published text or translation)",
     "status": "Source text checked; original evidence or playback not fully audited"
+  },
+  {
+    "event_date": "2013-02-24",
+    "publication_date": "2013-02-25",
+    "source": "AP / Portland Press Herald",
+    "kind": "Wire report",
+    "title": "Prison death fuels Mideast unrest",
+    "summary": "Palestinian officials attributed Jaradat’s death in Israeli custody to torture; Israeli Health Ministry said autopsy results were inconclusive and injuries likely related to resuscitation.",
+    "url": "https://www.pressherald.com/2013/02/25/prison-death-fuels-mideast-unrest_2013-02-25/",
+    "notes": "Sunday autopsy and reaction reported Monday. No independent forensic finding established in this source.",
+    "id": "E588-007",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I349-013",
@@ -299,6 +390,19 @@
     "status": "Source text checked; original evidence or playback not fully audited"
   },
   {
+    "event_date": "2013-02-26",
+    "publication_date": "2013-02-26",
+    "source": "Fox News / AP",
+    "kind": "Wire report",
+    "title": "Israeli police say rocket fired from Gaza into Israel in first attack since truce",
+    "summary": "AP reported renewed rocket fire and competing accounts of Jaradat’s death.",
+    "url": "https://www.foxnews.com/world/israeli-police-say-rocket-fired-from-gaza-into-israel-in-first-attack-since-truce",
+    "notes": "Publisher updated December 12, 2015. First since truce is attributed headline, not independent exhaustive verification.",
+    "id": "E588-008",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I349-016",
     "event_date": "2013-02-27",
     "publication_date": "2013-02-27",
@@ -310,6 +414,32 @@
     "notes": "Message delivered on his behalf by Fernández-Taranco.",
     "language": "English (published text or translation)",
     "status": "Source text checked; original evidence or playback not fully audited"
+  },
+  {
+    "event_date": "2013-02-27",
+    "publication_date": "2013-02-27",
+    "source": "UNOG / UN Special Rapporteur",
+    "kind": "Press release",
+    "title": "Sp. Rapporteur Falk calls for investigation on death of Palestinian prisoner during interrogation in Israeli facility",
+    "summary": "Falk requested an international investigation after the Palestinian pathologist’s allegations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-209487/",
+    "notes": "Attributed official assessment and allegations, not judicial determination.",
+    "id": "E588-009",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2013-02-27",
+    "publication_date": "2013-02-27",
+    "source": "UN Secretary-General",
+    "kind": "Official statement",
+    "title": "Secretary-General's message to the UN Seminar on Assistance to the Palestinian People",
+    "summary": "Ban Ki-moon urged an independent investigation and renewed negotiations.",
+    "url": "https://www.un.org/sg/en/content/former-secretary-general/statements/2013-02-27/secretary-generals-message-the-un-seminar-assistance-the-palestinian-people",
+    "notes": "Original institutional statement; no audio checked.",
+    "id": "E588-010",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I349-017",
