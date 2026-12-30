@@ -1,0 +1,103 @@
+{
+  "edition": "5.79",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-596",
+        "title": "West Bank: Visited Communities",
+        "period": "July 2011",
+        "created": "July 2011; report August 2011",
+        "source": "UN OCHA / ecoi.net reproduction",
+        "url": "https://www.ecoi.net/en/file/local/1243911/1788_1313325303_ocha-opt-area-c-report-august-2011-english.pdf#page=7",
+        "classification": "Contemporary thematic map in humanitarian field report",
+        "summary": "Map locates 13 visited Palestinian communities and distinguishes armistice geography, settlements, barrier and Oslo administrative areas. Field visits were targeted, not a random population sample.",
+        "uncertainty": "Indexed map labels and report text retrieved; screenshot failed. Not a cadastral or sovereignty map.",
+        "rights": "Reproduction permission not established; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-910",
+        "title": "Robert Serry — Security Council briefing",
+        "date": "2011-07-26",
+        "publication_date": "2011-07-26",
+        "source": "UNSCO",
+        "url": "https://www.un.org/unispal/document/auto-insert-203859/",
+        "classification": "Institutional attributed quotation; English summary",
+        "quote": "profound and persistent deadlock",
+        "language": "English as published",
+        "summary": "Serry described the negotiating impasse while recognizing progress in Palestinian institutions.",
+        "uncertainty": "Official press summary; verbatim meeting record separately catalogued."
+      },
+      {
+        "id": "QUOTE-911",
+        "title": "Middle East Quartet — settlement planning",
+        "date": "2011-08-16",
+        "publication_date": "2011-08-16",
+        "source": "United Nations / Quartet",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-198777",
+        "classification": "Official joint statement, English",
+        "quote": "unilateral action by either party cannot prejudge the outcome of negotiations",
+        "language": "English",
+        "summary": "Statement objects to new housing plans and calls for resumed negotiations.",
+        "uncertainty": "Diplomatic position, not a finding of completed construction or ownership."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-883",
+        "title": "Israel outlaws West Bank settlement boycotts",
+        "date": "2011-07-12",
+        "publication_date": "2011-07-12 (upload)",
+        "source": "euronews",
+        "url": "https://www.youtube.com/watch?v=UwbhJshpEoE",
+        "classification": "Contemporary broadcaster upload, catalogue verified",
+        "summary": "News report on passage of the boycott law and its compensation and procurement provisions.",
+        "duration": "Unverified",
+        "language": "English catalogue",
+        "rights": "Broadcaster rights; link only",
+        "uncertainty": "Complete playback and transcript not checked; no claim of complete parliamentary debate."
+      },
+      {
+        "id": "AV-884",
+        "title": "Security Council, 66th year: 6590th meeting",
+        "date": "2011-07-26",
+        "publication_date": "2011 (UN catalogue)",
+        "source": "UN Digital Library",
+        "url": "https://digitallibrary.un.org/record/707946?ln=en",
+        "classification": "Verbatim meeting-record catalogue; audiovisual acquisition lead",
+        "summary": "Official 34-page record lists the Security Council debate in six UN languages.",
+        "duration": "Recording not located",
+        "language": "Arabic, Chinese, English, French, Russian and Spanish editions listed",
+        "rights": "UN document; recording rights unverified",
+        "uncertainty": "Catalogue checked; recording not recovered, complete transcript not audited."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1272",
+        "title": "Boycott law: civil liability versus criminal prohibition, and later judicial review",
+        "date": "2011-07-11",
+        "source": "ACRI translation / Cardozo Israeli Supreme Court Project",
+        "url": "https://law.acri.org.il/en/wp-content/uploads/2011/07/Boycott-Law-Final-Version-ENG-120711.pdf",
+        "classification": "Statutory and judicial comparison; later ruling explicitly dated",
+        "summary": "2011 law provides civil liability for certain public boycott calls and administrative restrictions, not a general criminal ban on private consumer choice. Supporters emphasized economic harm; critics cited freedom of expression, particularly settlement-only boycotts. In Avneri v Knesset (15 April 2015), the court invalidated section 2(c), retaining other provisions, with dissents on civil liability.",
+        "support": "https://versa.cardozo.yu.edu/opinions/avneri-v-knesset | https://law.acri.org.il/en/2011/07/12/knesset-passes-boycott-law-acri-plans-to-appeal/",
+        "counterevidence": "https://www.foxnews.com/world/israels-high-court-asked-to-overturn-boycott-law — contemporary reporting on challenge and legal concerns; the majority and dissenting opinions differ.",
+        "uncertainty": "English translation visually checked; Hebrew gazette and full implementation record outstanding."
+      },
+      {
+        "id": "CASE-1273",
+        "title": "July–August 2011: Palestinian institutional readiness versus UN admission",
+        "date": "2011-08-05",
+        "source": "UNSCO / CBS News / Reuters",
+        "url": "https://www.un.org/unispal/document/auto-insert-203859/",
+        "classification": "Comparative diplomatic assessment",
+        "summary": "Serry assessed progress in key institutional functions but warned of diplomatic deadlock. Palestinian officials pursued UN membership; American opposition and internal Palestinian disagreement were reported. Institutional capacity, bilateral recognition, UN membership and negotiated borders are distinct questions.",
+        "support": "https://www.cbsnews.com/news/palestinian-statehood-question-to-be-center-stage-at-un-in-sept/ | https://defenceweb.co.za/governance/governance-governance/palestines-un-bid-between-history-and-hot-air/",
+        "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-198777 — Quartet called for negotiated resolution; institutional progress did not itself settle borders.",
+        "uncertainty": "No final membership application had yet been submitted in this interval; private negotiations and full fiscal evidence remain outstanding."
+      }
+    ]
+  }
+}
