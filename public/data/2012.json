@@ -1027,6 +1027,19 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "id": "E584-001",
+    "event_date": "2012-05-08",
+    "publication_date": "2012-05-08",
+    "source": "Reuters / Ynet",
+    "kind": "News article",
+    "title": "No elections: Kadima to join government",
+    "summary": "Likud and Kadima agreed to form a coalition, shelving plans for early elections.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4226125%2C00.html",
+    "notes": "Contemporary wire report; not a signed coalition agreement.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I128-009",
     "event_date": "2012-05-12",
     "publication_date": "2012-09",
@@ -1038,6 +1051,19 @@
     "notes": "Original letters not recovered; event date distinct from later report.",
     "language": "English (publisher text or translation)",
     "status": "Retrospective institutional account; exact report day not recorded here"
+  },
+  {
+    "id": "E584-002",
+    "event_date": "2012-05-12",
+    "publication_date": "2012-05-12",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel envoy meets with Palestinian president",
+    "summary": "Israeli envoy Yitzhak Molcho delivered Netanyahu’s written response to Abbas.",
+    "url": "https://www.foxnews.com/world/israel-envoy-meets-with-palestinian-president",
+    "notes": "Publisher shows May 12, 2012; updated November 20, 2014. Private letter not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-010",
@@ -1064,6 +1090,19 @@
     "notes": "Publisher displays November 20, 2014 update; original version and private letter outstanding.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "E584-003",
+    "event_date": "2012-05-13",
+    "publication_date": "2012-05-13",
+    "source": "The Times of Israel",
+    "kind": "News article",
+    "title": "Netanyahu’s letter to Abbas offers nothing new, PLO says",
+    "summary": "PLO executive committee said the reply did not address its principal negotiating demands.",
+    "url": "https://www.timesofisrael.com/plo-netanyahus-letter-to-abbas-offers-nothing-new/",
+    "notes": "Attributed PLO assessment, not independently authenticated contents of letter.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-011",
@@ -1105,6 +1144,19 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "id": "E584-004",
+    "event_date": "2012-05-14",
+    "publication_date": "2012-05-14",
+    "source": "Reuters / Ynet",
+    "kind": "News article",
+    "title": "Shin Bet: Palestinian prisoners end hunger strike",
+    "summary": "Reuters reported an Egyptian-mediated agreement for improved detention conditions and security commitments.",
+    "url": "https://www.ynetnews.com/articles/www.ynetnews.com/articles/0%2C7340%2CL-4229154%2C00.html",
+    "notes": "Reported participation estimate about 1,600; not a verified roster.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I128-014",
     "event_date": "2012-05-15",
     "publication_date": "2012-05-25",
@@ -1129,6 +1181,32 @@
     "notes": "Publisher headline and byline checked; individual claims not independently verified.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "E584-005",
+    "event_date": "2012-05-15",
+    "publication_date": "2012-05-15",
+    "source": "WAFA",
+    "kind": "News article",
+    "title": "Striking Administrative Detainees End Hunger Strike",
+    "summary": "WAFA attributed to the Palestinian Prisoner Club the end of five longer individual hunger strikes after the May 14 agreement.",
+    "url": "https://english.wafa.ps/Pages/Details/114744",
+    "notes": "Body dateline May 15, 2012; archive header December 31, 2015. Attributed report.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E584-006",
+    "event_date": "2012-05-15",
+    "publication_date": "2012-05-25",
+    "source": "ICRC",
+    "kind": "Institutional photograph catalogue",
+    "title": "West Bank, Jenin. ICRC family visits programme for Palestinan detainee's relatives. The families in the bus transporting them.",
+    "summary": "ICRC photograph catalogue documents its family visit programme and describes a family’s experience of administrative detention.",
+    "url": "https://avarchives.icrc.org/Picture/116255",
+    "notes": "Catalogue date May 15; associated feature May 25. Catalogue spelling retained; testimony is attributed. Feature date used as publication proxy; catalogue upload date unknown.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-015",
@@ -1220,6 +1298,19 @@
     "notes": "Reported vote 69 against, 22 for, 29 abstentions; official roll call and property records not checked.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "id": "E584-007",
+    "event_date": "2012-06-06",
+    "publication_date": "2012-06-06",
+    "source": "Reuters / Ynet",
+    "kind": "News article",
+    "title": "Settlements to get 850 new housing units",
+    "summary": "Knesset rejected the Ulpana regulation bill; government approved plans for 851 housing units elsewhere in West Bank settlements.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4239317%2C00.html",
+    "notes": "Headline says 850, body says 851 (300 plus 551); planned units, not completed construction.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I345-008",
@@ -1324,6 +1415,19 @@
     "notes": "Official provisional English record.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying evidence or playback not fully audited"
+  },
+  {
+    "id": "E584-008",
+    "event_date": "2012-06-20",
+    "publication_date": "2012-06-20",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli strike kills suspect in ambush from Egypt",
+    "summary": "AP reported renewed Gaza hostilities and attributed an allegation linking a suspect to an earlier attack to Israeli military officials.",
+    "url": "https://www.foxnews.com/world/israeli-strike-kills-suspect-in-ambush-from-egypt",
+    "notes": "Original publication June 20, 2012; updated December 12, 2015. Allegation not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-020",
