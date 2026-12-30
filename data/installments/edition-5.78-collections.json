@@ -1,0 +1,103 @@
+{
+  "edition": "5.78",
+  "collections": {
+    "The Land Through Time": [],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-908",
+        "title": "Mahmoud Abbas — Cairo declaration",
+        "date": "2011-05-04",
+        "publication_date": "2011-05-04 (body dateline); archive header 2015-12-31",
+        "source": "Fox News / Associated Press; corroborating WAFA report",
+        "url": "https://www.foxnews.com/world/rival-palestinian-factions-reach-landmark-reconciliation-pact",
+        "classification": "Attributed direct quotation; contemporary English translation",
+        "quote": "We forever turn the black page of division",
+        "language": "English as reported; original Arabic recording not verified",
+        "summary": "Abbas announced a political commitment to end division.",
+        "uncertainty": "WAFA confirms declaration but uses different wording. Later cabinet dispute contradicts any inference that unity was implemented."
+      },
+      {
+        "id": "QUOTE-909",
+        "title": "Ban Ki-moon — telephone discussion with Netanyahu",
+        "date": "2011-05-06",
+        "publication_date": "2011-05-06",
+        "source": "UN News / spokesperson information note",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-197798",
+        "classification": "Institutional attributed quotation from call summary; not verbatim recording",
+        "quote": "continued drifting will not serve the interests of both parties",
+        "language": "English as published",
+        "summary": "Ban urged progress on peace negotiations and evaluated Palestinian unity against existing commitments.",
+        "uncertainty": "Original call not available; statement records declared diplomatic position."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-881",
+        "title": "Open for Questions: The President’s Speech on the Middle East and North Africa",
+        "date": "2011-05-19",
+        "publication_date": "2011-05-19 (catalogue date)",
+        "source": "White House archive",
+        "url": "https://obamawhitehouse.archives.gov/node/44371",
+        "classification": "Original institutional audiovisual catalogue",
+        "summary": "Ben Rhodes answers questions from the public after Obama’s speech.",
+        "duration": "42:31 (catalogue)",
+        "language": "English",
+        "rights": "Public domain according to institutional listing",
+        "uncertainty": "MP4 and MP3 listed; neither playback nor complete transcript alignment performed."
+      },
+      {
+        "id": "AV-882",
+        "title": "Moment of Opportunity: American Diplomacy in the Middle East & North Africa",
+        "date": "2011-05-19",
+        "publication_date": "2011-05-19 (catalogue date)",
+        "source": "White House archive",
+        "url": "https://obamawhitehouse.archives.gov/realitycheck/photos-and-video/video/2011/05/19/moment-opportunity-american-diplomacy-middle-east-north-africa/index__q_page%3D25.html",
+        "classification": "Original institutional audiovisual catalogue with transcript",
+        "summary": "Obama’s address sets out a territorial negotiating baseline, security conditions and unresolved issues.",
+        "duration": "49:49 (catalogue)",
+        "language": "English",
+        "rights": "Public domain according to institutional listing",
+        "uncertainty": "MP4 and MP3 listed; playback not audited."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1270",
+        "title": "Cairo reconciliation: cabinet nomination and implementation gap",
+        "date": "2011-06-20",
+        "source": "AP / Fox News; WAFA; Reuters; Al Jazeera; UN DPR",
+        "url": "https://defenceweb.co.za/governance/governance-governance/fatah-calls-off-cairo-unity-meeting-with-hamas/",
+        "classification": "Comparative documentary assessment",
+        "summary": "May agreement envisaged interim government and elections. June disagreement over Fayyad and delayed meeting demonstrate that declaration did not establish implemented unity.",
+        "support": "https://www.foxnews.com/world/rival-palestinian-factions-reach-landmark-reconciliation-pact | https://english.wafa.ps/Pages/Details/110971",
+        "counterevidence": "https://www.aljazeera.com/news/2011/6/12/hamas-rejects-fayyad-as-unity-government-head | https://www.aljazeera.com/news/2011/6/14/fatah-and-hamas-to-hold-talks-in-cairo — progress on some issues but no agreement on prime minister.",
+        "uncertainty": "Private talks and full original signed documents not independently inspected. No inference of collective popular responsibility."
+      },
+      {
+        "id": "CASE-1271",
+        "title": "May 2011 territorial framework: contemporaneous headline versus primary text",
+        "date": "2011-05-22",
+        "source": "ABC News / White House / Congressional Record",
+        "url": "https://obamawhitehouse.archives.gov/the-press-office/2011/05/22/remarks-president-aipac-policy-conference-2011",
+        "classification": "Source-comparison assessment; enriches existing CASE-686",
+        "summary": "ABC headline refers to reinstating borders; Obama’s original wording explicitly permits mutually agreed territorial swaps, and specifies security arrangements. Netanyahu objected to a return to the prewar lines and discussed conditions for a Palestinian state. Neither speech supplied mutually accepted final borders.",
+        "support": "https://abcnews.com/amp/Politics/obama-speech-backlash-call-reinstate-1967-mideast-borders/story?id=13639200 | https://obamawhitehouse.archives.gov/the-press-office/2011/05/19/remarks-president-middle-east-and-north-africa/",
+        "counterevidence": "https://www.govinfo.gov/content/pkg/CREC-2011-05-24/pdf/CREC-2011-05-24-pt1-PgH3348-2.pdf — Netanyahu expressed security and territorial conditions; existing disagreements remained.",
+        "uncertainty": "No final map or agreed treaty. Congressional record text retrieved, screenshot failed; private negotiations not audited."
+      }
+    ]
+  },
+  "map_reverification": [
+    {
+      "id": "MAP-113",
+      "title": "Restrictions on Palestinian Access in the West Bank",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_map_restrictions_on_palestinian_access_west_bank_July_2011.pdf",
+      "classification": "Existing map visual re-verification",
+      "created": "Cartography June 2011; map label July 2011; OCHA catalogue July 22, 2011",
+      "source": "UN OCHA oPt; base data OCHA, PA MoP, JRC",
+      "summary": "Screenshot of original PDF confirms armistice line, Oslo areas, closed areas, and constructed versus planned barrier. Administrative geography, not a sovereign boundary or cadastral survey.",
+      "rights": "Linked only; reproduction terms not confirmed for this map.",
+      "uncertainty": "Not evidence of land ownership. Multiple inherited catalogue entries refer to this map; preserved pending deduplication audit."
+    }
+  ]
+}
