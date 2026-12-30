@@ -2119,6 +2119,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2013-09-04",
+    "publication_date": "",
+    "source": "UN DPR",
+    "kind": "Media monitoring lead",
+    "title": "Finland upgrades Palestinian mission status (descriptive label)",
+    "summary": "UN monthly digest reports the diplomatic upgrade; original Finnish announcement not recovered.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-205773",
+    "notes": "Digest publication date and underlying report unverified.",
+    "id": "E592-001",
+    "language": "English (publisher text or translation)",
+    "status": "Secondary digest lead; original source pending"
+  },
+  {
     "id": "I353-002",
     "event_date": "2013-09-08",
     "publication_date": "2013-09-30",
@@ -2236,6 +2249,32 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2013-09-25",
+    "publication_date": "2013-09-25",
+    "source": "Office of the Quartet Representative / UN",
+    "kind": "Institutional statement",
+    "title": "Quartet Representative Tony Blair’s statement on the Economic Initiative for Palestine",
+    "summary": "Blair described a conditional growth strategy requiring Israeli easing, Palestinian institutional capacity and financing.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207608/",
+    "notes": "UN reproduction; plans and support statements are not disbursements.",
+    "id": "E592-002",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2013-09-25",
+    "publication_date": "2013-09-25",
+    "source": "US State Department / UN",
+    "kind": "Institutional transcript",
+    "title": "Ad Hoc Liaison Committee meeting (25 Sept. 2013) - Remarks by US Secretary Kerry",
+    "summary": "Kerry distinguished near-term projects and private-sector investment intended to support negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-206437/",
+    "notes": "UN reproduction; financial claims not audited.",
+    "id": "E592-003",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I133-017",
     "event_date": "2013-09-26",
     "publication_date": "2013-09-26",
@@ -2247,6 +2286,19 @@
     "notes": "GA/11428, media summary explicitly not official meeting record; original Arabic delivery unaudited.",
     "language": "English summary of Arabic speech",
     "status": "Institutional summary checked"
+  },
+  {
+    "event_date": "2013-09-26",
+    "publication_date": "2013-09-26",
+    "source": "CBS News / AP",
+    "kind": "Wire report",
+    "title": "Palestinian president warns time for peace is running out",
+    "summary": "Abbas advocated a permanent agreement rather than an indefinite interim arrangement.",
+    "url": "https://www.cbsnews.com/news/palestinian-president-warns-time-for-peace-is-running-out/",
+    "notes": "Publisher text; supplementary network, not one of four principal networks.",
+    "id": "E592-004",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I133-018",
@@ -2275,6 +2327,45 @@
     "status": "Institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2013-10-01",
+    "publication_date": "2013-10-01",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Official speech transcript",
+    "title": "PM Netanyahu addresses UN General Assembly",
+    "summary": "Netanyahu invoked Jewish historical ties and stressed Israeli security and the Iranian nuclear issue.",
+    "url": "https://www.gov.il/en/pages/pm-netanyahu-addresses-un-general-assembly-1-oct-2013",
+    "notes": "Official transcript; historical and security claims require independent assessment.",
+    "id": "E592-005",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2013-10-01",
+    "publication_date": "2013-10-01",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Netanyahu decries Iran's Rouhani as 'wolf in sheep's clothing'",
+    "summary": "Fox reported Netanyahu’s criticism of Iranian diplomatic overtures during the UN address.",
+    "url": "https://www.foxnews.com/politics/netanyahu-decries-irans-rouhani-as-wolf-in-sheeps-clothing",
+    "notes": "Publisher updated 2015-12-20; rhetoric is attributed.",
+    "id": "E592-006",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2013-10-01",
+    "publication_date": "2013-10-02",
+    "source": "Fox News",
+    "kind": "Rush transcript",
+    "title": "All-Star Panel: Israel's prime minister throws down the nuclear gauntlet",
+    "summary": "Special Report panel discussed the UN address and Iranian nuclear diplomacy.",
+    "url": "https://www.foxnews.com/transcript/all-star-panel-israels-prime-minister-throws-down-the-nuclear-gauntlet",
+    "notes": "Broadcast Oct 1; published Oct 2; updated 2017-01-25; not playback-verified.",
+    "id": "E592-007",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I134-001",
     "event_date": "2013-10-02",
     "publication_date": "2013-10-02",
@@ -2286,6 +2377,19 @@
     "notes": "Report AUS2922; model estimate, not observed loss or actual financial transfer. Methodological assumptions and security considerations require separate review.",
     "language": "English (publisher text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2013-10-03",
+    "publication_date": "2013-10-03",
+    "source": "Fox News",
+    "kind": "Rush transcript",
+    "title": "Netanyahu warns the world not to be 'hoodwinked' by new Iranian president's 'charm offensive': 'Distrust, dismantle, verify'",
+    "summary": "Greta Van Susteren interviewed Netanyahu about Iran, regional security and his UN remarks.",
+    "url": "https://www.foxnews.com/transcript/netanyahu-warns-the-world-not-to-be-hoodwinked-by-new-iranian-presidents-charm-offensive-distrust-dismantle-verify",
+    "notes": "Publisher updated 2017-01-25; rush transcript, not independently aligned to video.",
+    "id": "E592-008",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I134-002",
@@ -2301,6 +2405,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2013-10-08",
+    "publication_date": "2013-10-08",
+    "source": "Fox News / AP",
+    "kind": "Wire report",
+    "title": "World Bank: Struggling Palestinian economy loses billions over Israel's West Bank restrictions",
+    "summary": "AP reported the World Bank’s estimate of potential added output if restrictions on Area C economic activity were eased.",
+    "url": "https://www.foxnews.com/world/world-bank-struggling-palestinian-economy-loses-billions-over-israels-west-bank-restrictions",
+    "notes": "Updated 2015-12-04; model estimate, not realized income.",
+    "id": "E592-009",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I353-010",
     "event_date": "2013-10-13",
     "publication_date": "2013-10-30",
@@ -2312,6 +2429,19 @@
     "notes": "September bulletin includes October update; official restriction order and duration not checked. Screenshot failed.",
     "language": "English (published text or translation)",
     "status": "Institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2013-10-14",
+    "publication_date": "2013-10-14",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel blocks construction materials from Gaza after 'terror tunnel' discovery",
+    "summary": "Fox reported Israel’s suspension of construction-material transfers after a tunnel discovery; military assertions about intended use are attributed.",
+    "url": "https://www.foxnews.com/world/israel-blocks-construction-materials-from-gaza-after-terror-tunnel-discovery",
+    "notes": "Updated 2015-12-10; policy report, not independent evidence of intent.",
+    "id": "E592-010",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I353-011",
@@ -2364,6 +2494,32 @@
     "notes": "Updated December 11, 2015; separate from existing release headline. Planning is not completed construction.",
     "language": "English (published text or translation)",
     "status": "Publisher headline and text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2013-10-30",
+    "publication_date": "2013-10-30",
+    "source": "Fox News",
+    "kind": "Opinion",
+    "title": "Anti-Semitism is at the root of the UN’s double-standards",
+    "summary": "Anne Bayefsky argued that Israel’s treatment by UN human-rights mechanisms was discriminatory after Israel resumed participation.",
+    "url": "https://www.foxnews.com/opinion/anti-semitism-is-at-the-root-of-the-uns-double-standards",
+    "notes": "Updated 2015-05-08; opinion, not proof of systemic bias.",
+    "id": "E592-011",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2013-10-30",
+    "publication_date": "2013-10-30",
+    "source": "US State Department / UN",
+    "kind": "Institutional transcript excerpt",
+    "title": "Israel’s announcement of new settlement homes in E. Jerusalem – USDOS daily press briefing (excerpts)",
+    "summary": "Jen Psaki opposed continued settlement activity and East Jerusalem construction as harmful to the negotiating climate.",
+    "url": "https://www.un.org/unispal/document/auto-insert-201726/",
+    "notes": "UN reproduction of excerpt; not a legal adjudication or building permit.",
+    "id": "E592-012",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed excerpt checked; underlying evidence not fully audited"
   },
   {
     "id": "I354-001",
