@@ -1,0 +1,100 @@
+{
+  "edition": "5.71",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-588",
+      "title": "Reported Settlement Expansion Plans in East Jerusalem - March 2010",
+      "period": "March 2010",
+      "created": "2010; reproduced in Ignacio Álvarez-Ossorio, Documento de Trabajo 52/2010, p. 88",
+      "source": "Jan de Jong / Foundation for Middle East Peace / Fundación Alternativas",
+      "url": "https://fundacionalternativas.org/wp-content/uploads/2022/07/14fcf67847beef06003ff26137be51f5.pdf#page=88",
+      "classification": "Contemporary thematic planning map reproduced in a contemporary study",
+      "summary": "Distinguishes Green Line, Israeli municipal boundary, communities, barrier and reported expansion plans; lists 6,180 units in first time horizon, 9,200 in second, 343 additional planned, 15,723 total. These are projections, not observed completions or property title.",
+      "uncertainty": "Indexed figure and table retrieved; screenshot failed; original map and underlying statutory planning files not independently recovered.",
+      "rights": "Map credited © Jan de Jong; publication restricts reproduction. Link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-893",
+      "title": "Golda Meir as recalled by Joe Biden",
+      "date": "2010-03-11",
+      "source": "White House, Biden Tel Aviv speech",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/remarks-vice-president-biden-enduring-partnership-between-united-states-and-israel",
+      "classification": "First-person retrospective recollection; attributed quotation, not original 1973 transcript",
+      "quote": "We have a secret weapon. We have nowhere else to go.",
+      "language": "English as recalled; original wording/language unverified",
+      "summary": "Biden recalled a conversation with Meir during his 1973 visit, invoking Jewish security and attachment to Israel. The transcript proves Biden recounted it in 2010, not that Meir used these exact words.",
+      "uncertainty": "Contemporaneous recording, notes and independent corroboration outstanding."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-894",
+      "title": "Quartet — bilateral negotiations",
+      "date": "2010-03-19",
+      "source": "Middle East Quartet / UN",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-210148",
+      "classification": "Official English joint written statement",
+      "quote": "within 24 months",
+      "language": "English official statement",
+      "summary": "The Quartet set out a desired timeframe for a negotiated settlement, not a binding deadline accepted by both negotiating parties.",
+      "uncertainty": "Implementation and acceptance by the parties require separate evidence."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-867",
+      "title": "WRAP Biden visits Israel, presser with Netanyahu, ADDS settlements row",
+      "date": "2010-03-09",
+      "publication_date": "2015-07-24",
+      "source": "AP Archive",
+      "url": "https://www.youtube.com/watch?v=Szhq5v_lQGw",
+      "classification": "Official news agency archival compilation; partial footage",
+      "summary": "Agency description identifies Biden and Netanyahu press remarks, Ramat Shlomo footage and Palestinian spokesman Ghassan Khatib’s response.",
+      "duration": "Unverified",
+      "language": "English soundbites; other audio unverified",
+      "rights": "AP licensing required; link only",
+      "uncertainty": "Playback and duration unverified; not a full press conference."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-868",
+      "title": "Map of Israel's East Jerusalem housing plan",
+      "date": "2010-03-11",
+      "publication_date": "2010-03-11",
+      "source": "Al Jazeera English",
+      "url": "https://www.youtube.com/watch?v=A5zcYrvYIwg",
+      "classification": "Contemporary broadcaster upload; catalogue checked",
+      "summary": "Broadcaster’s report addresses housing plans and their diplomatic context, including the distinction between planning and building.",
+      "duration": "Unverified",
+      "language": "English description; audio not checked",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "Complete playback, narration and exact cartography unverified."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1255",
+      "title": "Ramat Shlomo: planning authorization versus completed construction",
+      "date": "2010-03-09",
+      "source": "White House; AP; ABC News; Al Jazeera",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/statement-vice-president-joseph-r-biden-jr",
+      "classification": "Comparative documentary assessment",
+      "summary": "The March 9 authorization concerned 1,600 proposed units, not completed buildings. The 2009 moratorium excluded East Jerusalem. The exclusion did not remove the broader diplomatic dispute over settlement activity. Biden condemned the planning advance and later reaffirmed US security support.",
+      "support": "https://www.wbur.org/news/2010/03/09/biden-israel | https://abcnews.com/International/joe-biden-reassures-israel-us-commitment-security/story?id=10070701",
+      "counterevidence": "https://www.youtube.com/watch?v=A5zcYrvYIwg — broadcaster description relays Israeli ministry procedural explanation; not independently verified.",
+      "uncertainty": "Original committee minutes, permits, construction starts and evidence of intent behind timing outstanding."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1256",
+      "title": "March authorization versus May launch of proximity talks",
+      "date": "2010-03-19",
+      "source": "INSS; Quartet; UN",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-210148",
+      "classification": "Comparative chronology and diplomatic assessment",
+      "summary": "Arab League March 3 and PLO March 7 backing preceded the March 9 setback. Quartet March 19 welcomed readiness, called for settlement restraint, Palestinian security improvements and cessation of incitement. UN May 25 statement confirms talks began in May, distinct from March authorization.",
+      "support": "https://www.inss.org.il/publication/the-palestinian-decision-to-engage-in-proximity-talks-with-israel/ | https://www.un.org/unispal/en/document/auto-insert-201721",
+      "counterevidence": "https://www.un.org/unispal/document/auto-insert-178588 — UN retrospective assessment distinguishes stalled launch from later negotiations.",
+      "uncertainty": "Private mediation terms, exact timing of any preliminary contacts and implementation remain unresolved."
+    }
+  ]
+}
