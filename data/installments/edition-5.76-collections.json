@@ -1,0 +1,100 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-594",
+      "title": "Palestinian and Israeli proposed West Bank land swaps, 2008 (Maps 2 and 3a)",
+      "period": "2008 negotiating proposals",
+      "created": "2008 proposals; leaked January 2011; reproduced in Al-Haq position paper 2011",
+      "source": "Palestine Papers / Al-Haq, Elisabeth Koek",
+      "url": "https://www.alhaq.org/cached_uploads/download/alhaq_files/publications/Land-Swap.pdf#page=13",
+      "classification": "Reproduction of proposed borders; screenshot verified",
+      "summary": "Map 2 labels 113 km² (about 2% of West Bank); Map 3a labels 600 km² (10.6%) total proposed and 452 km² (8%) depicted. The latter is a projection of an Israeli map presented April 7, 2008, not necessarily Olmert’s later offer.",
+      "uncertainty": "Different drafts and denominators; map reproduction, not original signed map, final borders, property or sovereignty. Al-Haq is a legal advocacy source.",
+      "rights": "All rights reserved; linked only."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-904",
+      "title": "Saeb Erekat — negotiating principle",
+      "date": "2011-01-26",
+      "publication_date": "2011-01-26",
+      "source": "Saeb Erekat / The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2011/jan/26/palestine-papers-are-a-distraction?INTCMP=SRCH",
+      "classification": "First-person published opinion; author attribution verified",
+      "quote": "nothing is agreed until everything is agreed",
+      "language": "English as published; original drafting language not independently verified",
+      "summary": "Erekat argued that exploratory offers did not establish a final deal and maintained that a referendum was required.",
+      "uncertainty": "Public defense, not proof that all underlying papers are inaccurate."
+    },
+    {
+      "id": "QUOTE-905",
+      "title": "Susan Rice — US opposition to settlement activity",
+      "date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "US Department of State",
+      "url": "https://2009-2017.state.gov/p/io/rm/2011/156841.htm",
+      "classification": "Official English soundbite transcript",
+      "quote": "we reject in the strongest terms the legitimacy of continued Israeli settlement activity",
+      "language": "English",
+      "summary": "Rice explained why the veto should not be read as endorsement of settlement policy.",
+      "uncertainty": "Stated rationale; not a finding on the merits of the draft or all diplomatic motivations."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-877",
+      "title": "US vetoes UN resolution on Israeli settlements",
+      "date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "Al Jazeera English",
+      "url": "https://www.youtube.com/watch?v=Fucpus065C4",
+      "classification": "Official broadcaster upload; description checked",
+      "summary": "Contemporary report and interview with Susan Rice following the Security Council vote.",
+      "duration": "Unverified",
+      "language": "English",
+      "rights": "Broadcaster rights; link only",
+      "uncertainty": "Full playback and transcript alignment outstanding."
+    },
+    {
+      "id": "AV-878",
+      "title": "CNN Newsroom — U.S. Vetoes U.N. Ruling on Israel",
+      "date": "2011-02-18",
+      "publication_date": "2011-02-18",
+      "source": "CNN",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2011-02-18/segment/08",
+      "classification": "Original broadcaster rush transcript; topic label, not on-air headline",
+      "summary": "Multi-topic CNN Newsroom broadcast at 16:00 ET; transcript explicitly labelled provisional. Previously catalogued timeline source reverified.",
+      "duration": "Full broadcast runtime not verified",
+      "language": "English",
+      "rights": "CNN rights; link only",
+      "uncertainty": "Original recording and transcript alignment outstanding."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1266",
+      "title": "Palestine Papers: compare distinct territorial proposals, not a single final offer",
+      "date": "2011-01-23",
+      "source": "The Guardian / Al Jazeera / Al-Haq",
+      "url": "https://www.theguardian.com/world/palestine-papers-documents/4736",
+      "classification": "Comparative documentary assessment",
+      "summary": "Published negotiating documents support substantive exploration of territorial exchanges and refugee arrangements. Reproduced maps distinguish alternative Palestinian proposals and a projection of an April 2008 Israeli map. They cannot establish final mutual assent or equate every Israeli proposal with Olmert’s later offer.",
+      "support": "https://www.aljazeera.com/amp/news/2011/1/23/the-napkin-map-revealed | https://www.alhaq.org/cached_uploads/download/alhaq_files/publications/Land-Swap.pdf#page=13",
+      "counterevidence": "https://www.theguardian.com/commentisfree/2011/jan/26/palestine-papers-are-a-distraction?INTCMP=SRCH — Erekat publicly maintained comprehensive agreement and referendum were prerequisites.",
+      "uncertainty": "Original documents, map versions, acceptance and negotiation minutes not independently authenticated."
+    },
+    {
+      "id": "CASE-1267",
+      "title": "2011 US settlement veto: procedural effect versus policy position",
+      "date": "2011-02-18",
+      "source": "UN Security Council / US State Department / ABC News",
+      "url": "https://www.un.org/unispal/document/auto-insert-197816/",
+      "classification": "Comparative diplomatic and legal assessment",
+      "summary": "Draft S/2011/24 received 14 votes in favor and one against; the permanent-member US vote prevented adoption. Rice and Clinton explicitly opposed settlement activity while arguing against the resolution as a negotiating tactic.",
+      "support": "https://2009-2017.state.gov/p/io/rm/2011/156841.htm | https://abcnews.com/Politics/hillary-clinton-israeli-settlements-illegitimate/story?id=12952834",
+      "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-184399 — other delegations supported the draft and criticized settlement activity.",
+      "uncertainty": "Veto not a determination that settlements are lawful; public rationale does not establish all private motives."
+    }
+  ]
+}
