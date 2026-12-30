@@ -1,0 +1,99 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-604",
+      "title": "Mak-hul: Livelihoods Undermined Due to Access Restrictions to Grazing Land",
+      "period": "August 2012",
+      "created": "August 2012; published in September 2012 report",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_movement_and_access_report_september_2012_english.pdf#page=27",
+      "classification": "Contemporary thematic map; indexed content checked",
+      "summary": "Local land-use and access map distinguishes military training zones, settlement jurisdiction, cultivation, built-up areas and Oslo administrative areas. Separate from 2013 demolition map MAP-364.",
+      "uncertainty": "Screenshot attempt failed; original map geometry not independently inspected. Cadastral title and security rationale require separate records.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-926",
+      "title": "Hillary Clinton — urgency of Israeli–Palestinian negotiations",
+      "date": "2012-07-17",
+      "publication_date": "2012-07-17",
+      "source": "CNN / US Department of State transcript",
+      "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2012/07/195145.htm",
+      "classification": "Official English transcript of interview with CNN; not independently playback-verified",
+      "quote": "you should not waste a day in trying to achieve a resolution",
+      "language": "English",
+      "summary": "Clinton responded to a question about delaying progress until the US election, arguing negotiations should not be deferred.",
+      "uncertainty": "Original CNN recording and broadcast metadata outstanding; statement of policy, not proof of negotiation results. CNN clip is dated July 16; State Department transcript is dated July 17; exact broadcast chronology unresolved."
+    },
+    {
+      "id": "QUOTE-927",
+      "title": "Catherine Ashton spokesperson — sources of Palestinian Authority revenue",
+      "date": "2012-08-01",
+      "publication_date": "2012-08-01",
+      "source": "European Union / UN reproduction",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-207888",
+      "classification": "Official English institutional statement",
+      "quote": "the majority of the Palestinian Authority’s budget is met by its own customs and taxation revenues",
+      "language": "English published statement",
+      "summary": "The spokesperson distinguished PA revenues from external aid while welcoming the July 31 agreement.",
+      "uncertainty": "Not independently audited financial data; EU original text checked, screenshot failed."
+    },
+    {
+      "id": "QUOTE-928",
+      "title": "Mahmoud Abbas — elections and reconciliation",
+      "date": "2012-09-08",
+      "publication_date": "2012-09-08",
+      "source": "Al Jazeera Arabic",
+      "url": "https://www.aljazeera.net/news/2012/9/8/%D8%B9%D8%A8%D8%A7%D8%B3-%D9%8A%D8%AA%D9%87%D9%85-%D8%AD%D9%85%D8%A7%D8%B3-%D8%A8%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD%D8%A9",
+      "classification": "Attributed Arabic press quotation; original recording not recovered",
+      "quote": "المصالحة (مع حماس) هي الانتخابات",
+      "language": "Arabic; English translation: Reconciliation (with Hamas) is elections.",
+      "summary": "Abbas emphasized elections; Hamas disputed this interpretation of reconciliation.",
+      "uncertainty": "Parentheses retained from source. Quotation is not proof of responsibility for the impasse."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-898",
+      "title": "Interview With Elise Labott of CNN",
+      "date": "2012-07-17",
+      "publication_date": "2012-07-17",
+      "source": "US Department of State / CNN",
+      "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2012/07/195145.htm",
+      "classification": "Institutional interview transcript; audiovisual acquisition lead",
+      "summary": "Full published Q&A includes Egypt, Sinai security and the Israeli–Palestinian peace process.",
+      "duration": "Unknown",
+      "language": "English transcript",
+      "rights": "Link only; CNN broadcast rights unverified.",
+      "uncertainty": "No recording recovered; original CNN segment title, transmission date/time and transcript alignment not independently checked. CNN clip is dated July 16; State Department transcript is dated July 17; exact broadcast chronology unresolved."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1291",
+      "title": "Israeli early elections — announcement versus dissolution law",
+      "date": "2012-10-16",
+      "source": "Knesset / AP / Times of Israel",
+      "url": "https://fs.knesset.gov.il/18/law/18_lsr_301510.pdf#page=2",
+      "classification": "Comparative documentary assessment",
+      "summary": "October 9 announcement preceded statutory dissolution on October 16 and the January 22, 2013 election date. Late October 15 sitting accounts and October 16 enactment date are compatible.",
+      "support": "https://fs.knesset.gov.il/18/law/18_lsr_301510.pdf#page=2 | https://www.timesofisrael.com/netanyahu-announces-hell-hold-elections-as-soon-as-possible/amp/",
+      "counterevidence": "https://www.washingtonexaminer.com/news/1521403/israeli-parliament-dissolves-for-early-election/ — late Monday proceedings; not proof of a different statutory date.",
+      "uncertainty": "PDF screenshot failed; indexed Hebrew text retrieved. Actual January vote separate."
+    },
+    {
+      "id": "CASE-1292",
+      "title": "Palestinian local elections versus nationwide electoral mandate",
+      "date": "2012-10-20",
+      "source": "Palestinian Central Elections Commission / Al Jazeera",
+      "url": "https://www.elections.ps/tabid/426/language/en-US/Default.aspx",
+      "classification": "Comparative documentary assessment; supplements CASE-703",
+      "summary": "July cabinet decision contemplated local elections; October voting occurred in the West Bank, not Gaza. Official retrospective CEC reports participation in 272 of 353 localities, including acclamation. Local elections did not establish a renewed nationwide presidential or legislative mandate.",
+      "support": "https://www.elections.ps/tabid/401/language/en-US/Default.aspx | https://www.elections.ps/tabid/426/language/en-US/Default.aspx",
+      "counterevidence": "Al Jazeera Arabic September 8 documents disagreements on the role of elections; the cabinet decision did not guarantee territory-wide implementation.",
+      "uncertainty": "Locality participation includes acclamation, not equivalent to contested polling or individual turnout. Later rounds cannot be summed without checking overlaps."
+    }
+  ]
+}
