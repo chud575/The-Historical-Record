@@ -2015,6 +2015,19 @@
     "status": "Indexed audiovisual metadata checked"
   },
   {
+    "id": "E580-001",
+    "event_date": "2011-09-19",
+    "publication_date": "2011-09-19",
+    "source": "UN News",
+    "kind": "Institutional news",
+    "title": "Palestinians will submit UN membership application to Ban on Friday",
+    "summary": "Abbas informed Ban of his intention to apply for full membership.",
+    "url": "https://www.un.org/unispal/document/auto-insert-200712/",
+    "notes": "Intention, not submission; UN news text retrieved.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I12-022",
     "event_date": "2011-09-20",
     "publication_date": "2011-09-20",
@@ -2026,6 +2039,19 @@
     "notes": "Publisher metadata: 5:46; possible related interview excerpt, not necessarily distinct interview.",
     "language": "English",
     "status": "Indexed audiovisual metadata checked"
+  },
+  {
+    "id": "E580-002",
+    "event_date": "2011-09-20",
+    "publication_date": "2011-09-21",
+    "source": "UN News",
+    "kind": "Institutional news",
+    "title": "Palestinian leader updates General Assembly chief as statehood bid nears",
+    "summary": "Abbas briefed General Assembly President Al-Nasser on the planned application.",
+    "url": "https://www.un.org/unispal/document/auto-insert-195451/",
+    "notes": "Event date from body; published the following day.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-023",
@@ -2223,6 +2249,32 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "E580-003",
+    "event_date": "2011-09-23",
+    "publication_date": "2011-09-23",
+    "source": "ABC News",
+    "kind": "Interview transcript",
+    "title": "TRANSCRIPT: Israeli Prime Minister Benjamin Netanyahu’s Interview with ABC’s David Muir",
+    "summary": "Netanyahu advocated direct talks and recognition of Israel as a Jewish state; Muir asked about obstacles to negotiations.",
+    "url": "https://abcnews.com/blogs/headlines/2011/09/transcript-israeli-prime-minister-benjamin-netanyahus-interview-with-abc-news-anchor-david-muir",
+    "notes": "Publisher describes full interview transcript; only portions aired. Claims are attributed, not independently established.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E580-004",
+    "event_date": "2011-09-23",
+    "publication_date": "2011-09-23",
+    "source": "UN News",
+    "kind": "Institutional news",
+    "title": "Ban sends Palestinian application for UN membership to Security Council",
+    "summary": "Ban forwarded the application to the Council; Quartet took note.",
+    "url": "https://www.un.org/unispal/document/auto-insert-197261/",
+    "notes": "Forwarding is not admission.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I125-017",
     "event_date": "2011-09-25",
     "publication_date": "2011-09-25",
@@ -2260,6 +2312,19 @@
     "notes": "S/PV.6624; provisional verbatim record.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "E580-005",
+    "event_date": "2011-09-28",
+    "publication_date": "2011-09-28",
+    "source": "UN News",
+    "kind": "Institutional news",
+    "title": "Security Council refers Palestinian application to UN membership committee",
+    "summary": "Council president referred the application to the admission committee.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-204744",
+    "notes": "Separate news account of already catalogued meeting; no admission vote.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "event_date": "2011-09-29",
@@ -2312,6 +2377,19 @@
     "notes": "Distinguish recommendation from admission. Original executive board instrument acquisition pending.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E580-006",
+    "event_date": "2011-10-05",
+    "publication_date": "2011-10-05",
+    "source": "UNESCO",
+    "kind": "Institutional press release",
+    "title": "UNESCO Executive Board recommends Palestinian membership",
+    "summary": "Press release reports a 40–4 recommendation with 14 abstentions.",
+    "url": "https://www.un.org/unispal/document/auto-insert-199074/",
+    "notes": "Press release dates vote October 5; multimedia catalogue says September 29. Exact vote date requires minutes; date indexed as press release.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-029",
@@ -2390,6 +2468,19 @@
     "id": "I341-016",
     "language": "English (published text or translation)",
     "status": "Source text or indexed catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E580-007",
+    "event_date": "2011-10-17",
+    "publication_date": "2011-10-17",
+    "source": "Russian Ministry of Foreign Affairs / UN reproduction",
+    "kind": "Government statement",
+    "title": "In Relation to New Israel Settlement Plans in East Jerusalem",
+    "summary": "Moscow objected to reported Givat Hamatos construction plans and called for negotiated final boundaries.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194899/",
+    "notes": "Diplomatic statement relies on media reports; not a construction or ownership record.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "id": "I12-030",
@@ -2496,6 +2587,19 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "id": "E580-008",
+    "event_date": "2011-10-27",
+    "publication_date": "2011-10-24",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Israeli-American ‘Spy’ Freed by Egypt",
+    "summary": "Egypt and Israel exchanged Ilan Grapel and 25 Egyptian prisoners following the Shalit deal; Israel denied espionage allegations.",
+    "url": "https://abcnews.com/Blotter/ilan-grapel-freed-egypt/story?id=14805175",
+    "notes": "Header October 24; body dateline October 27; actual initial publication unresolved. Allegation not treated as guilt.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I126-008",
     "event_date": "2011-10-31",
     "publication_date": "2012 (compiled resolutions)",
@@ -2559,6 +2663,19 @@
     "notes": "Statutory text and actual disbursement audit pending.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E580-009",
+    "event_date": "2011-10-31",
+    "publication_date": "2011-10-31",
+    "source": "US Department of State / UN reproduction",
+    "kind": "Government statement",
+    "title": "Palestinian Admission to UNESCO",
+    "summary": "Nuland opposed the admission and said US legislation required cessation of contributions.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-209831",
+    "notes": "Official US rationale, not independent legal interpretation.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "id": "I126-013",
