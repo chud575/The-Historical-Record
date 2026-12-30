@@ -1,0 +1,100 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-595",
+      "title": "The Barrier around Al-Walaja, West Bank — February 2011",
+      "period": "February 2011",
+      "created": "February 2011; OCHA main map catalogue March 11, 2011; alternate catalogue March 10",
+      "source": "United Nations OCHA oPt",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_barrier_route_alwalaja_feb_2011_a3.pdf",
+      "classification": "Contemporary thematic map; PDF screenshot visually verified",
+      "summary": "Aerial basemap and legend distinguish completed, under-construction and projected barrier sections, the 1949 armistice line, settlement built-up and outer limits, and Israeli-declared Jerusalem municipal boundary.",
+      "uncertainty": "Not a land-title survey or sovereignty determination. Barrier data derived from 2006 Israeli government map plus OCHA and other contributors; subsequent changes not shown.",
+      "rights": "Reproduction requires explicit attribution to United Nations OCHA oPt; linked only."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-906",
+      "title": "Jilani, Chinkin and Travers — response to Goldstone",
+      "date": "2011-04-14",
+      "publication_date": "2011-04-14",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2011/apr/14/goldstone-report-statement-un-gaza",
+      "classification": "First-person joint English-language statement by three former investigators",
+      "quote": "We firmly stand by these conclusions.",
+      "language": "English",
+      "summary": "The three rejected calls to rescind the report and stressed the need for domestic investigations on both sides.",
+      "uncertainty": "Their assessment is not a court judgment; it does not negate Goldstone’s separately expressed revision."
+    },
+    {
+      "id": "QUOTE-907",
+      "title": "Azzam al-Ahmed — initial reconciliation agreement",
+      "date": "2011-04-27",
+      "publication_date": "2011-04-27",
+      "source": "Associated Press / CBS News",
+      "url": "https://www.cbsnews.com/news/rival-palestinian-movements-make-unity-agreement/",
+      "classification": "Attributed direct quotation in contemporary agency reporting",
+      "quote": "We have agreed on all the issues",
+      "language": "English as published; original spoken language and transcript not recovered",
+      "summary": "Fatah negotiator expressed confidence in the preliminary understanding.",
+      "uncertainty": "Original recording not recovered; contemporaneous AP reporting itself identifies unresolved security issues."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-879",
+      "title": "Rivals no more — Inside Story",
+      "date": "2011-04-28",
+      "publication_date": "2011-04-29",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/inside-story/2011/4/29/rivals-no-more",
+      "classification": "Original broadcaster programme listing",
+      "summary": "Darren Jordon moderates a discussion with Akiva Eldar, Hassan Issa and Mustafa Barghouti about the agreement.",
+      "duration": "Unverified",
+      "language": "English",
+      "rights": "Broadcaster rights; link only",
+      "uncertainty": "Programme listing verified, complete playback and transcript not checked."
+    },
+    {
+      "id": "AV-880",
+      "title": "Fatah and Hamas sign reconciliation deal",
+      "date": "2011-04-27",
+      "publication_date": "2011-04-27",
+      "source": "Al Jazeera English",
+      "url": "https://www.youtube.com/watch?v=3jpJEF_fPc0",
+      "classification": "Original broadcaster upload; description verified",
+      "summary": "Contemporary news segment about the initial agreement and interview with Saree Makdisi.",
+      "duration": "Unverified",
+      "language": "English",
+      "rights": "Broadcaster rights; link only",
+      "uncertainty": "Headline refers to preliminary understanding; not complete recording of May signing. Playback not audited."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1268",
+      "title": "March 15 unity movement: popular demand versus political agreement",
+      "date": "2011-04-27",
+      "source": "Reuters / OCHA / AP / PA-X",
+      "url": "https://www.peaceagreements.org/agreements/1409/",
+      "classification": "Comparative evidence assessment",
+      "summary": "March protests demonstrated public demand for reconciliation; April understanding addressed interim governance and elections. Neither proves unified institutions or a new common policy toward Israel.",
+      "support": "https://www.jta.org/2011/03/15/israel/palestinians-rally-for-unity | https://www.cbsnews.com/news/rival-palestinian-movements-make-unity-agreement/",
+      "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-197597 — reports restrictions on protesters; https://www.foxnews.com/world/israel-rejects-palestinian-government-with-hamas — diplomatic opposition and Hamas refusal to recognize Israel.",
+      "uncertainty": "Causal relationship between demonstrations and agreement not established; later May signing and actual implementation separate."
+    },
+    {
+      "id": "CASE-1269",
+      "title": "Goldstone follow-up: command inquiries versus criminal investigations",
+      "date": "2011-04-14",
+      "source": "UN Human Rights Council / Goldstone / Jilani, Chinkin and Travers",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-183261",
+      "classification": "Comparative evidentiary assessment; formal follow-up report dated May 5",
+      "summary": "Goldstone acknowledged later evidence against a policy of deliberately targeting civilians. The other three members maintained the findings; command reviews, criminal investigations and judicial findings are different evidentiary categories.",
+      "support": "https://www.washingtonpost.com/opinions/reconsidering-the-goldstone-report-on-israel-and-war-crimes/2011/04/01/AFg111JC_story.html",
+      "counterevidence": "https://www.theguardian.com/commentisfree/2011/apr/14/goldstone-report-statement-un-gaza — emphasizes incomplete accountability and absence of Gaza armed-group investigations.",
+      "uncertainty": "The opinion did not formally rescind the UN report; neither assessment establishes innocence or guilt for every incident. Underlying case files outstanding."
+    }
+  ]
+}
