@@ -1,0 +1,114 @@
+{
+  "edition": "5.91",
+  "period": "July–August 2013",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-609",
+        "title": "West Bank Access Restrictions — Bethlehem, Humanitarian Atlas sheet",
+        "period": "December 2012",
+        "created": "December 2012 data; atlas overview credits March 2013; catalogue June 6, 2013",
+        "source": "UN OCHA",
+        "url": "https://unispal.un.org/pdfs/OCHA_HumanitarianAtlas.pdf#page=15",
+        "classification": "Contemporary thematic map; indexed text retrieved; screenshot failed",
+        "summary": "Bethlehem sheet depicts movement restrictions, communities, settlements and administrative geography. Printed page 13, PDF page 15.",
+        "uncertainty": "Indexed table appears internally inconsistent; numerical transcription withheld pending visual inspection. Not evidence of property title or sovereign boundaries.",
+        "rights": "Atlas attribution required; linked only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-937",
+        "title": "Kerry — nine-month negotiating objective",
+        "date": "2013-07-30",
+        "source": "US State Department / Israeli Ministry of Foreign Affairs",
+        "url": "https://www.gov.il/en/pages/relaunching-of-israel-palestinian-talks-30-jul-2013",
+        "classification": "Official English transcript indexed excerpt; direct page unreadable",
+        "quote": "Our objective will be to achieve a final status agreement over the course of the next nine months.",
+        "language": "English",
+        "summary": "Negotiating objective, not guaranteed outcome or signed final-status agreement.",
+        "uncertainty": "Confidential terms and playback not audited."
+      },
+      {
+        "id": "QUOTE-938",
+        "title": "Peres — timing of EU funding guidelines",
+        "date": "2013-07-18",
+        "source": "Fox News / AFP",
+        "url": "https://www.foxnews.com/world/peres-urges-eu-to-hold-off-on-settlement-funding-curbs",
+        "classification": "Attributed English quotation via presidential office; original not recovered",
+        "quote": "Wait with your decision, give priority to peace.",
+        "language": "English rendering; original language unverified",
+        "summary": "Peres urged postponement of EU measures during diplomacy.",
+        "uncertainty": "Original office statement, translation and recording outstanding."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-906",
+        "title": "Watch John Kerry Comment on the Renewed Israel/Palestine Peace Talks",
+        "date": "2013-07-30",
+        "publication_date": "2013-07-30",
+        "source": "PBS NewsHour",
+        "url": "https://www.youtube.com/watch?v=995oorIyQFY",
+        "classification": "Verified broadcaster catalogue; remarks",
+        "summary": "Kerry discusses renewed negotiations and the agreed agenda; official State Department transcript separately indexed.",
+        "duration": "Unverified",
+        "language": "English (catalogue description)",
+        "rights": "Link only; reuse unverified",
+        "uncertainty": "Full playback, completeness and transcript alignment unverified."
+      },
+      {
+        "id": "AV-907",
+        "title": "Hopes for Israeli-Palestinian peace deal within nine months - video",
+        "date": "2013-07-30",
+        "publication_date": "2013-07-30",
+        "source": "Reuters / The Guardian",
+        "url": "https://www.theguardian.com/world/video/2013/jul/30/israeli-palestinian-peace-deal-nine-months-video",
+        "classification": "Contemporary agency video catalogue",
+        "summary": "Washington press conference with Kerry, Livni and Erekat.",
+        "duration": "Unverified",
+        "language": "English (catalogue description)",
+        "rights": "Link only; Reuters reuse rights unverified",
+        "uncertainty": "Full playback and transcript alignment not audited."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1304",
+        "title": "EU funding eligibility versus a general trade embargo",
+        "date": "2013-07-19",
+        "source": "European Commission / Official Journal",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52013XC0719%2803%29",
+        "classification": "Comparative documentary assessment",
+        "summary": "The guidelines cover specified EU-budget grants, prizes and financial instruments from 2014, with territorial conditions and exceptions; not a blanket prohibition on trade with Israel.",
+        "support": "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=celex%3A52013XC0719%2803%29",
+        "counterevidence": "Israeli objections concerned diplomatic and economic consequences; https://www.foxnews.com/world/israeli-leaders-condemn-eu-ban-on-settlement-funding",
+        "uncertainty": "Implementation and consistent application to other territorial disputes require separate research."
+      },
+      {
+        "id": "CASE-1305",
+        "title": "Nine-month negotiating objective versus agreed final borders",
+        "date": "2013-07-30",
+        "source": "US State Department / UN",
+        "url": "https://2009-2017.state.gov/secretary/remarks/2013/07/212553.htm",
+        "classification": "Comparative documentary assessment",
+        "summary": "The parties agreed to pursue core issues through negotiations. Washington preparatory meetings preceded formal rounds in Jerusalem and Jericho; no agreed border map was announced.",
+        "support": "https://unsco.unmissions.org/sites/default/files/security_council_briefing_20_august_2013.pdf",
+        "counterevidence": "ABC reported the timetable was a commitment to sustained talks, not a binding deadline; https://abcnews.com/blogs/politics/2013/07/obama-administration-hopeful-realistic-about-mideast-peace-talks",
+        "uncertainty": "Confidential negotiating positions and maps unverified."
+      },
+      {
+        "id": "CASE-1306",
+        "title": "Prisoner release commitments versus implementation",
+        "date": "2013-08-14",
+        "source": "Reuters / Indian Express",
+        "url": "https://indianexpress.com/article/news-archive/print/israel-resumes-talks-with-palestine-after-releasing-prisoners/",
+        "classification": "Comparative documentary assessment",
+        "summary": "The first group of 26 was released out of a planned 104. Contemporary accounts distinguish the commitment, start and completion; settlement announcements generated separate objections.",
+        "support": "https://www.foxnews.com/world/palestinian-prisoner-release-gets-under-way",
+        "counterevidence": "The first tranche did not establish release of the remaining 78; https://www.foxnews.com/world/prisoners-settlements-raise-tensions-before-mideast-talks",
+        "uncertainty": "Individual case files and subsequent tranches require independent verification."
+      }
+    ]
+  }
+}
