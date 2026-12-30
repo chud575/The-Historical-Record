@@ -1,0 +1,110 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-607",
+      "title": "West Bank Access Restrictions — Hebron sheet",
+      "period": "December 2012",
+      "created": "December 2012; filename April 21, 2013; exact publication date unverified",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/documents/ocha_opt_the_closure_map_2013_04_21_hebron.pdf",
+      "classification": "Contemporary thematic map; PDF screenshot checked",
+      "summary": "Regional map distinguishes Oslo areas, settlements, movement restrictions, the barrier and Green Line. Closure count 151 includes only 11 of 95 H2 closures; not a complete count of all obstacles.",
+      "uncertainty": "Historical data, not current; no cadastral or sovereign title determination. Publication date not established by filename.",
+      "rights": "Reproduction permitted with express attribution to UN OCHA oPt; linked only."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-933",
+      "title": "Qatari prime minister — mutually agreed land swaps",
+      "date": "2013-04-29",
+      "source": "US State Department",
+      "url": "https://2009-2017.state.gov/secretary/remarks/2013/04/208544.htm",
+      "classification": "Original institutional English transcript",
+      "quote": "comparable and mutual agreed minor swap of the land",
+      "language": "English published transcript; spoken language not independently verified",
+      "summary": "Hamad bin Jassim spoke on behalf of the Arab League delegation. Reuters independently reported the same principle.",
+      "uncertainty": "Transcript wording retained as published; recording and full member-state ratification not verified."
+    },
+    {
+      "id": "QUOTE-934",
+      "title": "Jordan–Palestine agreement — custodial recognition",
+      "date": "2013-03-31",
+      "source": "Royal Hashemite Court",
+      "url": "https://rhc.jo/en/news/jordanian-palestinian-agreement-jointly-defend-al-masjid-al-aqsa",
+      "classification": "Official English rendering of agreement, Article 2.3",
+      "quote": "recognize the role of the King of the Hashemite Kingdom of Jordan",
+      "language": "English official rendering; Arabic original not checked",
+      "summary": "The PLO and PA recognize the functions defined in Article 2. Does not confer sovereignty over the city.",
+      "uncertainty": "Signed original and legal implementation not checked."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-903",
+      "title": "President Obama Holds a Press Conference with President Abbas of the Palestinian Authority",
+      "date": "2013-03-21",
+      "publication_date": "2013-03-21",
+      "source": "Obama White House",
+      "url": "https://www.youtube.com/watch?v=2elhy15bPdo",
+      "classification": "Original institutional video catalogue; companion official transcript",
+      "summary": "Joint press conference in Ramallah; US and Palestinian positions recorded in the accompanying institutional transcript: https://obamawhitehouse.archives.gov/the-press-office/2013/03/21/remarks-president-obama-and-president-abbas-palestinian-authority-joint-",
+      "duration": "Unverified",
+      "language": "English and interpreted remarks in transcript; audio not checked",
+      "rights": "Link only; rights and download not independently checked",
+      "uncertainty": "Full playback and transcript alignment pending."
+    },
+    {
+      "id": "AV-904",
+      "title": "Does Obama really have Israel's back?",
+      "date": "2013-03-21",
+      "publication_date": "2013-03-21 (catalogue date)",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/video/2241244160001",
+      "classification": "Publisher clip catalogue; political commentary",
+      "summary": "Fox catalogue describes commentary by John Bolton on the presidential trip; not a primary record of the negotiations.",
+      "duration": "4:08 (catalogue)",
+      "language": "English broadcaster; actual audio not checked",
+      "rights": "Link only; reuse rights unverified",
+      "uncertainty": "Upload date distinct from broadcast date not established; playback and exact remarks not verified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1298",
+      "title": "Jerusalem holy sites: custodianship versus sovereign title",
+      "date": "2013-03-31",
+      "source": "Royal Hashemite Court / Reuters",
+      "url": "https://rhc.jo/en/news/jordanian-palestinian-agreement-jointly-defend-al-masjid-al-aqsa",
+      "classification": "Comparative documentary assessment",
+      "summary": "The agreement recognizes Jordanian religious custodianship and separately asserts Palestinian sovereign rights. These are distinct from Israeli effective control and contested sovereignty.",
+      "support": "https://www.ynetnews.com/articles/0%2C7340%2CL-4362531%2C00.html",
+      "counterevidence": "Israel was not a party; final status remained disputed. The agreement does not itself settle sovereignty or title to individual properties.",
+      "uncertainty": "Original signed Arabic agreement, Waqf deeds and implementing records pending."
+    },
+    {
+      "id": "CASE-1299",
+      "title": "Arab Peace Initiative: 2013 post-meeting clarification",
+      "date": "2013-04-29",
+      "source": "US State Department / Reuters",
+      "url": "https://2009-2017.state.gov/secretary/remarks/2013/04/208544.htm",
+      "classification": "Comparative documentary assessment; supplements CASE-120",
+      "summary": "Arab delegation endorsed the 1967 reference line with possible limited mutually agreed exchanges. This was an explicit diplomatic concession, not an agreed map, treaty or unconditional normalization.",
+      "support": "https://www.ynetnews.com/articles/0%2C7340%2CL-4374024%2C00.html",
+      "counterevidence": "https://english.ahram.org.eg/NewsPrint/70473.aspx — favorable reaction from an unnamed Israeli official does not establish full Israeli acceptance.",
+      "uncertainty": "Exact parcels, Israeli formal response, refugee and Jerusalem provisions and organizational implementation pending."
+    },
+    {
+      "id": "CASE-1300",
+      "title": "Palestinian fiscal stress: multiple causal mechanisms",
+      "date": "2013-03-01",
+      "source": "World Bank",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/313821468321846300",
+      "classification": "Comparative assessment of institutional report catalogue",
+      "summary": "The Bank identifies shortfalls in revenue and donor support, higher spending and the economic effects of movement restrictions. No single cause is established as sufficient.",
+      "support": "https://www.worldbank.org/en/country/westbankandgaza/publication/economic-monitoring-report-ahlc",
+      "counterevidence": "Domestic expenditure and donor-funding gaps are additional factors; economic restrictions cannot be evaluated solely through the fiscal deficit.",
+      "uncertainty": "Full report tables, underlying fiscal accounts, exact causal estimates and Israeli/PA responses not independently audited."
+    }
+  ]
+}
