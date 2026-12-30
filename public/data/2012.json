@@ -78,6 +78,19 @@
     "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
+    "event_date": "2012-01-17",
+    "publication_date": "2012-01-17",
+    "source": "White House",
+    "kind": "Official transcript and media catalogue",
+    "title": "President Obama's Bilateral Meeting with King Abdullah of Jordan",
+    "summary": "Obama and Abdullah publicly discuss Jordanian mediation and broader regional issues.",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2012/01/17/president-obamas-bilateral-meeting-king-abdullah-jordan/index__q_page%3D28.html",
+    "notes": "Official transcript and media metadata checked; no private meeting minutes.",
+    "id": "E582-002",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-004",
     "event_date": "2012-01-17",
     "publication_date": "2012-01 (monthly review)",
@@ -102,19 +115,6 @@
     "id": "I343-003",
     "language": "English (published text or translation)",
     "status": "Indexed source text checked; underlying evidence not fully audited"
-  },
-  {
-    "event_date": "2012-01-17",
-    "publication_date": "2012-01-17",
-    "source": "White House",
-    "kind": "Official transcript and media catalogue",
-    "title": "President Obama's Bilateral Meeting with King Abdullah of Jordan",
-    "summary": "Obama and Abdullah publicly discuss Jordanian mediation and broader regional issues.",
-    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2012/01/17/president-obamas-bilateral-meeting-king-abdullah-jordan/index__q_page%3D28.html",
-    "notes": "Official transcript and media metadata checked; no private meeting minutes.",
-    "id": "E582-002",
-    "language": "English (published text or translation)",
-    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "event_date": "2012-01-18",
@@ -143,19 +143,6 @@
     "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
-    "id": "I127-005",
-    "event_date": "2012-01-25",
-    "publication_date": "2012-09 (annual report)",
-    "source": "UN Secretary-General",
-    "kind": "Retrospective report",
-    "title": "Amman preparatory contacts conclude (descriptive label)",
-    "summary": "Later annual report dates the end of the Jordan-hosted series to January 25; it distinguishes preliminary meetings from renewed formal negotiations.",
-    "url": "https://www.un.org/unispal/document/auto-insert-177983/",
-    "notes": "Retrospective report; no bilateral negotiating minutes.",
-    "language": "English (publisher text or translation)",
-    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
-  },
-  {
     "event_date": "2012-01-25",
     "publication_date": "2012-01-25",
     "source": "Royal Hashemite Court",
@@ -180,6 +167,19 @@
     "id": "E582-004",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I127-005",
+    "event_date": "2012-01-25",
+    "publication_date": "2012-09 (annual report)",
+    "source": "UN Secretary-General",
+    "kind": "Retrospective report",
+    "title": "Amman preparatory contacts conclude (descriptive label)",
+    "summary": "Later annual report dates the end of the Jordan-hosted series to January 25; it distinguishes preliminary meetings from renewed formal negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-177983/",
+    "notes": "Retrospective report; no bilateral negotiating minutes.",
+    "language": "English (publisher text or translation)",
+    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
     "event_date": "2012-01-26",
@@ -260,6 +260,19 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "event_date": "2012-02-06",
+    "publication_date": "2012-02-06",
+    "source": "WAFA",
+    "kind": "News agency article",
+    "title": "Doha Agreement says Abbas will Head Government",
+    "summary": "Reports the declaration and statements by Abbas and Mashaal about proposed unity government and elections.",
+    "url": "https://english.wafa.ps/page.aspx?id=NeNuVKa17992890465aNeNuVK",
+    "notes": "Body dateline February 6, 2012; archive header December 31, 2015 is not the event date. English rendering, Arabic recording outstanding.",
+    "id": "E582-005",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-007",
     "event_date": "2012-02-06",
     "publication_date": "2012-02-06",
@@ -312,15 +325,15 @@
     "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
-    "event_date": "2012-02-06",
-    "publication_date": "2012-02-06",
-    "source": "WAFA",
-    "kind": "News agency article",
-    "title": "Doha Agreement says Abbas will Head Government",
-    "summary": "Reports the declaration and statements by Abbas and Mashaal about proposed unity government and elections.",
-    "url": "https://english.wafa.ps/page.aspx?id=NeNuVKa17992890465aNeNuVK",
-    "notes": "Body dateline February 6, 2012; archive header December 31, 2015 is not the event date. English rendering, Arabic recording outstanding.",
-    "id": "E582-005",
+    "event_date": "2012-02-08",
+    "publication_date": "2012-02-08",
+    "source": "Reuters / Ahram Online",
+    "kind": "News article",
+    "title": "Hamas split threatens Palestinian unity deal",
+    "summary": "Reports opposition from Gaza-based Hamas legislators to Abbas holding both offices.",
+    "url": "https://english.ahram.org.eg/NewsContent/2/0/34037/World/0/Hamas-split-threatens-Palestinian-unity-deal.aspx",
+    "notes": "Attributed factional statements; not proof of all members’ positions.",
+    "id": "E582-006",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
@@ -336,19 +349,6 @@
     "notes": "Reuters and Ma’an cited in digest; original party statements and Basic Law legal analysis pending.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
-  },
-  {
-    "event_date": "2012-02-08",
-    "publication_date": "2012-02-08",
-    "source": "Reuters / Ahram Online",
-    "kind": "News article",
-    "title": "Hamas split threatens Palestinian unity deal",
-    "summary": "Reports opposition from Gaza-based Hamas legislators to Abbas holding both offices.",
-    "url": "https://english.ahram.org.eg/NewsContent/2/0/34037/World/0/Hamas-split-threatens-Palestinian-unity-deal.aspx",
-    "notes": "Attributed factional statements; not proof of all members’ positions.",
-    "id": "E582-006",
-    "language": "English (published text or translation)",
-    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "event_date": "2012-02-09",
@@ -377,19 +377,6 @@
     "status": "Indexed source text checked; underlying evidence not fully audited"
   },
   {
-    "id": "I127-010",
-    "event_date": "2012-02-21",
-    "publication_date": "2012-02-21",
-    "source": "Fox News",
-    "kind": "News article",
-    "title": "Israel to free Palestinian hunger striker Khader Adnan",
-    "summary": "AP reports an agreement to end Adnan’s hunger strike and conditional release at expiry of the detention order.",
-    "url": "https://www.foxnews.com/world/israel-to-free-palestinian-hunger-striker-khader-adnan",
-    "notes": "AP syndication, updated 2015-12-11. Actual release is a separate event; original court documents pending.",
-    "language": "English (publisher text or translation)",
-    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
-  },
-  {
     "event_date": "2012-02-21",
     "publication_date": "2012-02-21",
     "source": "CBS News / AP",
@@ -416,6 +403,19 @@
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
+    "id": "I127-010",
+    "event_date": "2012-02-21",
+    "publication_date": "2012-02-21",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel to free Palestinian hunger striker Khader Adnan",
+    "summary": "AP reports an agreement to end Adnan’s hunger strike and conditional release at expiry of the detention order.",
+    "url": "https://www.foxnews.com/world/israel-to-free-palestinian-hunger-striker-khader-adnan",
+    "notes": "AP syndication, updated 2015-12-11. Actual release is a separate event; original court documents pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
+  },
+  {
     "event_date": "2012-02-22",
     "publication_date": "2012-02-22",
     "source": "AP / Times of Israel",
@@ -425,6 +425,19 @@
     "url": "https://www.timesofisrael.com/hamas-solves-internal-rift-approves-fatah-deal/amp/",
     "notes": "Attributed official claim; February 23 reports indicate continued obstacles.",
     "id": "E582-009",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-02-23",
+    "publication_date": "2012-02-23",
+    "source": "AFP / Ahram Online",
+    "kind": "News article",
+    "title": "Abbas, Meshaal delay unity government talks: Fatah",
+    "summary": "Reports postponement of talks and a Fatah official’s explanation concerning voter registration and disputes.",
+    "url": "https://english.ahram.org.eg/NewsPrint/35257.aspx",
+    "notes": "Fatah source claims; causes not independently established. Contrasts with previous day’s AP report.",
+    "id": "E582-010",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
@@ -440,19 +453,6 @@
     "notes": "Publication-date index for account of February 21 agreement; rights group assessment, not court record.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
-  },
-  {
-    "event_date": "2012-02-23",
-    "publication_date": "2012-02-23",
-    "source": "AFP / Ahram Online",
-    "kind": "News article",
-    "title": "Abbas, Meshaal delay unity government talks: Fatah",
-    "summary": "Reports postponement of talks and a Fatah official’s explanation concerning voter registration and disputes.",
-    "url": "https://english.ahram.org.eg/NewsPrint/35257.aspx",
-    "notes": "Fatah source claims; causes not independently established. Contrasts with previous day’s AP report.",
-    "id": "E582-010",
-    "language": "English (published text or translation)",
-    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "event_date": "2012-02-28",
@@ -507,19 +507,6 @@
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
-    "id": "I127-013",
-    "event_date": "2012-03-12",
-    "publication_date": "2012-03 (monthly review)",
-    "source": "UN Division for Palestinian Rights",
-    "kind": "Media monitoring digest",
-    "title": "Quartet calls for calm (descriptive label)",
-    "summary": "Digest reproduces a Quartet statement supporting Jordanian mediation and calling for de-escalation in Gaza and southern Israel.",
-    "url": "https://www.un.org/unispal/document/auto-insert-210176/",
-    "notes": "UN statement SG/2181 quoted in digest; original separate release pending.",
-    "language": "English (publisher text or translation)",
-    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
-  },
-  {
     "event_date": "2012-03-12",
     "publication_date": "2012-03-12",
     "source": "Fox News / AP",
@@ -531,6 +518,19 @@
     "id": "E583-001",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I127-013",
+    "event_date": "2012-03-12",
+    "publication_date": "2012-03 (monthly review)",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Media monitoring digest",
+    "title": "Quartet calls for calm (descriptive label)",
+    "summary": "Digest reproduces a Quartet statement supporting Jordanian mediation and calling for de-escalation in Gaza and southern Israel.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210176/",
+    "notes": "UN statement SG/2181 quoted in digest; original separate release pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
     "id": "I127-014",
@@ -676,19 +676,6 @@
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
-    "id": "I127-019",
-    "event_date": "2012-03-30",
-    "publication_date": "2012-03 (monthly review)",
-    "source": "UN Division for Palestinian Rights",
-    "kind": "Media monitoring digest",
-    "title": "Land Day protests (descriptive label)",
-    "summary": "Monthly review identifies Land Day protests in the West Bank and Gaza.",
-    "url": "https://www.un.org/unispal/document/auto-insert-210176/",
-    "notes": "Digest only; original coverage and individual events pending.",
-    "language": "English (publisher text or translation)",
-    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
-  },
-  {
     "event_date": "2012-03-30",
     "publication_date": "2012-03-30",
     "source": "Reuters / Ahram Online",
@@ -715,17 +702,17 @@
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
-    "id": "I344-009",
-    "event_date": "2012-04-03",
-    "publication_date": "Later UN report, exact date unverified",
-    "source": "ICC Office of the Prosecutor / UN",
-    "kind": "Jurisdiction decision (retrospective corroboration)",
-    "title": "April 2012 Palestine jurisdiction determination (descriptive label)",
-    "summary": "Prosecutor concluded the then UN observer-entity status did not permit the 2009 declaration to activate jurisdiction.",
-    "url": "https://www.un.org/unispal/document/auto-insert-183944/",
-    "notes": "Later UN report reproduces ICC explanation; 2015 ICC account corroborates. Original April 3 release not retrieved; no merits finding.",
-    "language": "English (published text or translation)",
-    "status": "Source text or catalogue checked; underlying evidence not fully audited"
+    "id": "I127-019",
+    "event_date": "2012-03-30",
+    "publication_date": "2012-03 (monthly review)",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Media monitoring digest",
+    "title": "Land Day protests (descriptive label)",
+    "summary": "Monthly review identifies Land Day protests in the West Bank and Gaza.",
+    "url": "https://www.un.org/unispal/document/auto-insert-210176/",
+    "notes": "Digest only; original coverage and individual events pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
     "event_date": "2012-04-03",
@@ -739,6 +726,19 @@
     "id": "E583-004",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I344-009",
+    "event_date": "2012-04-03",
+    "publication_date": "Later UN report, exact date unverified",
+    "source": "ICC Office of the Prosecutor / UN",
+    "kind": "Jurisdiction decision (retrospective corroboration)",
+    "title": "April 2012 Palestine jurisdiction determination (descriptive label)",
+    "summary": "Prosecutor concluded the then UN observer-entity status did not permit the 2009 declaration to activate jurisdiction.",
+    "url": "https://www.un.org/unispal/document/auto-insert-183944/",
+    "notes": "Later UN report reproduces ICC explanation; 2015 ICC account corroborates. Original April 3 release not retrieved; no merits finding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
     "id": "I344-010",
@@ -767,6 +767,19 @@
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "event_date": "2012-04-11",
+    "publication_date": "2012-04-11",
+    "source": "UN / Quartet",
+    "kind": "Official statement",
+    "title": "Statement by Middle East Quartet",
+    "summary": "Quartet endorsed Jordanian mediation, urged avoidance of unilateral actions and sought $1.1 billion for PA recurrent financing.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207661",
+    "notes": "Official press release SG/2182, labelled not an official record; request for assistance is not evidence of disbursement.",
+    "id": "E583-005",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I128-001",
     "event_date": "2012-04-11",
     "publication_date": "2012-04-30",
@@ -780,17 +793,30 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
-    "event_date": "2012-04-11",
-    "publication_date": "2012-04-11",
-    "source": "UN / Quartet",
-    "kind": "Official statement",
-    "title": "Statement by Middle East Quartet",
-    "summary": "Quartet endorsed Jordanian mediation, urged avoidance of unilateral actions and sought $1.1 billion for PA recurrent financing.",
-    "url": "https://www.un.org/unispal/en/document/auto-insert-207661",
-    "notes": "Official press release SG/2182, labelled not an official record; request for assistance is not evidence of disbursement.",
-    "id": "E583-005",
+    "event_date": "2012-04-17",
+    "publication_date": "2012-04-18",
+    "source": "Amnesty International",
+    "kind": "Human rights report",
+    "title": "Israel/OPT: Further information: Palestinian detainee freed: Khader Adnan",
+    "summary": "Amnesty confirmed release on April 17 following February conditional non-renewal agreement.",
+    "url": "https://www.amnesty.org/en/documents/mde15/021/2012/en/",
+    "notes": "Advocacy report; release independently reported by Times of Israel. Detention merits not adjudicated.",
+    "id": "E583-006",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-04-17",
+    "publication_date": "2012-04-17",
+    "source": "CNN (secondary citation)",
+    "kind": "Acquisition lead",
+    "title": "1,500 Palestinian prisoners start hunger strike",
+    "summary": "Just Foreign Policy newsletter reproduces attributed CNN headline and excerpt citing prisoner advocacy sources.",
+    "url": "http://edition.cnn.com/2012/04/17/world/meast/israel-hunger-strike/index.html",
+    "notes": "Original CNN blocked. Secondary source https://www.justforeignpolicy.org/jfp-4-17-oil-falls-on-talks-aussies-2-quit-war-palprisoners-hungerstrike-bibi-fears-iran-talks-win/; count disputed/uncertain, not verified CNN page.",
+    "id": "E583-007",
+    "language": "English (published text or translation)",
+    "status": "Secondary citation only; original publisher access pending"
   },
   {
     "id": "I128-002",
@@ -832,30 +858,17 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
-    "event_date": "2012-04-17",
-    "publication_date": "2012-04-18",
-    "source": "Amnesty International",
-    "kind": "Human rights report",
-    "title": "Israel/OPT: Further information: Palestinian detainee freed: Khader Adnan",
-    "summary": "Amnesty confirmed release on April 17 following February conditional non-renewal agreement.",
-    "url": "https://www.amnesty.org/en/documents/mde15/021/2012/en/",
-    "notes": "Advocacy report; release independently reported by Times of Israel. Detention merits not adjudicated.",
-    "id": "E583-006",
+    "event_date": "2012-04-23",
+    "publication_date": "2012-04-23",
+    "source": "UN News",
+    "kind": "Institutional news item",
+    "title": "UN official hopes exchange of letters can help advance Israeli-Palestinian dialogue",
+    "summary": "B. Lynn Pascoe welcomed delivery of Abbas letter and anticipated Netanyahu response.",
+    "url": "https://www.un.org/unispal/document/auto-insert-192918/",
+    "notes": "Public briefing summary; original private letter not recovered.",
+    "id": "E583-008",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
-  },
-  {
-    "event_date": "2012-04-17",
-    "publication_date": "2012-04-17",
-    "source": "CNN (secondary citation)",
-    "kind": "Acquisition lead",
-    "title": "1,500 Palestinian prisoners start hunger strike",
-    "summary": "Just Foreign Policy newsletter reproduces attributed CNN headline and excerpt citing prisoner advocacy sources.",
-    "url": "http://edition.cnn.com/2012/04/17/world/meast/israel-hunger-strike/index.html",
-    "notes": "Original CNN blocked. Secondary source https://www.justforeignpolicy.org/jfp-4-17-oil-falls-on-talks-aussies-2-quit-war-palprisoners-hungerstrike-bibi-fears-iran-talks-win/; count disputed/uncertain, not verified CNN page.",
-    "id": "E583-007",
-    "language": "English (published text or translation)",
-    "status": "Secondary citation only; original publisher access pending"
   },
   {
     "id": "I344-012",
@@ -884,32 +897,6 @@
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
-    "event_date": "2012-04-23",
-    "publication_date": "2012-04-23",
-    "source": "UN News",
-    "kind": "Institutional news item",
-    "title": "UN official hopes exchange of letters can help advance Israeli-Palestinian dialogue",
-    "summary": "B. Lynn Pascoe welcomed delivery of Abbas letter and anticipated Netanyahu response.",
-    "url": "https://www.un.org/unispal/document/auto-insert-192918/",
-    "notes": "Public briefing summary; original private letter not recovered.",
-    "id": "E583-008",
-    "language": "English (published text or translation)",
-    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
-  },
-  {
-    "id": "I128-005",
-    "event_date": "2012-04-24",
-    "publication_date": "2012-04-24",
-    "source": "The Washington Post",
-    "kind": "Publisher article",
-    "title": "Israel legalizes three settlement outposts",
-    "summary": "Reported Israeli authorization of Rechelim, Bruchin and Sansana and Palestinian objections.",
-    "url": "https://www.washingtonpost.com/world/middle_east/israel-legalizes-three-settlement-outposts/2012/04/24/gIQAbpfieT_story.html",
-    "notes": "Domestic authorization is distinct from international legality; original orders not recovered.",
-    "language": "English (publisher text or translation)",
-    "status": "Retrieved source text; claims attributed; independent audit pending"
-  },
-  {
     "event_date": "2012-04-24",
     "publication_date": "2012-04-24",
     "source": "Jewish Telegraphic Agency",
@@ -934,6 +921,19 @@
     "id": "E583-010",
     "language": "English (published text or translation)",
     "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I128-005",
+    "event_date": "2012-04-24",
+    "publication_date": "2012-04-24",
+    "source": "The Washington Post",
+    "kind": "Publisher article",
+    "title": "Israel legalizes three settlement outposts",
+    "summary": "Reported Israeli authorization of Rechelim, Bruchin and Sansana and Palestinian objections.",
+    "url": "https://www.washingtonpost.com/world/middle_east/israel-legalizes-three-settlement-outposts/2012/04/24/gIQAbpfieT_story.html",
+    "notes": "Domestic authorization is distinct from international legality; original orders not recovered.",
+    "language": "English (publisher text or translation)",
+    "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
     "id": "I128-006",
@@ -1014,6 +1014,19 @@
     "status": "Digest-level lead"
   },
   {
+    "id": "E584-001",
+    "event_date": "2012-05-08",
+    "publication_date": "2012-05-08",
+    "source": "Reuters / Ynet",
+    "kind": "News article",
+    "title": "No elections: Kadima to join government",
+    "summary": "Likud and Kadima agreed to form a coalition, shelving plans for early elections.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4226125%2C00.html",
+    "notes": "Contemporary wire report; not a signed coalition agreement.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I128-008",
     "event_date": "2012-05-08",
     "publication_date": "2012-05-08",
@@ -1027,15 +1040,15 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
-    "id": "E584-001",
-    "event_date": "2012-05-08",
-    "publication_date": "2012-05-08",
-    "source": "Reuters / Ynet",
+    "id": "E584-002",
+    "event_date": "2012-05-12",
+    "publication_date": "2012-05-12",
+    "source": "Fox News / AP",
     "kind": "News article",
-    "title": "No elections: Kadima to join government",
-    "summary": "Likud and Kadima agreed to form a coalition, shelving plans for early elections.",
-    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4226125%2C00.html",
-    "notes": "Contemporary wire report; not a signed coalition agreement.",
+    "title": "Israel envoy meets with Palestinian president",
+    "summary": "Israeli envoy Yitzhak Molcho delivered Netanyahu’s written response to Abbas.",
+    "url": "https://www.foxnews.com/world/israel-envoy-meets-with-palestinian-president",
+    "notes": "Publisher shows May 12, 2012; updated November 20, 2014. Private letter not recovered.",
     "language": "English (published text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
@@ -1053,15 +1066,15 @@
     "status": "Retrospective institutional account; exact report day not recorded here"
   },
   {
-    "id": "E584-002",
-    "event_date": "2012-05-12",
-    "publication_date": "2012-05-12",
-    "source": "Fox News / AP",
+    "id": "E584-003",
+    "event_date": "2012-05-13",
+    "publication_date": "2012-05-13",
+    "source": "The Times of Israel",
     "kind": "News article",
-    "title": "Israel envoy meets with Palestinian president",
-    "summary": "Israeli envoy Yitzhak Molcho delivered Netanyahu’s written response to Abbas.",
-    "url": "https://www.foxnews.com/world/israel-envoy-meets-with-palestinian-president",
-    "notes": "Publisher shows May 12, 2012; updated November 20, 2014. Private letter not recovered.",
+    "title": "Netanyahu’s letter to Abbas offers nothing new, PLO says",
+    "summary": "PLO executive committee said the reply did not address its principal negotiating demands.",
+    "url": "https://www.timesofisrael.com/plo-netanyahus-letter-to-abbas-offers-nothing-new/",
+    "notes": "Attributed PLO assessment, not independently authenticated contents of letter.",
     "language": "English (published text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
@@ -1092,15 +1105,15 @@
     "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
-    "id": "E584-003",
-    "event_date": "2012-05-13",
-    "publication_date": "2012-05-13",
-    "source": "The Times of Israel",
+    "id": "E584-004",
+    "event_date": "2012-05-14",
+    "publication_date": "2012-05-14",
+    "source": "Reuters / Ynet",
     "kind": "News article",
-    "title": "Netanyahu’s letter to Abbas offers nothing new, PLO says",
-    "summary": "PLO executive committee said the reply did not address its principal negotiating demands.",
-    "url": "https://www.timesofisrael.com/plo-netanyahus-letter-to-abbas-offers-nothing-new/",
-    "notes": "Attributed PLO assessment, not independently authenticated contents of letter.",
+    "title": "Shin Bet: Palestinian prisoners end hunger strike",
+    "summary": "Reuters reported an Egyptian-mediated agreement for improved detention conditions and security commitments.",
+    "url": "https://www.ynetnews.com/articles/www.ynetnews.com/articles/0%2C7340%2CL-4229154%2C00.html",
+    "notes": "Reported participation estimate about 1,600; not a verified roster.",
     "language": "English (published text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
@@ -1144,15 +1157,28 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
-    "id": "E584-004",
-    "event_date": "2012-05-14",
-    "publication_date": "2012-05-14",
-    "source": "Reuters / Ynet",
+    "id": "E584-005",
+    "event_date": "2012-05-15",
+    "publication_date": "2012-05-15",
+    "source": "WAFA",
     "kind": "News article",
-    "title": "Shin Bet: Palestinian prisoners end hunger strike",
-    "summary": "Reuters reported an Egyptian-mediated agreement for improved detention conditions and security commitments.",
-    "url": "https://www.ynetnews.com/articles/www.ynetnews.com/articles/0%2C7340%2CL-4229154%2C00.html",
-    "notes": "Reported participation estimate about 1,600; not a verified roster.",
+    "title": "Striking Administrative Detainees End Hunger Strike",
+    "summary": "WAFA attributed to the Palestinian Prisoner Club the end of five longer individual hunger strikes after the May 14 agreement.",
+    "url": "https://english.wafa.ps/Pages/Details/114744",
+    "notes": "Body dateline May 15, 2012; archive header December 31, 2015. Attributed report.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E584-006",
+    "event_date": "2012-05-15",
+    "publication_date": "2012-05-25",
+    "source": "ICRC",
+    "kind": "Institutional photograph catalogue",
+    "title": "West Bank, Jenin. ICRC family visits programme for Palestinan detainee's relatives. The families in the bus transporting them.",
+    "summary": "ICRC photograph catalogue documents its family visit programme and describes a family’s experience of administrative detention.",
+    "url": "https://avarchives.icrc.org/Picture/116255",
+    "notes": "Catalogue date May 15; associated feature May 25. Catalogue spelling retained; testimony is attributed. Feature date used as publication proxy; catalogue upload date unknown.",
     "language": "English (published text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
@@ -1181,32 +1207,6 @@
     "notes": "Publisher headline and byline checked; individual claims not independently verified.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying evidence or playback not fully audited"
-  },
-  {
-    "id": "E584-005",
-    "event_date": "2012-05-15",
-    "publication_date": "2012-05-15",
-    "source": "WAFA",
-    "kind": "News article",
-    "title": "Striking Administrative Detainees End Hunger Strike",
-    "summary": "WAFA attributed to the Palestinian Prisoner Club the end of five longer individual hunger strikes after the May 14 agreement.",
-    "url": "https://english.wafa.ps/Pages/Details/114744",
-    "notes": "Body dateline May 15, 2012; archive header December 31, 2015. Attributed report.",
-    "language": "English (published text or translation)",
-    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
-  },
-  {
-    "id": "E584-006",
-    "event_date": "2012-05-15",
-    "publication_date": "2012-05-25",
-    "source": "ICRC",
-    "kind": "Institutional photograph catalogue",
-    "title": "West Bank, Jenin. ICRC family visits programme for Palestinan detainee's relatives. The families in the bus transporting them.",
-    "summary": "ICRC photograph catalogue documents its family visit programme and describes a family’s experience of administrative detention.",
-    "url": "https://avarchives.icrc.org/Picture/116255",
-    "notes": "Catalogue date May 15; associated feature May 25. Catalogue spelling retained; testimony is attributed. Feature date used as publication proxy; catalogue upload date unknown.",
-    "language": "English (published text or translation)",
-    "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-015",
@@ -1287,19 +1287,6 @@
     "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
-    "id": "I128-017",
-    "event_date": "2012-06-06",
-    "publication_date": "2012-06-06",
-    "source": "The Times of Israel",
-    "kind": "Publisher article",
-    "title": "Thousands protest in Jerusalem as Knesset shoots down Givat Ulpana bill",
-    "summary": "Reported rejection of a bill that would have retroactively authorized disputed outpost buildings, alongside Netanyahu’s alternative construction proposal.",
-    "url": "https://www.timesofisrael.com/knesset-shoots-down-givat-ulpana-bill/",
-    "notes": "Reported vote 69 against, 22 for, 29 abstentions; official roll call and property records not checked.",
-    "language": "English (publisher text or translation)",
-    "status": "Retrieved source text; claims attributed; independent audit pending"
-  },
-  {
     "id": "E584-007",
     "event_date": "2012-06-06",
     "publication_date": "2012-06-06",
@@ -1311,6 +1298,19 @@
     "notes": "Headline says 850, body says 851 (300 plus 551); planned units, not completed construction.",
     "language": "English (published text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "I128-017",
+    "event_date": "2012-06-06",
+    "publication_date": "2012-06-06",
+    "source": "The Times of Israel",
+    "kind": "Publisher article",
+    "title": "Thousands protest in Jerusalem as Knesset shoots down Givat Ulpana bill",
+    "summary": "Reported rejection of a bill that would have retroactively authorized disputed outpost buildings, alongside Netanyahu’s alternative construction proposal.",
+    "url": "https://www.timesofisrael.com/knesset-shoots-down-givat-ulpana-bill/",
+    "notes": "Reported vote 69 against, 22 for, 29 abstentions; official roll call and property records not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
     "id": "I345-008",
@@ -1482,6 +1482,19 @@
     "status": "Source text checked; original dispatch pending"
   },
   {
+    "id": "E585-001",
+    "event_date": "2012-07-03",
+    "publication_date": "2012-07-03",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel's Netanyahu faces coalition crisis",
+    "summary": "A dispute over military-service exemptions threatened the newly enlarged coalition.",
+    "url": "https://www.foxnews.com/world/israels-netanyahu-faces-coalition-crisis",
+    "notes": "Original publication July 3; publisher updated November 20, 2014.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I346-002",
     "event_date": "2012-07-05",
     "publication_date": "2012-07-05",
@@ -1506,6 +1519,32 @@
     "notes": "Paragraphs 1–3; later report, not a contemporaneous broadcast. Exact catalogue date to be checked.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "id": "E585-002",
+    "event_date": "2012-07-09",
+    "publication_date": "2012-07-09",
+    "source": "The Times of Israel",
+    "kind": "News article",
+    "title": "Netanyahu forms special committee to study controversial settlement report",
+    "summary": "Netanyahu announced ministerial consideration of the Levy recommendations, rather than immediate adoption.",
+    "url": "https://www.timesofisrael.com/netanyahu-acknowledges-levy-report/",
+    "notes": "Contemporary reporting; formal cabinet decision not recovered.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-07-09",
+    "publication_date": "2012-07-09",
+    "source": "US Department of State",
+    "kind": "Official briefing",
+    "title": "Daily Press Briefing - July 9, 2012",
+    "summary": "Patrick Ventrell rejected the legitimacy of continuing settlement activity and opposed legalization of outposts.",
+    "url": "https://2009-2017.state.gov/r/pa/prs/dpb/2012/07/194761.htm",
+    "notes": "Official transcript; distinguishes panel recommendation from adopted policy.",
+    "id": "E585-011",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying evidence not fully audited"
   },
   {
     "id": "I129-002",
@@ -1560,6 +1599,19 @@
     "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
+    "id": "E585-003",
+    "event_date": "2012-07-11",
+    "publication_date": "2012-07-11",
+    "source": "B’Tselem",
+    "kind": "Advocacy / legal analysis",
+    "title": "Levy Committee Report: Where are the Palestinians?",
+    "summary": "Israeli human-rights organization challenged the mandate and findings of the commission.",
+    "url": "https://www.btselem.org/setllements/20120711_levy_committee_report",
+    "notes": "Advocacy/legal analysis; not a judicial determination.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I346-004",
     "event_date": "2012-07-11",
     "publication_date": "2012-07-11",
@@ -1586,6 +1638,58 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "id": "E585-004",
+    "event_date": "2012-07-16",
+    "publication_date": "2012-07",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Institutional bulletin",
+    "title": "Gaza family visits resume (descriptive label)",
+    "summary": "UN monthly bulletin reports renewed family visits for detainees from Gaza following the May agreement.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207647/",
+    "notes": "Retrospective monthly bulletin; 48 relatives and 25 detainees reported; counts differ in contemporary reports. Indexed UN monthly bulletin reports 48 relatives visiting 25 detainees July 16 and 33 relatives visiting 27 detainees July 23; direct page open failed. AFP and RTE corroborate July 16 visits and PIC reports July 23 visits, with differing counts; no independent roster. https://english.ahram.org.eg/NewsContent/2/8/47808/World/Region/First-Gaza-family-visits-to-Israeli-jails-in-five-.aspx | https://english.palinfo.com/o_post/Relatives-of-40-Gaza-prisoners-en-route-to-visit-them/",
+    "language": "English (published text or translation)",
+    "status": "Indexed UN monthly bulletin text rechecked; individual counts not independently audited"
+  },
+  {
+    "event_date": "2012-07-16",
+    "publication_date": "2012-07-16",
+    "source": "US Department of State",
+    "kind": "Official transcript",
+    "title": "Remarks With Israeli Prime Minister Benjamin Netanyahu",
+    "summary": "Clinton and Netanyahu discussed regional changes, Egypt, Palestinians and Iran.",
+    "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2012/07/195118.htm",
+    "notes": "Public remarks only; private meeting not audited.",
+    "id": "E585-012",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-07-16",
+    "publication_date": "2012-07-17",
+    "source": "CNN / US Department of State",
+    "kind": "Interview transcript",
+    "title": "Interview With Elise Labott of CNN",
+    "summary": "Clinton addressed Egyptian political transition, Sinai security and Israeli–Palestinian negotiations.",
+    "url": "https://2009-2017.state.gov/secretary/20092013clinton/rm/2012/07/195145.htm",
+    "notes": "Event date inferred from July 16 CNN upload and contemporaneous Mediaite report; State Department archive labels July 17. Original full CNN broadcast not recovered.",
+    "id": "E585-013",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E585-005",
+    "event_date": "2012-07-17",
+    "publication_date": "2012-07-17",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel's Netanyahu loses key coalition partner",
+    "summary": "Kadima voted to withdraw from the government after disagreement over conscription reform.",
+    "url": "https://www.foxnews.com/world/israels-netanyahu-loses-key-coalition-partner",
+    "notes": "Original publication July 17; updated November 20, 2014.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I129-006",
     "event_date": "2012-07-22",
     "publication_date": "2012-07",
@@ -1597,6 +1701,19 @@
     "notes": "Secondary compilation; original Arab League instrument not recovered.",
     "language": "English (publisher text or translation)",
     "status": "Media-monitoring lead; underlying report pending"
+  },
+  {
+    "id": "E585-006",
+    "event_date": "2012-07-23",
+    "publication_date": "2012-07",
+    "source": "UN Division for Palestinian Rights",
+    "kind": "Institutional bulletin",
+    "title": "Second Gaza family visit (descriptive label)",
+    "summary": "The monthly bulletin reports a second group of 33 relatives visiting 27 detainees.",
+    "url": "https://www.un.org/unispal/document/auto-insert-207647/",
+    "notes": "Distinct dated event in the same monthly bulletin; not independent corroboration. Indexed UN monthly bulletin reports 48 relatives visiting 25 detainees July 16 and 33 relatives visiting 27 detainees July 23; direct page open failed. AFP and RTE corroborate July 16 visits and PIC reports July 23 visits, with differing counts; no independent roster. https://english.ahram.org.eg/NewsContent/2/8/47808/World/Region/First-Gaza-family-visits-to-Israeli-jails-in-five-.aspx | https://english.palinfo.com/o_post/Relatives-of-40-Gaza-prisoners-en-route-to-visit-them/",
+    "language": "English (published text or translation)",
+    "status": "Indexed UN monthly bulletin text rechecked; individual counts not independently audited"
   },
   {
     "id": "I346-005",
@@ -1651,6 +1768,19 @@
     "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
+    "id": "E585-007",
+    "event_date": "2012-07-31",
+    "publication_date": "2012-08-01",
+    "source": "Reuters / Ynet",
+    "kind": "News article",
+    "title": "Israel, PA ink first economic deal since 2002",
+    "summary": "Finance ministers agreed to improve tax clearance and bilateral trade arrangements.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4263166%2C00.html",
+    "notes": "Signing date corroborated by UK and EU statements. Headline claim about earlier agreements not independently audited.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I129-007",
     "event_date": "2012-07-31",
     "publication_date": "2012-08-03",
@@ -1677,6 +1807,19 @@
     "status": "Source text checked; underlying evidence or playback not fully audited"
   },
   {
+    "id": "E585-008",
+    "event_date": "2012-08-01",
+    "publication_date": "2012-08-01",
+    "source": "European Union / UN reproduction",
+    "kind": "Institutional statement",
+    "title": "Israel and the PA agreement regarding bilateral trade and taxation - Statement by High Representative Catherine Ashton",
+    "summary": "EU welcomed the July 31 arrangement and highlighted the importance of Palestinian domestic revenues.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207888",
+    "notes": "Statement by spokesperson; original agreement and receipts not inspected. Event date refers to the EU statement itself; agreement signed July 31.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I129-008",
     "event_date": "2012-08-01",
     "publication_date": "2012-08",
@@ -1701,6 +1844,71 @@
     "notes": "Announcement distinct from eventual November vote; original PA announcement pending.",
     "language": "English (published text or translation)",
     "status": "Source text checked; original dispatch pending"
+  },
+  {
+    "id": "E585-009",
+    "event_date": "2012-08-05",
+    "publication_date": "2012-08-05",
+    "source": "CBS News / AP",
+    "kind": "News article",
+    "title": "Egyptian President Morsi: Sinai attackers \"will pay dearly\"",
+    "summary": "Egyptian President Morsi condemned a deadly attack on Egyptian soldiers amid tensions concerning regional border security.",
+    "url": "https://www.cbsnews.com/news/egyptian-president-morsi-sinai-attackers-will-pay-dearly/",
+    "notes": "Initial official allegations about affiliations are not independently established.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-08-06",
+    "publication_date": "2012-08-06",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Egypt mounts sweep of Sinai Peninsula following attack",
+    "summary": "Egypt launched a security response and closed Rafah crossing after an attack the previous day.",
+    "url": "https://www.foxnews.com/world/egypt-mounts-sweep-of-sinai-peninsula-following-attack",
+    "notes": "Official allegations about militant affiliations are attributed claims; updated December 4, 2015.",
+    "id": "E585-014",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-08-08",
+    "publication_date": "2012-08-08",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Morsi fires intelligence chief as Egypt airstrikes target militants in Sinai",
+    "summary": "Egyptian president replaced intelligence chief and North Sinai governor following the attack.",
+    "url": "https://www.foxnews.com/world/morsi-fires-intelligence-chief-as-egypt-airstrikes-target-militants-in-sinai",
+    "notes": "Publisher updated December 12, 2015; not a judicial determination of responsibility.",
+    "id": "E585-015",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying evidence not fully audited"
+  },
+  {
+    "id": "E585-010",
+    "event_date": "2012-08-12",
+    "publication_date": "2012-08-12",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Egypt's president cancels amendments that gave military power, names vice president",
+    "summary": "Morsi retired senior military leaders and revoked an interim constitutional declaration, strengthening presidential authority.",
+    "url": "https://www.foxnews.com/world/egypts-president-cancels-amendments-that-gave-military-power-names-vice-president.amp",
+    "notes": "Original publication August 12; updated December 11, 2015. Actual decrees and impact on treaty obligations not audited.",
+    "language": "English (published text or translation)",
+    "status": "Publisher text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-08-14",
+    "publication_date": "2012-08-17",
+    "source": "UN OCHA",
+    "kind": "Weekly report",
+    "title": "Protection of civilians – OCHA Weekly report (8 – 14 August 2012)",
+    "summary": "OCHA reported Rafah reopening for inbound movement on August 10 and in both directions on August 14.",
+    "url": "https://www.un.org/unispal/document/auto-insert-194492/",
+    "notes": "August 17 is report filename date; period ends August 14. Reported counts not independently audited.",
+    "id": "E585-016",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying evidence not fully audited"
   },
   {
     "id": "I346-011",
@@ -1753,6 +1961,19 @@
     "notes": "Projection conditional on trends and policy; not observation of 2020. Catalogue date August 27; cover month August.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "event_date": "2012-08-29",
+    "publication_date": "2012-08-29",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Egypt: No halt to drive against militants in Sinai Peninsula",
+    "summary": "Egyptian military denied claims that its Sinai operation had been called off.",
+    "url": "https://www.foxnews.com/world/egypt-no-halt-to-drive-against-militants-in-sinai-peninsula",
+    "notes": "Competing official and group claims; publisher updated December 10, 2015.",
+    "id": "E585-017",
+    "language": "English (published text or translation)",
+    "status": "Publisher or institutional text checked; underlying evidence not fully audited"
   },
   {
     "event_date": "2012-09-05",
