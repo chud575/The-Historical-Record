@@ -1,0 +1,100 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-601",
+      "title": "Susiya: at imminent risk of forced displacement",
+      "period": "March 2012; June 2012 cross-reference",
+      "created": "March 2012",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_susiya_factSheet_march_2012_english.pdf#page=2",
+      "classification": "Contemporary humanitarian thematic map; text-index verified",
+      "summary": "Map labels distinguish Palestinian and settlement built-up areas, settlement limits and municipal borders, Oslo areas, prior demolitions and the evacuated residential site.",
+      "uncertainty": "PDF map text recovered; screenshot failed. June 6–12 OCHA report separately documents demolition risk. Underlying title deeds and planning files not audited.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-920",
+      "title": "Nazmieh — family experience of administrative detention",
+      "date": "2012-05-15",
+      "publication_date": "2012-05-25",
+      "source": "ICRC",
+      "url": "https://avarchives.icrc.org/Picture/116255",
+      "classification": "Attributed civilian testimony in institutional photo catalogue",
+      "quote": "I wish they would take him to court so we would know",
+      "language": "English catalogue rendering; original language and translation chain unknown",
+      "summary": "A detainee’s wife describes lack of information about the reasons for detention.",
+      "uncertainty": "Photograph dated May 15, feature May 25; exact interview date and detention records unverified. Testimony is not a judicial finding."
+    },
+    {
+      "id": "QUOTE-921",
+      "title": "EU Council — two-state viability",
+      "date": "2012-05-14",
+      "publication_date": "2012-05-14",
+      "source": "Council of the European Union",
+      "url": "https://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/en/foraff/130195.pdf",
+      "classification": "Original institutional English-language policy text; page 2 screenshot verified",
+      "quote": "The viability of a two-state-solution must be maintained.",
+      "language": "English official publication",
+      "summary": "Council expressed concern regarding settlement expansion and affirmed Israeli security needs while condemning violence targeting civilians.",
+      "uncertainty": "Diplomatic position, not a judicial determination. UN reproduction catalogue has conflicting January date; PDF body explicitly says May 14."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-892",
+      "title": "ערוץ הכנסת - נתניהו ומופז הולכים לממשלת אחדות, 8.5.12",
+      "date": "2012-05-08",
+      "publication_date": "2012-05-08",
+      "source": "Knesset Channel 99",
+      "url": "https://www.youtube.com/watch?v=AqTlO0ITmCQ",
+      "classification": "Original broadcaster catalogue; Hebrew title",
+      "summary": "Netanyahu and Mofaz announce a national unity government. English gloss: Netanyahu and Mofaz move toward a unity government.",
+      "duration": "Unverified",
+      "language": "Hebrew catalogue; spoken language not independently verified",
+      "rights": "Link only; reuse rights unverified",
+      "uncertainty": "Catalogue checked; full playback and transcript not verified."
+    },
+    {
+      "id": "AV-893",
+      "title": "Netanyahu in surprise coalition with Kadima",
+      "date": "2012-05-08",
+      "publication_date": "2012-05-08",
+      "source": "Al Jazeera English",
+      "url": "https://www.youtube.com/watch?v=wEVDz2wuXQs",
+      "classification": "Original broadcaster catalogue",
+      "summary": "Cal Perry reports the coalition agreement and cancellation of early election plans.",
+      "duration": "Unverified",
+      "language": "English broadcaster; playback not verified",
+      "rights": "Link only; reuse rights unverified",
+      "uncertainty": "Catalogue checked; full recording and transcript not inspected."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1285",
+      "title": "Ulpana vote — judicial compliance versus settlement expansion",
+      "date": "2012-06-06",
+      "source": "Reuters / Ynet; Council of the EU",
+      "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4239317%2C00.html",
+      "classification": "Comparative legal and policy assessment",
+      "summary": "Knesset voted down a bill aimed at circumventing an eviction ruling while Netanyahu approved other settlement construction plans.",
+      "support": "https://www.ynetnews.com/articles/0%2C7340%2CL-4239211%2C00.html | https://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/en/foraff/130195.pdf",
+      "counterevidence": "Compliance with a particular court order does not establish a general halt to settlements; approval of construction plans does not prove completion. EU treats settlements as illegal under international law; domestic judicial treatment of private land is a distinct question.",
+      "uncertainty": "Original vote roll, court judgment, individual title deeds and completed construction records outstanding."
+    },
+    {
+      "id": "CASE-1286",
+      "title": "May hunger strike — different cohorts and evidence of implementation",
+      "date": "2012-05-15",
+      "source": "Israel Prison Service / WAFA / ICRC / UN",
+      "url": "https://english.wafa.ps/Pages/Details/114744",
+      "classification": "Comparative documentary assessment; supplements CASE-110",
+      "summary": "Collective strike agreement May 14 and reported cessation by five longer-term strikers May 15 are distinct. Family visits from Gaza reportedly resumed in July.",
+      "support": "https://www.un.org/unispal/document/auto-insert-200760/ | https://www.rte.ie/news/2012/0716/329304-some-gazans-allowed-visit-family-in-israeli-jails/ | https://avarchives.icrc.org/Picture/116255",
+      "counterevidence": "Israeli text offered conditional improvements rather than abolition of administrative detention; advocacy estimates differ. Family testimony documents experience, not a verified individual case file.",
+      "uncertainty": "Signed original agreement, detainee roster, release files and prison-wide implementation audit outstanding; July report is later evidence."
+    }
+  ]
+}
