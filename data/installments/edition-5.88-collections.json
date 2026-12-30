@@ -1,0 +1,110 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-606",
+      "title": "West Bank Access Restrictions — Salfit sheet",
+      "period": "December 2012",
+      "created": "December 2012; filename references April 21, 2013, exact publication date unverified",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/documents/ocha_opt_the_closure_map_2013_04_21_salfit.pdf",
+      "classification": "Contemporary thematic map; PDF screenshot checked",
+      "summary": "Regional sheet distinguishes Oslo areas, settlements, cultivated land, closure points, constructed and planned barrier, and Green Line. Not a map of private property title or sovereign borders.",
+      "uncertainty": "Historical classifications are not current. Exact sheet publication date and underlying cadastral sources not verified. Separate from existing full West Bank map catalogue.",
+      "rights": "Link only; reproduction permission unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-931",
+      "title": "Mahmoud Abbas — Gaza rally address",
+      "date": "2013-01-04",
+      "source": "Reuters / Times of Malta",
+      "url": "https://timesofmalta.com/article/Abbas-sees-Palestinian-unity-as-Fatah-stages-rally-in-Gaza.452031",
+      "classification": "Attributed quotation, published English translation",
+      "quote": "Soon we will regain our unity",
+      "language": "English rendering; original Arabic not retrieved",
+      "summary": "Abbas predicted reconciliation in a remote address to the Gaza rally. Published January 5; event January 4.",
+      "uncertainty": "Full original speech and translation alignment pending; prediction not proof of implementation."
+    },
+    {
+      "id": "QUOTE-932",
+      "title": "Ban Ki-moon — call for investigation",
+      "date": "2013-02-27",
+      "source": "UN Secretary-General",
+      "url": "https://www.un.org/sg/en/content/former-secretary-general/statements/2013-02-27/secretary-generals-message-the-un-seminar-assistance-the-palestinian-people",
+      "classification": "Original institutional English statement",
+      "quote": "An independent and transparent investigation",
+      "language": "English published text",
+      "summary": "Ban requested an urgent investigation into Jaradat’s death and public release of findings.",
+      "uncertainty": "Statement establishes the request, not the cause of death; delivery recording not checked."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-901",
+      "title": "Hamas allows Fatah anniversary rally in Gaza",
+      "date": "2013-01-04",
+      "publication_date": "2013-01-04",
+      "source": "AFP News Agency",
+      "url": "https://www.youtube.com/watch?v=3Bz_5K9ghAQ",
+      "classification": "Contemporary agency video catalogue",
+      "summary": "AFP catalogue documents the rally; not a full Abbas speech.",
+      "duration": "1:03 (catalogue)",
+      "language": "Not independently checked",
+      "rights": "Link only; permission unverified",
+      "uncertainty": "Full playback and transcript not checked."
+    },
+    {
+      "id": "AV-902",
+      "title": "Funeral for Palestinian who died in Israeli custody",
+      "date": "2013-02-25",
+      "publication_date": "2013-02-25",
+      "source": "Al Jazeera English",
+      "url": "https://www.youtube.com/watch?v=ChJkXnhrQzs",
+      "classification": "Contemporary broadcaster video catalogue",
+      "summary": "Report on funeral and competing explanations of death; catalogue is not a forensic finding.",
+      "duration": "Unverified",
+      "language": "English broadcaster; actual audio not checked",
+      "rights": "Link only; permission unverified",
+      "uncertainty": "Playback and transcript alignment pending."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1295",
+      "title": "Fatah rally and reconciliation: symbolic opening versus governmental reunification",
+      "date": "2013-01-04",
+      "source": "Reuters / AFP / UN DPR",
+      "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4328486%2C00.html",
+      "classification": "Comparative documentary assessment",
+      "summary": "Permission for the rally and subsequent talks indicate political rapprochement, not a completed unity government.",
+      "support": "https://www.washingtonpost.com/world/middle_east/fatahs-rally-in-gaza-hints-at-effort-toward-unity-with-hamas/2013/01/04/35afe3f6-569c-11e2-bf3e-76c0a789346f_story.html",
+      "counterevidence": "https://www.un.org/unispal/en/document/auto-insert-200131 — ongoing talks described; institutional integration not established.",
+      "uncertainty": "Original agreements and implementation records needed."
+    },
+    {
+      "id": "CASE-1296",
+      "title": "UN settlement mission: findings, Israeli objections and evidentiary scope",
+      "date": "2013-01-31",
+      "source": "UNOG / Reuters",
+      "url": "https://digitallibrary.un.org/record/745109",
+      "classification": "Comparative legal documentary assessment",
+      "summary": "Mission concluded settlement policy violated Palestinian rights and recommended withdrawal. Israeli authorities rejected the inquiry as biased and did not cooperate. Noncooperation limits the evidence but does not itself disprove the findings; historical ties do not independently establish legal title.",
+      "support": "https://www.un.org/unispal/document/auto-insert-200450/",
+      "counterevidence": "https://www.irishtimes.com/news/un-urges-israel-to-end-settlement-1.1072434 — Israeli objections reported; fact-finding mission distinct from court adjudication.",
+      "uncertainty": "Full report, witness testimony, Israeli submissions and parcel-level evidence not audited."
+    },
+    {
+      "id": "CASE-1297",
+      "title": "Jaradat death: competing preliminary forensic interpretations",
+      "date": "2013-02-24",
+      "source": "AP / UN Secretary-General / UNOG",
+      "url": "https://www.pressherald.com/2013/02/25/prison-death-fuels-mideast-unrest_2013-02-25/",
+      "classification": "Comparative evidence assessment; supplement to CASE-707",
+      "summary": "Death in custody is established; Palestinian and Israeli officials gave conflicting interpretations of autopsy findings. An independent investigation was requested; neither the request nor the competing statements establish a final cause.",
+      "support": "https://www.un.org/unispal/document/auto-insert-209487/",
+      "counterevidence": "https://www.pressherald.com/2013/02/25/prison-death-fuels-mideast-unrest_2013-02-25/ — Israeli ministry reported inconclusive cause and possible resuscitation injuries.",
+      "uncertainty": "Original autopsy, records and final independent determination not retrieved."
+    }
+  ]
+}
