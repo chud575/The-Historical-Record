@@ -520,6 +520,19 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "event_date": "2012-03-12",
+    "publication_date": "2012-03-12",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli airstrikes kill 3 Palestinian civilians, 2 militants",
+    "summary": "AP reported escalating hostilities and civilian harm on both sides.",
+    "url": "https://www.foxnews.com/world/israeli-airstrikes-kill-3-palestinian-civilians-2-militants.amp",
+    "notes": "Published March 12; updated December 12, 2015. Contemporary reporting, not final casualty audit.",
+    "id": "E583-001",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I127-014",
     "event_date": "2012-03-13",
     "publication_date": "2012-03-13",
@@ -676,6 +689,32 @@
     "status": "Retrieved source text or indexed excerpt checked; independent factual audit pending"
   },
   {
+    "event_date": "2012-03-30",
+    "publication_date": "2012-03-30",
+    "source": "Reuters / Ahram Online",
+    "kind": "News article",
+    "title": "Israel cordons off West Bank over 'Land Day' threat",
+    "summary": "Reuters reported closure of crossings in anticipation of Land Day demonstrations.",
+    "url": "https://english.ahram.org.eg/NewsPrint/38067.aspx",
+    "notes": "Contemporary wire report; official rationale attributed, not independently established.",
+    "id": "E583-002",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-03-30",
+    "publication_date": "2012-03-30",
+    "source": "Al Jazeera / News Agencies",
+    "kind": "News article",
+    "title": "Protester dies as Palestinians mark Land Day",
+    "summary": "Reports clashes at Land Day protests and medical-source accounts of casualties.",
+    "url": "https://www.aljazeera.com/news/2012/3/30/protester-dies-as-palestinians-mark-land-day",
+    "notes": "Contemporary reporting; casualty reports provisional.",
+    "id": "E583-003",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I344-009",
     "event_date": "2012-04-03",
     "publication_date": "Later UN report, exact date unverified",
@@ -687,6 +726,19 @@
     "notes": "Later UN report reproduces ICC explanation; 2015 ICC account corroborates. Original April 3 release not retrieved; no merits finding.",
     "language": "English (published text or translation)",
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-04-03",
+    "publication_date": "2012-04-05",
+    "source": "UN OCHA",
+    "kind": "Institutional weekly report",
+    "title": "Protection of Civilians Weekly Report | 28 March - 3 April 2012",
+    "summary": "OCHA recorded disruptions to public services from prolonged electricity shortages and reported Land Day injuries.",
+    "url": "https://www.ochaopt.org/content/protection-civilians-weekly-report-28-march-3-april-2012",
+    "notes": "Event date is period endpoint, not single event. Catalogue and summary checked.",
+    "id": "E583-004",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "id": "I344-010",
@@ -728,6 +780,19 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "event_date": "2012-04-11",
+    "publication_date": "2012-04-11",
+    "source": "UN / Quartet",
+    "kind": "Official statement",
+    "title": "Statement by Middle East Quartet",
+    "summary": "Quartet endorsed Jordanian mediation, urged avoidance of unilateral actions and sought $1.1 billion for PA recurrent financing.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-207661",
+    "notes": "Official press release SG/2182, labelled not an official record; request for assistance is not evidence of disbursement.",
+    "id": "E583-005",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I128-002",
     "event_date": "2012-04-17",
     "publication_date": "2012-04-17",
@@ -767,6 +832,32 @@
     "status": "Retrieved source text; claims attributed; independent audit pending"
   },
   {
+    "event_date": "2012-04-17",
+    "publication_date": "2012-04-18",
+    "source": "Amnesty International",
+    "kind": "Human rights report",
+    "title": "Israel/OPT: Further information: Palestinian detainee freed: Khader Adnan",
+    "summary": "Amnesty confirmed release on April 17 following February conditional non-renewal agreement.",
+    "url": "https://www.amnesty.org/en/documents/mde15/021/2012/en/",
+    "notes": "Advocacy report; release independently reported by Times of Israel. Detention merits not adjudicated.",
+    "id": "E583-006",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-04-17",
+    "publication_date": "2012-04-17",
+    "source": "CNN (secondary citation)",
+    "kind": "Acquisition lead",
+    "title": "1,500 Palestinian prisoners start hunger strike",
+    "summary": "Just Foreign Policy newsletter reproduces attributed CNN headline and excerpt citing prisoner advocacy sources.",
+    "url": "http://edition.cnn.com/2012/04/17/world/meast/israel-hunger-strike/index.html",
+    "notes": "Original CNN blocked. Secondary source https://www.justforeignpolicy.org/jfp-4-17-oil-falls-on-talks-aussies-2-quit-war-palprisoners-hungerstrike-bibi-fears-iran-talks-win/; count disputed/uncertain, not verified CNN page.",
+    "id": "E583-007",
+    "language": "English (published text or translation)",
+    "status": "Secondary citation only; original publisher access pending"
+  },
+  {
     "id": "I344-012",
     "event_date": "2012-04-23",
     "publication_date": "2012-04-23",
@@ -793,6 +884,19 @@
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "event_date": "2012-04-23",
+    "publication_date": "2012-04-23",
+    "source": "UN News",
+    "kind": "Institutional news item",
+    "title": "UN official hopes exchange of letters can help advance Israeli-Palestinian dialogue",
+    "summary": "B. Lynn Pascoe welcomed delivery of Abbas letter and anticipated Netanyahu response.",
+    "url": "https://www.un.org/unispal/document/auto-insert-192918/",
+    "notes": "Public briefing summary; original private letter not recovered.",
+    "id": "E583-008",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
     "id": "I128-005",
     "event_date": "2012-04-24",
     "publication_date": "2012-04-24",
@@ -804,6 +908,32 @@
     "notes": "Domestic authorization is distinct from international legality; original orders not recovered.",
     "language": "English (publisher text or translation)",
     "status": "Retrieved source text; claims attributed; independent audit pending"
+  },
+  {
+    "event_date": "2012-04-24",
+    "publication_date": "2012-04-24",
+    "source": "Jewish Telegraphic Agency",
+    "kind": "News article",
+    "title": "Israeli gov’t committee legalizes three outposts",
+    "summary": "Reports domestic authorization of Bruchin, Sansana and Rechalim and request to defer evacuation at Beit El.",
+    "url": "https://www.jta.org/2012/04/24/israel/israeli-govt-committee-legalizes-three-outposts",
+    "notes": "Domestic authorization is distinct from international legality and individual title.",
+    "id": "E583-009",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-04-24",
+    "publication_date": "2012-04-24",
+    "source": "Reuters / Ynetnews",
+    "kind": "News article",
+    "title": "US, UN concerned over outpost legalization",
+    "summary": "Reports UN and US objections and Israeli officials’ characterization of the decision.",
+    "url": "https://www.ynetnews.com/articles/www.ynetnews.com/articles/0%2C7340%2CL-4220794%2C00.html",
+    "notes": "Attributed government and diplomatic statements, original cabinet record outstanding.",
+    "id": "E583-010",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "id": "I128-006",
@@ -843,6 +973,19 @@
     "notes": "Original map visually inspected; underlying incident records not individually checked.",
     "language": "English (published text or translation)",
     "status": "Source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2012-04-30",
+    "publication_date": "2012-05-18",
+    "source": "UN OCHA",
+    "kind": "Institutional monthly report",
+    "title": "The Monthly Humanitarian Monitor | April 2012",
+    "summary": "OCHA reported April electricity shortages and continuing effects on water, sanitation and health services.",
+    "url": "https://www.ochaopt.org/content/monthly-humanitarian-monitor-april-2012",
+    "notes": "Period endpoint used for sorting; publication May 18. OCHA data not independently audited.",
+    "id": "E583-011",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying evidence not fully audited"
   },
   {
     "id": "I345-001",
