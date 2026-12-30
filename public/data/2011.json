@@ -637,6 +637,32 @@
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "event_date": "2011-03-15",
+    "publication_date": "2011-03-15",
+    "source": "JTA",
+    "kind": "News article",
+    "title": "Palestinians rally for unity",
+    "summary": "Youth-led demonstrations demanded an end to the Fatah–Hamas split.",
+    "url": "https://www.jta.org/2011/03/15/israel/palestinians-rally-for-unity",
+    "notes": "Crowd estimates and reports of detentions are attributed, not independently counted.",
+    "id": "E577-001",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-03-15",
+    "publication_date": "2011-03-15",
+    "source": "Reuters / Ynet",
+    "kind": "Syndicated news article",
+    "title": "Hamas disperses 'unity' protests by force; dozens hurt",
+    "summary": "Reuters reported demonstrations in both territories and alleged force against Gaza protesters.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4042782%2C00.html",
+    "notes": "Eyewitness allegations; corroboration from OCHA monthly monitor; exact injury totals not independently established.",
+    "id": "E577-002",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I123-019",
     "event_date": "2011-03-16",
     "publication_date": "2011-03-16",
@@ -689,6 +715,19 @@
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
   },
   {
+    "event_date": "2011-03-25",
+    "publication_date": "2011-03-25",
+    "source": "UN Human Rights Council",
+    "kind": "Adopted resolution",
+    "title": "Follow-up to the report of the independent international fact-finding mission on the Gaza conflict",
+    "summary": "Council voted 27–3 with 16 abstentions to pursue accountability and further consideration.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-184510",
+    "notes": "Resolution 16/32; adoption date, not necessarily formal document publication date. Not a judgment.",
+    "id": "E577-003",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2011-03-29",
     "publication_date": "2011-03-29",
     "source": "Fox News",
@@ -739,6 +778,32 @@
     "notes": "Publication-date cross-index of I11-047; not a new independent source. Opinion, not judgment.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-04-02",
+    "publication_date": "2011-04-02",
+    "source": "Fox News / AP",
+    "kind": "Syndicated news article",
+    "title": "Israel asks for Goldstone Report to be repealed",
+    "summary": "AP reported Israeli calls for rescission after Goldstone reconsidered aspects of the report.",
+    "url": "https://www.foxnews.com/world/israel-asks-for-goldstone-report-to-be-repealed",
+    "notes": "Publisher date April 2; body describes Sunday (April 3); event-date precision unresolved; updated November 17, 2014.",
+    "id": "E577-004",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-04-02",
+    "publication_date": "2011-04-02",
+    "source": "Reuters / Ynet",
+    "kind": "Syndicated news article",
+    "title": "Goldstone rethinks controversial report",
+    "summary": "Reuters reported on the April 1 opinion and subsequent investigation evidence.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4050990%2C00.html",
+    "notes": "Reporting date; original opinion already catalogued.",
+    "id": "E577-005",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2011-04-05",
@@ -832,6 +897,32 @@
     "status": "Indexed source text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2011-04-27",
+    "publication_date": "2011-04-27",
+    "source": "CBS News / AP",
+    "kind": "Syndicated news article",
+    "title": "Rival Palestinian movements make unity agreement",
+    "summary": "AP described initial agreement on a caretaker cabinet and elections, with security arrangements unresolved.",
+    "url": "https://www.cbsnews.com/news/rival-palestinian-movements-make-unity-agreement/",
+    "notes": "Initial agreement distinct from May signing; reported positions do not establish implementation.",
+    "id": "E577-006",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2011-04-27",
+    "publication_date": "2011-04-27",
+    "source": "Reuters / Ynet",
+    "kind": "Syndicated news article",
+    "title": "Fatah, Hamas sign reconciliation agreement",
+    "summary": "Reuters reported initial understanding and anticipated formal ceremony.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4061418%2C00.html",
+    "notes": "Headline says sign; body distinguishes initial letters from subsequent formal ceremony.",
+    "id": "E577-007",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I124-004",
     "event_date": "2011-04-28",
     "publication_date": "2011-04-28",
@@ -856,6 +947,19 @@
     "id": "I338-016",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or catalogue checked; underlying evidence not fully audited"
+  },
+  {
+    "event_date": "2011-04-28",
+    "publication_date": "2011-04-29",
+    "source": "Al Jazeera English",
+    "kind": "Broadcast programme catalogue",
+    "title": "Rivals no more",
+    "summary": "Panel debated the Cairo agreement and prospects for implementation.",
+    "url": "https://www.aljazeera.com/video/inside-story/2011/4/29/rivals-no-more",
+    "notes": "Programme aired April 28; webpage dated April 29. Full playback not audited.",
+    "id": "E577-008",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2011-05-01",
