@@ -1,0 +1,123 @@
+{
+  "edition": "6.01",
+  "period": "March–April 2015",
+  "records": [
+    {
+      "event_date": "2015-03-03",
+      "publication_date": "2015-03-03",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "White House Steps Up Pressure on Netanyahu Over Speech to Congress",
+      "summary": "Reports Obama administration objections to the speech close to the Israeli election.",
+      "url": "https://abcnews.com/International/white-house-steps-pressure-netanyahu-speech-congress/story?id=29340087",
+      "notes": "Justin Fishel; contemporary reporting before speech.",
+      "id": "I579-001",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-03-03",
+      "publication_date": "2015-03-03",
+      "source": "Israel Ministry of Foreign Affairs",
+      "kind": "Primary document",
+      "title": "PM Netanyahu's speech to a joint session of the US Congress",
+      "summary": "Netanyahu argues against the emerging Iran nuclear agreement.",
+      "url": "https://www.gov.il/en/pages/pm-netanyahu-s-speech-to-congress-3-march-2015",
+      "notes": "Official transcript; policy argument, not independent proof of predictions.",
+      "id": "I579-002",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-03-17",
+      "publication_date": "2015-03-17",
+      "source": "ABC News",
+      "kind": "Analysis",
+      "title": "What The Israeli Election Means For US",
+      "summary": "American political analysis of election implications and bilateral tensions.",
+      "url": "https://abcnews.com/blogs/politics/2015/03/what-the-israeli-election-means-for-us-the-note/",
+      "notes": "Analysis, not a confirmed account of voter motivation.",
+      "id": "I579-003",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-03-18",
+      "publication_date": "2015-03-18",
+      "source": "White House",
+      "kind": "Primary document",
+      "title": "Press Gaggle by Press Secretary Josh Earnest en route Cleveland, OH, 3/18/15",
+      "summary": "White House reiterates two-state policy and says it will evaluate its approach after Netanyahu’s election remarks.",
+      "url": "https://obamawhitehouse.archives.gov/realitycheck/node/326861",
+      "notes": "Official transcript; public diplomatic position.",
+      "id": "I579-004",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-03-19",
+      "publication_date": "2015-03-20",
+      "source": "Fox News",
+      "kind": "Rush transcript",
+      "title": "White House: Netanyahu abandoned 'two-state' commitment",
+      "summary": "The Five discusses Netanyahu’s remarks and the White House response.",
+      "url": "https://www.foxnews.com/transcript/white-house-netanyahu-abandoned-two-state-commitment",
+      "notes": "Broadcast March 19; published March 20; updated January 26, 2017; rush transcript.",
+      "id": "I579-005",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-03-24",
+      "publication_date": "2015-03-24",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "Palestinians to Obama: We Told You So About Netanyahu",
+      "summary": "PLO representative Maen Areikat criticizes Netanyahu’s commitment to negotiations.",
+      "url": "https://abcnews.com/Politics/palestinians-obama-told-netanyahu/story?id=29845638",
+      "notes": "Ali Weinberg; attributed interpretation of intent, not established private motivation.",
+      "id": "I579-006",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-04-18",
+      "publication_date": "2015-04-18",
+      "source": "Reuters / VOA",
+      "kind": "News article",
+      "title": "Israel to Transfer Frozen Tax Funds to Palestinians",
+      "summary": "Israel announces planned transfer of $470 million in withheld Palestinian clearance revenue.",
+      "url": "https://www.voanews.com/a/reu-israel-to-transfer-frozen-tax-funds-to-palestinians/2724952.html",
+      "notes": "Announcement of planned transfer, not independent bank confirmation.",
+      "id": "I579-007",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-04-27",
+      "publication_date": "2015-04-28",
+      "source": "ABC Australia / AFP / Reuters",
+      "kind": "News article",
+      "title": "UN blames Israel for attacks on shelters during Gaza war; says Palestinian militants used schools as weapons dumps",
+      "summary": "Reports UN findings on damage to facilities and misuse of empty schools by Palestinian armed groups.",
+      "url": "https://www.abc.net.au/news/2015-04-28/un-report-says-israel-responsible-for-gaza-shelter-attacks/6426288",
+      "notes": "Australian Broadcasting Corporation, NOT US ABC News. Australian publication date April 28; UN release April 27. Headline preserved as published.",
+      "id": "I579-008",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    },
+    {
+      "event_date": "2015-04-27",
+      "publication_date": "2015-04-27",
+      "source": "United Nations",
+      "kind": "Primary document",
+      "title": "Letter dated 27 April 2015 from the Secretary-General addressed to the President of the Security Council",
+      "summary": "S/2015/286 transmits Secretariat summary of a confidential inquiry into ten incidents involving UN facilities during the 2014 conflict.",
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2015%2F286&t=pdf",
+      "notes": "Document date April 27; full confidential report not public; screenshot failed; not judicial findings.",
+      "id": "I579-009",
+      "language": "English",
+      "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+    }
+  ]
+}
