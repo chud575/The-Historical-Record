@@ -1,0 +1,80 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-635",
+      "title": "Gaza crossing operations — December 2017: provenance and statistical supplement",
+      "period": "December 2017",
+      "created": "2018-01-08",
+      "publication_date": "2018-01-11",
+      "source": "UN OCHA / UNISPAL",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_december_2017.pdf",
+      "classification": "Contemporary thematic access map; indexed text; screenshot failed",
+      "summary": "Supplement to MAP-390. December: Erez 6,029 movements into Israel, 26 operating days; Rafah 3,493 movements both directions, 4 days (2,536 exits and 957 entries). November: Erez 6,956 and Rafah 4,011. Legend separates armistice line and international boundary. Publication catalogue: https://www.un.org/unispal/document/gaza-crossings-operations-status-ocha-monthly-update-dec-2017/.",
+      "uncertainty": "No visual verification. July and October figures differ from the October edition; discrepancy remains unresolved. Movements are not unique people; administration/access do not establish sovereignty or ownership.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-989",
+      "title": "António Guterres on two states after Jerusalem recognition",
+      "date": "2017-12-06",
+      "source": "UN Secretary-General / SG/SM/18814",
+      "url": "https://www.un.org/unispal/document/secretary-general-stresses-no-alternative-to-two-state-solution-jerusalem-is-final-status-issue-that-must-be-resolved-through-direct-peace-talks-sgsm18814/",
+      "classification": "Official published press statement; not a meeting record",
+      "quote": "There is no Plan B.",
+      "language": "Published English; audio alignment unverified",
+      "summary": "Guterres called for a negotiated settlement and Jerusalem as capital of both states.",
+      "uncertainty": "Statement of policy, not proof of feasibility or a binding judicial decision."
+    },
+    {
+      "id": "QUOTE-990",
+      "title": "Mahmoud Abbas on US mediation after Jerusalem recognition",
+      "date": "2017-12-13",
+      "source": "WAFA",
+      "url": "https://english.wafa.ps/Pages/Details/91835",
+      "classification": "Attributed paraphrase; not a verbatim quotation",
+      "language": "English news account of Arabic remarks; original Arabic and translation alignment unverified",
+      "summary": "WAFA reports Abbas said the United States had disqualified itself as mediator and that Palestinians would seek international involvement.",
+      "uncertainty": "No original recording or complete transcript authenticated; assertion about mediator legitimacy is a political position."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-939",
+      "title": "President Trump Gives a Statement on Jerusalem, December 2017 — archival file supplement",
+      "date": "2017-12-06",
+      "publication_date": "2017-12-06",
+      "source": "White House / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3APresident_Trump_Gives_a_Statement_on_Jerusalem%2C_December_2017.webm",
+      "classification": "Institutional recording archive metadata; supplement to AV-171",
+      "summary": "White House original upload https://www.youtube.com/watch?v=1rw-0wH63_4 ; Commons import December 10, 2017. Official transcript https://trumpwhitehouse.archives.gov/briefings-statements/statement-president-trump-jerusalem/.",
+      "duration": "12:24 (Commons WebM metadata)",
+      "language": "English; transcript alignment unverified",
+      "rights": "Catalogue identifies US federal public domain; license review February 20, 2018.",
+      "uncertainty": "Full playback and completeness not independently verified. Roll Call transcript labels 12:13 and has an inconsistent December 5 dateline; official event date is December 6."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1367",
+      "title": "Jerusalem UN votes: November resolution, December veto and emergency session",
+      "classification": "Comparative institutional vote audit",
+      "summary": "November 30 A/RES/72/15 passed 151–6–9 (27 non-voting). December 18 Council draft received 14 votes in favor and one US veto; not adopted. December 21 A/RES/ES-10/19 passed 128–9–35 (21 non-voting). These are separate instruments, not a single vote or binding court judgment.",
+      "url": "https://digitallibrary.un.org/record/1327556?ln=en",
+      "support": "https://digitallibrary.un.org/record/1326168?ln=en ; https://www.un.org/unispal/en/document/permanent-member-vetoes-security-council-draft-resolution-calling-upon-states-not-to-establish-diplomatic-missions-in-jerusalem-sc13125 ; https://abcnews.com/US/haley-hints-us-pull-financial-support/story?id=51930124",
+      "counterevidence": "US recognition proclamation leaves exact boundaries for negotiation; Israeli and US objections to the UN approach are recorded in the Council and Assembly debate summaries. The resolutions do not independently settle ownership, sovereignty or the efficacy of mediation.",
+      "uncertainty": "Indexed voting records and reports; no full roll-call speech audit. Non-voting does not mean abstention or support."
+    },
+    {
+      "id": "CASE-1368",
+      "title": "Cairo agreement original-language deadline and November implementation",
+      "classification": "Supplement to CASE-1365 and Edition 6.16 source addendum",
+      "summary": "The official Arabic clause 3 fixes the deadline at November 1, 2017, not January 11, 2018 as in the PA-X translation. Reuters/AP report the November 1 Gaza-side crossing handover; AP reports the November 18 temporary Rafah opening. November 8 police chief statements confirm renewed West Bank security coordination, but dispute over Gaza arms and security authority persisted.",
+      "url": "https://digitallibrary.un.org/nanna/record/1311883/files/S_2017_899-AR.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=2",
+      "support": "https://digitallibrary.un.org/record/1311883/files/S_2017_899-EN.pdf#page=2 ; https://www.voanews.com/a/palestinians-resume-security-ties-with-israel-eye-gaza-enforcement/4106850.html ; https://www.yahoo.com/news/egypt-opens-gaza-border-crossing-3-days-084330891.html",
+      "counterevidence": "https://www.peaceagreements.org/agreements/1969/ gives the conflicting translation. https://www.foxnews.com/world/palestinian-police-chief-says-hamas-must-give-up-gaza-arms documents unresolved armed authority.",
+      "uncertainty": "Original signed physical text not authenticated; language comparison inherited from 6.16, not newly inspected. Transfer of crossing administration is not complete political or security control."
+    }
+  ]
+}
