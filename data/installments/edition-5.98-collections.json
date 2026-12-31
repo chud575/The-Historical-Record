@@ -1,0 +1,84 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-616",
+      "title": "Gaza Multi-Cluster Initial Rapid Assessment — satellite damage map",
+      "date": "2014-09-08",
+      "created": "September 2014 report (filename); underlying survey August 2014",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/MIRA_Summary_MAK_8September2014_English_1.pdf#page=1",
+      "classification": "Contemporary thematic humanitarian assessment",
+      "summary": "First-page map catalog/index depicts satellite-observed damage. The accompanying assessment describes humanitarian needs, not title or boundaries.",
+      "rights": "Unverified; link only.",
+      "uncertainty": "PDF text retrieved; screenshot failed; original cartographic production credit and map imagery date not independently verified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-951",
+      "title": "Mahmoud Abbas — genocide allegation at General Assembly",
+      "date": "2014-09-26",
+      "source": "UN General Assembly official meeting record",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-177376",
+      "classification": "Official English interpretation in meeting record; attributed allegation",
+      "quote": "a new war of genocide perpetrated against the Palestinian people",
+      "language": "Arabic speech; official English interpretation; Arabic wording not aligned",
+      "summary": "Abbas accused Israel of genocide during the 2014 Gaza war. The speech establishes his allegation, not a judicial determination.",
+      "uncertainty": "Prepared text separately corroborates phrase; original audio and Arabic wording not independently checked."
+    },
+    {
+      "id": "QUOTE-952",
+      "title": "Benjamin Netanyahu — General Assembly response",
+      "date": "2014-09-29",
+      "source": "Israeli Prime Minister’s Office",
+      "url": "https://www.gov.il/en/pages/speechun290914",
+      "classification": "Official English transcript; rhetorical claim",
+      "quote": "Hamas is ISIS and ISIS is Hamas.",
+      "language": "English",
+      "summary": "Netanyahu argued for treating the two terrorist groups as ideologically related. This rhetorical comparison does not establish organizational identity.",
+      "uncertainty": "Full audiovisual alignment and underlying organizational claims require separate checks."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-918",
+      "title": "Netanyahu Speaks at UNGA — excerpt",
+      "date": "2014-09-29",
+      "publication_date": "2014-09-29",
+      "source": "TIME",
+      "url": "https://time.com/3445394/netanyahu-un-general-assembly-hamas-abbas/",
+      "classification": "Publisher video catalogue; excerpt, not full speech",
+      "duration": "2:04 (publisher)",
+      "language": "English speech; clip audio not checked",
+      "summary": "Contemporary video excerpt accompanying coverage of Netanyahu’s response to Abbas. Full official speech already catalogued as AV-148.",
+      "rights": "Link only; reproduction rights unverified.",
+      "uncertainty": "Full playback and transcript alignment unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1327",
+      "title": "September 2014 UN accusations versus legal determinations",
+      "date": "2014-09-29",
+      "source": "UN General Assembly; Israeli Prime Minister’s Office",
+      "url": "https://www.gov.il/en/pages/speechun290914",
+      "classification": "Comparative assessment of attributed public statements",
+      "summary": "Abbas alleged genocide; Netanyahu defended Israeli conduct and accused Hamas of unlawful conduct. Each claim requires incident evidence and the applicable legal elements.",
+      "support": "https://www.un.org/unispal/en/document/auto-insert-177376 ; https://www.gov.il/en/pages/speechun290914",
+      "counterevidence": "The 2015 UN inquiry identified potential violations by both sides; a political speech or inquiry is not a criminal judgment. Genocide requires specific intent to destroy a protected group in whole or in part.",
+      "uncertainty": "Original evidence and judicial findings must be assessed separately."
+    },
+    {
+      "id": "CASE-1328",
+      "title": "Cairo reconstruction figures: changing reporting definitions",
+      "date": "2014-10-12",
+      "source": "Norway Ministry of Foreign Affairs; World Bank",
+      "url": "https://www.un.org/unispal/document/auto-insert-210362/",
+      "classification": "Contemporary pledge announcement compared with later monitoring",
+      "summary": "Norway announced $5.4 billion for Palestine and described approximately half for Gaza reconstruction. Later World Bank stocktaking reported $5 billion total and $3.5 billion intended for Gaza.",
+      "support": "https://www.un.org/unispal/en/document/auto-insert-193229",
+      "counterevidence": "Differences in reporting date, scope, classification and pledge revisions may explain the totals; pledges are not disbursements.",
+      "uncertainty": "Donor-level reconciliation and actual delivery remain outstanding."
+    }
+  ]
+}
