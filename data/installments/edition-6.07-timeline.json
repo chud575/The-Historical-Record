@@ -1,0 +1,123 @@
+{
+  "edition": "6.07",
+  "period": "March–April 2016",
+  "records": [
+    {
+      "event_date": "2016-03-08",
+      "publication_date": "2016-03-08",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "American student killed in 1 of 3 terror attacks in Israel during Biden visit",
+      "summary": "Vanderbilt identified the American victim as Taylor Force. The visit took place amid ongoing violence.",
+      "url": "https://www.foxnews.com/world/american-student-killed-in-1-of-3-terror-attacks-in-israel-during-biden-visit",
+      "notes": "Contemporary publisher text; not an independent forensic investigation.",
+      "id": "E607-001",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2016-03-08",
+      "publication_date": "2016-03-08",
+      "source": "ABC News / Vanderbilt Television News Archive",
+      "kind": "Broadcast catalogue",
+      "title": "Israel / Terrorism / American Killed",
+      "summary": "ABC Evening News index lists a segment on the attack.",
+      "url": "https://tvnews.library.vanderbilt.edu/siteindex/2016-3",
+      "notes": "Archive label, not an authenticated on-air headline. Playback and duration unverified.",
+      "id": "E607-002",
+      "language": "English",
+      "status": "Catalogue checked; playback pending"
+    },
+    {
+      "event_date": "2016-03-24",
+      "publication_date": "2016-03-24",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "2 Palestinians stab Israeli soldier, then are shot, killed",
+      "summary": "AP reported an attack on an Israeli soldier and a military investigation into the fatal shooting of a wounded Palestinian.",
+      "url": "https://www.foxnews.com/world/2-palestinians-stab-israeli-soldier-then-are-shot-killed.amp",
+      "notes": "Contemporary report; original military evidence and video not independently reviewed.",
+      "id": "E607-003",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2016-03-28",
+      "publication_date": "2016-03-28",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "Palestinians ask UN to investigate Israel killings",
+      "summary": "Palestinian officials requested a UN investigation into alleged extrajudicial killings.",
+      "url": "https://www.foxnews.com/world/palestinians-ask-un-to-investigate-israel-killings",
+      "notes": "Request and attributed accusations, not findings of criminal guilt.",
+      "id": "E607-004",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2016-03-31",
+      "publication_date": "2016-03-31",
+      "source": "World Bank / UNISPAL",
+      "kind": "Official press release",
+      "title": "Lifting Restrictions and Promoting Better Regulation to Unleash the Potential of the Digital Economy in Palestine",
+      "summary": "World Bank estimated mobile-sector revenue losses exceeding $1 billion over three years; it identified Israeli restrictions and Palestinian regulatory weaknesses.",
+      "url": "https://www.un.org/unispal/document/auto-insert-194518/",
+      "notes": "Original press release reproduced by UN; distinct from April 1 monthly media review. Estimates, not audited losses.",
+      "id": "E607-005",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2016-04-11",
+      "publication_date": "2016-04-11",
+      "source": "UNESCO / UNISPAL",
+      "kind": "Draft decision",
+      "title": "Occupied Palestine - draft decision",
+      "summary": "Seven states submitted a draft on cultural heritage and Jerusalem to the UNESCO Executive Board.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-194224",
+      "notes": "199 EX/PX/DR.19.1 Rev.; original English draft, not final adopted text.",
+      "id": "E607-006",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2016-04-13",
+      "publication_date": "2016-04-13",
+      "source": "Fox News / AP",
+      "kind": "News analysis",
+      "title": "Shooting probe puts Israel's military courts in spotlight",
+      "summary": "AP contrasted military claims of judicial independence with critics’ concerns about impunity.",
+      "url": "https://www.foxnews.com/world/shooting-probe-puts-israels-military-courts-in-spotlight.amp",
+      "notes": "Contemporary reporting, not the original case file.",
+      "id": "E607-007",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2016-04-18",
+      "publication_date": "2016-04-19",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Biden slams Netanyahu hours after Jerusalem attack",
+      "summary": "Biden criticized settlement policy and Palestinian leaders’ failure to condemn specific attacks at J Street.",
+      "url": "https://www.foxnews.com/politics/biden-slams-netanyahu-hours-after-jerusalem-attack",
+      "notes": "Speech on April 18; article published April 19 and updated April 28.",
+      "id": "E607-008",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2016-04-21",
+      "publication_date": "2016-04-21",
+      "source": "Fox News / AP",
+      "kind": "News article",
+      "title": "UNESCO resolution on Jerusalem stirs Israeli anger",
+      "summary": "AP reported Israeli objections to the terminology in a recently adopted UNESCO decision.",
+      "url": "https://www.foxnews.com/world/unesco-resolution-on-jerusalem-stirs-israeli-anger",
+      "notes": "Publication date; final adopted text and exact vote date not independently retrieved.",
+      "id": "E607-009",
+      "language": "English",
+      "status": "Publisher/institutional text checked; underlying factual audit pending"
+    }
+  ]
+}
