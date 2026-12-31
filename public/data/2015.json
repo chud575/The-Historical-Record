@@ -1573,6 +1573,19 @@
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E603-001",
+    "event_date": "2015-07-09",
+    "publication_date": "2015-07-09",
+    "source": "Times of Israel",
+    "kind": "News article",
+    "title": "Israel to engage with ICC over ‘war crimes’ probe",
+    "url": "https://www.timesofisrael.com/israel-to-engage-with-icc-over-war-crimes-probe/",
+    "summary": "Reported a decision to respond to the ICC preliminary examination while disputing jurisdiction.",
+    "notes": "Contemporary reporting cites Haaretz; official communication not retrieved.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2015-07-14",
     "publication_date": "2015-07-14",
     "source": "UNRWA",
@@ -1664,6 +1677,19 @@
     "status": "Indexed source text/metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E603-002",
+    "event_date": "2015-07-31",
+    "publication_date": "2015-07-31",
+    "source": "UN Security Council",
+    "kind": "Primary document",
+    "title": "Security Council expresses profound outrage and condemns vicious terrorist attack that killed Palestinian child",
+    "url": "https://www.un.org/unispal/document/auto-insert-194267/",
+    "summary": "The Council condemned the Duma attack and called for accountability and calm.",
+    "notes": "Official press statement SC/11994-PAL/2193; not a judicial finding.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
+  },
+  {
     "id": "I141-006",
     "event_date": "2015-08-02",
     "publication_date": "2015-08-02",
@@ -1716,6 +1742,19 @@
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E603-003",
+    "event_date": "2015-08-14",
+    "publication_date": "2015-08-14",
+    "source": "Amnesty International",
+    "kind": "Advocacy report",
+    "title": "Israel/OPT: Health fears for Palestinian hunger striker: Mohammed Allan",
+    "url": "https://www.amnesty.org/en/documents/mde15/2282/2015/en/",
+    "summary": "Advocacy organization documented deterioration during detention without charge and raised concerns about force-feeding.",
+    "notes": "Attributed urgent action; clinical records not obtained.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2015-08-17",
     "publication_date": "2015-08-20",
     "source": "UNRWA",
@@ -1727,6 +1766,32 @@
     "id": "I364-009",
     "language": "English published text or translation",
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E603-005",
+    "event_date": "2015-08-17",
+    "publication_date": "2015-08-18",
+    "source": "UN OCHA / UNRWA",
+    "kind": "Primary document",
+    "title": "UN Officials call for an immediate demolitions freeze in the West Bank",
+    "url": "https://www.un.org/unispal/document/auto-insert-205041/",
+    "summary": "Officials reported 22 structures demolished and 78 people displaced in four Bedouin communities near East Jerusalem.",
+    "notes": "Events August 17; release August 18. OCHA figures and advocacy position, not property adjudication.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E603-004",
+    "event_date": "2015-08-18",
+    "publication_date": "2015-08-18",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinian on hunger strike for 64 days regains consciousness and vows to continue his fast",
+    "url": "https://www.foxnews.com/world/palestinian-on-hunger-strike-for-64-days-regains-consciousness-and-vows-to-continue-his-fast",
+    "summary": "AP reported Allan regained consciousness; case highlighted detention and medical ethics disputes.",
+    "notes": "Publisher date August 18; updated December 3, 2015. Original first version unverified.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
   },
   {
     "event_date": "2015-08-19",
@@ -1766,6 +1831,45 @@
     "id": "I364-012",
     "language": "English published text or translation",
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E603-006",
+    "event_date": "2015-08-19",
+    "publication_date": "2015-08-19",
+    "source": "Associated Press / KSL",
+    "kind": "News article",
+    "title": "Israel suspends detention of Palestinian hunger striker",
+    "url": "https://www.ksl.com/article/36036094/israel-suspends-detention-of-palestinian-hunger-striker",
+    "summary": "AP reported the Supreme Court suspended Allan’s detention order while he received medical treatment.",
+    "notes": "Court decision not retrieved; temporary suspension is not acquittal or abolition of administrative detention.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E603-007",
+    "event_date": "2015-08-19",
+    "publication_date": "2015-08-19",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "AP Interview: Republican presidential hopeful Huckabee vows to shake up US Mideast policies",
+    "url": "https://www.foxnews.com/world/ap-interview-republican-presidential-hopeful-huckabee-vows-to-shake-up-us-mideast-policies",
+    "summary": "Huckabee described the West Bank as part of Israel and opposed established US policy toward Palestinian statehood.",
+    "notes": "Candidate’s stated policy, not official US recognition; updated December 5, 2015.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E603-008",
+    "event_date": "2015-08-19",
+    "publication_date": "2015-08-19",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Spanish music festival reacts to backlash, re-invites U.S. Jewish singer to perform",
+    "url": "https://www.foxnews.com/world/spanish-music-festival-reacts-to-backlash-re-invites-us-jewish-singer-to-perform",
+    "summary": "Organizers reversed their decision to cancel Matisyahu’s performance after demanding a statement about Palestinian statehood.",
+    "notes": "Publisher updated January 2, 2017; original organizer statement not independently retrieved.",
+    "language": "English as published",
+    "status": "Publisher/institutional indexed text checked; underlying factual audit pending"
   },
   {
     "event_date": "2015-08-24",
