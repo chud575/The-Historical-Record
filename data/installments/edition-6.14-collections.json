@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-632",
+      "title": "Gaza Crossings’ Operations Status — April 2017: provenance and access verification",
+      "period": "April 2017",
+      "created": "2017-05-07",
+      "publication_date": "2017-05-17 (UNISPAL catalogue)",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_april_2017.pdf",
+      "classification": "Contemporary thematic access map; indexed text and legend checked; screenshot failed; supplement to MAP-386",
+      "summary": "Map legend separates armistice line, international boundary, crossing and closed crossing points; scale 5 km. Erez 5,311 movements into Israel; Rafah zero passenger movements. Erez open on 23 scheduled days but less than 60% of 1,980 patient permit requests approved. OCHA reports internal Gaza checkpoint restrictions March 26–April 6.",
+      "uncertainty": "Visual screenshot failed; no claim about line placement or private title. Movement counts are not unique people; operating days do not measure unrestricted access.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-983",
+      "title": "Donald Trump — White House joint statement",
+      "date": "2017-05-03",
+      "source": "White House",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statement/",
+      "classification": "Official English-language transcript",
+      "quote": "I’m committed to working with Israel and the Palestinians to reach an agreement.",
+      "language": "English",
+      "summary": "Trump stated support for a negotiated settlement during a public appearance with Abbas.",
+      "uncertainty": "Public commitment is not proof of private intentions or agreed terms; recording not synchronized."
+    },
+    {
+      "id": "QUOTE-984",
+      "title": "Mahmoud Abbas — Bethlehem joint statements",
+      "date": "2017-05-23",
+      "source": "White House",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statements-2/",
+      "classification": "Official interpreted English transcript",
+      "quote": "the state of Palestine with its capital as East Jerusalem, living alongside the state of Israel in peace and security",
+      "language": "Arabic speech; official English interpretation; exact Arabic not checked",
+      "summary": "Abbas reaffirmed a negotiated two-state outcome based on 1967 lines and called for resolving final-status issues.",
+      "uncertainty": "Original Arabic and interpreter alignment remain unverified; public position not proof of specific concessions."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-936",
+      "title": "President Trump Gives Remarks with President Abbas",
+      "date": "2017-05-23",
+      "publication_date": "2017-05-23 (archival import date)",
+      "source": "White House / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Trump_Gives_Remarks_with_President_Abbas.webm",
+      "classification": "Archived original institutional video; catalogue metadata verified",
+      "summary": "Bethlehem joint remarks. White House transcript: https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statements-2/ ; original upload identified as https://www.youtube.com/watch?v=dleBpzJ8qds .",
+      "duration": "14 min 12 s (WebM catalogue)",
+      "language": "English and interpreted remarks; actual track not checked",
+      "rights": "Catalogue identifies US federal public domain; license review May 25, 2017.",
+      "uncertainty": "Full playback, completeness and transcript alignment unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1361",
+      "title": "Hamas 2017 policy document: acceptance of a Palestinian state versus recognition of Israel",
+      "classification": "Comparative documentary analysis of designated terrorist organization policy; non-promotional",
+      "summary": "The document changed rhetoric and described a Palestinian state on the June 4, 1967 lines as a national consensus formula. It did not recognize Israel, abandon wider territorial claims or renounce armed struggle. Hamas is designated a terrorist organization by the US and EU. Distinguish the 1988 charter from the 1987 founding of Hamas.",
+      "support": "Reuters May 1: https://finance.yahoo.com/news/hamas-says-supports-palestinian-state-185419732.html ; Fox/AP: https://www.foxnews.com/world/hamas-rebrands-itself-in-new-manifesto-but-old-goals-remain",
+      "counterevidence": "Changed tone and distinction between Jews as a religious group and Zionism are meaningful textual changes; Israeli officials disputed their significance. Scholarly analysis should distinguish wording from implementation and intent.",
+      "uncertainty": "Original Arabic and official English versions not directly authenticated in this installment; no private deliberation records. Recognition of Israel and a negotiated end to claims cannot be inferred.",
+      "url": "https://dearbalfour.org/library/hamas-document-2017"
+    },
+    {
+      "id": "CASE-1362",
+      "title": "2017 West Bank municipal election results: contested seats, acclamation and national legitimacy",
+      "classification": "Comparative official electoral documentation",
+      "summary": "The CEC reported 145 contested localities, 53.4% turnout and 65% independent share of contested seats. Fatah won 74.9% of seats in 181 localities decided without a contest. Neither measure independently establishes a national popular mandate; Gaza was not part of this May poll.",
+      "support": "https://www.elections.ps/tabid/146/ArtMID/9115/ArticleID/1291/language/en-US/Default.aspx ; https://www.elections.ps/tabid/146/PgrID/9114/PageID/2/ArtMID/9115/ArticleID/1290/language/en-US/Default.aspx",
+      "counterevidence": "Final court appeals changed certain results; Arabic and English June 1 releases report 144 and 145 contested localities respectively. Independent list labels do not establish lack of political affiliation.",
+      "uncertainty": "Court judgments, supplementary July results, individual ballot totals and political affiliation of independents remain outstanding.",
+      "url": "https://www.elections.ps/TabId/1069/ArtMID/8994/ArticleID/741/Default.aspx"
+    }
+  ]
+}
