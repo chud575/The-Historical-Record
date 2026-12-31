@@ -1,0 +1,84 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-618",
+      "title": "Gaza Crossings Operations Status — December 2015",
+      "date": "2015-12",
+      "created": "2016-01-25; January–December 2015 crossing statistics",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_december_2015_1.pdf#page=1",
+      "classification": "Later thematic report and map; historical movement series",
+      "summary": "Indexed legend distinguishes armistice line, international boundary and crossing status. January and February counts for Rafah are 2,727 and zero, respectively, according to the accompanying series; these count crossings, not unique individuals. Map is not a January snapshot or a land-title determination.",
+      "rights": "Link only; reproduction rights not verified.",
+      "uncertainty": "PDF text retrieved; screenshot failed. Map visual details not independently checked."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-955",
+      "title": "Jens Anders Toyberg-Frandzen — Security Council briefing",
+      "date": "2015-01-15",
+      "source": "UN DPPA",
+      "url": "https://dppa.un.org/fr/node/78514",
+      "classification": "Official English-language briefing transcript; institutional legal position",
+      "quote": "We call on Israel to immediately resume the transfer of tax revenues.",
+      "language": "English",
+      "summary": "Calls for release of approximately $127 million in clearance revenues and characterizes withholding as contrary to the Paris Protocol.",
+      "uncertainty": "Archived page displays 7 May 2018; event date in title and contemporary UN meeting summary. Not a judicial finding."
+    },
+    {
+      "id": "QUOTE-956",
+      "title": "Ayman Odeh — Joint List launch",
+      "date": "2015-01-23",
+      "source": "Reuters / Ynetnews",
+      "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4618511%2C00.html",
+      "classification": "Attributed press quotation",
+      "quote": "we have established the democratic camp.",
+      "language": "English rendering; original spoken language unverified",
+      "summary": "Campaign remarks contrasting the Joint List with rival electoral blocs.",
+      "uncertainty": "Full speech and recording not obtained; attributed excerpt only."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-921",
+      "title": "Palestinians push to join International Criminal Court",
+      "date": "2015-01-01",
+      "publication_date": "2015-01-01",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/video/3967200809001",
+      "classification": "Original broadcaster clip catalogue",
+      "duration": "1:58 (catalogue)",
+      "language": "English (catalogue context)",
+      "summary": "John Huddy reports from Jerusalem on the ICC initiative.",
+      "rights": "Link only; broadcaster rights; permission unverified.",
+      "uncertainty": "Event dates of underlying footage, playback, transcript and original upload timing not independently checked."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1332",
+      "title": "Joint List and political participation: scope of electoral evidence",
+      "date": "2015-01-22",
+      "source": "Reuters / Ynetnews; Communist Party of Israel",
+      "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4618281%2C00.html",
+      "classification": "Comparative electoral evidence",
+      "summary": "The Joint List formation documents participation of parties representing Arab citizens in Israeli parliamentary elections, including the Arab-Jewish Hadash party.",
+      "support": "https://maki.org.il/en/?p=3601",
+      "counterevidence": "A higher electoral threshold helped motivate the alliance. Electoral participation does not by itself resolve claims of unequal rights or the distinct legal regimes in occupied territory.",
+      "uncertainty": "Official election returns and statutory text require separate verification; campaign predictions are not results."
+    },
+    {
+      "id": "CASE-1333",
+      "title": "UNRWA shelter assistance: suspension versus partial resumption",
+      "date": "2015-02-12",
+      "source": "UNRWA",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-199770/",
+      "classification": "Institutional financial and humanitarian reporting",
+      "summary": "The January shelter cash suspension and February partial resumption indicate a continuing shortfall rather than cessation of all humanitarian assistance.",
+      "support": "https://www.un.org/unispal/document/auto-insert-210197/",
+      "counterevidence": "UNRWA reported some reconstruction funds still available in January; the February report says funding became available for limited rental payments. Neither is an audit of every donor pledge.",
+      "uncertainty": "Bank transfers, donor-level reconciliation and independent financial audit outstanding."
+    }
+  ]
+}
