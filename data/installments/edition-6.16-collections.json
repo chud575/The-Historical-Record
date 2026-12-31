@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-634",
+      "title": "Gaza crossings operations — October 2017",
+      "period": "October 2017",
+      "created": "2017-11-08",
+      "publication_date": "2017-11-13",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_october_2017.pdf",
+      "classification": "Contemporary thematic access map; indexed PDF text, screenshot failed",
+      "summary": "Legend distinguishes armistice line, international boundary and crossing status. Erez was open 25 days; Rafah closed to passengers throughout October. OCHA reports 55% of 1,858 patient exit applications approved. October chart text gives 5,624 Erez crossings, December retrospective chart gives 6,254; July also differs (7,971 versus 6,971).",
+      "uncertainty": "Both versions retained; no visual verification or reconciliation of figures. Access restrictions are not evidence of sovereign title or private ownership.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-987",
+      "title": "Mahmoud Abbas on Oslo recognition",
+      "date": "2017-09-20",
+      "source": "UN General Assembly A/72/PV.8",
+      "url": "https://digitallibrary.un.org/record/1306355/files/A_72_PV.8-EN.pdf#page=7",
+      "classification": "Official interpreted English meeting record",
+      "quote": "We recognized the State of Israel within the 1967 borders",
+      "language": "Arabic delivery; official English interpretation; original audio and wording unaligned",
+      "summary": "Abbas criticized lack of reciprocal state recognition and reiterated Palestinian claims. His formulation is a political description; the 1993 letters themselves require separate comparison.",
+      "uncertainty": "Not an independent legal conclusion; original audio and Arabic wording not verified."
+    },
+    {
+      "id": "QUOTE-988",
+      "title": "Donald Trump on prospects for negotiations",
+      "date": "2017-09-18",
+      "source": "White House / UNISPAL",
+      "url": "https://www.un.org/unispal/document/remarks-by-president-trump-and-prime-minister-netanyahu-of-israel-before-bilateral-meeting-excerpts/",
+      "classification": "Official English-language transcript excerpt",
+      "quote": "I think there’s a good chance that it could happen.",
+      "language": "English; official transcript, not audio-aligned",
+      "summary": "Public remarks before bilateral meeting with Netanyahu; prediction about prospects for peace.",
+      "uncertainty": "No proof of subsequent agreement or private intentions."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-938",
+      "title": "#UNGA General Debate - 20 September 2017",
+      "date": "2017-09-20",
+      "publication_date": "2017-09-20",
+      "source": "United Nations official video channel",
+      "url": "https://www.youtube.com/watch?v=gFrpN972u7k",
+      "classification": "Institutional livestream catalogue; multi-speaker session",
+      "summary": "Catalogue lists Mahmoud Abbas among speakers; corresponding UN meeting record A/72/PV.8 https://digitallibrary.un.org/record/1306355/files/A_72_PV.8-EN.pdf#page=7 .",
+      "duration": "Unverified",
+      "language": "Original and interpreted tracks not checked",
+      "rights": "Link only; reproduction rights unverified",
+      "uncertainty": "Playback, completeness and speech timestamps not independently checked."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1365",
+      "title": "Cairo reconciliation agreement: signatures, deadlines and implementation",
+      "classification": "Comparative primary-document and subsequent implementation audit",
+      "summary": "Agreement signed October 12; Egyptian UN transmission specifies November 1 crossings, December 1 full administrative responsibilities, February 1 2018 employee committee deadline. The November 1 Gaza-side crossing transfer occurred, but the UN reported a stalled process in January 2018. It did not resolve armed factions, sovereignty or national elections.",
+      "url": "https://www.un.org/unispal/wp-content/uploads/2017/11/S.2017.899.pdf#page=2",
+      "support": "https://www.palquest.org/en/historictext/24223/agreement-between-fatah-and-hamas-end-palestinian-division ; https://peacekeeping.un.org/en/news/un-envoy-discusses-implementation-of-intra-palestinian-agreement-with-prime ; https://www.ochaopt.org/content/palestinian-access-gaza-strip-declined-sharply-2017",
+      "counterevidence": "https://www.peaceagreements.org/agreements/1969/ gives January 11 instead of November 1 in an English translation; official Egyptian transmission and implementation reporting support November 1. Subsequent UN report https://www.un.org/unispal/wp-content/uploads/2018/02/OCHAHB_JAN18.pdf#page=3 records minimal progress.",
+      "uncertainty": "Original signed Arabic scan not authenticated; translation discrepancy preserved; implementation does not prove complete transfer of security or sovereignty."
+    },
+    {
+      "id": "CASE-1366",
+      "title": "Israeli conditions on a Hamas-dependent Palestinian government versus reconciliation",
+      "classification": "Comparative contemporary diplomacy",
+      "summary": "Israel conditioned negotiations on recognition, cessation of terrorism and disarmament among other requirements. Palestinian officials insisted reconciliation would continue; EU supported unity under PA governance. Hamas is a US- and EU-designated terrorist organization. These statements concern negotiations and internal Palestinian governance, not a rejected agreed bilateral settlement.",
+      "url": "https://forward.com/fast-forward/385435/israel-wont-negotiate-with-hamas-backed-palestinian-government/",
+      "support": "https://www.foxnews.com/world/the-latest-israel-sets-conditions-for-hamas-fatah-deal.amp ; https://www.eeas.europa.eu/node/33882_en",
+      "counterevidence": "https://english.wafa.ps/Pages/Details/91171 ; reconciliation text addresses governance, employees and security talks, without implementing disarmament.",
+      "uncertainty": "Original Israeli cabinet statement and complete private diplomatic exchanges not recovered; no inference of private intentions."
+    }
+  ]
+}
