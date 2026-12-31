@@ -1,0 +1,82 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-628",
+      "title": "Gaza crossing operations — September 2016 visual verification supplement to MAP-383",
+      "date": "2016-09",
+      "created": "2016-10-21; landing page 2016-10-22",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossing_september_2016.pdf#page=1",
+      "classification": "Contemporary thematic access map; original PDF page visually checked",
+      "summary": "Legend differentiates armistice line, international boundary and active/closed crossings. September: Erez 12,139 movements into Israel; Rafah 9,595 in both directions. Erez open 26 scheduled days; Rafah open 10 days. More than 36% of medical referrals at Erez denied or pending. At least 27,000 registered to leave via Rafah per local authorities.",
+      "uncertainty": "Movements not unique persons; directional conventions differ. Permit outcomes and legal responsibilities require further evidence; map is not title or sovereignty proof. September report retrospectively labels May Rafah 5,856, April 1,959, January 3,561, differing from Edition 6.08 chart; retain old version and flag reconciliation against contemporaneous May report.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-975",
+      "title": "Barack Obama — eulogy for Shimon Peres",
+      "date": "2016-09-30",
+      "publication_date": "2016-09-30",
+      "source": "White House",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/30/remarks-president-obama-memorial-service-former-israeli-president-shimon/",
+      "classification": "Official English-language transcript, corroborated by ABC News",
+      "quote": "a gesture and a reminder of the unfinished business of peace",
+      "language": "English; original published transcript",
+      "summary": "Obama referred to Mahmoud Abbas’s attendance at the funeral.",
+      "uncertainty": "Recording alignment not checked; ceremonial presence is not a peace agreement."
+    },
+    {
+      "id": "QUOTE-976",
+      "title": "Irina Bokova — Jerusalem heritage",
+      "date": "2016-10-14",
+      "publication_date": "2016-10-14",
+      "source": "UNESCO",
+      "url": "https://whc.unesco.org/en/news/1568",
+      "classification": "Official published institutional statement",
+      "quote": "The heritage of Jerusalem is indivisible",
+      "language": "English published wording; original spoken language not established",
+      "summary": "Bokova affirmed Jewish, Christian and Muslim traditions following controversy over draft decision wording.",
+      "uncertainty": "Not the adopted board decision and not a sovereignty ruling."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-932",
+      "title": "President Obama Attends the Memorial Service for Former Israeli President Shimon Peres — metadata supplement to AV-536",
+      "date": "2016-09-30",
+      "publication_date": "2016-09-30",
+      "source": "Obama White House",
+      "url": "https://obamawhitehouse.archives.gov/node/358431",
+      "classification": "Original institutional audiovisual catalogue",
+      "summary": "Official archive offers MP4 (921 MB) and MP3 (22 MB); separate official transcript available.",
+      "duration": "00:22:33 (institutional catalogue)",
+      "language": "English speech transcript; playback unverified",
+      "rights": "Catalogue explicitly says Public Domain; verify embedded third-party material before reuse.",
+      "uncertainty": "File not downloaded or played; completeness and alignment not verified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1353",
+      "title": "Palestinian municipal elections: legal dispute versus indefinite suspension",
+      "classification": "Comparative primary-document review",
+      "summary": "June 21 cabinet planned October 8 voting; September 8 temporary court halt, September 21 election date invalidated, October 3 court excluded Gaza, October 4 cabinet postponed all local voting for four months.",
+      "support": "CEC retrospective chronology and October 4 Cabinet resolution: https://www.elections.ps/tabid/481/language/en-US/Default.aspx",
+      "counterevidence": "CEC recommended six months to preserve national unity; Cabinet actually ordered four months. AP confirmed four months. WAFA September 10 date differs from CEC September 8; original court ruling needed.",
+      "uncertainty": "Original Arabic rulings, legal reasoning and eventual implementation require follow-up; local polls are distinct from presidential and parliamentary elections.",
+      "url": "https://www.elections.ps/tabid/1263/language/en-US/Default.aspx"
+    },
+    {
+      "id": "CASE-1354",
+      "title": "UNESCO Jerusalem decisions: terminology, Jewish heritage and legal status",
+      "classification": "Comparative institutional decision and contemporary reporting",
+      "summary": "October Executive Board decision 200 EX/25 recognizes significance of the Old City to three monotheistic religions, but predominantly uses Islamic terminology for the contested compound. Director-General separately affirmed all three traditions. October 26 World Heritage Committee decision is distinct.",
+      "support": "Final Executive Board text and recorded vote: 24 for, 6 against, 26 abstentions, 2 absent. https://www.un.org/unispal/wp-content/uploads/2019/08/UNESCOEX200.pdf ; Fox News reports Israeli and US objections.",
+      "counterevidence": "Paragraph 3 explicitly recognizes three religions; paragraph 19 mentions a Jewish prayer platform. No explicit denial of all Jewish connection appears in the cited decision. Palestinian ambassador contested politicization; distinct from factual validation of claims in decision.",
+      "uncertainty": "PDF text retrieved; screenshots failed. Comparative voting and conservation case studies required to establish institutional double standards. Decisions do not resolve sovereign title.",
+      "url": "https://whc.unesco.org/en/decisions/6818/"
+    }
+  ]
+}
