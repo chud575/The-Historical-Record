@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-636",
+      "title": "Gaza crossings operations — January 2018",
+      "period": "January 2018",
+      "created": "2018-02-12",
+      "publication_date": "2018-02-15",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_january_2018_1.pdf",
+      "classification": "Contemporary thematic access map; page 1 visually inspected",
+      "summary": "Erez: 7,101 movements into Israel, 28 operating days; Rafah: zero passenger movements in either direction, fuel excepted. 350 truckloads exited Gaza. OCHA distinguishes armistice line from international boundary; PA administered Gaza side of crossings after Nov 1, 2017.",
+      "uncertainty": "Movements not unique people; access and administration not sovereign title or private ownership. PDF metadata title incorrectly references March 2017, visible document identifies January 2018. Page 2 not visually audited.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-991",
+      "title": "Heather Nauert — UNRWA funding hold",
+      "date": "2018-01-16",
+      "source": "U.S. Department of State",
+      "url": "https://2017-2021.state.gov/briefings/department-press-briefing-january-16-2018/",
+      "classification": "Official English press briefing transcript",
+      "quote": "It’s money that’s being frozen at this time. It’s not being canceled.",
+      "language": "English; original published transcript",
+      "summary": "Nauert distinguished a $65m temporary withholding from cancellation and explained the $60m first contribution.",
+      "uncertainty": "Stated position at date; later funding decisions distinct; audio not checked."
+    },
+    {
+      "id": "QUOTE-992",
+      "title": "Mahmoud Abbas — Canaanite ancestry claim",
+      "date": "2018-02-20",
+      "source": "WAFA official English translation",
+      "url": "https://english.wafa.ps/Pages/Details/92879",
+      "classification": "Attributed official translation; historical ancestry claim, not established fact",
+      "quote": "We are the descendants of the Canaanites",
+      "language": "English translation; original Arabic delivery unverified",
+      "summary": "Abbas asserted ancient ancestry during an address proposing a multilateral peace process. Political assertion does not alone establish demographic continuity, exclusive indigeneity or modern legal rights.",
+      "uncertainty": "Original Arabic and audio alignment pending; archaeological, genetic and historical evidence requires separate assessment."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-940",
+      "title": "Remarks by Vice President Mike Pence and Israeli PM Netanyahu",
+      "date": "2018-01-22",
+      "publication_date": "2018-01-22",
+      "source": "DVIDS / U.S. Embassy Tel Aviv; Ziv Sokolov",
+      "url": "https://www.dvidshub.net/video/580713/remarks-vice-president-mike-pence-and-israeli-pm-netanyahu",
+      "classification": "Institutional video catalogue; B-roll",
+      "summary": "Remarks before dinner at the prime minister’s residence; separate from Pence’s Knesset address. Corresponding White House joint statements: https://trumpwhitehouse.archives.gov/briefings-statements/remarks-vice-president-mike-pence-prime-minister-benjamin-netanyahu-israel-joint-press-statements/",
+      "duration": "00:06:43",
+      "language": "English; tracks not independently audited",
+      "rights": "Catalogue marks public domain; no media copied.",
+      "uncertainty": "Full playback, completeness and transcript alignment unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1369",
+      "title": "January UNRWA funding: withholding, cancellation and humanitarian consequences",
+      "classification": "Comparative official statements and contemporary reporting",
+      "summary": "The US committed $60m of a planned $125m initial tranche and held $65m. State Department cited reform and donor burden sharing; UNRWA warned of service disruption. This was not a complete cessation of aid in January. The distinct $45m emergency pledge and August cessation need separate treatment.",
+      "url": "https://2017-2021.state.gov/briefings/department-press-briefing-january-16-2018/",
+      "support": "https://www.un.org/unispal/document/statement-by-unrwa-commissioner-general-krahenbuhl-on-budget-cuts/ ; https://www.ochaopt.org/content/overview-january-2018",
+      "counterevidence": "https://www.ynetnews.com/articles/0%2C7340%2CL-5072033%2C00.html ; public political pressure and stated institutional reform rationales are not mutually exclusive.",
+      "uncertainty": "Actual expenditure, private motives and causal outcomes not audited."
+    },
+    {
+      "id": "CASE-1370",
+      "title": "Jerusalem negotiations: PLO recognition directive, Abbas proposal and embassy timetable",
+      "classification": "Comparative diplomatic and legal documents",
+      "summary": "Jan 15 PLO Central Council assigned Executive Committee to withdraw recognition conditionally; implementation not established. Feb 20 Abbas proposed international conference, mutual recognition, negotiated minor equal land swaps and third-party security guarantees. Feb 23 US announced accelerated embassy opening; no agreed settlement resulted.",
+      "url": "https://english.wafa.ps/Pages/Details/92879",
+      "support": "https://english.wafa.ps/page.aspx?id=COeMb5a96057575031aCOeMb5 ; https://2017-2021.state.gov/opening-of-u-s-embassy-jerusalem/ ; https://www.un.org/unispal/document/palestinian-president-presents-plan-to-relaunch-peace-talks-with-israel-says-new-multilateral-mechanism-should-guide-process-in-briefing-to-security-council/",
+      "counterevidence": "Abbas’s February proposal reaffirmed negotiated permanent-status issues; January directive does not itself demonstrate completed revocation. US declined to reverse Jerusalem recognition.",
+      "uncertainty": "Arabic original, formal Executive Committee implementation and private negotiations pending. No claim that a final treaty was offered or rejected."
+    }
+  ]
+}
