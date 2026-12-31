@@ -1,0 +1,129 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-622",
+      "title": "Casualties in the Occupied Palestinian Territory (oPt) and Israel, 1–31 October 2015",
+      "date": "2015-10-01–2015-10-31",
+      "created": "2015-11-06 (PDF creation date)",
+      "source": "UN OCHA",
+      "url": "https://unispal.un.org/pdfs/OCHA_CAS061115.pdf",
+      "classification": "Contemporaneous thematic map; indexed text checked, screenshot failed",
+      "summary": "Geographic distribution of conflict-related fatalities and injuries. Figures use OCHA definitions; Israeli injuries rely on media reports. Not a map of sovereignty, ownership or agreed borders.",
+      "uncertainty": "No geographic transcriptions: screenshot failed. Excludes incidents inside Israel not involving Palestinians from occupied territory as victims or perpetrators. Independent incident-level audit pending.",
+      "rights": "Link only; reproduction rights not established."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-963",
+      "title": "Mogens Lykketoft — flag ceremony",
+      "date": "2015-09-30",
+      "source": "UN General Assembly president",
+      "url": "https://www.un.org/pga/70/2015/09/30/ceremony-of-the-raising-the-flag-of-the-state-of-palestine/",
+      "classification": "Official English prepared remarks; delivery not verified",
+      "quote": "Today, we implement the wish of the General Assembly",
+      "language": "English as published",
+      "summary": "Ceremony implemented resolution 69/320 for non-member observer states.",
+      "uncertainty": "Does not imply full UN membership; audio alignment outstanding."
+    },
+    {
+      "id": "QUOTE-964",
+      "title": "Netanyahu — clarification concerning Hitler’s responsibility",
+      "date": "2015-10-21",
+      "source": "Voice of America",
+      "url": "https://www.voanews.com/a/netanyahu-comment-hitler-holocaust/3017197.html",
+      "classification": "Attributed news quotation; not original transcript",
+      "quote": "Hitler was responsible for the Final Solution to exterminate six million Jews",
+      "language": "English as reported; original delivery not checked",
+      "summary": "Clarification followed his historically inaccurate claim that the mufti inspired Hitler’s extermination policy.",
+      "uncertainty": "Full original speech and clarification recordings not aligned; causation claim contradicted by historical chronology."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-926",
+      "title": "La bandera palestina ondea por primera vez en la sede de la ONU",
+      "date": "2015-09-30",
+      "publication_date": "2015-09-30 (page date)",
+      "source": "United Nations Spanish-language video archive",
+      "url": "https://www.un.org/content/es/_vidout/video1550.shtml",
+      "classification": "Institutional news video and Spanish narration text; not full ceremony",
+      "summary": "UN report on Palestinian flag raising and Abbas’s General Assembly address.",
+      "duration": "Not established",
+      "language": "Spanish narration as published; source audio not checked",
+      "rights": "Link only; reuse unverified",
+      "uncertainty": "Playback, original upload date, transcript alignment and completeness not independently verified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1341",
+      "title": "Did the Jerusalem mufti originate the Nazi Final Solution?",
+      "classification": "Historical proposition tested; causal claim contradicted",
+      "summary": "Netanyahu made the claim October 20, 2015. Nazi systematic mass murder of Jews was already underway in summer 1941 before the November 28 meeting. The mufti’s collaboration and antisemitic propaganda are documented, but do not establish that he originated the Holocaust or that Palestinians collectively bear responsibility.",
+      "support": "USHMM documents collaboration and the November 1941 meeting; English reproduction of German diplomatic memorandum provides contextual evidence.",
+      "counterevidence": "USHMM chronology places systematic mass murder before the meeting; AP reports historians rejecting Netanyahu’s causal claim. The alleged dialogue is not established by the reproduced memorandum.",
+      "uncertainty": "Original German memorandum scan and full speech audiovisual alignment outstanding; historians debate the precise timing of Nazi policy decisions, not the fact of prior mass killings.",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/mass-shootings-of-jews-during-the-holocaust",
+      "timeline": [
+        {
+          "date": "1941 (summer)",
+          "detail": "Systematic mass murder already underway",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/mass-shootings-of-jews-during-the-holocaust"
+        },
+        {
+          "date": "1941-11-28",
+          "detail": "Meeting documented",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/hajj-amin-al-husayni-key-dates"
+        },
+        {
+          "date": "1941-11-30",
+          "detail": "German diplomatic record reproduced in 2015 reporting",
+          "url": "https://www.timesofisrael.com/full-official-record-what-the-mufti-said-to-hitler/"
+        },
+        {
+          "date": "2015-10-20",
+          "detail": "Claim reported the following day",
+          "url": "https://www.foxnews.com/world/israels-netanyahu-sparks-uproar-by-suggesting-wwii-era-palestinian-leader-inspired-holocaust"
+        },
+        {
+          "date": "2015-10-28",
+          "detail": "Abbas rejects claim",
+          "url": "https://www.foxnews.com/world/at-rights-panel-abbas-criticizes-netanyahu-comments-linking-palestinian-mufti-to-holocaust"
+        }
+      ]
+    },
+    {
+      "id": "CASE-1342",
+      "title": "Holy-site status quo commitments versus implementation",
+      "classification": "Comparative diplomatic and humanitarian assessment",
+      "summary": "October 2015 negotiations sought to maintain worship arrangements and reduce violence. Israeli security measures and Palestinian concerns about access require separate incident-level review. The announced measures do not establish implementation or resolution of sovereignty.",
+      "support": "US State Department October 22 readout; UN October 25 statement; AP report on October 24 discussions.",
+      "counterevidence": "OCHA documented access restrictions during late September and early October. Netanyahu alleged incitement by Palestinian leaders; diplomatic claims are not independently proven by the readout.",
+      "uncertainty": "Original police orders, Waqf records, and later implementation of proposed cameras remain outstanding.",
+      "url": "https://2009-2017.state.gov/r/pa/prs/ps/2015/10/248469.htm",
+      "timeline": [
+        {
+          "date": "2015-09-29–2015-10-05",
+          "detail": "OCHA reports access restrictions",
+          "url": "https://www.un.org/unispal/document/auto-insert-208297/"
+        },
+        {
+          "date": "2015-10-22",
+          "detail": "Kerry–Netanyahu meeting",
+          "url": "https://2009-2017.state.gov/r/pa/prs/ps/2015/10/248469.htm"
+        },
+        {
+          "date": "2015-10-24",
+          "detail": "AP reports talks with Abbas and Jordanian king",
+          "url": "https://www.foxnews.com/world/kerry-pushes-to-ease-israeli-palestinian-tensions-meets-with-abbas-king-of-jordan"
+        },
+        {
+          "date": "2015-10-25",
+          "detail": "UN welcomes reaffirmation",
+          "url": "https://www.un.org/unispal/document/auto-insert-206062/"
+        }
+      ]
+    }
+  ]
+}
