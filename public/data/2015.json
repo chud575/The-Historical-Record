@@ -78,6 +78,19 @@
     "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2015-01-06",
+    "publication_date": "2015-01-06",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israeli military divided over whether to probe wartime conduct by soldiers in Gaza",
+    "summary": "AP reports disagreement between Israeli military commanders and legal officials over accountability for wartime conduct.",
+    "url": "https://www.foxnews.com/world/israeli-military-divided-over-whether-to-probe-wartime-conduct-by-soldiers-in-gaza",
+    "notes": "Updated December 5, 2015. Report of internal debate, not a judgment.",
+    "id": "I578-001",
+    "language": "English",
+    "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I139-003",
     "event_date": "2015-01-07",
     "publication_date": "2015-01-16",
@@ -89,6 +102,19 @@
     "notes": "Cross-index of January 16 statement; not a judicial finding.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text or metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2015-01-07",
+    "publication_date": "2015-01-07",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Senator introduces bill to cut aid to Palestinians",
+    "summary": "AP reports Senator Rand Paul proposing legislation to halt aid in response to Palestinian ICC action.",
+    "url": "https://www.foxnews.com/politics/senator-introduces-bill-to-cut-aid-to-palestinians",
+    "notes": "Updated May 2, 2016. Introduction is not enactment; congressional primary text not retrieved.",
+    "id": "I578-002",
+    "language": "English",
+    "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
   },
   {
     "id": "I139-004",
@@ -128,6 +154,32 @@
     "notes": "Agency accounting not independently audited.",
     "language": "English published text or translation",
     "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2015-01-22",
+    "publication_date": "2015-01-22",
+    "source": "Reuters / Ynetnews",
+    "kind": "News article",
+    "title": "Arab parties to run as one list in upcoming elections",
+    "summary": "Four factions agree to run jointly following a raised electoral threshold.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4618281%2C00.html",
+    "notes": "Syndicated Reuters; agreement date and reporting date coincide.",
+    "id": "I578-003",
+    "language": "English",
+    "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+  },
+  {
+    "event_date": "2015-01-23",
+    "publication_date": "2015-01-23",
+    "source": "Reuters / Ynetnews",
+    "kind": "News article",
+    "title": "Arab parties celebrate merger: We'll be stronger than Yisrael Beiteinu",
+    "summary": "Joint List campaign launches in Nazareth following the agreement of the previous day.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4618511%2C00.html",
+    "notes": "Campaign forecasts are attributed predictions, not election results.",
+    "id": "I578-004",
+    "language": "English",
+    "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
   },
   {
     "id": "I361-003",
@@ -221,6 +273,19 @@
     "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2015-01-29",
+    "publication_date": "2015-01-29",
+    "source": "UNRWA",
+    "kind": "Institutional situation report",
+    "title": "Gaza Situation Report (Issue No. 77)",
+    "summary": "UNRWA reports suspended repair and rental aid, and a shelter-program funding gap of $585 million.",
+    "url": "https://www.un.org/unispal/document/auto-insert-196178/",
+    "notes": "Agency accounting; pledges are not disbursements. Dwelling estimates were provisional.",
+    "id": "I578-005",
+    "language": "English",
+    "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I139-007",
     "event_date": "2015-02-02",
     "publication_date": "2015-02-03",
@@ -297,6 +362,32 @@
     "notes": "Funding appeal, not disbursement.",
     "language": "English published text or translation",
     "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2015-02-12",
+    "publication_date": "2015-02-12",
+    "source": "UNRWA",
+    "kind": "Institutional situation report",
+    "title": "Gaza Situation Report (Issue No. 79)",
+    "summary": "UNRWA reports renewed rental assistance for nearly 800 families following availability of $1.1 million.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-199770/",
+    "notes": "Limited resumption does not establish full program restoration.",
+    "id": "I578-006",
+    "language": "English",
+    "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
+  },
+  {
+    "event_date": "2015-02-16",
+    "publication_date": "2015-02-16",
+    "source": "Fox News / AP",
+    "kind": "Interview report",
+    "title": "AP Interview: Netanyahu's election ally talks tough on Palestinians, next Israeli government",
+    "summary": "AP interviews Jewish Home leader Naftali Bennett about his political stance ahead of the March election.",
+    "url": "https://www.foxnews.com/world/ap-interview-netanyahus-election-ally-talks-tough-on-palestinians-next-israeli-government",
+    "notes": "Updated December 8, 2015. Campaign views are not implemented policy.",
+    "id": "I578-007",
+    "language": "English",
+    "status": "Publisher or institutional text retrieved; underlying claims not independently adjudicated"
   },
   {
     "id": "I361-013",
