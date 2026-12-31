@@ -1,0 +1,134 @@
+{
+  "edition": "6.02",
+  "period": "May–June 2015",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-620",
+        "title": "Susiya: A community at imminent risk of forced displacement — map",
+        "date": "2015-06",
+        "created": "June 2015 (document heading; filename says May)",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_susiya_factsheet_May_2015_english.pdf#page=2",
+        "classification": "Contemporary thematic access and planning map",
+        "summary": "Depicts Palestinian community, Israeli settlement and outpost, proposed relocation site, Areas A/B and C, access restrictions and planning boundaries. Distinguishes built-up area from municipal boundary and claimed private property.",
+        "uncertainty": "Indexed legend and page description checked; screenshot failed. Cadastral title and court documents not independently verified.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-959",
+        "title": "Jeffrey Feltman — two-state commitments",
+        "date": "2015-06-24",
+        "source": "UN DPPA",
+        "url": "https://dppa.un.org/zh/speeches-and-statements/security-council-briefing-on-the-middle-east-including-the-2",
+        "classification": "Official English briefing text",
+        "quote": "this must be translated into actions",
+        "language": "English as published",
+        "summary": "Refers to Netanyahu’s reaffirmed support for a sustainable two-state solution; UN calls for concrete steps.",
+        "uncertainty": "Recording alignment not checked."
+      },
+      {
+        "id": "QUOTE-960",
+        "title": "Riad Al-Malki — signing of Holy See agreement",
+        "date": "2015-06-26",
+        "source": "Holy See Press Office",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/06/26/0511/01117.html",
+        "classification": "Official published speech; English original text identified by bulletin",
+        "quote": "This agreement is a historic agreement.",
+        "language": "English as published",
+        "summary": "Palestinian foreign minister characterized the agreement as recognition of statehood and support for religious freedom.",
+        "uncertainty": "Delivery and full recording not independently checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-923",
+        "title": "Holy See, State of Palestine sign Comprehensive Agreement",
+        "date": "2015-06-26",
+        "publication_date": "2015-06-26",
+        "source": "Vatican Radio",
+        "url": "https://www.archivioradiovaticana.va/storico/2015/06/26/holy_see%2C_state_of_palestine_sign_comprehensive_agreement/en-1154236",
+        "classification": "Institutional radio report catalogue / audio lead",
+        "summary": "Archive page invites listeners to hear report and quotes both signatories. Not the full signing ceremony.",
+        "duration": "Unverified",
+        "language": "English page; audio language unverified",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Audio playback and completeness not checked."
+      },
+      {
+        "id": "AV-924",
+        "title": "UN: Possible war crimes by both sides in Gaza",
+        "date": "2015-06-22",
+        "publication_date": "2015-06-22",
+        "source": "Al Jazeera English",
+        "url": "https://www.youtube.com/watch?v=_7Hz6v81n0U",
+        "classification": "Broadcaster catalogue / news report",
+        "summary": "Contemporary report on the commission findings, not the full press conference.",
+        "duration": "Unverified",
+        "language": "English as catalogued",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Upload date and description checked; playback and transcript not checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1336",
+        "title": "West Bank bus restrictions: proposed discriminatory policy versus its suspension",
+        "classification": "Comparative reporting assessment",
+        "summary": "May 20 pilot restrictions for Palestinian workers were introduced and suspended the same day. Distinguish this policy from longstanding movement restrictions and broader legal apartheid allegations.",
+        "support": "Reuters and AP corroborate the restrictions and reversal; security rationale was reported by officials.",
+        "counterevidence": "Critics described racial segregation; the reversal does not establish that all other restrictions were removed or that the initial policy was lawful.",
+        "uncertainty": "Original directive, implementation records and relevant court rulings not retrieved.",
+        "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4659396%2C00.html",
+        "timeline": [
+          {
+            "date": "2015-05-20",
+            "detail": "AP corroborates reversal",
+            "url": "https://www.ksl.com/article/news/world/israeli-prime-minister-calls-off-west-bank-bus-segregation/34718884"
+          }
+        ]
+      },
+      {
+        "id": "CASE-1337",
+        "title": "Holy See agreement: negotiation, signature and entry into force",
+        "classification": "Comparative diplomatic document assessment",
+        "summary": "Treaty finalized in May 2015, signed June 26, and entered into force January 2, 2016. Recognition does not resolve permanent borders or private title.",
+        "support": "Holy See joint statement and later official entry-into-force announcement document distinct legal stages.",
+        "counterevidence": "May reporting described recognition before signature; the treaty’s church provisions and diplomatic recognition do not constitute a bilateral Israeli-Palestinian peace agreement.",
+        "uncertainty": "Full treaty text and implementation records not audited.",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/06/26/0511/01117.html",
+        "timeline": [
+          {
+            "date": "2016-01-02",
+            "detail": "Official entry into force",
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2016/01/02/0004/00006.html"
+          }
+        ]
+      },
+      {
+        "id": "CASE-1338",
+        "title": "ICC submission versus proof of a crime",
+        "classification": "Comparative legal chronology",
+        "summary": "Palestinian submission on June 25 provided information for the prosecutor’s preliminary examination, not a verdict or charge. Both Israeli and Palestinian armed-group conduct fall within the relevant inquiry.",
+        "support": "ICC annual report confirms Article 15 communication; Reuters corroborates submission. June 22 commission press release describes possible war crimes by both sides.",
+        "counterevidence": "Israeli government June 14 report contests allegations and presents its legal defense; neither a government defense nor an allegation settles individual liability.",
+        "uncertainty": "Confidential submission, original evidentiary annexes and incident-level judicial determinations remain outstanding.",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-202850",
+        "timeline": [
+          {
+            "date": "2015-06-14",
+            "detail": "Israeli factual and legal report",
+            "url": "https://www.gov.il/en/pages/2014-gaza-conflict-factual-and-legal-aspects"
+          },
+          {
+            "date": "2015-06-22",
+            "detail": "UN commission press release",
+            "url": "https://www.un.org/unispal/en/document/auto-insert-200346"
+          }
+        ]
+      }
+    ]
+  }
+}
