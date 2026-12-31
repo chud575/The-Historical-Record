@@ -1,0 +1,114 @@
+{
+  "edition": "5.99",
+  "period": "November–December 2014",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-617",
+        "title": "West Bank Access Restrictions — December 2014",
+        "date": "2014-12",
+        "created": "June 2015; access data December 2014",
+        "source": "UN OCHA Information Management Unit",
+        "url": "https://www.ochaopt.org/sites/default/files/humatlas2015.pdf#page=6",
+        "classification": "Later thematic map of historical administrative and access conditions",
+        "summary": "Humanitarian atlas page 4 (PDF page 6); base data from OCHA, JRC and PA-MOPIC. Depicts access restrictions, not a determination of land title or final borders.",
+        "rights": "Reproduction requires explicit attribution to United Nations OCHA oPt; link only.",
+        "uncertainty": "Indexed map production note retrieved; screenshot failed; no visual feature or numerical transcription. Atlas general overview uses a different observation date."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-953",
+        "title": "Nasser Judeh — Jerusalem holy sites",
+        "date": "2014-11-13",
+        "source": "US State Department",
+        "url": "https://2009-2017.state.gov/secretary/remarks/2014/11/234054.htm",
+        "classification": "Official transcript of English interpretation of Jordanian foreign minister’s remarks",
+        "quote": "the necessity of maintaining the status quo of the Holy Shrines",
+        "language": "English interpretation; original Arabic wording not aligned",
+        "summary": "Judeh described Jordan’s position and its custodial role after the Amman talks. Not a final sovereignty agreement.",
+        "uncertainty": "No full recording alignment or confidential terms."
+      },
+      {
+        "id": "QUOTE-954",
+        "title": "Samantha Power — Security Council vote",
+        "date": "2014-12-30",
+        "source": "US State Department / UNISPAL",
+        "url": "https://www.un.org/unispal/document/auto-insert-206505/",
+        "classification": "Official English-language statement",
+        "quote": "Today’s vote should not be interpreted as a victory for an unsustainable status quo.",
+        "language": "English",
+        "summary": "Explains opposition to the specific draft while supporting a negotiated two-state outcome.",
+        "uncertainty": "Policy statement, not independent evidence about effects of the draft."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-919",
+        "title": "Israeli Lawmakers Approve Dissolving Parliament",
+        "date": "2014-12-03",
+        "publication_date": "2014-12-03",
+        "source": "Associated Press",
+        "url": "https://www.youtube.com/watch?v=bS8pxZb6iik",
+        "classification": "Original broadcaster video catalogue; report, not full parliamentary session",
+        "duration": "Unverified",
+        "language": "Unverified",
+        "summary": "AP’s official channel describes passage of a preliminary motion; distinct from final dissolution.",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Playback and transcript unverified."
+      },
+      {
+        "id": "AV-920",
+        "title": "Dina Kawar (Jordan), Riyad H. Mansour (Palestine) on Draft Palestinian Statehood Resolution – Media Stakeout",
+        "date": "2014-12-29",
+        "publication_date": "2014-12-30",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k12/k129a0op60",
+        "classification": "Institutional audiovisual catalogue; date discrepancy",
+        "duration": "2:58 (catalogue)",
+        "language": "Original; English (catalogue)",
+        "summary": "Jordanian and Palestinian diplomatic representatives comment on draft resolution.",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Title says Dec 29; production date Dec 30. Event date provisional, upload date not separately established; no full playback or transcript checked."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1329",
+        "title": "December 2014 Security Council vote: failure to reach nine versus veto",
+        "date": "2014-12-30",
+        "source": "United Nations; US and French diplomatic statements",
+        "url": "https://www.un.org/unispal/document/auto-insert-196224/",
+        "classification": "Comparative documentary assessment",
+        "summary": "The draft proposed an agreement within one year and withdrawal by end-2017. Vote: 8 for, 2 against, 5 abstentions. Nine affirmative votes were required; the UN categorizes this as failure to obtain required votes, not a veto case.",
+        "support": "https://research.un.org/en/docs/sc/quick/meetings/2014 ; https://www.un.org/unispal/document/auto-insert-194256/ ; https://www.un.org/unispal/document/auto-insert-206505/",
+        "counterevidence": "The US (a permanent member) voted against and could have blocked adoption even with nine affirmative votes. France supported the draft with reservations. Neither position alone establishes responsibility for failed negotiations.",
+        "uncertainty": "Private diplomatic exchanges and causal explanations remain unverified."
+      },
+      {
+        "id": "CASE-1330",
+        "title": "Palestinian ICC declaration versus accession and criminal findings",
+        "date": "2014-12-31",
+        "source": "State of Palestine; ICC",
+        "url": "https://www.un.org/unispal/document/auto-insert-202425/",
+        "classification": "Legal document with subsequent institutional corroboration",
+        "summary": "Declaration dated Dec 31, 2014; ICC received it Jan 1, 2015; Rome Statute accession Jan 2 and entry into force Apr 1. Declaration accepts jurisdiction since June 13, 2014.",
+        "support": "https://www.icc-cpi.int/news/palestine-declares-acceptance-icc-jurisdiction-13-june-2014 ; https://www.icc-cpi.int/news/state-palestine-accedes-rome-statute ; https://www.icc-cpi.int/news/prosecutor-international-criminal-court-fatou-bensouda-opens-preliminary-examination-situation",
+        "counterevidence": "Acceptance of jurisdiction is not itself an investigation, indictment, conviction or determination of permanent borders. The Court assesses alleged crimes by individuals; jurisdiction and merits are separate.",
+        "uncertainty": "Subsequent proceedings must be tracked separately from the 2014 act."
+      },
+      {
+        "id": "CASE-1331",
+        "title": "Ziad Abu Ein: disputed medical causation",
+        "date": "2014-12-10",
+        "source": "Fox News / AP; UN monthly monitoring",
+        "url": "https://www.foxnews.com/world/dispute-over-what-killed-palestinian-official-during-protest",
+        "classification": "Contemporary reporting of conflicting expert interpretations",
+        "summary": "The Palestinian official died following a protest and confrontation. AP reported disagreement among pathologists about the principal cause.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-196856",
+        "counterevidence": "Palestinian doctors attributed death to a blow; Israeli doctors identified coronary obstruction potentially associated with stress. These interpretations do not establish an intentional killing or exclude a contribution from the confrontation.",
+        "uncertainty": "Original signed autopsy, full witness evidence and judicial assessment not obtained."
+      }
+    ]
+  }
+}
