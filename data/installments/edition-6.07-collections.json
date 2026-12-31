@@ -1,0 +1,104 @@
+{
+  "edition": "6.07",
+  "period": "March–April 2016",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-625",
+        "title": "Gaza crossing maps: visual verification supplement to MAP-379 and MAP-381",
+        "date": "2016-04 and 2016-08",
+        "created": "2016-05-23 and 2016-08-26",
+        "source": "UN OCHA / UN Country Team",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_-_april_2016.pdf#page=1",
+        "classification": "Visual audit of two previously catalogued contemporary thematic maps; not a new cartographic work",
+        "summary": "April map distinguishes armistice line, international boundary and crossing symbols. Text reports Erez open 24 of 25 scheduled days and Rafah closed throughout April. August map marks six-nautical-mile fishing access and historical limits, not the temporary April extension.",
+        "uncertainty": "Both page screenshots visually checked. Map symbols do not establish sovereignty or title; underlying crossing data not independently audited.",
+        "rights": "Link only; reproduction rights unverified.",
+        "timeline": [
+          {
+            "date": "2016-08-26",
+            "detail": "August map, page 2; historical limits distinguished from contemporary access",
+            "url": "https://www.ochaopt.org/sites/default/files/gaza_war_2_years_after_english.pdf#page=2"
+          }
+        ]
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-969",
+        "title": "Joe Biden — condemnation of violence",
+        "date": "2016-03-09",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/politics/biden-meets-netanyahu-in-jerusalem-criticizes-palestinians-for-failing-to-condemn-stabbings",
+        "classification": "Attributed contemporary English quotation",
+        "quote": "The United States of America condemns these acts and condemns the failure to condemn these acts",
+        "language": "English",
+        "summary": "Joint public appearance with Netanyahu following the death of Taylor Force; AP Archive catalogue corroborates the theme.",
+        "uncertainty": "Full transcript and audiovisual alignment pending."
+      },
+      {
+        "id": "QUOTE-970",
+        "title": "Joe Biden — J Street criticism of settlement policy",
+        "date": "2016-04-18",
+        "publication_date": "2016-04-18",
+        "source": "Jewish Telegraphic Agency",
+        "url": "https://www.jta.org/2016/04/18/politics/at-j-street-kerry-biden-pledge-to-preserve-2-state-solution-slam-israel-and-palestinians",
+        "classification": "Attributed contemporary English quotation",
+        "quote": "they’re moving Israel in the wrong direction",
+        "language": "English",
+        "summary": "Criticism of settlement expansion; Biden also criticized Palestinian leadership over violence and diplomacy. Fox News corroborated April 19.",
+        "uncertainty": "Complete speech recording and official transcript not retrieved."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-929",
+        "title": "Friends Forever: Vice President Joe Biden’s Visit in Israel",
+        "date": "2016-03-08–2016-03-10",
+        "publication_date": "2016-03-11",
+        "source": "U.S. Embassy Jerusalem",
+        "url": "https://www.youtube.com/watch?v=iN81VzOAO9w",
+        "classification": "Institutional visit recap; not a complete speech or meeting",
+        "summary": "Catalogue describes Biden’s meetings with Israeli officials during the trip.",
+        "language": "Not independently verified",
+        "duration": "Unverified",
+        "rights": "Link only; reproduction rights unverified.",
+        "uncertainty": "Uploader and upload date checked; playback, exact language and completeness pending."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1347",
+        "title": "Hebron shooting: individual accountability versus systemic allegations",
+        "classification": "Comparative legal evidence; contemporary reporting and later corroboration",
+        "summary": "AP described a military investigation in March and April 2016. Subsequent May reporting records a manslaughter trial; July 2017 reporting records an upheld sentence. Neither a single prosecution nor criticisms of impunity alone settle system-wide accountability.",
+        "support": "March 24 and April 13 AP reporting; prosecution and appeal coverage.",
+        "counterevidence": "Military officials asserted independence while critics argued enforcement was inadequate. Evaluate actual case outcomes and denominator across comparable incidents.",
+        "uncertainty": "Original indictment, judgment, defense submissions and systematic case data outstanding.",
+        "url": "https://www.foxnews.com/world/shooting-probe-puts-israels-military-courts-in-spotlight.amp",
+        "timeline": [
+          {
+            "date": "2016-05-09",
+            "detail": "Trial opens; later evidence",
+            "url": "https://www.foxnews.com/world/israeli-soldier-stands-trial-in-shooting-death-of-palestinian-caught-on-video.amp"
+          },
+          {
+            "date": "2017-07-30",
+            "detail": "Appeal outcome reported; later evidence",
+            "url": "https://www.foxnews.com/world/israeli-court-upholds-sentence-of-soldier-who-killed-palestinian-attacker"
+          }
+        ]
+      },
+      {
+        "id": "CASE-1348",
+        "title": "Palestinian mobile sector: external restrictions and domestic regulation",
+        "classification": "Economic assessment; attributed model estimates",
+        "summary": "World Bank March 31 estimated over $1 billion in mobile revenue losses over three years and up to $184 million in Palestinian Authority fiscal losses.",
+        "support": "Report identifies delayed mobile broadband, equipment restrictions and unauthorized Israeli operators.",
+        "counterevidence": "The same report identifies absence of an independent Palestinian regulator, market concentration and pricing concerns; revenue and fiscal estimates are not equivalent.",
+        "uncertainty": "Full methodology, operator financial data and alternative causal models require review.",
+        "url": "https://www.un.org/unispal/document/auto-insert-194518/"
+      }
+    ]
+  }
+}
