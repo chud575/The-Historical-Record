@@ -1,0 +1,114 @@
+{
+  "edition": "5.95",
+  "period": "March–April 2014",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-613",
+        "title": "Emergency Response Fund — April 2014, funds disbursed per cluster and location",
+        "period": "April 2014 reporting period",
+        "created": "Exact production/publication date unverified",
+        "source": "UN OCHA oPt",
+        "url": "https://www.ochaopt.org/sites/default/files/hrf_2014_april_monthly_update_report.pdf#page=1",
+        "classification": "Contemporary thematic funding map; indexed content only",
+        "summary": "First-page map locates the West Bank and Gaza and identifies the 1949 armistice line alongside sector funding charts. It does not establish ownership, sovereignty or agreed borders.",
+        "uncertainty": "PDF screenshot retrieval failed. Numerical chart inconsistencies not transcribed.",
+        "rights": "Reproduction terms unverified; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-945",
+        "title": "Benjamin Netanyahu — recognition of a Jewish nation-state",
+        "date": "2014-03-03",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/realitycheck/photos-and-video/video/2014/03/03/president-obama-s-bilateral-meeting-israeli-prime-minister-netanya",
+        "classification": "Official English transcript; public remarks",
+        "quote": "I think it’s about time they recognize a nation state for the Jewish people.",
+        "language": "English",
+        "summary": "Netanyahu articulated his recognition demand before meeting Obama.",
+        "uncertainty": "Full audiovisual alignment not performed; the statement does not establish exclusive ownership."
+      },
+      {
+        "id": "QUOTE-946",
+        "title": "Swiss Federal Council — entry into effect of Palestinian accession",
+        "date": "2014-04-10",
+        "source": "Swiss Federal Council / UN reproduction",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-193042",
+        "classification": "Official English depositary notification",
+        "quote": "took effect on 2 April 2014",
+        "language": "English institutional version",
+        "summary": "The depositary confirmed entry into effect of the Geneva Conventions and Additional Protocol I.",
+        "uncertainty": "Original signed instrument not recovered; notification is not a permanent-status decision."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-913",
+        "title": "President Obama’s Bilateral Meeting with Israeli Prime Minister Netanyahu",
+        "date": "2014-03-03",
+        "publication_date": "2014-03-03 (White House catalogue)",
+        "source": "White House institutional archive",
+        "url": "https://obamawhitehouse.archives.gov/realitycheck/photos-and-video/video/2014/03/03/president-obama-s-bilateral-meeting-israeli-prime-minister-netanya",
+        "classification": "Institutional audiovisual catalogue with transcript",
+        "summary": "Public remarks before bilateral meeting; video and audio downloads listed. Official upload: https://www.youtube.com/watch?v=q_4hEfEzkG4.",
+        "duration": "16:52 (catalogue)",
+        "language": "English",
+        "rights": "Public domain according to catalogue",
+        "uncertainty": "Playback and completeness not independently checked; not the private meeting."
+      },
+      {
+        "id": "AV-914",
+        "title": "Reaction to halting of Israeli, Palestinian peace talks",
+        "date": "2014-04-24",
+        "publication_date": "2014-04-24 (video catalogue); 2014-04-25 (rush transcript)",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/video/3504632368001",
+        "classification": "Original broadcaster clip catalogue",
+        "summary": "Special Report panel discussion, with separate rush transcript: https://www.foxnews.com/transcript/all-star-panel-reaction-to-halting-of-israeli-palestinian-peace-talks",
+        "duration": "9:05 (catalogue)",
+        "language": "English",
+        "rights": "Link only; reproduction rights unverified",
+        "uncertainty": "Playback, original upload date and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1318",
+        "title": "Treaty accession versus territorial settlement",
+        "date": "2014-04-02",
+        "source": "Swiss Federal Council; ICRC; UN",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-193042",
+        "classification": "Comparative documentary assessment",
+        "summary": "The depositary notification establishes accession to the four Geneva Conventions and Additional Protocol I on April 2; it does not determine permanent borders or full UN membership.",
+        "support": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-157/commentary/2025",
+        "counterevidence": "Treaty participation establishes specific legal obligations; it is not equivalent to a negotiated territorial settlement or proof of compliance.",
+        "uncertainty": "Original signed accession instrument not retrieved."
+      },
+      {
+        "id": "CASE-1319",
+        "title": "Fourth prisoner tranche: disputed conditions and counts",
+        "date": "2014-04-01",
+        "source": "Fox News / AP; UN UNSCO",
+        "url": "https://www.foxnews.com/world/palestinians-restart-bid-for-further-un-recognition",
+        "classification": "Comparative documentary assessment",
+        "summary": "AP describes 104 promised releases, 26 remaining; UN briefing refers to a final tranche of 30. Both document nonimplementation, while the sides disputed conditions.",
+        "support": "https://www.un.org/unispal/en/document/auto-insert-200798",
+        "counterevidence": "An anonymous source’s proposed Pollard exchange was not an accepted or implemented agreement; competing interpretations of the conditions remain.",
+        "uncertainty": "Signed terms, final prisoner list and reconciliation of the count difference needed."
+      },
+      {
+        "id": "CASE-1320",
+        "title": "April suspension: chronology versus exclusive blame",
+        "date": "2014-04-24",
+        "source": "UN UNSCO; Fox News; ABC News",
+        "url": "https://www.un.org/unispal/en/document/auto-insert-200798",
+        "classification": "Comparative documentary assessment",
+        "summary": "The prisoner dispute, treaty accessions, settlement tenders, failed extension effort and factional unity pact preceded Israel’s suspension of talks.",
+        "support": "https://abcnews.com/blogs/politics/2014/04/kerry-insists-mideast-peace-talks-still-alive ; https://www.foxnews.com/politics/krauthammer-on-israel-palestinian-peace-talks-the-answers-always-no",
+        "counterevidence": "Israel’s objections to Hamas participation are documented; the sequence does not independently prove either party alone caused failure. A unity pact is not proof of reconciled negotiating positions.",
+        "uncertainty": "Confidential framework drafts and original internal decision records not recovered."
+      }
+    ]
+  }
+}
