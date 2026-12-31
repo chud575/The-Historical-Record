@@ -1,0 +1,100 @@
+{
+  "edition": "6.01",
+  "period": "March–April 2015",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-619",
+        "title": "Gaza Strip: Palestinians Internally Displaced Persons",
+        "date": "2015-01-19",
+        "created": "2015-01-19; UNRWA table dated 2015-01-18",
+        "source": "UN OCHA / UNRWA",
+        "url": "https://unispal.un.org/pdfs/OCHA_GAZAIDPs.pdf#page=1",
+        "classification": "Contemporary thematic humanitarian displacement map",
+        "summary": "Locations of temporary housing and collective centres in Gaza; supplemental background to spring 2015 reconstruction. Humanitarian administrative geography is not sovereign title or private ownership.",
+        "uncertainty": "Indexed map and legend retrieved; screenshot failed. Locality numbers withheld pending visual confirmation.",
+        "rights": "Link only; reproduction rights not established."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-957",
+        "title": "Josh Earnest — US response to Israeli election remarks",
+        "date": "2015-03-18",
+        "source": "White House",
+        "url": "https://obamawhitehouse.archives.gov/realitycheck/node/326861",
+        "classification": "Official English transcript",
+        "quote": "the United States will evaluate our approach to the situation moving forward.",
+        "language": "English",
+        "summary": "Public response to Netanyahu’s campaign position; continued US security cooperation also affirmed.",
+        "uncertainty": "Private policy deliberations not established."
+      },
+      {
+        "id": "QUOTE-958",
+        "title": "Kuniko Ozaki — Palestine joins Rome Statute",
+        "date": "2015-04-01",
+        "source": "International Criminal Court",
+        "url": "https://www.icc-cpi.int/news/icc-welcomes-palestine-new-state-party",
+        "classification": "Official institutional press release quoting speech",
+        "quote": "Accession to a treaty is, of course, just the first step.",
+        "language": "English as published",
+        "summary": "ICC vice-president emphasized responsibilities and rights associated with state-party status.",
+        "uncertainty": "Full speech and audiovisual alignment not checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-922",
+        "title": "Complete Prime Minister Benjamin Netanyahu Address to Joint Meeting of Congress (C-SPAN)",
+        "date": "2015-03-03",
+        "publication_date": "2015-03-03",
+        "source": "C-SPAN",
+        "url": "https://www.youtube.com/watch?v=QH5fhrxkZeY",
+        "classification": "Broadcaster catalogue; described as complete address",
+        "summary": "Congressional speech opposing emerging Iran nuclear agreement. Official transcript: https://www.gov.il/en/pages/pm-netanyahu-s-speech-to-congress-3-march-2015",
+        "duration": "Unverified",
+        "language": "English",
+        "rights": "Link only; reproduction permissions unverified",
+        "uncertainty": "Catalogue checked; playback, completeness and transcript alignment unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1334",
+        "title": "March 2015 campaign statements versus post-election two-state position",
+        "classification": "Comparative documentary assessment; no verdict",
+        "summary": "Distinguish a statement opposing statehood during a prospective term from later conditional endorsement; neither establishes actual policy implementation or private intent.",
+        "support": "March 16 remarks reported by ABC Australia on March 17; White House response March 18; NBC institutional press release March 19; Palestinian criticism March 24.",
+        "counterevidence": "Netanyahu said his position was conditional on security and political circumstances; Palestinian officials disputed credibility. Neither claim resolves implementation.",
+        "uncertainty": "Original Hebrew NRG interview and full NBC/Fox recordings not checked.",
+        "timeline": [
+          {
+            "date": "2015-03-17",
+            "detail": "Contemporary coverage of pre-election statement",
+            "url": "https://www.abc.net.au/news/2015-03-17/netanyahu-says-no-palestinian-state-if-reelected-pm/6324160"
+          },
+          {
+            "date": "2015-03-19",
+            "detail": "NBC publicizes interview favoring a sustainable two-state solution",
+            "url": "https://nbcuniversalnewsgroup.com/nbcnews//2015/03/19/netanyahu-to-nbc-news-i-dont-want-a-one-state-solution-i-want-a-sustainable-two-state-solution/"
+          },
+          {
+            "date": "2015-03-24",
+            "detail": "Palestinian diplomatic criticism",
+            "url": "https://abcnews.com/Politics/palestinians-obama-told-netanyahu/story?id=29845638"
+          }
+        ]
+      },
+      {
+        "id": "CASE-1335",
+        "title": "UN Gaza Board of Inquiry: factual attribution versus legal liability",
+        "classification": "Comparative primary-document assessment",
+        "summary": "The Secretary-General released a Secretariat summary of ten investigated incidents, not the full confidential report. The findings address harm to UN premises and misuse of empty schools by armed groups; neither establishes blanket liability for all incidents in the war.",
+        "support": "S/2015/286 expressly states that the inquiry is not a court and does not determine legal liability. It describes Israeli actions and Palestinian armed-group misuse of UN facilities.",
+        "counterevidence": "Israel reported internal investigations; existence of investigations does not settle their adequacy or the underlying claims. Weapon storage at some empty schools does not establish military use of every shelter.",
+        "uncertainty": "Confidential report, evidence annexes and incident-level judicial determinations remain outstanding.",
+        "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2015%2F286&t=pdf"
+      }
+    ]
+  }
+}
