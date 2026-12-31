@@ -1,0 +1,130 @@
+{
+  "edition": "6.14",
+  "period": "May–June 2017",
+  "classification": "Versioned source index only; not annual integration or complete source audit.",
+  "sources": [
+    {
+      "id": "E614-001",
+      "event_date": "2017-05-01",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/hamas-rebrands-itself-in-new-manifesto-but-old-goals-remain"
+    },
+    {
+      "id": "E614-002",
+      "event_date": "2017-05-01",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/hamas-drops-call-for-israels-destruction-but-old-goals-remain"
+    },
+    {
+      "id": "E614-003",
+      "event_date": "2017-05-03",
+      "source": "White House",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/readout-meeting-president-donald-j-trump-president-mahmoud-abbas-palestinian-authority/"
+    },
+    {
+      "id": "E614-004",
+      "event_date": "2017-05-13",
+      "source": "Palestinian Central Elections Commission",
+      "url": "https://www.elections.ps/tabid/146/PgrID/9114/PageID/2/ArtMID/9115/ArticleID/1290/language/en-US/Default.aspx"
+    },
+    {
+      "id": "E614-005",
+      "event_date": "2017-05-13",
+      "source": "Palestinian Central Elections Commission",
+      "url": "https://www.elections.ps/tabid/146/ArtMID/9115/ArticleID/1291/language/en-US/Default.aspx"
+    },
+    {
+      "id": "E614-006",
+      "event_date": "2017-04-30",
+      "source": "UN OCHA / UNISPAL",
+      "url": "https://www.un.org/unispal/document/gaza-crossings-operations-status-ocha-monthly-update-april-2017/"
+    },
+    {
+      "id": "E614-007",
+      "event_date": "2017-05-22",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=HVvc-uiSBvQ"
+    },
+    {
+      "id": "E614-008",
+      "event_date": "2017-05-23",
+      "source": "ABC News",
+      "url": "https://abcnews.com/International/palestian-president-mahmoud-abbas/story?id=47562741"
+    },
+    {
+      "id": "E614-009",
+      "event_date": "2017-05-23",
+      "source": "CNN",
+      "url": "https://www.youtube.com/watch?v=vbkWDLFcoxE"
+    },
+    {
+      "id": "E614-010",
+      "event_date": "2017-06-01",
+      "source": "Palestinian Central Elections Commission",
+      "url": "https://www.elections.ps/TabId/1069/ArtMID/8994/ArticleID/741/Default.aspx"
+    },
+    {
+      "id": "E614-011",
+      "event_date": "2017-06-01",
+      "source": "Palestinian Central Elections Commission",
+      "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/1294/Default.aspx"
+    },
+    {
+      "id": "E614-012",
+      "event_date": "2017-06-05",
+      "source": "United Nations",
+      "url": "https://www.un.org/unispal/document/continuing-occupation-sends-unmistakable-message-that-both-palestinian-israeli-hopes-remain-unattainable-secretary-general-warns-in-anniversary-statement-sgsm18554pal2212/"
+    },
+    {
+      "id": "E614-013",
+      "event_date": "2017-05-31",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/content/gaza-crossings-operations-status-monthly-update-may-2017"
+    },
+    {
+      "id": "E614-014",
+      "event_date": "2017-06-11",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/content/protection-civilians-report-30-may-12-june-2017"
+    }
+  ],
+  "collections": [
+    {
+      "id": "MAP-632",
+      "collection": "The Land Through Time",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_april_2017.pdf"
+    },
+    {
+      "id": "QUOTE-983",
+      "collection": "In Their Own Words",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statement/"
+    },
+    {
+      "id": "QUOTE-984",
+      "collection": "In Their Own Words",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-president-abbas-palestinian-authority-joint-statements-2/"
+    },
+    {
+      "id": "AV-936",
+      "collection": "Video & Audio Archive",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Trump_Gives_Remarks_with_President_Abbas.webm"
+    },
+    {
+      "id": "CASE-1361",
+      "collection": "Building the Case...",
+      "url": "https://dearbalfour.org/library/hamas-document-2017"
+    },
+    {
+      "id": "CASE-1362",
+      "collection": "Building the Case...",
+      "url": "https://www.elections.ps/TabId/1069/ArtMID/8994/ArticleID/741/Default.aspx"
+    }
+  ],
+  "findings": [
+    "The revised Hamas platform supported a state on the 1967 lines as a national consensus formula while declining recognition of Israel; the 1988 charter must be distinguished from the 1987 founding of the movement.",
+    "CEC June 1 Arabic and English releases differ on contested localities (144 versus 145); original court judgments outstanding.",
+    "NBC and CNN items are broadcaster video catalogue titles, not authenticated on-air headlines; full playback outstanding.",
+    "OCHA April map PDF text retrieved but screenshot failed. May UNISPAL PDF inaccessible.",
+    "The June 11 Gaza electricity reduction approval followed a Palestinian Authority payment reduction and was implemented beginning June 19."
+  ]
+}
