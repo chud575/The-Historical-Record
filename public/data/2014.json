@@ -481,6 +481,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I573-001",
+    "event_date": "2014-03-03",
+    "publication_date": "2014-03-03",
+    "source": "White House",
+    "kind": "Institutional video and transcript",
+    "title": "President Obama’s Bilateral Meeting with Israeli Prime Minister Netanyahu",
+    "summary": "Public remarks before a private meeting document US security commitments and Netanyahu’s recognition demand.",
+    "url": "https://obamawhitehouse.archives.gov/realitycheck/photos-and-video/video/2014/03/03/president-obama-s-bilateral-meeting-israeli-prime-minister-netanya",
+    "notes": "Catalogue 16:52; public domain; playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I356-002",
     "event_date": "2014-03-04",
     "publication_date": "2014-03-04",
@@ -702,6 +715,32 @@
     "status": "Publisher headline and date checked; original snapshot pending"
   },
   {
+    "id": "I573-002",
+    "event_date": "2014-04-01",
+    "publication_date": "2014-04-01",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Kerry Insists Mideast Peace Talks Still Alive",
+    "summary": "Ali Weinberg reports Kerry cautioned against declaring negotiations over after the Palestinian accession initiative and canceled travel.",
+    "url": "https://abcnews.com/blogs/politics/2014/04/kerry-insists-mideast-peace-talks-still-alive",
+    "notes": "Publisher date April 1; statements not proof of an agreement.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "I573-003",
+    "event_date": "2014-04-01",
+    "publication_date": "2014-04-01",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Palestinians restart bid for further UN recognition",
+    "summary": "AP reports Abbas renewed international accession efforts; parties differed over conditions for the fourth prisoner release.",
+    "url": "https://www.foxnews.com/world/palestinians-restart-bid-for-further-un-recognition",
+    "notes": "Updated December 12, 2015; anonymous negotiating sources are attributed claims.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I136-002",
     "event_date": "2014-04-02",
     "publication_date": "2014-04-02",
@@ -754,6 +793,19 @@
     "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I573-004",
+    "event_date": "2014-04-02",
+    "publication_date": "2014-04-10",
+    "source": "Swiss Federal Council / UN reproduction",
+    "kind": "Depositary notification",
+    "title": "Accession of the State of Palestine",
+    "summary": "The Swiss depositary confirms that accession to the four Geneva Conventions and Additional Protocol I took effect April 2.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-193042",
+    "notes": "Notification dated April 10; accession date April 2. Not a border agreement.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I356-009",
     "event_date": "2014-04-09",
     "publication_date": "2014-04-30",
@@ -765,6 +817,32 @@
     "notes": "Original AP/Reuters reports and official resolution not recovered; pledge is not payment.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I573-005",
+    "event_date": "2014-04-11",
+    "publication_date": "2014-04-11",
+    "source": "Fox News",
+    "kind": "Opinion",
+    "title": "What's really holding up Middle East peace",
+    "summary": "Yitzchok Adlerstein attributes the breakdown to Palestinian actions; this is commentary, not an independently established causal finding.",
+    "url": "https://www.foxnews.com/opinion/whats-really-holding-up-middle-east-peace",
+    "notes": "Updated May 7, 2015. Claims about Abbas require original statements.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "I573-006",
+    "event_date": "2014-04-13",
+    "publication_date": "2014-04-14",
+    "source": "UN Secretary-General",
+    "kind": "Institutional readout",
+    "title": "Secretary-General’s phone calls with Israeli PM Netanyahu and PA President Abbas",
+    "summary": "The Secretary-General urged both leaders to remain engaged; the calls concerned extending negotiations.",
+    "url": "https://www.un.org/unispal/document/auto-insert-208481/",
+    "notes": "Calls April 13; readout April 14.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I356-010",
@@ -830,6 +908,32 @@
     "notes": "Original press release; older event catalogue lists April 23 as start, opening release and chairman summary identify April 24.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I573-007",
+    "event_date": "2014-04-24",
+    "publication_date": "2014-04-24",
+    "source": "Fox News",
+    "kind": "Political commentary",
+    "title": "Krauthammer on Israel-Palestinian peace talks: 'The answer's always no'",
+    "summary": "A Fox contributor interprets the breakdown as rejection of a Jewish state; the article also reports Israel suspended talks after the unity deal.",
+    "url": "https://www.foxnews.com/politics/krauthammer-on-israel-palestinian-peace-talks-the-answers-always-no",
+    "notes": "Updated December 20, 2015; opinion is not proof of collective intent.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "I573-008",
+    "event_date": "2014-04-24",
+    "publication_date": "2014-04-25",
+    "source": "Fox News",
+    "kind": "Rush transcript",
+    "title": "All-Star Panel: Reaction to halting of Israeli, Palestinian peace talks",
+    "summary": "Panel discusses the suspension and includes Netanyahu’s criticism of the Fatah–Hamas deal.",
+    "url": "https://www.foxnews.com/transcript/all-star-panel-reaction-to-halting-of-israeli-palestinian-peace-talks",
+    "notes": "Broadcast April 24, transcript April 25, updated January 25, 2017; not final transcript.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher or institutional text checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I356-013",
