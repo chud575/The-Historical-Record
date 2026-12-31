@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-633",
+      "title": "Gaza Strip: access and movement — August 2017, visual verification supplement",
+      "period": "August 2017",
+      "created": "August 2017 (map imprint)",
+      "publication_date": "2017-08-31",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_a0_28_08_2017_draft8.pdf",
+      "classification": "Contemporary thematic map; original PDF screenshot inspected; supplement to MAP-388",
+      "summary": "Shows built-up areas, land and sea access restrictions, crossing status and energy, water and population indicators. The visible title is Gaza Strip Access and Movement August 2017, not the internal PDF title Westbank_2010. The figure of 76% power deficit is inconsistent with displayed 120 MW available and 450 MW demand (73.3% deficit).",
+      "uncertainty": "Denominator and statistical timing discrepancy unresolved; administrative access is not sovereignty, ownership or final borders.",
+      "rights": "Link only; reproduction rights not established."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-985",
+      "title": "Mahmoud Abbas announces suspension of contacts",
+      "date": "2017-07-21",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/news/palestinians-suspend-official-contacts-israel-193857187.html",
+      "classification": "Attributed translated quotation from televised remarks",
+      "quote": "I declare the suspension of all contacts with the Israeli side on all levels",
+      "language": "English translation as reported by Reuters; original Arabic not authenticated",
+      "summary": "Abbas linked the suspension to reversal of the measures at the holy site.",
+      "uncertainty": "Operational implementation and exact original wording unverified."
+    },
+    {
+      "id": "QUOTE-986",
+      "title": "António Guterres on Palestinian political division",
+      "date": "2017-08-30",
+      "source": "UN Secretary-General / UNRWA",
+      "url": "https://www.un.org/unispal/document/un-secretary-general-calls-for-palestinian-unity-in-remarks-at-unrwa-school-gaza/",
+      "classification": "Official published English-language remarks",
+      "quote": "The division only undermines the cause of the Palestinian people.",
+      "language": "Published English text; original recording not aligned",
+      "summary": "Appeal for unity under PLO principles alongside two states, improved humanitarian conditions and reduced militant activity.",
+      "uncertainty": "Political assessment; not independent measurement of causal effects."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-937",
+      "title": "UNRWA contribution to the Palestinian people 'will never be forgotten' tells UN chief in Gaza",
+      "date": "2017-08-30",
+      "publication_date": "2017-08-30",
+      "source": "United Nations official video channel",
+      "url": "https://www.youtube.com/watch?v=KKyWmXWc0B0",
+      "classification": "Institutional audiovisual catalogue; upload and event dates checked",
+      "summary": "Guterres visits UNRWA school. Related official remarks: https://www.un.org/unispal/document/un-secretary-general-calls-for-palestinian-unity-in-remarks-at-unrwa-school-gaza/",
+      "duration": "Unverified",
+      "language": "Unverified audio track; English published remarks available",
+      "rights": "Unverified; link only",
+      "uncertainty": "Full playback and completeness not established; not certified as full speech."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1363",
+      "title": "Jerusalem holy-site status quo: custodianship, security and sovereignty",
+      "classification": "Comparative treaty and contemporary sources",
+      "summary": "Israel introduced additional screening after a fatal attack. Israeli officials framed it as security; Muslim authorities objected as a change to the status quo. Article 9 of the 1994 treaty recognizes Jordan’s special role in Muslim holy shrines; it does not resolve sovereignty over Jerusalem. The removal of devices established a policy reversal, not a new sovereignty settlement.",
+      "url": "https://www.gov.il/en/pages/israel-jordan-peace-treaty",
+      "support": "https://abcnews.com/International/israeli-police-officers-fatally-shot-jerusalems-city/story?id=48634176 ; https://www.yahoo.com/news/israel-replace-metal-detectors-jerusalem-less-obtrusive-surveillance-223827030.html ; https://unsco.unmissions.org/en/node/14139",
+      "counterevidence": "Security justification does not by itself establish proportionality; opposition to the measures does not establish that Israeli intent was to change sovereign title.",
+      "uncertainty": "Original cabinet and Waqf records, legal analysis of status quo arrangements and competing claims of intent remain outstanding."
+    },
+    {
+      "id": "CASE-1364",
+      "title": "Palestinian security coordination: public suspension versus operational contacts",
+      "classification": "Comparative contemporary and subsequent reporting",
+      "summary": "Abbas publicly suspended contacts July 21. Reuters reported August 20 that he had sought renewed cooperation according to visiting Israeli lawmakers. The UN August 22 briefing urged official resumption. A Palestinian police chief confirmed resumption November 8. This does not establish when every informal operational contact ceased or resumed.",
+      "url": "https://finance.yahoo.com/news/palestinians-suspend-official-contacts-israel-193857187.html",
+      "support": "https://www.arabnews.com/middle-east/palestinian-leader-says-israel-ignored-his-overture-to-resume-security-ties-1148006 ; https://www.voanews.com/a/palestinians-resume-security-ties-with-israel-eye-gaza-enforcement/4106850.html",
+      "counterevidence": "Al-Monitor reported unofficial resumption in August from unnamed Israeli sources; public and private coordination may differ. https://www.al-monitor.com/originals/2017/08/israel-palestinian-authority-security-coordination-abbas.html",
+      "uncertainty": "Private operational logs and original Arabic public statements unavailable; November report is a subsequent cross-reference, not an August event."
+    }
+  ]
+}
