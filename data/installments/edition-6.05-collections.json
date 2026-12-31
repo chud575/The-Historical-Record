@@ -1,0 +1,97 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-623",
+      "title": "Casualties in the occupied Palestinian territory and Israel, 1 October–30 November 2015",
+      "date": "2015-10-01–2015-11-30",
+      "created": "2015-12-14 (publication date)",
+      "source": "UN OCHA",
+      "url": "https://unispal.un.org/pdfs/OCHA_CAS141215.pdf",
+      "classification": "Contemporaneous thematic map; indexed text retrieved; screenshot failed",
+      "summary": "Geographic distribution of conflict-related harm under OCHA definitions. Not evidence of private title, sovereignty or agreed borders.",
+      "uncertainty": "No locality-level figures transcribed; visual verification failed. Independent incident-level review pending.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-965",
+      "title": "John Kerry — remarks after meeting Abbas",
+      "date": "2015-11-24",
+      "source": "US State Department",
+      "url": "https://2009-2017.state.gov/secretary/remarks/2015/11/249954.htm",
+      "classification": "Official English transcript",
+      "quote": "two states with two peoples living side by side in peace and security",
+      "language": "English; no translation required",
+      "summary": "Kerry reaffirmed the US diplomatic goal in Ramallah.",
+      "uncertainty": "Recording alignment not independently checked."
+    },
+    {
+      "id": "QUOTE-966",
+      "title": "John Kerry — Saban Forum warning",
+      "date": "2015-12-05",
+      "source": "US State Department / Brookings",
+      "url": "https://www.brookings.edu/wp-content/uploads/2015/11/US-Department-of-State-ReleaseRemarks-by-Secretary-of-State-John-Kerry.pdf",
+      "classification": "Official speech transcript reproduced by event host",
+      "quote": "The status quo is simply not sustainable.",
+      "language": "English; no translation required",
+      "summary": "Kerry identified violence, settlements and demolitions as threats to two states.",
+      "uncertainty": "PDF text retrieved; screenshot and recording alignment unavailable."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-927",
+      "title": "Saban Forum 2015: Address by Israeli Prime Minister Benjamin Netanyahu",
+      "date": "2015-12-04–2015-12-06 (forum window)",
+      "publication_date": "2015-12-09",
+      "source": "Brookings Institution",
+      "url": "https://www.youtube.com/watch?v=dhJgb5qCMKc",
+      "classification": "Institutional video catalogue; speech delivered via video",
+      "summary": "Event host lists an accompanying uncorrected transcript and panel recordings.",
+      "duration": "Not established",
+      "language": "English expected; audio not checked",
+      "rights": "Link only; reuse unverified",
+      "uncertainty": "Exact speech date, duration, full playback and transcript alignment not independently verified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1343",
+      "title": "EU origin labelling: diplomatic reaction versus trade prohibition",
+      "classification": "Comparative legal and diplomatic assessment",
+      "summary": "The November 2015 EU notice clarifies origin labelling. It is not a general import prohibition or a boycott of goods from Israel. Israel argued that it singled Israel out; Palestinian officials welcomed differentiation.",
+      "support": "EU Official Journal 12 November; Reuters/Euronews 11 November; Reuters/The Guardian 29 November. The 2019 CJEU judgment C-363/18 subsequently interpreted food-labelling obligations.",
+      "counterevidence": "Israeli objections included possible discrimination and harm to Palestinian workers; economic impact and comparable treatment of other territories need separate evidence. A label can influence purchases even without a legal ban.",
+      "uncertainty": "Comparative customs rules and enforcement across other territorial disputes; actual commercial impact and labour effects not audited.",
+      "url": "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=celex%3A52015XC1112%2801%29",
+      "timeline": [
+        {
+          "date": "2015-11-11",
+          "detail": "Commission adopts guidance; Reuters records reactions",
+          "url": "https://www.euronews.com/2015/11/11/eu-sparks-row-with-israel-over-settlement-made-goods-labels"
+        },
+        {
+          "date": "2015-11-29",
+          "detail": "Israel suspends specified diplomatic contacts",
+          "url": "https://www.theguardian.com/world/2015/nov/29/israel-suspends-contact-eu-bodies-labelling-west-bank-produce"
+        },
+        {
+          "date": "2019-11-12",
+          "detail": "Later CJEU food-labelling judgment, not contemporary evidence",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A62018CJ0363"
+        }
+      ]
+    },
+    {
+      "id": "CASE-1344",
+      "title": "Gaza reconstruction: year-end displacement versus completed repairs",
+      "classification": "Comparative humanitarian and financial assessment",
+      "summary": "OCHA’s February 2016 report distinguishes families still displaced at end-2015 from the proportion who had returned by end-January 2016. Repairs to less damaged homes are a different population from formerly uninhabitable homes.",
+      "support": "OCHA report 9 February 2016; 2014 donor conference pledges and 2015 UNRWA cash assistance records.",
+      "counterevidence": "Reconstruction progress in some categories does not establish full recovery. Funding shortfalls, access constraints and actual transfers must be assessed separately; displacement figures do not alone attribute legal liability.",
+      "uncertainty": "Donor-level disbursements, individual property claims and independently audited housing records outstanding.",
+      "url": "https://www.ochaopt.org/content/reconstruction-15-cent-homes-destroyed-or-severely-damaged-during-2014-hostilities"
+    }
+  ]
+}
