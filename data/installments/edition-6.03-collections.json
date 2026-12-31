@@ -1,0 +1,108 @@
+[
+  {
+    "id": "MAP-621",
+    "title": "West Bank Demolitions 2009–2018 — OCHA map",
+    "date": "2009–2018",
+    "created": "2019-03-19 (catalogue date)",
+    "source": "UN OCHA / UNISPAL",
+    "url": "https://www.un.org/unispal/document/west-bank-demolitions-2009-2018-ocha-map/",
+    "classification": "Retrospective thematic map; catalogue verified only",
+    "summary": "Catalogued map of demolitions covering the 2015 period. Use alongside August 2015 OCHA displacement reports; not a cadastral or sovereignty map.",
+    "uncertainty": "PDF retrieval failed; geographic detail, legend, methodology and scholarly disagreements not visually checked. No inferred boundaries or ownership.",
+    "rights": "Link only; reproduction rights unverified.",
+    "collection": "The Land Through Time",
+    "notes": "Catalogued map of demolitions covering the 2015 period. Use alongside August 2015 OCHA displacement reports; not a cadastral or sovereignty map. PDF retrieval failed; geographic detail, legend, methodology and scholarly disagreements not visually checked. No inferred boundaries or ownership."
+  },
+  {
+    "id": "QUOTE-961",
+    "title": "Jeffrey Feltman — Security Council briefing",
+    "date": "2015-08-19",
+    "source": "UN DPPA",
+    "url": "https://dppa.un.org/en/speeches-and-statements/security-council-briefing-on-the-situation-in-the-middle-east-2",
+    "classification": "Official English-language briefing; institutional assessment",
+    "quote": "the risk of escalation in Israel and Palestine is palpable",
+    "language": "English as published",
+    "summary": "Feltman warned of escalating violence and called for restraint by leaders on all sides.",
+    "uncertainty": "Corroborated by provisional verbatim record S/PV.7506; audiovisual delivery unverified.",
+    "collection": "In Their Own Words",
+    "notes": "Feltman warned of escalating violence and called for restraint by leaders on all sides. Corroborated by provisional verbatim record S/PV.7506; audiovisual delivery unverified."
+  },
+  {
+    "id": "QUOTE-962",
+    "title": "Security Council statement on Duma",
+    "date": "2015-07-31",
+    "source": "UN Security Council",
+    "url": "https://www.un.org/unispal/document/auto-insert-194267/",
+    "classification": "Official collective statement, not individual speech",
+    "quote": "bring the perpetrators of this deplorable act to justice",
+    "language": "English as published",
+    "summary": "Condemnation and demand for accountability following the Duma attack.",
+    "uncertainty": "No verbatim delivery or adjudicated responsibility established by statement alone.",
+    "collection": "In Their Own Words",
+    "notes": "Condemnation and demand for accountability following the Duma attack. No verbatim delivery or adjudicated responsibility established by statement alone."
+  },
+  {
+    "id": "AV-925",
+    "title": "Report: ISIS affiliates operating within the Gaza strip",
+    "date": "2015-07-13",
+    "publication_date": "2015-07-13",
+    "source": "Fox News",
+    "url": "https://www.foxnews.com/video/4351841519001",
+    "classification": "Broadcaster catalogue; attributed report, not independent confirmation",
+    "summary": "John Huddy news segment concerning reported extremist activity in Gaza. Catalogue label is not authenticated on-air wording.",
+    "duration": "2:31 (catalogue)",
+    "language": "English presumed from publisher; playback unverified",
+    "rights": "Link only; reproduction rights unverified.",
+    "uncertainty": "Event dates, content, full playback and transcript not verified; no promotional framing.",
+    "collection": "Video & Audio Archive",
+    "notes": "John Huddy news segment concerning reported extremist activity in Gaza. Catalogue label is not authenticated on-air wording. Event dates, content, full playback and transcript not verified; no promotional framing."
+  },
+  {
+    "id": "CASE-1339",
+    "title": "Administrative detention and judicial suspension: Mohammed Allan",
+    "classification": "Comparative legal chronology; preliminary",
+    "summary": "The court reportedly suspended a particular detention order for medical reasons; this does not establish abolition of administrative detention, guilt, or innocence.",
+    "support": "Amnesty urgent action August 14; AP contemporaneous court report August 19.",
+    "counterevidence": "Israeli security allegations were reported but confidential evidence and original order are unavailable; critics raise due process and medical ethics concerns.",
+    "uncertainty": "Original ruling, statutory provisions, medical evidence, and later proceedings require audit.",
+    "url": "https://www.ksl.com/article/36036094/israel-suspends-detention-of-palestinian-hunger-striker",
+    "timeline": [
+      {
+        "date": "2015-08-14",
+        "detail": "Amnesty urgent action",
+        "url": "https://www.amnesty.org/en/documents/mde15/2282/2015/en/"
+      },
+      {
+        "date": "2015-08-19",
+        "detail": "AP reports detention suspension",
+        "url": "https://www.ksl.com/article/36036094/israel-suspends-detention-of-palestinian-hunger-striker"
+      }
+    ],
+    "collection": "Building the Case...",
+    "notes": "The court reportedly suspended a particular detention order for medical reasons; this does not establish abolition of administrative detention, guilt, or innocence. Original ruling, statutory provisions, medical evidence, and later proceedings require audit."
+  },
+  {
+    "id": "CASE-1340",
+    "title": "HRC accountability resolution versus acceptance of ICC jurisdiction",
+    "classification": "Comparative institutional legal assessment",
+    "summary": "On July 3 the Human Rights Council adopted resolution 29/25 by 41–1–5. Limited Israeli contact reported July 9 did not imply acceptance of jurisdiction or guilt.",
+    "support": "Official UN resolution and voting record; contemporary Times of Israel reporting.",
+    "counterevidence": "Israel objected to perceived one-sidedness; Palestine welcomed findings. The text calls for cooperation by concerned parties. Neither political vote nor dialogue adjudicates crimes.",
+    "uncertainty": "Original Israeli communications and court record require further retrieval.",
+    "url": "https://www.un.org/unispal/document/auto-insert-180305/",
+    "timeline": [
+      {
+        "date": "2015-07-03",
+        "detail": "Resolution adopted",
+        "url": "https://www.un.org/unispal/document/auto-insert-180305/"
+      },
+      {
+        "date": "2015-07-09",
+        "detail": "Reported limited ICC engagement",
+        "url": "https://www.timesofisrael.com/israel-to-engage-with-icc-over-war-crimes-probe/"
+      }
+    ],
+    "collection": "Building the Case...",
+    "notes": "On July 3 the Human Rights Council adopted resolution 29/25 by 41–1–5. Limited Israeli contact reported July 9 did not imply acceptance of jurisdiction or guilt. Original Israeli communications and court record require further retrieval."
+  }
+]
