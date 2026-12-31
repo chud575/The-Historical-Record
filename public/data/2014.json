@@ -1716,6 +1716,19 @@
     "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I575-001",
+    "event_date": "2014-07-16",
+    "publication_date": "2014-07-16",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel, Hamas agree to 5-hour cease-fire to allow humanitarian aid into Gaza",
+    "summary": "Reports a humanitarian pause agreement and separate rejection by Hamas of an earlier Egyptian proposal.",
+    "url": "https://www.foxnews.com/world/israel-hamas-agree-to-5-hour-cease-fire-to-allow-humanitarian-aid-into-gaza",
+    "notes": "Published July 16; pause scheduled July 17; updated 2015-12-05.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I13-031",
     "event_date": "2014-07-17",
     "publication_date": "2014-07-17",
@@ -1781,6 +1794,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I575-002",
+    "event_date": "2014-07-21",
+    "publication_date": "2014-07-21",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Statement by the President on the Situation in Ukraine and Gaza",
+    "summary": "Obama affirms Israeli self-defense and expresses concern for civilians on both sides; calls for a ceasefire.",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/07/21/statement-president-situation-ukraine-and-gaza/",
+    "notes": "Official transcript; distinct from existing audiovisual record.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I137-004",
     "event_date": "2014-07-22",
     "publication_date": "2014-07-22",
@@ -1805,6 +1831,19 @@
     "notes": "US sole opposing vote. Resolution is a mandate and institutional position, not a judgment.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I575-003",
+    "event_date": "2014-07-23",
+    "publication_date": "2014-07-23",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "UN says three-fourths of Gaza dead are civilians; Israel says Hamas fires from homes, schools",
+    "summary": "Reports competing contemporaneous claims concerning civilian harm and the conduct of armed groups.",
+    "url": "https://www.foxnews.com/world/un-says-three-fourths-of-gaza-dead-are-civilians-israel-says-hamas-fires-from-homes-schools",
+    "notes": "Provisional figures and attributed claims; updated 2015-12-12.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I358-008",
@@ -1883,6 +1922,19 @@
     "notes": "Index numbering includes introductions and other items; not airtime or original headline. Indexed excerpt checked; direct access failed; playback unaudited.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "I575-004",
+    "event_date": "2014-07-27",
+    "publication_date": "2014-07-27",
+    "source": "White House",
+    "kind": "Official readout",
+    "title": "Readout of the President’s Call with Prime Minister Netanyahu of Israel",
+    "summary": "White House describes US support for an immediate humanitarian ceasefire, Israeli security and relief for Gaza.",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/07/27/readout-president-s-call-prime-minister-netanyahu-israel/",
+    "notes": "Official readout, not verbatim private conversation.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I137-006",
@@ -2028,6 +2080,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I575-005",
+    "event_date": "2014-08-02",
+    "publication_date": "2014-08-02",
+    "source": "ABC News",
+    "kind": "Broadcast catalog label",
+    "title": "Middle East / Israelis vs. Palestinians / Gaza Violence",
+    "summary": "Vanderbilt August index lists this topic in ABC Evening News.",
+    "url": "https://tvnews.library.vanderbilt.edu/siteindex/2014-8",
+    "notes": "Indexed catalogue only; on-air wording and playback unverified.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I13-045",
     "event_date": "2014-08-03",
     "publication_date": "2014-08-02",
@@ -2052,6 +2117,19 @@
     "notes": "Published source text checked; underlying factual audit pending.",
     "language": "English (published text or translation)",
     "status": "Source text checked; underlying factual audit pending"
+  },
+  {
+    "id": "I575-006",
+    "event_date": "2014-08-05",
+    "publication_date": "2014-08-05",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israel says ground troops out of Gaza as cease-fire takes effect",
+    "summary": "Reports a temporary truce and Israeli military statement about withdrawal.",
+    "url": "https://www.foxnews.com/world/israel-says-ground-troops-out-of-gaza-as-cease-fire-takes-effect",
+    "notes": "Updated 2015-12-12; withdrawal statement is attributed.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I137-007",
@@ -2249,6 +2327,19 @@
     "status": "Source text checked; underlying factual audit pending"
   },
   {
+    "id": "I575-007",
+    "event_date": "2014-08-19",
+    "publication_date": "2014-08-19",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Gaza truce talks break down as Israel, militants trade rocket fire",
+    "summary": "Reports breakdown of Cairo negotiations and renewed hostilities.",
+    "url": "https://www.foxnews.com/world/gaza-truce-talks-break-down-as-israel-militants-trade-rocket-fire",
+    "notes": "Updated 2015-12-11; competing accounts of violations not adjudicated.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I13-048",
     "event_date": "2014-08-20",
     "publication_date": "2014-08-20",
@@ -2405,6 +2496,19 @@
     "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "I575-008",
+    "event_date": "2014-08-26",
+    "publication_date": "2014-08-26",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "Israel destroys 2 Gaza high-rises with dozens of shops, apartments in latest escalation of war",
+    "summary": "AP reports destruction of buildings amid renewed fighting before the open-ended ceasefire.",
+    "url": "https://www.foxnews.com/world/israel-destroys-2-gaza-high-rises-with-dozens-of-shops-apartments-in-latest-escalation-of-war",
+    "notes": "Published August 26; updated 2015-12-03. No incident-level legal determination.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I13-055",
     "event_date": "2014-08-27",
     "publication_date": "2014-08-27",
@@ -2481,6 +2585,19 @@
     "notes": "Provisional institutional humanitarian estimates; not proof of permanent compliance.",
     "language": "English (publisher text or translation)",
     "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I575-009",
+    "event_date": "2014-08-28",
+    "publication_date": "2014-08-28",
+    "source": "UN OCHA",
+    "kind": "Humanitarian map",
+    "title": "Gaza Emergency 2014: Damaged Houses (as of 28 Aug. 2014)",
+    "summary": "Map and accompanying text report housing damage by locality using Shelter Cluster data.",
+    "url": "https://unispal.un.org/pdfs/Gaza_DamHouses280814.pdf",
+    "notes": "Indexed PDF text; screenshot failed; provisional assessment, not cadastral map.",
+    "language": "English",
+    "status": "Indexed publisher or institutional text checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I137-015",
