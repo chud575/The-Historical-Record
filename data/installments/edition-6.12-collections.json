@@ -1,0 +1,83 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-630",
+      "title": "Gaza crossings operations status — January 2017",
+      "date": "2017-01",
+      "created": "2017-02-12",
+      "publication_date": "2017-02-15",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_-_january_2017.pdf",
+      "classification": "Contemporary thematic access map; original PDF page 1 visually inspected",
+      "summary": "Legend distinguishes armistice declaration line, international boundary and crossing facilities. Erez: 9,687 movements into Israel, 27 scheduled days open; Rafah: 5,719 movements both directions, 4 days open; Erez medical referral permit approval 46.9% of 2,796 applications.",
+      "uncertainty": "Movements not unique persons; operating days do not measure unrestricted access. Not a sovereign boundary or cadastral adjudication. Source data attributed to OCHA and named providers.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-979",
+      "title": "Donald Trump — one-state or two-state options",
+      "date": "2017-02-15",
+      "publication_date": "2017-02-15",
+      "source": "White House",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-israel-joint-press-conference/",
+      "classification": "Official English-language stenographic transcript",
+      "quote": "I can live with either one.",
+      "language": "English",
+      "summary": "In response to a question about abandoning the two-state approach, Trump said the parties should agree on their preferred arrangement.",
+      "uncertainty": "Transcript and GovInfo version corroborate wording; same event, not independent evidence of intentions. Playback not verified."
+    },
+    {
+      "id": "QUOTE-980",
+      "title": "Mahmoud Abbas — recognition and peace",
+      "date": "2017-01-14",
+      "publication_date": "2017-01-14",
+      "source": "WAFA",
+      "url": "https://english.wafa.ps/page.aspx?id=PQW8tha52091345196aPQW8th",
+      "classification": "Attributed translated remark; original Arabic not retrieved",
+      "quote": "the more the world recognizes Palestine, the closer we get to achieving peace.",
+      "language": "English translation published by WAFA; Arabic delivery reported by AFP",
+      "summary": "Remarks following inauguration of the Palestinian embassy to the Holy See; Euronews reports similar wording.",
+      "uncertainty": "Not a verified verbatim Arabic transcript; forecast of effect on peace is a political claim."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-934",
+      "title": "Joint Press Conference w/ Prime Minister Netanyahu",
+      "date": "2017-02-15",
+      "publication_date": "2017-02-15",
+      "source": "Trump White House Archived",
+      "url": "https://www.youtube.com/watch?v=sUZ4bzUSVPQ",
+      "classification": "Original institutional video catalogue; transcript available",
+      "summary": "Joint White House press conference. Official text: https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-israel-joint-press-conference/ ; archived WebM: https://commons.wikimedia.org/wiki/File%3AJoint_Press_Conference_w-_Prime_Minister_Netanyahu.webm",
+      "duration": "00:26:41 (archived WebM metadata)",
+      "language": "English transcript; playback not checked",
+      "rights": "Wikimedia identifies White House recording as US federal public domain; third-party recordings not covered.",
+      "uncertainty": "Full playback and transcript synchronization unverified; duration refers to archived copy."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1357",
+      "title": "2017 Regulation Law — private ownership, domestic authorization and judicial review",
+      "classification": "Legislative history and retrospective legal analysis",
+      "summary": "Knesset adopted the law February 6, 2017; published February 13. It provided for use and possession rights over certain privately owned West Bank land, with compensation, for settlements built in good faith or with state consent. The Israeli Supreme Court invalidated the law 8–1 on June 9, 2020.",
+      "support": "Library of Congress translation and analysis: https://wwws.loc.gov/law/help/israel-settlement/judea-and-samaria.php ; subsequent court analysis: https://www.loc.gov/item/global-legal-monitor/2020-07-14/israel-supreme-court-voids-law-legalizing-settlements-built-on-unauthorized-and-privately-owned-land-in-west-bank/",
+      "counterevidence": "Supporters sought to protect residents relying on state support; opponents challenged Palestinian property and equality infringements. Amona was separately evacuated under court order; neither domestic authorization nor invalidation determines territorial sovereignty.",
+      "uncertainty": "Original Hebrew statute and full court judgment not independently checked. 2020 outcome is retrospective, not contemporaneous evidence.",
+      "url": "https://wwws.loc.gov/law/help/israel-settlement/judea-and-samaria.php"
+    },
+    {
+      "id": "CASE-1358",
+      "title": "Paris declaration versus Trump’s February 2017 negotiating stance",
+      "classification": "Comparative primary diplomatic texts",
+      "summary": "Paris conference participants reaffirmed a negotiated two-state outcome on January 15. Trump on February 15 expressed willingness to accept either one or two states if both parties agreed, while urging restraint in settlement building. Netanyahu emphasized recognition and overriding Israeli security control west of the Jordan River.",
+      "support": "French letter transmitting declaration: https://www.un.org/unispal/document/auto-insert-182778/ ; official White House transcript: https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-israel-joint-press-conference/",
+      "counterevidence": "Palestinian leadership continued to favor two states; Netanyahu’s security conditions raise questions about effective Palestinian sovereignty. No signed bilateral agreement or detailed one-state proposal emerged from the press conference.",
+      "uncertainty": "Statements demonstrate public positions, not private intentions or agreed boundaries. Full recording alignment pending.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-israel-joint-press-conference/"
+    }
+  ]
+}
