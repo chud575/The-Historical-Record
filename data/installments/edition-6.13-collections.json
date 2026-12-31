@@ -1,0 +1,85 @@
+{
+  "edition": "6.13",
+  "period": "March–April 2017",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-631",
+        "title": "Gaza crossings operations status — March 2017",
+        "date": "2017-03",
+        "created": "2017-04-10",
+        "publication_date": "2017-04-13",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_march_2017.pdf",
+        "classification": "Contemporary thematic access map; indexed PDF text and legend checked; screenshot failed",
+        "summary": "Legend distinguishes armistice line, international boundary and crossing facilities. Erez 7,052 movements into Israel; Rafah 4,191 movements both directions. OCHA reports 86 patients with Israeli permits blocked by internal Gaza checkpoint.",
+        "uncertainty": "No visual audit; directional reporting differs; movement counts not unique people or sovereign title. Underlying administrative data not independently audited.",
+        "rights": "Link only; rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-981",
+        "title": "White House — Trump-Abbas call readout",
+        "date": "2017-03-10",
+        "source": "White House",
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/readout-president-donald-j-trumps-call-president-mahmoud-abbas-palestinian-authority/",
+        "classification": "Official English-language paraphrased readout, not direct recorded speech",
+        "quote": "the United States cannot impose a solution on the Israelis and Palestinians",
+        "language": "English official publication",
+        "summary": "Public account of call and support for negotiations.",
+        "uncertainty": "No original recording or private transcript."
+      },
+      {
+        "id": "QUOTE-982",
+        "title": "Rima Khalaf — resignation remarks",
+        "date": "2017-03-17",
+        "source": "VOA",
+        "url": "https://www.voanews.com/a/un-official-resigns-calling-israel-apatheid-regime/3771616.html",
+        "classification": "Attributed press quotation in English; original language not verified",
+        "quote": "I asked him to rethink his decision, he insisted, so I submitted my resignation from the U.N.",
+        "language": "Published English; original delivery unverified",
+        "summary": "Khalaf describes decision to resign rather than withdraw report.",
+        "uncertainty": "Reported testimony; private conversation not independently authenticated."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-935",
+        "title": "UN withdraws Israel's apartheid report",
+        "date": "2017-03-17",
+        "publication_date": "2017-03-18",
+        "source": "Al Jazeera English",
+        "url": "https://www.youtube.com/watch?v=vV0AXHzgiIg",
+        "classification": "Original broadcaster upload; edited news report",
+        "summary": "Mohamed Vall reports on ESCWA report withdrawal and Khalaf resignation.",
+        "duration": "Unverified",
+        "language": "Catalogue English; playback not checked",
+        "rights": "Link only; rights unverified",
+        "uncertainty": "Not a complete press conference or authenticated transcript."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1359",
+        "title": "ESCWA apartheid study: scholarly legal allegation versus UN institutional endorsement",
+        "classification": "Comparative documentary analysis",
+        "summary": "The commissioned March 15 study concludes apartheid across differentiated Palestinian populations; removal on March 17 and Khalaf resignation are separately documented. Neither a binding judicial verdict nor its legal refutation follows from the withdrawal.",
+        "support": "https://www.palquest.org/en/historictext/24751/unescwa-report-israeli-apartheid ; https://richardfalk.org/2017/03/19/un-sponsored-report-on-israels-responsibility-for-apartheid-in-relation-to-the-palestinian-people/",
+        "counterevidence": "Israel rejects allegation; UN spokesman cited lack of prior consultation per Reuters: https://www.ynetnews.com/articles/0%2C7340%2CL-4936865%2C00.html . Test legal elements, scope, citizenship and jurisdiction distinctions, security justifications and evidence of intent; political objection alone does not disprove allegation.",
+        "uncertainty": "Full report and legal evidence not exhaustively audited; exact original UN briefing and judicial findings require separate review.",
+        "url": "https://www.palquest.org/en/historictext/24751/unescwa-report-israeli-apartheid"
+      },
+      {
+        "id": "CASE-1360",
+        "title": "Gaza electricity crisis: internal Palestinian dispute, Israeli restrictions and Egyptian supply failure",
+        "classification": "Comparative humanitarian documentation",
+        "summary": "Fuel exhaustion in mid-April occurred during a dispute between Ramallah and Gaza over fuel taxation and revenue; Egyptian line failure worsened outages; Israeli import restrictions contributed to chronic deficits. OCHA announced emergency fuel allocation on April 27.",
+        "support": "https://www.ochaopt.org/content/un-coordinator-humanitarian-aid-and-development-activities-releases-emergency-funding-fuel ; https://www.ochaopt.org/content/gaza-plunges-darkness-severe-deterioration-energy-situation",
+        "counterevidence": "Israeli-supplied electricity remained available; AFP reports shutdown on April 16: https://www.timesofisrael.com/gazas-sole-power-plant-runs-out-of-fuel/ . Distinguish immediate causes from long-run constraints and legal duties.",
+        "uncertainty": "April 16 versus 17 shutdown dates differ across OCHA accounts; original plant logs and fiscal records unavailable. Allocation not proof of delivery.",
+        "url": "https://www.ochaopt.org/content/un-coordinator-humanitarian-aid-and-development-activities-releases-emergency-funding-fuel"
+      }
+    ]
+  }
+}
