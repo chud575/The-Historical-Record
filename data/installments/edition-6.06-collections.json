@@ -1,0 +1,97 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-624",
+      "title": "Number of demolished donor-funded structures, 1 January–22 November 2016",
+      "date": "2016-01-01–2016-11-22",
+      "created": "December 2016",
+      "source": "UN OCHA, 2017 Humanitarian Response Plan, page 16",
+      "url": "https://www.ochaopt.org/sites/default/files/humanitarian_response_plan_2017.pdf#page=16",
+      "classification": "Retrospective thematic map; indexed legend available; screenshot failed",
+      "summary": "District-level representation of demolitions of donor-funded structures, covering a longer period than this installment. Not a January–February-only map and not proof of sovereignty or private title.",
+      "uncertainty": "No geographic counts transcribed without visual inspection. Underlying property and permit records outstanding.",
+      "rights": "Link only; reproduction permission unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-967",
+      "title": "Ban Ki-moon — Security Council briefing",
+      "date": "2016-01-26",
+      "source": "UN DPPA",
+      "url": "https://dppa.un.org/en/node/78553",
+      "classification": "Official English-language published remarks; meeting record S/PV.7610 corroborates event",
+      "quote": "But security measures alone will not stop the violence.",
+      "language": "English as published; delivery alignment pending",
+      "summary": "Ban condemned attacks on Israeli civilians and discussed occupation, Palestinian frustration and equal application of justice.",
+      "uncertainty": "Full audiovisual delivery not checked."
+    },
+    {
+      "id": "QUOTE-968",
+      "title": "Middle East Quartet — Munich statement",
+      "date": "2016-02-12",
+      "source": "European External Action Service",
+      "url": "https://www.eeas.europa.eu/node/5269_en",
+      "classification": "Official collective diplomatic statement; corroborated by UN SG/2224",
+      "quote": "unilateral actions by either party cannot prejudge the outcome of a negotiated solution.",
+      "language": "English published text",
+      "summary": "The Quartet condemned terrorism and incitement, raised concerns over settlement expansion and demolitions, and urged concrete steps toward negotiations.",
+      "uncertainty": "Statement establishes the collective position, not implementation or a judicial finding."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-928",
+      "title": "Security Council debate on the situation in the Middle East, including the Palestinian question (7610th meeting)",
+      "date": "2016-01-26",
+      "source": "UN audiovisual catalogue / UN Digital Library",
+      "url": "https://www.un.org/unispal/document-category/video/page/22/",
+      "classification": "Catalogue acquisition lead; direct item retrieval failed",
+      "summary": "UN catalogue identifies meeting S/PV.7610 as a video/webcast item. The 67-page official verbatim record is catalogued at https://digitallibrary.un.org/record/818294 .",
+      "duration": "Unverified",
+      "publication_date": "Not established",
+      "language": "Multilingual meeting; individual delivery not checked",
+      "rights": "Link only; reuse unverified",
+      "uncertainty": "Direct video, playback, duration, upload date and transcript alignment unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1345",
+      "title": "French conditional recognition proposal versus implemented state recognition",
+      "classification": "Comparative diplomatic assessment",
+      "summary": "January 29 reporting describes a French proposal to hold an international conference and recognize Palestine if the initiative failed. It was conditional, not proof of recognition on January 29.",
+      "support": "AP syndicated report https://qa.philstar.com/world/2016/01/29/1547928/france-considers-recognition-palestinian-state/amp/ ; Reuters reporting https://www.jpost.com/arab-israeli-conflict/france-to-recognize-palestine-if-deadlock-with-israel-not-broken-443260 ; Palestinian diplomats welcomed multilateral engagement.",
+      "counterevidence": "Israeli officials argued the condition could remove incentives to compromise; see Le Monde reporting https://www.lemonde.fr/international/article/2016/01/30/la-france-appelle-a-une-conference-internationale-sur-le-conflit-israelo-palestinien_4856541_3210.html . Neither prediction establishes negotiating outcomes.",
+      "uncertainty": "Original French speech and later policy implementation require separate chronological verification.",
+      "url": "https://qa.philstar.com/world/2016/01/29/1547928/france-considers-recognition-palestinian-state/amp/"
+    },
+    {
+      "id": "CASE-1346",
+      "title": "Mohammed al-Qeq: detention, hunger strike, announced and actual release",
+      "classification": "Comparative due-process assessment",
+      "summary": "AP reported a February 26 agreement to end al-Qeq’s hunger strike and a future release. Subsequent May 19 AP reporting attributed actual release to the Israeli military. The dates and source roles differ.",
+      "support": "February 8 AP report on ICRC closure and reopening; February 26 AP report citing family statement; May 19 AP report citing military release announcement.",
+      "counterevidence": "Israeli authorities alleged links to Hamas and defended administrative detention for security; detention without charges raised due-process concerns. Allegations do not establish guilt; release does not establish innocence.",
+      "uncertainty": "Original detention order, court record, medical documentation and independent confirmation of release outstanding.",
+      "url": "https://www.foxnews.com/world/palestinian-prisoner-ends-record-hunger-strike",
+      "timeline": [
+        {
+          "date": "2016-02-08",
+          "detail": "AP reports ICRC office reopening",
+          "url": "https://www.foxnews.com/world/red-cross-in-gaza-reopens-office-after-violent-protests"
+        },
+        {
+          "date": "2016-02-26",
+          "detail": "Family announces end of hunger strike and anticipated release",
+          "url": "https://www.foxnews.com/world/palestinian-prisoner-ends-record-hunger-strike"
+        },
+        {
+          "date": "2016-05-19",
+          "detail": "Military reports actual release (later corroboration, not February evidence)",
+          "url": "https://www.foxnews.com/world/israel-frees-palestinian-who-ended-hunger-strike-in-february"
+        }
+      ]
+    }
+  ]
+}
