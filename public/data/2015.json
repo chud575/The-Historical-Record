@@ -1092,6 +1092,19 @@
     "status": "Indexed source text/metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E602-001",
+    "event_date": "2015-05-06",
+    "publication_date": "2015-05-06",
+    "source": "Fox News / AP",
+    "kind": "News article",
+    "title": "A glance at challenges facing Israel's new government of hawkish and religious parties",
+    "summary": "AP assessed the narrow coalition and constraints on renewed peace negotiations.",
+    "url": "https://www.foxnews.com/world/a-glance-at-challenges-facing-israels-new-government-of-hawkish-and-religious-parties",
+    "notes": "Published May 6; updated May 21. Analysis, not a coalition agreement.",
+    "language": "English as published",
+    "status": "Publisher or institutional indexed text checked; underlying factual audit pending"
+  },
+  {
     "id": "I140-006",
     "event_date": "2015-05-13",
     "publication_date": "2015-05-13",
@@ -1194,6 +1207,19 @@
     "id": "I363-004",
     "language": "English published text or translation",
     "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E602-002",
+    "event_date": "2015-05-20",
+    "publication_date": "2015-05-20",
+    "source": "Reuters / Ynetnews",
+    "kind": "News article",
+    "title": "Netanyahu suspends ban on Palestinians using Israeli buses in West Bank",
+    "summary": "Prime minister suspended a pilot scheme restricting Palestinian workers’ return routes and shared bus travel.",
+    "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4659396%2C00.html",
+    "notes": "Reuters syndication; AP independently corroborates reversal. Original written directive not retrieved.",
+    "language": "English as published",
+    "status": "Publisher or institutional indexed text checked; underlying factual audit pending"
   },
   {
     "event_date": "2015-05-25",
@@ -1378,6 +1404,19 @@
     "status": "Indexed source text/metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E602-004",
+    "event_date": "2015-06-22",
+    "publication_date": "2015-06-22",
+    "source": "OHCHR / UNISPAL",
+    "kind": "Institutional press release",
+    "title": "UN Gaza Inquiry Commission finds credible allegations of war crimes committed in 2014 by both Israel and Palestinian armed groups",
+    "summary": "Commission reported evidence of possible war crimes by Israeli forces and Palestinian armed groups.",
+    "url": "https://www.un.org/unispal/en/document/auto-insert-200346",
+    "notes": "Press release, not full findings or a court judgment.",
+    "language": "English as published",
+    "status": "Publisher or institutional indexed text checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2015-06-23",
     "publication_date": "2015-06-23",
     "source": "Fox News",
@@ -1404,6 +1443,19 @@
     "status": "Indexed source text/metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E602-005",
+    "event_date": "2015-06-24",
+    "publication_date": "2015-06-24",
+    "source": "UN DPPA",
+    "kind": "Official briefing",
+    "title": "24 June 2015, Security Council briefing on the Middle East, including the Palestinian question, Under-Secretary-General Jeffrey Feltman",
+    "summary": "Feltman called for implementation of stated support for two states and addressed movement restrictions and settlement activity.",
+    "url": "https://dppa.un.org/zh/speeches-and-statements/security-council-briefing-on-the-middle-east-including-the-2",
+    "notes": "English text on Chinese-locale archive page; event date in heading.",
+    "language": "English as published",
+    "status": "Publisher or institutional indexed text checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2015-06-25",
     "publication_date": "2015 (annual report; exact publication date unverified)",
     "source": "ICC Prosecutor / UN archive",
@@ -1417,6 +1469,19 @@
     "status": "Published source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E602-006",
+    "event_date": "2015-06-25",
+    "publication_date": "2015-06-25",
+    "source": "Reuters / Ahram Online",
+    "kind": "News article",
+    "title": "Palestinians submit first case material against Israel to Hague court",
+    "summary": "Reuters reported Palestinian submission of information alleging crimes to the ICC prosecutor.",
+    "url": "https://english.ahram.org.eg/NewsContent/2/8/133706/World/Region/Palestinians-submit-first-case-material-against-Is.aspx",
+    "notes": "ICC prosecutor annual report corroborates receipt under article 15; allegations not adjudicated.",
+    "language": "English as published",
+    "status": "Publisher or institutional indexed text checked; underlying factual audit pending"
+  },
+  {
     "id": "I140-016",
     "event_date": "2015-06-26",
     "publication_date": "2015-06-26",
@@ -1428,6 +1493,19 @@
     "notes": "Signature established by joint statement; full treaty text and entry into force not independently checked.",
     "language": "English (publisher text or translation)",
     "status": "Indexed source text/metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E602-007",
+    "event_date": "2015-06-26",
+    "publication_date": "2015-06-26",
+    "source": "Vatican Radio",
+    "kind": "News article / audio lead",
+    "title": "Holy See, State of Palestine sign Comprehensive Agreement",
+    "summary": "Vatican Radio reported the signing of an agreement addressing church activity and religious freedom.",
+    "url": "https://www.archivioradiovaticana.va/storico/2015/06/26/holy_see%2C_state_of_palestine_sign_comprehensive_agreement/en-1154236",
+    "notes": "Original archive timestamp 13:34; radio report linked by publisher, playback unverified.",
+    "language": "English as published",
+    "status": "Publisher or institutional indexed text checked; underlying factual audit pending"
   },
   {
     "id": "I140-017",
