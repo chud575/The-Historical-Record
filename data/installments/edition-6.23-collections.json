@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-641",
+      "title": "Gaza crossings operations status — November 2018",
+      "period": "November 2018",
+      "created": "2018-12-16",
+      "publication_date": "2018-12-21 (OCHA publications index)",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_november_2018.pdf",
+      "classification": "Contemporary thematic access map; both PDF pages visually checked",
+      "summary": "Map distinguishes armistice line from international boundary. Erez 9,451 movements into Israel; Rafah 8,176 movements both ways; Erez open 26 days, Rafah 20. 10,133 incoming truckloads excluding fuel, 241 outgoing. 62% of 2,519 medical applications approved. Does not determine sovereignty or ownership.",
+      "uncertainty": "Indexed extraction incorrectly gives Erez 9,401 in one rendering; visual chart reads 9,451. PDF metadata says March 2017, printed heading says November 2018. Movement counts are not unique people. OCHA index publication date differs from UNISPAL date 16 December.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-1001",
+      "title": "Nikki Haley — General Assembly on Hamas",
+      "date": "2018-12-06",
+      "source": "UN General Assembly press release GA/12101",
+      "url": "https://www.un.org/unispal/document/ga-reiterates-call-for-middle-east-peace-after-failing-to-pass-resolution-condemning-hamas-press-release/",
+      "classification": "Attributed English quotation in official meeting summary",
+      "quote": "The General Assembly has never uttered a word in any resolution about Hamas",
+      "language": "English",
+      "summary": "Haley objected to the two-thirds threshold and alleged asymmetric treatment. This is a claim requiring a resolution corpus audit, not a verified historical total.",
+      "uncertainty": "Official verbatim PDF not fully retrieved; playback not checked."
+    },
+    {
+      "id": "QUOTE-1002",
+      "title": "Riyad Mansour — General Assembly on balance",
+      "date": "2018-12-06",
+      "source": "United Nations official video description",
+      "url": "https://www.youtube.com/watch?v=MFxDPpmQN98",
+      "classification": "Attributed quotation in institutional video description",
+      "quote": "There is an occupier and an occupied people.",
+      "language": "English as catalogued; delivery language not independently verified",
+      "summary": "Mansour opposed the framing of symmetry and emphasized occupation and applicable law; this does not remove obligations of armed groups toward civilians.",
+      "uncertainty": "Full audio, context and transcription not independently checked."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-945",
+      "title": "Remarks at a UN General Assembly Meeting on a U.S. Draft Resolution to Condemn Hamas Terrorism",
+      "date": "2018-12-06",
+      "publication_date": "2018-12-07",
+      "source": "U.S. Department of State official YouTube channel",
+      "url": "https://www.youtube.com/watch?v=ROZkeTpoQck",
+      "classification": "Institutional speech catalogue",
+      "summary": "Nikki Haley presents American position on the draft. Companion official UN edited video and GA/12101 meeting summary document the vote and opposing positions.",
+      "duration": "Not verified",
+      "language": "English per catalogue context",
+      "rights": "Link only; item-level rights unverified",
+      "uncertainty": "No full playback, duration, transcript synchronization or completeness check."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1379",
+      "title": "December 2018 UN Hamas draft: vote thresholds and comparative treatment",
+      "classification": "Document-based procedural analysis; motives not established",
+      "summary": "On 6 December the two-thirds threshold motion passed 75–72 (26 abstentions). Draft A/73/L.42 then received 87–57 (33 abstentions), 60.42% of votes cast for or against, short of 96 required. Ireland-sponsored A/RES/73/89 passed 156–6 (12 abstentions). Bolivia withdrew amendment A/73/L.46. This differs from June 2018’s failed amendment.",
+      "url": "https://www.un.org/unispal/document/ga-reiterates-call-for-middle-east-peace-after-failing-to-pass-resolution-condemning-hamas-press-release/",
+      "support": "https://www.un.org/unispal/en/document/activities-of-hamas-and-other-militant-groups-in-gaza-ga-draft-resolution ; https://digitallibrary.un.org/record/1654874 ; https://digitallibrary.un.org/record/1654454",
+      "counterevidence": "Saudi representative condemned terrorism and called for rocket fire to stop while opposing the draft as diverting attention from occupation and blockade. US argued procedural unfairness. Neither establishes every delegation’s motives.",
+      "uncertainty": "Full resolution corpus, country explanations and consistent comparator analysis still needed."
+    },
+    {
+      "id": "CASE-1380",
+      "title": "November ceasefire and December parliamentary dissolution: chronology versus causation",
+      "classification": "Comparative political analysis",
+      "summary": "Informal ceasefire on 13 November was followed by Lieberman resignation announcement on 14 November; coalition decision on 24 December and final dissolution vote 102–2 on 26 December were distinct events. Ceasefire dispute weakened coalition, but conscription legislation and other political issues also mattered.",
+      "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press2612f.aspx",
+      "support": "https://www.ochaopt.org/content/overview-november-2018 ; https://www.kbzk.com/cnn-europe-mideast-africa/2018/11/14/israeli-defense-minister-resigns-in-protest-over-gaza-ceasefire/ ; https://main.knesset.gov.il/EN/News/PressReleases/Pages/press2412w.aspx",
+      "counterevidence": "https://www.kbzk.com/cnn-europe-mideast-africa/2018/12/24/israel-set-for-early-elections-as-coalition-decides-to-dissolve-knesset/ ; coalition dispute over conscription also reported. Ceasefire is not a permanent settlement.",
+      "uncertainty": "No signed ceasefire text or full Hebrew resignation recording; causal weighting unresolved."
+    }
+  ]
+}
