@@ -1,0 +1,90 @@
+{
+  "edition": "6.32",
+  "period": "May–June 2020",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-650",
+        "title": "CRS comparative maps of proposed West Bank annexation (Figures 1 and 5)",
+        "period": "January–June 2020",
+        "created": "2020-06-29 (report); Reuters figure dated 2020-01-29",
+        "publication_date": "2020-06-29",
+        "source": "Congressional Research Service; New York Times and Reuters graphics reproduced",
+        "url": "https://www.everycrsreport.com/files/2020-06-29_R46433_f379ea01897c3fa876872640040157f0411db773.pdf#page=7",
+        "classification": "Contemporary secondary cartography of proposed borders",
+        "summary": "Figure 1 compares then-current geography with the proposed Palestinian state and Israeli enclaves; Figure 5 shows estimated borders and transport links. Original PDF pages 7 and 19 visually checked. CRS estimated possible annexation up to approximately 30% of West Bank, pending a joint mapping process. Neither figure establishes sovereign title or ownership.",
+        "uncertainty": "Approximate proposal geometry; no final agreed map, GIS or cadastral audit. Figure 5 on PDF page 19. January 2020 concept not enacted.",
+        "rights": "Link only; third-party NYT and Reuters graphics retain separate rights; no republication.",
+        "support": "https://www.everycrsreport.com/files/2020-06-29_R46433_f379ea01897c3fa876872640040157f0411db773.pdf#page=19"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1019",
+        "title": "Mahmoud Abbas — declaration concerning agreements",
+        "date": "2020-05-19",
+        "publication_date": "2020-05-19",
+        "source": "WAFA (English translation); PNN (Arabic report)",
+        "url": "https://english.wafa.ps/page.aspx?id=heMx1Ba117154132029aheMx1B",
+        "classification": "Official attributed English translation; Arabic indirect report corroboration",
+        "quote": "including the security ones",
+        "language": "Arabic speech; English quotation from WAFA",
+        "summary": "Abbas declared the PLO and State of Palestine no longer bound by agreements with Israel and the US, including security commitments. PNN’s Arabic report contains بما فيها الأمنية (including the security ones).",
+        "support": "https://pnn.ps/news/513279",
+        "uncertainty": "Exact Arabic oral delivery and legal effect of declaration not authenticated; audio not checked."
+      },
+      {
+        "id": "QUOTE-1020",
+        "title": "António Guterres — call to abandon annexation",
+        "date": "2020-06-24",
+        "publication_date": "2020-06-24",
+        "source": "United Nations SG/SM/20141",
+        "url": "https://www.un.org/unispal/en/document/briefing-security-council-secretary-general-calls-on-israel-to-renounce-west-bank-annexation-plans-press-release-sg-sm-20141",
+        "classification": "Official published English briefing; not judicial decision",
+        "quote": "I call on the Israeli Government to abandon its annexation plans.",
+        "language": "English published text",
+        "summary": "Secretary-General warned of consequences for negotiations and international law if the plan were implemented.",
+        "uncertainty": "Audio alignment and verbatim meeting record not checked."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-954",
+        "title": "'Expose Everything': Benjamin Netanyahu Speaks As Corruption Trial Begins | NBC News",
+        "date": "2020-05-24",
+        "publication_date": "2020-05-25",
+        "source": "NBC News official YouTube channel",
+        "url": "https://www.youtube.com/watch?v=DEyYZMNQH-4",
+        "classification": "Broadcaster catalogue; not verified complete recording",
+        "summary": "Catalogue describes remarks by Netanyahu on charges; May 24 trial date corroborated by CNN and AP. The catalogue title is not authenticated on-air wording.",
+        "duration": "Unverified",
+        "language": "Audio language and subtitles not verified",
+        "rights": "Link only; rights unverified",
+        "support": "https://www.wral.com/archive/19112451/",
+        "uncertainty": "Playback, completeness, exact duration and transcript not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1397",
+        "title": "Annexation proposals: conditional political authorization versus enacted borders",
+        "classification": "Comparative documentary assessment",
+        "summary": "The coalition arrangement allowed a US-coordinated proposal as early as July 1. CRS reported unsettled mapping and political questions. Advocates cited security and historical claims; opponents argued unilateral annexation violated international law and threatened Palestinian statehood. June 30 AP reported a possible delay. No evidence that this proposed change was implemented in May–June; August 13 suspension is later corroboration.",
+        "url": "https://www.everycrsreport.com/files/2020-06-29_R46433_f379ea01897c3fa876872640040157f0411db773.pdf",
+        "support": "https://www.foxnews.com/world/netanyahu-signals-possible-delay-in-israels-west-bank-annexation-plan",
+        "counterevidence": "https://www.un.org/unispal/en/document/briefing-security-council-secretary-general-calls-on-israel-to-renounce-west-bank-annexation-plans-press-release-sg-sm-20141 ; https://www.un.org/unispal/document/secretary-general-welcomes-joint-statement-suspending-israels-plans-to-annex-west-bank-expresses-hope-for-renewed-talks-towards-two-state-solution-press-release/",
+        "uncertainty": "Exact mapping boundaries and domestic legal instrument not finalized in this period; no determination of private ownership."
+      },
+      {
+        "id": "CASE-1398",
+        "title": "Palestinian suspension of coordination: declaration, implementation and civilian costs",
+        "classification": "Cross-source comparison; policy declaration versus practical consequences",
+        "summary": "Abbas announced disengagement on May 19. Palestinian authorities opposed anticipated annexation; OCHA subsequently documented disruption to medical referrals. The June 2–15 bulletin reports limited exceptional life-saving coordination since May 21 and alternative applications via rights groups. Neither a declaration nor limited remaining channels prove that every bilateral obligation legally ended.",
+        "url": "https://english.wafa.ps/page.aspx?id=heMx1Ba117154132029aheMx1B",
+        "support": "https://www.ochaopt.org/poc/2-15-june-2020",
+        "counterevidence": "https://www.ochaopt.org/content/end-palestinian-authority-coordination-israel-response-annexation-threat-decision-already",
+        "uncertainty": "July 20 assessment is retrospective and clearly dated; case-level permit data, legal consequences and later resumption require separate audit."
+      }
+    ]
+  }
+}
