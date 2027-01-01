@@ -2756,6 +2756,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-11-13",
+    "publication_date": "2018-11-13",
+    "source": "Reuters / Euronews",
+    "kind": "Syndicated news article",
+    "title": "Gaza-Israel frontier calms as enemies warily cease fire",
+    "summary": "Egyptian mediation produced a temporary cessation of hostilities; no signed long-term agreement was reproduced.",
+    "url": "https://www.euronews.com/2018/11/13/israel-gaza-border-ignites-in-most-serious-fighting-since-2014-war",
+    "notes": "Byline and date checked; contemporary syndicated dispatch.",
+    "id": "E623-001",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I154-004",
     "event_date": "2018-11-14",
     "publication_date": "2018-11-14",
@@ -2847,6 +2860,32 @@
     "status": "Catalogue checked; playback unverified"
   },
   {
+    "event_date": "2018-11-14",
+    "publication_date": "2018-11-14",
+    "source": "CNN / KBZK",
+    "kind": "Syndicated news article",
+    "title": "Israeli Defense Minister resigns in protest over Gaza ceasefire",
+    "summary": "Lieberman announced his resignation and criticized the ceasefire as harmful to long-term security.",
+    "url": "https://www.kbzk.com/cnn-europe-mideast-africa/2018/11/14/israeli-defense-minister-resigns-in-protest-over-gaza-ceasefire/",
+    "notes": "CNN News byline; URL date and article context; not original CNN page.",
+    "id": "E623-002",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-11-14",
+    "publication_date": "2018-11-14",
+    "source": "Fox News",
+    "kind": "Broadcaster video catalogue",
+    "title": "Israeli defense minister resigns over Gaza cease-fire deal",
+    "summary": "Trey Yingst report on the resignation; catalogue duration 1:23.",
+    "url": "https://www.foxnews.com/video/5966944648001",
+    "notes": "Catalogue only, no playback; not verified on-air wording.",
+    "id": "E623-003",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I154-010",
     "event_date": "2018-11-19",
     "publication_date": "2018-11-19",
@@ -2886,6 +2925,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-11-23",
+    "publication_date": "2018-11-23",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Protection of Civilians Report | 6 - 19 November 2018",
+    "summary": "Reports the November escalation and informal ceasefire supported by Egypt and the UN; describes damage to civilian homes.",
+    "url": "https://www.ochaopt.org/content/protection-civilians-report-6-19-november-2018",
+    "notes": "Publication date used; reporting interval 6–19 November.",
+    "id": "E623-004",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I154-012",
     "event_date": "2018-11-29",
     "publication_date": "2018-11-29",
@@ -2910,6 +2962,19 @@
     "notes": "Official meeting summary GA/12096; distinct from December 6 votes.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2018-12-04",
+    "publication_date": "2018-12-04",
+    "source": "United Nations",
+    "kind": "Draft amendment catalogue",
+    "title": "Activities of Hamas and other militant groups in Gaza : amendment to draft resolution A/73/L.42",
+    "summary": "Bolivia submitted amendment A/73/L.46 and subsequently withdrew it on 6 December.",
+    "url": "https://digitallibrary.un.org/record/1654454",
+    "notes": "Official catalogue; amendment withdrawn, not rejected by vote.",
+    "id": "E623-005",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I154-013",
@@ -2964,6 +3029,45 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-12-06",
+    "publication_date": "2018-12-06",
+    "source": "United Nations",
+    "kind": "Official voting record",
+    "title": "Comprehensive, just and lasting peace in the Middle East : resolution / adopted by the General Assembly",
+    "summary": "Resolution 73/89 adopted 156–6 with 12 abstentions and 19 non-voting.",
+    "url": "https://digitallibrary.un.org/record/1654874",
+    "notes": "Vote date verified; separate resolution from failed Hamas draft.",
+    "id": "E623-006",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-12-06",
+    "publication_date": "2018-12-07",
+    "source": "United Nations",
+    "kind": "Institutional video catalogue",
+    "title": "US resolution to condemn activities of Hamas voted down in General Assembly",
+    "summary": "Official video description documents the failed draft and competing statements by delegates.",
+    "url": "https://www.youtube.com/watch?v=MFxDPpmQN98",
+    "notes": "Event 6 December; upload 7 December. Edited recording; full playback and duration not verified.",
+    "id": "E623-007",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-12-06",
+    "publication_date": "2018-12-07",
+    "source": "U.S. Department of State",
+    "kind": "Institutional video catalogue",
+    "title": "Remarks at a UN General Assembly Meeting on a U.S. Draft Resolution to Condemn Hamas Terrorism",
+    "summary": "Official catalogue identifies Nikki Haley addressing the Assembly on 6 December.",
+    "url": "https://www.youtube.com/watch?v=ROZkeTpoQck",
+    "notes": "Upload 7 December; duration, completeness and playback unverified.",
+    "id": "E623-008",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I154-015",
     "event_date": "2018-12-08",
     "publication_date": "2018-12-08",
@@ -3016,6 +3120,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-12-14",
+    "publication_date": "2018-12-14",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Overview | November 2018",
+    "summary": "Reports relative calm after the informal ceasefire and temporary improvement in electricity supply from Qatari-funded fuel.",
+    "url": "https://www.ochaopt.org/content/overview-november-2018",
+    "notes": "Retrospective monthly report; not a contemporaneous dispatch for individual events.",
+    "id": "E623-009",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I154-016",
     "event_date": "2018-12-16",
     "publication_date": "2018-12-16",
@@ -3053,6 +3170,45 @@
     "notes": "Announcement, not election outcome.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2018-12-24",
+    "publication_date": "2018-12-24",
+    "source": "Knesset",
+    "kind": "Official parliamentary press release",
+    "title": "PM Netanyahu announces: “Coalition parties decided to disperse the Knesset, hold elections in early April”",
+    "summary": "Coalition leaders announced agreement to pursue early elections; legislation still required.",
+    "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press2412w.aspx",
+    "notes": "Announcement not final dissolution vote.",
+    "id": "E623-010",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-12-24",
+    "publication_date": "2018-12-24",
+    "source": "CNN / KBZK",
+    "kind": "Syndicated news article",
+    "title": "Israel set for early elections as Netanyahu’s coalition dissolves Knesset",
+    "summary": "CNN reported the coalition decision and dispute over military conscription; actual final vote occurred two days later.",
+    "url": "https://www.kbzk.com/cnn-europe-mideast-africa/2018/12/24/israel-set-for-early-elections-as-coalition-decides-to-dissolve-knesset/",
+    "notes": "CNN News byline; URL date; headline does not establish legal dissolution on December 24.",
+    "id": "E623-012",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-12-26",
+    "publication_date": "2018-12-26",
+    "source": "Knesset",
+    "kind": "Official parliamentary press release",
+    "title": "Bill for the dissolution of the 20th Knesset passes final vote; early elections set for April 9",
+    "summary": "Final reading passed 102–2; election date set for 9 April 2019.",
+    "url": "https://main.knesset.gov.il/EN/News/PressReleases/pages/press2612f.aspx",
+    "notes": "Official final vote; distinct from announcement on December 24.",
+    "id": "E623-011",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I385-013",
