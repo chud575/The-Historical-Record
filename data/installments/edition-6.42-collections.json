@@ -1,0 +1,87 @@
+{
+  "edition": "6.42",
+  "period": "January–February 2022",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-660",
+        "title": "Summary of Humanitarian Needs — 2022 planning cycle, page 4",
+        "period": "2022 humanitarian planning",
+        "created": "Exact map creation date unverified",
+        "publication_date": "2021-12-16",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/HNO_2022.pdf#page=4",
+        "classification": "Contemporary thematic humanitarian map; original PDF page visually checked",
+        "summary": "Estimated 1.32 million people in need in Gaza and 0.75 million in the West Bank; total rounded to 2.1 million. Map depicts humanitarian needs, not adjudicated sovereignty or private land ownership.",
+        "uncertainty": "Running header says 2021 while cover and catalogue say 2022; general disclaimer says September 2020 despite 2022 projection and 2021 survey methodology. Do not equate reference dates or infer a decline in need from changed methodology. GIS audit pending.",
+        "rights": "Link only; reproduction rights unverified"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1039",
+        "title": "IDF commanders’ investigation — Omar Assad",
+        "date": "2022-01-31",
+        "source": "Israel Defense Forces",
+        "url": "https://www.idf.il/en/articles/2022/summary-of-the-idf-commanders-investigation-regarding-the-death-of-mr-omar-al-majed-assad-in-the-village-of-jiljilya/",
+        "classification": "Official English written investigation summary",
+        "quote": "a moral failure and poor decision-making on the part of the soldiers",
+        "language": "English published version; Hebrew original unverified",
+        "summary": "Military inquiry acknowledges failures; criminal investigation was ongoing at publication.",
+        "uncertainty": "Full inquiry, autopsy, witness testimony and criminal findings not audited."
+      },
+      {
+        "id": "QUOTE-1040",
+        "title": "Palestinian Central Council — conditional suspension of recognition",
+        "date": "2022-02-09",
+        "source": "WAFA Arabic report",
+        "url": "https://wafa.ps/Pages/Details/41150",
+        "classification": "Arabic contemporary report quoting institutional position; not signed resolution",
+        "quote": "أكد المجلس المركزي تعليق الاعتراف بدولة إسرائيل لحين اعترافها بدولة فلسطين",
+        "language": "Arabic; English translation: The Central Council affirmed suspension of recognition of the State of Israel until it recognizes the State of Palestine.",
+        "summary": "The remainder specifies June 4, 1967 borders, East Jerusalem as capital and cessation of settlement activity.",
+        "uncertainty": "Actual implementation, signed original and oral proceedings not verified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-964",
+        "title": "Special Coordinator Wennesland Briefs Security Council – Verbatim Record (S/PV.8973)",
+        "date": "2022-02-23",
+        "publication_date": "2022-02-23 (catalogue; webcast upload date not established)",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/document/special-coordinator-wennesland-briefs-security-council-verbatim-record-s-pv-8973/",
+        "classification": "Institutional webcast and verbatim-record catalogue",
+        "summary": "Meeting on the Middle East including the Palestinian question; official briefing text is separately available from UNSCO.",
+        "language": "Catalogue English; audio languages unverified",
+        "duration": "Unverified",
+        "rights": "Link only; rights unverified",
+        "uncertainty": "Embedded player and full playback not tested; completeness and transcript alignment unknown."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1417",
+        "title": "Amnesty apartheid allegations versus institutional and citizenship counterevidence",
+        "date": "2022-02-01",
+        "classification": "Competing legal and political arguments; no judicial verdict",
+        "url": "https://www.amnesty.org/en/documents/mde15/5141/2022/en/",
+        "summary": "Amnesty alleges systematic domination through land, residency, movement and other policies. Israeli officials reject the characterization. Kabub’s permanent Supreme Court appointment establishes participation by an Arab Muslim citizen in a senior institution, but does not disprove differentiated treatment in other contexts. Evaluate specific acts, intent, legal regimes and territories independently.",
+        "support": "https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians-a-cruel-system-of-domination-and-a-crime-against-humanity/",
+        "counterevidence": "https://toronto.citynews.ca/2022/01/31/israel-calls-on-amnesty-not-to-release-apartheid-report/ ; https://www.jpost.com/israel-news/article-698154",
+        "uncertainty": "Full report and legal elements, laws, case-specific evidence and government rebuttal require deeper audit."
+      },
+      {
+        "id": "CASE-1418",
+        "title": "Negev forestry and Bedouin land claims: administration versus private title",
+        "date": "2022-01-12",
+        "classification": "Contemporary competing claims; title not adjudicated here",
+        "url": "https://toronto.citynews.ca/2022/01/12/israel-faces-crisis-over-tree-planting-protests-in-negev/",
+        "summary": "Bedouin protesters alleged encroachment on disputed land; authorities treated land as state land and defended planned communities and service provision. Distinguish land title, customary use, planning recognition, and whether state actions are discriminatory. This dispute inside Israel is not the same legal setting as West Bank military occupation.",
+        "support": "https://abc17news.com/news/ap-national-news/2022/01/13/police-disperse-bedouin-protesters-in-southern-israel/",
+        "counterevidence": "https://www.jpost.com/breaking-news/article-692433",
+        "uncertainty": "Original forestry plans, cadastral records, court judgments and Bedouin testimony not independently audited."
+      }
+    ]
+  }
+}
