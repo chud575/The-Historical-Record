@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-642",
+      "title": "Gaza crossings’ operations status — January 2019",
+      "period": "January 2019",
+      "created": "2019-02-14",
+      "publication_date": "2019-02-26",
+      "source": "UN OCHA / UNISPAL",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_january_2019.pdf",
+      "classification": "Contemporary thematic access map; indexed text only",
+      "summary": "OCHA reports 13,645 Erez movements into Israel and 5,715 Rafah movements in both directions. Rafah exits restricted Jan 7–28 after PA personnel withdrew. The legend distinguishes armistice line from international boundary; access arrangements do not establish sovereignty or ownership.",
+      "uncertainty": "Both screenshot attempts failed. PDF internal title says March 2017, extracted heading January 2019. Counts are movements, not persons; underlying statistics not independently reconciled.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-1003",
+      "title": "António Guterres — G77 handover",
+      "date": "2019-01-15",
+      "source": "UN Department of Public Information",
+      "url": "https://www.un.org/unispal/document/secretary-generals-remarks-at-handover-ceremony-of-the-chairmanship-of-the-group-of-77-excerpts/",
+      "classification": "Official English-language press statement excerpt",
+      "quote": "I congratulate the State of Palestine as it assumes the Presidency of the Group of 77 and China for 2019.",
+      "language": "English; official publication; audio not checked",
+      "summary": "Recognition of group chairmanship, not admission to UN membership.",
+      "uncertainty": "Indexed text retrieved; direct opening failed; not a verbatim meeting record."
+    },
+    {
+      "id": "QUOTE-1004",
+      "title": "Palestinian Cabinet — resignation statement",
+      "date": "2019-01-29",
+      "source": "Reuters / Arabi21",
+      "url": "https://arabi21.com/story/1155804/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%AA%D9%87%D8%A7-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D9%84%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B9%D8%A8%D8%A7%D8%B3",
+      "classification": "Attributed Arabic statement excerpt in secondary news report",
+      "quote": "الحكومة تضع استقالتها تحت تصرف سيادة الرئيس",
+      "language": "Arabic; researcher translation: The government places its resignation at the disposal of the President.",
+      "summary": "Cabinet resignation with caretaker continuity; WAFA English account corroborates the action.",
+      "uncertainty": "Original signed Arabic cabinet statement not independently recovered."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-946",
+      "title": "UN Chief on the Handover of the Group of 77 Chairmanship to Palestine",
+      "date": "2019-01-15",
+      "publication_date": "2019-01-15",
+      "source": "United Nations official YouTube channel",
+      "url": "https://www.youtube.com/watch?v=xdZMQR8TnnU",
+      "classification": "Institutional speech catalogue",
+      "summary": "Guterres remarks at formal transfer of group chairmanship; corresponding statement and agenda are available in UN archive.",
+      "duration": "Unverified",
+      "language": "English per catalogue",
+      "rights": "Link only; item-level rights unverified",
+      "uncertainty": "Full playback, duration, transcript synchronization and completeness not checked."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1381",
+      "title": "USAID cessation and Palestinian tax revenue deductions: separate funding mechanisms",
+      "classification": "Comparative fiscal and legal analysis",
+      "summary": "GAO documents the Jan 31 cessation of ESF program implementation and subsequent closure of 27 projects; the PA declined assistance linked to US jurisdiction. The Feb 17 Israeli deduction concerned taxes collected on the PA’s behalf, not US aid. GAO identified subaward oversight deficiencies but these do not establish that funds went to Hamas.",
+      "url": "https://www.gao.gov/products/gao-21-332",
+      "support": "https://www.euronews.com/2019/02/17/israel-to-deduct-138-million-from-palestinian-funds-over-prisoner-stipends ; https://www.govinfo.gov/content/pkg/PLAW-115publ253/html/PLAW-115publ253.htm",
+      "counterevidence": "GAO found prime-award compliance, but inconsistent subaward compliance; PA characterized stipends as welfare; Israel argues they incentivize attacks.",
+      "uncertainty": "Individual transaction tracing and original PA payment regulations not checked; exact tax deduction calculation and currency conversion require audit."
+    },
+    {
+      "id": "CASE-1382",
+      "title": "Gaza inquiry: reasonable grounds versus final criminal judgment",
+      "classification": "Comparative legal evidence assessment",
+      "summary": "Feb 28 commission reported reasonable grounds for violations potentially constituting war crimes or crimes against humanity; Israel rejected the findings and cited security threats. The inquiry also criticized Hamas for failing to prevent harmful acts. General security concerns do not establish lawfulness of individual uses of force; inquiry is not a criminal conviction.",
+      "url": "https://www.un.org/unispal/en/document/un-independent-commission-of-inquiry-on-protests-in-gaza-presents-its-findings-press-release",
+      "support": "https://www.wral.com/archive/18224752/ ; A/HRC/40/74 (already in archive)",
+      "counterevidence": "https://www.euronews.com/2019/02/28/israel-rejects-un-report-on-gaza-deaths-as-theatre-of-the-absurd ; May 2018 Israeli Supreme Court proceedings in earlier edition.",
+      "uncertainty": "Individual evidence and March 18 detailed report not re-audited; direct UN press release opening failed, indexed text recovered."
+    }
+  ]
+}
