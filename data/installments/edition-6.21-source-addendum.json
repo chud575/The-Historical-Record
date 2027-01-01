@@ -1,0 +1,28 @@
+{
+  "edition": "6.21",
+  "source_audit_addendum": [
+    {
+      "id": "CASE-1375",
+      "source": "Knesset Hebrew consolidated Basic Law",
+      "url": "https://m.knesset.gov.il/Activity/Legislation/Documents/yesod18.pdf",
+      "verification": "Both PDF pages visually inspected. Compilation marked updated 13 May 2020; footnote records publication 26 July 2018, p. 898. Final plenary vote 19 July 2018 established by contemporaneous Knesset press release.",
+      "findings": [
+        "Section 1(c) restricts national self-determination in Israel to the Jewish people.",
+        "Section 4(a–b) establishes Hebrew as the state language and Arabic as having special status; section 4(c) preserves the practical status Arabic had before the Basic Law took effect.",
+        "Section 7 treats development of Jewish settlement as a national value and directs its promotion.",
+        "No express equality clause or express cancellation of citizenship or voting rights appears in the two-page text."
+      ],
+      "limitations": "This is a later official consolidated copy, not the physical signed original or complete legislative debate. Original 2021 court judgment not visually audited; Library of Congress indexed analysis recovered."
+    },
+    {
+      "source": "JPPI 2018 assessment",
+      "url": "https://jppi.org.il/en/aa2018/s/3.4.1/",
+      "verification": "Reports enactment July 17, contrary to official Knesset July 19 final vote. Preserve as a date discrepancy, not silently correct the publisher."
+    },
+    {
+      "source": "NBC News syndicated lead",
+      "url": "https://www.euronews.com/2018/09/01/weary-palestinians-u-s-decision-end-refugee-funding-just-latest-n905696",
+      "verification": "NBC byline and September 1 publication; reserve for next chronological installment."
+    }
+  ]
+}
