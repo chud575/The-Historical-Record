@@ -3055,6 +3055,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E641-001",
+    "event_date": "2021-11-15",
+    "publication_date": "2021-11-15",
+    "source": "UK Parliament",
+    "kind": "Written parliamentary answer",
+    "title": "Hamas: written question 71290",
+    "summary": "The November 15 answer describes the earlier military-wing designation and the UK policy of no contact with the entire organization.",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2021-11-08/71290",
+    "notes": "Written answer dated November 15; question tabled November 8.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I403-002",
     "event_date": "2021-11-19",
     "publication_date": "2021-11-19",
@@ -3079,6 +3092,19 @@
     "notes": "Syndicated Reuters; verify effective date against legislation.",
     "language": "English",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E641-002",
+    "event_date": "2021-11-21",
+    "publication_date": "2021-11-21",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli immigrant killed by Hamas gunman in Jerusalem; group hails 'heroic operation'",
+    "summary": "Fox reported the killing of Israeli civilian Eliyahu Kay and Hamas membership attribution; whether the attack was ordered by the group was not established in the report.",
+    "url": "https://www.foxnews.com/world/israel-jerusalem-shooting-hamas-gunman-immigrant",
+    "notes": "Publisher page and date checked. Headline records attributed extremist rhetoric, not endorsement.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I403-004",
@@ -3133,6 +3159,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "E641-003",
+    "event_date": "2021-11-26",
+    "publication_date": "2021-11-26",
+    "source": "UK Home Office",
+    "kind": "Official announcement",
+    "title": "Islamist terrorist group Hamas banned in the UK",
+    "summary": "Full proscription took effect after parliamentary approval. Earlier military-wing designation dated to 2001.",
+    "url": "https://www.gov.uk/government/news/islamist-terrorist-group-hamas-banned-in-the-uk",
+    "notes": "Separate from November 19 proposal and November 25 making of the order.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I403-008",
     "event_date": "2021-11-28",
     "publication_date": "2022-02-01",
@@ -3170,6 +3209,19 @@
     "notes": "Attributed CEC data; not final results.",
     "language": "English",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E641-004",
+    "event_date": "2021-12-11",
+    "publication_date": "2021-12-11",
+    "source": "Al Jazeera",
+    "kind": "News article",
+    "title": "Divisions as Palestinians in occupied West Bank cast local votes",
+    "summary": "Contemporary reporting describes rural municipal voting, boycott by Hamas and areas without contested ballots.",
+    "url": "https://www.aljazeera.com/news/2021/12/11/divisions-as-palestinians-in-occupied-west-bank-cast-local-votes",
+    "notes": "Early report says 154 voting localities; final CEC certification says 153. Preserve dated discrepancy.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I403-010",
@@ -3211,6 +3263,32 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "E641-005",
+    "event_date": "2021-12-21",
+    "publication_date": "2021-12-21",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East, Reporting on UNSCR 2334 (As Delivered by UN Special Coordinator Wennesland)",
+    "summary": "Wennesland described deteriorating security, settlement advancement, evictions, violence and Palestinian fiscal pressures.",
+    "url": "https://unsco.unmissions.org/en/node/14252",
+    "notes": "Indexed official text retrieved; direct opening failed. Written report covers September 29–December 9.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E641-006",
+    "event_date": "2021-12-21",
+    "publication_date": "2021-12-21",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "Lebanon, Middle East, Libya & other topics - Daily Press Briefing (21 December 2021)",
+    "summary": "UN daily press briefing catalogue includes a summary of Wennesland’s Security Council remarks.",
+    "url": "https://www.youtube.com/watch?v=xHd_xm4tofg",
+    "notes": "This is a press briefing, not the complete Security Council meeting. Playback not audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I403-013",
     "event_date": "2021-12-25",
     "publication_date": "2021-12-25",
@@ -3235,6 +3313,19 @@
     "notes": "English version says March 2021 for second phase; December 23 calendar gives March 2022. Arabic final version says next March.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E641-007",
+    "event_date": "2021-12-26",
+    "publication_date": "2021-12-26",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official Arabic statement",
+    "title": "اعتماد النتائج النهائية للمرحلة الأولى من الانتخابات المحلية 2021",
+    "summary": "Final first-phase results: 153 localities held polling, 162 had uncontested lists and 61 did not hold elections.",
+    "url": "https://www.elections.ps/Default.aspx?ArtMID=8994&ArticleID=2919&TabId=1069",
+    "notes": "Original Arabic source clarifies next phase is March 26, 2022; English notice incorrectly prints 2021.",
+    "language": "Arabic",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I167-015",
@@ -3263,6 +3354,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E641-008",
+    "event_date": "2021-12-28",
+    "publication_date": "2021-12-29",
+    "source": "Reuters / SBS News",
+    "kind": "Syndicated article",
+    "title": "Palestinian president makes rare visit to Israel for talks with defence minister",
+    "summary": "Abbas and Gantz met to discuss economic and security issues; contemporary reporting distinguishes these contacts from resumed final-status negotiations.",
+    "url": "https://www.sbs.com.au/news/article/palestinian-president-makes-rare-visit-to-israel-for-talks-with-defence-minister/d128rkm5e",
+    "notes": "Event December 28; publication December 29. Syndication, not original Reuters page.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I167-016",
     "event_date": "2021-12-29",
     "publication_date": "2021-12-29",
@@ -3287,6 +3391,19 @@
     "notes": "Publication date index for reporting; meeting already indexed in I167-015.",
     "language": "English",
     "status": "Publisher or institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E641-009",
+    "event_date": "2021-12-29",
+    "publication_date": "2021-12-29",
+    "source": "The Times of Israel",
+    "kind": "News article",
+    "title": "Gantz announces series of gestures to Palestinians after meeting Abbas",
+    "summary": "Reported announced measures included NIS 100 million and status regularization for 9,500 Palestinians and foreign nationals.",
+    "url": "https://www.timesofisrael.com/after-gantz-abbas-meeting-israel-to-loan-nis-100-million-to-pa/amp/",
+    "notes": "Announced measures, not independent evidence of transfers or completed registrations.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I403-015",
