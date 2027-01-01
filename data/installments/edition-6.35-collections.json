@@ -1,0 +1,84 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-653",
+      "title": "December 2020 Gaza access map — verification and statistical comparison",
+      "period": "December 2020",
+      "publication_date": "2021-01-22",
+      "created": "Exact creation date unverified",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_snapshot_december_2020.pdf",
+      "classification": "Contemporary thematic access map; subsequent publication",
+      "summary": "Page 1 visually checked: armistice/international boundary markings, crossings and maritime access restrictions. Indexed page 2 gives Erez exits 1,038 in November and 1,525 in December; 930 medical applications in December, 71% approved; publisher HTML gives 9,020 Kerem Shalom and 750 Rafah incoming truckloads. Movements are not unique people or sovereign title.",
+      "support": "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+      "uncertainty": "Page 2 screenshot failed; page 3 not visually audited. July incident count shown as 48 in this chart versus 50 in edition 6.34; potential revision or prior transcription issue, not resolved.",
+      "rights": "Link only; item rights unverified"
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-1025",
+      "title": "Hussein al-Sheikh — restoration of coordination",
+      "date": "2020-11-17",
+      "publication_date": "2020-11-17",
+      "source": "Reuters / Daily Sabah",
+      "url": "https://www.dailysabah.com/world/mid-east/palestine-to-resume-coordination-with-israel-over-west-bank",
+      "classification": "Attributed translated statement, syndicated reporting",
+      "quote": "the relationship with Israel will return to how it was",
+      "language": "English translation; original Arabic post not retrieved",
+      "summary": "Refers to civil and security coordination; minister cited assurances on prior agreements.",
+      "uncertainty": "Original message and Israeli correspondence not authenticated."
+    },
+    {
+      "id": "QUOTE-1026",
+      "title": "Yariv Levin — dissolution of the 23rd Knesset",
+      "date": "2020-12-23",
+      "publication_date": "2020-12-23",
+      "source": "Knesset",
+      "url": "https://m.knesset.gov.il/en/news/pressreleases/pages/press231220v.aspx",
+      "classification": "Official English rendering of parliamentary remarks",
+      "quote": "since the state budget for 2020 has not been passed, I hereby declare the dissolution of the 23rd Knesset.",
+      "language": "English institutional rendering; original Hebrew not aligned",
+      "summary": "Parliamentary dissolution due to budget deadline, not a vote of no confidence.",
+      "uncertainty": "Original audio and Hebrew transcription not checked."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-957",
+      "title": "Israeli PM Benjamin Netanyahu Receives Pfizer Vaccine | NBC News",
+      "date": "2020-12-19",
+      "publication_date": "2020-12-19",
+      "source": "NBC News verified channel",
+      "url": "https://www.youtube.com/watch?v=QUmaw2kERdg",
+      "classification": "Broadcaster video catalogue",
+      "summary": "Televised vaccination, described by NBC as first Israeli recipient. No claim about all residents of occupied territory.",
+      "duration": "Unverified",
+      "language": "Audio not checked",
+      "uncertainty": "Playback, completeness, duration and original wording unverified.",
+      "rights": "Link only; reproduction rights unverified"
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1403",
+      "title": "Morocco normalization and Western Sahara — recognition versus self-determination",
+      "classification": "Primary documents and competing diplomatic positions",
+      "summary": "US proclamation signed Dec 4 and announced Dec 10 recognized Moroccan sovereignty; Dec 22 trilateral declaration signed and effective in Rabat. UNGA 75/106 adopted Dec 10 reiterated self-determination. US recognition is not the same as a universally agreed boundary; bilateral normalization does not settle Palestinian statehood. Apply the distinction consistently to territorial disputes without assuming legal equivalence.",
+      "url": "https://2021-2025.state.gov/20-1222",
+      "support": "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm ; https://digitallibrary.un.org/record/3895872",
+      "counterevidence": "https://www.wral.com/archive/19423312/",
+      "uncertainty": "Full annex review, domestic implementation, and separate Western Sahara legal history remain outstanding."
+    },
+    {
+      "id": "CASE-1404",
+      "title": "Restored coordination and Palestinian medical access",
+      "classification": "Contemporary reporting and subsequent humanitarian indicators",
+      "summary": "PA announced restoration Nov 17. OCHA November snapshot says interim UN medical-exit facilitation ended; December report attributes increase in medical applications to restored PA coordination. Erez exits rose but remained far below pre-pandemic levels, and Rafah was closed to ordinary passenger travel. Coordination does not establish unrestricted access or settle competing legal duties for vaccination.",
+      "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-november-2020",
+      "support": "https://www.arabnews.com/middle-east/palestinian-authority-to-resume-coordination-with-israel-1764466 ; https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+      "counterevidence": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-25",
+      "uncertainty": "Individual case records, vaccine allocation law and causal attribution beyond reported observations require further audit."
+    }
+  ]
+}
