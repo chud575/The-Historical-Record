@@ -1,0 +1,85 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-658",
+      "title": "Occupied West Bank: Increasing Fragmentation — Humanitarian Needs Overview 2021",
+      "period": "2021 planning cycle; data generally as of end September 2020",
+      "created": "Exact map creation date unverified",
+      "publication_date": "2020-12 (report cover)",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/hno_2021.pdf#page=8",
+      "classification": "Contemporary thematic administrative and humanitarian cartography; page 8 visually checked",
+      "summary": "Legend depicts Areas A, B and C, settlement municipal boundaries, firing zones, barrier, East Jerusalem and Hebron H2. Area A ~18%, B ~22%, C over 60%; map categories can overlap and are not cadastral or sovereign borders.",
+      "uncertainty": "Report generally uses end-September 2020 data. Exact GIS layers and ownership records not audited; publisher legal characterizations attributed.",
+      "rights": "Link only; reproduction rights unverified"
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-1035",
+      "title": "Mahmoud Abbas — recognition and one-year deadline",
+      "date": "2021-09-24",
+      "publication_date": "2021-09-24",
+      "source": "WAFA Arabic text; UN English catalogue",
+      "url": "https://www.wafa.ps/news/2021/9/24/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+      "classification": "Attributed Arabic published speech text; English interpretation corroborated",
+      "quote": "أمامَ سلطاتِ الاحتلالِ عامٌ واحدٌ لتنسحبَ من الأراضيِ الفلسطينيةِ المحتلةِ منذُ العام 1967",
+      "language": "Arabic; archive translation: The occupying authorities have one year to withdraw from Palestinian territories occupied since 1967.",
+      "summary": "Conditional demand; not an immediate rescission of recognition.",
+      "uncertainty": "Original audio alignment not checked."
+    },
+    {
+      "id": "QUOTE-1036",
+      "title": "Naftali Bennett — historical homeland claim",
+      "date": "2021-09-27",
+      "publication_date": "2021-09-27 (meeting date)",
+      "source": "UN General Assembly official record A/76/PV.16",
+      "url": "https://documents.un.org/access.nsf/get?DS=A%2F76%2FPV.16&Lang=E&OpenAgent=",
+      "classification": "Official English meeting transcript; indexed text checked",
+      "quote": "We are an ancient nation of people who have returned to our ancient homeland",
+      "language": "English",
+      "summary": "Bennett invokes Jewish historical continuity; statement itself does not adjudicate Palestinian indigeneity or modern title.",
+      "uncertainty": "PDF page screenshot failed; audio alignment outstanding."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-962",
+      "title": "Israel arrests 4 Palestinians who escaped prison",
+      "date": "2021-09-11",
+      "publication_date": "2021-09-16",
+      "source": "AP Archive verified channel",
+      "url": "https://www.youtube.com/watch?v=8yWOyPx8ZLc",
+      "classification": "Broadcaster catalogue; description dated Sept 12 describes Saturday court appearance",
+      "summary": "Catalogue reports appearance of four recaptured prisoners and defense lawyer comments; not a full hearing record. UN Abbas and Bennett addresses separately retained at AV-211/212.",
+      "duration": "Unverified",
+      "language": "Unverified original audio",
+      "rights": "AP licensing indicated; link only",
+      "uncertainty": "Playback, completeness, date of each shot and transcript not authenticated."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1413",
+      "title": "Six Palestinian civil society groups: designation versus proof of underlying conduct",
+      "date": "2021-10-22",
+      "classification": "Administrative action, competing claims and later diplomatic assessment",
+      "url": "https://keyt.com/news/national-world/cnn-europe-mideast-africa/2021/10/22/israel-labels-six-palestinian-civil-society-groups-terrorist-setting-challenge-for-international-donors/",
+      "summary": "Israel alleged six groups were linked to the PFLP. Organizations and rights groups disputed the allegations. The domestic designation is distinct from a criminal conviction or designation by other jurisdictions. Nine European ministries on July 12 2022 reported receiving no substantial information justifying a funding-policy change; that does not prove every allegation false.",
+      "support": "https://www.timesofisrael.com/gantz-declares-six-palestinian-human-rights-groups-terrorist-organizations/amp/",
+      "counterevidence": "https://diplomatie.belgium.be/en/joint-statement-spokespersons-foreign-ministries-belgium-denmark-france-germany-ireland-italy",
+      "uncertainty": "Original signed designation orders, classified dossier, audited money trails and subsequent judicial outcomes need review. Amnesty dates order Oct 19; public announcement Oct 22."
+    },
+    {
+      "id": "CASE-1414",
+      "title": "Settlement expansion: proposed units, tenders, approvals and completed construction",
+      "date": "2021-10-27",
+      "classification": "Contemporary Reuters and Fox reporting; planning stages distinguished",
+      "url": "https://www.ynetnews.com/article/hy2irau8k",
+      "summary": "Reuters cites 1,344 preliminary and 1,800 final approvals, distinct from roughly 1,300 tenders previously announced. Do not equate housing units with separate settlements or infer completed construction. US criticized expansion; Israeli officials frame planning as housing provision. The legal status of settlements, title and final borders are separate inquiries.",
+      "support": "https://www.foxnews.com/politics/biden-admin-israeli-settlement-expansion-west-bank",
+      "counterevidence": "https://abc17news.com/news/ap-national-news/2021/10/15/israel-quietly-advances-settlements-with-little-us-pushback/",
+      "uncertainty": "Official planning minutes, overlap of tender/approval lists, construction starts, ownership parcels, and subsequent completion require verification."
+    }
+  ]
+}
