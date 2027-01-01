@@ -2236,6 +2236,32 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-09-01",
+    "publication_date": "2018-09-01",
+    "source": "NBC News / Euronews",
+    "kind": "Syndicated news article",
+    "title": "U.S. decision to end refugee funding just latest setback for weary Palestinians",
+    "summary": "NBC interviews Palestinian residents about the effects of ending US UNRWA contributions.",
+    "url": "https://www.euronews.com/2018/09/01/weary-palestinians-u-s-decision-end-refugee-funding-just-latest-n905696",
+    "notes": "Byline explicitly credits NBC News; residents’ expectations are testimony, not proof of future closures.",
+    "id": "E622-001",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-09-01",
+    "publication_date": "2018-09-01",
+    "source": "Reuters / Euronews",
+    "kind": "Syndicated news article",
+    "title": "Germany to boost funds for Palestinians after U.S. cut",
+    "summary": "Germany pledged additional UNRWA funding; the exact new amount was not stated.",
+    "url": "https://www.euronews.com/2018/09/01/germany-to-boost-funds-for-palestinians-after-us-cut",
+    "notes": "Pledge is distinct from disbursement.",
+    "id": "E622-002",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I384-002",
     "event_date": "2018-09-05",
     "publication_date": "2018-09-05",
@@ -2366,6 +2392,58 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-09-26",
+    "publication_date": "2018-09-26",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Trump backs two-state solution for Israeli-Palestinian conflict",
+    "summary": "Trump expressed a preference for two states in remarks alongside Netanyahu.",
+    "url": "https://abcnews.com/Politics/trump-backs-state-solution-israeli-palestinian-conflict/story?id=58095712",
+    "notes": "Not a signed agreement or a defined territorial offer.",
+    "id": "E622-003",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-09-26",
+    "publication_date": "2018-09-26",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "President Donald Trump Says He Supports An Israel, Palestine 'Two-State Solution' | NBC News",
+    "summary": "Official NBC channel lists a clip of Trump discussing the peace process.",
+    "url": "https://www.youtube.com/watch?v=HKMO7MeBkHg",
+    "notes": "Catalogue title, not authenticated on-air headline; playback not checked.",
+    "id": "E622-004",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-09-26",
+    "publication_date": "2018-09-27",
+    "source": "Reuters / Euronews",
+    "kind": "Syndicated news article",
+    "title": "Egypt’s Sisi urges peace talks restart at meeting with Israel’s Netanyahu",
+    "summary": "Egyptian president called for resumed negotiations, according to his office.",
+    "url": "https://www.euronews.com/2018/09/27/israels-netanyahu-meets-egypts-sisi-in-new-york",
+    "notes": "Meeting held Wednesday; report published Thursday.",
+    "id": "E622-005",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-09-26",
+    "publication_date": "2018-09-26",
+    "source": "White House / American Presidency Project",
+    "kind": "Official transcript reproduction",
+    "title": "Remarks Prior to a Meeting With Prime Minister Benjamin Netanyahu of Israel and an Exchange With Reporters in New York City",
+    "summary": "Trump publicly preferred a two-state outcome; no final terms announced.",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-prior-meeting-with-prime-minister-benjamin-netanyahu-israel-and-exchange-with-3",
+    "notes": "GPO document DCPD-201800635 corroborates date; screenshot failed.",
+    "id": "E622-006",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I153-015",
     "event_date": "2018-09-27",
     "publication_date": "2018-09-27",
@@ -2418,6 +2496,32 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-09-27",
+    "publication_date": "2018-09-27",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "Palestine - President Addresses General Debate, 73rd Session",
+    "summary": "Abbas criticized the Nation-State Law and US diplomatic decisions, and reiterated support for Palestinian statehood.",
+    "url": "https://www.youtube.com/watch?v=sltw8cQIacw",
+    "notes": "Institutional upload; translation in description; full playback not checked.",
+    "id": "E622-007",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-09-27",
+    "publication_date": "2018-09-27",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "Israel - Prime Minister Addresses General Debate, 73rd Session",
+    "summary": "Netanyahu discussed Iran and thanked the US for diplomatic support.",
+    "url": "https://www.youtube.com/watch?v=HTugN3Wtb28",
+    "notes": "Institutional upload; assertions about Iran not independently authenticated here.",
+    "id": "E622-008",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I384-009",
     "event_date": "2018-09-28",
     "publication_date": "2018-09-28",
@@ -2429,6 +2533,19 @@
     "notes": "ICJ press release 2018/47 indexed text; filing is not merits or jurisdiction determination.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2018-10-03",
+    "publication_date": "2018-10-03",
+    "source": "US Government Publishing Office",
+    "kind": "Primary legislation",
+    "title": "Anti-Terrorism Clarification Act of 2018",
+    "summary": "Public Law 115-253 amended civil terrorism litigation provisions, including deemed consent to jurisdiction.",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ253/html/PLAW-115publ253.htm",
+    "notes": "Separate from March Taylor Force Act; retrospective effects discussed in CRS IN11025.",
+    "id": "E622-009",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I384-010",
@@ -2455,6 +2572,19 @@
     "notes": "Contribution announcement, not an expenditure audit.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2018-10-11",
+    "publication_date": "2018-10-11",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Protection of Civilians Report | 25 September – 8 October 2018",
+    "summary": "Reports Gaza demonstrations, the Barkan attack on Israelis and West Bank clashes.",
+    "url": "https://www.ochaopt.org/content/protection-civilians-report-25-september-8-october-2018",
+    "notes": "Multi-day report indexed by publication date; underlying incident records not individually checked.",
+    "id": "E622-010",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I154-001",
@@ -2522,6 +2652,32 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2018-10-18",
+    "publication_date": "2018-10-18",
+    "source": "US Department of State",
+    "kind": "Primary document",
+    "title": "On the Merging of U.S. Embassy Jerusalem and U.S. Consulate General Jerusalem",
+    "summary": "Pompeo announced plans for a single mission with a Palestinian Affairs Unit.",
+    "url": "https://2017-2021.state.gov/on-the-merging-of-u-s-embassy-jerusalem-and-u-s-consulate-general-jerusalem/",
+    "notes": "Announcement not implementation; March 4, 2019 merger confirmed by later statement.",
+    "id": "E622-011",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2018-10-18",
+    "publication_date": "2018-10-18",
+    "source": "CNN / KBZK",
+    "kind": "Syndicated news article",
+    "title": "US folds diplomatic representation to the Palestinians into its Jerusalem Embassy",
+    "summary": "CNN reported the planned merger and Palestinian officials’ objections.",
+    "url": "https://www.kbzk.com/cnn-us-politics/2018/10/18/us-folds-diplomatic-representation-to-the-palestinians-into-its-jerusalem-embassy/",
+    "notes": "Syndicated page URL contains date; publisher timestamp not visible in extract.",
+    "id": "E622-012",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I384-014",
     "event_date": "2018-10-25",
     "publication_date": "2018-12-14",
@@ -2533,6 +2689,19 @@
     "notes": "December 14 publication; retrospective event-date indexing; independent power logs outstanding.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2018-10-25",
+    "publication_date": "2018-10-25",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "Protection of Civilians Report | 9 – 22 October 2018",
+    "summary": "Documents unrest, rocket damage, Israeli military responses and temporary access restrictions.",
+    "url": "https://www.ochaopt.org/content/protection-civilians-report-9-22-october-2018",
+    "notes": "Multi-day report indexed by publication date; attribution and preliminary figures retained in original.",
+    "id": "E622-013",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I384-015",
