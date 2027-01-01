@@ -1,0 +1,89 @@
+{
+  "edition": "6.31",
+  "period": "March–April 2020",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-649",
+        "title": "OCHA COVID-19 confirmed cases in oPt — Situation Report 6",
+        "period": "21–28 April 2020",
+        "created": "April 2020",
+        "publication_date": "2020-04-28",
+        "source": "UN OCHA",
+        "url": "https://www.un.org/unispal/wp-content/uploads/2020/04/OCHACOVIDSITREP_280420.pdf",
+        "classification": "Contemporary thematic public-health map; indexed text and map description only",
+        "summary": "Map depicts reported geographic distribution of 495 confirmed cases, quarantine facilities and crossings. 27,800 samples tested; 65 quarantine and treatment centres. Not a sovereignty or ownership map.",
+        "uncertainty": "Direct PDF open failed; visual authentication unavailable. Underlying case counts and jurisdictional definitions not independently reconciled; do not infer incidence without denominators.",
+        "rights": "Link only; item-specific reuse terms unverified.",
+        "support": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-6"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1017",
+        "title": "Benny Gantz — extraordinary times",
+        "date": "2020-03-26",
+        "publication_date": "2020-03-26",
+        "source": "Knesset",
+        "url": "https://main.knesset.gov.il/mk/Pages/speaker/SpeakerGantzSpeech.aspx",
+        "classification": "Official Hebrew speech excerpt; researcher translation",
+        "quote": "אלו אינם ימים רגילים והם מחייבים החלטות לא רגילות.",
+        "language": "Hebrew; English: These are not ordinary times, and they require extraordinary decisions.",
+        "summary": "Gantz justified considering an emergency coalition after his election as speaker. The quote documents his public justification rather than proof of private motives.",
+        "uncertainty": "Full original speech and audio not audited."
+      },
+      {
+        "id": "QUOTE-1018",
+        "title": "Nickolay Mladenov — cooperation across conflict lines",
+        "date": "2020-04-23",
+        "publication_date": "2020-04-23",
+        "source": "UNSCO",
+        "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-33",
+        "classification": "Institutional as-delivered English transcript",
+        "quote": "The past month has seen inspiring examples of cooperation across conflict lines in the common battle against the virus.",
+        "language": "English",
+        "summary": "The UN envoy praised pandemic cooperation but warned of continued confrontation and threatened annexation.",
+        "uncertainty": "Audio synchronization and independent project-level audit pending."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-953",
+        "title": "Security Council meeting on the situation in the Middle East, including the Palestinian question",
+        "date": "2020-04-23",
+        "publication_date": "Unverified recording upload date",
+        "source": "United Nations",
+        "url": "https://www.un.org/unispal/event/security-council-meeting-on-the-situation-in-the-middle-east-including-the-palestinian-question/",
+        "classification": "Institutional webcast event catalogue; playback unverified",
+        "summary": "UN event catalogue and Security Council index list webcast and associated briefing S/2020/341. Mladenov as-delivered remarks available.",
+        "duration": "Scheduled three-hour meeting; actual recording duration unverified",
+        "language": "English written briefing; recording audio tracks unverified",
+        "rights": "Link only; reproduction rights unverified",
+        "support": "https://main.un.org/securitycouncil/content/meetings-2020-vtc ; https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-33",
+        "uncertainty": "Direct recording URL, playback, completeness and synchronization not verified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1395",
+        "title": "April coalition agreement: proposed annexation authority versus enacted sovereignty",
+        "classification": "Comparative documentary analysis, not legal judgment",
+        "summary": "Clause 29 permits a sovereignty proposal from July 1 after consultation and agreement with US, subject to approval. Supporters invoke security and the American plan; UN envoy and Adalah oppose unilateral annexation as unlawful. Coalition agreement does not itself annex land or settle sovereign title.",
+        "url": "https://www.ynet.co.il/articles/0%2C7340%2CL-5718087%2C00.html",
+        "support": "https://www.gov.il/BlobFolder/generalpage/coalition_agreements_35_gov/he/coalitionagreements35gov.pdf ; https://www.timesofisrael.com/unity-deal-allows-netanyahu-to-begin-advancing-annexation-from-july-1/",
+        "counterevidence": "https://www.adalah.org/en/content/view/9997 ; https://www.un.org/unispal/en/document/palestinian-israeli-cooperation-to-combat-covid-19-pandemic-under-threat-by-new-push-for-west-bank-annexation-special-coordinator-warns-security-council-press-release-sc-14167",
+        "uncertainty": "Government PDF indexed cover retrieved but visual screenshots failed. Full signed text and later implementation require further audit."
+      },
+      {
+        "id": "CASE-1396",
+        "title": "March–April 2020 COVID coordination versus political conflict",
+        "classification": "Cross-source comparison of contemporary official claims",
+        "summary": "WAFA and Israeli press corroborate the March 18 Rivlin–Abbas call. UN envoy described pandemic cooperation on April 23 and simultaneous political confrontation. OCHA described health resource shortages and movement restrictions. Coordination does not establish full equality of access, absence of occupation-related obligations or political reconciliation.",
+        "url": "https://english.wafa.ps/page.aspx?id=1kTio1a115436217864a1kTio1",
+        "support": "https://www.timesofisrael.com/liveblog_entry/president-rivlin-speaks-with-abbas-calls-for-cooperation/ ; https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-33",
+        "counterevidence": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-6",
+        "uncertainty": "No call audio or individual assistance/permit audit; reported health totals date-specific."
+      }
+    ]
+  }
+}
