@@ -1,0 +1,85 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-657",
+      "title": "UNICEF Gaza Strip damaged facilities map — July 2021",
+      "period": "May 2021 damage, January–July reporting period",
+      "created": "2021-07-19 (indexed map legend)",
+      "publication_date": "Unverified exact posting date",
+      "source": "UNICEF",
+      "url": "https://www.unicef.org/media/105746/file/%20State%20of%20Palestine-Humanitarian-SitRep-No.2%20-MidYear-2021.pdf#page=2",
+      "classification": "Contemporary thematic damage map; PDF indexed text checked",
+      "summary": "Facility damage levels and governorate locations; report lists 297 education facilities, 33 health facilities, 290 WASH facilities. Missing location data affects mapped counts. Not a sovereignty or title map.",
+      "uncertainty": "Screenshot failed; map visual geometry and field verification remain outstanding.",
+      "rights": "Link only; rights unverified"
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-1033",
+      "title": "Joe Biden — Israeli–Palestinian peace discussion",
+      "date": "2021-08-27",
+      "publication_date": "2021-08-27 (document date)",
+      "source": "US National Archives / Office of the Federal Register",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202100681/html/DCPD-202100681.htm",
+      "classification": "Official English transcript",
+      "quote": "advance peace and security and prosperity for Israelis and Palestinians",
+      "language": "English original",
+      "summary": "Biden outlined the intended agenda, not a negotiated agreement.",
+      "uncertainty": "Audio alignment not checked."
+    },
+    {
+      "id": "QUOTE-1034",
+      "title": "Naftali Bennett — invocation of Jerusalem",
+      "date": "2021-08-27",
+      "publication_date": "2021-08-27 (document date)",
+      "source": "US National Archives / Office of the Federal Register",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202100681/html/DCPD-202100681.htm",
+      "classification": "Official English transcript",
+      "quote": "I come here from Jerusalem, our eternal capital.",
+      "language": "English original; later Hebrew passage not transcribed in official record",
+      "summary": "Bennett asserted Israel’s capital claim; the remark is not independent proof of final sovereign borders.",
+      "uncertainty": "Original Hebrew passage and audio alignment pending."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-961",
+      "title": "President Biden Holds a Bilateral Meeting with Naftali Bennett, Prime Minister of Israel",
+      "date": "2021-08-27",
+      "publication_date": "2021-08-27",
+      "source": "The Biden White House verified channel",
+      "url": "https://www.youtube.com/watch?v=2p2dLB6WPy4",
+      "classification": "Institutional recording catalogue",
+      "summary": "Public remarks; official transcript: https://www.govinfo.gov/content/pkg/DCPD-202100681/html/DCPD-202100681.htm; companion C-SPAN: https://www.youtube.com/watch?v=seQx_5MckGI",
+      "duration": "Unverified",
+      "language": "English and reported Hebrew passage; playback not checked",
+      "rights": "Link only; item rights unverified",
+      "uncertainty": "Full playback, exact duration, private meeting content and synchronization not verified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1411",
+      "title": "May 2021 hostilities: consistent humanitarian-law standards",
+      "date": "2021-08-12",
+      "classification": "NGO investigations; not judicial findings",
+      "url": "https://www.hrw.org/news/2021/08/12/palestinian-rockets-may-killed-civilians-israel-gaza",
+      "summary": "HRW assessed selected Israeli strikes in July and Palestinian armed group attacks in August. Distinction, proportionality and precautions apply to all parties. Civilian harm alone is not a complete legal test. Indiscriminate attacks are prohibited; a violation by one party does not excuse the other.",
+      "support": "https://www.hrw.org/news/2021/07/27/gaza-apparent-war-crimes-during-may-fighting",
+      "counterevidence": "Israeli military targeting rationale and armed group accounts need incident-level audit; no conclusion of equivalence or collective responsibility.",
+      "uncertainty": "Military intelligence, targeting records, complete witness evidence and individual liability not independently established."
+    },
+    {
+      "id": "CASE-1412",
+      "title": "Reconstruction needs versus aid delivered and access restrictions",
+      "date": "2021-07-06",
+      "classification": "Joint institutional estimates and contemporary humanitarian reporting",
+      "url": "https://www.worldbank.org/en/news/press-release/2021/07/06/the-rebuilding-of-gaza-amid-dire-conditions-damage-losses-and-needs",
+      "summary": "World Bank/UN/EU preliminary estimates: physical damage $290–380m and recovery needs $345–485m over 24 months. These are distinct from economic losses and actual donor transfers. OCHA reports import restrictions and partial easing; security/dual-use rationale and humanitarian effects must be tested separately.",
+      "support": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-9-august-2021",
+      "counterevidence": "https://www.ochaopt.org/content/response-escalation-opt-situation-report-no-8-8-28-july-2021",
+      "uncertainty": "Actual disbursements, project-level import decisions, diversion risks and ground verification outstanding."
+    }
+  ]
+}
