@@ -1144,6 +1144,32 @@
     "status": "Published text checked; underlying factual audit pending"
   },
   {
+    "id": "E638-001",
+    "event_date": "2021-05-09",
+    "publication_date": "2021-05-09",
+    "source": "UNICEF",
+    "kind": "Institutional statement",
+    "title": "37 Palestinian children injured and arrested in East Jerusalem",
+    "url": "https://www.unicef.org/sop/press-releases/37-palestinian-children-injured-and-arrested-east-jerusalem",
+    "summary": "UNICEF reports injuries and arrests of Palestinian children and calls on all parties to protect civilians.",
+    "notes": "Headline combines injuries and arrests; do not treat as a fatality count.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-002",
+    "event_date": "2021-05-09",
+    "publication_date": "2021-05-09",
+    "source": "UN Secretary-General / UNISPAL",
+    "kind": "Official statement",
+    "title": "Deeply Concerned over Violence in Occupied East Jerusalem, Secretary-General Calls on Israeli Authorities to Exercise Maximum Restraint – Press Release (SG/SM/20718)",
+    "url": "https://www.un.org/unispal/document/deeply-concerned-over-violence-in-occupied-east-jerusalem-secretary-general-calls-on-israeli-authorities-to-exercise-maximum-restraint-press-release-sg-sm-20718/",
+    "summary": "Spokesperson calls for restraint, preservation of holy-site arrangements and action against incitement.",
+    "notes": "Institutional diplomatic position; not a judicial ruling.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I16-007",
     "event_date": "2021-05-10",
     "publication_date": "2021-05-10",
@@ -1352,6 +1378,45 @@
     "status": "Published text checked; underlying factual audit pending"
   },
   {
+    "id": "E638-003",
+    "event_date": "2021-05-20",
+    "publication_date": "2021-05-20",
+    "source": "Fox News",
+    "kind": "Rush transcript",
+    "title": "‘Your World’ on Israel-Gaza conflict, southern border crisis",
+    "url": "https://www.foxnews.com/transcript/your-world-on-israel-gaza-conflict-keystone-pipeline",
+    "summary": "Charles Payne introduces the reported ceasefire and questions its durability.",
+    "notes": "Rush transcript, updated May 21; on-air wording and full video not authenticated.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-004",
+    "event_date": "2021-05-20",
+    "publication_date": "2021-05-20",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "Israel-Hamas ceasefire talks heat up as fighting intensifies",
+    "url": "https://www.foxnews.com/video/6255113711001",
+    "summary": "Catalogue identifies Greg Palkot reporting from Jerusalem.",
+    "notes": "Catalogue duration 2:04; full playback not checked.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-005",
+    "event_date": "2021-05-20",
+    "publication_date": "2021-05-20",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "Cease-fire between Israel and Gaza - UN chief at General Assembly Media Stakeout (20 May 2021)",
+    "url": "https://www.youtube.com/watch?v=BXDNjFzvjhA",
+    "summary": "Guterres welcomes the agreement, credits Egyptian and Qatari mediation and urges recovery and negotiations.",
+    "notes": "Official channel description; duration and playback unverified.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I16-013",
     "event_date": "2021-05-21",
     "publication_date": "2021-05-22",
@@ -1402,6 +1467,19 @@
     "notes": "Upload date verified, duration and playback not established.",
     "language": "English (published text or translation)",
     "status": "Official channel catalogue checked; recording not audited"
+  },
+  {
+    "id": "E638-006",
+    "event_date": "2021-05-21",
+    "publication_date": "2021-05-21",
+    "source": "Reuters / SABC News",
+    "kind": "News article",
+    "title": "Gaza truce between Israel and Hamas begins, mediated by Egypt",
+    "url": "https://www.sabcnews.com/sabcnews/gaza-truce-between-israel-and-hamas-begins-mediated-by-egypt/",
+    "summary": "Reports implementation of the truce and planned Egyptian monitoring.",
+    "notes": "Syndicated Reuters; distinguish announcement May 20 from implementation May 21 local date.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I165-015",
@@ -1467,6 +1545,32 @@
     "notes": "Compare May 26 State Department statement; rounded amounts and intent versus delivery.",
     "language": "English (published text or translation)",
     "status": "Published text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-007",
+    "event_date": "2021-05-25",
+    "publication_date": "2021-05-25",
+    "source": "Palestinian Presidency",
+    "kind": "Official statement",
+    "title": "President Abbas discusses latest efforts to solidify cease-fire with US Secretary of State",
+    "url": "https://president.ps/Eng/NewsPage/490989",
+    "summary": "Abbas discusses reconstruction, a durable truce and Jerusalem disputes with Blinken.",
+    "notes": "Official English account of Palestinian position; not independent verification of every allegation.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-008",
+    "event_date": "2021-05-25",
+    "publication_date": "2021-05-25",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Secretary Antony J. Blinken at a Press Availability",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-at-a-press-availability-5/",
+    "summary": "Blinken describes US security, stabilization, humanitarian and diplomatic objectives.",
+    "notes": "Official published English transcript; policy objectives are not outcomes.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I400-013",
@@ -1571,6 +1675,19 @@
     "notes": "Near-verbatim media briefing, not official record.",
     "language": "English (published text or translation)",
     "status": "Published text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-009",
+    "event_date": "2021-06-03",
+    "publication_date": null,
+    "source": "UN OCHA / UNISPAL",
+    "kind": "Humanitarian map and infographic",
+    "title": "GAZA STRIP: ESCALATION OF HOSTILITIES AS OF 3 JUNE 2021",
+    "url": "https://www.un.org/unispal/wp-content/uploads/2021/06/OCHAGAZAESCALOFHO_060621.pdf",
+    "summary": "Contemporary humanitarian assessment of displacement, housing, services and damage after the May conflict.",
+    "notes": "PDF creation date confirmed by text; page screenshot failed; web posting date not independently established.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I400-019",
@@ -1690,6 +1807,32 @@
     "status": "Published text checked; underlying factual audit pending"
   },
   {
+    "id": "E638-010",
+    "event_date": "2021-06-13",
+    "publication_date": "2021-06-13",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Benjamin Netanyahu ousted as Israeli prime minister",
+    "url": "https://www.youtube.com/watch?v=KNDkqeUvHgA",
+    "summary": "Bennett becomes prime minister following a 60–59 confidence vote; diverse coalition includes Ra’am.",
+    "notes": "Verified channel catalogue; full speech and playback not audited.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-011",
+    "event_date": "2021-06-15",
+    "publication_date": "2021-06-15",
+    "source": "Associated Press / KSAT",
+    "kind": "News article",
+    "title": "Israelis march in east Jerusalem in test for new government",
+    "url": "https://www.ksat.com/news/world/2021/06/15/israel-braces-for-unrest-ahead-of-right-wing-jerusalem-march/",
+    "summary": "Reports nationalist march, Palestinian protests and renewed tensions after the coalition takes office.",
+    "notes": "Syndicated AP; updated same day.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I400-022",
     "event_date": "2021-06-16",
     "publication_date": "2021-06-16",
@@ -1742,6 +1885,19 @@
     "status": "Published text checked; underlying factual audit pending"
   },
   {
+    "id": "E638-012",
+    "event_date": "2021-06-18",
+    "publication_date": "2021-06-18",
+    "source": "WAFA",
+    "kind": "News article / official statement",
+    "title": "Government cancels agreement with Israel concerning Pfizer doses",
+    "url": "https://english.wafa.ps/Pages/Details/125079",
+    "summary": "Palestinian government announces cancellation after inspecting first shipment; says doses did not meet agreed specifications.",
+    "notes": "Attributed government position; AP corroborates cancellation, not laboratory findings.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I16-018",
     "event_date": "2021-06-22",
     "publication_date": "2021-06-22",
@@ -1792,6 +1948,19 @@
     "notes": "Distinguish diplomatic assessment from binding findings.",
     "language": "English (published text or translation)",
     "status": "Published text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E638-013",
+    "event_date": "2021-06-24",
+    "publication_date": "2021-06-24",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing On The Situation In The Middle East, Reporting on UNSCR 2334 (As Delivered By UN Special Coordinator Wennesland)",
+    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-reporting-on-unscr-2334-2",
+    "summary": "Wennesland describes a fragile cessation and urgent aid needs; report covers March 23–June 11.",
+    "notes": "Published as-delivered text; audio alignment outstanding.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I400-029",
