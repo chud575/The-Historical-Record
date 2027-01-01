@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-640",
+      "title": "Gaza crossings’ operations status: September 2018",
+      "period": "2018-09",
+      "created": "Exact date unverified",
+      "publication_date": "October 2018 (exact day unverified)",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_september_2018.pdf",
+      "classification": "Contemporary thematic access map; indexed text retrieved; visual inspection failed",
+      "summary": "Legend distinguishes armistice line from international boundary. Rafah: 7,179 entries and 6,142 exits (13,321 movements), 17 days in both directions plus six inbound-only days. Erez operated 21 days; 58% of 1,837 patient permit applications approved. Counts are movements, not unique people; map does not determine sovereignty or ownership.",
+      "uncertainty": "Internal PDF title says March 2017, heading says September 2018. Screenshot failed; publication day and independent data audit pending.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-999",
+      "title": "Donald Trump — preference for two states",
+      "date": "2018-09-26",
+      "source": "American Presidency Project / ABC News",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-prior-meeting-with-prime-minister-benjamin-netanyahu-israel-and-exchange-with-3",
+      "classification": "Official English transcript reproduction, corroborated by ABC News",
+      "quote": "I like two-state solution.",
+      "language": "English",
+      "summary": "Expressed a negotiating preference, not acceptance of final borders or a signed agreement.",
+      "uncertainty": "Playback and subsequent same-day clarification not independently audited."
+    },
+    {
+      "id": "QUOTE-1000",
+      "title": "Mahmoud Abbas — Jerusalem and Palestinian rights",
+      "date": "2018-09-27",
+      "source": "UN News / United Nations video catalogue",
+      "url": "https://www.youtube.com/watch?v=sltw8cQIacw",
+      "classification": "Attributed English interpretation in institutional catalogue",
+      "quote": "Jerusalem is not for sale",
+      "language": "Arabic speech; English interpretation",
+      "summary": "Abbas rejected US decisions concerning Jerusalem and sought a Palestinian state with East Jerusalem as capital.",
+      "uncertainty": "Original Arabic wording and full recording not independently transcribed; not a legal finding."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-944",
+      "title": "Palestine - President Addresses General Debate, 73rd Session",
+      "date": "2018-09-27",
+      "publication_date": "2018-09-27",
+      "source": "United Nations official YouTube channel",
+      "url": "https://www.youtube.com/watch?v=sltw8cQIacw",
+      "classification": "Institutional speech recording catalogue",
+      "summary": "Abbas addresses the UN General Assembly; companion Netanyahu speech https://www.youtube.com/watch?v=HTugN3Wtb28; official meeting summary GA/12068.",
+      "duration": "Unverified",
+      "language": "Arabic; English interpreted catalogue excerpts",
+      "rights": "Link only; reuse rights unverified",
+      "uncertainty": "Full playback, duration, original speech transcription and synchronization unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1377",
+      "title": "ATCA versus Taylor Force Act: civil jurisdiction and aid",
+      "classification": "Primary statute and retrospective congressional analysis",
+      "summary": "March Taylor Force Act restricted specified aid benefiting the PA; October ATCA created deemed consent to US personal jurisdiction after 120 days for acceptance of specified aid. CRS reports PA declined aid and bilateral assistance ended January 31, 2019. Jurisdiction is not a finding of liability. Later 2019 amendments changed the framework.",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ253/html/PLAW-115publ253.htm",
+      "support": "https://www.everycrsreport.com/reports/IN11025.html",
+      "counterevidence": "https://www.everycrsreport.com/reports/R46274.html ; jurisdictional dismissal of earlier litigation and later statutory changes must be distinguished from factual merits.",
+      "uncertainty": "Original PA letter and subsequent court opinions remain to be checked."
+    },
+    {
+      "id": "CASE-1378",
+      "title": "Diplomatic representation and UN participation in 2018",
+      "classification": "Comparative primary-document analysis",
+      "summary": "US announced PLO office closure September 10 and Jerusalem consulate merger October 18; Palestinians objected that this prejudiced negotiations. UNGA resolution 73/5 granted temporary additional participation rights for Palestine as 2019 G77 chair, by 146–3–15. Neither action alone determines sovereignty, nor did the UN resolution confer full UN membership. Consulate merger occurred March 4, 2019.",
+      "url": "https://2017-2021.state.gov/on-the-merging-of-u-s-embassy-jerusalem-and-u-s-consulate-general-jerusalem/",
+      "support": "https://www.un.org/unispal/en/document/chair-of-the-group-of-77-for-2019-state-of-palestine-ga-resolution ; https://www.un.org/unispal/document/state-of-palestine-to-gain-enhanced-rights-privileges-in-ga-work-sessions-when-it-assumes-2019-group-of-77-chairmanship/",
+      "counterevidence": "https://www.kbzk.com/cnn-us-politics/2018/10/18/us-folds-diplomatic-representation-to-the-palestinians-into-its-jerusalem-embassy/ ; https://2017-2021.state.gov/merger-of-u-s-embassy-jerusalem-and-u-s-consulate-general-jerusalem/",
+      "uncertainty": "Independent assessment of actual diplomatic service changes and original Palestinian statements pending."
+    }
+  ]
+}
