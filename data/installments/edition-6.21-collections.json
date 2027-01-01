@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-639",
+      "title": "Gaza humanitarian snapshot: demonstrations and hostilities, 30 March–1 July 2018",
+      "period": "2018-03-30 to 2018-07-01",
+      "created": "Exact creation date unverified",
+      "publication_date": "2018-07-04 (UNISPAL catalogue)",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_snapshot_july_2018.pdf",
+      "classification": "Contemporary thematic humanitarian map; original PDF visually inspected",
+      "summary": "Shows Gaza governorates, hospitals, access restrictions and geographically aggregated hospitalizations. Reports 8,127 hospitalized injuries and 7,115 additional field-treatment cases; 1,284 hospitalized injuries were children. Preliminary Palestinian data attributed to Gaza Ministry of Health and Israeli data to Israeli media.",
+      "uncertainty": "No independent patient-level audit; not a legal boundary, sovereignty or ownership map. Reporting period is not publication date.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-997",
+      "title": "Benjamin Netanyahu — passage of Nation-State Basic Law",
+      "date": "2018-07-19",
+      "source": "Knesset (Hebrew press release)",
+      "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press19.07.18.aspx",
+      "classification": "Official attributed Hebrew quotation; researcher English translation",
+      "quote": "זהו רגע מכונן בתולדות הציונות ותולדות מדינת ישראל.",
+      "language": "Hebrew original; English translation in summary",
+      "summary": "Translation: This is a defining moment in the history of Zionism and the history of the State of Israel. The Knesset statement and ABC News reporting corroborate the characterization.",
+      "uncertainty": "Audio delivery and verbatim plenary record not checked; political evaluation, not independent proof of rights."
+    },
+    {
+      "id": "QUOTE-998",
+      "title": "Heather Nauert — termination of further UNRWA contributions",
+      "date": "2018-08-31",
+      "source": "US Mission Geneva / State Department",
+      "url": "https://geneva.usmission.gov/2018/08/31/state-department-press-statement-on-u-s-assistance-to-unrwa/",
+      "classification": "Official written English press statement",
+      "quote": "the United States will not make additional contributions to UNRWA.",
+      "language": "English original",
+      "summary": "Announced a policy decision after $60 million in January; stated burden-sharing and institutional objections. The UN Secretary-General defended the agency and appealed for other funding.",
+      "uncertainty": "Does not independently prove fiscal allegations or establish termination of every category of Palestinian aid."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-943",
+      "title": "Controversial law deems Israel homeland of the Jewish people",
+      "date": "2018-07-19",
+      "publication_date": "2018-07-19",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/video/defining-israel-1532034165/",
+      "classification": "Original broadcaster catalogue; edited news report",
+      "summary": "Nick Schifrin report; catalogue marks closed captions. Official broadcaster YouTube mirror: https://www.youtube.com/watch?v=5SMDk9QbhfQ . Not full Knesset proceedings.",
+      "duration": "4 minutes 40 seconds (PBS catalogue)",
+      "language": "English catalogue; tracks not independently audited",
+      "rights": "Link only; reproduction rights unverified.",
+      "uncertainty": "Full playback, captions and synchronization unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1375",
+      "title": "Nation-State Basic Law: national self-determination and individual equality",
+      "classification": "Comparative constitutional analysis; 2021 court decision retrospective",
+      "summary": "The Knesset passed the Basic Law 62–55 with two abstentions on July 19, 2018. It reserves national self-determination in Israel to the Jewish people, sets Arabic apart from Hebrew as a language of special status and promotes Jewish settlement. It does not expressly revoke individual citizenship or voting rights; it also lacks an express equality clause. In 2021 the Supreme Court rejected challenges 10–1, interpreting the law alongside other Basic Laws. This does not resolve every discrimination or apartheid allegation.",
+      "url": "https://m.knesset.gov.il/en/News/PressReleases/Pages/Pr13978_pg.aspx",
+      "support": "https://m.knesset.gov.il/en/News/PressReleases/Pages/Pr13979_pg.aspx ; https://www.gov.il/en/pages/spoke_start050818 ; https://www.loc.gov/item/global-legal-monitor/2021-07-27/israel-supreme-court-affirms-constitutionality-of-basic-law-israel-nation-state-of-the-jewish-people/",
+      "counterevidence": "https://www.wral.com/archive/17748001/ ; https://abcnews.com/International/israel-passes-controversial-jewish-nation-state-law/story?id=56688285 ; Druze and Palestinian Arab critics objected to constitutional exclusion and unequal status.",
+      "uncertainty": "Original Hebrew statute and full court reasoning require full audit; the legal elements of apartheid need broader evidence. Date July 19 confirmed by Knesset; some retrospective publications use July 17 or 18."
+    },
+    {
+      "id": "CASE-1376",
+      "title": "UNRWA funding: January withholding versus August termination",
+      "classification": "Comparative official policy and humanitarian response",
+      "summary": "US announced Aug 31 it would provide no more UNRWA contributions, after $60 million provided in January. Administration cited disproportionate funding and institutional sustainability; UN Secretary-General defended the agency and requested replacement contributions. This decision did not dissolve UNRWA, determine refugee legal status, or establish that all aid was diverted.",
+      "url": "https://geneva.usmission.gov/2018/08/31/state-department-press-statement-on-u-s-assistance-to-unrwa/",
+      "support": "https://www.foxnews.com/politics/us-cuts-nearly-300-million-in-aid-for-palestinian-refugees ; https://www.cbsnews.com/news/u-s-cuts-millions-in-planned-funding-for-u-n-agency-that-helps-palestinian-refugees/?ftag=CNM-00-10aab4i",
+      "counterevidence": "https://www.un.org/unispal/document/secretary-general-regrets-us-decision-providing-no-further-funding-to-unrwa-statement/ ; https://www.unrwa.org/newsroom/official-statements/open-letter-unrwa-commissioner-general-palestine-refugees-and-unrwa ; humanitarian risks and alternative donors.",
+      "uncertainty": "Independent financial audit, actual disbursements, eligibility debate and subsequent service impacts require further evidence."
+    }
+  ]
+}
