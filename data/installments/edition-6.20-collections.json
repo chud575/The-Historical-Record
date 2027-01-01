@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-638",
+      "title": "Gaza crossings operations — May 2018",
+      "period": "May 2018",
+      "created": "2018-06-12",
+      "publication_date": "2018-06-13",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_may_2018.pdf",
+      "classification": "Contemporary thematic access map; indexed text retrieved; visual verification pending",
+      "summary": "Rafah: 8,765 movements (1,244 entries and 7,521 exits); continuously open from May 12 according to OCHA. Erez operated 27 days; commercial export access operated on 18 days. Chart text suggests 9,680 Erez movements and 215 outgoing truckloads, but the screenshot failed so chart labels remain provisional. Legend separates armistice line from international boundary.",
+      "uncertainty": "PDF internal title says March 2017, printed text says May 2018. Movement counts are crossings, not unique people. No sovereignty or ownership determination; screenshot failed.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-995",
+      "title": "John Sullivan — US embassy dedication",
+      "date": "2018-05-14",
+      "source": "US Department of State",
+      "url": "https://2017-2021.state.gov/remarks-at-the-dedication-ceremony-of-the-u-s-embassy-in-jerusalem/",
+      "classification": "Official English transcript excerpt",
+      "quote": "to welcome you all to the opening of the U.S. embassy in Jerusalem, Israel.",
+      "language": "English original",
+      "summary": "Deputy secretary delivered remarks at the opening. The speech records the US diplomatic position, not a determination of territorial sovereignty.",
+      "uncertainty": "Audio alignment not checked."
+    },
+    {
+      "id": "QUOTE-996",
+      "title": "Nikki Haley — US withdrawal from Human Rights Council",
+      "date": "2018-06-19",
+      "source": "US Department of State",
+      "url": "https://2017-2021.state.gov/remarks-on-the-un-human-rights-council/",
+      "classification": "Official English transcript; attributed evaluative claim",
+      "quote": "a protector of human rights abusers and a cesspool of political bias.",
+      "language": "English original",
+      "summary": "Haley alleged institutional bias and failure to reform. The statement establishes her characterization, not independent proof of each allegation.",
+      "uncertainty": "Comparative resolution counts, membership criteria and alternative explanations require full independent audit; playback not checked."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-942",
+      "title": "Pompeo and Haley joint press availability on Human Rights Council",
+      "date": "2018-06-19",
+      "publication_date": "2018-06-19",
+      "source": "US Department of State / DVIDS",
+      "url": "https://www.dvidshub.net/video/608622/secretary-state-mike-pompeo-and-un-ambassador-nikki-haley-joint-press-availability-department-state",
+      "classification": "Institutional briefing catalogue",
+      "summary": "Video ID 608622, file DOD_105757635. Event and posting both June 19. Transcript: https://2017-2021.state.gov/remarks-on-the-un-human-rights-council/ .",
+      "duration": "14 minutes 32 seconds (catalogue)",
+      "language": "English; actual tracks unverified",
+      "rights": "Public domain according to DVIDS catalogue; no local media copied.",
+      "uncertainty": "Full playback, completeness and synchronization not checked."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1373",
+      "title": "June 2018 UN Gaza votes: why a numerical majority did not adopt the Hamas amendment",
+      "classification": "Institutional voting and procedural comparison",
+      "summary": "June 1 Council: Kuwait draft 10–1–4 failed by US veto; US draft 1–3–11 failed for insufficient support. June 13 Assembly: no-action motion rejected (59 for, 78 against, 26 abstaining); US amendment L.24 received 62 for, 58 against, 42 abstaining but failed two-thirds threshold. Appeal rejected 66–73–26; final resolution ES-10/20 adopted 120–8–45, 20 non-voting. These are separate procedures, not an absence of an amendment vote.",
+      "url": "https://www.un.org/unispal/en/document/general-assembly-adopts-resolution-on-protecting-palestinian-civilians-following-rejection-of-united-states-amendment-to-condemn-hamas-rocket-fire-press-release",
+      "support": "https://digitallibrary.un.org/record/1630101 ; https://www.un.org/unispal/document/amid-middle-east-violence-security-council-fails-to-adopt-competing-resolutions-on-israeli-force-hamas-role-in-conflict-press-release/",
+      "counterevidence": "https://www.foxnews.com/world/after-vote-fails-to-condemn-hamas-haley-calls-un-an-unserious-force-for-middle-east-peace ; US disputed the two-thirds threshold and appealed. A failed amendment does not demonstrate endorsement of attacks on civilians.",
+      "uncertainty": "Meeting summary and vote catalogue checked; full roll-call transcripts and rules-of-procedure precedent require further audit."
+    },
+    {
+      "id": "CASE-1374",
+      "title": "Gaza demonstrations: Israeli judicial review and international inquiry",
+      "classification": "Comparative legal procedure; no individual liability verdict",
+      "summary": "Human Rights Council voted 29–2–14 on May 18 to commission an inquiry into alleged violations. Israeli Supreme Court dismissed two challenges to rules of engagement on May 24 (HCJ 3003/18 and 3250/18). The IDF says the decision accepted the State’s legal position; petitioners criticize the review and evidence handling. Neither decision is a blanket finding about every incident.",
+      "url": "https://www.un.org/unispal/document/human-rights-council-decides-to-dispatch-a-commission-of-inquiry-to-investigate-violations-in-the-opt-press-release/",
+      "support": "https://www.idf.il/en/mini-sites/qa-concerning-the-violent-riots-and-attacks-occurring-on-the-border-between-gaza-and-israel-during-2018-9/the-gaza-border-events-legal-aspects/ ; https://www.cambridge.org/core/journals/american-journal-of-international-law/article/abs/hcj-300318-yesh-din-volunteers-for-human-rights-v-chief-of-general-staff-israel-defense-forces-idf/D126B28AE86507F8E6D7EF3817C9C355",
+      "counterevidence": "https://www.adalah.org/en/content/view/9522?fb_comment_id=1710670725690324_1713489885408408 ; petitioners disputed review and legality. Civilian protection and security threats must be assessed under applicable legal frameworks and individual facts.",
+      "uncertainty": "Original Hebrew judgment and full evidentiary record not audited. Inquiry creation is not its later findings; 2019 IDF and scholarly accounts are retrospective."
+    }
+  ]
+}
