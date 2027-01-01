@@ -1,0 +1,30 @@
+{
+  "edition": "6.29",
+  "corrections": [
+    {
+      "record": "QUOTE-1013",
+      "classification": "Punctuation clarification",
+      "original_archive_exact_excerpt": "not per se inconsistent with international law",
+      "source": "https://2017-2021.state.gov/secretary-michael-r-pompeo-remarks-to-the-press/index.html",
+      "note": "The existing collection excerpt uses commas around per se, as in contemporary CBS reporting; the direct State Department archived transcript does not. No substantive difference. Exact original punctuation is given here."
+    },
+    {
+      "record": "E629-004 and inherited November 2019 headlines",
+      "classification": "Chronology clarification",
+      "note": "Distinguish February 28 intention subject to hearing, November 21 decision announcing charges, and January 28 2020 filing in Jerusalem court following withdrawal of parliamentary immunity request. The announcement and filing are different procedural milestones. No finding of guilt.",
+      "sources": [
+        "https://abcnews.com/International/israels-prime-minister-benjamin-netanyahu-indicted-bribery-fraud/story?id=67199981",
+        "https://www.theguardian.com/world/2020/jan/28/netanyahu-withdraws-immunity-from-prosecution-request"
+      ]
+    },
+    {
+      "record": "MAP-647",
+      "classification": "Provisional historical statistical discrepancy",
+      "note": "November chart labels May Rafah movements 13.3K; earlier May report gives 12,988 and July chart ~13.0K. Preserve both as possibly revised data; no independent underlying series comparison yet.",
+      "sources": [
+        "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_november_2019.pdf",
+        "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_may_2019.pdf"
+      ]
+    }
+  ]
+}
