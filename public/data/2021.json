@@ -676,6 +676,19 @@
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
   },
   {
+    "id": "E637-007",
+    "event_date": "2021-03-31",
+    "publication_date": "2021-04-27",
+    "source": "UN OCHA / UNISPAL",
+    "kind": "Humanitarian infographic catalogue",
+    "title": "Gaza Strip: Snapshot – (March 2021) – OCHA Infographic",
+    "summary": "March access and humanitarian indicators; period endpoint rather than discrete event.",
+    "url": "https://www.un.org/unispal/document/gaza-strip-snapshot-march-2021-ocha-infographic/",
+    "notes": "Publication date from UN catalogue; OCHA PDF text retrieved, screenshots failed.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I399-010",
     "event_date": "2021-04-06",
     "publication_date": "2021-05-06",
@@ -726,6 +739,19 @@
     "notes": "Announcement rather than verified disbursement; separate March $15m announcement.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+  },
+  {
+    "id": "E637-001",
+    "event_date": "2021-04-07",
+    "publication_date": "2021-04-07",
+    "source": "Reuters / Yahoo",
+    "kind": "News article",
+    "title": "U.S. restores assistance for Palestinians, to provide $235 million in aid",
+    "summary": "Reports announced restoration of humanitarian and development funding, including UNRWA. Announcement is not evidence of disbursement.",
+    "url": "https://www.yahoo.com/news/u-restores-assistance-palestinians-235-180411698.html",
+    "notes": "Syndicated Reuters; indexed text; corroborated by Blinken statement.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I399-012",
@@ -793,6 +819,19 @@
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
   },
   {
+    "id": "E637-002",
+    "event_date": "2021-04-22",
+    "publication_date": "2021-04-23",
+    "source": "Associated Press / VOA",
+    "kind": "News article",
+    "title": "Israeli Police Arrest Dozens in Night of Chaos in Jerusalem",
+    "summary": "Reports police clashes with Palestinians protesting Ramadan access restrictions and separately with Jewish extremists marching against Arabs.",
+    "url": "https://www.voanews.com/a/middle-east_israeli-police-arrest-dozens-night-chaos-jerusalem/6204986.html",
+    "notes": "Event spans April 22–23; police claims attributed; indexed text.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I399-017",
     "event_date": "2021-04-23",
     "publication_date": "2021-04-23",
@@ -817,6 +856,32 @@
     "notes": "Temporary easing, not resolution of Jerusalem disputes.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+  },
+  {
+    "id": "E637-003",
+    "event_date": "2021-04-25",
+    "publication_date": "2021-04-25",
+    "source": "DW News",
+    "kind": "Broadcast catalogue",
+    "title": "Protesters in Jerusalem call for peace after nightly clashes | DW News",
+    "summary": "Catalogue describes an anti-hatred demonstration and ongoing clashes after restrictions at Damascus Gate.",
+    "url": "https://www.youtube.com/watch?v=v6AAyRe20W4",
+    "notes": "Upload date checked; footage date not independently established; playback unverified.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E637-004",
+    "event_date": "2021-04-25",
+    "publication_date": "2021-04-26",
+    "source": "WAFA",
+    "kind": "Official attributed remarks",
+    "title": "President Abbas reiterates no elections can be held without Jerusalem",
+    "summary": "Abbas said elections must include East Jerusalem Palestinians as voters and candidates.",
+    "url": "https://english.wafa.ps/Pages/Details/124208",
+    "notes": "Sunday meeting; Monday publication; attributed official English rendering.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-004",
@@ -897,6 +962,32 @@
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
   },
   {
+    "id": "E637-005",
+    "event_date": "2021-04-27",
+    "publication_date": "2021-04-27",
+    "source": "Human Rights Watch",
+    "kind": "NGO press release",
+    "title": "Abusive Israeli Policies Constitute Crimes of Apartheid, Persecution",
+    "summary": "Announces NGO legal findings concerning apartheid and persecution; not a judicial judgment.",
+    "url": "https://www.hrw.org/news/2021/04/27/abusive-israeli-policies-constitute-crimes-apartheid-persecution",
+    "notes": "Companion release to existing full report; indexed text.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E637-006",
+    "event_date": "2021-04-27",
+    "publication_date": "2021-04-27",
+    "source": "Israel National News",
+    "kind": "News article",
+    "title": "Israel dismisses 'propaganda' HWR report by BDS supporter",
+    "summary": "Reports Israeli Foreign Ministry rejection of HRW findings and accusations of bias; rejection is an attributed position.",
+    "url": "https://www.israelnationalnews.com/news/305150",
+    "notes": "Headline spelling HWR preserved. Reuters independently reports rejection; original ministry release not retrieved.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I399-021",
     "event_date": "2021-04-28",
     "publication_date": "2021-05-11",
@@ -934,6 +1025,19 @@
     "notes": "Published April 30; meeting April 29. Stated rationale not independently established as sole cause.",
     "language": "English (publisher text or translation)",
     "status": "Published text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E637-008",
+    "event_date": "2021-04-29",
+    "publication_date": "2021-04-30",
+    "source": "Reuters / Euronews",
+    "kind": "News article",
+    "title": "Palestinian parliamentary elections delayed, says Abbas, blaming Israel",
+    "summary": "Reports postponement, East Jerusalem dispute, Fatah divisions, Hamas objection and Israeli officials saying no formal decision had been announced.",
+    "url": "https://www.euronews.com/2021/04/30/us-palestinians-elections-delay",
+    "notes": "Leadership meeting April 29; report April 30; direct syndicated text checked.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-006",
@@ -986,6 +1090,19 @@
     "notes": "End-of-month reporting index; includes Palestinian workers vaccinated by Israel; not unique to one programme.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+  },
+  {
+    "id": "E637-009",
+    "event_date": "2021-04-30",
+    "publication_date": "2021-04-30",
+    "source": "UNSCO",
+    "kind": "Official statement",
+    "title": "Statement by UN Special Coordinator Tor Wennesland on the Postponement of Palestinian Legislative Council elections",
+    "summary": "Expresses concern over delay and urges a timely new date and inclusive voting in East Jerusalem.",
+    "url": "https://unsco.unmissions.org/en/node/14234",
+    "notes": "Indexed institutional text; direct open failed; UN press briefing corroborates.",
+    "language": "English (published text or translation)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I400-001",
