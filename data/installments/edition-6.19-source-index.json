@@ -1,0 +1,57 @@
+{
+  "edition": "6.19",
+  "period": "March–April 2018",
+  "classification": "Incremental source index; not integrated annual data",
+  "sources": [
+    {
+      "id": "E619-001",
+      "event_date": "2018-03-23",
+      "url": "https://www.govinfo.gov/app/details/PLAW-115publ141"
+    },
+    {
+      "id": "E619-002",
+      "event_date": "2018-03-25",
+      "url": "https://www.foxnews.com/world/israel-pm-lauds-us-law-to-curb-palestinian-aid"
+    },
+    {
+      "id": "E619-003",
+      "event_date": "2018-03-26",
+      "url": "https://www.un.org/unispal/document/special-coordinator-mladenov-briefs-security-council-report-on-security-council-resolution-2334-verbatim-record-2/"
+    },
+    {
+      "id": "E619-004",
+      "event_date": "2018-03-30",
+      "url": "https://www.un.org/unispal/en/document/palestine-gaza-outbreak-of-violence-european-commission-news-item"
+    },
+    {
+      "id": "E619-005",
+      "event_date": "2018-04-07",
+      "url": "https://www.foxnews.com/world/gaza-buries-journalist-who-died-after-covering-mass-protests"
+    },
+    {
+      "id": "E619-006",
+      "event_date": "2018-03-31",
+      "url": "https://www.un.org/unispal/en/document/gaza-crossings-operations-status-ocha-monthly-update-march-2018"
+    },
+    {
+      "id": "E619-007",
+      "event_date": "2018-04-25",
+      "url": "https://cpj.org/2018/04/second-palestinian-journalist-dies-from-injuries-s/"
+    },
+    {
+      "id": "E619-008",
+      "event_date": "2018-04-26",
+      "url": "https://www.foxnews.com/world/un-envoy-urges-action-to-prevent-gaza-escalation"
+    },
+    {
+      "id": "E619-009",
+      "event_date": "2018-04-26",
+      "url": "https://www.un.org/unispal/en/document/special-coordinator-mladenov-briefs-security-council-on-the-situation-in-the-middle-east-including-the-palestinian-question-open-debate-verbatim-record-3"
+    },
+    {
+      "id": "E619-010",
+      "event_date": "2018-04-30",
+      "url": "https://unsco.unmissions.org/en/node/14158"
+    }
+  ]
+}
