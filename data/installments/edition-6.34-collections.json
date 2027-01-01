@@ -1,0 +1,86 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-652",
+      "title": "September 2020 Gaza access map — visual verification addendum to MAP-151",
+      "period": "September 2020",
+      "publication_date": "2020-10-23",
+      "created": "Exact creation date unverified",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_key_trends_and_indicators_september_2020.pdf",
+      "classification": "Contemporary thematic access map; verification of existing item",
+      "summary": "Page 1 visually inspected: armistice line, international boundary, crossings and maritime access zones are distinguished. HTML reports 409 Erez exits and 370 entries; Rafah 1,700 entries and 2,659 exits. Temporary WHO permit mechanism began September 6. These are access indicators, not cadastral title or sovereign boundaries.",
+      "support": "https://www.ochaopt.org/content/gaza-strip-snapshot-september-2020",
+      "uncertainty": "Second PDF page screenshot failed; access figures checked in publisher HTML. Geometry and individual cases not independently verified.",
+      "rights": "Link only; item rights unverified"
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-1023",
+      "title": "Abbas — UN General Assembly, mandate to negotiate",
+      "date": "2020-09-25",
+      "publication_date": "2020-09-25",
+      "source": "United Nations official video description",
+      "url": "https://www.youtube.com/watch?v=TR4v9WKH2XQ",
+      "classification": "Attributed English translation in institutional catalogue",
+      "quote": "has not given a mandate to anyone to speak or negotiate on behalf of the Palestinian people.",
+      "language": "Arabic original; English catalogue translation",
+      "summary": "Abbas rejected normalization without Palestinian participation; also called for a multilateral peace conference.",
+      "support": "https://digitallibrary.un.org/record/3903142/files/A_75_PV.10-EN.pdf#page=16",
+      "uncertainty": "Original Arabic wording and audio alignment pending; official record annex screenshot failed."
+    },
+    {
+      "id": "QUOTE-1024",
+      "title": "Abraham Accords Declaration — cooperation",
+      "date": "2020-09-15",
+      "publication_date": "2020-09-15",
+      "source": "White House",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/the-abraham-accords-declaration/",
+      "classification": "Official written English declaration",
+      "quote": "developing friendly relations among States advances the interests of lasting peace in the Middle East and around the world.",
+      "language": "English published text",
+      "summary": "Collective diplomatic aspiration, not proof of achieved Palestinian final-status settlement.",
+      "uncertainty": "No final territorial borders specified."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-956",
+      "title": "White House Abraham Accords Signing Ceremony",
+      "date": "2020-09-15",
+      "publication_date": "2020-09-15",
+      "source": "C-SPAN verified channel",
+      "url": "https://www.youtube.com/watch?v=L-3gaXlakQ0",
+      "classification": "Institutional video catalogue",
+      "summary": "Signing ceremony with Trump, Netanyahu and foreign ministers of UAE and Bahrain; companion to AV-201, a separate publisher recording.",
+      "support": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-minister-bin-zayed-minister-al-zayani-abraham-accords-signing-ceremony/",
+      "duration": "Unverified",
+      "language": "English and interpreted remarks; audio not checked",
+      "uncertainty": "Full playback, duration, completeness and transcript alignment unverified.",
+      "rights": "Link only; item-level rights unverified"
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1401",
+      "title": "Arab Peace Initiative versus bilateral normalization: diplomatic sequence",
+      "classification": "Comparative primary-document analysis",
+      "summary": "The 2002 initiative linked comprehensive peace and normal relations to withdrawal, Palestinian statehood and a negotiated refugee solution. Bahrain and UAE normalized separately in 2020; advocates argued direct relations could advance peace, Abbas opposed the change in sequence and sought international negotiations. These instruments did not settle Palestinian final-status issues. Palestinian leadership relinquished the Arab League council chair, not membership.",
+      "url": "https://www.un.org/unispal/en/document/auto-insert-181223",
+      "support": "https://bh.usembassy.gov/joint-statement-of-the-united-states-the-kingdom-of-bahrainand-the-state-of-israel/ ; https://treaties.un.org/Pages/showDetails.aspx?objid=08000002805a7d2b ; https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805a7d1f ; https://www.dawn.com/news/1581039",
+      "counterevidence": "https://www.un.org/unispal/document/general-assembly-75th-session-10th-and-11th-meetings-press-release-ga-12271-excerpts-pending/",
+      "uncertainty": "Future diplomatic outcomes and legal enforceability of broad commitments not established; no inference of collective consent."
+    },
+    {
+      "id": "CASE-1402",
+      "title": "Sudan: normalization announcement versus sanctions rescission",
+      "classification": "Contemporary documents and retrospective official confirmation",
+      "summary": "October 23 joint statement announced normalization and prospective negotiations; separate press statement notified Congress of intent to remove Sudan from terrorism list and reported $335 million escrow. State Department and Treasury identify December 14 as effective rescission. Distinguish that action from comprehensive sanctions relief or a completed bilateral treaty; Sudan was not a signatory of the September 15 instruments.",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-united-states-republic-sudan-state-israel/",
+      "support": "https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-sudan/ ; https://2021-2025.state.gov/reports/country-reports-on-terrorism-2020/sudan/ ; https://ofac.treasury.gov/faqs/836/",
+      "counterevidence": "https://abcnews.com/Politics/trump-lifts-sanctions-sudan-announces-deal-israel/story?id=73788360",
+      "uncertainty": "Actual diplomatic implementation, domestic ratification and later agreements require further research."
+    }
+  ]
+}
