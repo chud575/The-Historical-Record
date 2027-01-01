@@ -1599,6 +1599,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "E633-001",
+    "event_date": "2020-07-01",
+    "publication_date": "2020-07-01",
+    "source": "The Independent",
+    "kind": "News article",
+    "title": "Israel’s annexation plan: Netanyahu misses target date for starting controversial move",
+    "summary": "Reports that July 1 passed without the planned move; date was an earliest procedural opportunity, not automatic annexation.",
+    "url": "https://www.independent.co.uk/news/world/middle-east/israel-annexation-plan-west-bank-palestine-trump-benny-gantz-us-a9595416.html",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
+  },
+  {
     "id": "I395-003",
     "event_date": "2020-07-03",
     "publication_date": "2020-07-28",
@@ -1623,6 +1636,19 @@
     "notes": "Syndicated Reuters; anonymous minister account, not proof of all cabinet proceedings.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-002",
+    "event_date": "2020-07-20",
+    "publication_date": "2020-07-20",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "End of Palestinian Authority coordination with Israel in response to annexation threat: decision already impacting medical referrals",
+    "summary": "Retrospective assessment of medical referrals following May 19 disengagement; publication date used.",
+    "url": "https://www.ochaopt.org/content/end-palestinian-authority-coordination-israel-response-annexation-threat-decision-already",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
   },
   {
     "id": "I395-004",
@@ -1755,6 +1781,58 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "E633-003",
+    "event_date": "2020-08-13",
+    "publication_date": "2020-08-13",
+    "source": "UAE Ministry of Foreign Affairs",
+    "kind": "Primary document",
+    "title": "Joint statement of the United States, the State of Israel and the United Arab Emirates",
+    "summary": "Joint announcement of normalization and suspension of proposed sovereignty declaration; not signed treaty or permanent renunciation.",
+    "url": "https://www.mofa.gov.ae/en/mediahub/news/2020/8/13/13-08-2020-uae-statement",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-004",
+    "event_date": "2020-08-13",
+    "publication_date": "2020-08-13",
+    "source": "WAFA",
+    "kind": "Primary document",
+    "title": "بيان صادر عن القيادة الفلسطينية",
+    "summary": "Palestinian leadership condemns normalization and disputes the value of temporary annexation suspension; attributed institutional position.",
+    "url": "https://wafa.ps/news/2020/8/13/%D8%A8%D9%8A%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-7519",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "Arabic",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-005",
+    "event_date": "2020-08-13",
+    "publication_date": "2020-08-13",
+    "source": "WAFA",
+    "kind": "Official translation",
+    "title": "Palestinian leadership: Israel-Emirates deal is a betrayal of Jerusalem",
+    "summary": "English account of statement read by Nabil Abu Rudeinah on Palestine TV; separate language source, not a second event.",
+    "url": "https://english.wafa.ps/Pages/Details/118856",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-006",
+    "event_date": "2020-08-13",
+    "publication_date": "2020-08-14",
+    "source": "JTA",
+    "kind": "News article",
+    "title": "Netanyahu says West Bank annexation 'remains on the table' following Israel-UAE agreement",
+    "summary": "August 14 report of August 13 remarks; distinguishes Netanyahu, Trump and ambassador Friedman on temporary suspension.",
+    "url": "https://www.jta.org/2020/08/14/politics/netanyahu-says-west-bank-annexation-remains-on-the-table-following-israel-uae-agreement",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
+  },
+  {
     "id": "I161-006",
     "event_date": "2020-08-14",
     "publication_date": "2020-08-14",
@@ -1807,6 +1885,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "E633-007",
+    "event_date": "2020-08-16",
+    "publication_date": "2020-08-16",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Full Robert O'Brien: 'Hopeful' Other Countries Will Sign Deals Similar To Israel-UAE Agreement",
+    "summary": "Verified broadcaster catalogue, Meet the Press interview; full playback and exact broadcast wording unverified.",
+    "url": "https://www.youtube.com/watch?v=Mz2_RbS-4uE",
+    "notes": "Catalogue titles are not on-air quotations.",
+    "language": "English (published text or translation)",
+    "status": "Indexed or publisher text/metadata checked; playback not verified"
+  },
+  {
     "id": "I395-012",
     "event_date": "2020-08-18",
     "publication_date": "2020-08-18",
@@ -1818,6 +1909,19 @@
     "notes": "Contemporary reporting; corroborated by OCHA; legal proportionality unresolved.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-008",
+    "event_date": "2020-08-19",
+    "publication_date": "2020-08-19",
+    "source": "Congressional Research Service",
+    "kind": "Research report",
+    "title": "Israel-UAE Normalization and Suspension of West Bank Annexation",
+    "summary": "Contemporary congressional research analysis, not a legal adjudication; indexed text retrieved.",
+    "url": "https://www.everycrsreport.com/files/2020-08-19_IN11485_3fc2ea061e6b15222453f3be3a75178de084bd7d.pdf",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
   },
   {
     "id": "I395-013",
@@ -1922,6 +2026,58 @@
     "notes": "Period-end index, same source as August 11 and 24. Egypt truckloads 1,291 vs 348 in July = 3.71 times, not almost triple as narrative claims.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-009",
+    "event_date": "2020-08-31",
+    "publication_date": "2020-08-31",
+    "source": "US Government Publishing Office",
+    "kind": "Primary document",
+    "title": "Joint Statement by President Trump, Prime Minister Benjamin Netanyahu of Israel, and Crown Prince Mohammed bin Zayed Al Nuhayyan of Abu Dhabi, Deputy Supreme Commander of the Armed Forces of the United Arab Emirates",
+    "summary": "Follow-up joint statement describes normalization and diplomatic implementation.",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202000633/html/DCPD-202000633.htm",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-010",
+    "event_date": "2020-08-31",
+    "publication_date": "2020-08-31",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Primary document",
+    "title": "Israeli and US delegations arrive in the UAE",
+    "summary": "Official account and translated remarks of Meir Ben-Shabbat following delegation arrival.",
+    "url": "https://www.gov.il/en/pages/israeli-and-us-delegations-arrive-in-the-uae-31-august-2020",
+    "notes": "Contemporary source; underlying claims are not independently adjudicated.",
+    "language": "English (published text or translation)",
+    "status": "Publisher or indexed text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E633-011",
+    "event_date": "2020-08-31",
+    "publication_date": "2020-08-31",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "Kushner, Israeli officials take first commercial flight from Israel to UAE",
+    "summary": "Broadcaster catalogue lists 2:19 clip; playback unverified.",
+    "url": "https://www.foxnews.com/video/6186258832001",
+    "notes": "Catalogue titles are not on-air quotations.",
+    "language": "English (published text or translation)",
+    "status": "Indexed or publisher text/metadata checked; playback not verified"
+  },
+  {
+    "id": "E633-012",
+    "event_date": "2020-08-31",
+    "publication_date": "2020-08-31",
+    "source": "U.S. Embassy Jerusalem",
+    "kind": "Video catalogue",
+    "title": "The first direct El-Al flight to the United Arab Emirates departs Ben Gurion Airport, August 31 2020",
+    "summary": "Institutional upload on event date; footage catalogue, not authenticated complete recording.",
+    "url": "https://www.youtube.com/watch?v=7vDz3XR70ME",
+    "notes": "Catalogue titles are not on-air quotations.",
+    "language": "English (published text or translation)",
+    "status": "Indexed or publisher text/metadata checked; playback not verified"
   },
   {
     "event_date": "2020-09-01",
