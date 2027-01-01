@@ -1,0 +1,26 @@
+{
+  "edition": "6.35",
+  "items": [
+    {
+      "finding": "Humsa: initial OCHA Nov 4 count 76 structures, Nov 6 and later reports 83; both report 73 displaced. Preserve dated counts.",
+      "sources": [
+        "https://www.ochaopt.org/content/west-bank-witnesses-largest-demolition-years",
+        "https://www.ochaopt.org/poc/20-october-2-november-2020"
+      ]
+    },
+    {
+      "finding": "Western Sahara proclamation signed Dec 4, released Dec 10; UNGA resolution adopted Dec 10, issued Dec 21.",
+      "sources": [
+        "https://trumpwhitehouse.archives.gov/presidential-actions/proclamation-recognizing-sovereignty-kingdom-morocco-western-sahara/",
+        "https://digitallibrary.un.org/record/3895872/files/A_RES_75_106-EN.pdf"
+      ]
+    },
+    {
+      "finding": "December OCHA report published Jan 22 2021; existing records using December dates are reporting-period references, not publication dates. July shooting incident chart shows 48 vs prior 50; underlying series not reconciled.",
+      "sources": [
+        "https://www.ochaopt.org/content/gaza-strip-snapshot-december-2020",
+        "https://www.ochaopt.org/sites/default/files/gaza_snapshot_december_2020.pdf"
+      ]
+    }
+  ]
+}
