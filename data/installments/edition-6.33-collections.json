@@ -1,0 +1,108 @@
+{
+  "edition": "6.33",
+  "period": "July–August 2020",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-651",
+        "title": "Gaza Strip: Snapshot — July 2020",
+        "period": "July 2020",
+        "created": "Exact creation date unverified",
+        "publication_date": "2020-08-25",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_key_trends_and_indicators_july_2020.pdf",
+        "classification": "Contemporary thematic access map",
+        "summary": "Page 1 visually checked: crossing locations, closed crossings, fishing-access restrictions and armistice/international boundary legend. OCHA reports 325 Erez exits, 305 entries and 9,556 incoming truckloads via Kerem Shalom. These describe access, not sovereign title or ownership.",
+        "support": "https://www.ochaopt.org/content/gaza-strip-snapshot-july-2020",
+        "uncertainty": "Second PDF page screenshot failed; figures corroborated by publisher HTML. Exact geometry and rights unverified.",
+        "rights": "Link only; reproduction rights unverified"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1021",
+        "title": "US–Israel–UAE joint statement — suspension",
+        "date": "2020-08-13",
+        "publication_date": "2020-08-13",
+        "source": "UAE Ministry of Foreign Affairs",
+        "url": "https://www.mofa.gov.ae/en/mediahub/news/2020/8/13/13-08-2020-uae-statement",
+        "classification": "Official joint written statement; English published text",
+        "quote": "Israel will suspend declaring sovereignty over areas outlined in the President’s Vision for Peace",
+        "language": "English (published text)",
+        "summary": "The document establishes suspension, not an express permanent abandonment of annexation.",
+        "support": "https://www.govinfo.gov/content/pkg/DCPD-202000600/html/DCPD-202000600.htm",
+        "uncertainty": "No final boundary or duration specified in this clause."
+      },
+      {
+        "id": "QUOTE-1022",
+        "title": "Palestinian leadership — rejection of normalization",
+        "date": "2020-08-13",
+        "publication_date": "2020-08-13",
+        "source": "WAFA Arabic statement",
+        "url": "https://wafa.ps/news/2020/8/13/%D8%A8%D9%8A%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-7519",
+        "classification": "Official published Arabic statement; translation by editor",
+        "quote": "لا يحق لدولة الإمارات أو أية جهة أخرى، التحدث بالنيابة عن الشعب الفلسطيني",
+        "language": "Arabic; English translation: The UAE or any other party has no right to speak on behalf of the Palestinian people.",
+        "summary": "Leadership rejects the joint declaration and argues that normalization should not be exchanged for temporary suspension. WAFA reports the statement was read on television by Nabil Abu Rudeinah.",
+        "support": "https://english.wafa.ps/Pages/Details/118856",
+        "uncertainty": "Original oral delivery not authenticated; political claims attributed."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-955",
+        "title": "The first direct El-Al flight to the United Arab Emirates departs Ben Gurion Airport, August 31 2020",
+        "date": "2020-08-31",
+        "publication_date": "2020-08-31",
+        "source": "U.S. Embassy Jerusalem YouTube channel",
+        "url": "https://www.youtube.com/watch?v=7vDz3XR70ME",
+        "classification": "Institutional video catalogue; completeness unverified",
+        "summary": "Departure of US and Israeli delegation for Abu Dhabi; companion ABC report documents arrival and Palestinian opposition.",
+        "duration": "Unverified; companion Fox clip 2:19",
+        "language": "Audio and subtitles unverified",
+        "rights": "Link only; item rights unverified",
+        "support": "https://www-cdn.abcnews.com/Politics/us-delegation-leads-historic-flight-israel-uae-discuss/story?id=72727105",
+        "uncertainty": "Full playback and transcript not checked; no claim of unedited recording."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1399",
+        "title": "Normalization versus permanent renunciation of West Bank annexation",
+        "classification": "Comparative documentary assessment",
+        "summary": "July 1 passed without annexation. August 13 joint wording suspended the planned sovereignty declaration. UAE framed this as protecting prospects for two states; Netanyahu described delay, and Palestinian leadership rejected normalization in exchange for suspension. The agreement did not enact borders or guarantee permanent abandonment. UN treaty registry distinguishes August announcement, September 15 signing and January 5 2021 entry into force.",
+        "url": "https://www.mofa.gov.ae/en/mediahub/news/2020/8/13/13-08-2020-uae-statement",
+        "support": "https://www.jta.org/2020/08/14/politics/netanyahu-says-west-bank-annexation-remains-on-the-table-following-israel-uae-agreement",
+        "counterevidence": "https://wafa.ps/news/2020/8/13/%D8%A8%D9%8A%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-7519",
+        "uncertainty": "Private negotiations and future implementation require separate evidence.",
+        "timeline": [
+          {
+            "date": "2020-08-13",
+            "detail": "Joint announcement",
+            "url": "https://www.mofa.gov.ae/en/mediahub/news/2020/8/13/13-08-2020-uae-statement"
+          },
+          {
+            "date": "2020-09-15",
+            "detail": "Treaty signed (later corroboration)",
+            "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805a7d1f"
+          },
+          {
+            "date": "2021-01-05",
+            "detail": "Treaty entered into force",
+            "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805a7d1f"
+          }
+        ]
+      },
+      {
+        "id": "CASE-1400",
+        "title": "Gaza access restrictions, coordination and August de-escalation",
+        "classification": "Comparative humanitarian and diplomatic assessment",
+        "summary": "OCHA documents reduced exits amid pandemic restrictions and halted PA coordination. Israel cites security concerns over Hamas; Palestinian and humanitarian actors call for easing restrictions. Reuters reported August 31 Qatari-mediated understandings including conditional crossing and fishing easements. Neither report proves durable peace or resolves legal responsibility for every restriction.",
+        "url": "https://www.ochaopt.org/content/gaza-strip-snapshot-july-2020",
+        "support": "https://kfgo.com/2020/08/31/israel-hamas-agree-to-restore-calm-along-gaza-border/",
+        "counterevidence": "https://www.ochaopt.org/content/end-palestinian-authority-coordination-israel-response-annexation-threat-decision-already",
+        "uncertainty": "Individual case causality, subsequent implementation and legal assessment require further evidence."
+      }
+    ]
+  }
+}
