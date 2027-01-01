@@ -91,6 +91,19 @@
     "status": "Publisher or institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2019-01-15",
+    "publication_date": "2019-01-15",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "UN Chief on the Handover of the Group of 77 Chairmanship to Palestine",
+    "summary": "Guterres welcomed the transfer from Egypt to Palestine for 2019.",
+    "url": "https://www.youtube.com/watch?v=xdZMQR8TnnU",
+    "notes": "Verified institutional channel and upload date; no playback.",
+    "id": "E624-001",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I386-005",
     "event_date": "2019-01-25",
     "publication_date": "2019-01-25",
@@ -104,6 +117,45 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2019-01-28",
+    "publication_date": "2019-01-28",
+    "source": "Times of Israel",
+    "kind": "Liveblog",
+    "title": "PM ends mission of international force in Hebron, saying it ‘acts against us’",
+    "summary": "Netanyahu announced he would not renew TIPH; reported Israeli complaints about observer conduct.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/pm-ends-mission-of-international-force-in-hebron-saying-it-acts-against-us/",
+    "notes": "Attributed official statement via publisher; mandate ended Jan 31.",
+    "id": "E624-002",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2019-01-29",
+    "publication_date": "2019-01-29",
+    "source": "WAFA",
+    "kind": "News article",
+    "title": "Palestinian government submits resignation to President Abbas",
+    "summary": "Cabinet submitted resignation and stated it would continue in a caretaker role.",
+    "url": "https://english.wafa.ps/Pages/Details/97184",
+    "notes": "Official Palestinian news agency; English rendition.",
+    "id": "E624-003",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2019-01-29",
+    "publication_date": "2019-01-29",
+    "source": "Reuters / Euronews",
+    "kind": "Syndicated news article",
+    "title": "Palestinian prime minister tenders resignation, government's to Abbas",
+    "summary": "Reuters reported Hamdallah’s resignation and implications for reconciliation.",
+    "url": "https://www.euronews.com/2019/01/29/palestinian-prime-minister-tenders-resignation-governments-to-abbas",
+    "notes": "Syndicated Reuters; separate from WAFA statement.",
+    "id": "E624-004",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I386-006",
     "event_date": "2019-01-30",
     "publication_date": "2019-01-30",
@@ -115,6 +167,32 @@
     "notes": "Prospective report; not a disbursement audit.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-01-31",
+    "publication_date": "2021-03-29",
+    "source": "US GAO",
+    "kind": "Retrospective audit",
+    "title": "West Bank and Gaza Aid: Should Funding Resume, Increased Oversight of Subawardee Compliance with USAID's Antiterrorism Policies and Procedures May Reduce Risks",
+    "summary": "GAO confirms cessation of ESF program implementation on Jan 31, 2019 and distinguishes direct-award compliance from subaward monitoring deficiencies.",
+    "url": "https://www.gao.gov/products/gao-21-332",
+    "notes": "GAO-21-332; retrospective, not contemporaneous news or proof of particular diversion.",
+    "id": "E624-005",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2019-01-31",
+    "publication_date": "2019-02-02",
+    "source": "Euronews",
+    "kind": "News article",
+    "title": "US cuts all aid to Palestinians in the occupied West Bank and Gaza",
+    "summary": "Report on termination of bilateral assistance and effects on local projects.",
+    "url": "https://www.euronews.com/2019/02/02/us-cuts-all-aid-to-palestinians-in-the-occupied-west-bank-and-gaza",
+    "notes": "Headline is broader than GAO’s program-specific audit; other donor aid continued.",
+    "id": "E624-006",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I386-007",
@@ -182,6 +260,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2019-02-13",
+    "publication_date": "2019-02-13",
+    "source": "UN OCHA",
+    "kind": "Institutional report",
+    "title": "Overview: January 2019",
+    "summary": "January bulletin describes Rafah restrictions, increased fishing limits in parts of Gaza’s coastal waters, and TIPH departure.",
+    "url": "https://www.ochaopt.org/content/overview-january-2019",
+    "notes": "Publication date; January events; institutional assessments attributed.",
+    "id": "E624-007",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I386-012",
     "event_date": "2019-02-14",
     "publication_date": "2019-02-14",
@@ -193,6 +284,32 @@
     "notes": "Separate Polish release says 65 delegations; categories differ; attendance roster pending.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-02-14",
+    "publication_date": "2019-02-14",
+    "source": "White House",
+    "kind": "Official transcript",
+    "title": "Remarks by Vice President Pence and Prime Minister Netanyahu of Israel Before Bilateral Meeting",
+    "summary": "Bilateral remarks in Warsaw reaffirmed the US-Israel alliance.",
+    "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-vice-president-pence-prime-minister-netanyahu-israel-bilateral-meeting/",
+    "notes": "Public remarks only, not private meeting or negotiated agreement.",
+    "id": "E624-008",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2019-02-14",
+    "publication_date": "2019-02-14",
+    "source": "Reuters / Euronews",
+    "kind": "Syndicated news article",
+    "title": "Pence, at summit, lashes out at Europeans over Iran",
+    "summary": "Warsaw conference included Israel and Gulf states; Palestinians and Iran absent.",
+    "url": "https://www.euronews.com/2019/02/14/pompeo-urges-new-era-of-cooperation-in-middle-east-meeting",
+    "notes": "Syndicated Reuters; no permanent-status agreement established.",
+    "id": "E624-009",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I386-013",
@@ -208,6 +325,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "event_date": "2019-02-17",
+    "publication_date": "2019-02-17",
+    "source": "Reuters / Euronews",
+    "kind": "Syndicated news article",
+    "title": "Israel trims funds to Palestinians over militant stipends",
+    "summary": "Israeli security cabinet announced deductions from Palestinian tax revenues over prisoner-related payments.",
+    "url": "https://www.euronews.com/2019/02/17/israel-to-deduct-138-million-from-palestinian-funds-over-prisoner-stipends",
+    "notes": "Distinguish collected taxes from foreign aid; Israeli and Palestinian interpretations differ.",
+    "id": "E624-010",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
     "id": "I386-014",
     "event_date": "2019-02-26",
     "publication_date": "2019-02-26",
@@ -219,6 +349,32 @@
     "notes": "Plan not yet released; no final terms inferred.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-02-26",
+    "publication_date": "2019-02-26",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Israeli Prime Minister Benjamin Netanyahu faces blowback after partnering with racist party",
+    "summary": "ABC reported criticism by AJC and AIPAC of a political alliance involving Otzma Yehudit; Netanyahu disputed critics’ consistency.",
+    "url": "https://abcnews.com/International/israeli-prime-minister-benjamin-netanyahu-faces-blowback-partnering/story?id=61313388",
+    "notes": "Headline is publisher wording; criticisms and rebuttal attributed.",
+    "id": "E624-011",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2019-02-26",
+    "publication_date": "2019-02-26",
+    "source": "UN OCHA / UNISPAL",
+    "kind": "Map catalogue",
+    "title": "Gaza Crossings’ Operations Status: OCHA Monthly Update (Jan. 2019)",
+    "summary": "January crossing report catalogued on February 26; Rafah and Erez movement restrictions documented.",
+    "url": "https://www.un.org/unispal/document/gaza-crossings-operations-status-ocha-monthly-update-jan-2019/",
+    "notes": "PDF creation Feb 14; screenshot failed; see MAP-642.",
+    "id": "E624-012",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I386-015",
@@ -310,6 +466,45 @@
     "notes": "Full text reproduction; original PDF not audited. Related release already indexed; not independent corroboration.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2019-02-28",
+    "publication_date": "2019-02-28",
+    "source": "CNN / WRAL",
+    "kind": "Syndicated news article",
+    "title": "UN: Israel may have committed war crimes during Gaza protests",
+    "summary": "CNN reported commission findings and Israeli rejection, including commission criticism of Hamas.",
+    "url": "https://www.wral.com/archive/18224752/",
+    "notes": "Syndicated by WRAL; reasonable-grounds findings, not convictions.",
+    "id": "E624-013",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2019-02-28",
+    "publication_date": "2019-02-28",
+    "source": "Reuters / Euronews",
+    "kind": "Syndicated news article",
+    "title": "Israel rejects U.N. report on Gaza deaths as 'theatre of the absurd'",
+    "summary": "Acting foreign minister Israel Katz rejected the commission report and invoked self-defence.",
+    "url": "https://www.euronews.com/2019/02/28/israel-rejects-un-report-on-gaza-deaths-as-theatre-of-the-absurd",
+    "notes": "Attributed response, not independent refutation.",
+    "id": "E624-014",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
+  },
+  {
+    "event_date": "2019-02-28",
+    "publication_date": "2019-02-28",
+    "source": "MSNBC (NBC reporter)",
+    "kind": "Video catalogue",
+    "title": "Israeli Prime Minister Benjamin Netanyahu Indicted For Bribery And Fraud | Velshi & Ruhle | MSNBC",
+    "summary": "Catalogue reports attorney general announcement; actual February decision was intent to indict subject to hearing, not formal November indictment.",
+    "url": "https://www.youtube.com/watch?v=SP4VAGK6Nyk",
+    "notes": "Official channel now branded MS NOW; NBC’s Matt Bradley credited; not NBC Nightly News; playback unverified. ABC March 1 report corroborates distinction.",
+    "id": "E624-015",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or catalogue retrieved; underlying claims subject to further audit"
   },
   {
     "id": "I155-006",
