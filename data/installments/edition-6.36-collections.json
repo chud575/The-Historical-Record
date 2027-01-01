@@ -1,0 +1,89 @@
+{
+  "edition": "6.36",
+  "period": "January–February 2021",
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-654",
+        "title": "Gaza Strip: Snapshot — January 2021",
+        "period": "January 2021",
+        "publication_date": "2021-03-01",
+        "created": "Exact creation date unverified",
+        "source": "UN OCHA",
+        "url": "https://www.ochaopt.org/sites/default/files/gaza_snapshot_january_2021.pdf",
+        "classification": "Contemporary thematic access map; indexed text only",
+        "summary": "Legend distinguishes armistice demarcation, international boundary, crossings and maritime access. January Erez exits 1,707 versus December 1,525; Rafah passenger crossing largely closed. 7,607 incoming Kerem Shalom and 887 Rafah goods truckloads; 509 outgoing truckloads.",
+        "uncertainty": "PDF screenshot failed for pages 1–2; third page not visually audited. Counts are movements, not persons; map does not adjudicate title or sovereignty. Catalogue: https://www.un.org/unispal/document/gaza-strip-snapshot-january-2021-ocha-infographic/",
+        "rights": "Link only; item rights unverified"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1027",
+        "title": "Mahmoud Abbas — 2021 election decree, article 1",
+        "date": "2021-01-15",
+        "publication_date": "2021-01-15",
+        "source": "Palestinian Central Elections Commission / Palestinian presidency",
+        "url": "https://www.elections.ps/Portals/0/PresidentialDecree_PLC_Presid_2021.pdf",
+        "classification": "Original Arabic written decree, extracted text; visual verification pending",
+        "quote": "الشعب الفلسطيني في القدس وجميع محافظات الوطن مدعو إلى انتخابات عامة حرة ومباشرة بالاقتراع السري",
+        "language": "Arabic; archive translation: The Palestinian people in Jerusalem and all governorates of the homeland are called to free and direct general elections by secret ballot.",
+        "summary": "Article 1 schedules legislative and presidential elections. Official presidency account confirms January 15 announcement.",
+        "uncertainty": "Extracted signature-page date appears as 5/01/2021; visual verification failed. Do not silently interpret it as January 15; decree announcement is independently dated January 15."
+      },
+      {
+        "id": "QUOTE-1028",
+        "title": "Richard Mills — US policy at Security Council",
+        "date": "2021-01-26",
+        "publication_date": "2021-01-26",
+        "source": "Reuters / KFGO",
+        "url": "https://kfgo.com/2021/01/26/at-u-n-washington-assures-support-for-two-state-solution-in-middle-east/",
+        "classification": "Attributed English quotation in contemporary syndicated Reuters reporting",
+        "quote": "support a mutually agreed, two-state solution",
+        "language": "English",
+        "summary": "Mills described the new administration's approach and plans for renewed Palestinian contacts; a policy declaration is not a negotiated agreement.",
+        "uncertainty": "Full original US transcript and audio synchronization not verified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-958",
+        "title": "UN ready to support Palestinian elections, new envoy tells Security Council (26 January 2021)",
+        "date": "2021-01-26",
+        "publication_date": "2021-01-26",
+        "source": "United Nations official channel",
+        "url": "https://www.youtube.com/watch?v=lPS-g-6xa38",
+        "classification": "Institutional recording catalogue",
+        "summary": "Tor Wennesland's briefing on elections, pandemic and territorial developments; companion UN meeting listing confirms date: https://www.un.org/unispal/en/events/security-council-meeting-on-the-situation-in-the-middle-east-including-the-palestinian-question-9",
+        "duration": "Unverified",
+        "language": "English catalogue; audio not checked",
+        "uncertainty": "Playback, duration, completeness and transcript alignment unverified.",
+        "rights": "Link only; reproduction rights unverified"
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1405",
+        "title": "ICC jurisdiction: statehood, borders and individual responsibility",
+        "date": "2021-02-05",
+        "classification": "Judicial decision with dissent and institutional explanation",
+        "url": "https://www.icc-cpi.int/court-record/icc-01/18-143",
+        "summary": "The majority held that Rome Statute territorial jurisdiction covers Gaza and the West Bank including East Jerusalem. The operative page 60 was visually verified in a reproduced decision. Kovács dissented on the territorial findings; the ruling did not decide final borders or individual guilt and did not itself open an investigation. Israel's non-party status and Oslo arrangements were contested; the Court distinguished jurisdiction over individuals from obligations of non-party states. The investigation opened March 3, 2021 (later development).",
+        "support": "https://ccrjustice.org/sites/default/files/attach/2021/01/2-5-21_Decision-Prosecution-request-ruling-territorial-jurisdiction-Palestine_w.pdf#page=60 ; https://www.icc-cpi.int/palestine",
+        "counterevidence": "https://www.icc-cpi.int/sites/default/files/itemsDocuments/palestine/210215-palestine-q-a-eng.pdf ; https://www.yahoo.com/news/israels-netanyahu-calls-icc-decision-021222124.html",
+        "uncertainty": "Full dissent and parties' submissions not audited. Political allegations of bias are not proved by the ruling or its dissent."
+      },
+      {
+        "id": "CASE-1406",
+        "title": "Vaccination access: public health administration versus occupation obligations",
+        "date": "2021-02-28",
+        "classification": "Comparative contemporary reporting and attributed institutional legal arguments",
+        "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-28",
+        "summary": "Israel's rapid program included Palestinian citizens and eligible East Jerusalem residents; most West Bank and Gaza Palestinians depended on different supply arrangements. Palestinian health administration under Oslo is relevant but does not by itself resolve the scope of Israeli obligations as occupying power. UN experts called for equitable access. OCHA documents West Bank campaign February 2, Gaza February 22 and approval of Israeli worker vaccination plan February 28. These facts show unequal timelines alongside limited cooperation, not blanket absence of all Palestinian vaccination or proof of a specific international crime.",
+        "support": "https://www.un.org/unispal/document/special-rapporteurs-call-on-israel-to-ensure-equal-access-to-covid-19-vaccines-for-palestinians-press-release/ ; https://abcnews.com/International/israel-leading-world-vaccinations-program-controversy/story?id=75253507",
+        "counterevidence": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-26 ; https://www.ochaopt.org/content/covid-19-emergency-situation-report-28",
+        "uncertainty": "Full treaty analysis, contemporaneous Israeli government position, procurement/coverage denominators and original patient testimony remain outstanding."
+      }
+    ]
+  }
+}
