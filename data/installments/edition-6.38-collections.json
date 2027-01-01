@@ -1,0 +1,83 @@
+[
+  {
+    "collection": "The Land Through Time",
+    "id": "MAP-656",
+    "title": "Gaza Strip: escalation of hostilities as of 3 June 2021",
+    "period": "May 2021 conflict; snapshot 3 June 2021",
+    "created": "2021-06-03 (document footer)",
+    "publication_date": "Unverified",
+    "source": "UN OCHA / UNISPAL",
+    "url": "https://www.un.org/unispal/wp-content/uploads/2021/06/OCHAGAZAESCALOFHO_060621.pdf",
+    "classification": "Contemporary thematic humanitarian map; PDF text checked",
+    "summary": "Legend distinguishes armistice demarcation, international boundary and crossing status. Report documents displacement, housing and service damage. It does not adjudicate sovereignty or cadastral title.",
+    "uncertainty": "Visual screenshot failed; exact cartographic geometry and web posting date unverified. Reported figures are dated and subject to revisions.",
+    "rights": "Link only; reproduction rights unverified"
+  },
+  {
+    "collection": "In Their Own Words",
+    "id": "QUOTE-1031",
+    "title": "Joe Biden — Gaza ceasefire remarks",
+    "date": "2021-05-20",
+    "publication_date": "2021-05-20",
+    "source": "US Government Publishing Office",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202100424/html/DCPD-202100424.htm",
+    "classification": "Official English transcript",
+    "quote": "Israel has agreed to a mutual, unconditional cease-fire",
+    "language": "English",
+    "summary": "Biden reports Netanyahu’s agreement and Egyptian confirmation of agreement by Hamas and other groups.",
+    "uncertainty": "Recording alignment not checked; statement is evidence of announcement, not a signed treaty."
+  },
+  {
+    "collection": "In Their Own Words",
+    "id": "QUOTE-1032",
+    "title": "Mahmoud Abbas — meeting with Blinken",
+    "date": "2021-05-25",
+    "publication_date": "2021-05-25",
+    "source": "US State Department",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-palestinian-authority-president-mahmoud-abbas-statements-to-the-press/",
+    "classification": "Official interpreter rendering",
+    "quote": "we also would like to thank President Biden and the U.S. administration for their efforts to achieve a ceasefire",
+    "language": "English interpretation; original Arabic not authenticated",
+    "summary": "Abbas credits US diplomatic efforts; Palestinian presidency corroborates thanks and Egyptian cooperation.",
+    "uncertainty": "Original Arabic and exact audiovisual delivery unverified."
+  },
+  {
+    "collection": "Video & Audio Archive",
+    "id": "AV-960",
+    "title": "Cease-fire between Israel and Gaza - UN chief at General Assembly Media Stakeout (20 May 2021)",
+    "date": "2021-05-20",
+    "publication_date": "2021-05-20",
+    "source": "United Nations official channel",
+    "url": "https://www.youtube.com/watch?v=BXDNjFzvjhA",
+    "classification": "Institutional recording catalogue",
+    "summary": "Media stakeout on ceasefire and reconstruction. Companion Fox News clip: https://www.foxnews.com/video/6255113711001 (catalogue duration 2:04).",
+    "duration": "Unverified",
+    "language": "English catalogue; recording language not independently checked",
+    "rights": "Link only; reproduction rights unverified",
+    "uncertainty": "Catalogue verified; no playback, duration, transcript synchronization or completeness audit."
+  },
+  {
+    "collection": "Building the Case...",
+    "id": "CASE-1409",
+    "title": "Sheikh Jarrah: private title claims versus occupation and refugee housing rights",
+    "date": "2021-05-10",
+    "classification": "Contemporary official statements and competing legal positions",
+    "url": "https://www.un.org/unispal/document/evictions-in-sheikh-jarrah-neighbourhood-of-east-jerusalem-ohchr-press-briefing-notes/",
+    "summary": "OHCHR describes threatened evictions of eight Palestinian refugee families and identifies two Israeli laws relevant to the litigation. UNRWA says families settled there in 1956 with Jordanian and UNRWA support; settler organization claims pre-state ownership. Israeli Foreign Ministry describes a private property dispute. Domestic litigation and international humanitarian law are distinct; neither ownership of every parcel nor regional sovereignty follows from the reported litigation.",
+    "support": "https://www.un.org/unispal/en/document/unrwa-joins-other-entities-in-raising-alarm-over-eight-sheikh-jarrah-families-at-risk-of-forced-eviction-statement",
+    "counterevidence": "https://www.timesofisrael.com/un-pending-israeli-evictions-in-east-jerusalem-could-be-a-war-crime/",
+    "uncertainty": "Original Ottoman deeds, Jordanian allocation agreements, title registry, judgments and appeals not authenticated. Motive and causal weight in May escalation remain contested."
+  },
+  {
+    "collection": "Building the Case...",
+    "id": "CASE-1410",
+    "title": "June vaccine exchange: announced cooperation versus failed implementation",
+    "date": "2021-06-18",
+    "classification": "Competing official accounts corroborated by AP reporting",
+    "url": "https://www.gov.il/en/pages/spoke_vaccines180621",
+    "summary": "Israel announced an exchange of 1–1.4 million near-expiry Pfizer doses for a later equivalent shipment. The PA canceled after inspecting a first batch estimated at 90,000 doses, asserting nonconformity. AP confirms cancellation. Announcement does not establish completed delivery, unsafe vaccine or sole responsibility for unequal coverage.",
+    "support": "https://english.wafa.ps/Pages/Details/125079",
+    "counterevidence": "https://spectrumnews1.com/ap-online/2021/06/18/israel-to-send-1m-coronavirus-vaccine-doses-to-palestinians",
+    "uncertainty": "Actual lot expiry dates, contract terms, cold chain records and subsequent shipment disposition not independently verified."
+  }
+]
