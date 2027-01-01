@@ -26,6 +26,19 @@
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
   },
   {
+    "id": "E636-001",
+    "event_date": "2021-01-14",
+    "publication_date": "2021-01-14",
+    "source": "UN human rights experts",
+    "kind": "Institutional statement",
+    "title": "Special Rapporteurs Call on Israel to Ensure Equal Access to COVID-19 Vaccines for Palestinians",
+    "summary": "Experts argued Israel had obligations to ensure equitable vaccine access, while noting that eligible Palestinian residents of East Jerusalem were offered vaccination.",
+    "url": "https://www.un.org/unispal/document/special-rapporteurs-call-on-israel-to-ensure-equal-access-to-covid-19-vaccines-for-palestinians-press-release/",
+    "notes": "Expert legal position, not a judgment.",
+    "language": "English",
+    "status": "Indexed institutional text checked"
+  },
+  {
     "id": "I164-001",
     "event_date": "2021-01-15",
     "publication_date": "2021-01-15",
@@ -39,6 +52,32 @@
     "status": "Published text checked; underlying factual audit pending"
   },
   {
+    "id": "E636-002",
+    "event_date": "2021-01-15",
+    "publication_date": "2021-01-15",
+    "source": "Associated Press / VOA",
+    "kind": "News article",
+    "title": "Abbas Decrees First Palestinian Elections in 15 Years",
+    "summary": "AP reported the proposed legislative and presidential elections and the political risks for Fatah and Hamas.",
+    "url": "https://www.voanews.com/a/middle-east_abbas-decrees-first-palestinian-elections-15-years/6200794.html",
+    "notes": "Syndicated AP; planned elections, not completed votes.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "E636-003",
+    "event_date": "2021-01-15",
+    "publication_date": "2021-01-15",
+    "source": "Palestinian presidency",
+    "kind": "Official statement",
+    "title": "President Abbas enacts decree-law on holding general elections",
+    "summary": "Legislative elections planned for May 22, presidential elections July 31 and National Council formation by August 31. Subsequent implementation must be checked separately.",
+    "url": "https://www.president.ps/Eng/NewsPage/491022",
+    "notes": "English official account; original Arabic decree already catalogued. Arabic PDF visual check unsuccessful.",
+    "language": "English (official rendering)",
+    "status": "Indexed institutional text checked"
+  },
+  {
     "id": "I164-002",
     "event_date": "2021-01-16",
     "publication_date": "2021-01-16",
@@ -50,6 +89,19 @@
     "notes": "Scheduled stages, not evidence that the elections occurred.",
     "language": "English",
     "status": "Published text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E636-004",
+    "event_date": "2021-01-16",
+    "publication_date": "2021-01-16",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Israel is leading the world in its vaccinations, but the program is not without controversy",
+    "summary": "Guy Davies reported rapid vaccination in Israel alongside criticism of exclusion of most West Bank and Gaza Palestinians from the initial program.",
+    "url": "https://abcnews.com/International/israel-leading-world-vaccinations-program-controversy/story?id=75253507",
+    "notes": "Publisher date and byline checked; distinguish residency, citizenship and territorial administration.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
   },
   {
     "id": "I398-003",
@@ -104,6 +156,32 @@
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
   },
   {
+    "id": "E636-005",
+    "event_date": "2021-01-26",
+    "publication_date": "2021-01-26",
+    "source": "Reuters / KFGO",
+    "kind": "News article",
+    "title": "At U.N., Washington assures support for two-state solution in Middle East",
+    "summary": "Acting US envoy Richard Mills outlined intended restoration of aid and diplomatic contacts while continuing to support Arab-Israeli normalization.",
+    "url": "https://kfgo.com/2021/01/26/at-u-n-washington-assures-support-for-two-state-solution-in-middle-east/",
+    "notes": "Reuters syndication; stated intentions, not proof of implementation.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
+  },
+  {
+    "id": "E636-006",
+    "event_date": "2021-01-26",
+    "publication_date": "2021-01-26",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "UN ready to support Palestinian elections, new envoy tells Security Council (26 January 2021)",
+    "summary": "Tor Wennesland welcomed election preparations and discussed pandemic access, settlement policy and demolitions.",
+    "url": "https://www.youtube.com/watch?v=lPS-g-6xa38",
+    "notes": "Official channel catalogue; playback and duration unverified.",
+    "language": "English (catalogue)",
+    "status": "Institutional catalogue checked"
+  },
+  {
     "id": "I398-007",
     "event_date": "2021-01-31",
     "publication_date": "2021-03-01",
@@ -115,6 +193,19 @@
     "notes": "Period-end index, not distinct daily event; same report as January 23.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+  },
+  {
+    "id": "E636-007",
+    "event_date": "2021-01-31",
+    "publication_date": "2021-03-01",
+    "source": "UN OCHA",
+    "kind": "Humanitarian map and report",
+    "title": "Gaza Strip: Snapshot – January 2021 [PDF]",
+    "summary": "Contemporary map distinguishes crossing points, armistice markings and maritime access. January recorded 1,707 Erez exits; Rafah passenger travel was largely closed.",
+    "url": "https://www.ochaopt.org/sites/default/files/gaza_snapshot_january_2021.pdf",
+    "notes": "Month-end reference date; publisher catalogue date March 1. PDF indexed text retrieved; screenshots failed. Not proof of ownership or sovereign boundaries.",
+    "language": "English",
+    "status": "PDF text and publication catalogue checked; visual verification pending"
   },
   {
     "id": "I398-008",
@@ -182,6 +273,19 @@
     "status": "Published text checked; underlying factual audit pending"
   },
   {
+    "id": "E636-008",
+    "event_date": "2021-02-05",
+    "publication_date": "2021-02-06",
+    "source": "Reuters Videos / Yahoo",
+    "kind": "Video catalogue",
+    "title": "Israel's Netanyahu calls ICC decision \"pure anti-semitism\"",
+    "summary": "Reuters reported Netanyahu's rejection of the ICC jurisdiction ruling and Palestinian Authority approval. The quoted accusation is an attributed political claim.",
+    "url": "https://www.yahoo.com/news/israels-netanyahu-calls-icc-decision-021222124.html",
+    "notes": "Updated February 6 UTC; exact upload time and full playback unverified.",
+    "language": "English (catalogue)",
+    "status": "Syndicated catalogue checked"
+  },
+  {
     "id": "I398-010",
     "event_date": "2021-02-08",
     "publication_date": "2021-02-08",
@@ -221,6 +325,19 @@
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
   },
   {
+    "id": "E636-009",
+    "event_date": "2021-02-09",
+    "publication_date": "2021-02-09",
+    "source": "Reuters / KFGO",
+    "kind": "News article",
+    "title": "Rival factions agree on procedures for Palestinian elections: statements",
+    "summary": "Fatah, Hamas and other factions pledged to follow the election schedule and accept results, according to their joint statement.",
+    "url": "https://kfgo.com/2021/02/09/rival-factions-agree-on-procedures-for-palestinian-elections-statements/",
+    "notes": "Syndication corroborates existing WAFA record; not proof of actual compliance.",
+    "language": "English",
+    "status": "Indexed publisher text checked"
+  },
+  {
     "id": "I398-012",
     "event_date": "2021-02-10",
     "publication_date": "2021-02-10",
@@ -245,6 +362,19 @@
     "notes": "Headline reflects editorial framing; no proof of private motives.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+  },
+  {
+    "id": "E636-010",
+    "event_date": "2021-02-15",
+    "publication_date": "2021-02-15",
+    "source": "International Criminal Court",
+    "kind": "Institutional explanatory factsheet",
+    "title": "Questions and Answers on the Decision on the International Criminal Court’s territorial jurisdiction in the Situation in Palestine",
+    "summary": "Explains the 2–1 ruling, the distinction from final statehood and borders, and that the prosecutor must separately open an investigation.",
+    "url": "https://www.icc-cpi.int/sites/default/files/itemsDocuments/palestine/210215-palestine-q-a-eng.pdf",
+    "notes": "Document itself dated February 15 2021, despite newer indexing metadata. Public-information factsheet, not judgment. PDF screenshot failed.",
+    "language": "English",
+    "status": "PDF text checked"
   },
   {
     "id": "I398-014",
@@ -310,6 +440,19 @@
     "notes": "Period-end index; not a distinct event. OCHA figures count movements, not unique travelers.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text or index checked; underlying factual audit pending"
+  },
+  {
+    "id": "E636-011",
+    "event_date": "2021-02-28",
+    "publication_date": "2021-03-05",
+    "source": "UN OCHA",
+    "kind": "Humanitarian report",
+    "title": "COVID-19 Emergency Situation Report 28 | February 2021",
+    "summary": "Reports West Bank campaign launch February 2; Gaza first shipment February 17 and campaign February 22. Israel approved a worker vaccination plan February 28. These are distinct from universal access.",
+    "url": "https://www.ochaopt.org/content/covid-19-emergency-situation-report-28",
+    "notes": "Reporting-period endpoint; published March 5. Figures attributed to OCHA and Palestinian Ministry of Health.",
+    "language": "English",
+    "status": "Publisher text opened and checked"
   },
   {
     "id": "I16-003",
