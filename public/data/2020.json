@@ -221,6 +221,58 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "E630-001",
+    "event_date": "2020-01-28",
+    "publication_date": "2020-01-28",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "President Donald Trump Unveils Controversial New Plan For Middle East Peace | NBC Nightly News",
+    "summary": "NBC describes fragmented proposed Palestinian territory linked by transport corridors.",
+    "url": "https://www.youtube.com/watch?v=lirLauWm5ZA",
+    "notes": "Official channel metadata; not on-air headline or full playback.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-002",
+    "event_date": "2020-01-28",
+    "publication_date": "2020-01-28",
+    "source": "Fox News",
+    "kind": "Broadcast catalogue",
+    "title": "President Trump's Mideast peace plan calls for two-state solution",
+    "summary": "Outnumbered panel reacts to proposed two-state arrangement.",
+    "url": "https://www.foxnews.com/video/6127301036001",
+    "notes": "Publisher catalogue gives 5:10; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-003",
+    "event_date": "2020-01-28",
+    "publication_date": "2020-01-28",
+    "source": "White House",
+    "kind": "Primary policy proposal",
+    "title": "Peace to Prosperity: A Vision to Improve the Lives of the Palestinian and Israeli People",
+    "summary": "Political framework sections 4, 5, 7 and 17 specify proposed territory, capital, security and conditional statehood.",
+    "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/01/Peace-to-Prosperity-0120.pdf#page=44",
+    "notes": "Indexed full PDF text retrieved through page-fragment link; screenshot attempts failed; not a signed treaty.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-004",
+    "event_date": "2020-01-28",
+    "publication_date": "2020-01-28",
+    "source": "CNN 10",
+    "kind": "Broadcast catalogue",
+    "title": "A Plan For Peace In The Middle East | January 29, 2020",
+    "summary": "Official CNN 10 catalogue describes mixed reactions to US initiative.",
+    "url": "https://www.youtube.com/watch?v=7DO2-qmF2Eo",
+    "notes": "Upload Jan 28; program label Jan 29; event Jan 28. Not a verified air date.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I159-004",
     "event_date": "2020-01-29",
     "publication_date": "2020-01-29",
@@ -286,6 +338,19 @@
     "status": "Publisher/institutional text checked; underlying factual audit pending"
   },
   {
+    "id": "E630-005",
+    "event_date": "2020-02-01",
+    "publication_date": "2020-02-01",
+    "source": "Saudi Press Agency",
+    "kind": "Official news agency report",
+    "title": "Arab foreign ministers confirm rejecting US peace plan",
+    "summary": "Reports Arab League rejection and preference for Arab Peace Initiative and pre-1967 lines.",
+    "url": "https://www.spa.gov.sa/2029226",
+    "notes": "Official news agency account; underlying signed communique not retrieved.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I159-006",
     "event_date": "2020-02-03",
     "publication_date": "2020-02-03",
@@ -310,6 +375,19 @@
     "notes": "Reporting of a political intention; no annexation enacted by this statement.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-006",
+    "event_date": "2020-02-04",
+    "publication_date": "2020-02-04",
+    "source": "European External Action Service",
+    "kind": "Official statement",
+    "title": "MEPP: Statement by the High Representative/Vice-President Josep Borrell on the US initiative",
+    "summary": "EU rejected departure from negotiated 1967 lines with equivalent agreed swaps; opposed unilateral annexation.",
+    "url": "https://www.eeas.europa.eu/eeas/mepp-statement-high-representativevice-president-josep-borrell-us-initiative_en",
+    "notes": "Published institutional text; political/legal position, not court ruling.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2020-02-11",
@@ -377,6 +455,58 @@
     "status": "Indexed publisher text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E630-007",
+    "event_date": "2020-02-11",
+    "publication_date": "2020-02-11",
+    "source": "United Nations",
+    "kind": "Broadcast catalogue",
+    "title": "Violent Incidents in West Bank & Gaza Since US Proposal - Security Council Briefing (11 Feb 2020)",
+    "summary": "Mladenov briefing called for restraint and warned that unilateral annexation would undermine negotiations.",
+    "url": "https://www.youtube.com/watch?v=_FxmfS6HHCw",
+    "notes": "Official UN upload; playback and duration unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-008",
+    "event_date": "2020-02-11",
+    "publication_date": "2020-02-12",
+    "source": "Palestinian Presidency",
+    "kind": "Official Arabic report",
+    "title": "الرئيس عباس أمام مجلس الأمن: الخطة الأميركية احتوت على 311 مخالفة للقانون الدولي",
+    "summary": "Presidency reports Abbas rejecting the US framework and calling for multilateral negotiations; 311 violations is his allegation, not an independently verified count.",
+    "url": "https://president.ps/Main/NewsPage/486555",
+    "notes": "Arabic official report published Feb 12; speech Feb 11; not verbatim transcript.",
+    "language": "Arabic (published text)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-009",
+    "event_date": "2020-02-11",
+    "publication_date": "2020-02-11",
+    "source": "CBS News",
+    "kind": "News article",
+    "title": "Palestinians' Mahmoud Abbas rejects Trump's Middle East peace plan",
+    "summary": "Reports Abbas rejecting the plan and Israeli ambassador Danon calling for direct talks.",
+    "url": "https://www.cbsnews.com/news/palestinians-mahmoud-abbas-rejects-trumps-middle-east-peace-plan/",
+    "notes": "Published article; private intentions not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-010",
+    "event_date": "2020-02-11",
+    "publication_date": "2020-02-12",
+    "source": "Associated Press / Egypt Independent",
+    "kind": "Syndicated news article",
+    "title": "Palestinian chief and ex-Israeli PM show 2 sides can talk",
+    "summary": "Abbas and former PM Olmert appeared together; Abbas advocated resuming previous negotiations; Olmert urged further pursuit of two-state diplomacy.",
+    "url": "https://www.egyptindependent.com/palestinian-chief-and-ex-israeli-pm-show-2-sides-can-talk/",
+    "notes": "Event Feb 11, publication Feb 12. Olmert no longer held office.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I159-011",
     "event_date": "2020-02-12",
     "publication_date": "2020-02-13",
@@ -427,6 +557,32 @@
     "notes": "Compare with official non-judicial classification; headline is publisher wording.",
     "language": "English (published text or translation)",
     "status": "Publisher/institutional text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-011",
+    "event_date": "2020-02-12",
+    "publication_date": "2020-02-12",
+    "source": "Congressional Research Service / EveryCRSReport",
+    "kind": "Research memorandum",
+    "title": "Israel and the Palestinians: Background Memorandum on U.S. Peace Plan",
+    "summary": "Contemporaneous congressional research contextualizes plan and prospective annexation ahead of March election.",
+    "url": "https://www.everycrsreport.com/reports/ZZZ2681376947537539.html",
+    "notes": "Reproduced memorandum; not an original congressional vote or independent territorial survey.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E630-012",
+    "event_date": "2020-02-12",
+    "publication_date": "2020-02-12",
+    "source": "United Nations",
+    "kind": "Press briefing",
+    "title": "Daily Press Briefing – UN High Commissioner for Human Rights Report on Business Activities Related to Settlements in the oPt (Excerpts)",
+    "summary": "Spokesperson referred questions about company database to OHCHR; not a boycott instruction.",
+    "url": "https://www.un.org/unispal/document/daily-press-briefing-un-high-commissioner-for-human-rights-report-on-business-activities-related-to-settlements-in-the-opt-excerpts/",
+    "notes": "Near-verbatim transcript excerpts; no audio audit.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional indexed text/catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I392-013",
