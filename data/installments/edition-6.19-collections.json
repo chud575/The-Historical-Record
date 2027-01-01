@@ -1,0 +1,81 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-637",
+      "title": "Gaza crossings operations — March 2018",
+      "period": "March 2018",
+      "created": "2018-04-10",
+      "publication_date": "2018-04-16",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/gaza_crossings_operations_status_march_2018_1.pdf",
+      "classification": "Contemporary thematic access map; page 1 visually inspected",
+      "summary": "Erez movements into Israel: Jan 7,101; Feb 7,395; Mar 9,858. Rafah both directions: Jan 0; Feb 3,581; Mar 1,520 (830 entries, 690 exits). March: Erez open 26 days; 242 truckloads exited Gaza. Legend distinguishes armistice line from international boundary.",
+      "uncertainty": "Movements not unique persons; operating days do not establish free access. PDF metadata title incorrectly says March 2017; visible title says March 2018. Page 2 not visually audited. No determination of sovereignty or land ownership.",
+      "rights": "Link only; reproduction rights unverified."
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-993",
+      "title": "Nickolay Mladenov — protection of peaceful protest",
+      "date": "2018-04-05",
+      "source": "UNSCO",
+      "url": "https://unsco.unmissions.org/en/node/14155",
+      "classification": "Official statement indexed text; direct opening failed",
+      "quote": "Demonstrations and protests must be allowed to proceed in a peaceful manner.",
+      "language": "English published statement",
+      "summary": "Called on Israel to exercise restraint and on Palestinians to avoid friction; civilian protection applies regardless of political affiliation.",
+      "uncertainty": "Direct retrieval and original delivery not checked; UN archive listing corroborates date."
+    },
+    {
+      "id": "QUOTE-994",
+      "title": "Sherif Mansour — press protection",
+      "date": "2018-04-25",
+      "source": "Committee to Protect Journalists",
+      "url": "https://cpj.org/2018/04/second-palestinian-journalist-dies-from-injuries-s/",
+      "classification": "Attributed direct quotation in organization statement",
+      "quote": "The death of Ahmed Abu Hussein underscores the need for Israeli authorities to urgently scrutinize its policies toward journalists covering protests",
+      "language": "English published statement",
+      "summary": "CPJ advocated investigation and policy review after two journalist deaths.",
+      "uncertainty": "Not an independent determination of intent or criminal liability; audio not checked."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-941",
+      "title": "UN Security Council open debate — S/PV.8244",
+      "date": "2018-04-26",
+      "publication_date": "2018-04-26",
+      "source": "UNISPAL / United Nations",
+      "url": "https://www.un.org/unispal/en/document/special-coordinator-mladenov-briefs-security-council-on-the-situation-in-the-middle-east-including-the-palestinian-question-open-debate-verbatim-record-3",
+      "classification": "Institutional webcast and meeting-record catalogue",
+      "summary": "Open debate including Mladenov briefing; UN catalogue identifies associated webcast and six language records.",
+      "duration": "Unverified",
+      "language": "Multilingual catalogue; actual audio tracks unverified",
+      "rights": "Link only; reproduction rights unverified",
+      "uncertainty": "Full playback, upload date distinct from meeting date, duration and transcript synchronization unverified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1371",
+      "title": "Taylor Force Act: targeted conditional assistance versus blanket aid termination",
+      "classification": "Statutory and competing contemporary accounts",
+      "summary": "Enacted March 23, 2018. Conditional restriction on specified economic assistance directly benefiting the PA; requires steps against violence, termination of specified terrorism-related payments, revocation of incarceration-linked compensation rules and public condemnation/investigation. Exceptions include East Jerusalem Hospital Network, capped wastewater and child vaccination projects. Congress identified incentives for violence; Palestinian officials opposed the law. This neither proves every payment finances violence nor resolves humanitarian consequences.",
+      "url": "https://uscode.house.gov/us/usc/119-124/t22/s2378c-1/",
+      "support": "https://www.govinfo.gov/app/details/PLAW-115publ141 ; https://www.foxnews.com/world/israel-pm-lauds-us-law-to-curb-palestinian-aid",
+      "counterevidence": "Palestinian officials characterize the payments as assistance to families; statutory findings are legislative judgments, not individual criminal findings.",
+      "uncertainty": "Original Palestinian payment rules, disbursement and certification records not audited. Fox later reports incorrectly date the law to October; March 23 confirmed by GPO."
+    },
+    {
+      "id": "CASE-1372",
+      "title": "Great March of Return: protest rights, security claims and individual use-of-force review",
+      "classification": "Comparative contemporary reporting and separately dated retrospective legal positions",
+      "summary": "Demonstrations began March 30 seeking refugee return and an end to Gaza blockade. Many participants were peaceful; some violent incidents were documented. Israeli authorities argued that force addressed security threats; UN investigators later criticized excessive force. Each use of force requires case-specific assessment. Israeli Supreme Court rejected challenges to rules on May 24; that decision does not itself adjudicate every shooting.",
+      "url": "https://www.un.org/unispal/en/document/palestine-gaza-outbreak-of-violence-european-commission-news-item",
+      "support": "https://www.un.org/unispal/en/document/un-independent-commission-of-inquiry-on-the-protests-in-the-opt-urges-israel-to-review-rules-of-engagement-before-gaza-protest-anniversary-ohchr-press-release ; https://cpj.org/2018/04/second-palestinian-journalist-dies-from-injuries-s/",
+      "counterevidence": "https://www.idf.il/en/mini-sites/qa-concerning-the-violent-riots-and-attacks-occurring-on-the-border-between-gaza-and-israel-during-2018-9/the-gaza-border-events-legal-aspects/ ; https://en.idi.org.il/articles/23583",
+      "uncertainty": "2019 commission and IDF statements are retrospective; original court ruling, full commission report, video and individual factual records not fully audited. No collective attribution of guilt."
+    }
+  ]
+}
