@@ -1,0 +1,83 @@
+{
+  "The Land Through Time": [
+    {
+      "id": "MAP-659",
+      "title": "Summary of Humanitarian Needs — 2021 Humanitarian Needs Overview, page 4",
+      "period": "2021 planning cycle; data generally as of September 2020",
+      "created": "Exact creation date unverified",
+      "publication_date": "2020-12",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/hno_2021.pdf#page=4",
+      "classification": "Contemporary thematic humanitarian map; original PDF page visually checked",
+      "summary": "Map and table estimate 1.570 million people in need in Gaza and 883,600 in the West Bank. This is a planning projection, not a year-end census or sovereign boundary determination.",
+      "uncertainty": "Underlying data and GIS not independently audited; map expressly disclaims legal status or boundary conclusions.",
+      "rights": "Link only; reproduction rights unverified"
+    }
+  ],
+  "In Their Own Words": [
+    {
+      "id": "QUOTE-1037",
+      "title": "Priti Patel — announcement of full Hamas proscription",
+      "date": "2021-11-19",
+      "source": "UK Home Office",
+      "url": "https://www.gov.uk/government/news/home-secretary-to-ban-hamas-from-uk",
+      "classification": "Official English press release; prepared remarks, not audio-verified delivery",
+      "quote": "Today the UK Government has laid an order in Parliament to proscribe Hamas in its entirety",
+      "language": "English",
+      "summary": "Proposal announced November 19; legal effect November 26.",
+      "uncertainty": "Actual speech delivery not checked."
+    },
+    {
+      "id": "QUOTE-1038",
+      "title": "Palestinian CEC — final local election results",
+      "date": "2021-12-26",
+      "source": "Palestinian Central Elections Commission",
+      "url": "https://www.elections.ps/Default.aspx?ArtMID=8994&ArticleID=2919&TabId=1069",
+      "classification": "Original Arabic institutional statement; researcher translation",
+      "quote": "وبهذا أصبحت النتائج نهائية وغير قابلة للطعن.",
+      "language": "Arabic; English translation: The results thus became final and no longer subject to appeal.",
+      "summary": "Certification after objections and recounts; no change in results according to CEC.",
+      "uncertainty": "Original ballot and court records not independently audited."
+    }
+  ],
+  "Video & Audio Archive": [
+    {
+      "id": "AV-963",
+      "title": "Lebanon, Middle East, Libya & other topics - Daily Press Briefing (21 December 2021)",
+      "date": "2021-12-21",
+      "publication_date": "2021-12-21",
+      "source": "United Nations official YouTube channel",
+      "url": "https://www.youtube.com/watch?v=xHd_xm4tofg",
+      "classification": "Institutional catalogue and description; daily press briefing, not full Security Council proceedings",
+      "summary": "Farhan Haq summarizes the Special Coordinator’s briefing. Companion official record S/PV.8940: https://www.un.org/unispal/document/special-coordinator-wennesland-briefs-security-council-report-on-implementation-of-security-council-resolution-2334-verbatim-record-s-pv-8940/",
+      "language": "English catalogue; audio unverified",
+      "duration": "Unverified",
+      "rights": "Link only; reuse rights not checked",
+      "uncertainty": "Playback, completeness and transcript alignment not verified."
+    }
+  ],
+  "Building the Case...": [
+    {
+      "id": "CASE-1415",
+      "title": "UK Hamas designation: announcement versus legal commencement",
+      "date": "2021-11-26",
+      "classification": "Official law and government statements, compared with contemporary reporting",
+      "url": "https://www.legislation.gov.uk/uksi/2021/1318/introduction/made",
+      "summary": "Order laid November 19, made November 25 and effective November 26. The UK previously proscribed the military wing in 2001; full designation extended the legal prohibition to the organization as a whole. This does not assign guilt to Palestinians collectively or establish individual criminal liability.",
+      "support": "https://www.gov.uk/government/news/islamist-terrorist-group-hamas-banned-in-the-uk",
+      "counterevidence": "https://questions-statements.parliament.uk/written-questions/detail/2021-11-08/71290",
+      "uncertainty": "Individual criminal cases and implementation outcomes not reviewed."
+    },
+    {
+      "id": "CASE-1416",
+      "title": "Palestinian local elections versus national democratic mandate",
+      "date": "2021-12-26",
+      "classification": "Original Arabic final certification and later CEC administrative documentation",
+      "url": "https://www.elections.ps/Default.aspx?ArtMID=8994&ArticleID=2919&TabId=1069",
+      "summary": "153 localities voted, 162 had uncontested lists, 61 did not hold elections. Municipal voting did not replace postponed national elections. The Arabic notice and September cabinet resolution confirm second phase March 26, 2022, contrary to English notice typo.",
+      "support": "https://www.elections.ps/Default.aspx?TabId=1254",
+      "counterevidence": "https://www.elections.ps/TabId/146/ArtMID/9115/ArticleID/2920/CEC-endorses-Final-Elections-Results-for-the-2021-Local-Elections.aspx",
+      "uncertainty": "Complete local results, observers and original court decisions need audit; Gaza did not participate in this electoral round."
+    }
+  ]
+}
