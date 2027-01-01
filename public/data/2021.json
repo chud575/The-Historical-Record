@@ -2496,6 +2496,32 @@
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E640-001",
+    "event_date": "2021-09-06",
+    "publication_date": "2021-09-06",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Six Palestinian Prisoners Tunnel Their Way Out of Israeli Prison",
+    "url": "https://www.youtube.com/watch?v=TFa7112oKIk",
+    "summary": "NBC reported the escape of six Palestinian prisoners and ensuing search.",
+    "notes": "Official channel; title is catalogue label; playback and duration unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-002",
+    "event_date": "2021-09-06",
+    "publication_date": "2021-09-06",
+    "source": "CNN",
+    "kind": "Syndicated news article",
+    "title": "Palestinian prisoners escape from Israeli prison, apparently through a tunnel",
+    "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2021/09/06/palestinian-prisoners-escape-from-israeli-prison-apparently-through-a-tunnel/",
+    "summary": "CNN reported the escape and initial uncertainty over circumstances.",
+    "notes": "CNN Newsource hosted by ABC affiliate; not American ABC News reporting.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I166-012",
     "event_date": "2021-09-13",
     "publication_date": "2021-10-14",
@@ -2507,6 +2533,32 @@
     "notes": "October publication retrospectively reports September events. Targeted household totals are not independently audited actual beneficiary totals.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-003",
+    "event_date": "2021-09-15",
+    "publication_date": "2021-09-15",
+    "source": "Associated Press / Bay News 9",
+    "kind": "Syndicated news article",
+    "title": "Lawyers say Palestinian prisoners were beaten after capture",
+    "url": "https://baynews9.com/fl/tampa/ap-online/2021/09/15/lawyers-say-palestinian-prisoners-were-beaten-after-capture",
+    "summary": "Lawyers alleged mistreatment of two recaptured prisoners.",
+    "notes": "Attributed allegations; medical records and independent findings not authenticated.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-004",
+    "event_date": "2021-09-19",
+    "publication_date": "2021-09-19",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Official statement",
+    "title": "PM Bennett Speaks to Heads of the Security Services Following the Recapture of the Six Terrorists who Escaped from Gilboa Prison",
+    "url": "https://www.gov.il/en/pages/spoke_talk190921",
+    "summary": "The prime minister confirmed all six escapees had been recaptured.",
+    "notes": "Government terminology preserved as source title; not independent adjudication of each prisoner’s case.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2021-09-20",
@@ -2572,6 +2624,45 @@
     "notes": "Local ABC affiliate, not national ABC News; accusations attributed, not legal verdicts.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-005",
+    "event_date": "2021-09-24",
+    "publication_date": "2021-09-24",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "State of Palestine - President Addresses General Debate, 76th Session (English) | #UNGA",
+    "url": "https://www.youtube.com/watch?v=_n1KaGFeDZ8",
+    "summary": "Abbas set a one-year deadline for withdrawal and questioned continued recognition of Israel if it was not achieved.",
+    "notes": "Pre-recorded address presented Sept 24; English interpretation catalogue; AV-211 already exists; playback unverified.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-006",
+    "event_date": "2021-09-24",
+    "publication_date": "2021-09-24",
+    "source": "WAFA",
+    "kind": "Official speech reporting",
+    "title": "الرئيس أمام الجمعية العامة للأمم المتحدة: وصلْنا لمواجهةٍ معَ الحقيقةِ مع سلطةِ الاحتلال وَيبدو أننا على مفترقِ طرق وقَدْ طفحَ الكيل والوضعُ أصبحَ لا يُحتمل",
+    "url": "https://www.wafa.ps/news/2021/9/24/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+    "summary": "Arabic text of Abbas address corroborates deadline and his stated position on elections.",
+    "notes": "Claims of historical property ownership and compliance remain attributed.",
+    "language": "Arabic",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-007",
+    "event_date": "2021-09-24",
+    "publication_date": "2021-09-28",
+    "source": "Embassy of the State of Palestine",
+    "kind": "Official retrospective speech notice",
+    "title": "Speech of President Abbas to UN General Assembly",
+    "url": "https://palestineembassy.ie/news/briefing-speech-of-president-abbas-to-un-general-assembly/",
+    "summary": "Embassy summarizes the prerecorded UN address and its call for an international conference.",
+    "notes": "Publication four days after delivery.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2021-09-26",
@@ -2663,6 +2754,19 @@
     "id": "I402-010",
     "language": "English (published text or translation)",
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-008",
+    "event_date": "2021-10-15",
+    "publication_date": "2021-10-15",
+    "source": "Associated Press / ABC17NEWS",
+    "kind": "Syndicated news article",
+    "title": "Israel quietly advances settlements with little US pushback",
+    "url": "https://abc17news.com/news/ap-national-news/2021/10/15/israel-quietly-advances-settlements-with-little-us-pushback/",
+    "summary": "AP describes planning measures in and around Jerusalem and differing interpretations.",
+    "notes": "Local affiliate AP, not national ABC News; approvals are not completed construction.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "event_date": "2021-10-18",
@@ -2769,6 +2873,19 @@
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E640-009",
+    "event_date": "2021-10-22",
+    "publication_date": "2021-10-22",
+    "source": "The Times of Israel",
+    "kind": "News article",
+    "title": "Gantz declares six Palestinian rights groups ‘terror organizations’",
+    "url": "https://www.timesofisrael.com/gantz-declares-six-palestinian-human-rights-groups-terrorist-organizations/amp/",
+    "summary": "Reports Israeli allegations of PFLP links and organizations’ denials.",
+    "notes": "Administrative designation is established; underlying allegations require independent evidence.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "event_date": "2021-10-24",
     "publication_date": "2021-10-24",
     "source": "Reuters / The Gazette",
@@ -2845,6 +2962,32 @@
     "notes": "Publication October 28; underlying Israeli planning records unaudited.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-010",
+    "event_date": "2021-10-27",
+    "publication_date": "2021-10-27",
+    "source": "Reuters / Ynetnews",
+    "kind": "Syndicated news article",
+    "title": "Israel moves ahead with plans for some 3,000 settler homes",
+    "url": "https://www.ynetnews.com/article/hy2irau8k",
+    "summary": "Reuters reported preliminary approvals for 1,344 units and final approvals for 1,800, citing an Israeli defense official.",
+    "notes": "Planning stages, not completed buildings. Exact official planning minutes outstanding.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E640-011",
+    "event_date": "2021-10-27",
+    "publication_date": "2021-10-27",
+    "source": "United Nations Palestinian Rights Committee",
+    "kind": "Official statement",
+    "title": "Palestinian Rights Committee’s Bureau Expresses Deep Concern at Israel’s Designation of Civil Society Bodies as “Terrorist Organizations”",
+    "url": "https://www.un.org/unispal/document/ceirpp-bureau-statement-israels-designation-of-six-palestinian-csos-as-terrorist-organizations/",
+    "summary": "Committee bureau objected to the designations.",
+    "notes": "Institutional position, not court ruling.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I167-010",
