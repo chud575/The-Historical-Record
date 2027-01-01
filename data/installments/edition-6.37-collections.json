@@ -1,0 +1,83 @@
+[
+  {
+    "collection": "The Land Through Time",
+    "id": "MAP-655",
+    "title": "Gaza Strip: Snapshot — March 2021",
+    "period": "March 2021",
+    "publication_date": "2021-04-27",
+    "created": "Exact creation date unverified",
+    "source": "UN OCHA",
+    "url": "https://www.ochaopt.org/sites/default/files/gaza_key_trends_and_indicators_march_2021_final.pdf",
+    "classification": "Contemporary thematic access map; PDF text checked",
+    "summary": "Map legend distinguishes armistice demarcation, international boundary, crossings and maritime access. March Erez 2,191 exits and 2,212 entries; 1,293 medical permit applications, 66% approved. Kerem Shalom 8,645 inbound truckloads and Salah Ad Din gate 1,046.",
+    "uncertainty": "Screenshots of pages 1–2 failed; page 3 not audited. Crossings count movements; no ownership or sovereignty determination. UN catalogue confirms April 27 publication.",
+    "rights": "Link only; item rights unverified"
+  },
+  {
+    "collection": "In Their Own Words",
+    "id": "QUOTE-1029",
+    "title": "Fatou Bensouda — ICC investigation announcement",
+    "date": "2021-03-03",
+    "publication_date": "2021-03-03",
+    "source": "International Criminal Court",
+    "url": "https://www.icc-cpi.int/news/statement-icc-prosecutor-fatou-bensouda-respecting-investigation-situation-palestine",
+    "classification": "Official English written statement; indexed and corroborated",
+    "quote": "alleged to have been committed in the Situation since 13 June 2014",
+    "language": "English",
+    "summary": "Specifies temporal scope of investigation, not findings of guilt.",
+    "uncertainty": "Direct ICC open failed; UN republication and ICC situation page corroborate. Oral delivery not verified."
+  },
+  {
+    "collection": "In Their Own Words",
+    "id": "QUOTE-1030",
+    "title": "Israeli Foreign Ministry — response to HRW report",
+    "date": "2021-04-27",
+    "publication_date": "2021-04-27",
+    "source": "Reuters / Ynet",
+    "url": "https://www.ynetnews.com/article/HJ786fBPu",
+    "classification": "Attributed ministry statement in contemporary wire reporting",
+    "quote": "both preposterous and false",
+    "language": "Published English; original language unverified",
+    "summary": "Ministry rejects HRW apartheid and persecution allegations. Denial is not a judicial finding.",
+    "uncertainty": "Original ministry release and oral delivery not authenticated; corroborated by Israel National News."
+  },
+  {
+    "collection": "Video & Audio Archive",
+    "id": "AV-959",
+    "title": "Protesters in Jerusalem call for peace after nightly clashes | DW News",
+    "date": "2021-04-25",
+    "publication_date": "2021-04-25",
+    "source": "DW News official channel",
+    "url": "https://www.youtube.com/watch?v=v6AAyRe20W4",
+    "classification": "Broadcaster catalogue; not full playback",
+    "summary": "Description includes peace and unity protest in Jerusalem alongside ongoing tensions. Companion existing NBC election report: https://www.youtube.com/watch?v=5tvIIKSJR0c",
+    "duration": "Unverified",
+    "language": "English catalogue; audio unverified",
+    "uncertainty": "April 25 upload confirmed; exact filming dates, full playback, transcript and completeness unknown.",
+    "rights": "Link only; reproduction rights unverified"
+  },
+  {
+    "collection": "Building the Case...",
+    "id": "CASE-1407",
+    "title": "HRW apartheid and persecution findings versus Israeli government objections",
+    "date": "2021-04-27",
+    "classification": "NGO legal analysis and contemporaneous attributed objections",
+    "url": "https://www.hrw.org/report/2021/04/27/threshold-crossed/israeli-authorities-and-crimes-apartheid-and-persecution",
+    "summary": "HRW argues that intent to maintain domination, systematic oppression and inhumane acts meet criminal-law thresholds in areas under Israeli control. Israeli officials reject the report; supporters cite Palestinian self-administration, Israeli Arab civil rights and security concerns. These counterarguments require territory-specific examination, not blanket dismissal of documented restrictions. ICC investigation is not an adjudication of HRW allegations.",
+    "support": "https://www.hrw.org/news/2021/04/27/abusive-israeli-policies-constitute-crimes-apartheid-persecution",
+    "counterevidence": "https://www.timesofisrael.com/human-rights-watch-lodges-apartheid-accusation-at-israel-which-denies-claim/ ; https://www.israelnationalnews.com/news/305150",
+    "uncertainty": "No full element-by-element legal audit or original ministry release authenticated; distinguish Israel proper, East Jerusalem, West Bank and Gaza."
+  },
+  {
+    "collection": "Building the Case...",
+    "id": "CASE-1408",
+    "title": "Palestinian elections postponement: Jerusalem voting dispute versus internal political incentives",
+    "date": "2021-04-30",
+    "classification": "Contemporary official and independently reported positions",
+    "url": "https://www.elections.ps/TabId/146/ArtMID/9115/ArticleID/2781/Postponement-of-the-General-Elections.aspx",
+    "summary": "CEC stopped electoral process April 30 after April 29 leadership meeting. Abbas cited lack of guarantees for East Jerusalem participation. Reuters reported Israeli officials said no formal decision had been announced, Fatah divisions and Hamas objections. These facts distinguish the stated reason from competing motive hypotheses; neither sole Israeli responsibility nor a proven fabricated pretext follows from these sources.",
+    "support": "https://english.wafa.ps/Pages/Details/124253 ; https://unsco.unmissions.org/en/node/14234",
+    "counterevidence": "https://www.euronews.com/2021/04/30/us-palestinians-elections-delay",
+    "uncertainty": "Original Arabic decision, Israeli correspondence, polling methodology and complete 1995 election protocol need review."
+  }
+]
