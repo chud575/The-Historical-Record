@@ -1,0 +1,356 @@
+{
+  "edition": "6.54",
+  "predecessor": "6.53",
+  "period": "October 13–20, 2023",
+  "records": [
+    {
+      "id": "E654-001",
+      "event_date": "2023-10-13",
+      "publication_date": "2023-10-13",
+      "source": "UNICEF",
+      "kind": "Institutional statement",
+      "title": "Time is running out for children in Gaza—UNICEF",
+      "summary": "UNICEF called for humanitarian access and a halt in fighting, warning of displacement and deprivation of essential services.",
+      "url": "https://www.unicef.org/press-releases/time-running-out-children-gazaunicef",
+      "notes": "Institutional assessment; no independent household survey.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-002",
+      "event_date": "2023-10-13",
+      "publication_date": "2023-10-13",
+      "source": "United Nations",
+      "kind": "Official remarks",
+      "title": "UN Secretary-General's remarks to the press on the situation in the Middle East",
+      "summary": "Guterres warned of serious risks associated with mass evacuation and limited capacity in southern hospitals.",
+      "url": "https://www.un.org/unispal/en/document/sg-statement-gaza-13oct2023",
+      "notes": "Official transcript, not incident adjudication.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-003",
+      "event_date": "2023-10-14",
+      "publication_date": "2023-10-14",
+      "source": "UN OCHA",
+      "kind": "Humanitarian update",
+      "title": "Hostilities in the Gaza Strip and Israel | Flash Update #8",
+      "summary": "Reported continued displacement and shortages following the evacuation order.",
+      "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-8",
+      "notes": "Contemporary estimates and attributed figures, not independently reconciled.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-004",
+      "event_date": "2023-10-15",
+      "publication_date": "2023-10-15",
+      "source": "UN OCHA",
+      "kind": "Humanitarian update",
+      "title": "Hostilities in the Gaza Strip and Israel | Flash Update #9",
+      "summary": "Reported increasing displacement into central and southern Gaza and evacuation of Israeli residents from Sderot.",
+      "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-9",
+      "notes": "Estimates subject to revision.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-005",
+      "event_date": "2023-10-17",
+      "publication_date": "2023-10-18",
+      "source": "UN OCHA",
+      "kind": "Humanitarian update",
+      "title": "Hostilities in the Gaza Strip and Israel | Flash Update #12",
+      "summary": "Reported the Al-Ahli hospital explosion, citing Gaza health authorities for the initial toll; attribution remained disputed.",
+      "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-12",
+      "notes": "Event Oct 17; report Oct 18. Initial casualty estimates not independently established.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-006",
+      "event_date": "2023-10-18",
+      "publication_date": "2023-10-18",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Biden says Israel not to blame for Gaza hospital blast, cites data 'shown by my defense department'",
+      "summary": "Reported Biden’s attribution assessment during his visit to Israel, contrasting it with Palestinian claims.",
+      "url": "https://www.foxnews.com/world/biden-israel-not-blame-gaza-hospital-blast-cites-data-shown-defense-department.amp",
+      "notes": "Publisher title/date checked; intelligence assessment, not independent proof.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-007",
+      "event_date": "2023-10-18",
+      "publication_date": "2023-10-18",
+      "source": "CNN",
+      "kind": "Video catalogue",
+      "title": "Military analyst breaks down Israeli evidence in Gaza hospital blast",
+      "summary": "Broadcaster catalogue records an analyst discussion and interview with an Israeli diplomat about disputed attribution.",
+      "url": "https://www.youtube.com/watch?v=THV_OuzC9jM",
+      "notes": "Verified channel metadata only; no playback, evidence not independently audited.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-008",
+      "event_date": "2023-10-18",
+      "publication_date": "2023-10-18",
+      "source": "United Nations",
+      "kind": "Draft resolution",
+      "title": "Draft resolution / Brazil",
+      "summary": "S/2023/773: proposed humanitarian pauses and release of hostages; not adopted following the United States veto.",
+      "url": "https://digitallibrary.un.org/record/4024576",
+      "notes": "Catalogue and meeting summary checked. UNISPAL headline calls it a ceasefire; distinguish from actual pauses proposal. PDF retrieval failed.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-009",
+      "event_date": "2023-10-18",
+      "publication_date": "2023-10-18",
+      "source": "US National Archives",
+      "kind": "Official speech",
+      "title": "Remarks on the Hamas Attacks Against Israel in Tel Aviv, Israel",
+      "summary": "Biden reiterated support for Israel and a two-state solution; announced humanitarian assistance and cautioned against decisions driven by anger.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202300915/html/DCPD-202300915.htm",
+      "notes": "Official transcript; separate source from existing presidency-project copy. Claims within speech not all independently authenticated.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-010",
+      "event_date": "2023-10-19",
+      "publication_date": "2023-10-19",
+      "source": "US National Archives",
+      "kind": "Official speech",
+      "title": "Address to the Nation on the United States Response to the Hamas Attacks Against Israel and Russia's War Against Ukraine",
+      "summary": "Biden addressed US policy toward Israel and Ukraine after returning from Israel.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202300917/html/DCPD-202300917.htm",
+      "notes": "Official transcript; not proof of subsequent implementation.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-011",
+      "event_date": "2023-10-19",
+      "publication_date": "2023-10-19",
+      "source": "United Nations",
+      "kind": "Official remarks",
+      "title": "UN Secretary-General's press encounter after meeting with the Egyptian Minister of Foreign Affairs",
+      "summary": "Guterres called for release of hostages and sustained humanitarian access to Gaza.",
+      "url": "https://www.un.org/unispal/en/document/un-secretary-generals-press-encounter-after-meeting-with-the-egyptian-minister-of-foreign-affairs",
+      "notes": "Official English text; UN video catalogue corroborates date.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-012",
+      "event_date": "2023-10-19",
+      "publication_date": "2023-10-19",
+      "source": "WHO",
+      "kind": "Institutional presentation",
+      "title": "Escalation of Violence in Israel and the occupied Palestinian territory",
+      "summary": "WHO presented regional displacement and health system estimates; inputs were dated differently across territories.",
+      "url": "https://apps.who.int/gb/COVID-19/pdf_files/2023/19_10/Item2.pdf",
+      "notes": "PDF text retrieved; map screenshot failed. Approximate estimates.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-013",
+      "event_date": "2023-10-20",
+      "publication_date": "2023-10-20",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "U.N. chief expresses hope in Gaza aid and a peaceful solution at the Rafah crossing",
+      "summary": "Verified NBC channel lists remarks by Guterres in Egypt regarding aid access.",
+      "url": "https://www.youtube.com/watch?v=Tt3MFgBUCjw",
+      "notes": "Catalogue date checked; direct NBC domain blocked; no playback.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-014",
+      "event_date": "2023-10-20",
+      "publication_date": "2023-10-20",
+      "source": "US National Archives",
+      "kind": "Official statement",
+      "title": "Statement on Securing the Release of United States Citizens Taken Hostage by Hamas in Gaza, Palestinian Territories",
+      "summary": "Biden confirmed the release of Judith and Natalie Raanan and thanked Qatar and Israel.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202300920/html/DCPD-202300920.htm",
+      "notes": "Corroborated by ICRC and ABC. Statement date distinct from later archive publication.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-015",
+      "event_date": "2023-10-20",
+      "publication_date": "2023-10-21",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "2 American hostages held since Hamas attack on Israel released: IDF",
+      "summary": "ABC identified Judith and Natalie Raanan and reported their return to Israel.",
+      "url": "https://abcnews.com/International/2-american-hostages-held-hamas-attack-israel-released/story?id=104069707",
+      "notes": "Displayed article date Oct 21; release Oct 20. Prior liveblog already indexed; distinct article.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E654-016",
+      "event_date": "2023-10-20",
+      "publication_date": "2023-10-20",
+      "source": "UN OCHA",
+      "kind": "Humanitarian update",
+      "title": "Hostilities in the Gaza Strip and Israel | Flash Update #14",
+      "summary": "OCHA estimated 1.4 million internally displaced in Gaza and reported that crossings remained closed to humanitarian deliveries.",
+      "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-14",
+      "notes": "Preliminary estimates; next day aid delivery belongs to next installment.",
+      "language": "English (publisher text or translation)",
+      "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-666",
+        "title": "WHO — Impact of the Conflict: Displacement (as of 19 October 2023)",
+        "period": "October 13–20, 2023",
+        "created": "2023-10-19 (presentation date)",
+        "source": "World Health Organization",
+        "url": "https://apps.who.int/gb/COVID-19/pdf_files/2023/19_10/Item2.pdf#page=8",
+        "classification": "Contemporary thematic humanitarian map; text checked only",
+        "summary": "PDF page 8 presents estimated displacement in Gaza (1,000,000; OCHA Oct 18), Israel (189,000; OCHA Oct 17), Lebanon (9,801; DTM Oct 18) and West Bank (537; IDMC Oct 12). Different reporting dates and methodologies; not sovereignty or ownership evidence.",
+        "uncertainty": "Original page screenshot failed; map legend and geometry not visually authenticated; figures approximate and rapidly changing.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1061",
+        "title": "Joe Biden — warning against rage",
+        "date": "2023-10-18",
+        "source": "National Archives / GovInfo",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202300915/html/DCPD-202300915.htm",
+        "classification": "Official English speech transcript",
+        "quote": "While you feel that rage, don’t be consumed by it.",
+        "language": "English",
+        "summary": "Biden warned Israeli leaders against repeating errors following September 11; this is a policy exhortation, not proof of compliance.",
+        "uncertainty": "Audio alignment not checked."
+      },
+      {
+        "id": "QUOTE-1062",
+        "title": "Joe Biden — recollection of Golda Meir meeting",
+        "date": "2023-10-18",
+        "source": "National Archives / GovInfo",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202300915/html/DCPD-202300915.htm",
+        "classification": "Retrospective attributed recollection; original dialogue unverified",
+        "quote": "We have nowhere else to go.",
+        "language": "English rendering as recalled by Biden; original dialogue language unverified",
+        "summary": "Biden attributed the phrase to Golda Meir in his later speech, dating the encounter to before the 1973 war; in separate remarks that day he instead referred to the Six-Day War (DCPD-202300914). Neither transcript independently authenticates Meir’s wording.",
+        "uncertainty": "Original meeting record, date and exact dialogue require corroboration."
+      },
+      {
+        "id": "QUOTE-1063",
+        "title": "Mirjana Spoljaric — hostage release",
+        "date": "2023-10-20",
+        "source": "ICRC",
+        "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-helps-release-hostages-gaza",
+        "classification": "Official attributed institutional statement",
+        "quote": "The release of two hostages in Gaza today is a sliver of hope.",
+        "language": "English publication",
+        "summary": "ICRC confirmed its role as a neutral intermediary; corroborated by the US presidential statement.",
+        "uncertainty": "Oral delivery not established."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-978",
+        "title": "Press Encounter: António Guterres (UN Secretary-General) with Foreign Minister of Egypt",
+        "date": "2023-10-19",
+        "publication_date": "2023-10-19 (catalog production date; upload not separately verified)",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1w/k1wwto4349",
+        "classification": "Institutional audiovisual catalogue",
+        "summary": "Remarks by Guterres and Sameh Shoukry; official textual counterpart: https://www.un.org/unispal/en/document/un-secretary-generals-press-encounter-after-meeting-with-the-egyptian-minister-of-foreign-affairs",
+        "language": "English and Arabic",
+        "duration": "7:45 (catalogue)",
+        "uncertainty": "Full playback and transcript synchronization unverified.",
+        "rights": "Link only; rights unverified."
+      },
+      {
+        "id": "AV-979",
+        "title": "António Guterres (Secretary-General) at Rafah Border Crossing in Egypt",
+        "date": "2023-10-20",
+        "publication_date": "2023-10-20 (catalog production date; upload not separately verified)",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1d/k1d7px33yz",
+        "classification": "Institutional audiovisual catalogue",
+        "summary": "Remarks on humanitarian access at Rafah, corroborated by NBC catalogue.",
+        "language": "English",
+        "duration": "12:29 (catalogue)",
+        "uncertainty": "Full playback, completeness and audio alignment unverified.",
+        "rights": "Link only; rights unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1441",
+        "title": "Al-Ahli hospital: contemporary attribution versus later investigation",
+        "date": "2023-10-17",
+        "classification": "Evidence comparison; no definitive adjudication",
+        "url": "https://www.hrw.org/news/2023/11/26/gaza-findings-october-17-al-ahli-hospital-explosion",
+        "summary": "Palestinian officials attributed the explosion to Israel; Israel denied responsibility and the US assessed Israel was not responsible. A November 26 HRW investigation favored a Palestinian armed-group origin but did not identify the responsible actor definitively.",
+        "support": "https://www.govinfo.gov/content/pkg/DCPD-202300915/html/DCPD-202300915.htm ; https://www.foxnews.com/world/biden-israel-not-blame-gaza-hospital-blast-cites-data-shown-defense-department.amp",
+        "counterevidence": "Early reports relied on competing official claims; OCHA Flash Update #12 attributed its toll to Gaza health authorities. HRW called for more investigation.",
+        "uncertainty": "Independent forensic and legal determination outstanding; later analysis explicitly dated November 26."
+      },
+      {
+        "id": "CASE-1442",
+        "title": "Evacuation warning versus feasible civilian protection",
+        "date": "2023-10-13",
+        "classification": "International humanitarian law issue; attributed legal assessment",
+        "url": "https://www.icrc.org/en/document/Israel-and-occupied-territories-evacuation-order-of-gaza-triggers-catastrophic-humanitarian-consequences",
+        "summary": "Israel issued a civilian evacuation order; ICRC assessed the order combined with siege conditions as incompatible with IHL. WHO warned that moving hospitalized patients would put them at grave risk.",
+        "support": "https://www.who.int/news/item/14-10-2023-evacuation-orders-by-israel-to-hospitals-in-northern-gaza-are-a-death-sentence-for-the-sick-and-injured",
+        "counterevidence": "A warning may serve civilian protection, but does not extinguish obligations to provide safe and practicable evacuation or protect civilians who remain.",
+        "uncertainty": "Incident-specific legal findings and original Israeli order documentation require further audit."
+      },
+      {
+        "id": "CASE-1443",
+        "title": "Security Council October 18: proposed pauses versus ceasefire",
+        "date": "2023-10-18",
+        "classification": "Documentary distinction",
+        "url": "https://digitallibrary.un.org/record/4024576",
+        "summary": "Brazil’s draft S/2023/773 was supported by 12 members; United States voted against, Russia and United Kingdom abstained. The veto prevented adoption. UNISPAL catalogue calls it a ceasefire, whereas the UN meeting summary identifies humanitarian pauses.",
+        "support": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-calling-for-humanitarian-pauses-in-israel-gaza-crisis-on-account-of-veto-by-united-states",
+        "counterevidence": "October 16 Russian draft concerned an immediate humanitarian ceasefire and failed to reach nine affirmative votes; distinguish the two votes. The US cited ongoing diplomacy.",
+        "uncertainty": "Original Brazil PDF retrieval failed; use official catalogue and meeting summary; neither draft became binding."
+      }
+    ]
+  },
+  "source_addendum": [
+    {
+      "finding": "ABC article displays October 21; hostages released October 20. ICRC original release and US official statement corroborate.",
+      "url": "https://abcnews.com/International/2-american-hostages-held-hamas-attack-israel-released/story?id=104069707"
+    },
+    {
+      "finding": "UNISPAL draft label says ceasefire, UN Digital Library and meeting report identify humanitarian pauses. Draft PDF inaccessible.",
+      "url": "https://digitallibrary.un.org/record/4024576"
+    },
+    {
+      "finding": "Biden attributed Golda Meir recollection to the pre-1973 period in DCPD-202300915 but described it as before the Six-Day War in DCPD-202300914; original dialogue not corroborated.",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202300914/html/DCPD-202300914.htm"
+    },
+    {
+      "finding": "WHO displacement map PDF text retrieved, screenshot failed; dates differ by region.",
+      "url": "https://apps.who.int/gb/COVID-19/pdf_files/2023/19_10/Item2.pdf"
+    },
+    {
+      "finding": "HRW November 26 investigation already present as I18-015; do not treat as contemporary October reporting.",
+      "url": "https://www.hrw.org/news/2023/11/26/gaza-findings-october-17-al-ahli-hospital-explosion"
+    }
+  ]
+}
