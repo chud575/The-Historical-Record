@@ -5044,6 +5044,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-11-17",
+    "publication_date": "2023-11-17",
+    "source": "UNITAR–UNOSAT",
+    "kind": "Map catalogue",
+    "title": "UNOSAT Gaza Strip Agricultural Damage Assessment",
+    "summary": "Satellite-derived analysis documented declining vegetation health across agricultural areas; map reference date November 11.",
+    "url": "https://unosat.org/products/3745",
+    "notes": "Preliminary, no field validation; catalogue and PDF text checked, screenshot failed.",
+    "id": "E657-001",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I176-005",
     "event_date": "2023-11-18",
     "publication_date": "2023-11-18",
@@ -5187,6 +5200,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-11-22",
+    "publication_date": "2023-11-22",
+    "source": "Reuters (syndicated)",
+    "kind": "News article",
+    "title": "Israel, Hamas agree 4-day truce for hostage release and aid into Gaza",
+    "summary": "Reuters reported an initial four-day pause agreement with releases of at least 50 hostages and 150 Palestinian prisoners.",
+    "url": "https://e.vnexpress.net/news/world/israel-hamas-agree-4-day-truce-for-hostage-release-and-aid-into-gaza-4680025.html",
+    "notes": "Syndicated Reuters dispatch; announced terms, not completed releases.",
+    "id": "E657-002",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I176-008",
     "event_date": "2023-11-23",
     "publication_date": "2023-11-23",
@@ -5304,6 +5330,58 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-11-24",
+    "publication_date": "2023-11-24",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "24 hostages released by Hamas after 49 days of captivity",
+    "summary": "NBC reported the first group of releases under the temporary truce.",
+    "url": "https://www.youtube.com/watch?v=Yn3LEnQ7XsA",
+    "notes": "Verified broadcaster channel; no playback.",
+    "id": "E657-003",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-11-24",
+    "publication_date": "2023-11-24",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "First group of hostages released to Red Cross",
+    "summary": "ABC documented the first release via the Red Cross.",
+    "url": "https://abcnews.com/video/105134079/",
+    "notes": "Publisher video label only; no playback.",
+    "id": "E657-004",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-11-24",
+    "publication_date": "2023-11-24",
+    "source": "UNSCO",
+    "kind": "Official statement",
+    "title": "Statement by UN Special Coordinator Tor Wennesland on the implementation of 22 November agreement",
+    "summary": "Wennesland welcomed the first exchange and urged continued aid and release of all hostages.",
+    "url": "https://www.un.org/unispal/en/document/statement-by-un-special-coordinator-tor-wennesland-on-the-implementation-of-22-november-agreement",
+    "notes": "Institutional text; distinguish negotiated Israeli releases from foreign workers released.",
+    "id": "E657-005",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-11-24",
+    "publication_date": "2023-11-25",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "24 hostages released in exchange between Hamas and Israel",
+    "summary": "ABC described Israeli and foreign hostages freed on the first day and Palestinian prisoners released.",
+    "url": "https://abcnews.com/video/105149083/",
+    "notes": "Publication November 25; event November 24; catalogue wording groups separate categories.",
+    "id": "E657-006",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I176-010",
     "event_date": "2023-11-25",
     "publication_date": "2023-11-25",
@@ -5408,6 +5486,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-11-26",
+    "publication_date": "2023-11-26",
+    "source": "CNN",
+    "kind": "News article (syndicated)",
+    "title": "4-year-old Israeli American hostage is released",
+    "summary": "CNN reported Abigail Edan’s release; Biden welcomed her return.",
+    "url": "https://localnews8.com/politics/cnn-us-politics/2023/11/26/4-year-old-israeli-american-hostage-is-released/",
+    "notes": "CNN byline and syndication; direct CNN domain blocked.",
+    "id": "E657-007",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-038",
     "event_date": "2023-11-27",
     "publication_date": "2023-11-27",
@@ -5447,6 +5538,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-11-27",
+    "publication_date": "2023-11-27",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Palestinian diplomat pushes for Israel-Hamas cease-fire extension: ‘We have work so that this truce continues’",
+    "summary": "Fox reported Palestinian foreign minister Riad al-Malki’s appeal for an extension at a meeting in Barcelona.",
+    "url": "https://www.foxnews.com/world/palestinian-diplomat-pushes-israel-hamas-cease-fire-extension-we-have-work-this-truce-continues",
+    "notes": "Attributed diplomatic remarks; original recording not checked.",
+    "id": "E657-008",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-11-27",
+    "publication_date": "2023-11-27",
+    "source": "Qatar Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "Qatar Announces Agreement Between Palestinian, Israeli Sides to Extend Humanitarian Pause for Two Additional Days",
+    "summary": "Qatar announced a two-day extension and reported cumulative releases of 69 hostages and 150 Palestinians after the initial four days.",
+    "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/13/qatar-announces-agreement-between-palestinian-israeli-sides-to-extend-humanitarian-pause-for-two-additional-days",
+    "notes": "Mediator statement; total hostages includes releases beyond original exchange quota.",
+    "id": "E657-009",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I19-041",
     "event_date": "2023-11-28",
     "publication_date": "2023-11-28",
@@ -5473,6 +5590,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-11-28",
+    "publication_date": "2023-11-28",
+    "source": "Associated Press (syndicated)",
+    "kind": "News article",
+    "title": "With deadline looming, diplomats seek to extend Gaza truce; more hostages, prisoners are freed",
+    "summary": "AP described the fifth day of the pause and further releases.",
+    "url": "https://www.kptv.com/2023/11/28/israel-hamas-extend-their-truce-it-seems-only-matter-time-before-war-resumes/",
+    "notes": "AP byline; publication and updated timestamp both November 28.",
+    "id": "E657-010",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I176-016",
     "event_date": "2023-11-29",
     "publication_date": "2023-11-29",
@@ -5497,6 +5627,32 @@
     "notes": "Dated liveblog subheading; later update time differs; prediction not outcome.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "event_date": "2023-11-29",
+    "publication_date": "2023-11-29",
+    "source": "United Nations",
+    "kind": "Official speech transcript",
+    "title": "Secretary-General’s remarks to the Security Council on the implementation of res. 2712 (2023)",
+    "summary": "Guterres discussed protection of civilians, humanitarian access and hostage release.",
+    "url": "https://www.un.org/unispal/en/document/secretary-generals-remarks-to-the-security-council-on-the-implementation-of-res-2712-2023",
+    "notes": "Official transcript; casualty figures attributed to authorities, not independently audited.",
+    "id": "E657-011",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-11-29",
+    "publication_date": "2023-11-29",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9489th meeting",
+    "summary": "UN Web TV lists the ministerial meeting chaired by Wang Yi, with Guterres and Wennesland briefings.",
+    "url": "https://webtv.un.org/en/asset/k1n/k1nigbmr8n",
+    "notes": "Production date November 29; duration 03:50:43; original audio and interpreted tracks; no playback.",
+    "id": "E657-012",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I176-017",
