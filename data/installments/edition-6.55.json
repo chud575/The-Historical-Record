@@ -210,7 +210,7 @@
         "url": "https://unosat.org/static/unosat_filesystem/3714/UNOSAT_A3_Gaza_Strip_OPT_CDA_20231015_v1.pdf",
         "classification": "Contemporary satellite-derived humanitarian cartography; original visual checked",
         "summary": "361 km² assessed; 2,017 destroyed, 2,282 severely damaged, 6,285 moderately damaged structures (10,584 total, about 4% of structures). WGS84 UTM 36N; Maxar WorldView-2/3 baseline imagery May 1, May 10, September 18; assessment October 15. Map distinguishes armistice line, international and administrative boundaries, not private ownership.",
-        "uncertainty": "Preliminary, no field validation. Governorate chart sums to 10,581, three fewer than headline; preserve both. Zero detected damaged hospitals does not establish absence of hospital damage, especially later. No incident-level responsibility established.",
+        "uncertainty": "Preliminary, no field validation. Governorate chart sums to 11,081, 497 more than headline; preserve both. Zero detected damaged hospitals does not establish absence of hospital damage, especially later. No incident-level responsibility established.",
         "rights": "Maxar imagery copyright; link only."
       }
     ],
@@ -312,7 +312,7 @@
       "url": "https://digitallibrary.un.org/record/4037654/files/A_ES-10_PV.41-EN.pdf"
     },
     {
-      "finding": "UNOSAT map screenshot checked. Damage categories sum to 10,584; governorate bars 5,535+2,491+1,915+576+564=10,581. Three-count discrepancy unresolved.",
+      "finding": "UNOSAT map screenshot checked. Damage categories sum to 10,584; governorate bars 5,535+2,491+1,915+576+564=11,081. Discrepancy of 497 unresolved.",
       "url": "https://unosat.org/static/unosat_filesystem/3714/UNOSAT_A3_Gaza_Strip_OPT_CDA_20231015_v1.pdf"
     },
     {
