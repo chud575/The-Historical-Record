@@ -1,0 +1,302 @@
+{
+  "edition": "6.56",
+  "predecessor": "6.55",
+  "period": "November 1–15, 2023",
+  "records": [
+    {
+      "id": "E656-001",
+      "event_date": "2023-11-01",
+      "publication_date": "2023-11-01",
+      "source": "ABC News",
+      "kind": "News article",
+      "title": "'We expect American citizens to exit' Gaza Wednesday, Biden says",
+      "summary": "ABC reported the first permitted departures of wounded Palestinians and foreign passport holders through Rafah.",
+      "url": "https://abcnews.com/amp/International/expect-american-citizens-exit-gaza-wednesday-biden/story?id=104546508",
+      "notes": "Limited eligibility; not unrestricted civilian exit.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-002",
+      "event_date": "2023-11-01",
+      "publication_date": "2023-11-01",
+      "source": "Associated Press (Philadelphia Inquirer)",
+      "kind": "Syndicated news article",
+      "title": "After weeks in besieged Gaza, some foreign nationals and wounded Palestinians are allowed to leave",
+      "summary": "AP independently reported limited departures to Egypt.",
+      "url": "https://www.inquirer.com/news/nation-world/israel-hamas-war-gaza-communications-blackout-internet-phone-service-20231101.html",
+      "notes": "Published and updated November 1; counts were evolving.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-003",
+      "event_date": "2023-11-05",
+      "publication_date": "2023-11-05",
+      "source": "US State Department / Embassy in Egypt",
+      "kind": "Official readout",
+      "title": "Secretary Blinken’s Meeting with Palestinian Authority President Mahmoud Abbas",
+      "summary": "US readout describes discussion of humanitarian assistance, opposition to forced displacement, West Bank stability and Palestinian statehood.",
+      "url": "https://eg.usembassy.gov/secretary-blinkens-meeting-with-palestinian-authority-president-mahmoud-abbas/",
+      "notes": "US account of meeting; not a jointly signed agreement.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-004",
+      "event_date": "2023-11-06",
+      "publication_date": "2023-11-06",
+      "source": "ICRC",
+      "kind": "Legal explainer",
+      "title": "The protection of hospitals during armed conflicts: What the law says",
+      "summary": "ICRC explains special medical protection, conditions for loss of protection, warnings and continuing duties toward civilians.",
+      "url": "https://www.icrc.org/en/document/protection-hospitals-during-armed-conflicts-what-law-says",
+      "notes": "General legal explanation; does not decide any individual hospital case.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-005",
+      "event_date": "2023-11-09",
+      "publication_date": "2023-11-09",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "Israel to begin daily four-hour fighting pauses in Gaza",
+      "summary": "NBC describes announced limited pauses and ongoing negotiations.",
+      "url": "https://www.youtube.com/watch?v=v35WwdTK65w",
+      "notes": "Official broadcaster upload; implementation and full playback unverified.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-006",
+      "event_date": "2023-11-10",
+      "publication_date": "2023-11-10",
+      "source": "WHO",
+      "kind": "Official speech",
+      "title": "WHO Director-General's remarks at the Emergency Meeting of the United Nations Security Council – 10 November 2023",
+      "summary": "WHO reported that 18 of 36 Gaza hospitals were not functioning and warned of severe pressure on remaining services.",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-the-emergency-meeting-of-the-united-nations-security-council---10-november-2023",
+      "notes": "Contemporaneous institutional assessment; not independent facility-level audit.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-007",
+      "event_date": "2023-11-10",
+      "publication_date": "2023-11-10",
+      "source": "ICRC",
+      "kind": "Institutional statement",
+      "title": "Israel and the occupied territories: ICRC demands protection of patients, health-care workers, medical facilities in Gaza amid escalating attacks",
+      "summary": "ICRC called for protection of medical facilities and described serious constraints on health services.",
+      "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-demands-protection-patients-healthcare-workers-medical-facilities-in-gaza",
+      "notes": "Institutional observations and warning; no incident-level attribution.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-008",
+      "event_date": "2023-11-07",
+      "publication_date": "2023-11-13",
+      "source": "UNITAR–UNOSAT",
+      "kind": "Satellite map",
+      "title": "UNOSAT Gaza Strip Comprehensive Damage Assessment – 7 November 2023 (V2)",
+      "summary": "November 13 map reports 25,050 structures with visible damage in November 7 imagery.",
+      "url": "https://unosat.org/static/unosat_filesystem/3734/UNOSAT_A3_Gaza_Strip_OPT_CDA_20231107.pdf",
+      "notes": "Original V2 visually checked; December 11 V3 revises same imagery to 27,076; no ground validation.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-009",
+      "event_date": "2023-11-14",
+      "publication_date": "2023-11-14",
+      "source": "CNN",
+      "kind": "Video catalogue",
+      "title": "See what CNN reporter saw inside hospital basement in Gaza",
+      "summary": "CNN catalogue describes reporting under military escort at a children's hospital and competing claims about military use.",
+      "url": "https://www.youtube.com/watch?v=NP6raWKH7DA",
+      "notes": "Not an Al-Shifa inspection; restricted access; no full playback.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-010",
+      "event_date": "2023-11-15",
+      "publication_date": "2023-11-15",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "US lets UN Security Council resolution calling for pauses in Gaza fighting pass without Hamas condemnation",
+      "summary": "Fox reports passage and US objections to the lack of explicit condemnation of Hamas.",
+      "url": "https://www.foxnews.com/politics/us-un-security-council-resolution-calling-pauses-gaza-fighting-pass-without-hamas-condemnation",
+      "notes": "Article body conflates pause with ceasefire and says fifteen members passed it; official vote 12–0–3.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-011",
+      "event_date": "2023-11-15",
+      "publication_date": "2023-11-15",
+      "source": "United Nations",
+      "kind": "Official meeting record catalogue",
+      "title": "Security Council, 78th year : 9479th meeting, Wednesday, 15 November 2023, New York",
+      "summary": "Catalogue identifies verbatim record S/PV.9479 for the meeting adopting resolution 2712.",
+      "url": "https://digitallibrary.un.org/record/4028488",
+      "notes": "Catalogue metadata checked; full PDF not inspected.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "id": "E656-012",
+      "event_date": "2023-11-15",
+      "publication_date": "2023-11-15",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "Security Council Adopts Humanitarian Pause Resolution - Israel/Palestine Crisis | United Nations",
+      "summary": "Official edited recording catalogue describes the vote and competing explanations.",
+      "url": "https://www.youtube.com/watch?v=Cp2v-P2RubM",
+      "notes": "Catalogue only; duration and playback not established.",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-668",
+        "title": "UNOSAT November 7 damage assessment — V2 versus V3",
+        "period": "November 7, 2023 imagery; November 13 V2 and December 11 V3",
+        "created": "2023-11-13",
+        "source": "UNITAR–UNOSAT",
+        "url": "https://unosat.org/static/unosat_filesystem/3734/UNOSAT_A3_Gaza_Strip_OPT_CDA_20231107.pdf",
+        "classification": "Contemporary satellite cartography; V2 visually inspected; later V3 text retrieved",
+        "summary": "V2: 6,583 destroyed, 6,062 severely and 12,405 moderately damaged structures (25,050). V3: 6,786; 6,241; 14,049 (27,076). Both assess 361 km², same imagery date. WGS84 UTM 36N; Maxar imagery 30–50 cm. Boundaries are cartographic labels, not ownership findings.",
+        "support": "https://unosat.org/static/unosat_filesystem/3734/UNOSAT_A3_GazaStrip_OPT_CDA_20231107_V3.pdf ; https://unosat.org/products/3734",
+        "uncertainty": "V3 screenshot failed. Product catalogue displays November 13 with revised figures; do not backdate the revision. No field validation or individual responsibility determination.",
+        "rights": "Maxar imagery copyright; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1066",
+        "title": "Tedros Adhanom Ghebreyesus — health system capacity",
+        "date": "2023-11-10",
+        "source": "WHO",
+        "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-the-emergency-meeting-of-the-united-nations-security-council---10-november-2023",
+        "classification": "Official English speech transcript; oral alignment pending",
+        "quote": "Half of the Gaza Strip’s 36 hospitals and two-thirds of its primary health care centres are not functioning at all.",
+        "language": "English",
+        "summary": "WHO Director-General reported severe deterioration during a Security Council briefing.",
+        "uncertainty": "Institutional assessment at that date; underlying facility data not independently audited."
+      },
+      {
+        "id": "QUOTE-1067",
+        "title": "Security Council Resolution 2712 — humanitarian pauses",
+        "date": "2023-11-15",
+        "source": "United Nations Security Council",
+        "url": "https://digitallibrary.un.org/record/4027698",
+        "classification": "Official written English resolution; institutional text, not oral quotation",
+        "quote": "urgent and extended humanitarian pauses and corridors",
+        "language": "English",
+        "summary": "Operative paragraph 2 calls for temporary humanitarian access measures; paragraph 3 calls for release of hostages.",
+        "uncertainty": "Implementation is separate from adoption; screenshot of resolution PDF failed."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-982",
+        "title": "Israel to begin daily four-hour fighting pauses in Gaza",
+        "date": "2023-11-09",
+        "publication_date": "2023-11-09",
+        "source": "NBC News official YouTube channel",
+        "url": "https://www.youtube.com/watch?v=v35WwdTK65w",
+        "classification": "Verified broadcaster catalogue; playback unauthenticated",
+        "summary": "Contemporary reporting on announced pauses and negotiations.",
+        "duration": "Not verified",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Exact production time, full playback and transcript unavailable."
+      },
+      {
+        "id": "AV-983",
+        "title": "Security Council Adopts Humanitarian Pause Resolution - Israel/Palestine Crisis | United Nations",
+        "date": "2023-11-15",
+        "publication_date": "2023-11-15",
+        "source": "United Nations official YouTube channel",
+        "url": "https://www.youtube.com/watch?v=Cp2v-P2RubM",
+        "classification": "Institutional edited video catalogue",
+        "summary": "Vote and excerpts from explanations by Council members and representatives.",
+        "support": "https://digitallibrary.un.org/record/4028488",
+        "duration": "Not verified",
+        "rights": "Link only; reuse unverified.",
+        "uncertainty": "Not established as complete meeting; full playback and alignment outstanding."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1447",
+        "title": "Hospital protection versus allegations of military use",
+        "date": "2023-11-15",
+        "classification": "Legal framework and contemporaneous competing accounts",
+        "url": "https://www.icrc.org/en/document/protection-hospitals-during-armed-conflicts-what-law-says",
+        "summary": "Hospitals have special protection; harmful nonmedical use may remove that protection only subject to applicable requirements, including warning and continuing proportionality and precautions. Israeli allegations and disputed accounts require site-specific evidence; CNN November 14 embed concerns a different hospital.",
+        "support": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-the-emergency-meeting-of-the-united-nations-security-council---10-november-2023 ; https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-demands-protection-patients-healthcare-workers-medical-facilities-in-gaza ; https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-40",
+        "counterevidence": "https://www.youtube.com/watch?v=NP6raWKH7DA",
+        "uncertainty": "No independent determination of military use, warning adequacy or legality of individual operations."
+      },
+      {
+        "id": "CASE-1448",
+        "title": "Resolution 2712 — pauses, hostage release and competing diplomatic positions",
+        "date": "2023-11-15",
+        "classification": "Official text and recorded vote comparison",
+        "url": "https://digitallibrary.un.org/record/4027698",
+        "summary": "Adopted 12–0–3; US, UK and Russia abstained. Text calls for humanitarian pauses and immediate unconditional hostage release, naming Hamas but not explicitly condemning its October 7 attack. Russia sought stronger ceasefire language; US and UK objected to omission of condemnation.",
+        "support": "https://www.un.org/unispal/en/document/un-security-council-calls-for-urgent-and-extended-humanitarian-pauses-in-gaza-and-immediate-release-of-hostages ; https://digitallibrary.un.org/record/4028488",
+        "counterevidence": "https://www.foxnews.com/politics/us-un-security-council-resolution-calling-pauses-gaza-fighting-pass-without-hamas-condemnation",
+        "uncertainty": "Adoption does not establish implementation. Fox body uses ceasefire wording and misleading fifteen-member phrasing; official vote controls."
+      },
+      {
+        "id": "CASE-1449",
+        "title": "Satellite damage revisions — publication date versus imagery date",
+        "date": "2023-11-13",
+        "classification": "Version comparison; later evidence explicitly dated",
+        "url": "https://unosat.org/static/unosat_filesystem/3734/UNOSAT_A3_Gaza_Strip_OPT_CDA_20231107.pdf",
+        "summary": "November 13 V2 total 25,050; December 11 V3 total 27,076 (+2,026, 8.1%) from same November 7 imagery. Catalogue date still November 13. Difference is revision, not damage occurring between those publication dates.",
+        "support": "https://unosat.org/static/unosat_filesystem/3734/UNOSAT_A3_GazaStrip_OPT_CDA_20231107_V3.pdf ; https://unosat.org/products/3734",
+        "counterevidence": "V2 growth estimate 137%; V3 says 55%, suggesting changed comparison baseline. Do not combine without harmonized dataset.",
+        "uncertainty": "Reason for changed baseline unverified; V3 screenshot unavailable; geodatabase and field validation outstanding."
+      }
+    ]
+  },
+  "source_addendum": [
+    {
+      "finding": "UNOSAT V2 original screenshot checked; V3 screenshot failed. V2 and V3 are separate revisions of same imagery; catalogue mixes old publication date with revised totals.",
+      "urls": [
+        "https://unosat.org/static/unosat_filesystem/3734/UNOSAT_A3_Gaza_Strip_OPT_CDA_20231107.pdf",
+        "https://unosat.org/static/unosat_filesystem/3734/UNOSAT_A3_GazaStrip_OPT_CDA_20231107_V3.pdf",
+        "https://unosat.org/products/3734"
+      ]
+    },
+    {
+      "finding": "Resolution 2712: official 12–0–3; calls for pauses, not general ceasefire; names Hamas but no explicit condemnation. Fox body imprecise. Resolution PDF screenshot failed, text and catalogue checked.",
+      "urls": [
+        "https://digitallibrary.un.org/record/4027698",
+        "https://www.un.org/unispal/en/document/un-security-council-calls-for-urgent-and-extended-humanitarian-pauses-in-gaza-and-immediate-release-of-hostages",
+        "https://www.foxnews.com/politics/us-un-security-council-resolution-calling-pauses-gaza-fighting-pass-without-hamas-condemnation"
+      ]
+    },
+    {
+      "finding": "CNN November 14 catalogue concerns a children's hospital, not Al-Shifa. Do not transfer observations between facilities.",
+      "urls": [
+        "https://www.youtube.com/watch?v=NP6raWKH7DA",
+        "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-40"
+      ]
+    },
+    {
+      "finding": "NBC publisher robots blocked; official NBC video channel used. Unofficial NBC-branded mirror excluded. All recordings catalogue only.",
+      "urls": [
+        "https://www.youtube.com/watch?v=v35WwdTK65w",
+        "https://www.youtube.com/watch?v=Cp2v-P2RubM"
+      ]
+    }
+  ]
+}
