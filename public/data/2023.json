@@ -26,6 +26,19 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E648-005",
+    "event_date": "2023-01-04",
+    "publication_date": "2023-01-04",
+    "source": "Reuters (KFGO syndication)",
+    "kind": "News article",
+    "title": "Netanyahu government unveils plan to reform Israel’s top court",
+    "summary": "Levin announced plans for legislative overrides and changes to judicial selection.",
+    "url": "https://kfgo.com/2023/01/04/netanyahu-government-unveils-plan-to-reform-israels-top-court/",
+    "notes": "Syndicated wire; proposal not enacted law.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
     "id": "I410-003",
     "event_date": "2023-01-05",
     "publication_date": "2023-01-05",
@@ -169,6 +182,32 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E648-006",
+    "event_date": "2023-01-31",
+    "publication_date": "2023-01-31",
+    "source": "CNN (CNN Newsource syndication)",
+    "kind": "News article",
+    "title": "Exclusive: Netanyahu says don’t get ‘hung up’ on peace with Palestinians first",
+    "summary": "Netanyahu described prioritizing normalization with Arab countries before returning to Palestinian negotiations.",
+    "url": "https://ktvz.com/news/national-world/cnn-europe-mideast-africa/2023/01/31/exclusive-netanyahu-says-dont-get-hung-up-on-peace-with-palestinians-first-3/",
+    "notes": "CNN bylines and syndicated text verified; direct CNN and full video not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
+    "id": "E648-007",
+    "event_date": "2023-01-31",
+    "publication_date": "2023-01-31",
+    "source": "US Department of State",
+    "kind": "Official remarks",
+    "title": "Secretary Antony J. Blinken At a Meeting with Palestinian Civil Society Representatives",
+    "summary": "Blinken described engagement with Palestinian civil society and economic opportunities.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-at-a-meeting-with-palestinian-civil-society-representatives/",
+    "notes": "Official transcript; oral delivery not checked.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
     "id": "I172-003",
     "event_date": "2023-02-03",
     "publication_date": "2023-02-08",
@@ -208,6 +247,19 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E648-008",
+    "event_date": "2023-02-12",
+    "publication_date": "2023-02-12",
+    "source": "Associated Press (LocalNews8 syndication)",
+    "kind": "News article",
+    "title": "Israel’s president urges Netanyahu to delay legal overhaul",
+    "summary": "Herzog sought delay and negotiations over proposed judicial changes.",
+    "url": "https://localnews8.com/news/2023/02/12/israels-president-urges-netanyahu-to-delay-legal-overhaul/",
+    "notes": "Syndicated AP; not original Hebrew speech.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
     "id": "I410-011",
     "event_date": "2023-02-13",
     "publication_date": "2023-02-13",
@@ -232,6 +284,19 @@
     "notes": "Period-end index, not a single event; OCHA attribution and units preserved.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E648-009",
+    "event_date": "2023-02-13",
+    "publication_date": "2023-02-14",
+    "source": "NBC News (AP; third-party mirror)",
+    "kind": "Acquisition lead",
+    "title": "Tens of thousands protest Netanyahu’s contentious plan to overhaul Israel’s judicial system",
+    "summary": "AP report carried by NBC on demonstrations and the committee vote.",
+    "url": "https://www.nbcnews.com/news/world/israel-protest-netanyahus-judicial-overhaul-rcna70535",
+    "notes": "Original NBC blocked by robots; third-party mirror indexed, not authenticated publisher full text. Lead only.",
+    "language": "English (published text or catalogue)",
+    "status": "Acquisition lead; publisher blocked"
   },
   {
     "id": "I410-013",
@@ -286,6 +351,45 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E648-010",
+    "event_date": "2023-02-20",
+    "publication_date": "2023-02-20",
+    "source": "Fox News (Associated Press)",
+    "kind": "News article",
+    "title": "UN rips Israel over West Bank settlement construction",
+    "summary": "Council adopted a presidential statement rather than the contemplated resolution.",
+    "url": "https://www.foxnews.com/world/un-rips-israel-west-bank-settlement-construction",
+    "notes": "AP byline; presidential statement distinct from binding resolution.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
+    "id": "E648-011",
+    "event_date": "2023-02-20",
+    "publication_date": "2023-02-20",
+    "source": "Fox News (Associated Press)",
+    "kind": "News article",
+    "title": "Israel promises Biden administration no new outposts in West Bank",
+    "summary": "Prime minister’s office said no additional unauthorized outposts would receive approval beyond the nine already approved.",
+    "url": "https://www.foxnews.com/world/israel-promises-biden-administration-no-new-outposts-west-bank",
+    "notes": "Not a moratorium on all housing or construction.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
+    "id": "E648-012",
+    "event_date": "2023-02-20",
+    "publication_date": "2023-02-20",
+    "source": "United Nations",
+    "kind": "Official document catalogue",
+    "title": "Statement by the President of the Security Council on Settlements (S/PRST/2023/1)",
+    "summary": "Council expressed concern over settlements and reaffirmed support for two states.",
+    "url": "https://www.un.org/unispal/document/s-prst-2023-1/",
+    "notes": "Presidential statement, not resolution or court judgment.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
     "id": "I410-015",
     "event_date": "2023-02-21",
     "publication_date": "2023-02-21",
@@ -297,6 +401,19 @@
     "notes": "First reading is not final enactment; local date differs from some Feb 20 reports.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E648-013",
+    "event_date": "2023-02-21",
+    "publication_date": "2023-02-20",
+    "source": "Fox News (Associated Press)",
+    "kind": "News article",
+    "title": "Israel pushes ahead with judicial revamp despite mass protests",
+    "summary": "First parliamentary approval of judicial appointment proposal by 63–47.",
+    "url": "https://www.foxnews.com/world/israel-pushes-ahead-judicial-revamp-despite-mass-protests",
+    "notes": "Published Feb 20 US Eastern; vote after midnight Feb 21 Israel time. Preliminary legislative stage.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
   },
   {
     "id": "I410-016",
@@ -388,6 +505,19 @@
     "notes": "Separate response to inherited joint communiqué; not independent evidence of compliance.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E648-014",
+    "event_date": "2023-02-26",
+    "publication_date": "2023-02-26",
+    "source": "Reuters (Khaleej Times syndication)",
+    "kind": "News article",
+    "title": "Israelis, Palestinians pledge to curb violence",
+    "summary": "Reuters described commitments made at the five-party Aqaba meeting.",
+    "url": "https://www.khaleejtimes.com/world/mena/israelis-palestinians-pledge-to-curb-violence",
+    "notes": "Syndicated report; promises not implementation.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
   },
   {
     "id": "I410-018",
