@@ -1014,6 +1014,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E644-001",
+    "event_date": "2022-05-07",
+    "publication_date": "2022-05-11",
+    "source": "Al Jazeera Arabic",
+    "kind": "Video catalogue",
+    "title": "Watch | The final report by our colleague Shireen Abu Akleh on Al Jazeera",
+    "summary": "Broadcaster identifies the segment as Abu Akleh's last report, four days before her death.",
+    "url": "https://www.youtube.com/watch?v=RDfIDy1Zq68",
+    "notes": "Event date inferred from catalogue; original broadcast and duration not verified.",
+    "language": "Arabic",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I169-003",
     "event_date": "2022-05-09",
     "publication_date": "2022-05-09",
@@ -1066,6 +1079,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "E644-002",
+    "event_date": "2022-05-11",
+    "publication_date": "2022-05-11",
+    "source": "Al Jazeera",
+    "kind": "News article",
+    "title": "Shireen Abu Akleh: Al Jazeera reporter killed by Israeli forces",
+    "summary": "Employer reported her death and attributed responsibility to Israeli forces, citing witnesses and Palestinian health authorities.",
+    "url": "https://www.aljazeera.com/news/2022/5/11/shireen-abu-akleh-israeli-forces-kill-al-jazeera-journalist",
+    "notes": "Contemporary attribution; later investigations assessed separately.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I406-002",
     "event_date": "2022-05-13",
     "publication_date": "2022-05-13",
@@ -1077,6 +1103,32 @@
     "notes": "Verified channel and upload date; playback and original on-air title not audited.",
     "language": "English",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-003",
+    "event_date": "2022-05-13",
+    "publication_date": "2022-05-13",
+    "source": "ABC News",
+    "kind": "Video catalogue",
+    "title": "Israeli police beat mourners during funeral procession of journalist",
+    "summary": "ABC describes police violence against pallbearers at Abu Akleh's funeral.",
+    "url": "https://abcnews.com/video/84710263/",
+    "notes": "Publisher catalogue checked; full playback and duration unverified.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-004",
+    "event_date": "2022-05-13",
+    "publication_date": "2022-05-13",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli police clash with mourners carrying casket of Al Jazeera journalist Shireen Abu Akleh",
+    "summary": "Reports police confrontation with funeral mourners and competing accounts.",
+    "url": "https://www.foxnews.com/world/israeli-police-clash-al-jazeera-journalist-shireen-abu-akleh-mourners",
+    "notes": "Article body erroneously places death on Friday; death was May 11, Wednesday; funeral May 13.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I406-003",
@@ -1168,6 +1220,19 @@
     "notes": "Contemporary reporting; no adjudication of sovereignty or individual culpability.",
     "language": "English",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-005",
+    "event_date": "2022-05-29",
+    "publication_date": "2022-05-29",
+    "source": "Reuters (Euronews syndication)",
+    "kind": "News article",
+    "title": "Clashes in Al-Aqsa mosque, skirmishes in streets during Israeli flag march",
+    "summary": "Reports confrontations during Jerusalem Day celebrations and opposing understandings of the march.",
+    "url": "https://www.euronews.com/2022/05/29/us-israel-palestinians-jerusalem-march",
+    "notes": "Syndicated Reuters dispatch; original wire revision not audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I406-008",
@@ -1352,6 +1417,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E644-006",
+    "event_date": "2022-06-24",
+    "publication_date": "2022-06-24",
+    "source": "UN Geneva Multimedia Newsroom",
+    "kind": "Press briefing catalogue",
+    "title": "Bi-Weekly Press Briefing 24 June 2022",
+    "summary": "Includes OHCHR's finding that Israeli forces fired the fatal shots; download marked expired.",
+    "url": "https://www.unognewsroom.org/story/en/1193/bi-weekly-press-briefing-24-june-2022",
+    "notes": "Catalogue duration 1:03:02; multiple topics; playback not checked.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I406-013",
     "event_date": "2022-06-27",
     "publication_date": "",
@@ -1428,6 +1506,45 @@
     "notes": "Event and upload dates distinct; Hebrew soundbites described with English translation; playback unverified.",
     "language": "English",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-007",
+    "event_date": "2022-06-30",
+    "publication_date": "2022-06-30",
+    "source": "Israel Prime Minister's Office",
+    "kind": "Official statement",
+    "title": "Outgoing PM Bennett and Incoming PM Lapid hold Handover Ceremony",
+    "summary": "Documents handover ceremony before Lapid assumed office at midnight.",
+    "url": "https://www.gov.il/en/pages/event_bennett_lapid300622",
+    "notes": "Official English rendering; original Hebrew speech not authenticated.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-008",
+    "event_date": "2022-06-30",
+    "publication_date": "2022-06-30",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Israel Set For Fifth Election In Less Than Four Years After Vote To Dissolve Parliament",
+    "summary": "NBC describes parliament's dissolution and ensuing election.",
+    "url": "https://www.youtube.com/watch?v=SYXZ8AU5bdE",
+    "notes": "Verified broadcaster catalogue; playback and duration not audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-009",
+    "event_date": "2022-06-30",
+    "publication_date": "2022-06-30",
+    "source": "Knesset",
+    "kind": "Official video catalogue",
+    "title": "אושר סופית: הכנסת 24 התפזרה, הבחירות לכנסת ה-25 - ב-1.11.2022 רה״מ החל מחצות - ח״כ יאיר לפיד",
+    "summary": "Official Hebrew catalogue confirms dissolution vote of 92 without opposition and election date November 1.",
+    "url": "https://www.youtube.com/watch?v=B4x9KnRhdsA",
+    "notes": "Hebrew catalogue metadata; video playback not audited.",
+    "language": "Hebrew",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-028",
