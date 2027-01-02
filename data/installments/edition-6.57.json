@@ -1,0 +1,334 @@
+{
+  "edition": "6.57",
+  "predecessor": "6.56",
+  "period": "November 16–30, 2023",
+  "records": [
+    {
+      "event_date": "2023-11-17",
+      "publication_date": "2023-11-17",
+      "source": "UNITAR–UNOSAT",
+      "kind": "Map catalogue",
+      "title": "UNOSAT Gaza Strip Agricultural Damage Assessment",
+      "summary": "Satellite-derived analysis documented declining vegetation health across agricultural areas; map reference date November 11.",
+      "url": "https://unosat.org/products/3745",
+      "notes": "Preliminary, no field validation; catalogue and PDF text checked, screenshot failed.",
+      "id": "E657-001",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-22",
+      "publication_date": "2023-11-22",
+      "source": "Reuters (syndicated)",
+      "kind": "News article",
+      "title": "Israel, Hamas agree 4-day truce for hostage release and aid into Gaza",
+      "summary": "Reuters reported an initial four-day pause agreement with releases of at least 50 hostages and 150 Palestinian prisoners.",
+      "url": "https://e.vnexpress.net/news/world/israel-hamas-agree-4-day-truce-for-hostage-release-and-aid-into-gaza-4680025.html",
+      "notes": "Syndicated Reuters dispatch; announced terms, not completed releases.",
+      "id": "E657-002",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-24",
+      "publication_date": "2023-11-24",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "24 hostages released by Hamas after 49 days of captivity",
+      "summary": "NBC reported the first group of releases under the temporary truce.",
+      "url": "https://www.youtube.com/watch?v=Yn3LEnQ7XsA",
+      "notes": "Verified broadcaster channel; no playback.",
+      "id": "E657-003",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-24",
+      "publication_date": "2023-11-24",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "First group of hostages released to Red Cross",
+      "summary": "ABC documented the first release via the Red Cross.",
+      "url": "https://abcnews.com/video/105134079/",
+      "notes": "Publisher video label only; no playback.",
+      "id": "E657-004",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-24",
+      "publication_date": "2023-11-24",
+      "source": "UNSCO",
+      "kind": "Official statement",
+      "title": "Statement by UN Special Coordinator Tor Wennesland on the implementation of 22 November agreement",
+      "summary": "Wennesland welcomed the first exchange and urged continued aid and release of all hostages.",
+      "url": "https://www.un.org/unispal/en/document/statement-by-un-special-coordinator-tor-wennesland-on-the-implementation-of-22-november-agreement",
+      "notes": "Institutional text; distinguish negotiated Israeli releases from foreign workers released.",
+      "id": "E657-005",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-24",
+      "publication_date": "2023-11-25",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "24 hostages released in exchange between Hamas and Israel",
+      "summary": "ABC described Israeli and foreign hostages freed on the first day and Palestinian prisoners released.",
+      "url": "https://abcnews.com/video/105149083/",
+      "notes": "Publication November 25; event November 24; catalogue wording groups separate categories.",
+      "id": "E657-006",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-26",
+      "publication_date": "2023-11-26",
+      "source": "CNN",
+      "kind": "News article (syndicated)",
+      "title": "4-year-old Israeli American hostage is released",
+      "summary": "CNN reported Abigail Edan’s release; Biden welcomed her return.",
+      "url": "https://localnews8.com/politics/cnn-us-politics/2023/11/26/4-year-old-israeli-american-hostage-is-released/",
+      "notes": "CNN byline and syndication; direct CNN domain blocked.",
+      "id": "E657-007",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-27",
+      "publication_date": "2023-11-27",
+      "source": "Fox News",
+      "kind": "News article",
+      "title": "Palestinian diplomat pushes for Israel-Hamas cease-fire extension: ‘We have work so that this truce continues’",
+      "summary": "Fox reported Palestinian foreign minister Riad al-Malki’s appeal for an extension at a meeting in Barcelona.",
+      "url": "https://www.foxnews.com/world/palestinian-diplomat-pushes-israel-hamas-cease-fire-extension-we-have-work-this-truce-continues",
+      "notes": "Attributed diplomatic remarks; original recording not checked.",
+      "id": "E657-008",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-27",
+      "publication_date": "2023-11-27",
+      "source": "Qatar Ministry of Foreign Affairs",
+      "kind": "Official statement",
+      "title": "Qatar Announces Agreement Between Palestinian, Israeli Sides to Extend Humanitarian Pause for Two Additional Days",
+      "summary": "Qatar announced a two-day extension and reported cumulative releases of 69 hostages and 150 Palestinians after the initial four days.",
+      "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/13/qatar-announces-agreement-between-palestinian-israeli-sides-to-extend-humanitarian-pause-for-two-additional-days",
+      "notes": "Mediator statement; total hostages includes releases beyond original exchange quota.",
+      "id": "E657-009",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-28",
+      "publication_date": "2023-11-28",
+      "source": "Associated Press (syndicated)",
+      "kind": "News article",
+      "title": "With deadline looming, diplomats seek to extend Gaza truce; more hostages, prisoners are freed",
+      "summary": "AP described the fifth day of the pause and further releases.",
+      "url": "https://www.kptv.com/2023/11/28/israel-hamas-extend-their-truce-it-seems-only-matter-time-before-war-resumes/",
+      "notes": "AP byline; publication and updated timestamp both November 28.",
+      "id": "E657-010",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-29",
+      "publication_date": "2023-11-29",
+      "source": "United Nations",
+      "kind": "Official speech transcript",
+      "title": "Secretary-General’s remarks to the Security Council on the implementation of res. 2712 (2023)",
+      "summary": "Guterres discussed protection of civilians, humanitarian access and hostage release.",
+      "url": "https://www.un.org/unispal/en/document/secretary-generals-remarks-to-the-security-council-on-the-implementation-of-res-2712-2023",
+      "notes": "Official transcript; casualty figures attributed to authorities, not independently audited.",
+      "id": "E657-011",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    },
+    {
+      "event_date": "2023-11-29",
+      "publication_date": "2023-11-29",
+      "source": "United Nations",
+      "kind": "Video catalogue",
+      "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9489th meeting",
+      "summary": "UN Web TV lists the ministerial meeting chaired by Wang Yi, with Guterres and Wennesland briefings.",
+      "url": "https://webtv.un.org/en/asset/k1n/k1nigbmr8n",
+      "notes": "Production date November 29; duration 03:50:43; original audio and interpreted tracks; no playback.",
+      "id": "E657-012",
+      "language": "English (publisher text or catalogue)",
+      "status": "Publisher text or catalogue checked; underlying factual audit pending"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-669",
+        "title": "UNOSAT Gaza Strip Agricultural Damage Assessment — November 2023",
+        "period": "2023 Gaza war",
+        "created": "2023-11-17 (analysis date 2023-11-11; inset imagery 2023-11-07)",
+        "source": "UNITAR–UNOSAT",
+        "url": "https://unosat.org/static/unosat_filesystem/3745/FAO-PAL-002_UNOSAT_A3_Gaza_Strip_Agricultural_DA_November2017-2023.pdf#page=1",
+        "classification": "Contemporary satellite-derived thematic map; extracted text checked",
+        "summary": "NDVI comparison with six preceding November seasons. Map reports 25 km² damaged agricultural land in a 365 km² area of interest; text estimates 185 km² agricultural extent and about 15% affected. Governorate damaged areas in km²: North Gaza 11.5; Gaza 6.1; Deir al-Balah 3.4; Khan Yunis 2.4; Rafah 1.2. WGS84 UTM 36N; Sentinel-2 10 m; inset WorldView-3 40 cm. Boundaries do not establish sovereignty or title.",
+        "uncertainty": "Governorate damaged total 24.6 km²; 25/185 = 13.5%, not exactly 15%; possible rounding or denominator difference, unresolved. PDF text retrieved, screenshot failed, no GIS or field validation.",
+        "rights": "Modified Copernicus Sentinel data and Maxar imagery; link only."
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1068",
+        "title": "Tor Wennesland — first day of truce",
+        "date": "2023-11-24",
+        "source": "UNSCO",
+        "url": "https://www.un.org/unispal/en/document/statement-by-un-special-coordinator-tor-wennesland-on-the-implementation-of-22-november-agreement",
+        "classification": "Official English written statement",
+        "quote": "I reiterate my call for the release of all hostages held by Hamas and others in Gaza.",
+        "language": "English (as published)",
+        "summary": "Wennesland welcomed the first releases and called for humanitarian access and further releases.",
+        "uncertainty": "Written statement, not authenticated spoken delivery."
+      },
+      {
+        "id": "QUOTE-1069",
+        "title": "WHO assessment team — Al-Shifa",
+        "date": "2023-11-18",
+        "source": "WHO",
+        "url": "https://www.who.int/news/item/18-11-2023-who-leads-very-high-risk-joint-humanitarian-mission-to-al-shifa-hospital-in-gaza",
+        "classification": "Institutional report quoting collective assessment",
+        "quote": "death zone",
+        "language": "English (as published)",
+        "summary": "WHO attributed this description to its team following a short on-site assessment.",
+        "uncertainty": "Collective attribution, not individually identified speaker; reported grave count was information given to team, not independently verified."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-984",
+        "title": "24 hostages released by Hamas after 49 days of captivity",
+        "date": "2023-11-24",
+        "source": "NBC News",
+        "url": "https://www.youtube.com/watch?v=Yn3LEnQ7XsA",
+        "classification": "Contemporary broadcaster video catalogue",
+        "summary": "First-day release report, not a complete record of the exchange.",
+        "duration": "Not verified",
+        "language": "English catalogue",
+        "rights": "Link only; rights unverified.",
+        "uncertainty": "Upload date verified at catalogue level; original filming date and full playback not verified."
+      },
+      {
+        "id": "AV-985",
+        "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9489th meeting",
+        "date": "2023-11-29",
+        "source": "UN Web TV",
+        "url": "https://webtv.un.org/en/asset/k1n/k1nigbmr8n",
+        "classification": "Official institutional full-meeting catalogue",
+        "summary": "Ministerial Security Council session on implementation of Resolution 2712.",
+        "duration": "03:50:43 (catalogue)",
+        "language": "Original; Arabic, Chinese, English, French, Russian, Spanish tracks listed",
+        "rights": "Link only; reproduction terms unverified.",
+        "uncertainty": "Production date verified; upload date, uninterrupted playback and transcript synchronization unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1450",
+        "title": "Temporary truce: terms versus implementation",
+        "classification": "Evidence comparison; provisional",
+        "summary": "Distinguish a four-day agreement announced November 22 from implementation November 24 and extension November 27. Negotiated quota, releases outside the quota and cumulative releases are distinct categories.",
+        "support": "Mediator and UN contemporaneous statements corroborate the start and extension.",
+        "counterevidence": "Aggregate releases do not establish compliance by each party with each clause. The legal categories of hostages and prisoners/detainees are not interchangeable; individual detention basis requires case files.",
+        "uncertainty": "Complete signed agreement, release lists and independent compliance audit outstanding.",
+        "timeline": [
+          {
+            "date": "2023-11-22",
+            "detail": "Initial agreement reported",
+            "url": "https://e.vnexpress.net/news/world/israel-hamas-agree-4-day-truce-for-hostage-release-and-aid-into-gaza-4680025.html"
+          },
+          {
+            "date": "2023-11-24",
+            "detail": "UN confirms first exchanges",
+            "url": "https://www.un.org/unispal/en/document/statement-by-un-special-coordinator-tor-wennesland-on-the-implementation-of-22-november-agreement"
+          },
+          {
+            "date": "2023-11-27",
+            "detail": "Qatar announces extension",
+            "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/13/qatar-announces-agreement-between-palestinian-israeli-sides-to-extend-humanitarian-pause-for-two-additional-days"
+          },
+          {
+            "date": "2023-11-30",
+            "detail": "OCHA records seventh day",
+            "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-55"
+          }
+        ]
+      },
+      {
+        "id": "CASE-1451",
+        "title": "Al-Shifa: direct observation versus attributed accounts",
+        "classification": "Institutional evidence audit",
+        "summary": "WHO’s November 18 mission reported a nonfunctioning hospital and observed physical conditions. Its account of the number buried in a grave was information supplied to the team. The November 19 evacuation is a distinct event.",
+        "support": "WHO reports direct observation of conditions and subsequent evacuation of infants.",
+        "counterevidence": "The brief mission was not an independent forensic investigation of military use or the circumstances of every death.",
+        "uncertainty": "Original interviews, clinical records and independent military-use evidence remain outstanding.",
+        "timeline": [
+          {
+            "date": "2023-11-18",
+            "detail": "WHO assessment",
+            "url": "https://www.who.int/news/item/18-11-2023-who-leads-very-high-risk-joint-humanitarian-mission-to-al-shifa-hospital-in-gaza"
+          },
+          {
+            "date": "2023-11-19",
+            "detail": "Infant evacuation",
+            "url": "https://www.who.int/news/item/19-11-2023-who-led-joint-un-and-red-crescent-mission-evacuates-infants-from-al-shifa-hospital-in-gaza"
+          }
+        ]
+      },
+      {
+        "id": "CASE-1452",
+        "title": "Aid during the pause: measured deliveries versus needs",
+        "classification": "Contemporary humanitarian reporting; provisional",
+        "summary": "OCHA November 30 describes substantial improvement in humanitarian supply delivery, but unmet needs remained severe. Delivery to facilities is not equivalent to delivery to each household.",
+        "support": "OCHA reported about 4,850 metric tons of food reaching northern facilities between the start of the pause and November 29.",
+        "counterevidence": "Tonnage does not establish per-person access or adequate nutrition; security and distribution constraints remained.",
+        "uncertainty": "Independent distribution audit and beneficiary-level data pending.",
+        "timeline": [
+          {
+            "date": "2023-11-30",
+            "detail": "OCHA Flash Update 55",
+            "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-55"
+          }
+        ]
+      }
+    ]
+  },
+  "source_addendum": [
+    {
+      "finding": "UNOSAT map text reports 25 km² damaged, 185 km² agricultural extent, and approximately 15%; 25/185 is 13.5%. Governorate subtotal 24.6 km². PDF text retrieved; visual screenshot failed. Do not reconcile without raw GIS.",
+      "urls": [
+        "https://unosat.org/static/unosat_filesystem/3745/FAO-PAL-002_UNOSAT_A3_Gaza_Strip_Agricultural_DA_November2017-2023.pdf#page=1",
+        "https://unosat.org/products/3745"
+      ]
+    },
+    {
+      "finding": "ABC first-day recap published November 25; event November 24. CNN article verified via syndicated CNN byline, direct publisher blocked.",
+      "urls": [
+        "https://abcnews.com/video/105149083/",
+        "https://localnews8.com/politics/cnn-us-politics/2023/11/26/4-year-old-israeli-american-hostage-is-released/"
+      ]
+    },
+    {
+      "finding": "WHO November 18 and 19 and OCHA November 30 were already in timeline, rechecked without duplication. WHO reported 32 critically ill infants in November 18 statement; November 19 evacuation of 31 does not establish what happened to any individual infant.",
+      "urls": [
+        "https://www.who.int/news/item/18-11-2023-who-leads-very-high-risk-joint-humanitarian-mission-to-al-shifa-hospital-in-gaza",
+        "https://www.who.int/news/item/19-11-2023-who-led-joint-un-and-red-crescent-mission-evacuates-infants-from-al-shifa-hospital-in-gaza",
+        "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-55"
+      ]
+    },
+    {
+      "finding": "Qatar November 27 cumulative release count includes hostages outside original 50-person negotiated quota. No independent full release-list audit.",
+      "urls": [
+        "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/1445/05/13/qatar-announces-agreement-between-palestinian-israeli-sides-to-extend-humanitarian-pause-for-two-additional-days",
+        "https://www.un.org/unispal/en/document/statement-by-un-special-coordinator-tor-wennesland-on-the-implementation-of-22-november-agreement"
+      ]
+    }
+  ]
+}
