@@ -1,0 +1,256 @@
+{
+  "edition": "6.51",
+  "predecessor": "6.50",
+  "period": "July–August 2023",
+  "records": [
+    {
+      "id": "E651-001",
+      "event_date": "2023-07-03",
+      "publication_date": "2023-07-04",
+      "source": "Israeli Government Press Office",
+      "kind": "Official statement",
+      "title": "Prime Minister Benjamin Netanyahu's Remarks following a Joint Security Assessment on the Operation in Jenin",
+      "summary": "Netanyahu described the operation as a response to terrorism.",
+      "url": "https://www.gov.il/en/pages/epmjsa",
+      "notes": "Official English translation; event July 3, published July 4; stated military rationale, not an independent finding.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-002",
+      "event_date": "2023-07-05",
+      "publication_date": "2023-07-05",
+      "source": "United Nations Special Rapporteurs",
+      "kind": "Press release",
+      "title": "Israeli Air Strikes and Ground Operations in Jenin May Constitute War Crime - Special Rapporteurs’ Press Release",
+      "summary": "UN experts raised possible violations of international law and called for accountability.",
+      "url": "https://www.un.org/unispal/en/document/israeli-air-strikes-and-ground-operations-in-jenin-may-constitute-war-crime-special-rapporteurs-press-release",
+      "notes": "Mandate-holder assessment, not judicial finding. Their reported child fatality figure differs from OCHA’s; individual ages not audited.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-003",
+      "event_date": "2023-07-11",
+      "publication_date": "2023-07-11",
+      "source": "Knesset",
+      "kind": "Official legislative report",
+      "title": "Reasonableness standard bill approved in first reading",
+      "summary": "First reading approved 64–56.",
+      "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press11723t.aspx",
+      "notes": "Draft amendment numbering differs from enacted law.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-004",
+      "event_date": "2023-07-13",
+      "publication_date": "2023-07-13",
+      "source": "Knesset",
+      "kind": "Official committee report",
+      "title": "משרד המשפטים על הנוסח המעודכן של הצעת חוק יסוד: השפיטה - עילת הסבירות: אין מדובר בריכוך, ולמעשה מדובר בהחרפה של הצעת החוק",
+      "summary": "Justice Ministry legal adviser argued that the revised draft strengthened rather than softened restrictions on judicial review.",
+      "url": "https://main.knesset.gov.il/News/PressReleases/pages/press13.07.23.aspx",
+      "notes": "Hebrew institutional account of remarks, not full verbatim proceedings.",
+      "language": "Hebrew",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-005",
+      "event_date": "2023-07-19",
+      "publication_date": "2023-07-20",
+      "source": "Knesset",
+      "kind": "Official committee report",
+      "title": "Constitution Committee approves reasonableness standard bill for second and third readings",
+      "summary": "Committee approved the bill 9–7 late Wednesday.",
+      "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press20723w.aspx",
+      "notes": "Vote July 19, press release July 20; draft number differs from enacted amendment.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-006",
+      "event_date": "2023-07-24",
+      "publication_date": "2023-07-24",
+      "source": "CNN",
+      "kind": "Video catalogue",
+      "title": "Israel passes law stripping Supreme Court of power",
+      "summary": "CNN catalogue describes passage of the first component of the judicial overhaul.",
+      "url": "https://www.youtube.com/watch?v=NL7j5tdLpRE",
+      "notes": "Headline broader than the specific enacted restriction on reasonableness review. Playback and duration not verified.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-007",
+      "event_date": "2023-07-26",
+      "publication_date": null,
+      "source": "Knesset",
+      "kind": "Legislative register",
+      "title": "חוק-יסוד: השפיטה (תיקון מס׳ 3)",
+      "summary": "National legislative register lists enacted Amendment No. 3 in Sefer HaHukim 3066, p.548, dated July 26, 2023.",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawPrimary.aspx?lawitemid=2000042",
+      "notes": "Title is register row transcription with normalized apostrophe; date is gazette publication, not dynamic register page publication. Enacted text scan not inspected.",
+      "language": "Hebrew",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-008",
+      "event_date": "2023-07-30",
+      "publication_date": "2023-07-30",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "President Abbas calls for forming committee to complete dialogue of heads of Palestinian factions",
+      "summary": "Abbas proposed a follow-up committee after the El Alamein factions meeting.",
+      "url": "https://english.wafa.ps/Pages/Details/136985",
+      "notes": "Official Palestinian news agency reporting; committee proposal does not demonstrate completed reconciliation.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-009",
+      "event_date": "2023-08-04",
+      "publication_date": "2023-08-04",
+      "source": "UN OCHA",
+      "kind": "Official statement",
+      "title": "UN and partners assess urgent humanitarian needs of herding communities in the Occupied Palestinian Territory amid increased Israeli settler violence",
+      "summary": "Lynn Hastings announced a targeted needs assessment and reported displacement associated with settler violence.",
+      "url": "https://www.ochaopt.org/content/un-and-partners-assess-urgent-humanitarian-needs-herding-communities-occupied-palestinian-territory-amid",
+      "notes": "Initial assessment scope 60 communities; not a random census.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-010",
+      "event_date": "2023-08-09",
+      "publication_date": "2023-08-09",
+      "source": "Reuters / Global News",
+      "kind": "News article",
+      "title": "Israel-Saudi deal still in progress as U.S. says no framework agreed upon",
+      "summary": "John Kirby disputed reporting that a normalization framework had been agreed.",
+      "url": "https://globalnews.ca/news/9885279/israel-saudi-deal-framework-white-house/",
+      "notes": "Reuters syndication; official briefing audio not checked.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-011",
+      "event_date": "2023-08-12",
+      "publication_date": "2023-08-12",
+      "source": "WAFA",
+      "kind": "News article",
+      "title": "President’s Advisor receives credentials of Non-Resident Ambassador of Saudi Arabia to Palestine",
+      "summary": "Majdi al-Khalidi received copies of Nayef Al-Sudairi’s credentials in Jordan.",
+      "url": "https://english.wafa.ps/Pages/Details/137130",
+      "notes": "Copy presented to adviser, not original credentials presented to Abbas; corroborated by Reuters/VOA.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E651-012",
+      "event_date": "2023-08-14",
+      "publication_date": "2023-08-14",
+      "source": "Egyptian Presidency",
+      "kind": "Joint communiqué",
+      "title": "Final Statement of the Egyptian-Jordanian-Palestinian Summit",
+      "summary": "Leaders reiterated a two-state solution based on the June 1967 lines and called for an end to occupation and a refugee settlement.",
+      "url": "https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/1-news-1482023/",
+      "notes": "Official English statement; Arabic counterpart and Jordanian report corroborate. Policy proposal, not accepted final borders.",
+      "language": "English (published text or catalogue)",
+      "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1055",
+        "title": "Justice Ministry legal adviser — reasonableness proposal",
+        "date": "2023-07-13",
+        "source": "Knesset Hebrew committee report",
+        "url": "https://main.knesset.gov.il/News/PressReleases/pages/press13.07.23.aspx",
+        "classification": "Original Hebrew institutional indirect speech; not authenticated verbatim oral quote",
+        "quote": "אין מדובר בריכוך, ולמעשה מדובר בהחרפה של הצעת החוק",
+        "language": "Hebrew; English: this is not a softening, but in fact a strengthening of the bill",
+        "summary": "Knesset reports adviser Avital Sternberg’s legal objection to the revised proposal.",
+        "uncertainty": "Full transcript and recording not verified."
+      },
+      {
+        "id": "QUOTE-1056",
+        "title": "Egyptian–Jordanian–Palestinian summit — proposed borders",
+        "date": "2023-08-14",
+        "source": "Egyptian Presidency; Palestinian Presidency Arabic counterpart",
+        "url": "https://www.presidency.eg/ar/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/1-news-1482023/",
+        "classification": "Original Arabic institutional written communiqué",
+        "quote": "على خطوط الرابع من يونيو/ حزيران لعام ۱۹٦٧ وعاصمتها القدس الشرقية",
+        "language": "Arabic; English: along the lines of June 4, 1967, with East Jerusalem as its capital",
+        "summary": "Three leaders’ stated position on the proposed Palestinian state; not a negotiated border.",
+        "uncertainty": "Written statement, not oral delivery; corroborated by English Egyptian presidency statement and Palestinian Arabic report https://president.ps/Main/NewsPage/485212."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-973",
+        "title": "Incidents And Displacements in OPT - OCHA 04 August 2023",
+        "date": "2023-08-04",
+        "publication_date": "2023-08-04 (catalogue date; upload timestamp unverified)",
+        "source": "UN Geneva Multimedia Newsroom",
+        "url": "https://www.unognewsroom.org/story/en/1740/incidents-and-displacements-in-opt-ocha-04-august-2023",
+        "classification": "Official edited news video with English shotlist; not full briefing",
+        "summary": "Jens Laerke discusses OCHA settler-related incident and displacement assessments. Webpage written remarks dated August 5.",
+        "language": "English (catalogue)",
+        "duration": "2:09 (catalogue)",
+        "uncertainty": "Download expired per catalogue; playback and shotlist synchronization unverified.",
+        "rights": "Link only; reproduction rights unverified."
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1434",
+        "title": "Reasonableness law — draft numbering and scope versus enacted text",
+        "date": "2023-07-24",
+        "classification": "Legislative evidence comparison",
+        "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press11723t.aspx",
+        "summary": "First reading 64–56; final reading 64–0 after opposition withdrawal. The July 11 draft was labelled No. 5, July 24 English release No. 4, and national register lists final No. 3 on July 26. The measure targeted reasonableness review of government, PM and ministerial decisions, not all judicial review. Supporters stressed elected authority; opponents stressed safeguards against arbitrary action.",
+        "support": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press24723q.aspx",
+        "counterevidence": "https://main.knesset.gov.il/News/PressReleases/pages/press13.07.23.aspx",
+        "uncertainty": "Enacted Hebrew gazette scan and full legal submissions outstanding. Later judicial decision belongs to its own chronology."
+      },
+      {
+        "id": "CASE-1435",
+        "title": "Saudi diplomatic engagement with Palestine versus Israeli normalization negotiations",
+        "date": "2023-08-12",
+        "classification": "Comparative diplomatic documentation",
+        "url": "https://english.wafa.ps/Pages/Details/137130",
+        "summary": "Saudi Arabia appointed a non-resident ambassador to Palestine; copies of credentials were received in Jordan. On August 9 the US denied an agreed normalization framework. August 14 tripartite summit supported Palestinian statehood. These events establish concurrent diplomacy, not a signed Saudi–Israeli agreement or a Palestinian final-status concession.",
+        "support": "https://www.voanews.com/a/palestinians-receive-first-saudi-arabian-ambassador-/7222721.html",
+        "counterevidence": "https://globalnews.ca/news/9885279/israel-saudi-deal-framework-white-house/",
+        "uncertainty": "Original signed credentials and underlying negotiation documents not obtained; public positions do not establish private concessions."
+      }
+    ]
+  },
+  "source_addendum": [
+    {
+      "id": "MAP-425",
+      "finding": "OCHA July 13 PDF first page visually inspected; page 2 damage-density map screenshot failed again. Overview says about 36 families remained displaced, detailed panel says 41 (181 people). Preserve both. 460 residences damaged including 70 destroyed or severely damaged. Not cadastral or sovereignty evidence.",
+      "url": "https://www.ochaopt.org/sites/default/files/Jenin_Humanitarian_Impact_July2023_13_07_2023_final.pdf"
+    },
+    {
+      "finding": "Draft No. 5 on July 11 and No. 4 in July 24 English release versus enacted No. 3 in Hebrew register on July 26; use enacted number when describing law.",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawPrimary.aspx?lawitemid=2000042"
+    },
+    {
+      "finding": "OCHA Geneva AV catalogue dated August 4; written OCHA remarks page dated August 5. Distinguish event and publication.",
+      "url": "https://www.ochaopt.org/content/increase-settler-violence-remarks-provided-press"
+    },
+    {
+      "finding": "Four principal network July 24 coverage reverified; NBC/ABC/Fox existing URLs and CNN Newsource already represented. Direct NBC/CNN domains restricted. Excluded NBC-branded clone.",
+      "sources": [
+        "https://www.youtube.com/watch?v=pn49UPRXGZ0",
+        "https://abcnews.com/International/israel-vote-divisive-judicial-overhaul-amid-protests/story?id=101600450",
+        "https://www.foxnews.com/world/israel-parliament-passes-netanyahus-judicial-reform-bill-mass-protests",
+        "https://ktvz.com/news/national-world/cnn-europe-mideast-africa/2023/07/24/israeli-government-passes-law-to-limit-supreme-court-power-defying-mass-protests/"
+      ]
+    }
+  ]
+}
