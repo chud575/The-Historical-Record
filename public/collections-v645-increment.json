@@ -1,0 +1,85 @@
+{
+  "edition": "6.45",
+  "items": [
+    {
+      "id": "QUOTE-1045",
+      "title": "Ned Price — US assessment of Abu Akleh's death",
+      "date": "2022-07-04",
+      "source": "US State Department",
+      "url": "https://2021-2025.state.gov/on-the-killing-of-shireen-abu-akleh/",
+      "classification": "Official written statement",
+      "quote": "gunfire from IDF positions was likely responsible",
+      "language": "English original",
+      "summary": "Assessment synthesized both investigations; separate ballistics examination was inconclusive.",
+      "uncertainty": "Underlying forensic reports and intent not independently established.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "QUOTE-1046",
+      "title": "Joe Biden — Bethlehem press remarks",
+      "date": "2022-07-15",
+      "source": "US Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202200624/html/DCPD-202200624.htm",
+      "classification": "Official English transcript",
+      "quote": "Two states for two peoples, both of whom have deep and ancient roots in this land",
+      "language": "English original",
+      "summary": "Diplomatic statement recognizing both peoples' historical connections and supporting negotiated statehood.",
+      "uncertainty": "Not an independent historical or property adjudication; audio alignment pending.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "AV-967",
+      "title": "President Biden Delivers Remarks Regarding the East Jerusalem Hospital Network",
+      "date": "2022-07-15",
+      "publication_date": "2022-07-15",
+      "source": "Archived Biden White House YouTube channel",
+      "url": "https://www.youtube.com/watch?v=p-woPqldUGI",
+      "classification": "Institutional video catalogue",
+      "summary": "Companion NBC catalogue and published transcript corroborate event and date.",
+      "duration": "Unverified",
+      "language": "English; playback unverified",
+      "rights": "Link only; recording-specific rights unverified",
+      "uncertainty": "Full playback, duration, transcript alignment pending.",
+      "collection": "Video & Audio Archive"
+    },
+    {
+      "id": "AV-968",
+      "title": "Special Coordinator Wennesland Briefs Security Council (Emergency Session) – Verbatim Record (S/PV.9107)",
+      "date": "2022-08-08",
+      "publication_date": "2022-08-08 (catalogue date)",
+      "source": "United Nations",
+      "url": "https://www.un.org/unispal/en/document/special-coordinator-wennesland-briefs-security-council-emergency-session-verbatim-record-s-pv-9107",
+      "classification": "Institutional webcast and meeting-record catalogue",
+      "summary": "Emergency discussion of the August ceasefire, humanitarian needs and competing accounts.",
+      "duration": "Unverified",
+      "language": "Multilingual institutional meeting; playback unverified",
+      "rights": "Link only; recording-specific rights unverified",
+      "uncertainty": "Full playback, exact upload time and transcript alignment pending.",
+      "collection": "Video & Audio Archive"
+    },
+    {
+      "id": "CASE-1423",
+      "title": "Abu Akleh — inconclusive ballistic identification versus likely source of gunfire",
+      "date": "2022-07-04",
+      "classification": "Comparative forensic and institutional assessment",
+      "url": "https://2021-2025.state.gov/on-the-killing-of-shireen-abu-akleh/",
+      "summary": "USSC assessed Israeli gunfire as likely after reviewing both investigations; physical bullet could not conclusively identify origin. US statement reported no reason to infer intent; this is not proof that intent was impossible.",
+      "support": "https://abcnews.com/amp/International/us-israeli-military-gunfire-killed-al-jazeera-journalist/story?id=86183402",
+      "counterevidence": "https://rsf.org/en/shireen-abu-aklehs-killing-conclusions-american-report-are-opaque-and-incomprehensible",
+      "uncertainty": "Full forensic reports and chain of custody pending; September findings fall in next installment.",
+      "collection": "Building the Case..."
+    },
+    {
+      "id": "CASE-1424",
+      "title": "Palestinian NGO closures — designation versus evidentiary review by allies",
+      "date": "2022-08-18",
+      "classification": "Comparative administrative and diplomatic evidence",
+      "url": "https://2021-2025.state.gov/briefings/department-press-briefing-august-18-2022/",
+      "summary": "Israel alleged PFLP ties; nine European governments found supplied information insufficient to revise policy; US sought further information. Adalah reports seven offices affected. A designation is not proof of individual guilt, and diplomatic skepticism is not categorical exoneration.",
+      "support": "https://www.auswaertiges-amt.de/en/newsroom/news/2542052-2542052",
+      "counterevidence": "https://www.adalah.org/en/content/view/10679",
+      "uncertainty": "Underlying designation orders, intelligence and independent financial audits pending.",
+      "collection": "Building the Case..."
+    }
+  ]
+}
