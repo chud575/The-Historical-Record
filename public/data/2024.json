@@ -377,6 +377,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E661-001",
+    "event_date": "2024-01-19",
+    "publication_date": "2024-01-19",
+    "source": "Council of the EU",
+    "kind": "Legal act",
+    "title": "Council Decision (CFSP) 2024/385 of 19 January 2024",
+    "summary": "Established a dedicated sanctions framework for supporters or facilitators of violence by Hamas and Palestinian Islamic Jihad.",
+    "url": "https://eur-lex.europa.eu/eli/dec/2024/385/oj/eng",
+    "notes": "Original act, not later consolidated amendments.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
     "event_date": "2024-01-24",
     "publication_date": "2024-01-24",
     "source": "ICJ / UN",
@@ -546,6 +559,110 @@
     "status": "Source page checked"
   },
   {
+    "id": "E661-002",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "ICJ",
+    "kind": "Judicial order",
+    "title": "Order of 26 January 2024",
+    "summary": "Six binding provisional measures; no merits judgment or general ceasefire order.",
+    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/192/192-20240126-ord-01-00-en.pdf",
+    "notes": "Official collected report edition copyright 2025; decision date 2024. Paragraphs 54, 74, 83–86.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "E661-003",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "ICJ / UN",
+    "kind": "Judicial catalogue",
+    "title": "ICJ order and individual judicial opinions",
+    "summary": "Catalogue lists Xue, Sebutinde, Bhandari, Nolte and Barak opinions.",
+    "url": "https://www.un.org/unispal/en/document/icj-southafricavsisrael-provisional-measures-26jan2024",
+    "notes": "Catalogue and order vote record checked; individual full opinions not all audited.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "E661-004",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "ICJ orders Israel to prevent acts of genocide in Gaza",
+    "summary": "NBC describes preventive measures and absence of a full ceasefire order.",
+    "url": "https://www.youtube.com/watch?v=I3cPAueZ-4M",
+    "notes": "Verified broadcaster channel; no playback.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "E661-005",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "UN's top court orders Israel to prevent genocide in Gaza but no cease-fire",
+    "summary": "12:30 PM EST entry reports provisional ruling, not final judgment.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war/uns-top-court-orders-israel-to-prevent-genocide-in-gaza-but-no-ceasefire-106704435?id=106553905",
+    "notes": "Entry heading distinguished from rolling page title.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "E661-006",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "Fox News",
+    "kind": "AP syndicated report",
+    "title": "Top UN court issues preliminary ruling on South Africa's genocide case against Israel",
+    "summary": "AP coverage of preliminary proceedings; page retains anticipatory wording.",
+    "url": "https://www.foxnews.com/world/top-un-court-issues-preliminary-ruling-south-africas-genocide-case-against-israel",
+    "notes": "AP byline; not independent Fox corroboration.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "E661-007",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-27",
+    "source": "CNN",
+    "kind": "Syndicated article",
+    "title": "International Court of Justice demands Israel take 'all measures' to prevent genocide in Gaza",
+    "summary": "CNN report hosted by Nine; distinguishes preventive order from suspension of military campaign.",
+    "url": "https://www.nine.com.au/world-news/international-court-of-justice-stops-short-of-ordering-ceasefire-demands-israel-take-all-measures-to-prevent-genocide-in-gaza-20240127-p5yz3j.html",
+    "notes": "Australian publisher date Jan 27; original CNN timestamp not independently verified.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "E661-008",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "UNRWA",
+    "kind": "Official statement",
+    "title": "Serious allegations against UNRWA staff in the Gaza Strip",
+    "summary": "Commissioner-General announces terminations and investigation following Israeli allegations.",
+    "url": "https://www.unrwa.org/newsroom/official-statements/serious-allegations-against-unrwa-staff-gaza-strip",
+    "notes": "Original agency version; existing UN reproduction retained.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
+    "id": "E661-009",
+    "event_date": "2024-01-26",
+    "publication_date": "2024-01-26",
+    "source": "United Nations",
+    "kind": "Video catalogue",
+    "title": "ICJ Decision: UN world court calls for prevention of genocidal acts in Gaza | United Nations (full)",
+    "summary": "Official channel lists delivery of order as full recording.",
+    "url": "https://www.youtube.com/watch?v=1niAwMbBC6g",
+    "notes": "Completeness and duration unverified.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I178-009",
     "event_date": "2024-01-27",
     "publication_date": "2024-01-27",
@@ -598,6 +715,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E661-010",
+    "event_date": "2024-01-28",
+    "publication_date": "2024-01-28",
+    "source": "OCHA",
+    "kind": "Humanitarian map",
+    "title": "Hostilities in the Gaza Strip and Israel - reported impact | Day 113",
+    "summary": "Thematic access and reported humanitarian conditions snapshot.",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_casualties_info-graphic_28_Jan_2024.pdf",
+    "notes": "Map screenshot failed; text retrieved. Third-party figures not independently verified.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
+  },
+  {
     "id": "I416-012",
     "event_date": "2024-01-29",
     "publication_date": "2024-01-29",
@@ -648,6 +778,19 @@
     "notes": "Meeting 9540, SC/15575; press summary, not verbatim transcript.",
     "language": "English published text or catalogue",
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E661-011",
+    "event_date": "2024-01-31",
+    "publication_date": "2024-01-31",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #107",
+    "summary": "Reports displacement and serious risks to medical services.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-107",
+    "notes": "Contemporaneous attributed humanitarian report.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or catalogue checked; underlying claims not independently adjudicated"
   },
   {
     "id": "I416-015",
