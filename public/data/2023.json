@@ -6383,6 +6383,45 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "E659-001",
+    "event_date": "2023-12-18",
+    "publication_date": "2023-12-18",
+    "source": "US Department of Defense",
+    "kind": "Official transcript",
+    "title": "Secretary of Defense Lloyd J. Austin III Joint Press Conference With Israeli Defense Minister Yoav Gallant in Tel Aviv, Israel",
+    "summary": "Austin and Gallant discussed US security support and civilian protection.",
+    "url": "https://www.war.gov/News/Transcripts/Transcript/Article/3621107/secretary-of-defense-lloyd-j-austin-iii-joint-press-conference-with-israeli-def/",
+    "notes": "Original department name in 2023; current archive domain differs. Transcript indexed; oral alignment pending.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E659-002",
+    "event_date": "2023-12-18",
+    "publication_date": "2023-12-18",
+    "source": "Fox News",
+    "kind": "Live-blog entry",
+    "title": "Sec. Austin reaffirms US support for Israel, urges protection of Gaza civilians",
+    "summary": "Fox reported Austin’s support for Israeli self-defense and calls to protect Palestinian civilians.",
+    "url": "https://www.foxnews.com/live-news/december-18-israel-hamas-war",
+    "notes": "Entry heading, not whole live-blog title.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E659-003",
+    "event_date": "2023-12-18",
+    "publication_date": "2023-12-18",
+    "source": "DVIDS",
+    "kind": "Video catalogue",
+    "title": "Austin, Israeli Defense Minister Hold Press Briefing",
+    "summary": "US institutional recording of joint media briefing.",
+    "url": "https://www.dvidshub.net/video/908304/austin-israeli-defense-minister-hold-press-briefing",
+    "notes": "Catalogue duration 37:04; taken and posted December 18. Full playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I415-020",
     "event_date": "2023-12-19",
     "publication_date": "2023-12-19",
@@ -6459,6 +6498,32 @@
     "notes": "Rush transcript; program/date label is editorial, not an on-air headline.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "E659-004",
+    "event_date": "2023-12-21",
+    "publication_date": "2023-12-23",
+    "source": "FEWS NET / ReliefWeb",
+    "kind": "Food security assessment",
+    "title": "Gaza Strip Targeted Analysis, December 21, 2023",
+    "summary": "Separate qualitative food-security assessment warned of severe food insecurity and famine risk.",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-strip-targeted-analysis-december-21-2023",
+    "notes": "Assessment date December 21; ReliefWeb posting December 23. Methods not directly interchangeable with IPC.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E659-005",
+    "event_date": "2023-12-21",
+    "publication_date": "2023-12-21",
+    "source": "FAO",
+    "kind": "Institutional reporting",
+    "title": "Gaza hunger crisis — FAO assessment (catalogue description)",
+    "summary": "FAO discussed IPC findings and the collapse of food access.",
+    "url": "https://www.fao.org/newsroom/detail/Fao-hunger-gaza/en",
+    "notes": "Descriptive label; IPC current and projected periods differ.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I177-008",
@@ -6630,6 +6695,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E659-006",
+    "event_date": "2023-12-26",
+    "publication_date": "2023-12-27",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "What we know about the veteran Dutch diplomat tasked with getting more aid to Gaza",
+    "summary": "CNN reported Kaag’s appointment and the new humanitarian coordination mandate.",
+    "url": "https://www.wral.com/archive/21211411/",
+    "notes": "WRAL syndicated CNN by David Shortell. Appointment December 26; article December 27; January 8 was expected start.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I177-013",
     "event_date": "2023-12-27",
     "publication_date": "2023-12-27",
@@ -6654,6 +6732,45 @@
     "notes": "Contemporary source; summary is an editorial paraphrase.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "E659-007",
+    "event_date": "2023-12-28",
+    "publication_date": "2023-12-28",
+    "source": "IDF",
+    "kind": "Official investigation",
+    "title": "Findings of investigation into deaths of three Israeli hostages (catalogue description)",
+    "summary": "Military inquiry acknowledged failure to rescue the hostages and responsibility for their deaths.",
+    "url": "https://www.idf.il/167560",
+    "notes": "Retrospective inquiry into December 15 event; not independent adjudication.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E659-008",
+    "event_date": "2023-12-28",
+    "publication_date": "2023-12-28",
+    "source": "IDF",
+    "kind": "Official briefing",
+    "title": "Press Briefing by IDF Spokesperson Rear Admiral Daniel Hagari December 28th",
+    "summary": "Hagari acknowledged responsibility and reported presenting inquiry findings to families.",
+    "url": "https://www.idf.il/167517",
+    "notes": "English institutional rendering; original oral delivery not aligned.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E659-009",
+    "event_date": "2023-12-28",
+    "publication_date": "2023-12-28",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "IDF publishes findings into investigation of accidental killing of 3 hostages",
+    "summary": "ABC reported the findings of the military’s investigation.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war/idf-says-it-found-hamas-infrastructure-in-indonesian-hospital-in-gaza-105912865?entryId=105972532&id=105899459",
+    "notes": "Entry timestamp 1:50 PM EST December 28; underlying deaths December 15.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
     "id": "I20-039",
@@ -6704,6 +6821,32 @@
     "summary": "Reuters reported Israel’s Foreign Ministry rejected South Africa’s genocide allegations, asserted its campaign targeted Hamas and stated that it sought to limit harm to civilians.",
     "url": "https://www.sabcnews.com/sabcnews/israel-rejects-south-africas-baseless-genocide-world-court-appeal/",
     "notes": "Reuters syndicated report; ministry position is an attributed claim, not adjudicated fact.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E659-010",
+    "event_date": "2023-12-29",
+    "publication_date": "2023-12-29",
+    "source": "International Court of Justice",
+    "kind": "Original application",
+    "title": "Application of the Convention on the Prevention and Punishment of the Crime of Genocide in the Gaza Strip (South Africa v. Israel)",
+    "summary": "South Africa filed its application alleging violations of the Genocide Convention and requesting provisional measures.",
+    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/192/192-20231228-app-01-00-bi.pdf",
+    "notes": "Case 192. Filing December 29; transmitting letter December 28. Applicant allegations, not judicial findings. Cover screenshot verified.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E659-011",
+    "event_date": "2023-12-29",
+    "publication_date": "2023-12-30",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "South Africa files genocide case against Israel at International Court of Justice over Gaza war",
+    "summary": "CNN reported South Africa’s filing and Israel’s rejection of the allegations.",
+    "url": "https://www.newswatchplus.ph/2023/12/30/south-africa-files-genocide-case-against-israel-at-international-court-of-justice-over-gaza-war/",
+    "notes": "Syndicated article published December 30; filing December 29.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
