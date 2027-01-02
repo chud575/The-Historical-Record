@@ -1,0 +1,121 @@
+{
+  "edition": "6.60",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-672",
+      "title": "OCHA Day 96 humanitarian access map",
+      "period": "2024 Gaza war",
+      "created": "2024-01-11",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_casualties_info-graphic_11_Jan_2024%20final.pdf",
+      "classification": "Contemporary thematic humanitarian map; extracted PDF text checked",
+      "summary": "Gaza area 365 km²; map distinguishes movement restrictions and conditional humanitarian entry. OCHA estimated about 1.9 million displaced and listed 15 of 36 hospitals as partially functional.",
+      "uncertainty": "Screenshot failed; map legend derived from indexed PDF extraction. Third-party figures await independent verification; not cadastral or sovereignty evidence.",
+      "rights": "Link only; reproduction rights unverified."
+    },
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-673",
+      "title": "UNOSAT Gaza structural damage assessment — January 6–7 imagery",
+      "period": "2024 Gaza war",
+      "created": "2024-02-01 (imagery 2024-01-06/07)",
+      "source": "UNITAR–UNOSAT",
+      "url": "https://unosat.org/products/3793",
+      "classification": "Later-published satellite-derived thematic map; catalogue checked",
+      "summary": "69,146 structures classified as damaged: 22,130 destroyed, 14,066 severely damaged and 32,950 moderately damaged; 93,800 estimated affected housing units. Structures and housing units are distinct.",
+      "uncertainty": "Published February 1, not contemporaneously available during hearings. No original map image, field or GIS validation; not evidence of individual attribution or ownership.",
+      "rights": "Link only; imagery rights unverified."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1074",
+      "title": "Adila Hassim — inference from pattern of conduct",
+      "date": "2024-01-11",
+      "source": "South African Ministry of Justice",
+      "url": "https://www.justice.gov.za/m_speeches/2024/20240111-03-Hassim-Statement-Genocidal-Acts-Hague.pdf",
+      "classification": "Official English prepared counsel statement, page 1 visually checked",
+      "quote": "The actions show a systematic pattern of conduct from which genocide can be inferred.",
+      "language": "English original",
+      "summary": "Paragraph 2 states the applicant’s theory under Article II.",
+      "uncertainty": "Legal allegation; underlying evidence and spoken alignment not fully audited."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1075",
+      "title": "Tal Becker — civilian suffering",
+      "date": "2024-01-12",
+      "source": "Israel Ministry of Foreign Affairs",
+      "url": "https://www.gov.il/BlobFolder/news/opening-statement-of-mfa-legal-advisor-tal-becker-at-icj-proceedings-12-jan-2024/en/English_Swords_of_Iron_DOCUMENTS_Dr-Tal-Becker-Opening-Remarks.pdf",
+      "classification": "Official English prepared counsel statement, page 1 visually checked",
+      "quote": "The civilian suffering in this war, like in all wars, is tragic. It is heartbreaking.",
+      "language": "English original",
+      "summary": "Paragraph 5 acknowledges suffering while contesting responsibility and intent.",
+      "uncertainty": "Party position; underlying conduct and spoken alignment not fully audited."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-990",
+      "title": "World 'fails' Palestinians in 'livestreamed genocide,' South Africa tells World Court",
+      "date": "2024-01-11",
+      "publication_date": "2024-01-11",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=POgxAFOJG0M",
+      "classification": "Official broadcaster video catalogue",
+      "summary": "Contemporary coverage of South Africa’s allegations; headline quotes the applicant rather than a judicial finding.",
+      "duration": "Unverified",
+      "language": "English catalogue",
+      "rights": "Link only; reproduction rights unverified.",
+      "uncertainty": "Full playback, duration, transcript and completeness not checked."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1460",
+      "title": "January ICJ hearings: prohibited acts, specific intent and provisional relief",
+      "classification": "Comparative legal submissions, not adjudicated findings",
+      "summary": "South Africa presented alleged prohibited acts, intent, urgency and irreparable harm. Israel disputed intent, factual interpretation, jurisdiction and the requested relief.",
+      "support": "Hassim and Lamola statements, Becker and Shaw statements, and ICJ hearing record establish the positions advanced.",
+      "counterevidence": "Civilian suffering is relevant but does not alone establish genocidal intent; a stated defensive objective does not establish legal compliance or exclude prohibited intent. The hearings did not decide merits.",
+      "uncertainty": "Independent examination of underlying exhibits, patterns, statements and military decisions pending; later orders require separate records.",
+      "timeline": [
+        {
+          "date": "2024-01-11",
+          "detail": "Applicant counsel",
+          "url": "https://www.justice.gov.za/m_speeches/2024/20240111-03-Hassim-Statement-Genocidal-Acts-Hague.pdf"
+        },
+        {
+          "date": "2024-01-12",
+          "detail": "Respondent counsel",
+          "url": "https://www.gov.il/BlobFolder/news/opening-statement-of-mfa-legal-advisor-tal-becker-at-icj-proceedings-12-jan-2024/en/English_Swords_of_Iron_DOCUMENTS_Dr-Tal-Becker-Opening-Remarks.pdf"
+        },
+        {
+          "date": "2024-01-12",
+          "detail": "Conclusion of hearing",
+          "url": "https://www.un.org/unispal/en/document/south-africa-v-israel-conclusion-of-the-public-hearings-icj-press-release-12jan-2024"
+        }
+      ]
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1461",
+      "title": "Reported humanitarian damage: structures, housing units and observation dates",
+      "classification": "Comparative source-method analysis",
+      "summary": "OCHA humanitarian snapshots aggregate attributed reports; UNOSAT satellite-based assessment uses different units and dates.",
+      "support": "OCHA Jan 11 PDF and UNOSAT February 1 product explicitly identify sources and assessment limitations.",
+      "counterevidence": "Neither source independently establishes individual incident responsibility or genocidal intent. Later publication cannot be treated as evidence presented in January hearings.",
+      "uncertainty": "Source datasets and field validation pending; do not combine building and housing-unit figures.",
+      "timeline": [
+        {
+          "date": "2024-01-11",
+          "detail": "OCHA snapshot",
+          "url": "https://www.ochaopt.org/sites/default/files/Gaza_casualties_info-graphic_11_Jan_2024%20final.pdf"
+        },
+        {
+          "date": "2024-02-01",
+          "detail": "UNOSAT publication",
+          "url": "https://unosat.org/products/3793"
+        }
+      ]
+    }
+  ]
+}
