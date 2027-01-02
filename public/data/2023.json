@@ -546,6 +546,19 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E649-002",
+    "event_date": "2023-03-01",
+    "publication_date": "2023-03-01",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Official statement",
+    "title": "Excerpts from PM Netanyahu’s Statement to the Media",
+    "summary": "Netanyahu defended the right to protest but opposed actions he said would paralyze the country.",
+    "url": "https://www.gov.il/en/pages/event-statement010323",
+    "notes": "Official English excerpts, not a complete speech or original Hebrew recording.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
     "id": "I172-006",
     "event_date": "2023-03-04",
     "publication_date": "2023-03-04",
@@ -609,6 +622,32 @@
     "notes": "Publication in India dated March 21; speech March 19; original Hebrew speech not independently aligned.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E649-003",
+    "event_date": "2023-03-19",
+    "publication_date": "2023-03-19",
+    "source": "Egypt State Information Service / MENA",
+    "kind": "Official reporting",
+    "title": "Egypt hosts five-way meeting to reach cool off situation in Palestinian territories",
+    "summary": "Egypt described the five-party summit as a follow-up to Aqaba aimed at de-escalation.",
+    "url": "https://sis.gov.eg/en/media-center/news/egypt-hosts-five-way-meeting-to-reach-cool-off-situation-in-palestinian-territories/",
+    "notes": "Host government reporting; not the signed communiqué.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
+    "id": "E649-004",
+    "event_date": "2023-03-19",
+    "publication_date": "2023-03-19",
+    "source": "American Presidency Project / White House",
+    "kind": "Official statement reproduction",
+    "title": "Statement from NSC Spokesperson Adrienne Watson on Today’s Meeting in Sharm El Sheikh",
+    "summary": "The US welcomed the second five-party meeting and further talks ahead of overlapping religious holidays.",
+    "url": "https://www.presidency.ucsb.edu/documents/statement-from-nsc-spokesperson-adrienne-watson-todays-meeting-sharm-el-sheikh",
+    "notes": "Institutional reproduction of contemporary statement.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
   {
     "id": "I411-002",
@@ -819,6 +858,19 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E649-005",
+    "event_date": "2023-03-27",
+    "publication_date": "2023-03-27",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Netanyahu announces delay to Israel judicial overhaul plans amid huge protests",
+    "summary": "Netanyahu postponed remaining votes after mass protests and strikes, while defending the reforms.",
+    "url": "https://kioncentralcoast.com/news/national-world/cnn-europe-mideast-africa/2023/03/27/israel-judicial-overhaul-plans-delayed-amid-huge-protests-says-ben-gvirs-jewish-power-party/",
+    "notes": "CNN bylines Amir Tal and Rob Picheta; affiliate syndication, not original CNN domain. Same headline already in INSS excerpt; distinct full syndicated source.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
     "id": "I411-007",
     "event_date": "2023-03-29",
     "publication_date": "2023-03-29",
@@ -830,6 +882,19 @@
     "notes": "Summary of statements, not judicial findings.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E649-006",
+    "event_date": "2023-03-29",
+    "publication_date": "2023-03-30",
+    "source": "Israeli Government Press Office",
+    "kind": "Official remarks",
+    "title": "Prime Minister Benjamin Netanyahu Addresses the US State Dept. Summit for Democracy 2023",
+    "summary": "Netanyahu reaffirmed the US–Israel relationship at the virtual democracy summit.",
+    "url": "https://www.gov.il/en/pages/estatesummit",
+    "notes": "Speech March 29; publication March 30. English published remarks.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
   {
     "id": "I411-008",
@@ -923,6 +988,45 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E649-007",
+    "event_date": "2023-04-05",
+    "publication_date": "2023-04-05",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Israeli police storm al-Aqsa mosque for the second time on Wednesday",
+    "summary": "CNN reported renewed confrontations, police accounts and witness reports during overlapping holidays.",
+    "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2023/04/05/israeli-police-storm-al-aqsa-mosque-during-ramadan-prayers-sparking-rocket-fire-from-gaza/",
+    "notes": "ABC affiliate hosts CNN copy; not national ABC reporting. Video not independently authenticated.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
+    "id": "E649-008",
+    "event_date": "2023-04-05",
+    "publication_date": "2023-04-05",
+    "source": "Associated Press (ABC17 affiliate)",
+    "kind": "News article",
+    "title": "Violence erupts at Jerusalem holy site for a 2nd night",
+    "summary": "AP reported renewed confrontations and attributed conflicting descriptions to the Waqf and Israeli police.",
+    "url": "https://abc17news.com/news/ap-national-news/2023/04/05/violence-erupts-at-jerusalem-holy-site-for-a-2nd-night/",
+    "notes": "US publication date; local overnight chronology may cross midnight. Not national ABC.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
+    "id": "E649-009",
+    "event_date": "2023-04-06",
+    "publication_date": "2023-04-06",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Gaza militants blast rockets into Israel as Passover holiday begins",
+    "summary": "Fox reported rocket launches and heightened regional tension during Passover and Ramadan.",
+    "url": "https://www.foxnews.com/world/gaza-militants-blast-rockets-israel-passover-holiday-begins",
+    "notes": "Military statements attributed; no independent launch or interception audit.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
     "id": "I411-011",
     "event_date": "2023-04-10",
     "publication_date": "2023-04-10",
@@ -986,6 +1090,32 @@
     "notes": "Institutional record and two webcast parts catalogued; playback pending.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E649-010",
+    "event_date": "2023-04-25",
+    "publication_date": "2023-04-25",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Briefing to the Security Council on the situation in the Middle East",
+    "summary": "Wennesland described the holiday escalation, March settlement tenders, and the need to implement diplomatic commitments.",
+    "url": "https://unsco.unmissions.org/sites/default/files/security_council_briefing_-_25_april_2023.pdf#page=1",
+    "notes": "Text marked as delivered; PDF screenshot failed. Briefing incorrectly dates Aqaba Feb 23 rather than Feb 26; original communiqué controls.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
+    "id": "E649-011",
+    "event_date": "2023-04-25",
+    "publication_date": "2023-04-25",
+    "source": "United Nations",
+    "kind": "Event catalogue",
+    "title": "Security Council open debate on Middle East including Palestinian question",
+    "summary": "UN catalogue dates the debate to April 25.",
+    "url": "https://www.un.org/unispal/event/security-council-open-debate-on-middle-east-including-palestinian-question/",
+    "notes": "Catalogue, not recording authentication; corresponding meeting 9309 per UN Web TV schedule.",
+    "language": "English",
+    "status": "Institutional catalogue checked; playback not checked"
   },
   {
     "id": "I411-016",
