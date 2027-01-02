@@ -533,6 +533,32 @@
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E643-001",
+    "event_date": "2022-03-15",
+    "publication_date": "2022-03-15",
+    "source": "Knesset",
+    "kind": "Official legislative register",
+    "title": "חוק האזרחות והכניסה לישראל (הוראת שעה), התשפ״ב-2022",
+    "summary": "Legislative register records March 15 publication and commencement of the Citizenship and Entry into Israel Law (Temporary Order), distinct from March 10 parliamentary approval.",
+    "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawPrimary.aspx?lawitemid=2191134&st=lawlaws&t=lawlaws",
+    "notes": "Hebrew register includes later amendments; only original 2022 metadata used. Full enacted text and exceptions not audited.",
+    "language": "Hebrew",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E643-002",
+    "event_date": "2022-03-21",
+    "publication_date": "2022-03-21",
+    "source": "UN Special Rapporteur (third-party copy)",
+    "kind": "Advance unedited report",
+    "title": "Report of the Special Rapporteur on the situation of human rights in the Palestinian territories occupied since 1967 — A/HRC/49/87 (advance version)",
+    "summary": "Michael Lynk assesses whether governance in the occupied territory constitutes apartheid. The report states that access was not granted and that it relies primarily on written submissions.",
+    "url": "https://www.middleeastmonitor.com/wp-content/uploads/2022/03/20220321-UN-Lynk-report-advanced-version.docx.pdf",
+    "notes": "Title normalized; PDF text and printed March 21 date checked; screenshot failed. Later formal version is dated August 12; this is a rapporteur assessment, not a judgment.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I168-010",
     "event_date": "2022-03-25",
     "publication_date": "2022-03-25",
@@ -546,6 +572,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E643-003",
+    "event_date": "2022-03-25",
+    "publication_date": "2022-03-25",
+    "source": "United Nations",
+    "kind": "Special Rapporteur statement",
+    "title": "Israel’s 55-year Occupation of Palestinian Territory is Apartheid – Special Rapporteur for the Situation of Human Rights in the Palestinian Territory Occupied Since 1967 Statement",
+    "summary": "Lynk publicly states his conclusion concerning the occupied Palestinian territory; asks international community to adopt findings.",
+    "url": "https://www.un.org/unispal/en/document/israels-55-year-occupation-of-palestinian-territory-is-apartheid-special-rapporteur-for-the-situation-of-human-rights-in-the-palestinian-territory-occupied-since-1967-statement",
+    "notes": "Attributed UN expert finding, not a Council vote or judicial ruling.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I168-011",
     "event_date": "2022-03-26",
     "publication_date": "2022-03-27",
@@ -557,6 +596,19 @@
     "notes": "April 5 certification followed appeals; March 27 results not yet certified after appeals. Approximate 380 thousand reported separately from percentage.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E643-004",
+    "event_date": "2022-03-26",
+    "publication_date": "2022-03-26",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official election update",
+    "title": "Polling Ends for the Second Phase of the Local Elections",
+    "summary": "CEC reports preliminary turnout of 52.82% and 377,895 voters; counting proceeds.",
+    "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/4006/Polling-Ends-for-the-Second-Phase-of-the-Local-Elections.aspx",
+    "notes": "Next-day CEC announcement gives 53.69%; the March 26 figures were preliminary.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I168-012",
@@ -624,6 +676,19 @@
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E643-005",
+    "event_date": "2022-03-27",
+    "publication_date": "2022-03-27",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Secretary Antony J. Blinken and Israeli Foreign Minister and Alternate Prime Minister Yair Lapid at a Joint Press Availability",
+    "summary": "Joint remarks in Jerusalem ahead of the Negev Summit document diplomatic cooperation and regional issues.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-israeli-foreign-minister-and-alternate-prime-minister-yair-lapid-at-a-joint-press-availability/",
+    "notes": "Written transcript; audio alignment not checked.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I168-016",
     "event_date": "2022-03-28",
     "publication_date": "2022-03-28",
@@ -650,6 +715,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E643-006",
+    "event_date": "2022-03-28",
+    "publication_date": "2022-03-28",
+    "source": "AFP News Agency",
+    "kind": "Audiovisual catalogue",
+    "title": "US, Israel, UAE, Bahrain, Morocco and Egypt hold 'Negev Summit' in Israel | AFP",
+    "summary": "AFP catalogue documents the meeting of six foreign ministers in Israel.",
+    "url": "https://www.youtube.com/watch?v=28pnE0nMKus",
+    "notes": "Catalogue title and upload date verified; playback, duration and rights unverified.",
+    "language": "English catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I405-007",
     "event_date": "2022-03-29",
     "publication_date": "2022-03-29",
@@ -661,6 +739,32 @@
     "notes": "Announced commitments, not verified delivery.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E643-007",
+    "event_date": "2022-03-29",
+    "publication_date": "2022-03-29",
+    "source": "US State Department",
+    "kind": "Official press statement",
+    "title": "Terrorist Attack in Bnei Brak",
+    "summary": "Blinken condemns the terrorist attack and expresses condolences to victims' families.",
+    "url": "https://2021-2025.state.gov/terrorist-attack-in-bnei-brak/",
+    "notes": "Official statement, not an independent criminal investigation.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E643-008",
+    "event_date": "2022-03-29",
+    "publication_date": "2022-03-29",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Bnei Brak terrorist attack — Fox News report (archive label)",
+    "summary": "Fox reports the attack and government responses amid heightened security concerns.",
+    "url": "https://www.foxnews.com/world/israel-shooting-gunman-opens-fire-tel-aviv-suburb-kills-at-least-five",
+    "notes": "Publisher metadata checked; neutral catalogue label rather than full headline; early attribution not independently established.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-022",
@@ -687,6 +791,19 @@
     "notes": "Period-end index, not an individual event; repeat movements, rounded totals.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E643-009",
+    "event_date": "2022-04-05",
+    "publication_date": "2022-04-05",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official election certification",
+    "title": "CEC approves the Final Results for the Second Phase of the Local Elections",
+    "summary": "CEC certifies 50 contested localities and 23 uncontested lists; 29 did not hold elections. Four challenges were rejected.",
+    "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/4010/CEC-approves-the-Final-Results-for-the-Second-Phase-of-the-Local-Elections.aspx",
+    "notes": "April 5 certification distinct from March 26 vote and March 27 preliminary results; court decisions not independently audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-023",
@@ -741,6 +858,19 @@
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E643-010",
+    "event_date": "2022-04-15",
+    "publication_date": "2022-04-15",
+    "source": "ABC News",
+    "kind": "Audiovisual catalogue",
+    "title": "Violence erupts at Jerusalem site, 117 Palestinians hurt",
+    "summary": "ABC catalogue describes clashes at a site sacred to Jews and Muslims as Ramadan and Passover coincide.",
+    "url": "https://abcnews.com/video/84106033/",
+    "notes": "Headline figure is the contemporary publisher count, not final independently verified total; playback and duration unverified.",
+    "language": "English catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I405-011",
     "event_date": "2022-04-17",
     "publication_date": "2022-04-17",
@@ -793,6 +923,19 @@
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E643-011",
+    "event_date": "2022-04-22",
+    "publication_date": "2022-04-22",
+    "source": "NBC News",
+    "kind": "Audiovisual catalogue",
+    "title": "Violence Breaks Out At Al-Aqsa Mosque Compound",
+    "summary": "NBC catalogue reports renewed confrontations between Israeli police and Palestinian protesters during Ramadan.",
+    "url": "https://www.youtube.com/watch?v=1b-E54JshbU",
+    "notes": "Original broadcaster catalogue and upload date checked; full playback and transcript not checked.",
+    "language": "English catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I405-015",
     "event_date": "2022-04-25",
     "publication_date": "2022-04-25",
@@ -804,6 +947,19 @@
     "notes": "Press summary not verbatim transcript; separate webcast catalogue available.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E643-012",
+    "event_date": "2022-04-25",
+    "publication_date": "2022-04-25",
+    "source": "United Nations",
+    "kind": "Verbatim record and webcast catalogue",
+    "title": "Security Council Quarterly Open Debate on the Situation in the Middle East Including the Palestinian Question – Verbatim Record (S/PV.9021)",
+    "summary": "UN catalogue lists the meeting record and two video parts, distinct from the separate resumption and press summary.",
+    "url": "https://www.un.org/unispal/document/security-council-quarterly-open-debate-on-the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record-s-pv-9021/",
+    "notes": "Catalogue verified; actual duration, full playback and transcript PDF not checked.",
+    "language": "English catalogue; audio languages unverified",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I405-016",
