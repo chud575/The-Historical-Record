@@ -1,0 +1,110 @@
+{
+  "edition": "6.52",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-664",
+      "title": "The New Middle East — Netanyahu UN General Assembly presentation map",
+      "period": "2023-09-22",
+      "created": "Displayed 2023-09-22; original artwork creation date unknown",
+      "source": "Israeli Prime Minister / Times of Israel reporting with AP photograph",
+      "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-brandishes-map-of-israel-that-includes-west-bank-and-gaza-at-un-speech/",
+      "classification": "Contemporary political presentation map; contemporary reported depiction, not surveyed boundary",
+      "summary": "Reported depiction does not distinguish West Bank or Gaza from Israel; displayed in advocacy for regional normalization. Palestinian diplomatic objection is recorded in A/ES-10/951–S/2023/706.",
+      "uncertainty": "Original map file, exact cartographic legend, projection, and independent visual frame verification outstanding. Not proof of legal annexation, ownership or mutually agreed borders.",
+      "rights": "AP photograph rights reserved; link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1057",
+      "title": "Benjamin Netanyahu — Palestinian role in normalization",
+      "date": "2023-09-22",
+      "source": "United Nations official video description",
+      "url": "https://www.youtube.com/watch?v=Atag74u01AM",
+      "classification": "English original speech excerpt in official video description; audio not aligned",
+      "quote": "they should not have a veto over the process.",
+      "language": "English",
+      "summary": "Netanyahu argued Palestinian participation should not condition Arab–Israeli normalization.",
+      "uncertainty": "Full oral transcript alignment and political implementation outstanding."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1058",
+      "title": "Mahmoud Abbas — international peace conference",
+      "date": "2023-09-21",
+      "source": "Al Jazeera Arabic reporting; Palestinian presidency English text",
+      "url": "https://www.aljazeera.net/news/2023/9/21/%D8%B9%D8%A8%D8%A7%D8%B3-%D9%84%D8%A7-%D8%B3%D9%84%D8%A7%D9%85-%D8%AF%D9%88%D9%86-%D8%AD%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%B9%D9%84%D9%89",
+      "classification": "Arabic contemporary attributed excerpt; corroborated in substance by presidential English text",
+      "quote": "يكون الفرصة الأخيرة لإبقاء حل الدولتين ممكنا",
+      "language": "Arabic; English: be the last opportunity to keep the two-state solution possible",
+      "summary": "Abbas called for a peace conference to preserve two-state prospects.",
+      "uncertainty": "Original Arabic full transcript and audio synchronization outstanding; English version https://www.president.ps/Eng/NewsPage/490722."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-974",
+      "title": "Mohammed bin Salman: We aren't proud of all of our laws in Saudi Arabia",
+      "date": "2023-09-20",
+      "publication_date": "2023-09-20 (broadcast/catalogue; taping date unknown)",
+      "source": "Fox News Special Report",
+      "url": "https://www.foxnews.com/video/6337519179112",
+      "classification": "Broadcaster interview catalogue labelled CLIP; full program listing separately on Fox Nation",
+      "summary": "Bret Baier interviews Saudi crown prince about US and Israeli relations; official programme announcement identifies it as pre-taped.",
+      "language": "English (broadcaster catalogue)",
+      "duration": "33:23 (Fox News catalogue); Fox Nation lists 33 min",
+      "uncertainty": "Full playback and completeness not checked; Fox Nation access may require subscription. https://nation.foxnews.com/watch/c107e450be0705b1b11594a079636203/",
+      "rights": "Link only; reproduction rights unverified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-975",
+      "title": "Questions remain as Saudi Arabia, Israel seek normalization",
+      "date": "2023-09-05",
+      "publication_date": "2023-09-05 (catalogue date)",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/video/shifting-allegiances-1693941688/",
+      "classification": "Broadcast panel segment, not diplomatic negotiations recording",
+      "summary": "Nick Schifrin discusses prospective normalization with Robert Satloff, Bernard Haykel and Dalia Dassa Kaye.",
+      "language": "English; CC listed",
+      "duration": "12:04 (catalogue)",
+      "uncertainty": "Playback, caption alignment and reproduction rights unverified.",
+      "rights": "Link only."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1436",
+      "title": "September 2023 normalization diplomacy: public optimism versus a concluded agreement",
+      "date": "2023-09-26",
+      "classification": "Comparative primary and contemporary news documentation",
+      "url": "https://english.wafa.ps/Pages/Details/137786",
+      "summary": "Netanyahu publicly opposed conditioning regional normalization on Palestinian consent; Abbas advocated an international peace conference. Saudi envoy reaffirmed the Arab Peace Initiative and presented credentials to Abbas. Optimism did not establish a signed deal or agreed Palestinian terms; private negotiations and motives remain unverified.",
+      "support": "https://www.foxnews.com/world/israeli-pm-netanyahu-tell-bret-baier-getting-closer-peace-every-day-passes-saudi-arabia",
+      "counterevidence": "https://www.president.ps/Eng/NewsPage/490722",
+      "uncertainty": "No signed text of a Saudi–Israeli agreement for this interval; separate later chronology required. No inference of foreknowledge or motive for October 7."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1437",
+      "title": "Political maps and legal boundaries: the September UN presentation",
+      "date": "2023-09-22",
+      "classification": "Political rhetoric and cartographic evidence comparison",
+      "url": "https://www.un.org/unispal/en/document/letter-from-the-state-of-palestine-26sep23",
+      "summary": "A presentation map reportedly omitted differentiation of West Bank and Gaza; Palestinian observer objected. Netanyahu’s stated purpose was regional integration. Map symbolism can be evidence of political messaging but does not itself alter sovereignty, title, armistice lines or legal jurisdiction.",
+      "support": "https://www.timesofisrael.com/liveblog_entry/netanyahu-brandishes-map-of-israel-that-includes-west-bank-and-gaza-at-un-speech/",
+      "counterevidence": "https://www.youtube.com/watch?v=Atag74u01AM",
+      "uncertainty": "Original map asset, full audiovisual verification and comparison to other maps pending; apply same cartographic standards to Israeli and Palestinian actors."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1438",
+      "title": "US visa waiver designation versus implementation of reciprocal access",
+      "date": "2023-09-27",
+      "classification": "Comparative policy documentation",
+      "url": "https://2021-2025.state.gov/joint-statement-on-the-designation-of-israel-into-the-visa-waiver-program/?safe=1",
+      "summary": "Designation recognized Israeli commitments to reciprocal access for US passport holders. Earlier US fact sheet required equal treatment regardless of race, religion or national origin and described changes for US citizens registered in Gaza. Formal commitments and individual access outcomes are distinct.",
+      "support": "https://2021-2025.state.gov/israels-commitments-to-extend-reciprocal-privileges-to-all-u-s-citizens/",
+      "counterevidence": "Implementation evidence and travelers’ testimony not yet audited.",
+      "uncertainty": "Memorandum text and compliance records not obtained; later implementation dates belong to later installment."
+    }
+  ]
+}
