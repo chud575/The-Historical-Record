@@ -3458,6 +3458,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2023-10-15",
+    "publication_date": "2023-10-31",
+    "source": "UNITAR–UNOSAT",
+    "kind": "Satellite assessment",
+    "title": "UNOSAT Gaza Strip Comprehensive Damage Assessment",
+    "summary": "Preliminary satellite assessment identified 10,584 damaged structures in imagery dated October 15, covering 361 km².",
+    "url": "https://unosat.org/products/3714",
+    "notes": "Publication October 31; map visually inspected. Ground validation outstanding; not legal attribution.",
+    "id": "E655-015",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I414-008",
     "event_date": "2023-10-16",
     "publication_date": "2023-10-16",
@@ -3887,6 +3900,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-10-21",
+    "publication_date": "2023-10-21",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #15",
+    "summary": "OCHA reported that 20 aid trucks entered via Rafah; the agency estimated this volume at about 4% of prewar daily imports.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-15",
+    "notes": "Entry is not distribution; prewar imports included commercial goods.",
+    "id": "E655-001",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-21",
+    "publication_date": "2023-10-21",
+    "source": "WHO / UNDP / UNFPA / UNICEF / WFP",
+    "kind": "Joint institutional statement",
+    "title": "Joint statement by UNDP, UNFPA, UNICEF, WFP and WHO on humanitarian supplies crossing into Gaza",
+    "summary": "Five UN agencies confirmed the first 20-truck shipment and warned that it was inadequate to meet civilian needs.",
+    "url": "https://www.who.int/news/item/21-10-2023-joint-statement-by-undp--unfpa--unicef--wfp-and-who-on-humanitarian-supplies-crossing-into-gaza",
+    "notes": "Institutional statement; delivery to households not audited.",
+    "id": "E655-002",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I175-010",
     "event_date": "2023-10-22",
     "publication_date": "2023-10-22",
@@ -3911,6 +3950,19 @@
     "notes": "Catalogue title spelling Metz differs from description Mentz; exact speaker wording not authenticated; 3:56 listed.",
     "language": "English (published text or catalogue)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-22",
+    "publication_date": "2023-10-22",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #16",
+    "summary": "OCHA reported 14 additional trucks and warned that fuel had not been included.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-16",
+    "notes": "Reported crossing figures; not independently audited.",
+    "id": "E655-003",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I175-012",
@@ -3952,6 +4004,32 @@
     "status": "Video catalog metadata checked; playback pending"
   },
   {
+    "event_date": "2023-10-23",
+    "publication_date": "2023-10-23",
+    "source": "ABC News",
+    "kind": "Live blog",
+    "title": "Israel-Gaza updates: Biden speaks with Netanyahu about hostages’ release, Gaza humanitarian assistance",
+    "summary": "ABC reported the release of Yocheved Lifshitz and Nurit Cooper, attributed to the Israeli Hostage Center.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-live-updates/2-hostages-mom-and-daughter-from-illinois-released-by-hamas-104179197?entryId=104230793&id=104049894",
+    "notes": "Live blog header says last updated 4:29 PM EDT, but release entry is 4:56 PM EDT; retain date only. NBC existing report corroborates release.",
+    "id": "E655-004",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-23",
+    "publication_date": "2023-10-23",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Hostage’s parents plead for UN to help free those held by Hamas",
+    "summary": "Lester Holt interviewed the parents of Hersh Goldberg-Polin about their appeal for help securing release.",
+    "url": "https://www.youtube.com/watch?v=Bnabw9asNkY",
+    "notes": "Verified broadcaster channel; full playback and duration not verified.",
+    "id": "E655-005",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-027",
     "event_date": "2023-10-24",
     "publication_date": "2023-10-24",
@@ -3989,6 +4067,19 @@
     "notes": "Reaction, not independent finding about intent.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "event_date": "2023-10-24",
+    "publication_date": "2023-10-24",
+    "source": "CNN",
+    "kind": "Syndicated news article",
+    "title": "2,000 children killed in Gaza, aid group says, as tempers flare at UN amid ceasefire calls",
+    "summary": "CNN Newsource reported humanitarian concerns about hospital electricity and fuel shortages alongside competing diplomatic positions.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2023/10/24/2000-children-killed-in-gaza-aid-group-says-as-doctors-warn-fuel-shortage-is-a-death-sentence/",
+    "notes": "Headline is an attributed aid-group estimate, not an independently verified tally; direct CNN domain blocked.",
+    "id": "E655-006",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I175-014",
@@ -4160,6 +4251,58 @@
     "status": "Video catalog metadata checked; playback pending"
   },
   {
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-27",
+    "source": "Global Affairs Canada",
+    "kind": "Official statement",
+    "title": "Canada’s explanation of vote on today’s resolution tabled at the UN General Assembly’s 10th emergency special session",
+    "summary": "Canada explained why it sought explicit condemnation of Hamas and supported humanitarian pauses but abstained on the final resolution.",
+    "url": "https://www.international.gc.ca/news-nouvelles/2023/2023-10-27-un-onu-statement.aspx?lang=eng",
+    "notes": "Page browser title differs from body heading; body heading preserved.",
+    "id": "E655-007",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-27",
+    "source": "United Nations",
+    "kind": "Official audiovisual catalogue",
+    "title": "UN General Assembly adopts Gaza resolution calling for immediate & sustained humanitarian truce",
+    "summary": "Official UN video description documents the vote and summarizes competing explanations.",
+    "url": "https://www.youtube.com/watch?v=W9wAZVTlAZM",
+    "notes": "Verified institutional channel; edited catalogue, not authenticated full meeting.",
+    "id": "E655-008",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-27",
+    "source": "United Nations",
+    "kind": "Meeting record",
+    "title": "General Assembly official records, 10th emergency special session: 41st plenary meeting",
+    "summary": "The verbatim record reports 88–55–23 on the rejected Canadian amendment and 120–14–45 on the adopted resolution; Jamaica and Iraq later stated their intended votes were affirmative.",
+    "url": "https://digitallibrary.un.org/record/4037654?ln=en",
+    "notes": "Meeting date verified; later verbatim-record release date not independently established. PDF text retrieved, screenshot failed.",
+    "id": "E655-009",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-27",
+    "publication_date": "2023-10-27",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Israel steps up air and ground attacks in Gaza and cuts off the territory’s communications",
+    "summary": "AP documented widespread telecommunications disruption and its implications for civilians and humanitarian organizations.",
+    "url": "https://apnews.com/article/e41b5b12e8cdf9db62395314d9a782b6",
+    "notes": "Contemporary reporting, not independent technical attribution.",
+    "id": "E655-010",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I175-017",
     "event_date": "2023-10-28",
     "publication_date": "2023-10-28",
@@ -4199,6 +4342,32 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2023-10-29",
+    "publication_date": "2023-10-29",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Internet, phone service gradually return after vanishing for most of Gaza amid heavy bombardment",
+    "summary": "AP reported that communications gradually returned after the blackout and described difficulties for families and emergency services.",
+    "url": "https://apnews.com/article/abd024625526f6d808c1583afd58e2e7",
+    "notes": "Not evidence that all services had returned.",
+    "id": "E655-011",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-29",
+    "publication_date": "2023-10-29",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Calls for UN leader’s resignation intensify after “shameful” comments about Hamas attacks on Israel",
+    "summary": "Fox reported criticism of Guterres by Israeli and US figures, including allegations of institutional bias.",
+    "url": "https://www.foxnews.com/world/un-accused-blood-libel-against-israel-latest-long-history-bias-against-jewish-state",
+    "notes": "Criticism and allegations are attributed; compare full October 24 statement and October 25 clarification.",
+    "id": "E655-012",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I414-015",
     "event_date": "2023-10-30",
     "publication_date": "2023-10-30",
@@ -4210,6 +4379,32 @@
     "notes": "Attributed denial, not independent logistics audit.",
     "language": "English published text or catalogue",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-30",
+    "publication_date": "2023-10-30",
+    "source": "OCHA",
+    "kind": "Humanitarian update",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #24",
+    "summary": "OCHA reported grave risks to patients and displaced people sheltering at functioning hospitals amid evacuation orders and damage in their vicinity.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-24",
+    "notes": "Institutional report with attributed claims; incident-level legal assessment pending.",
+    "id": "E655-013",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-30",
+    "publication_date": "2023-10-31",
+    "source": "CNN",
+    "kind": "Syndicated news article",
+    "title": "Israeli troops advance in Gaza, hostage freed and “impossible” hospital evacuation: What to know Monday",
+    "summary": "CNN summarized the expansion of the war, a hostage rescue reported by Israel and humanitarian concerns over hospital evacuation.",
+    "url": "https://kesq.com/news/national-world/cnn-world/2023/10/31/israel-hamas-war-latest-troops-advance-in-gaza-impossible-hospital-evacuation-and-regional-warnings/",
+    "notes": "Host shows October 29 timestamp and October 31 published field; Monday events October 30. Direct CNN domain blocked.",
+    "id": "E655-014",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I18-037",
