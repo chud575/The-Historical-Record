@@ -2743,6 +2743,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E648-001",
+    "event_date": "2022-11-09",
+    "publication_date": "2022-11-09",
+    "source": "Israeli Ministry of Foreign Affairs",
+    "kind": "Official statement",
+    "title": "President Herzog receives the official results of the elections to the Twenty-Fifth Knesset",
+    "summary": "Official certification handover followed the November 1 vote.",
+    "url": "https://www.gov.il/en/pages/president-herzog-receives-official-results-of-elections-to-the-25th-knesset-9-nov-2022",
+    "notes": "Official page checked; not election day.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
     "id": "I409-005",
     "event_date": "2022-11-10",
     "publication_date": "2022-11-10",
@@ -2819,6 +2832,32 @@
     "notes": "Media summary explicitly not official record; separate votes and provisions.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E648-002",
+    "event_date": "2022-12-02",
+    "publication_date": "2022-12-02",
+    "source": "NBC News",
+    "kind": "Programme announcement",
+    "title": "EXCLUSIVE INTERVIEWS WITH BENJAMIN NETANYAHU AND REP. KATHERINE CLARK THIS SUNDAY ON “MEET THE PRESS WITH CHUCK TODD”",
+    "summary": "NBC announced the December 4 interview with Netanyahu, then prime minister-designate.",
+    "url": "https://nbcuniversalnewsgroup.com/nbcnews/2022/12/02/exclusive-interviews-with-benjamin-netanyahu-and-rep-katherine-clark-this-sunday-on-meet-the-press-with-chuck-todd/",
+    "notes": "Announcement, not proof of broadcast.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
+    "id": "E648-003",
+    "event_date": "2022-12-04",
+    "publication_date": "2022-12-04",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Full Netanyahu: Antisemitism Is The 'Oldest Disease'",
+    "summary": "Interview catalogue identifies Netanyahu as prime minister-designate and describes discussion of coalition partners and antisemitism.",
+    "url": "https://www.youtube.com/watch?v=QaZWlebrZuQ",
+    "notes": "Verified NBC channel; full playback and duration pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
   },
   {
     "id": "I409-010",
@@ -3053,6 +3092,19 @@
     "notes": "Separate voting record cross-references inherited resolution; request is not judicial decision.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E648-004",
+    "event_date": "2022-12-30",
+    "publication_date": "2022-12-30",
+    "source": "United Nations",
+    "kind": "Resolution catalogue",
+    "title": "Israeli Practices Affecting the Human rights of the Palestinian People in the Occupied Palestinian Territory, including East Jerusalem - GA Resolution (A/RES/77/247)",
+    "summary": "General Assembly requested an ICJ advisory opinion; recorded vote 87–26, 53 abstentions, 27 non-voting.",
+    "url": "https://www.un.org/unispal/en/document/res-77-247",
+    "notes": "Separate voting record already present; resolution catalogue is a companion document, not a second vote.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
   },
   {
     "id": "I171-016",
