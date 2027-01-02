@@ -13,6 +13,19 @@
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E660-001",
+    "event_date": "2024-01-02",
+    "publication_date": "2024-01-02",
+    "source": "Fox News",
+    "kind": "AP syndicated article",
+    "title": "South Africa's genocide case against Israel sets up a high-stakes legal battle at the UN's top court",
+    "summary": "Explains the pending litigation and Convention intent requirement.",
+    "url": "https://www.foxnews.com/world/south-africas-genocide-case-israel-high-stakes-legal-battle-uns-top-court",
+    "notes": "AP byline on Fox; not an independent Fox investigation.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
     "id": "I416-002",
     "event_date": "2024-01-03",
     "publication_date": "2024-01-03",
@@ -24,6 +37,19 @@
     "notes": "UN republication; report date.",
     "language": "English published text or catalogue",
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E660-002",
+    "event_date": "2024-01-03",
+    "publication_date": "2024-01-03",
+    "source": "ICJ / UNISPAL",
+    "kind": "Official press release",
+    "title": "Proceedings instituted by South Africa against Israel — public hearings to be held on 11 and 12 January 2024",
+    "summary": "Announces provisional-measures hearings.",
+    "url": "https://www.un.org/unispal/en/document/proceedings-instituted-by-south-africa-against-israel-on-29-december-2023-public-hearing-icj-press-release-jan3-2024",
+    "notes": "Press release 2024/1; initial schedule subsequently revised.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
   },
   {
     "id": "I178-001",
@@ -91,6 +117,71 @@
     "status": "Source page checked"
   },
   {
+    "id": "E660-003",
+    "event_date": "2024-01-11",
+    "publication_date": "2024-01-11",
+    "source": "NBC News",
+    "kind": "Broadcaster video catalogue",
+    "title": "World 'fails' Palestinians in 'livestreamed genocide,' South Africa tells World Court",
+    "summary": "Reports South Africa’s allegations during opening arguments.",
+    "url": "https://www.youtube.com/watch?v=POgxAFOJG0M",
+    "notes": "Quoted characterization is counsel’s allegation, not a finding; playback not checked.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-004",
+    "event_date": "2024-01-11",
+    "publication_date": "2024-01-11",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "Genocide case against Israel begins at UN’s top court",
+    "summary": "Reports South Africa’s request and Israel’s denial.",
+    "url": "https://abcnews.com/International/live-updates/israel-hamas-war/?entryId=106288464&id=106178323",
+    "notes": "Entry heading, not live-blog page title; dated January 11.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-005",
+    "event_date": "2024-01-11",
+    "publication_date": "2024-01-11",
+    "source": "ICJ",
+    "kind": "Corrected verbatim record",
+    "title": "CR 2024/1 — South Africa v. Israel",
+    "summary": "Corrected record of applicant’s provisional-measures presentation.",
+    "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/192/192-20240111-ora-01-00-bi.pdf",
+    "notes": "Text retrieved; screenshot failed; correction history not established.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-006",
+    "event_date": "2024-01-11",
+    "publication_date": "2024-01-11",
+    "source": "South African Ministry of Justice",
+    "kind": "Official prepared statement",
+    "title": "Statement by Dr Adila Hassim SC — Genocidal Acts",
+    "summary": "Counsel argues that conduct falls within Article II of the Convention.",
+    "url": "https://www.justice.gov.za/m_speeches/2024/20240111-03-Hassim-Statement-Genocidal-Acts-Hague.pdf",
+    "notes": "Page one visually checked; party submission, not factual adjudication.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-007",
+    "event_date": "2024-01-11",
+    "publication_date": "2024-01-11",
+    "source": "South African Ministry of Justice",
+    "kind": "Official speech text",
+    "title": "Opening Remarks by Minister Lamola",
+    "summary": "Minister introduces counsel and defines the limited hearing scope.",
+    "url": "https://www.justice.gov.za/m_speeches/2024/20240111-Opening-Remarks-Hague-Min.html",
+    "notes": "Prepared/published text, no full audio alignment.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
     "id": "I178-003",
     "event_date": "2024-01-12",
     "publication_date": "2024-01-12",
@@ -130,6 +221,71 @@
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E660-008",
+    "event_date": "2024-01-12",
+    "publication_date": "2024-01-12",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "Israel rejects genocide charges at UN’s top court",
+    "summary": "Reports Israel’s request to dismiss the application for emergency relief.",
+    "url": "https://abcnews.com/International/live-updates/israel-hamas-war/?entryId=106322062&id=106178323",
+    "notes": "Entry heading, not live-blog page title.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-009",
+    "event_date": "2024-01-12",
+    "publication_date": "2024-01-12",
+    "source": "CNN",
+    "kind": "Syndicated article",
+    "title": "Israel denies genocide accusations at top UN court, says war in Gaza is self-defense",
+    "summary": "Reports respondent’s rebuttal and applicant’s allegations.",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2024/01/12/israel-denies-genocide-accusations-at-top-un-court-says-war-in-gaza-is-self-defense-2/",
+    "notes": "CNN Newsource copy; not independent affiliate reporting.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-010",
+    "event_date": "2024-01-12",
+    "publication_date": "2024-01-12",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official prepared statement",
+    "title": "Dr Tal Becker — Co-agent’s opening statement",
+    "summary": "Israel disputes genocidal intent and argues that the campaign targets armed groups.",
+    "url": "https://www.gov.il/BlobFolder/news/opening-statement-of-mfa-legal-advisor-tal-becker-at-icj-proceedings-12-jan-2024/en/English_Swords_of_Iron_DOCUMENTS_Dr-Tal-Becker-Opening-Remarks.pdf",
+    "notes": "Page one visually checked; party submission.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-011",
+    "event_date": "2024-01-12",
+    "publication_date": "2024-01-12",
+    "source": "Israel Ministry of Foreign Affairs",
+    "kind": "Official prepared statement",
+    "title": "Prof. Malcolm Shaw – Prima facie jurisdiction and the preservation of the rights of the parties",
+    "summary": "Counsel challenges jurisdiction and grounds for provisional protection.",
+    "url": "https://www.gov.il/en/pages/prima-facie-jurisdiction",
+    "notes": "Argument, not a judicial determination.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
+    "id": "E660-012",
+    "event_date": "2024-01-12",
+    "publication_date": "2024-01-12",
+    "source": "ICJ / UNISPAL",
+    "kind": "Official press release",
+    "title": "Conclusion of the public hearings",
+    "summary": "Confirms proceedings concluded and deliberations would begin.",
+    "url": "https://www.un.org/unispal/en/document/south-africa-v-israel-conclusion-of-the-public-hearings-icj-press-release-12jan-2024",
+    "notes": "Press release 2024/3; no ruling yet.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
+  },
+  {
     "id": "I416-006",
     "event_date": "2024-01-14",
     "publication_date": "2024-01-14",
@@ -167,6 +323,19 @@
     "notes": "Original Fox byline; publication date used for index.",
     "language": "English published text or catalogue",
     "status": "Published text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E660-013",
+    "event_date": "2024-01-15",
+    "publication_date": "2024-01-15",
+    "source": "OCHA",
+    "kind": "Humanitarian snapshot",
+    "title": "Hostilities in the Gaza Strip and Israel - reported impact | Day 100",
+    "summary": "Summarizes reported humanitarian impact with a warning that data await independent verification.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-reported-impact-day-100",
+    "notes": "Page published January 15; casualty subsection refers to January 14.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Source text or indexed catalogue checked; underlying factual claims not independently adjudicated"
   },
   {
     "id": "I416-009",
