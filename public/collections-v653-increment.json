@@ -1,0 +1,98 @@
+{
+  "edition": "6.53",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-665",
+      "title": "Gaza Governorate satellite-detected damage assessment V1",
+      "period": "2023-10-10",
+      "created": "Imagery 2023-10-10; published 2023-10-12",
+      "source": "UNITAR-UNOSAT / OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/OCHA-oPt_Gaza-Governorate.pdf",
+      "classification": "Contemporary satellite-derived thematic damage map",
+      "summary": "Area assessed 74 km²; 228 destroyed, 148 severely damaged and 365 moderately damaged structures, total 741. WorldView-2 May 10 and October 10 comparison, 50 cm resolution; WGS84 UTM 36N; A3 scale 1:35,000.",
+      "uncertainty": "Cloud cover, preliminary analysis without field validation; not a Gaza-wide census, ownership map or attribution of individual incidents.",
+      "rights": "Maxar imagery © 2023; USG Plus License noted; link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1059",
+      "title": "Fabrizio Carboni — protection of civilians",
+      "date": "2023-10-07",
+      "source": "ICRC",
+      "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-calls-immediate-protection-civilians-after-horrific",
+      "classification": "Institutional English written attributed quotation",
+      "quote": "The violence directed against civilians is appalling and cannot be justified.",
+      "language": "English published text; original oral language unconfirmed",
+      "summary": "Regional director condemns violence against civilians and calls for humane treatment and release of hostages.",
+      "uncertainty": "No recording checked; institutional publication establishes attribution, not individual incident findings."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1060",
+      "title": "Joe Biden — rule of law",
+      "date": "2023-10-10",
+      "source": "US National Archives / GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202300888/html/DCPD-202300888.htm",
+      "classification": "Official English presidential transcript",
+      "quote": "democracies like Israel and the United States are stronger and more secure when we act according to the rule of law.",
+      "language": "English",
+      "summary": "Biden expressed support for Israel’s defense and emphasized legal constraints.",
+      "uncertainty": "Audio alignment outstanding; statement does not prove subsequent compliance."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-976",
+      "title": "Full Blinken: Israel will look at whether attack was an intelligence failure",
+      "date": "2023-10-08",
+      "publication_date": "2023-10-08",
+      "source": "NBC News / Meet the Press",
+      "url": "https://www.youtube.com/watch?v=NHzSIO34Sr4",
+      "classification": "Verified broadcaster video catalogue; full label not independently authenticated",
+      "summary": "Interview with US Secretary of State on intelligence questions and US response.",
+      "language": "English",
+      "duration": "Not verified",
+      "uncertainty": "Playback, completeness and transcript alignment not verified.",
+      "rights": "Link only; reproduction rights unverified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-977",
+      "title": "UN Chief: We must avoid spillover of the conflict | Middle East Crisis - Press Conference",
+      "date": "2023-10-11",
+      "publication_date": "2023-10-11",
+      "source": "United Nations official channel",
+      "url": "https://www.youtube.com/watch?v=z8rzuxAEOU8",
+      "classification": "Institutional audiovisual catalogue with statement text",
+      "summary": "Guterres calls for release of hostages, civilian protection and aid access.",
+      "language": "English",
+      "duration": "Not verified",
+      "uncertainty": "Playback and completeness not checked; text corroborated by UN press transcript.",
+      "rights": "Link only; reuse unverified."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1439",
+      "title": "October 7 and response — civilian protection is not reciprocal",
+      "date": "2023-10-07",
+      "classification": "Comparative legal and documentary assessment",
+      "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-icrc-calls-immediate-protection-civilians-after-horrific",
+      "summary": "Hamas-led attacks against civilians and hostage-taking are prohibited. Israel’s security concerns and right of defense do not remove duties of distinction, proportionality and precautions. Palestinian grievances do not justify attacks against civilians. The ICRC and UN statements establish contemporaneous legal positions; individual alleged violations require evidence.",
+      "support": "https://www.un.org/unispal/en/document/un-secretary-general-on-the-situation-in-the-middle-east-press-conference",
+      "counterevidence": "https://www.un.org/unispal/en/document/un-experts-statement-gaza-israel-12oct2023",
+      "uncertainty": "Incident-specific evidence and later inquiries must be assessed separately; no collective blame."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1440",
+      "title": "US support and civilian protection — public speech versus private diplomacy",
+      "date": "2023-10-10",
+      "classification": "Comparative media and official transcript assessment",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202300888/html/DCPD-202300888.htm",
+      "summary": "Fox’s October 10 characterization of Biden’s speech as not calling for de-escalation and its October 11 report of a private plea to minimize civilian harm are not necessarily contradictory. The transcript explicitly refers to rule of law; private diplomatic claims remain attributed.",
+      "support": "https://www.foxnews.com/politics/biden-shuns-calls-de-escalate-vows-us-israel-back-prepares-ground-war-hamas",
+      "counterevidence": "https://www.foxnews.com/world/biden-urges-israeli-pm-netanyahu-minimize-civilian-casualties-amid-war-against-hamas-terrorists",
+      "uncertainty": "No independent private-call record obtained; statements cannot demonstrate actual compliance."
+    }
+  ]
+}
