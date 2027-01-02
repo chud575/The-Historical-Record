@@ -1,0 +1,70 @@
+{
+  "edition": "6.51",
+  "items": [
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1055",
+      "title": "Justice Ministry legal adviser — reasonableness proposal",
+      "date": "2023-07-13",
+      "source": "Knesset Hebrew committee report",
+      "url": "https://main.knesset.gov.il/News/PressReleases/pages/press13.07.23.aspx",
+      "classification": "Original Hebrew institutional indirect speech; not authenticated verbatim oral quote",
+      "quote": "אין מדובר בריכוך, ולמעשה מדובר בהחרפה של הצעת החוק",
+      "language": "Hebrew; English: this is not a softening, but in fact a strengthening of the bill",
+      "summary": "Knesset reports adviser Avital Sternberg’s legal objection to the revised proposal.",
+      "uncertainty": "Full transcript and recording not verified."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1056",
+      "title": "Egyptian–Jordanian–Palestinian summit — proposed borders",
+      "date": "2023-08-14",
+      "source": "Egyptian Presidency; Palestinian Presidency Arabic counterpart",
+      "url": "https://www.presidency.eg/ar/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/1-news-1482023/",
+      "classification": "Original Arabic institutional written communiqué",
+      "quote": "على خطوط الرابع من يونيو/ حزيران لعام ۱۹٦٧ وعاصمتها القدس الشرقية",
+      "language": "Arabic; English: along the lines of June 4, 1967, with East Jerusalem as its capital",
+      "summary": "Three leaders’ stated position on the proposed Palestinian state; not a negotiated border.",
+      "uncertainty": "Written statement, not oral delivery; corroborated by English Egyptian presidency statement and Palestinian Arabic report https://president.ps/Main/NewsPage/485212."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-973",
+      "title": "Incidents And Displacements in OPT - OCHA 04 August 2023",
+      "date": "2023-08-04",
+      "publication_date": "2023-08-04 (catalogue date; upload timestamp unverified)",
+      "source": "UN Geneva Multimedia Newsroom",
+      "url": "https://www.unognewsroom.org/story/en/1740/incidents-and-displacements-in-opt-ocha-04-august-2023",
+      "classification": "Official edited news video with English shotlist; not full briefing",
+      "summary": "Jens Laerke discusses OCHA settler-related incident and displacement assessments. Webpage written remarks dated August 5.",
+      "language": "English (catalogue)",
+      "duration": "2:09 (catalogue)",
+      "uncertainty": "Download expired per catalogue; playback and shotlist synchronization unverified.",
+      "rights": "Link only; reproduction rights unverified."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1434",
+      "title": "Reasonableness law — draft numbering and scope versus enacted text",
+      "date": "2023-07-24",
+      "classification": "Legislative evidence comparison",
+      "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press11723t.aspx",
+      "summary": "First reading 64–56; final reading 64–0 after opposition withdrawal. The July 11 draft was labelled No. 5, July 24 English release No. 4, and national register lists final No. 3 on July 26. The measure targeted reasonableness review of government, PM and ministerial decisions, not all judicial review. Supporters stressed elected authority; opponents stressed safeguards against arbitrary action.",
+      "support": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press24723q.aspx",
+      "counterevidence": "https://main.knesset.gov.il/News/PressReleases/pages/press13.07.23.aspx",
+      "uncertainty": "Enacted Hebrew gazette scan and full legal submissions outstanding. Later judicial decision belongs to its own chronology."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1435",
+      "title": "Saudi diplomatic engagement with Palestine versus Israeli normalization negotiations",
+      "date": "2023-08-12",
+      "classification": "Comparative diplomatic documentation",
+      "url": "https://english.wafa.ps/Pages/Details/137130",
+      "summary": "Saudi Arabia appointed a non-resident ambassador to Palestine; copies of credentials were received in Jordan. On August 9 the US denied an agreed normalization framework. August 14 tripartite summit supported Palestinian statehood. These events establish concurrent diplomacy, not a signed Saudi–Israeli agreement or a Palestinian final-status concession.",
+      "support": "https://www.voanews.com/a/palestinians-receive-first-saudi-arabian-ambassador-/7222721.html",
+      "counterevidence": "https://globalnews.ca/news/9885279/israel-saudi-deal-framework-white-house/",
+      "uncertainty": "Original signed credentials and underlying negotiation documents not obtained; public positions do not establish private concessions."
+    }
+  ]
+}
