@@ -13,19 +13,6 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I410-002",
-    "event_date": "2023-01-04",
-    "publication_date": "2023-03-27",
-    "source": "Reuters (Yahoo syndication)",
-    "kind": "Retrospective timeline",
-    "title": "Timeline: Israeli government’s judicial overhaul plan and reaction",
-    "summary": "Reuters dates announcement of proposed changes to January 4.",
-    "url": "https://www.yahoo.com/news/timeline-israeli-governments-judicial-overhaul-121108107.html",
-    "notes": "Later timeline, not a contemporaneous January headline; distinct from introduction of bills.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E648-005",
     "event_date": "2023-01-04",
     "publication_date": "2023-01-04",
@@ -37,6 +24,19 @@
     "notes": "Syndicated wire; proposal not enacted law.",
     "language": "English (published text or catalogue)",
     "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
+    "id": "I410-002",
+    "event_date": "2023-01-04",
+    "publication_date": "2023-03-27",
+    "source": "Reuters (Yahoo syndication)",
+    "kind": "Retrospective timeline",
+    "title": "Timeline: Israeli government’s judicial overhaul plan and reaction",
+    "summary": "Reuters dates announcement of proposed changes to January 4.",
+    "url": "https://www.yahoo.com/news/timeline-israeli-governments-judicial-overhaul-121108107.html",
+    "notes": "Later timeline, not a contemporaneous January headline; distinct from introduction of bills.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I410-003",
@@ -156,32 +156,6 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I410-007",
-    "event_date": "2023-01-31",
-    "publication_date": "2023-01-31",
-    "source": "US State Department",
-    "kind": "Official remarks",
-    "title": "Secretary Antony J. Blinken And Palestinian Authority President Mahmoud Abbas After Their Meeting",
-    "summary": "Abbas blamed Israeli policies for the escalation, in published English interpretation.",
-    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-palestinian-authority-president-mahmoud-abbas-after-their-meeting-2/",
-    "notes": "Attributed claim; indexed transcript retrieved; direct opening returned forbidden; Arabic alignment pending.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I410-008",
-    "event_date": "2023-01-31",
-    "publication_date": "2023-01-31",
-    "source": "US State Department",
-    "kind": "Official remarks",
-    "title": "Secretary Antony J. Blinken At a Press Availability",
-    "summary": "Blinken described regional diplomatic efforts to reduce tensions.",
-    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-at-a-press-availability-28/",
-    "notes": "Indexed official remarks; implementation not established.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E648-006",
     "event_date": "2023-01-31",
     "publication_date": "2023-01-31",
@@ -206,6 +180,32 @@
     "notes": "Official transcript; oral delivery not checked.",
     "language": "English (published text or catalogue)",
     "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
+    "id": "I410-007",
+    "event_date": "2023-01-31",
+    "publication_date": "2023-01-31",
+    "source": "US State Department",
+    "kind": "Official remarks",
+    "title": "Secretary Antony J. Blinken And Palestinian Authority President Mahmoud Abbas After Their Meeting",
+    "summary": "Abbas blamed Israeli policies for the escalation, in published English interpretation.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-palestinian-authority-president-mahmoud-abbas-after-their-meeting-2/",
+    "notes": "Attributed claim; indexed transcript retrieved; direct opening returned forbidden; Arabic alignment pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-008",
+    "event_date": "2023-01-31",
+    "publication_date": "2023-01-31",
+    "source": "US State Department",
+    "kind": "Official remarks",
+    "title": "Secretary Antony J. Blinken At a Press Availability",
+    "summary": "Blinken described regional diplomatic efforts to reduce tensions.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-at-a-press-availability-28/",
+    "notes": "Indexed official remarks; implementation not established.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I172-003",
@@ -234,6 +234,19 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E648-008",
+    "event_date": "2023-02-12",
+    "publication_date": "2023-02-12",
+    "source": "Associated Press (LocalNews8 syndication)",
+    "kind": "News article",
+    "title": "Israel’s president urges Netanyahu to delay legal overhaul",
+    "summary": "Herzog sought delay and negotiations over proposed judicial changes.",
+    "url": "https://localnews8.com/news/2023/02/12/israels-president-urges-netanyahu-to-delay-legal-overhaul/",
+    "notes": "Syndicated AP; not original Hebrew speech.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
     "id": "I410-010",
     "event_date": "2023-02-12",
     "publication_date": "2023-02-12",
@@ -247,17 +260,17 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E648-008",
-    "event_date": "2023-02-12",
-    "publication_date": "2023-02-12",
-    "source": "Associated Press (LocalNews8 syndication)",
-    "kind": "News article",
-    "title": "Israel’s president urges Netanyahu to delay legal overhaul",
-    "summary": "Herzog sought delay and negotiations over proposed judicial changes.",
-    "url": "https://localnews8.com/news/2023/02/12/israels-president-urges-netanyahu-to-delay-legal-overhaul/",
-    "notes": "Syndicated AP; not original Hebrew speech.",
+    "id": "E648-009",
+    "event_date": "2023-02-13",
+    "publication_date": "2023-02-14",
+    "source": "NBC News (AP; third-party mirror)",
+    "kind": "Acquisition lead",
+    "title": "Tens of thousands protest Netanyahu’s contentious plan to overhaul Israel’s judicial system",
+    "summary": "AP report carried by NBC on demonstrations and the committee vote.",
+    "url": "https://www.nbcnews.com/news/world/israel-protest-netanyahus-judicial-overhaul-rcna70535",
+    "notes": "Original NBC blocked by robots; third-party mirror indexed, not authenticated publisher full text. Lead only.",
     "language": "English (published text or catalogue)",
-    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+    "status": "Acquisition lead; publisher blocked"
   },
   {
     "id": "I410-011",
@@ -286,19 +299,6 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E648-009",
-    "event_date": "2023-02-13",
-    "publication_date": "2023-02-14",
-    "source": "NBC News (AP; third-party mirror)",
-    "kind": "Acquisition lead",
-    "title": "Tens of thousands protest Netanyahu’s contentious plan to overhaul Israel’s judicial system",
-    "summary": "AP report carried by NBC on demonstrations and the committee vote.",
-    "url": "https://www.nbcnews.com/news/world/israel-protest-netanyahus-judicial-overhaul-rcna70535",
-    "notes": "Original NBC blocked by robots; third-party mirror indexed, not authenticated publisher full text. Lead only.",
-    "language": "English (published text or catalogue)",
-    "status": "Acquisition lead; publisher blocked"
-  },
-  {
     "id": "I410-013",
     "event_date": "2023-02-18",
     "publication_date": "2023-02-18",
@@ -308,45 +308,6 @@
     "summary": "Seventh week of protests; government and opposition positions reported.",
     "url": "https://apnews.com/article/0304ef439f4799c5cac5295e4f49acfc",
     "notes": "Publisher indexed report; allegations of conflicts of interest remain attributed.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I172-004",
-    "event_date": "2023-02-20",
-    "publication_date": "2023-02-20",
-    "source": "UN Security Council",
-    "kind": "Presidential statement",
-    "title": "Statement by the President of the Security Council on Settlements (S/PRST/2023/1)",
-    "summary": "Council opposed unilateral actions impairing peace, criticized settlement expansion and condemned violence against civilians, including terrorism.",
-    "url": "https://mandates.un.org/mandate/S/PRST/2023/1?agenda_item=The+situation+in+the+Middle+East%2C+including+the+Palestinian+question.",
-    "notes": "Presidential statement, not a new numbered Security Council resolution. Official mandate registry text checked.",
-    "language": "English",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I172-005",
-    "event_date": "2023-02-20",
-    "publication_date": "2023-02-20",
-    "source": "UN Web TV",
-    "kind": "Meeting recording catalogue",
-    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9263rd meeting",
-    "summary": "Institutional audiovisual record of the meeting adopting the presidential statement.",
-    "url": "https://webtv.un.org/en/asset/k1z/k1zp2fq8cj",
-    "notes": "Production date listed; Arabic audio catalogue; 02:18:14; upload date and actual playback not verified.",
-    "language": "English",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I410-014",
-    "event_date": "2023-02-20",
-    "publication_date": "2023-02-20",
-    "source": "UNSCO",
-    "kind": "Official briefing",
-    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question [As Delivered by Special Coordinator Tor Wennesland]",
-    "summary": "Wennesland described worsening violence and urged measures beyond immediate de-escalation.",
-    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-2",
-    "notes": "Illustrating photograph is dated January 19, 2022, not this meeting.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -390,15 +351,41 @@
     "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
   },
   {
-    "id": "I410-015",
-    "event_date": "2023-02-21",
-    "publication_date": "2023-02-21",
-    "source": "Times of Israel",
-    "kind": "News article",
-    "title": "Knesset passes first reading of bill to give coalition control over choosing judges",
-    "summary": "First reading approved after an overnight debate; contemporaneous reports cite 63–47.",
-    "url": "https://www.timesofisrael.com/knesset-passes-first-reading-of-bill-to-give-coalition-control-over-choosing-judges/",
-    "notes": "First reading is not final enactment; local date differs from some Feb 20 reports.",
+    "id": "I172-004",
+    "event_date": "2023-02-20",
+    "publication_date": "2023-02-20",
+    "source": "UN Security Council",
+    "kind": "Presidential statement",
+    "title": "Statement by the President of the Security Council on Settlements (S/PRST/2023/1)",
+    "summary": "Council opposed unilateral actions impairing peace, criticized settlement expansion and condemned violence against civilians, including terrorism.",
+    "url": "https://mandates.un.org/mandate/S/PRST/2023/1?agenda_item=The+situation+in+the+Middle+East%2C+including+the+Palestinian+question.",
+    "notes": "Presidential statement, not a new numbered Security Council resolution. Official mandate registry text checked.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I172-005",
+    "event_date": "2023-02-20",
+    "publication_date": "2023-02-20",
+    "source": "UN Web TV",
+    "kind": "Meeting recording catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9263rd meeting",
+    "summary": "Institutional audiovisual record of the meeting adopting the presidential statement.",
+    "url": "https://webtv.un.org/en/asset/k1z/k1zp2fq8cj",
+    "notes": "Production date listed; Arabic audio catalogue; 02:18:14; upload date and actual playback not verified.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "I410-014",
+    "event_date": "2023-02-20",
+    "publication_date": "2023-02-20",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question [As Delivered by Special Coordinator Tor Wennesland]",
+    "summary": "Wennesland described worsening violence and urged measures beyond immediate de-escalation.",
+    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-2",
+    "notes": "Illustrating photograph is dated January 19, 2022, not this meeting.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -416,6 +403,19 @@
     "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
   },
   {
+    "id": "I410-015",
+    "event_date": "2023-02-21",
+    "publication_date": "2023-02-21",
+    "source": "Times of Israel",
+    "kind": "News article",
+    "title": "Knesset passes first reading of bill to give coalition control over choosing judges",
+    "summary": "First reading approved after an overnight debate; contemporaneous reports cite 63–47.",
+    "url": "https://www.timesofisrael.com/knesset-passes-first-reading-of-bill-to-give-coalition-control-over-choosing-judges/",
+    "notes": "First reading is not final enactment; local date differs from some Feb 20 reports.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I410-016",
     "event_date": "2023-02-23",
     "publication_date": "2023-02-23",
@@ -427,6 +427,32 @@
     "notes": "Party claims about responsibility and targeting not independently audited.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E648-014",
+    "event_date": "2023-02-26",
+    "publication_date": "2023-02-26",
+    "source": "Reuters (Khaleej Times syndication)",
+    "kind": "News article",
+    "title": "Israelis, Palestinians pledge to curb violence",
+    "summary": "Reuters described commitments made at the five-party Aqaba meeting.",
+    "url": "https://www.khaleejtimes.com/world/mena/israelis-palestinians-pledge-to-curb-violence",
+    "notes": "Syndicated report; promises not implementation.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
+  },
+  {
+    "id": "E650-008",
+    "event_date": "2023-02-26",
+    "publication_date": "2023-06-15",
+    "source": "CNN / WRAL",
+    "kind": "Retrospective investigation",
+    "title": "Israel’s military called the settler attack on this Palestinian town a ‘pogrom.’ Videos show soldiers did little to stop it",
+    "summary": "CNN investigated the February Huwara violence and military response, published in June.",
+    "url": "https://www.wral.com/archive/20910989/",
+    "notes": "WRAL publication June 15; KTVZ syndication June 14 local time. Direct CNN domain blocked. Video evidence not independently audited.",
+    "language": "English",
+    "status": "Indexed source text and date checked; underlying evidence not independently audited"
   },
   {
     "id": "I17-004",
@@ -507,32 +533,6 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E648-014",
-    "event_date": "2023-02-26",
-    "publication_date": "2023-02-26",
-    "source": "Reuters (Khaleej Times syndication)",
-    "kind": "News article",
-    "title": "Israelis, Palestinians pledge to curb violence",
-    "summary": "Reuters described commitments made at the five-party Aqaba meeting.",
-    "url": "https://www.khaleejtimes.com/world/mena/israelis-palestinians-pledge-to-curb-violence",
-    "notes": "Syndicated report; promises not implementation.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher or institutional text/catalogue checked; factual audit incomplete"
-  },
-  {
-    "id": "E650-008",
-    "event_date": "2023-02-26",
-    "publication_date": "2023-06-15",
-    "source": "CNN / WRAL",
-    "kind": "Retrospective investigation",
-    "title": "Israel’s military called the settler attack on this Palestinian town a ‘pogrom.’ Videos show soldiers did little to stop it",
-    "summary": "CNN investigated the February Huwara violence and military response, published in June.",
-    "url": "https://www.wral.com/archive/20910989/",
-    "notes": "WRAL publication June 15; KTVZ syndication June 14 local time. Direct CNN domain blocked. Video evidence not independently audited.",
-    "language": "English",
-    "status": "Indexed source text and date checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I410-018",
     "event_date": "2023-02-27",
     "publication_date": "2023-02-27",
@@ -585,6 +585,32 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E649-003",
+    "event_date": "2023-03-19",
+    "publication_date": "2023-03-19",
+    "source": "Egypt State Information Service / MENA",
+    "kind": "Official reporting",
+    "title": "Egypt hosts five-way meeting to reach cool off situation in Palestinian territories",
+    "summary": "Egypt described the five-party summit as a follow-up to Aqaba aimed at de-escalation.",
+    "url": "https://sis.gov.eg/en/media-center/news/egypt-hosts-five-way-meeting-to-reach-cool-off-situation-in-palestinian-territories/",
+    "notes": "Host government reporting; not the signed communiqué.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
+    "id": "E649-004",
+    "event_date": "2023-03-19",
+    "publication_date": "2023-03-19",
+    "source": "American Presidency Project / White House",
+    "kind": "Official statement reproduction",
+    "title": "Statement from NSC Spokesperson Adrienne Watson on Today’s Meeting in Sharm El Sheikh",
+    "summary": "The US welcomed the second five-party meeting and further talks ahead of overlapping religious holidays.",
+    "url": "https://www.presidency.ucsb.edu/documents/statement-from-nsc-spokesperson-adrienne-watson-todays-meeting-sharm-el-sheikh",
+    "notes": "Institutional reproduction of contemporary statement.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
     "id": "I17-009",
     "event_date": "2023-03-19",
     "publication_date": "2023-03-19",
@@ -635,32 +661,6 @@
     "notes": "Publication in India dated March 21; speech March 19; original Hebrew speech not independently aligned.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E649-003",
-    "event_date": "2023-03-19",
-    "publication_date": "2023-03-19",
-    "source": "Egypt State Information Service / MENA",
-    "kind": "Official reporting",
-    "title": "Egypt hosts five-way meeting to reach cool off situation in Palestinian territories",
-    "summary": "Egypt described the five-party summit as a follow-up to Aqaba aimed at de-escalation.",
-    "url": "https://sis.gov.eg/en/media-center/news/egypt-hosts-five-way-meeting-to-reach-cool-off-situation-in-palestinian-territories/",
-    "notes": "Host government reporting; not the signed communiqué.",
-    "language": "English",
-    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
-  },
-  {
-    "id": "E649-004",
-    "event_date": "2023-03-19",
-    "publication_date": "2023-03-19",
-    "source": "American Presidency Project / White House",
-    "kind": "Official statement reproduction",
-    "title": "Statement from NSC Spokesperson Adrienne Watson on Today’s Meeting in Sharm El Sheikh",
-    "summary": "The US welcomed the second five-party meeting and further talks ahead of overlapping religious holidays.",
-    "url": "https://www.presidency.ucsb.edu/documents/statement-from-nsc-spokesperson-adrienne-watson-todays-meeting-sharm-el-sheikh",
-    "notes": "Institutional reproduction of contemporary statement.",
-    "language": "English",
-    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
   {
     "id": "I411-002",
@@ -739,6 +739,19 @@
     "notes": "Announcement distinguished from actual removal; later reversal April 10.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E649-005",
+    "event_date": "2023-03-27",
+    "publication_date": "2023-03-27",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Netanyahu announces delay to Israel judicial overhaul plans amid huge protests",
+    "summary": "Netanyahu postponed remaining votes after mass protests and strikes, while defending the reforms.",
+    "url": "https://kioncentralcoast.com/news/national-world/cnn-europe-mideast-africa/2023/03/27/israel-judicial-overhaul-plans-delayed-amid-huge-protests-says-ben-gvirs-jewish-power-party/",
+    "notes": "CNN bylines Amir Tal and Rob Picheta; affiliate syndication, not original CNN domain. Same headline already in INSS excerpt; distinct full syndicated source.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
   {
     "id": "I17-011",
@@ -871,15 +884,15 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E649-005",
-    "event_date": "2023-03-27",
-    "publication_date": "2023-03-27",
-    "source": "CNN Newsource",
-    "kind": "News article",
-    "title": "Netanyahu announces delay to Israel judicial overhaul plans amid huge protests",
-    "summary": "Netanyahu postponed remaining votes after mass protests and strikes, while defending the reforms.",
-    "url": "https://kioncentralcoast.com/news/national-world/cnn-europe-mideast-africa/2023/03/27/israel-judicial-overhaul-plans-delayed-amid-huge-protests-says-ben-gvirs-jewish-power-party/",
-    "notes": "CNN bylines Amir Tal and Rob Picheta; affiliate syndication, not original CNN domain. Same headline already in INSS excerpt; distinct full syndicated source.",
+    "id": "E649-006",
+    "event_date": "2023-03-29",
+    "publication_date": "2023-03-30",
+    "source": "Israeli Government Press Office",
+    "kind": "Official remarks",
+    "title": "Prime Minister Benjamin Netanyahu Addresses the US State Dept. Summit for Democracy 2023",
+    "summary": "Netanyahu reaffirmed the US–Israel relationship at the virtual democracy summit.",
+    "url": "https://www.gov.il/en/pages/estatesummit",
+    "notes": "Speech March 29; publication March 30. English published remarks.",
     "language": "English",
     "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
@@ -895,19 +908,6 @@
     "notes": "Summary of statements, not judicial findings.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E649-006",
-    "event_date": "2023-03-29",
-    "publication_date": "2023-03-30",
-    "source": "Israeli Government Press Office",
-    "kind": "Official remarks",
-    "title": "Prime Minister Benjamin Netanyahu Addresses the US State Dept. Summit for Democracy 2023",
-    "summary": "Netanyahu reaffirmed the US–Israel relationship at the virtual democracy summit.",
-    "url": "https://www.gov.il/en/pages/estatesummit",
-    "notes": "Speech March 29; publication March 30. English published remarks.",
-    "language": "English",
-    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
   {
     "id": "I411-008",
@@ -947,6 +947,32 @@
     "notes": "Indexed document text checked; PDF open and screenshot failed; resolution not a court judgment.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E649-007",
+    "event_date": "2023-04-05",
+    "publication_date": "2023-04-05",
+    "source": "CNN Newsource",
+    "kind": "News article",
+    "title": "Israeli police storm al-Aqsa mosque for the second time on Wednesday",
+    "summary": "CNN reported renewed confrontations, police accounts and witness reports during overlapping holidays.",
+    "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2023/04/05/israeli-police-storm-al-aqsa-mosque-during-ramadan-prayers-sparking-rocket-fire-from-gaza/",
+    "notes": "ABC affiliate hosts CNN copy; not national ABC reporting. Video not independently authenticated.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
+  },
+  {
+    "id": "E649-008",
+    "event_date": "2023-04-05",
+    "publication_date": "2023-04-05",
+    "source": "Associated Press (ABC17 affiliate)",
+    "kind": "News article",
+    "title": "Violence erupts at Jerusalem holy site for a 2nd night",
+    "summary": "AP reported renewed confrontations and attributed conflicting descriptions to the Waqf and Israeli police.",
+    "url": "https://abc17news.com/news/ap-national-news/2023/04/05/violence-erupts-at-jerusalem-holy-site-for-a-2nd-night/",
+    "notes": "US publication date; local overnight chronology may cross midnight. Not national ABC.",
+    "language": "English",
+    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
   {
     "id": "I17-014",
@@ -999,32 +1025,6 @@
     "notes": "Attributed official assessment; exact conduct and individual responsibility not adjudicated.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "E649-007",
-    "event_date": "2023-04-05",
-    "publication_date": "2023-04-05",
-    "source": "CNN Newsource",
-    "kind": "News article",
-    "title": "Israeli police storm al-Aqsa mosque for the second time on Wednesday",
-    "summary": "CNN reported renewed confrontations, police accounts and witness reports during overlapping holidays.",
-    "url": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2023/04/05/israeli-police-storm-al-aqsa-mosque-during-ramadan-prayers-sparking-rocket-fire-from-gaza/",
-    "notes": "ABC affiliate hosts CNN copy; not national ABC reporting. Video not independently authenticated.",
-    "language": "English",
-    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
-  },
-  {
-    "id": "E649-008",
-    "event_date": "2023-04-05",
-    "publication_date": "2023-04-05",
-    "source": "Associated Press (ABC17 affiliate)",
-    "kind": "News article",
-    "title": "Violence erupts at Jerusalem holy site for a 2nd night",
-    "summary": "AP reported renewed confrontations and attributed conflicting descriptions to the Waqf and Israeli police.",
-    "url": "https://abc17news.com/news/ap-national-news/2023/04/05/violence-erupts-at-jerusalem-holy-site-for-a-2nd-night/",
-    "notes": "US publication date; local overnight chronology may cross midnight. Not national ABC.",
-    "language": "English",
-    "status": "Publisher or institutional text checked; underlying factual audit incomplete"
   },
   {
     "id": "E649-009",
@@ -1092,19 +1092,6 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I411-015",
-    "event_date": "2023-04-25",
-    "publication_date": "2023-04-25",
-    "source": "UN Security Council / UNSCO",
-    "kind": "Meeting and webcast catalogue",
-    "title": "Briefing by Special Coordinator Wennesland to the UN Security Council, Open Debate (S/PV.9309)",
-    "summary": "Security Council debated religious-site tensions and wider political and security issues.",
-    "url": "https://www.un.org/unispal/en/document/briefing-by-special-coordinator-wennesland-to-the-un-security-council-open-debate-s-pv-9309",
-    "notes": "Institutional record and two webcast parts catalogued; playback pending.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E649-010",
     "event_date": "2023-04-25",
     "publication_date": "2023-04-25",
@@ -1129,6 +1116,19 @@
     "notes": "Catalogue, not recording authentication; corresponding meeting 9309 per UN Web TV schedule.",
     "language": "English",
     "status": "Institutional catalogue checked; playback not checked"
+  },
+  {
+    "id": "I411-015",
+    "event_date": "2023-04-25",
+    "publication_date": "2023-04-25",
+    "source": "UN Security Council / UNSCO",
+    "kind": "Meeting and webcast catalogue",
+    "title": "Briefing by Special Coordinator Wennesland to the UN Security Council, Open Debate (S/PV.9309)",
+    "summary": "Security Council debated religious-site tensions and wider political and security issues.",
+    "url": "https://www.un.org/unispal/en/document/briefing-by-special-coordinator-wennesland-to-the-un-security-council-open-debate-s-pv-9309",
+    "notes": "Institutional record and two webcast parts catalogued; playback pending.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I411-016",
@@ -1248,6 +1248,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E650-002",
+    "event_date": "2023-05-13",
+    "publication_date": "2023-05-13",
+    "source": "Associated Press / VOA",
+    "kind": "News article",
+    "title": "Islamic Jihad Leader Says Cease-Fire Reached with Israel",
+    "summary": "AP reported an Egyptian-mediated ceasefire after five days of fighting.",
+    "url": "https://www.voanews.com/a/islamic-jihad-leader-says-cease-fire-reached-with-israel-/7092129.html",
+    "notes": "Contemporary preliminary reporting; compare OCHA May 15 reference date.",
+    "language": "English",
+    "status": "Indexed source text and date checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I17-016",
     "event_date": "2023-05-13",
     "publication_date": "2023-05-13",
@@ -1324,19 +1337,6 @@
     "notes": "Contemporary institutional account.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E650-002",
-    "event_date": "2023-05-13",
-    "publication_date": "2023-05-13",
-    "source": "Associated Press / VOA",
-    "kind": "News article",
-    "title": "Islamic Jihad Leader Says Cease-Fire Reached with Israel",
-    "summary": "AP reported an Egyptian-mediated ceasefire after five days of fighting.",
-    "url": "https://www.voanews.com/a/islamic-jihad-leader-says-cease-fire-reached-with-israel-/7092129.html",
-    "notes": "Contemporary preliminary reporting; compare OCHA May 15 reference date.",
-    "language": "English",
-    "status": "Indexed source text and date checked; underlying evidence not independently audited"
   },
   {
     "id": "I17-018",
@@ -1443,6 +1443,19 @@
     "status": "Indexed source text and date checked; underlying evidence not independently audited"
   },
   {
+    "id": "E650-004",
+    "event_date": "2023-05-18",
+    "publication_date": "2023-05-18",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "'Jerusalem is ours forever': Israeli cabinet member joins nationalist Flag March",
+    "summary": "NBC catalogue describes Ben-Gvir participating in the Jerusalem Day march.",
+    "url": "https://www.youtube.com/watch?v=Z9phmgSKWo8",
+    "notes": "Headline is an attributed translated remark, not an independently verified sovereignty claim. Playback unverified.",
+    "language": "English",
+    "status": "Indexed source text and date checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I412-008",
     "event_date": "2023-05-18",
     "publication_date": "2023-05-18",
@@ -1467,19 +1480,6 @@
     "notes": "Political claims do not establish sovereignty.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E650-004",
-    "event_date": "2023-05-18",
-    "publication_date": "2023-05-18",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "'Jerusalem is ours forever': Israeli cabinet member joins nationalist Flag March",
-    "summary": "NBC catalogue describes Ben-Gvir participating in the Jerusalem Day march.",
-    "url": "https://www.youtube.com/watch?v=Z9phmgSKWo8",
-    "notes": "Headline is an attributed translated remark, not an independently verified sovereignty claim. Playback unverified.",
-    "language": "English",
-    "status": "Indexed source text and date checked; underlying evidence not independently audited"
   },
   {
     "id": "I173-007",
@@ -1508,19 +1508,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I412-010",
-    "event_date": "2023-05-24",
-    "publication_date": "2023-05-24",
-    "source": "UNSCO",
-    "kind": "Official briefing",
-    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question [As delivered by Special Coordinator Tor Wennesland]",
-    "summary": "Wennesland reported the ceasefire holding and urged action on unilateral measures and PA financial challenges.",
-    "url": "https://unsco.unmissions.org/en/node/14287",
-    "notes": "Page photograph caption dates January 18, not May 24; not contemporary imagery.",
-    "language": "English (published text or catalogue)",
-    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E650-005",
     "event_date": "2023-05-24",
     "publication_date": "2023-05-24",
@@ -1532,6 +1519,19 @@
     "notes": "Verbatim record catalogue cross-check: https://digitallibrary.un.org/record/4012413?ln=en ; recording not played.",
     "language": "English",
     "status": "Indexed source text and date checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I412-010",
+    "event_date": "2023-05-24",
+    "publication_date": "2023-05-24",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question [As delivered by Special Coordinator Tor Wennesland]",
+    "summary": "Wennesland reported the ceasefire holding and urged action on unilateral measures and PA financial challenges.",
+    "url": "https://unsco.unmissions.org/en/node/14287",
+    "notes": "Page photograph caption dates January 18, not May 24; not contemporary imagery.",
+    "language": "English (published text or catalogue)",
+    "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I173-009",
@@ -1599,6 +1599,19 @@
     "status": "Indexed source text and date checked; underlying evidence not independently audited"
   },
   {
+    "id": "E650-009",
+    "event_date": "2023-06-18",
+    "publication_date": "2023-06-18",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Government decision",
+    "title": "הליכי התכנון והבנייה ביהודה ושומרון - תיקון החלטת ממשלה",
+    "summary": "Decision 657 amended settlement planning procedures and reassigned specified powers during the 37th government while an additional defense ministry minister serves.",
+    "url": "https://www.gov.il/he/pages/dec657-2023",
+    "notes": "Indexed Hebrew official text checked; direct open returned no readable lines. Not a declaration of sovereignty.",
+    "language": "Hebrew",
+    "status": "Indexed source text and date checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I173-011",
     "event_date": "2023-06-18",
     "publication_date": "2023-06-18",
@@ -1636,19 +1649,6 @@
     "notes": "Original cabinet decision not retrieved; attributed interpretation.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E650-009",
-    "event_date": "2023-06-18",
-    "publication_date": "2023-06-18",
-    "source": "Israeli Prime Minister’s Office",
-    "kind": "Government decision",
-    "title": "הליכי התכנון והבנייה ביהודה ושומרון - תיקון החלטת ממשלה",
-    "summary": "Decision 657 amended settlement planning procedures and reassigned specified powers during the 37th government while an additional defense ministry minister serves.",
-    "url": "https://www.gov.il/he/pages/dec657-2023",
-    "notes": "Indexed Hebrew official text checked; direct open returned no readable lines. Not a declaration of sovereignty.",
-    "language": "Hebrew",
-    "status": "Indexed source text and date checked; underlying evidence not independently audited"
   },
   {
     "id": "I412-013",
@@ -1690,19 +1690,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "I17-049",
-    "event_date": "2023-06-21",
-    "publication_date": "2023-06-22",
-    "source": "CNN",
-    "kind": "Original headline",
-    "title": "Palestinian villagers attacked in wake of Israeli settler killings, Palestinian official says",
-    "summary": "Reports attacks against Palestinian residents and property in Turmusayya, citing local and Palestinian officials.",
-    "url": "https://www.newswatchplus.ph/2023/06/22/palestinian-villagers-attacked-in-wake-of-israeli-settler-killings-palestinian-official-says/",
-    "notes": "Kareem Khadder, CNN; syndicated copy published June 22. Original CNN page not checked.",
-    "language": "English",
-    "status": "Indexed source excerpt checked"
-  },
-  {
     "id": "E650-010",
     "event_date": "2023-06-21",
     "publication_date": "2023-06-21",
@@ -1714,6 +1701,19 @@
     "notes": "Residents and officials attributed claims; no independent individual liability finding.",
     "language": "English",
     "status": "Indexed source text and date checked; underlying evidence not independently audited"
+  },
+  {
+    "id": "I17-049",
+    "event_date": "2023-06-21",
+    "publication_date": "2023-06-22",
+    "source": "CNN",
+    "kind": "Original headline",
+    "title": "Palestinian villagers attacked in wake of Israeli settler killings, Palestinian official says",
+    "summary": "Reports attacks against Palestinian residents and property in Turmusayya, citing local and Palestinian officials.",
+    "url": "https://www.newswatchplus.ph/2023/06/22/palestinian-villagers-attacked-in-wake-of-israeli-settler-killings-palestinian-official-says/",
+    "notes": "Kareem Khadder, CNN; syndicated copy published June 22. Original CNN page not checked.",
+    "language": "English",
+    "status": "Indexed source excerpt checked"
   },
   {
     "id": "I173-013",
@@ -1755,6 +1755,19 @@
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E650-011",
+    "event_date": "2023-06-27",
+    "publication_date": "2023-06-27",
+    "source": "United Nations",
+    "kind": "Press release",
+    "title": "Middle East Special Coordinator Says Choice Is Clear: “Continue Along Downward Spiral or Turn Towards Constructive Dialogue”",
+    "summary": "Security Council meeting 9361 addressed intensifying West Bank violence and settlement expansion.",
+    "url": "https://www.un.org/unispal/en/document/middle-east-special-coordinator-says-choice-is-clear-continue-along-downward-spiral-or-turn-towards-constructive-dialogue-press-release",
+    "notes": "Press release is not a verbatim transcript.",
+    "language": "English",
+    "status": "Indexed source text and date checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I173-015",
     "event_date": "2023-06-27",
     "publication_date": "2023-06-27",
@@ -1781,19 +1794,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E650-011",
-    "event_date": "2023-06-27",
-    "publication_date": "2023-06-27",
-    "source": "United Nations",
-    "kind": "Press release",
-    "title": "Middle East Special Coordinator Says Choice Is Clear: “Continue Along Downward Spiral or Turn Towards Constructive Dialogue”",
-    "summary": "Security Council meeting 9361 addressed intensifying West Bank violence and settlement expansion.",
-    "url": "https://www.un.org/unispal/en/document/middle-east-special-coordinator-says-choice-is-clear-continue-along-downward-spiral-or-turn-towards-constructive-dialogue-press-release",
-    "notes": "Press release is not a verbatim transcript.",
-    "language": "English",
-    "status": "Indexed source text and date checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I412-016",
     "event_date": "2023-06-30",
     "publication_date": "2023-07-14",
@@ -1805,6 +1805,19 @@
     "notes": "Date confirmed via UN archive index; full indexed text retrieved; direct opening failed. Period-end indexing.",
     "language": "English (published text or catalogue)",
     "status": "Publisher/institutional text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E651-001",
+    "event_date": "2023-07-03",
+    "publication_date": "2023-07-04",
+    "source": "Israeli Government Press Office",
+    "kind": "Official statement",
+    "title": "Prime Minister Benjamin Netanyahu's Remarks following a Joint Security Assessment on the Operation in Jenin",
+    "summary": "Netanyahu described the operation as a response to terrorism.",
+    "url": "https://www.gov.il/en/pages/epmjsa",
+    "notes": "Official English translation; event July 3, published July 4; stated military rationale, not an independent finding.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
     "id": "I17-023",
@@ -1831,19 +1844,6 @@
     "notes": "Anders Hagstrom and Yonat Friling; AP contributed. Exact publisher headline retained as source metadata.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "E651-001",
-    "event_date": "2023-07-03",
-    "publication_date": "2023-07-04",
-    "source": "Israeli Government Press Office",
-    "kind": "Official statement",
-    "title": "Prime Minister Benjamin Netanyahu's Remarks following a Joint Security Assessment on the Operation in Jenin",
-    "summary": "Netanyahu described the operation as a response to terrorism.",
-    "url": "https://www.gov.il/en/pages/epmjsa",
-    "notes": "Official English translation; event July 3, published July 4; stated military rationale, not an independent finding.",
-    "language": "English (published text or catalogue)",
-    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
     "id": "I17-025",
@@ -1885,6 +1885,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E651-002",
+    "event_date": "2023-07-05",
+    "publication_date": "2023-07-05",
+    "source": "United Nations Special Rapporteurs",
+    "kind": "Press release",
+    "title": "Israeli Air Strikes and Ground Operations in Jenin May Constitute War Crime - Special Rapporteurs’ Press Release",
+    "summary": "UN experts raised possible violations of international law and called for accountability.",
+    "url": "https://www.un.org/unispal/en/document/israeli-air-strikes-and-ground-operations-in-jenin-may-constitute-war-crime-special-rapporteurs-press-release",
+    "notes": "Mandate-holder assessment, not judicial finding. Their reported child fatality figure differs from OCHA’s; individual ages not audited.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I17-027",
     "event_date": "2023-07-05",
     "publication_date": "2023-07-05",
@@ -1909,19 +1922,6 @@
     "notes": "Jordana Miller; contemporary casualty figures retained in headline only.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "E651-002",
-    "event_date": "2023-07-05",
-    "publication_date": "2023-07-05",
-    "source": "United Nations Special Rapporteurs",
-    "kind": "Press release",
-    "title": "Israeli Air Strikes and Ground Operations in Jenin May Constitute War Crime - Special Rapporteurs’ Press Release",
-    "summary": "UN experts raised possible violations of international law and called for accountability.",
-    "url": "https://www.un.org/unispal/en/document/israeli-air-strikes-and-ground-operations-in-jenin-may-constitute-war-crime-special-rapporteurs-press-release",
-    "notes": "Mandate-holder assessment, not judicial finding. Their reported child fatality figure differs from OCHA’s; individual ages not audited.",
-    "language": "English (published text or catalogue)",
-    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
     "id": "I17-029",
@@ -1963,6 +1963,19 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E651-003",
+    "event_date": "2023-07-11",
+    "publication_date": "2023-07-11",
+    "source": "Knesset",
+    "kind": "Official legislative report",
+    "title": "Reasonableness standard bill approved in first reading",
+    "summary": "First reading approved 64–56.",
+    "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press11723t.aspx",
+    "notes": "Draft amendment numbering differs from enacted law.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
+  },
+  {
     "id": "I174-002",
     "event_date": "2023-07-11",
     "publication_date": "2023-07-11",
@@ -1976,16 +1989,16 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E651-003",
-    "event_date": "2023-07-11",
-    "publication_date": "2023-07-11",
+    "id": "E651-004",
+    "event_date": "2023-07-13",
+    "publication_date": "2023-07-13",
     "source": "Knesset",
-    "kind": "Official legislative report",
-    "title": "Reasonableness standard bill approved in first reading",
-    "summary": "First reading approved 64–56.",
-    "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press11723t.aspx",
-    "notes": "Draft amendment numbering differs from enacted law.",
-    "language": "English (published text or catalogue)",
+    "kind": "Official committee report",
+    "title": "משרד המשפטים על הנוסח המעודכן של הצעת חוק יסוד: השפיטה - עילת הסבירות: אין מדובר בריכוך, ולמעשה מדובר בהחרפה של הצעת החוק",
+    "summary": "Justice Ministry legal adviser argued that the revised draft strengthened rather than softened restrictions on judicial review.",
+    "url": "https://main.knesset.gov.il/News/PressReleases/pages/press13.07.23.aspx",
+    "notes": "Hebrew institutional account of remarks, not full verbatim proceedings.",
+    "language": "Hebrew",
     "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
@@ -2002,16 +2015,16 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E651-004",
-    "event_date": "2023-07-13",
-    "publication_date": "2023-07-13",
+    "id": "E651-005",
+    "event_date": "2023-07-19",
+    "publication_date": "2023-07-20",
     "source": "Knesset",
     "kind": "Official committee report",
-    "title": "משרד המשפטים על הנוסח המעודכן של הצעת חוק יסוד: השפיטה - עילת הסבירות: אין מדובר בריכוך, ולמעשה מדובר בהחרפה של הצעת החוק",
-    "summary": "Justice Ministry legal adviser argued that the revised draft strengthened rather than softened restrictions on judicial review.",
-    "url": "https://main.knesset.gov.il/News/PressReleases/pages/press13.07.23.aspx",
-    "notes": "Hebrew institutional account of remarks, not full verbatim proceedings.",
-    "language": "Hebrew",
+    "title": "Constitution Committee approves reasonableness standard bill for second and third readings",
+    "summary": "Committee approved the bill 9–7 late Wednesday.",
+    "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press20723w.aspx",
+    "notes": "Vote July 19, press release July 20; draft number differs from enacted amendment.",
+    "language": "English (published text or catalogue)",
     "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
@@ -2054,15 +2067,15 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E651-005",
-    "event_date": "2023-07-19",
-    "publication_date": "2023-07-20",
-    "source": "Knesset",
-    "kind": "Official committee report",
-    "title": "Constitution Committee approves reasonableness standard bill for second and third readings",
-    "summary": "Committee approved the bill 9–7 late Wednesday.",
-    "url": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press20723w.aspx",
-    "notes": "Vote July 19, press release July 20; draft number differs from enacted amendment.",
+    "id": "E651-006",
+    "event_date": "2023-07-24",
+    "publication_date": "2023-07-24",
+    "source": "CNN",
+    "kind": "Video catalogue",
+    "title": "Israel passes law stripping Supreme Court of power",
+    "summary": "CNN catalogue describes passage of the first component of the judicial overhaul.",
+    "url": "https://www.youtube.com/watch?v=NL7j5tdLpRE",
+    "notes": "Headline broader than the specific enacted restriction on reasonableness review. Playback and duration not verified.",
     "language": "English (published text or catalogue)",
     "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
@@ -2158,19 +2171,6 @@
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E651-006",
-    "event_date": "2023-07-24",
-    "publication_date": "2023-07-24",
-    "source": "CNN",
-    "kind": "Video catalogue",
-    "title": "Israel passes law stripping Supreme Court of power",
-    "summary": "CNN catalogue describes passage of the first component of the judicial overhaul.",
-    "url": "https://www.youtube.com/watch?v=NL7j5tdLpRE",
-    "notes": "Headline broader than the specific enacted restriction on reasonableness review. Playback and duration not verified.",
-    "language": "English (published text or catalogue)",
-    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
-  },
-  {
     "id": "I174-006",
     "event_date": "2023-07-25",
     "publication_date": "2023-07-25",
@@ -2180,19 +2180,6 @@
     "summary": "Fox reported Netanyahu offered further negotiations on the reform package.",
     "url": "https://www.foxnews.com/world/netanyahu-offers-negotiate-judicial-reforms-through-november-issues-call-peace-mutual-respect",
     "notes": "Speech occurred July 24 evening per article; record indexed by publication date; proposal not enacted agreement.",
-    "language": "English",
-    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "I174-007",
-    "event_date": "2023-07-26",
-    "publication_date": "2023-07-26",
-    "source": "OCHA",
-    "kind": "Humanitarian assessment",
-    "title": "Humanitarian activities implemented following the Israeli forces’ operation in Jenin",
-    "summary": "OCHA described ongoing humanitarian needs and assistance following the July operation.",
-    "url": "https://www.ochaopt.org/content/humanitarian-activities-implemented-following-israeli-forces-operation-jenin",
-    "notes": "Retrospective July 26 assessment of July 3–4 events; index by publication date.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
@@ -2210,6 +2197,19 @@
     "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
+    "id": "I174-007",
+    "event_date": "2023-07-26",
+    "publication_date": "2023-07-26",
+    "source": "OCHA",
+    "kind": "Humanitarian assessment",
+    "title": "Humanitarian activities implemented following the Israeli forces’ operation in Jenin",
+    "summary": "OCHA described ongoing humanitarian needs and assistance following the July operation.",
+    "url": "https://www.ochaopt.org/content/humanitarian-activities-implemented-following-israeli-forces-operation-jenin",
+    "notes": "Retrospective July 26 assessment of July 3–4 events; index by publication date.",
+    "language": "English",
+    "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
     "id": "I413-009",
     "event_date": "2023-07-27",
     "publication_date": "2023-07-27",
@@ -2221,6 +2221,19 @@
     "notes": "Indexed official extract; direct page open failed.",
     "language": "English (published text or catalogue)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E651-008",
+    "event_date": "2023-07-30",
+    "publication_date": "2023-07-30",
+    "source": "WAFA",
+    "kind": "News article",
+    "title": "President Abbas calls for forming committee to complete dialogue of heads of Palestinian factions",
+    "summary": "Abbas proposed a follow-up committee after the El Alamein factions meeting.",
+    "url": "https://english.wafa.ps/Pages/Details/136985",
+    "notes": "Official Palestinian news agency reporting; committee proposal does not demonstrate completed reconciliation.",
+    "language": "English (published text or catalogue)",
+    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
     "id": "I413-010",
@@ -2260,19 +2273,6 @@
     "notes": "AP contributed; corroboration not wholly independent. Event and publication dates differ.",
     "language": "English (published text or catalogue)",
     "status": "Source text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E651-008",
-    "event_date": "2023-07-30",
-    "publication_date": "2023-07-30",
-    "source": "WAFA",
-    "kind": "News article",
-    "title": "President Abbas calls for forming committee to complete dialogue of heads of Palestinian factions",
-    "summary": "Abbas proposed a follow-up committee after the El Alamein factions meeting.",
-    "url": "https://english.wafa.ps/Pages/Details/136985",
-    "notes": "Official Palestinian news agency reporting; committee proposal does not demonstrate completed reconciliation.",
-    "language": "English (published text or catalogue)",
-    "status": "Source text or catalogue and dates checked; underlying evidence not independently audited"
   },
   {
     "id": "I17-032",
@@ -2470,19 +2470,6 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I414-001",
-    "event_date": "2023-09-12",
-    "publication_date": "2023-09-11",
-    "source": "Reuters",
-    "kind": "News article",
-    "title": "Israel's Supreme Court hears arguments in showdown over judicial curbs",
-    "summary": "The court heard petitions challenging the July reasonableness amendment.",
-    "url": "https://www.investing.com/news/world-news/israel-supreme-court-set-for-historic-judicial-overhaul-session-3172059",
-    "notes": "Initial wire publication September 11; updated September 12. Hearing is not judgment.",
-    "language": "English published text or catalogue",
-    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E652-002",
     "event_date": "2023-09-12",
     "publication_date": "2023-09-11",
@@ -2507,6 +2494,19 @@
     "notes": "Hearing, not ruling; original submissions outstanding.",
     "language": "English (publisher text or translation)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I414-001",
+    "event_date": "2023-09-12",
+    "publication_date": "2023-09-11",
+    "source": "Reuters",
+    "kind": "News article",
+    "title": "Israel's Supreme Court hears arguments in showdown over judicial curbs",
+    "summary": "The court heard petitions challenging the July reasonableness amendment.",
+    "url": "https://www.investing.com/news/world-news/israel-supreme-court-set-for-historic-judicial-overhaul-session-3172059",
+    "notes": "Initial wire publication September 11; updated September 12. Hearing is not judgment.",
+    "language": "English published text or catalogue",
+    "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I414-002",
@@ -2546,6 +2546,45 @@
     "notes": "Syndicated AP report; original wire snapshot not checked.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "E652-004",
+    "event_date": "2023-09-20",
+    "publication_date": "2023-09-20",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Biden, Netanyahu meet amid US-Israeli tensions",
+    "summary": "Biden and Netanyahu met in New York and discussed democratic checks and balances alongside bilateral ties.",
+    "url": "https://abcnews.com/Politics/biden-netanyahu-meet-amid-us-israeli-tensions/story?id=103342387",
+    "notes": "Original US national ABC publisher; first meeting since Netanyahu returned to office.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E652-005",
+    "event_date": "2023-09-20",
+    "publication_date": "2023-09-20",
+    "source": "Israeli Prime Minister’s Office",
+    "kind": "Official statement",
+    "title": "PM Netanyahu Meets with US President Joe Biden",
+    "summary": "Netanyahu’s opening remarks emphasized regional integration and potential peace with Saudi Arabia.",
+    "url": "https://www.gov.il/en/pages/event-meet200923",
+    "notes": "Opening remarks, not a bilateral agreement or full private meeting transcript.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E652-006",
+    "event_date": "2023-09-20",
+    "publication_date": "2023-09-20",
+    "source": "Fox News",
+    "kind": "Video catalogue",
+    "title": "Mohammed bin Salman: We aren't proud of all of our laws in Saudi Arabia",
+    "summary": "Bret Baier interviews Saudi crown prince about US and Israeli relations.",
+    "url": "https://www.foxnews.com/video/6337519179112",
+    "notes": "Pre-taped; broadcast/catalogue date September 20; 33:23 catalogue duration. Full playback not checked.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I17-036",
@@ -2600,45 +2639,6 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E652-004",
-    "event_date": "2023-09-20",
-    "publication_date": "2023-09-20",
-    "source": "ABC News",
-    "kind": "News article",
-    "title": "Biden, Netanyahu meet amid US-Israeli tensions",
-    "summary": "Biden and Netanyahu met in New York and discussed democratic checks and balances alongside bilateral ties.",
-    "url": "https://abcnews.com/Politics/biden-netanyahu-meet-amid-us-israeli-tensions/story?id=103342387",
-    "notes": "Original US national ABC publisher; first meeting since Netanyahu returned to office.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E652-005",
-    "event_date": "2023-09-20",
-    "publication_date": "2023-09-20",
-    "source": "Israeli Prime Minister’s Office",
-    "kind": "Official statement",
-    "title": "PM Netanyahu Meets with US President Joe Biden",
-    "summary": "Netanyahu’s opening remarks emphasized regional integration and potential peace with Saudi Arabia.",
-    "url": "https://www.gov.il/en/pages/event-meet200923",
-    "notes": "Opening remarks, not a bilateral agreement or full private meeting transcript.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E652-006",
-    "event_date": "2023-09-20",
-    "publication_date": "2023-09-20",
-    "source": "Fox News",
-    "kind": "Video catalogue",
-    "title": "Mohammed bin Salman: We aren't proud of all of our laws in Saudi Arabia",
-    "summary": "Bret Baier interviews Saudi crown prince about US and Israeli relations.",
-    "url": "https://www.foxnews.com/video/6337519179112",
-    "notes": "Pre-taped; broadcast/catalogue date September 20; 33:23 catalogue duration. Full playback not checked.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I17-039",
     "event_date": "2023-09-21",
     "publication_date": "2023-09-21",
@@ -2676,6 +2676,32 @@
     "notes": "Attributed political position; English UN summary of Arabic speech; original speech alignment outstanding.",
     "language": "English",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E652-007",
+    "event_date": "2023-09-22",
+    "publication_date": "2023-09-22",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Netanyahu condemns Iran in speech, hopes for peace with Saudi Arabia on day 4 of the UN General Assembly",
+    "summary": "Fox reports Netanyahu’s UN address and expectations for Saudi normalization.",
+    "url": "https://www.foxnews.com/world/united-nations-general-assembly-meets-fourth-day-discuss-middle-east-climate-change",
+    "notes": "Original publisher article; predictions are not signed commitments.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E652-008",
+    "event_date": "2023-09-22",
+    "publication_date": "2023-09-22",
+    "source": "The Times of Israel",
+    "kind": "Liveblog",
+    "title": "Netanyahu brandishes map of Israel that includes West Bank and Gaza at UN speech",
+    "summary": "Contemporary reporting identifies a political map omitting separate West Bank and Gaza boundaries.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-brandishes-map-of-israel-that-includes-west-bank-and-gaza-at-un-speech/",
+    "notes": "AP photograph credited in article; original map artwork not obtained.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I17-040",
@@ -2782,32 +2808,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E652-007",
-    "event_date": "2023-09-22",
-    "publication_date": "2023-09-22",
-    "source": "Fox News",
-    "kind": "News article",
-    "title": "Netanyahu condemns Iran in speech, hopes for peace with Saudi Arabia on day 4 of the UN General Assembly",
-    "summary": "Fox reports Netanyahu’s UN address and expectations for Saudi normalization.",
-    "url": "https://www.foxnews.com/world/united-nations-general-assembly-meets-fourth-day-discuss-middle-east-climate-change",
-    "notes": "Original publisher article; predictions are not signed commitments.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E652-008",
-    "event_date": "2023-09-22",
-    "publication_date": "2023-09-22",
-    "source": "The Times of Israel",
-    "kind": "Liveblog",
-    "title": "Netanyahu brandishes map of Israel that includes West Bank and Gaza at UN speech",
-    "summary": "Contemporary reporting identifies a political map omitting separate West Bank and Gaza boundaries.",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-brandishes-map-of-israel-that-includes-west-bank-and-gaza-at-un-speech/",
-    "notes": "AP photograph credited in article; original map artwork not obtained.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E652-009",
     "event_date": "2023-09-26",
     "publication_date": "2023-09-26",
@@ -2873,6 +2873,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E652-014",
+    "event_date": "2023-09-28",
+    "publication_date": "2023-09-28",
+    "source": "Associated Press",
+    "kind": "News article",
+    "title": "Israel reopens the main Gaza crossing for Palestinian laborers after days of rising tensions",
+    "summary": "Erez reopened to Palestinian workers after closure and mediation.",
+    "url": "https://apnews.com/article/8d1d3cd570f27e6470f23daef4337216",
+    "notes": "Earlier AP/NY1 syndication exists; original AP version distinct URL, source lineage linked, not independent evidence.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I17-044",
     "event_date": "2023-09-28",
     "publication_date": "2023-09-28",
@@ -2897,19 +2910,6 @@
     "notes": "Qatar’s role is attributed to its own statement; no formal agreement text collected.",
     "language": "English",
     "status": "Indexed source excerpt checked"
-  },
-  {
-    "id": "E652-014",
-    "event_date": "2023-09-28",
-    "publication_date": "2023-09-28",
-    "source": "Associated Press",
-    "kind": "News article",
-    "title": "Israel reopens the main Gaza crossing for Palestinian laborers after days of rising tensions",
-    "summary": "Erez reopened to Palestinian workers after closure and mediation.",
-    "url": "https://apnews.com/article/8d1d3cd570f27e6470f23daef4337216",
-    "notes": "Earlier AP/NY1 syndication exists; original AP version distinct URL, source lineage linked, not independent evidence.",
-    "language": "English (publisher text or translation)",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "E652-015",
@@ -2947,6 +2947,32 @@
     "summary": "Palestinian presidency spokesperson condemned recent violence and called for action through international forums.",
     "url": "https://english.wafa.ps/Pages/Details/137941",
     "notes": "Political attribution, not proof of responsibility or foreknowledge of October 7.",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-07",
+    "publication_date": "2023-10-07",
+    "source": "United Nations",
+    "kind": "Official statement",
+    "title": "Statement attributable to the Spokesperson for the Secretary-General - regarding the situation in the Middle East",
+    "summary": "Condemned Hamas attacks, called for release of abducted persons and protection of civilians.",
+    "url": "https://www.un.org/sg/en/content/sg/statements/2023-10-07/statement-attributable-the-spokesperson-for-the-secretary-general-regarding-the-situation-the-middle-east",
+    "notes": "Statement text, not independent investigation.",
+    "id": "E653-001",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-07",
+    "publication_date": "2023-10-07",
+    "source": "American Presidency Project",
+    "kind": "Presidential transcript",
+    "title": "Remarks on the Hamas Attacks Against Israel",
+    "summary": "Biden promised support for Israel and condemned attacks on civilians.",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-hamas-attacks-against-israel-0",
+    "notes": "Transcript archive; distinguish October 7 remarks from October 10 speech.",
+    "id": "E653-002",
     "language": "English (publisher text or translation)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
@@ -3029,6 +3055,19 @@
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
   },
   {
+    "event_date": "2023-10-08",
+    "publication_date": "2023-10-08",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Full Blinken: Israel will look at whether attack was 'an intelligence failure'",
+    "summary": "Meet the Press interview on US response and intelligence questions.",
+    "url": "https://www.youtube.com/watch?v=NHzSIO34Sr4",
+    "notes": "Verified broadcaster channel; full playback and duration not checked.",
+    "id": "E653-003",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-005",
     "event_date": "2023-10-08",
     "publication_date": "2023-10-08",
@@ -3068,6 +3107,19 @@
     "status": "Rush transcript excerpt checked; playback and complete transcript pending"
   },
   {
+    "event_date": "2023-10-09",
+    "publication_date": "2023-10-09",
+    "source": "United Nations",
+    "kind": "Official transcript",
+    "title": "UN Secretary-General on the Situation in the Middle East - Press Conference",
+    "summary": "Condemned attacks and hostage-taking, recognized Palestinian grievances and Israeli security concerns, called for humanitarian access and adherence to international humanitarian law.",
+    "url": "https://www.un.org/unispal/en/document/un-secretary-general-on-the-situation-in-the-middle-east-press-conference",
+    "notes": "Early figures were provisional; no final casualty assessment.",
+    "id": "E653-004",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I414-006",
     "event_date": "2023-10-09",
     "publication_date": "2023-10-09",
@@ -3079,6 +3131,71 @@
     "notes": "Contemporary reporting; distinguish announced restrictions from implementation.",
     "language": "English published text or catalogue",
     "status": "Indexed source text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-10",
+    "publication_date": "2023-10-10",
+    "source": "CNN",
+    "kind": "Syndicated news article",
+    "title": "Biden confirms US citizens are among Hamas hostages in sharp condemnation of attacks on Israel",
+    "summary": "CNN reported Biden’s speech and confirmation that US citizens were among hostages.",
+    "url": "https://krdo.com/news/2023/10/10/biden-did-not-urge-restraint-in-gaza-in-call-with-netanyahu/",
+    "notes": "CNN Newssource attribution on KRDO; direct CNN domain not retrieved.",
+    "id": "E653-005",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-10",
+    "publication_date": "2023-10-10",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Biden shuns calls to de-escalate, vows US 'has Israel’s back' as it prepares for ground war with Hamas",
+    "summary": "Fox characterized Biden’s address as not calling for de-escalation; the official transcript also emphasizes rule of law.",
+    "url": "https://www.foxnews.com/politics/biden-shuns-calls-de-escalate-vows-us-israel-back-prepares-ground-war-hamas",
+    "notes": "Headline framing is distinct from full speech; public remarks do not prove private diplomacy.",
+    "id": "E653-006",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-10",
+    "publication_date": "2023-10-11",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Biden urges Israeli PM Netanyahu to minimize civilian casualties amid war against Hamas terrorists",
+    "summary": "Fox reported an October 10 private call, citing NBC reporting and administration officials.",
+    "url": "https://www.foxnews.com/world/biden-urges-israeli-pm-netanyahu-minimize-civilian-casualties-amid-war-against-hamas-terrorists",
+    "notes": "Attributed report of private conversation, not independently authenticated transcript.",
+    "id": "E653-007",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-10",
+    "publication_date": "2023-10-10",
+    "source": "ICRC",
+    "kind": "Official statement",
+    "title": "Israel and the Occupied Territories: Targeting civilians leads to further spirals of violence and hatred",
+    "summary": "Called for compliance with humanitarian law and restraint to avert humanitarian disaster.",
+    "url": "https://www.icrc.org/en/document/israel-and-occupied-territories-targeting-civilians-leads-further-spirals-violence-and-hatred",
+    "notes": "Institutional humanitarian assessment.",
+    "id": "E653-008",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-10",
+    "publication_date": "2023-10-12",
+    "source": "UNITAR-UNOSAT",
+    "kind": "Satellite assessment",
+    "title": "Gaza Governorate, Gaza Strip — damage assessment V1",
+    "summary": "Identified 741 structures with visible damage within 74 square km from October 10 imagery compared with May 10.",
+    "url": "https://www.ochaopt.org/sites/default/files/OCHA-oPt_Gaza-Governorate.pdf",
+    "notes": "Original PDF visually inspected. Partial cloud cover; preliminary, no field validation.",
+    "id": "E653-014",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I175-002",
@@ -3107,6 +3224,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "event_date": "2023-10-11",
+    "publication_date": "2023-10-11",
+    "source": "United Nations",
+    "kind": "Official transcript",
+    "title": "UN Secretary-General's remarks to the press on the situation in the Middle East",
+    "summary": "Called for release of hostages, protection of civilians and essential supplies; reported around 220,000 people sheltering in UNRWA facilities.",
+    "url": "https://www.un.org/unispal/document/un-secretary-generals-remarks-to-the-press-on-the-situation-in-the-middle-east/",
+    "notes": "Reported shelter count, not total displaced.",
+    "id": "E653-009",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-11",
+    "publication_date": "2023-10-11",
+    "source": "UN OCHA",
+    "kind": "Situation report",
+    "title": "Hostilities in the Gaza Strip and Israel | Flash Update #5",
+    "summary": "Reported cessation of electricity generation at Gaza’s sole power plant after fuel depletion.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-5",
+    "notes": "Snapshot; needs and other data have different cutoffs.",
+    "id": "E653-010",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I18-009",
     "event_date": "2023-10-11",
     "publication_date": "2023-10-11",
@@ -3118,6 +3261,58 @@
     "notes": "Australian broadcaster, not US ABC News. Page shows October 11 posting and October 12 update.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "event_date": "2023-10-12",
+    "publication_date": "2023-10-12",
+    "source": "ABC News",
+    "kind": "News article",
+    "title": "Blinken describes images of Hamas attack victims, pledges US support on trip to Israel",
+    "summary": "Reported Blinken’s visit and descriptions of evidence shown privately to him.",
+    "url": "https://abcnews.com/amp/International/blinken-meets-hamas-attack-survivors-pledges-us-support/story?id=103925374",
+    "notes": "Attributed description of images, not independent authentication of each image.",
+    "id": "E653-011",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-12",
+    "publication_date": "2023-10-12",
+    "source": "US Department of State",
+    "kind": "Official transcript",
+    "title": "Secretary Antony J. Blinken At a Press Availability",
+    "summary": "Blinken described US support and meetings with relatives of American victims and hostages.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-at-a-press-availability-39/",
+    "notes": "Official transcript; oral alignment pending.",
+    "id": "E653-012",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-12",
+    "publication_date": "2023-10-12",
+    "source": "UN OCHA",
+    "kind": "Humanitarian appeal",
+    "title": "Hostilities in the Gaza and Israel | Flash Appeal",
+    "summary": "Requested about $294 million for assistance to 1.26 million people over three months.",
+    "url": "https://www.ochaopt.org/content/hostilities-gaza-and-israel-flash-appeal",
+    "notes": "Funding requested, not delivered; PDF page screenshot failed, publisher text checked.",
+    "id": "E653-013",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "event_date": "2023-10-12",
+    "publication_date": "2023-10-12",
+    "source": "UN independent experts",
+    "kind": "Official statement",
+    "title": "Israel/occupied Palestinian territory: UN experts deplore attacks on civilians, call for truce and urge international community to address root causes of violence",
+    "summary": "Condemned deliberate attacks on Israeli civilians and indiscriminate attacks on Palestinian civilians; called for accountability.",
+    "url": "https://www.un.org/unispal/en/document/un-experts-statement-gaza-israel-12oct2023",
+    "notes": "Special procedures experts’ statement; not a court judgment.",
+    "id": "E653-015",
+    "language": "English (publisher text or translation)",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I175-003",
