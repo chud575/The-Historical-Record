@@ -1,0 +1,83 @@
+{
+  "edition": "6.50",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-663",
+      "title": "Gaza Escalation – May 2023 Dashboard",
+      "period": "2023-05-09 to 2023-05-13",
+      "created": "Updated 2023-05-16",
+      "source": "Shelter Cluster Palestine / UNISPAL; ECOI PDF mirror",
+      "url": "https://www.un.org/unispal/document/gaza-escalation-dashboard-09-13-may-2023-shelter-cluster-infographic/",
+      "classification": "Contemporary thematic humanitarian infographic; extracted PDF data checked, screenshot failed",
+      "summary": "Five regional categories; 2,943 housing units damaged or destroyed, 1,132 internally displaced people; preliminary estimates, not final counts.",
+      "uncertainty": "PDF mirror https://www.ecoi.net/en/file/local/2092045/Gaza%20escalation%20May%202023%20dashboard-%20SC.pdf#page=1 ; original UN PDF inaccessible and mirror screenshot failed. Not a sovereign boundary or cadastral map; GIS and methodology unverified.",
+      "rights": "Link only; reproduction rights unverified"
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1053",
+      "title": "Tor Wennesland — de-escalation",
+      "date": "2023-05-24",
+      "source": "UNSCO",
+      "url": "https://unsco.unmissions.org/en/node/14287",
+      "classification": "Indexed official English transcript marked as delivered; full recording alignment pending",
+      "quote": "There is no time to spare",
+      "language": "English",
+      "summary": "Warning about urgent humanitarian financing and political action, not a prediction of specific later events.",
+      "uncertainty": "Corroborated by UN News https://un.dk/no-time-to-spare-israel-palestine-ceasefire-holds-but-hunger-tensions-mount/ ; direct transcript open failed."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1054",
+      "title": "Israeli cabinet decision 657 — reassignment of powers",
+      "date": "2023-06-18",
+      "source": "Israeli Prime Minister’s Office",
+      "url": "https://www.gov.il/he/pages/dec657-2023",
+      "classification": "Indexed original Hebrew government decision; written text, not oral speech",
+      "quote": "משר הביטחון לשר הנוסף במשרד הביטחון",
+      "language": "Hebrew; English translation: from the minister of defense to the additional minister in the Ministry of Defense",
+      "summary": "Excerpt from clause 2; limited to specified powers under decision 150 during the 37th government and while the additional minister serves.",
+      "uncertainty": "Direct page open returned no readable text; underlying signed secretariat version not obtained."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-972",
+      "title": "Briefing by Special Coordinator Wennesland to the UN Security Council (S/PV.9328)",
+      "date": "2023-05-24",
+      "publication_date": "2023-05-24 (catalogue)",
+      "source": "United Nations Security Council / UNISPAL",
+      "url": "https://www.un.org/unispal/en/document/briefing-by-special-coordinator-wennesland-to-the-un-security-council-s-pv-9328",
+      "classification": "Institutional webcast catalogue with companion verbatim record",
+      "summary": "Briefing by Tor Wennesland and Gisha executive director Tania Hary.",
+      "language": "Original and interpretation tracks not verified",
+      "duration": "Unverified",
+      "uncertainty": "Full playback, upload timestamp, duration, transcript alignment pending. Record catalogue https://digitallibrary.un.org/record/4012413?ln=en .",
+      "rights": "Link only; reproduction rights unverified"
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1432",
+      "title": "May Gaza escalation — military objectives versus civilian protection",
+      "date": "2023-06-13",
+      "classification": "Comparative legal evidence; not a judicial determination",
+      "url": "https://www.amnesty.org/en/documents/mde15/6848/2023/en/",
+      "summary": "Israeli authorities asserted military objectives; Amnesty documented possible violations by Israeli forces and Palestinian armed groups. The existence of a military objective does not independently establish proportionality or sufficient precautions; indiscriminate attacks on civilians are unlawful regardless of perpetrator.",
+      "support": "https://www.ochaopt.org/content/flash-update-5-15-may-2023",
+      "counterevidence": "https://unsco.unmissions.org/en/node/14287",
+      "uncertainty": "Target-specific evidence, operational records and complete legal case files not independently audited. Preliminary OCHA classifications may change."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1433",
+      "title": "June settlement planning decision — administrative authority versus sovereignty",
+      "date": "2023-06-18",
+      "classification": "Comparative administrative and international legal assessment",
+      "url": "https://www.gov.il/he/pages/dec657-2023",
+      "summary": "Decision 657 amended prior procedures and moved specified powers to the additional minister in the Defense Ministry for the stated period. UN officials warned accelerated planning would undermine a two-state solution. Administrative authority does not itself settle sovereign title or individual ownership; claims of de facto annexation require examination of practice as well as text.",
+      "support": "https://www.gov.il/en/pages/the-israeli-palestinian-interim-agreement-annex-iii",
+      "counterevidence": "https://www.un.org/unispal/wp-content/uploads/2023/06/UNSCOSTATE_190523.pdf",
+      "uncertainty": "Original signed decision, prior decision 150, planning files, implementation and legal analysis pending."
+    }
+  ]
+}
