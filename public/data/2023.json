@@ -5785,6 +5785,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "E658-001",
+    "event_date": "2023-12-01",
+    "publication_date": "2023-12-01",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Fighting resumes in Gaza after cease-fire ends",
+    "summary": "NBC Nightly News report on resumed fighting after the temporary truce.",
+    "url": "https://www.youtube.com/watch?v=67N-rq-lqCc",
+    "notes": "Verified channel and publication date; catalogue only.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E658-002",
+    "event_date": "2023-12-01",
+    "publication_date": "2023-12-01",
+    "source": "ABC News",
+    "kind": "Live-blog entry",
+    "title": "Blinken swiftly departs Israel as war with Hamas resumes",
+    "summary": "ABC reported Blinken’s departure and unresolved negotiations; competing claims about remaining hostages were attributed to the parties.",
+    "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas/?entryId=105301584&id=105171244",
+    "notes": "Entry date verified, not last-updated date of parent blog.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I20-007",
     "event_date": "2023-12-02",
     "publication_date": "2023-12-02",
@@ -5980,6 +6006,58 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "E658-003",
+    "event_date": "2023-12-08",
+    "publication_date": "2023-12-08",
+    "source": "United Nations",
+    "kind": "Official speech",
+    "title": "Secretary-General’s remarks to the Security Council - on the situation in the Middle East, including the Palestinian Question",
+    "summary": "Guterres described a risk of humanitarian collapse after invoking Article 99 and urged a ceasefire and civilian protection.",
+    "url": "https://www.un.org/sg/en/content/sg/statements/2023-12-08/secretary-generals-remarks-the-security-council-the-situation-the-middle-east-including-the-palestinian-question-bilingual-delivered-scroll-down-for-all-english",
+    "notes": "Bilingual as-delivered text and all-English version; no audio alignment.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E658-004",
+    "event_date": "2023-12-08",
+    "publication_date": "2023-12-08",
+    "source": "United Nations",
+    "kind": "Draft resolution",
+    "title": "Immediate humanitarian ceasefire, release of hostages - Security Council Draft Resolution (S/2023/970) - Vetoed",
+    "summary": "Draft demanded a humanitarian ceasefire, hostage release, civilian protection and aid access; US veto prevented adoption.",
+    "url": "https://www.un.org/unispal/en/document/sc-fails-to-adopt-resolution-of-demanding-immediate-humanitarian-ceasefire-in-gaza-sc-draft-resolution-s-2023-970-dec8-2023",
+    "notes": "Written draft, not an adopted Council resolution.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E658-005",
+    "event_date": "2023-12-08",
+    "publication_date": "2023-12-08",
+    "source": "United Nations",
+    "kind": "Meeting record catalogue",
+    "title": "Security Council, 78th year : 9499th meeting, Friday, 8 December 2023, New York",
+    "summary": "Official meeting record S/PV.9499; vote 13 in favour, US against, UK abstaining.",
+    "url": "https://digitallibrary.un.org/record/4029885",
+    "notes": "Catalogue corroborated by UNISPAL vote record.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E658-006",
+    "event_date": "2023-12-08",
+    "publication_date": "2023-12-08",
+    "source": "UN Web TV",
+    "kind": "Video catalogue",
+    "title": "The situation in the Middle East, including the Palestinian question - Security Council, 9499th meeting",
+    "summary": "Official video catalogue for the veto meeting; 57 minutes 28 seconds.",
+    "url": "https://webtv.un.org/en/asset/k16/k16206rf0v",
+    "notes": "Production date verified; playback and upload time unverified.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I415-015",
     "event_date": "2023-12-09",
     "publication_date": "2023-12-09",
@@ -6058,6 +6136,32 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "E658-007",
+    "event_date": "2023-12-12",
+    "publication_date": "2023-12-12",
+    "source": "United Nations",
+    "kind": "Voting record",
+    "title": "Protection of civilians and upholding legal and humanitarian obligations : resolution",
+    "summary": "General Assembly adopted ES-10/22 with 153 yes, 10 no, 23 abstentions and 7 non-voting.",
+    "url": "https://digitallibrary.un.org/record/4029732?ln=en",
+    "notes": "Official roll-call record; not equivalent to Security Council enforcement.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E658-008",
+    "event_date": "2023-12-12",
+    "publication_date": "2023-12-12",
+    "source": "UNITAR–UNOSAT",
+    "kind": "Map catalogue",
+    "title": "UNOSAT Gaza Strip Comprehensive Damage Assessment",
+    "summary": "November 26 satellite imagery assessment identified 37,379 damaged structures across the Gaza Strip, subject to field validation.",
+    "url": "https://unosat.org/products/3769",
+    "notes": "Catalogue only; separate image and publication dates.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I415-017",
     "event_date": "2023-12-13",
     "publication_date": "2023-12-13",
@@ -6069,6 +6173,19 @@
     "notes": "Contemporary OCHA report; reported conditions and third-party figures not independently audited.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E658-009",
+    "event_date": "2023-12-13",
+    "publication_date": "2023-12-13",
+    "source": "UNITAR–UNOSAT",
+    "kind": "Map catalogue",
+    "title": "UNOSAT Gaza Strip Agricultural Damage Assessment",
+    "summary": "December 11 analysis reported 34 square kilometres of damaged agricultural land; seasonal vegetation baseline 2017–2022.",
+    "url": "https://unosat.org/products/3772",
+    "notes": "PDF extracted text checked; screenshot failed; November/December wording discrepancy.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I20-019",
@@ -6173,6 +6290,32 @@
     "notes": "Contemporary source; summary is an editorial paraphrase.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "E658-010",
+    "event_date": "2023-12-15",
+    "publication_date": "2023-12-15",
+    "source": "CNN",
+    "kind": "News article (syndicated)",
+    "title": "IDF accidentally shoots and kills three Israelis held hostage in Gaza",
+    "summary": "CNN reported the Israeli military’s acknowledgment that it mistakenly killed Israeli hostages.",
+    "url": "https://ktvz.com/news/national-world/cnn-world/2023/12/15/idf-accidentally-shoots-and-kills-three-israelis-held-hostage-in-gaza/",
+    "notes": "CNN byline and syndication checked; original publisher snapshot not checked.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E658-011",
+    "event_date": "2023-12-15",
+    "publication_date": "2023-12-15",
+    "source": "IDF",
+    "kind": "Official briefing",
+    "title": "Press Briefing by IDF Spokesperson Rear Admiral Daniel Hagari December 15th, 20:15",
+    "summary": "Military spokesman acknowledged responsibility for the fatal misidentification and announced an investigation.",
+    "url": "https://www.idf.il/162548",
+    "notes": "Official English version; independent incident investigation pending.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I415-019",
