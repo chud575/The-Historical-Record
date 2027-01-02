@@ -1,5 +1,18 @@
 [
   {
+    "id": "E642-001",
+    "event_date": "2022-01-04",
+    "publication_date": "2022-01-04",
+    "source": "Reuters (MarketScreener syndication)",
+    "kind": "News article",
+    "title": "Palestinian prisoner ends 141-day hunger strike -officials",
+    "summary": "Family and Palestinian officials report agreement not to extend detention; Israeli confirmation was absent at publication.",
+    "url": "https://www.marketscreener.com/news/latest/Palestinian-prisoner-ends-141-day-hunger-strike-officials-37464736/",
+    "notes": "Contemporary wire report; allegations of militant activity are attributed, not convictions.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I404-001",
     "event_date": "2022-01-04",
     "publication_date": "2022-01-04",
@@ -26,15 +39,15 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E642-001",
-    "event_date": "2022-01-04",
-    "publication_date": "2022-01-04",
-    "source": "Reuters (MarketScreener syndication)",
+    "id": "E642-002",
+    "event_date": "2022-01-12",
+    "publication_date": "2022-01-12",
+    "source": "Associated Press (CityNews syndication)",
     "kind": "News article",
-    "title": "Palestinian prisoner ends 141-day hunger strike -officials",
-    "summary": "Family and Palestinian officials report agreement not to extend detention; Israeli confirmation was absent at publication.",
-    "url": "https://www.marketscreener.com/news/latest/Palestinian-prisoner-ends-141-day-hunger-strike-officials-37464736/",
-    "notes": "Contemporary wire report; allegations of militant activity are attributed, not convictions.",
+    "title": "Israel faces crisis over tree-planting, protests in Negev",
+    "summary": "Bedouin protests over disputed land and forestry placed pressure on the governing coalition.",
+    "url": "https://toronto.citynews.ca/2022/01/12/israel-faces-crisis-over-tree-planting-protests-in-negev/",
+    "notes": "Disputed title and motives not independently adjudicated.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -52,19 +65,6 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E642-002",
-    "event_date": "2022-01-12",
-    "publication_date": "2022-01-12",
-    "source": "Associated Press (CityNews syndication)",
-    "kind": "News article",
-    "title": "Israel faces crisis over tree-planting, protests in Negev",
-    "summary": "Bedouin protests over disputed land and forestry placed pressure on the governing coalition.",
-    "url": "https://toronto.citynews.ca/2022/01/12/israel-faces-crisis-over-tree-planting-protests-in-negev/",
-    "notes": "Disputed title and motives not independently adjudicated.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E642-003",
     "event_date": "2022-01-13",
     "publication_date": "2022-01-13",
@@ -74,6 +74,19 @@
     "summary": "Protests against forestry continued; police reported arrests.",
     "url": "https://abc17news.com/news/ap-national-news/2022/01/13/police-disperse-bedouin-protesters-in-southern-israel/",
     "notes": "AP rather than national ABC News; police and protester claims distinguished.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E642-004",
+    "event_date": "2022-01-19",
+    "publication_date": "2022-01-19",
+    "source": "Reuters (Egypt Independent syndication)",
+    "kind": "News article",
+    "title": "Israeli police evict Palestinians, tear down East Jerusalem home",
+    "summary": "The Salhiyeh family was evicted and its home demolished in Sheikh Jarrah; municipal expropriation is distinct from other private title litigation in the neighborhood.",
+    "url": "https://www.egyptindependent.com/israeli-police-evict-palestinians-tear-down-east-jerusalem-home/",
+    "notes": "Court and cadastral documents not inspected.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -117,19 +130,6 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E642-004",
-    "event_date": "2022-01-19",
-    "publication_date": "2022-01-19",
-    "source": "Reuters (Egypt Independent syndication)",
-    "kind": "News article",
-    "title": "Israeli police evict Palestinians, tear down East Jerusalem home",
-    "summary": "The Salhiyeh family was evicted and its home demolished in Sheikh Jarrah; municipal expropriation is distinct from other private title litigation in the neighborhood.",
-    "url": "https://www.egyptindependent.com/israeli-police-evict-palestinians-tear-down-east-jerusalem-home/",
-    "notes": "Court and cadastral documents not inspected.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I404-006",
     "event_date": "2022-01-31",
     "publication_date": "2022-01-31",
@@ -167,6 +167,32 @@
     "notes": "Original congressional letter and autopsy not retrieved.",
     "language": "English",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E642-005",
+    "event_date": "2022-02-01",
+    "publication_date": "2022-02-01",
+    "source": "Amnesty International",
+    "kind": "Institutional record",
+    "title": "Israel’s apartheid against Palestinians: a cruel system of domination and a crime against humanity",
+    "summary": "Amnesty announces its legal assessment concerning policies affecting Palestinians; this is the press release, distinct from the full report.",
+    "url": "https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians-a-cruel-system-of-domination-and-a-crime-against-humanity/",
+    "notes": "NGO conclusion, not a judgment; Israeli government and other critics reject the characterization.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E642-006",
+    "event_date": "2022-02-01",
+    "publication_date": "2022-02-01",
+    "source": "Associated Press (NY1 syndication)",
+    "kind": "News article",
+    "title": "Israel punishes officers over Palestinian detainee’s death",
+    "summary": "AP reports military disciplinary measures following the death of Omar Assad; criminal investigation remained separate.",
+    "url": "https://ny1.com/nyc/bronx/ap-top-news/2022/02/01/israel-punishes-officers-over-palestinian-detainees-death",
+    "notes": "Separate from original January 31 military summary; not a conviction.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-019",
@@ -273,32 +299,6 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E642-005",
-    "event_date": "2022-02-01",
-    "publication_date": "2022-02-01",
-    "source": "Amnesty International",
-    "kind": "Institutional record",
-    "title": "Israel’s apartheid against Palestinians: a cruel system of domination and a crime against humanity",
-    "summary": "Amnesty announces its legal assessment concerning policies affecting Palestinians; this is the press release, distinct from the full report.",
-    "url": "https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians-a-cruel-system-of-domination-and-a-crime-against-humanity/",
-    "notes": "NGO conclusion, not a judgment; Israeli government and other critics reject the characterization.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E642-006",
-    "event_date": "2022-02-01",
-    "publication_date": "2022-02-01",
-    "source": "Associated Press (NY1 syndication)",
-    "kind": "News article",
-    "title": "Israel punishes officers over Palestinian detainee’s death",
-    "summary": "AP reports military disciplinary measures following the death of Omar Assad; criminal investigation remained separate.",
-    "url": "https://ny1.com/nyc/bronx/ap-top-news/2022/02/01/israel-punishes-officers-over-palestinian-detainees-death",
-    "notes": "Separate from original January 31 military summary; not a conviction.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I404-010",
     "event_date": "2022-02-07",
     "publication_date": "2022-02-07",
@@ -377,19 +377,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I404-012",
-    "event_date": "2022-02-23",
-    "publication_date": "2022-02-23",
-    "source": "UNSCO",
-    "kind": "Official briefing",
-    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question (As delivered by Special Coordinator Wennesland)",
-    "summary": "Special coordinator warns of worsening West Bank conditions and weakening political prospects.",
-    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-16",
-    "notes": "Institutional assessment; photograph caption is dated January 19 and must not be used as evidence of February 23 imagery.",
-    "language": "English",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E642-010",
     "event_date": "2022-02-23",
     "publication_date": "2022-02-23",
@@ -401,6 +388,19 @@
     "notes": "Catalogue checked; recording not played; transcript PDF not audited.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I404-012",
+    "event_date": "2022-02-23",
+    "publication_date": "2022-02-23",
+    "source": "UNSCO",
+    "kind": "Official briefing",
+    "title": "Security Council Briefing on the Situation in the Middle East, including the Palestinian Question (As delivered by Special Coordinator Wennesland)",
+    "summary": "Special coordinator warns of worsening West Bank conditions and weakening political prospects.",
+    "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-16",
+    "notes": "Institutional assessment; photograph caption is dated January 19 and must not be used as evidence of February 23 imagery.",
+    "language": "English",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I404-013",
@@ -559,6 +559,19 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E643-003",
+    "event_date": "2022-03-25",
+    "publication_date": "2022-03-25",
+    "source": "United Nations",
+    "kind": "Special Rapporteur statement",
+    "title": "Israel’s 55-year Occupation of Palestinian Territory is Apartheid – Special Rapporteur for the Situation of Human Rights in the Palestinian Territory Occupied Since 1967 Statement",
+    "summary": "Lynk publicly states his conclusion concerning the occupied Palestinian territory; asks international community to adopt findings.",
+    "url": "https://www.un.org/unispal/en/document/israels-55-year-occupation-of-palestinian-territory-is-apartheid-special-rapporteur-for-the-situation-of-human-rights-in-the-palestinian-territory-occupied-since-1967-statement",
+    "notes": "Attributed UN expert finding, not a Council vote or judicial ruling.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I168-010",
     "event_date": "2022-03-25",
     "publication_date": "2022-03-25",
@@ -572,15 +585,15 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E643-003",
-    "event_date": "2022-03-25",
-    "publication_date": "2022-03-25",
-    "source": "United Nations",
-    "kind": "Special Rapporteur statement",
-    "title": "Israel’s 55-year Occupation of Palestinian Territory is Apartheid – Special Rapporteur for the Situation of Human Rights in the Palestinian Territory Occupied Since 1967 Statement",
-    "summary": "Lynk publicly states his conclusion concerning the occupied Palestinian territory; asks international community to adopt findings.",
-    "url": "https://www.un.org/unispal/en/document/israels-55-year-occupation-of-palestinian-territory-is-apartheid-special-rapporteur-for-the-situation-of-human-rights-in-the-palestinian-territory-occupied-since-1967-statement",
-    "notes": "Attributed UN expert finding, not a Council vote or judicial ruling.",
+    "id": "E643-004",
+    "event_date": "2022-03-26",
+    "publication_date": "2022-03-26",
+    "source": "Palestinian Central Elections Commission",
+    "kind": "Official election update",
+    "title": "Polling Ends for the Second Phase of the Local Elections",
+    "summary": "CEC reports preliminary turnout of 52.82% and 377,895 voters; counting proceeds.",
+    "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/4006/Polling-Ends-for-the-Second-Phase-of-the-Local-Elections.aspx",
+    "notes": "Next-day CEC announcement gives 53.69%; the March 26 figures were preliminary.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -598,15 +611,15 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E643-004",
-    "event_date": "2022-03-26",
-    "publication_date": "2022-03-26",
-    "source": "Palestinian Central Elections Commission",
-    "kind": "Official election update",
-    "title": "Polling Ends for the Second Phase of the Local Elections",
-    "summary": "CEC reports preliminary turnout of 52.82% and 377,895 voters; counting proceeds.",
-    "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/4006/Polling-Ends-for-the-Second-Phase-of-the-Local-Elections.aspx",
-    "notes": "Next-day CEC announcement gives 53.69%; the March 26 figures were preliminary.",
+    "id": "E643-005",
+    "event_date": "2022-03-27",
+    "publication_date": "2022-03-27",
+    "source": "US State Department",
+    "kind": "Official transcript",
+    "title": "Secretary Antony J. Blinken and Israeli Foreign Minister and Alternate Prime Minister Yair Lapid at a Joint Press Availability",
+    "summary": "Joint remarks in Jerusalem ahead of the Negev Summit document diplomatic cooperation and regional issues.",
+    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-israeli-foreign-minister-and-alternate-prime-minister-yair-lapid-at-a-joint-press-availability/",
+    "notes": "Written transcript; audio alignment not checked.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
@@ -676,16 +689,16 @@
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E643-005",
-    "event_date": "2022-03-27",
-    "publication_date": "2022-03-27",
-    "source": "US State Department",
-    "kind": "Official transcript",
-    "title": "Secretary Antony J. Blinken and Israeli Foreign Minister and Alternate Prime Minister Yair Lapid at a Joint Press Availability",
-    "summary": "Joint remarks in Jerusalem ahead of the Negev Summit document diplomatic cooperation and regional issues.",
-    "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-israeli-foreign-minister-and-alternate-prime-minister-yair-lapid-at-a-joint-press-availability/",
-    "notes": "Written transcript; audio alignment not checked.",
-    "language": "English",
+    "id": "E643-006",
+    "event_date": "2022-03-28",
+    "publication_date": "2022-03-28",
+    "source": "AFP News Agency",
+    "kind": "Audiovisual catalogue",
+    "title": "US, Israel, UAE, Bahrain, Morocco and Egypt hold 'Negev Summit' in Israel | AFP",
+    "summary": "AFP catalogue documents the meeting of six foreign ministers in Israel.",
+    "url": "https://www.youtube.com/watch?v=28pnE0nMKus",
+    "notes": "Catalogue title and upload date verified; playback, duration and rights unverified.",
+    "language": "English catalogue",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
@@ -715,32 +728,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E643-006",
-    "event_date": "2022-03-28",
-    "publication_date": "2022-03-28",
-    "source": "AFP News Agency",
-    "kind": "Audiovisual catalogue",
-    "title": "US, Israel, UAE, Bahrain, Morocco and Egypt hold 'Negev Summit' in Israel | AFP",
-    "summary": "AFP catalogue documents the meeting of six foreign ministers in Israel.",
-    "url": "https://www.youtube.com/watch?v=28pnE0nMKus",
-    "notes": "Catalogue title and upload date verified; playback, duration and rights unverified.",
-    "language": "English catalogue",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I405-007",
-    "event_date": "2022-03-29",
-    "publication_date": "2022-03-29",
-    "source": "US State Department",
-    "kind": "Joint statement",
-    "title": "Joint Statement on the UAE-U.S.-Israel Religious Coexistence Working Group to Advance Interfaith and Intercultural Dialogue and Counter Religious Intolerance and Hatred",
-    "summary": "Three governments announced an interfaith and education cooperation agenda.",
-    "url": "https://2021-2025.state.gov/joint-statement-on-the-uae-u-s-israel-religious-coexistence-working-group-to-advance-interfaith-and-intercultural-dialogue-and-counter-religious-intolerance-and-hatred/",
-    "notes": "Announced commitments, not verified delivery.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "E643-007",
     "event_date": "2022-03-29",
     "publication_date": "2022-03-29",
@@ -765,6 +752,19 @@
     "notes": "Publisher metadata checked; neutral catalogue label rather than full headline; early attribution not independently established.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I405-007",
+    "event_date": "2022-03-29",
+    "publication_date": "2022-03-29",
+    "source": "US State Department",
+    "kind": "Joint statement",
+    "title": "Joint Statement on the UAE-U.S.-Israel Religious Coexistence Working Group to Advance Interfaith and Intercultural Dialogue and Counter Religious Intolerance and Hatred",
+    "summary": "Three governments announced an interfaith and education cooperation agenda.",
+    "url": "https://2021-2025.state.gov/joint-statement-on-the-uae-u-s-israel-religious-coexistence-working-group-to-advance-interfaith-and-intercultural-dialogue-and-counter-religious-intolerance-and-hatred/",
+    "notes": "Announced commitments, not verified delivery.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
     "id": "I16-022",
@@ -819,6 +819,19 @@
     "status": "Indexed source excerpt checked"
   },
   {
+    "id": "E643-010",
+    "event_date": "2022-04-15",
+    "publication_date": "2022-04-15",
+    "source": "ABC News",
+    "kind": "Audiovisual catalogue",
+    "title": "Violence erupts at Jerusalem site, 117 Palestinians hurt",
+    "summary": "ABC catalogue describes clashes at a site sacred to Jews and Muslims as Ramadan and Passover coincide.",
+    "url": "https://abcnews.com/video/84106033/",
+    "notes": "Headline figure is the contemporary publisher count, not final independently verified total; playback and duration unverified.",
+    "language": "English catalogue",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I169-001",
     "event_date": "2022-04-15",
     "publication_date": "2022-04-15",
@@ -856,19 +869,6 @@
     "notes": "Syndicated by ABC17 local affiliate; not national ABC News; no separate CNN direct publisher access.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
-  },
-  {
-    "id": "E643-010",
-    "event_date": "2022-04-15",
-    "publication_date": "2022-04-15",
-    "source": "ABC News",
-    "kind": "Audiovisual catalogue",
-    "title": "Violence erupts at Jerusalem site, 117 Palestinians hurt",
-    "summary": "ABC catalogue describes clashes at a site sacred to Jews and Muslims as Ramadan and Passover coincide.",
-    "url": "https://abcnews.com/video/84106033/",
-    "notes": "Headline figure is the contemporary publisher count, not final independently verified total; playback and duration unverified.",
-    "language": "English catalogue",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I405-011",
@@ -910,19 +910,6 @@
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
-    "id": "I405-014",
-    "event_date": "2022-04-22",
-    "publication_date": "2022-04-22",
-    "source": "Fox News",
-    "kind": "News article",
-    "title": "Israeli police, Palestinians clash again at Al-Aqsa mosque in Jerusalem amid heightened tensions",
-    "summary": "Reports renewed clashes and attributes competing accounts of responsibility.",
-    "url": "https://www.foxnews.com/world/israeli-police-palestinians-clash-al-aqsa-mosque-holy-site-jerusalem-tension.amp",
-    "notes": "Fox byline; AP contributed. Underlying claims not independently resolved.",
-    "language": "English (publisher text or translation)",
-    "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
-  },
-  {
     "id": "E643-011",
     "event_date": "2022-04-22",
     "publication_date": "2022-04-22",
@@ -936,15 +923,15 @@
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I405-015",
-    "event_date": "2022-04-25",
-    "publication_date": "2022-04-25",
-    "source": "United Nations",
-    "kind": "Meeting press summary",
-    "title": "Status Quo of Jerusalem’s Holy Sites Must Be Upheld, Special Middle East Coordinator Tells Security Council, as Speakers Express Alarm over Recent Violent Clashes",
-    "summary": "Meeting 9021; institutional summary records calls to protect worship arrangements and de-escalate.",
-    "url": "https://www.un.org/unispal/document/status-quo-of-jerusalems-holy-sites-must-be-upheld-special-middle-east-coordinator-tells-security-council-as-speakers-express-alarm-over-recent-violent-clashes-press-release-sc-14869/",
-    "notes": "Press summary not verbatim transcript; separate webcast catalogue available.",
+    "id": "I405-014",
+    "event_date": "2022-04-22",
+    "publication_date": "2022-04-22",
+    "source": "Fox News",
+    "kind": "News article",
+    "title": "Israeli police, Palestinians clash again at Al-Aqsa mosque in Jerusalem amid heightened tensions",
+    "summary": "Reports renewed clashes and attributes competing accounts of responsibility.",
+    "url": "https://www.foxnews.com/world/israeli-police-palestinians-clash-al-aqsa-mosque-holy-site-jerusalem-tension.amp",
+    "notes": "Fox byline; AP contributed. Underlying claims not independently resolved.",
     "language": "English (publisher text or translation)",
     "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
@@ -960,6 +947,19 @@
     "notes": "Catalogue verified; actual duration, full playback and transcript PDF not checked.",
     "language": "English catalogue; audio languages unverified",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I405-015",
+    "event_date": "2022-04-25",
+    "publication_date": "2022-04-25",
+    "source": "United Nations",
+    "kind": "Meeting press summary",
+    "title": "Status Quo of Jerusalem’s Holy Sites Must Be Upheld, Special Middle East Coordinator Tells Security Council, as Speakers Express Alarm over Recent Violent Clashes",
+    "summary": "Meeting 9021; institutional summary records calls to protect worship arrangements and de-escalate.",
+    "url": "https://www.un.org/unispal/document/status-quo-of-jerusalems-holy-sites-must-be-upheld-special-middle-east-coordinator-tells-security-council-as-speakers-express-alarm-over-recent-violent-clashes-press-release-sc-14869/",
+    "notes": "Press summary not verbatim transcript; separate webcast catalogue available.",
+    "language": "English (publisher text or translation)",
+    "status": "Source text or indexed publisher metadata checked; underlying factual audit pending"
   },
   {
     "id": "I405-016",
@@ -1040,6 +1040,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E644-002",
+    "event_date": "2022-05-11",
+    "publication_date": "2022-05-11",
+    "source": "Al Jazeera",
+    "kind": "News article",
+    "title": "Shireen Abu Akleh: Al Jazeera reporter killed by Israeli forces",
+    "summary": "Employer reported her death and attributed responsibility to Israeli forces, citing witnesses and Palestinian health authorities.",
+    "url": "https://www.aljazeera.com/news/2022/5/11/shireen-abu-akleh-israeli-forces-kill-al-jazeera-journalist",
+    "notes": "Contemporary attribution; later investigations assessed separately.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I16-024",
     "event_date": "2022-05-11",
     "publication_date": "2022-05-11",
@@ -1079,32 +1092,6 @@
     "status": "Indexed source excerpt checked"
   },
   {
-    "id": "E644-002",
-    "event_date": "2022-05-11",
-    "publication_date": "2022-05-11",
-    "source": "Al Jazeera",
-    "kind": "News article",
-    "title": "Shireen Abu Akleh: Al Jazeera reporter killed by Israeli forces",
-    "summary": "Employer reported her death and attributed responsibility to Israeli forces, citing witnesses and Palestinian health authorities.",
-    "url": "https://www.aljazeera.com/news/2022/5/11/shireen-abu-akleh-israeli-forces-kill-al-jazeera-journalist",
-    "notes": "Contemporary attribution; later investigations assessed separately.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "I406-002",
-    "event_date": "2022-05-13",
-    "publication_date": "2022-05-13",
-    "source": "NBC News",
-    "kind": "Broadcast catalogue",
-    "title": "Violence Erupts At Funeral For Palestinian Journalist Killed Covering Israeli Military Raid",
-    "summary": "NBC catalogue describes Israeli police intervening during the funeral procession for Abu Akleh.",
-    "url": "https://www.youtube.com/watch?v=wyMFH0TaT6g",
-    "notes": "Verified channel and upload date; playback and original on-air title not audited.",
-    "language": "English",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E644-003",
     "event_date": "2022-05-13",
     "publication_date": "2022-05-13",
@@ -1129,6 +1116,19 @@
     "notes": "Article body erroneously places death on Friday; death was May 11, Wednesday; funeral May 13.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I406-002",
+    "event_date": "2022-05-13",
+    "publication_date": "2022-05-13",
+    "source": "NBC News",
+    "kind": "Broadcast catalogue",
+    "title": "Violence Erupts At Funeral For Palestinian Journalist Killed Covering Israeli Military Raid",
+    "summary": "NBC catalogue describes Israeli police intervening during the funeral procession for Abu Akleh.",
+    "url": "https://www.youtube.com/watch?v=wyMFH0TaT6g",
+    "notes": "Verified channel and upload date; playback and original on-air title not audited.",
+    "language": "English",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I406-003",
@@ -1209,19 +1209,6 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "I406-007",
-    "event_date": "2022-05-29",
-    "publication_date": "2022-05-29",
-    "source": "Associated Press (NPR/WGLT syndication)",
-    "kind": "News article",
-    "title": "Unrest erupts at Jerusalem site ahead of nationalist march",
-    "summary": "AP reports unrest ahead of the Jerusalem Day parade, amid disputes over worship and access at the holy site.",
-    "url": "https://www.wglt.org/2022-05-29/unrest-erupts-at-jerusalem-site-ahead-of-nationalist-march",
-    "notes": "Contemporary reporting; no adjudication of sovereignty or individual culpability.",
-    "language": "English",
-    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "E644-005",
     "event_date": "2022-05-29",
     "publication_date": "2022-05-29",
@@ -1233,6 +1220,19 @@
     "notes": "Syndicated Reuters dispatch; original wire revision not audited.",
     "language": "English",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "I406-007",
+    "event_date": "2022-05-29",
+    "publication_date": "2022-05-29",
+    "source": "Associated Press (NPR/WGLT syndication)",
+    "kind": "News article",
+    "title": "Unrest erupts at Jerusalem site ahead of nationalist march",
+    "summary": "AP reports unrest ahead of the Jerusalem Day parade, amid disputes over worship and access at the holy site.",
+    "url": "https://www.wglt.org/2022-05-29/unrest-erupts-at-jerusalem-site-ahead-of-nationalist-march",
+    "notes": "Contemporary reporting; no adjudication of sovereignty or individual culpability.",
+    "language": "English",
+    "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I406-008",
@@ -1391,6 +1391,19 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
+    "id": "E644-006",
+    "event_date": "2022-06-24",
+    "publication_date": "2022-06-24",
+    "source": "UN Geneva Multimedia Newsroom",
+    "kind": "Press briefing catalogue",
+    "title": "Bi-Weekly Press Briefing 24 June 2022",
+    "summary": "Includes OHCHR's finding that Israeli forces fired the fatal shots; download marked expired.",
+    "url": "https://www.unognewsroom.org/story/en/1193/bi-weekly-press-briefing-24-june-2022",
+    "notes": "Catalogue duration 1:03:02; multiple topics; playback not checked.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I16-027",
     "event_date": "2022-06-24",
     "publication_date": "2022-06-24",
@@ -1417,19 +1430,6 @@
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
   },
   {
-    "id": "E644-006",
-    "event_date": "2022-06-24",
-    "publication_date": "2022-06-24",
-    "source": "UN Geneva Multimedia Newsroom",
-    "kind": "Press briefing catalogue",
-    "title": "Bi-Weekly Press Briefing 24 June 2022",
-    "summary": "Includes OHCHR's finding that Israeli forces fired the fatal shots; download marked expired.",
-    "url": "https://www.unognewsroom.org/story/en/1193/bi-weekly-press-briefing-24-june-2022",
-    "notes": "Catalogue duration 1:03:02; multiple topics; playback not checked.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
     "id": "I406-013",
     "event_date": "2022-06-27",
     "publication_date": "",
@@ -1454,6 +1454,45 @@
     "notes": "Official English text; final enactment June 30 distinct.",
     "language": "English (publisher text or translation)",
     "status": "Publisher text or indexed metadata checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-007",
+    "event_date": "2022-06-30",
+    "publication_date": "2022-06-30",
+    "source": "Israel Prime Minister's Office",
+    "kind": "Official statement",
+    "title": "Outgoing PM Bennett and Incoming PM Lapid hold Handover Ceremony",
+    "summary": "Documents handover ceremony before Lapid assumed office at midnight.",
+    "url": "https://www.gov.il/en/pages/event_bennett_lapid300622",
+    "notes": "Official English rendering; original Hebrew speech not authenticated.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-008",
+    "event_date": "2022-06-30",
+    "publication_date": "2022-06-30",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Israel Set For Fifth Election In Less Than Four Years After Vote To Dissolve Parliament",
+    "summary": "NBC describes parliament's dissolution and ensuing election.",
+    "url": "https://www.youtube.com/watch?v=SYXZ8AU5bdE",
+    "notes": "Verified broadcaster catalogue; playback and duration not audited.",
+    "language": "English",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E644-009",
+    "event_date": "2022-06-30",
+    "publication_date": "2022-06-30",
+    "source": "Knesset",
+    "kind": "Official video catalogue",
+    "title": "אושר סופית: הכנסת 24 התפזרה, הבחירות לכנסת ה-25 - ב-1.11.2022 רה״מ החל מחצות - ח״כ יאיר לפיד",
+    "summary": "Official Hebrew catalogue confirms dissolution vote of 92 without opposition and election date November 1.",
+    "url": "https://www.youtube.com/watch?v=B4x9KnRhdsA",
+    "notes": "Hebrew catalogue metadata; video playback not audited.",
+    "language": "Hebrew",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-046",
@@ -1508,42 +1547,29 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E644-007",
-    "event_date": "2022-06-30",
-    "publication_date": "2022-06-30",
-    "source": "Israel Prime Minister's Office",
+    "id": "E645-001",
+    "event_date": "2022-07-04",
+    "publication_date": "2022-07-04",
+    "source": "IDF",
     "kind": "Official statement",
-    "title": "Outgoing PM Bennett and Incoming PM Lapid hold Handover Ceremony",
-    "summary": "Documents handover ceremony before Lapid assumed office at midnight.",
-    "url": "https://www.gov.il/en/pages/event_bennett_lapid300622",
-    "notes": "Official English rendering; original Hebrew speech not authenticated.",
-    "language": "English",
+    "title": "Conclusion of Ballistic Examination of the Bullet Presented by the PA to the USSC",
+    "summary": "Military statement says condition of bullet prevented conclusive identification of source of fire.",
+    "url": "https://www.idf.il/en/articles/hafatzot/conclusion-of-ballistic-examination-of-the-bullet-presented-by-the-pa-to-the-ussc/",
+    "notes": "Institutional position; underlying forensic evidence not independently inspected.",
+    "language": "English (publisher text or catalogue)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
-    "id": "E644-008",
-    "event_date": "2022-06-30",
-    "publication_date": "2022-06-30",
-    "source": "NBC News",
-    "kind": "Video catalogue",
-    "title": "Israel Set For Fifth Election In Less Than Four Years After Vote To Dissolve Parliament",
-    "summary": "NBC describes parliament's dissolution and ensuing election.",
-    "url": "https://www.youtube.com/watch?v=SYXZ8AU5bdE",
-    "notes": "Verified broadcaster catalogue; playback and duration not audited.",
-    "language": "English",
-    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
-  },
-  {
-    "id": "E644-009",
-    "event_date": "2022-06-30",
-    "publication_date": "2022-06-30",
-    "source": "Knesset",
-    "kind": "Official video catalogue",
-    "title": "אושר סופית: הכנסת 24 התפזרה, הבחירות לכנסת ה-25 - ב-1.11.2022 רה״מ החל מחצות - ח״כ יאיר לפיד",
-    "summary": "Official Hebrew catalogue confirms dissolution vote of 92 without opposition and election date November 1.",
-    "url": "https://www.youtube.com/watch?v=B4x9KnRhdsA",
-    "notes": "Hebrew catalogue metadata; video playback not audited.",
-    "language": "Hebrew",
+    "id": "E645-002",
+    "event_date": "2022-07-04",
+    "publication_date": "2022-07-05",
+    "source": "Reuters (Euronews syndication)",
+    "kind": "News article",
+    "title": "No conclusion reached on origin of bullet that killed Palestinian-American journalist - U.S. State Dept",
+    "summary": "Reports inconclusive ballistics and separate US assessment of likely Israeli responsibility.",
+    "url": "https://www.euronews.com/2022/07/05/us-israel-palestinians-journalist",
+    "notes": "Event July 4; syndicated publication July 5.",
+    "language": "English (publisher text or catalogue)",
     "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
@@ -1571,6 +1597,19 @@
     "notes": "By Luis Martinez.",
     "language": "English",
     "status": "Indexed source excerpt checked"
+  },
+  {
+    "id": "E645-003",
+    "event_date": "2022-07-12",
+    "publication_date": "2022-07-12",
+    "source": "German Federal Foreign Office",
+    "kind": "Joint statement",
+    "title": "Joint Statement by the Foreign Ministries of Belgium, Denmark, France, Germany, Ireland, Italy, the Netherlands, Spain and Sweden on the designation of Palestinian civil society organisations as terrorist organisations",
+    "summary": "Nine governments said information received did not justify changing their policies toward six designated groups.",
+    "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2542052-2542052",
+    "notes": "Diplomatic assessment of supplied evidence; not a judicial exoneration.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I407-001",
@@ -1623,6 +1662,45 @@
     "notes": "Transcript separately corroborates signing; not an original signed copy.",
     "language": "English (published text or catalogue; translations as noted)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E645-004",
+    "event_date": "2022-07-15",
+    "publication_date": "2022-07-15",
+    "source": "NBC News",
+    "kind": "Video catalogue",
+    "title": "Biden Delivers Remarks at Jerusalem Hospital | NBC News",
+    "summary": "Official NBC channel catalogues Biden's remarks at Augusta Victoria Hospital.",
+    "url": "https://www.youtube.com/watch?v=3Qz6UjVHYqo",
+    "notes": "Catalogue checked; playback and duration unverified.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E645-005",
+    "event_date": "2022-07-15",
+    "publication_date": "2022-07-15",
+    "source": "White House",
+    "kind": "Video catalogue",
+    "title": "President Biden Delivers Remarks Regarding the East Jerusalem Hospital Network",
+    "summary": "Official archived White House channel records Biden's hospital visit.",
+    "url": "https://www.youtube.com/watch?v=p-woPqldUGI",
+    "notes": "Catalogue checked; playback and duration unverified.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E645-006",
+    "event_date": "2022-07-15",
+    "publication_date": "2022-07-15",
+    "source": "American Presidency Project",
+    "kind": "Speech transcript",
+    "title": "Remarks at Lutheran World Federation Augusta Victoria Hospital in Jerusalem, Israel",
+    "summary": "Biden announced additional support for East Jerusalem hospitals.",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-lutheran-world-federation-augusta-victoria-hospital-jerusalem-israel",
+    "notes": "Transcript is not proof of disbursement.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I16-031",
@@ -1859,6 +1937,19 @@
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
   },
   {
+    "id": "E645-007",
+    "event_date": "2022-08-08",
+    "publication_date": "2022-08-08",
+    "source": "United Nations",
+    "kind": "Meeting catalogue",
+    "title": "Special Coordinator Wennesland Briefs Security Council (Emergency Session) – Verbatim Record (S/PV.9107)",
+    "summary": "Emergency meeting assesses ceasefire and humanitarian consequences.",
+    "url": "https://www.un.org/unispal/en/document/special-coordinator-wennesland-briefs-security-council-emergency-session-verbatim-record-s-pv-9107",
+    "notes": "Catalogue and companion press release checked; full webcast not played.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
     "id": "I170-003",
     "event_date": "2022-08-08",
     "publication_date": "2022-08-08",
@@ -1935,6 +2026,45 @@
     "notes": "Arabic original https://www.wafa.ps/Pages/Details/53387; clarification does not erase original remarks.",
     "language": "English (published text or catalogue; translations as noted)",
     "status": "Publisher/institutional text or catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E645-008",
+    "event_date": "2022-08-18",
+    "publication_date": "2022-08-18",
+    "source": "Adalah",
+    "kind": "NGO statement",
+    "title": "Israeli military raids, vandalizes, and seals offices of seven Palestinian human rights and civil society organizations in occupied West Bank",
+    "summary": "Adalah reports seven office closures and disputes the justification.",
+    "url": "https://www.adalah.org/en/content/view/10679",
+    "notes": "Advocacy account; distinguishes seven offices from six 2021 designations.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E645-009",
+    "event_date": "2022-08-18",
+    "publication_date": "2022-08-18",
+    "source": "US State Department",
+    "kind": "Press briefing",
+    "title": "Department Press Briefing – August 18, 2022",
+    "summary": "US expressed concern over closures and requested more information from Israel.",
+    "url": "https://2021-2025.state.gov/briefings/department-press-briefing-august-18-2022/",
+    "notes": "Official transcript; underlying intelligence not available.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
+  },
+  {
+    "id": "E645-010",
+    "event_date": "2022-08-18",
+    "publication_date": "2022-08-19",
+    "source": "Italian Ministry of Foreign Affairs",
+    "kind": "Joint statement",
+    "title": "Statement by the Foreign Ministries of Belgium, Denmark, France, Germany, Ireland, Italy, the Netherlands, Spain and Sweden on the Israeli raids of six Palestinian civil society organisations on 18 August 2022",
+    "summary": "Nine governments reiterated their July assessment and objected to raids.",
+    "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2022/08/statement-by-the-foreign-ministries-of-belgium-denmark-france-germany-ireland-italy-the-netherlands-spain-and-sweden-on-the-israeli-raids-of-six-palestinian-civil-society-organisations-on-18-au/",
+    "notes": "Event August 18; release August 19. Not a judicial finding.",
+    "language": "English (publisher text or catalogue)",
+    "status": "Publisher text or indexed catalogue checked; underlying factual audit pending"
   },
   {
     "id": "I407-013",
