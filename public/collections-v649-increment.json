@@ -1,0 +1,70 @@
+{
+  "edition": "6.49",
+  "items": [
+    {
+      "id": "QUOTE-1051",
+      "title": "Benjamin Netanyahu — protest and democracy",
+      "date": "2023-03-01",
+      "source": "Israeli Prime Minister’s Office",
+      "url": "https://www.gov.il/en/pages/event-statement010323",
+      "classification": "Official English excerpts; not independently aligned to Hebrew delivery",
+      "quote": "the right to demonstrate is a fundamental democratic value",
+      "language": "English rendering; original Hebrew not retrieved",
+      "summary": "Netanyahu distinguished the right to protest from tactics he regarded as disruptive.",
+      "uncertainty": "Full speech, Hebrew wording and audio not audited.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "QUOTE-1052",
+      "title": "Tor Wennesland — regional escalation",
+      "date": "2023-04-25",
+      "source": "UNSCO",
+      "url": "https://unsco.unmissions.org/sites/default/files/security_council_briefing_-_25_april_2023.pdf#page=1",
+      "classification": "Official English briefing marked as delivered; text retrieved",
+      "quote": "The current trajectory is neither sustainable nor inevitable.",
+      "language": "English",
+      "summary": "The UN envoy warned against repeated escalation and called for action on underlying causes.",
+      "uncertainty": "PDF screenshot and audio alignment not authenticated.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "AV-971",
+      "title": "Rocket barrage launched against Israel from Lebanon on Passover",
+      "date": "2023-04-06",
+      "publication_date": "2023-04-06",
+      "source": "Fox News / TPS",
+      "url": "https://www.foxnews.com/video/6324084312112",
+      "classification": "Broadcaster catalogue clip; not full event recording",
+      "summary": "Catalogue documents regional escalation during overlapping religious holidays.",
+      "duration": "00:01:33 (catalogue)",
+      "language": "Not independently audited",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "Full playback, original footage and transcript not authenticated.",
+      "collection": "Video & Audio Archive"
+    },
+    {
+      "id": "CASE-1430",
+      "title": "Sharm el-Sheikh — promises versus implementation",
+      "date": "2023-03-19",
+      "classification": "Primary communiqué compared with later UN briefing",
+      "url": "https://2021-2025.state.gov/joint-communique-from-the-march-19-meeting-in-sharm-el-sheikh/",
+      "summary": "Five parties reaffirmed Aqaba commitments and agreed to mechanisms on violence and PA finances, Area A responsibilities and holy-site status quo. The April 25 UN briefing reports March 22 tenders for 940 Area C units and 89 East Jerusalem units. Tenders are distinct from new planning discussions; approval histories are needed before concluding breach. The communiqué did not establish final borders or a peace treaty.",
+      "support": "https://unsco.unmissions.org/sites/default/files/security_council_briefing_-_25_april_2023.pdf#page=1",
+      "counterevidence": "https://sis.gov.eg/en/media-center/news/egypt-hosts-five-way-meeting-to-reach-cool-off-situation-in-palestinian-territories/",
+      "uncertainty": "Original planning dossiers and mechanism reports not retrieved. UN briefing gives incorrect Aqaba date (23 Feb; original 26 Feb).",
+      "collection": "Building the Case..."
+    },
+    {
+      "id": "CASE-1431",
+      "title": "Holy-site status quo — police rationale and proportionality",
+      "date": "2023-04-05",
+      "classification": "Comparison of contemporary reporting and official UN briefing",
+      "url": "https://abcnews.com/International/israel-storms-mosque-detaining-hundreds-prompting-clashes-amid/story?id=98372468",
+      "summary": "Israeli police cited disorder and barricades; witnesses and Waqf criticized the force used. The UN envoy described violence and provocation from multiple actors. The occurrence of disorder does not by itself establish the proportionality of police conduct; subsequent rocket attacks do not justify targeting civilians.",
+      "support": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2023/04/05/israeli-police-storm-al-aqsa-mosque-during-ramadan-prayers-sparking-rocket-fire-from-gaza/",
+      "counterevidence": "https://unsco.unmissions.org/sites/default/files/security_council_briefing_-_25_april_2023.pdf#page=1",
+      "uncertainty": "Full footage, police orders, testimony and independent legal inquiry needed.",
+      "collection": "Building the Case..."
+    }
+  ]
+}
