@@ -1,0 +1,70 @@
+{
+  "edition": "6.44",
+  "items": [
+    {
+      "id": "QUOTE-1043",
+      "title": "Ravina Shamdasani — OHCHR monitoring findings",
+      "date": "2022-06-24",
+      "source": "UN Geneva Multimedia Newsroom",
+      "url": "https://www.unognewsroom.org/story/en/1193/bi-weekly-press-briefing-24-june-2022",
+      "classification": "Institutional written briefing summary; attributed indirect speech",
+      "quote": "the shots came from Israeli Security Forces",
+      "language": "English institutional summary, not authenticated verbatim speech",
+      "summary": "OHCHR concluded Israeli forces fired the shots; attribution is not a finding of individual intent.",
+      "uncertainty": "Full playback, verbatim speech and individual criminal responsibility unverified.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "QUOTE-1044",
+      "title": "Naftali Bennett — transfer of government responsibility",
+      "date": "2022-06-30",
+      "source": "Israel Prime Minister's Office",
+      "url": "https://www.gov.il/en/pages/event_bennett_lapid300622",
+      "classification": "Official English rendering of remarks",
+      "quote": "I hand over to you the responsibility for the State of Israel.",
+      "language": "English official rendering; original Hebrew not retrieved",
+      "summary": "Handover ceremony before Lapid took office at midnight.",
+      "uncertainty": "Original language, oral delivery and audiovisual alignment pending.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "AV-966",
+      "title": "Bi-Weekly Press Briefing 24 June 2022",
+      "date": "2022-06-24",
+      "publication_date": "2022-06-24 (catalogue date; upload timestamp unknown)",
+      "source": "UN Geneva Multimedia Newsroom",
+      "url": "https://www.unognewsroom.org/story/en/1193/bi-weekly-press-briefing-24-june-2022",
+      "classification": "Institutional multi-topic press conference catalogue",
+      "summary": "Includes OHCHR findings on Abu Akleh; longer companion to the edited item AV-219.",
+      "duration": "1:03:02 (catalogue)",
+      "language": "English catalogue; recording languages unverified",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "Download expired; playback and transcript synchronization not checked.",
+      "collection": "Video & Audio Archive"
+    },
+    {
+      "id": "CASE-1421",
+      "title": "Shireen Abu Akleh — source of gunfire versus deliberate intent",
+      "date": "2022-06-24",
+      "classification": "Comparative evidentiary assessment as of June 2022",
+      "url": "https://www.unognewsroom.org/story/en/1193/bi-weekly-press-briefing-24-june-2022",
+      "summary": "CNN and AP investigations and OHCHR monitoring converge on Israeli responsibility; CNN suggested targeting, while Israel rejected deliberate targeting. Source attribution and proof of intent are separate. No individual conviction established.",
+      "support": "https://kvia.com/news/us-world/cnn-europe-mideast-africa/2022/05/24/they-were-shooting-directly-at-the-journalists-new-evidence-suggests-shireen-abu-akleh-was-killed-in-targeted-attack-by-israeli-forces-2/",
+      "counterevidence": "https://www.timesofisrael.com/ap-probe-suggests-idf-gunfire-killed-al-jazeera-journalist-but-notes-uncertainty/amp/",
+      "uncertainty": "Original forensic datasets and complete military inquiry not audited; July US and September Israeli assessments belong to subsequent installments.",
+      "collection": "Building the Case..."
+    },
+    {
+      "id": "CASE-1422",
+      "title": "Masafer Yatta — court finding of residency versus humanitarian protection",
+      "date": "2022-05-04",
+      "classification": "Comparative legal evidence; not adjudication of private title",
+      "url": "https://kelo.com/2022/05/05/israels-top-court-paves-way-for-razing-eight-palestinian-hamlets/",
+      "summary": "Court rejected petition; authorities argued residents were not permanent inhabitants at designation. Residents contested this, citing longstanding occupation. OCHA warned that displacement could amount to forcible transfer. Domestic judicial approval does not itself settle international humanitarian law.",
+      "support": "https://www.ochaopt.org/content/whole-community-risk-displacement-masafer-yatta",
+      "counterevidence": "https://www.ochaopt.org/content/masafer-yatta-communities-risk-forcible-transfer-june-2022",
+      "uncertainty": "July 6 fact sheet retrospectively covers June. Original judgment, land deeds and historical residence evidence pending; numbers at risk are not completed evictions.",
+      "collection": "Building the Case..."
+    }
+  ]
+}
