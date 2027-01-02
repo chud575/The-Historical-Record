@@ -1,0 +1,123 @@
+{
+  "edition": "6.61",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-674",
+      "title": "OCHA Day 113: humanitarian access and reported impact",
+      "date": "2024-01-28",
+      "publication_date": "2024-01-28",
+      "source": "OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_casualties_info-graphic_28_Jan_2024.pdf",
+      "classification": "Contemporary thematic access map; extracted text only",
+      "summary": "Reports 365 km² area and roughly 1.7 million displaced (UNRWA estimate); access classifications are date-specific and conditional.",
+      "uncertainty": "Screenshot failed; not a sovereignty, ownership, or cadastral map. Independent validation and original map inspection outstanding.",
+      "rights": "Link only; reproduction rights unverified."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1076",
+      "title": "ICJ — binding effect",
+      "date": "2024-01-26",
+      "source": "ICJ",
+      "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/192/192-20240126-ord-01-00-en.pdf",
+      "classification": "Official English judicial text, paragraph 83",
+      "quote": "Orders on provisional measures under Article 41 of the Statute have binding effect",
+      "language": "English authoritative text",
+      "summary": "Distinguishes binding interim duties from final merits findings.",
+      "uncertainty": "Written text checked; oral delivery alignment not checked."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1077",
+      "title": "Philippe Lazzarini — investigation",
+      "date": "2024-01-26",
+      "source": "UNRWA",
+      "url": "https://www.unrwa.org/newsroom/official-statements/serious-allegations-against-unrwa-staff-gaza-strip",
+      "classification": "Official attributed written statement",
+      "quote": "launch an investigation in order to establish the truth without delay",
+      "language": "English published text; original oral language unverified",
+      "summary": "Announces administrative response to allegations, not proof of each allegation.",
+      "uncertainty": "Individual case files and oral delivery unverified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-991",
+      "title": "ICJ Decision: UN world court calls for prevention of genocidal acts in Gaza | United Nations (full)",
+      "date": "2024-01-26",
+      "publication_date": "2024-01-26",
+      "source": "United Nations",
+      "url": "https://www.youtube.com/watch?v=1niAwMbBC6g",
+      "classification": "Official institutional video catalogue; full is catalogue label",
+      "summary": "Delivery of provisional measures by Court President Joan Donoghue; written order separately verified.",
+      "duration": "Unverified",
+      "language": "English catalogue",
+      "rights": "Link only; reproduction rights unverified.",
+      "uncertainty": "Full playback and transcript synchronization unverified; Web TV alternative failed."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-992",
+      "title": "ICJ orders Israel to prevent acts of genocide in Gaza",
+      "date": "2024-01-26",
+      "publication_date": "2024-01-26",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=I3cPAueZ-4M",
+      "classification": "Official broadcaster video catalogue",
+      "summary": "Contemporary report on interim ruling.",
+      "duration": "Unverified",
+      "language": "English catalogue",
+      "rights": "Link only; reproduction rights unverified.",
+      "uncertainty": "Playback and completeness not checked."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1462",
+      "title": "ICJ January order: plausible rights versus merits finding",
+      "classification": "Original judicial text and individual vote analysis",
+      "summary": "The Court identified plausible protected rights, urgency and risk of irreparable prejudice; it ordered six binding measures but did not determine genocide or order a general ceasefire.",
+      "support": "Paragraphs 54, 74, 83–86. Measures 1, 2, 5, 6 passed 15–2; measures 3 and 4 passed 16–1. Barak supported incitement and aid measures; Sebutinde opposed all six.",
+      "counterevidence": "South Africa sought a suspension of operations; Israel contested intent. Separate judicial opinions differ. Neither absence of a ceasefire order nor interim measures resolve the merits.",
+      "uncertainty": "No final merits conclusion or compliance assessment as of this historical date.",
+      "timeline": [
+        {
+          "date": "2024-01-26",
+          "detail": "Order",
+          "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/192/192-20240126-ord-01-00-en.pdf"
+        },
+        {
+          "date": "2024-01-26",
+          "detail": "Individual opinions catalogue",
+          "url": "https://www.un.org/unispal/en/document/icj-southafricavsisrael-provisional-measures-26jan2024"
+        }
+      ]
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1463",
+      "title": "UNRWA allegations: accountability versus agency-wide inference",
+      "classification": "Comparative institutional statements",
+      "summary": "Israel alleged employee involvement; UNRWA announced terminations and OIOS investigation; US paused additional funding. UN Secretary-General reported nine of twelve identified and terminated, one deceased and two identities being clarified on Jan 28.",
+      "support": "Contemporaneous UNRWA, US and UN statements.",
+      "counterevidence": "Allegations and administrative actions do not independently establish guilt or agency-wide complicity; the agency also supplies humanitarian assistance. Later investigation belongs to subsequent installments.",
+      "uncertainty": "Individual evidence and donor disbursement outcomes not independently audited.",
+      "timeline": [
+        {
+          "date": "2024-01-26",
+          "detail": "Agency response",
+          "url": "https://www.unrwa.org/newsroom/official-statements/serious-allegations-against-unrwa-staff-gaza-strip"
+        },
+        {
+          "date": "2024-01-26",
+          "detail": "US funding pause",
+          "url": "https://2021-2025.state.gov/statement-on-unrwa-allegations/"
+        },
+        {
+          "date": "2024-01-28",
+          "detail": "UN update",
+          "url": "https://www.un.org/unispal/document/statement-by-the-secretary-general-on-unrwa-28jan-2024/"
+        }
+      ]
+    }
+  ]
+}
