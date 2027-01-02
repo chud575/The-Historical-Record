@@ -1,0 +1,82 @@
+{
+  "edition": "6.48",
+  "items": [
+    {
+      "id": "QUOTE-1049",
+      "title": "Yariv Levin — rationale for judicial reform",
+      "date": "2023-01-04",
+      "source": "Reuters (Yahoo syndication)",
+      "url": "https://www.yahoo.com/news/netanyahu-government-unveils-plan-reform-182408305.html",
+      "classification": "Contemporary English rendering of televised remarks, attributed quotation",
+      "quote": "These reforms will strengthen the judicial system and restore public faith in it",
+      "language": "Hebrew speech; English published rendering",
+      "summary": "Levin framed the proposal as restoring confidence; this is a political prediction, not a demonstrated outcome.",
+      "uncertainty": "Original Hebrew transcript and recording not aligned.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "QUOTE-1050",
+      "title": "Tor Wennesland — limits of de-escalation",
+      "date": "2023-02-20",
+      "source": "UNSCO",
+      "url": "https://unsco.unmissions.org/en/news/security-council-briefing-on-the-situation-in-the-middle-east-including-the-2",
+      "classification": "Official as-delivered English transcript",
+      "quote": "But restoring calm is not, on its own, a recipe for progress.",
+      "language": "English",
+      "summary": "UN envoy distinguished immediate security de-escalation from a political solution.",
+      "uncertainty": "Audio alignment not checked.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "AV-970",
+      "title": "Full Netanyahu: Antisemitism Is The 'Oldest Disease'",
+      "date": "2022-12-04",
+      "publication_date": "2022-12-04",
+      "source": "NBC News / Meet the Press",
+      "url": "https://www.youtube.com/watch?v=QaZWlebrZuQ",
+      "classification": "Official broadcaster video catalogue, labelled full",
+      "summary": "Interview with prime minister-designate; NBC advance announcement dated Dec 2 corroborates guest and programme.",
+      "duration": "Unverified",
+      "language": "English catalogue; recording not audited",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "No full playback, transcript alignment or completeness verification.",
+      "collection": "Video & Audio Archive"
+    },
+    {
+      "id": "CASE-1427",
+      "title": "Judicial overhaul: democratic mandate versus checks and balances",
+      "date": "2023-02-21",
+      "classification": "Contemporary reporting and attributed political arguments",
+      "url": "https://kfgo.com/2023/01/04/netanyahu-government-unveils-plan-to-reform-israels-top-court/",
+      "summary": "Levin argued elected branches needed greater authority; opponents argued that coalition control of appointments and override power could undermine judicial independence and minority protections. The February 21 preliminary vote was not enactment of the entire package. Assess each provision separately and distinguish Israeli domestic law from West Bank military administration.",
+      "support": "https://www.foxnews.com/world/israel-pushes-ahead-judicial-revamp-despite-mass-protests",
+      "counterevidence": "https://localnews8.com/news/2023/02/12/israels-president-urges-netanyahu-to-delay-legal-overhaul/",
+      "uncertainty": "Original Hebrew bills, committee protocols and final legislative texts still required.",
+      "collection": "Building the Case..."
+    },
+    {
+      "id": "CASE-1428",
+      "title": "Aqaba: new settlement discussions versus already approved construction",
+      "date": "2023-02-26",
+      "classification": "Official communique compared with contemporary reporting; extends CASE-851",
+      "url": "https://2021-2025.state.gov/aqaba-joint-communique/",
+      "summary": "The communique set a four-month pause on discussions of new settlement units and six months on outpost authorizations; it did not expressly halt all ongoing building. Netanyahu publicly rejected a blanket freeze, as Fox reported. The commitments and their implementation are separate. Violence in Huwara the same day illustrated the limits of diplomatic promises; legal liability for violence requires individual evidence.",
+      "support": "https://www.khaleejtimes.com/world/mena/israelis-palestinians-pledge-to-curb-violence",
+      "counterevidence": "https://www.foxnews.com/world/palestinian-gunman-shoots-kills-two-israeli-brothers-west-bank",
+      "uncertainty": "Original planning minutes and later compliance audit pending.",
+      "collection": "Building the Case..."
+    },
+    {
+      "id": "CASE-1429",
+      "title": "UN referral: voting denominator and advisory procedure",
+      "date": "2022-12-30",
+      "classification": "Official UN recorded vote; extends CASE-848",
+      "url": "https://digitallibrary.un.org/record/3999158?ln=en",
+      "summary": "87 yes, 26 no, 53 abstentions and 27 non-voting. Yes votes were 45.1% of all 193 members and 77.0% of those voting yes or no. The referral requested an advisory opinion; it was neither an opinion already delivered nor a criminal conviction. Israeli objections to institutional bias and Palestinian appeals to international law are distinct propositions requiring evidence.",
+      "support": "https://www.un.org/unispal/en/document/res-77-247",
+      "counterevidence": "https://mandates.un.org/mandate/A/RES/77/247",
+      "uncertainty": "Full legal submissions and later opinion to be dated separately; no inference of individual member motives.",
+      "collection": "Building the Case..."
+    }
+  ]
+}
