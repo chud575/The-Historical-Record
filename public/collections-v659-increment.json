@@ -1,0 +1,175 @@
+{
+  "edition": "6.59",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-671",
+      "title": "UNOSAT Gaza Strip comprehensive damage assessment — November 26 imagery, V2",
+      "period": "2023 Gaza war",
+      "created": "2023-12-12 (imagery 2023-11-26)",
+      "source": "UNITAR–UNOSAT",
+      "url": "https://unosat.org/static/unosat_filesystem/3769/OCHA-OPT-003_UNOSAT_A3_Gaza_Strip_OPT_CDA_20231126_V2.0.pdf",
+      "classification": "Contemporary satellite-derived thematic map; original PDF visually checked",
+      "summary": "361 km² assessed. 37,379 structures with detected damage: 10,049 destroyed, 8,243 severe, 19,087 moderate. Governorates: Gaza 14,959; North Gaza 14,773; Khan Yunis 3,754; Deir al-Balah 2,449; Rafah 1,444. WGS84 UTM 36N; Maxar 30–50 cm. Map boundaries do not establish sovereignty or ownership.",
+      "uncertainty": "Both category and governorate totals reconcile. November 7 V2 total 25,050 versus revised V3 27,076; relative change depends on denominator. No ground or underlying GIS verification.",
+      "rights": "Maxar imagery; link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1072",
+      "title": "Lloyd Austin — civilian protection",
+      "date": "2023-12-18",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/live-news/december-18-israel-hamas-war",
+      "classification": "Contemporary attributed English quotation, independently corroborated by NPR/WPR reporting",
+      "quote": "Protecting Palestinian civilians in Gaza is both a moral duty and a strategic imperative.",
+      "language": "English original",
+      "summary": "Austin reaffirmed support for Israel while calling for protection of Palestinian civilians.",
+      "uncertainty": "Official transcript indexed; phrase corroborated by news reports. Full recording alignment pending."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1073",
+      "title": "Daniel Hagari — responsibility following inquiry",
+      "date": "2023-12-28",
+      "source": "IDF",
+      "url": "https://www.idf.il/167517",
+      "classification": "Official English rendering of press briefing",
+      "quote": "We are responsible for what happened.",
+      "language": "English official rendering; Hebrew original not aligned",
+      "summary": "Acknowledgment following presentation of findings into deaths of Israeli hostages.",
+      "uncertainty": "Not a judicial finding; exact spoken Hebrew and independent investigation outstanding."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-988",
+      "title": "Austin, Israeli Defense Minister Hold Press Briefing",
+      "date": "2023-12-18",
+      "source": "DVIDS",
+      "url": "https://www.dvidshub.net/video/908304/austin-israeli-defense-minister-hold-press-briefing",
+      "classification": "Official institutional video catalogue",
+      "summary": "Joint media briefing in Tel Aviv. Catalogue lists taken and posted December 18, posted 11:47; timezone unspecified. Transcript at https://www.war.gov/News/Transcripts/Transcript/Article/3621107/secretary-of-defense-lloyd-j-austin-iii-joint-press-conference-with-israeli-def/",
+      "duration": "00:37:04 (catalogue)",
+      "language": "English; other language tracks unverified",
+      "rights": "Catalogue public domain label subject to DVIDS copyright conditions; link only.",
+      "uncertainty": "Full playback, completeness and synchronization not tested."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-989",
+      "title": "U.N. approves Gaza aid resolution while the U.S. abstains",
+      "date": "2023-12-22",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=XSKWecHAbBM",
+      "classification": "Official broadcaster video catalogue; existing timeline record",
+      "summary": "Contemporary coverage of Security Council Resolution 2720.",
+      "duration": "Unverified",
+      "language": "English catalogue",
+      "rights": "Link only; reproduction rights unverified.",
+      "uncertainty": "Catalogue metadata checked; full playback and transcript not authenticated."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1456",
+      "title": "IPC: household Catastrophe versus area Famine",
+      "classification": "Document-based comparative analysis",
+      "summary": "December IPC estimated 2.08 million people in Crisis or worse for Nov 24–Dec 7, with about 378,000 in household Catastrophe; projected 2.22 million in Crisis or worse for Dec 8–Feb 7.",
+      "support": "IPC distinguishes household-level Phase 5 from area-level classification; risk of famine is not a formal determination of area-level Famine.",
+      "counterevidence": "Area Phase 4 does not imply absence of catastrophic household suffering. FEWS NET qualitative analysis also warned of severe deterioration.",
+      "uncertainty": "Mortality and malnutrition data limitations; projections are not observed outcomes. Original map screenshot failed.",
+      "timeline": [
+        {
+          "date": "2023-12-21",
+          "detail": "IPC analysis",
+          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1156749/"
+        },
+        {
+          "date": "2023-12-21",
+          "detail": "FEWS NET assessment, posted Dec 23",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-strip-targeted-analysis-december-21-2023"
+        }
+      ]
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1457",
+      "title": "Resolution 2720: humanitarian access versus ceasefire",
+      "classification": "Document-based comparative analysis",
+      "summary": "Council adopted resolution 13–0–2 on Dec 22; US and Russia abstained.",
+      "support": "Resolution calls for urgent aid access, conditions for sustainable cessation of hostilities and unconditional hostage release.",
+      "counterevidence": "Russian amendment seeking stronger cessation wording failed following US veto, 10–1–4. The adopted text did not impose an immediate ceasefire.",
+      "uncertainty": "Implementation and civilian receipt require separate evidence.",
+      "timeline": [
+        {
+          "date": "2023-12-22",
+          "detail": "Adopted text",
+          "url": "https://www.un.org/unispal/document/security-council-resolution-s-res-2720-22dec2023/"
+        },
+        {
+          "date": "2023-12-22",
+          "detail": "Meeting summary",
+          "url": "https://www.un.org/unispal/document/sc-press-release-22dec-2023/"
+        },
+        {
+          "date": "2023-12-22",
+          "detail": "NBC coverage",
+          "url": "https://www.youtube.com/watch?v=XSKWecHAbBM"
+        }
+      ]
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1458",
+      "title": "ICJ case 192: application versus judicial finding",
+      "classification": "Document-based comparative analysis",
+      "summary": "South Africa instituted interstate proceedings under the Genocide Convention on Dec 29 and sought provisional measures.",
+      "support": "Original application and institutional filing notice establish procedural act and applicant allegations.",
+      "counterevidence": "Israel rejected the allegations; a filing does not establish genocide or negate the need to examine evidence.",
+      "uncertainty": "Merits, jurisdiction and provisional measures must be tracked separately. Specific intent and prohibited acts require evidentiary analysis; subsequent rulings belong to later periods.",
+      "timeline": [
+        {
+          "date": "2023-12-29",
+          "detail": "Original application",
+          "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/192/192-20231228-app-01-00-bi.pdf"
+        },
+        {
+          "date": "2023-12-29",
+          "detail": "Israeli rejection as reported",
+          "url": "https://www.sabcnews.com/sabcnews/israel-rejects-south-africas-baseless-genocide-world-court-appeal/"
+        },
+        {
+          "date": "2023-12-30",
+          "detail": "CNN syndicated reporting",
+          "url": "https://www.newswatchplus.ph/2023/12/30/south-africa-files-genocide-case-against-israel-at-international-court-of-justice-over-gaza-war/"
+        }
+      ]
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1459",
+      "title": "December 28 hostage inquiry: acknowledgment versus independent adjudication",
+      "classification": "Document-based comparative analysis",
+      "summary": "Military investigation into December 15 deaths was released December 28, acknowledging failure and responsibility.",
+      "support": "Official inquiry and ABC reporting establish the public acknowledgment.",
+      "counterevidence": "Military self-investigation is not equivalent to independent forensic or legal adjudication; no collective attribution to Israeli civilians.",
+      "uncertainty": "Independent evidence, original recordings and subsequent accountability remain to be examined.",
+      "timeline": [
+        {
+          "date": "2023-12-28",
+          "detail": "IDF inquiry",
+          "url": "https://www.idf.il/167560"
+        },
+        {
+          "date": "2023-12-28",
+          "detail": "ABC report",
+          "url": "https://abcnews.com/International/live-updates/israel-gaza-hamas-war/idf-says-it-found-hamas-infrastructure-in-indonesian-hospital-in-gaza-105912865?entryId=105972532&id=105899459"
+        },
+        {
+          "date": "2023-12-28",
+          "detail": "Hagari statement",
+          "url": "https://www.idf.il/167517"
+        }
+      ]
+    }
+  ]
+}
