@@ -1,0 +1,85 @@
+{
+  "edition": "6.43",
+  "base": "collections-v641.json",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-661",
+      "title": "Needs and Planned Response — 2022 Humanitarian Response Plan overview map, page 12",
+      "period": "2022 humanitarian planning",
+      "created": "Exact map creation date unverified",
+      "publication_date": "2021-12-16",
+      "source": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/HRP_2022.pdf#page=12",
+      "classification": "Contemporary thematic humanitarian response map; PDF text checked, visual inspection failed",
+      "summary": "Map identifies West Bank and Gaza and planned assistance to about 0.6 million and 1 million people respectively. Planning targets are not delivery totals or sovereign boundaries; document expressly disclaims territorial determinations.",
+      "uncertainty": "PDF screenshot failed; layout, cartographic symbols, GIS and original rights not independently audited. Published December 2021 for 2022 planning; running header says Humanitarian Needs Overview 2020.",
+      "rights": "Link only; reproduction rights unverified"
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1041",
+      "title": "Hanna Nasir — municipal election turnout",
+      "date": "2022-03-27",
+      "source": "Palestinian Central Elections Commission (Arabic)",
+      "url": "https://www.elections.ps/Default.aspx?ArtMID=9183&ArticleID=4007&TabId=1083",
+      "classification": "Original Arabic institutional report attributing remarks; English counterpart corroborates",
+      "quote": "إن نسبة الاقتراع النهائية في المرحلة الثانية بلغت 53.69%",
+      "language": "Arabic; English translation: The final turnout in the second phase reached 53.69%.",
+      "summary": "The commission reports turnout after voters remaining inside polling centres cast ballots; 715,413 eligible voters.",
+      "uncertainty": "Audio not audited; approximately 380,000 voters reported, not an exact denominator reconciliation."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1042",
+      "title": "Antony Blinken — regional normalization is not a substitute for Israeli–Palestinian progress",
+      "date": "2022-03-28",
+      "source": "US State Department",
+      "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-joint-press-statements-at-the-conclusion-of-the-negev-summit/",
+      "classification": "Official English transcript; policy statement",
+      "quote": "these regional peace agreements are not a substitute for progress between Palestinians and Israelis",
+      "language": "English",
+      "summary": "At the summit, Blinken distinguishes regional normalization from a negotiated two-state solution.",
+      "uncertainty": "Audio synchronization and implementation of diplomatic commitments not verified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-965",
+      "title": "Security Council Quarterly Open Debate — S/PV.9021",
+      "date": "2022-04-25",
+      "publication_date": "2022-04-25 (catalogue date; upload dates unknown)",
+      "source": "United Nations",
+      "url": "https://www.un.org/unispal/document/security-council-quarterly-open-debate-on-the-situation-in-the-middle-east-including-the-palestinian-question-verbatim-record-s-pv-9021/",
+      "classification": "Official meeting record and two-part webcast catalogue",
+      "summary": "Main meeting archive includes two video parts and verbatim record; separate resumption archive AV-580 is already catalogued.",
+      "language": "Catalogue English; recorded languages unverified",
+      "duration": "Unverified",
+      "rights": "Link only; reproduction rights unverified",
+      "uncertainty": "Playback and completeness not checked; PDF transcript not independently inspected."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1419",
+      "title": "Citizenship and Entry into Israel Law — approval, commencement and competing justifications",
+      "date": "2022-03-15",
+      "classification": "Official legislative register and competing contemporary legal arguments",
+      "url": "https://main.knesset.gov.il/Activity/Legislation/Laws/Pages/LawPrimary.aspx?lawitemid=2191134&st=lawlaws&t=lawlaws",
+      "summary": "Knesset approved the measure 45–15 on March 10; the register dates publication and commencement March 15. It restricts citizenship or residence for specified categories, disproportionately affecting Palestinian families. Supporters invoke security and Jewish national identity; Adalah challenges its demographic purpose and proportionality. A restriction on family reunification is distinct from stripping existing citizens of citizenship.",
+      "support": "https://www.adalah.org/en/content/view/10581",
+      "counterevidence": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/press10322w.aspx ; https://www.israelnationalnews.com/news/323708",
+      "uncertainty": "Full Hebrew statute, exceptions, empirical security rationale, actual outcomes and judgments require independent audit."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1420",
+      "title": "Palestinian second-phase municipal elections — preliminary turnout, certification and national mandate",
+      "date": "2022-04-05",
+      "classification": "Official Arabic and English electoral notices; administrative results",
+      "url": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/4010/CEC-approves-the-Final-Results-for-the-Second-Phase-of-the-Local-Elections.aspx",
+      "summary": "March 26 preliminary turnout was 52.82%, March 27 announced final turnout 53.69%; April 5 certification followed rejection of four challenges. 50 contested, 23 uncontested and 29 non-voting localities. Local electoral participation does not establish a renewed national mandate or participation by Gaza.",
+      "support": "https://www.elections.ps/TabId/1069/ArtMID/8994/ArticleID/4008/CEC-announces-the-results-for-the-Second-Phase-of-the-Local-Elections.aspx",
+      "counterevidence": "https://www.elections.ps/TabId/1083/ArtMID/9183/ArticleID/4006/Polling-Ends-for-the-Second-Phase-of-the-Local-Elections.aspx",
+      "uncertainty": "Original court decisions, ballot data, observation reports and exact count corresponding to final percentage need audit."
+    }
+  ]
+}
