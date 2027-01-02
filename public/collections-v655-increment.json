@@ -1,0 +1,110 @@
+{
+  "edition": "6.55",
+  "items": [
+    {
+      "collection": "The Land Through Time",
+      "id": "MAP-667",
+      "title": "UNOSAT Gaza Strip comprehensive damage assessment, 15 October 2023",
+      "period": "October 15 imagery; October 31 publication",
+      "created": "2023-10-31",
+      "source": "UNITAR–UNOSAT",
+      "url": "https://unosat.org/static/unosat_filesystem/3714/UNOSAT_A3_Gaza_Strip_OPT_CDA_20231015_v1.pdf",
+      "classification": "Contemporary satellite-derived humanitarian cartography; original visual checked",
+      "summary": "361 km² assessed; 2,017 destroyed, 2,282 severely damaged, 6,285 moderately damaged structures (10,584 total, about 4% of structures). WGS84 UTM 36N; Maxar WorldView-2/3 baseline imagery May 1, May 10, September 18; assessment October 15. Map distinguishes armistice line, international and administrative boundaries, not private ownership.",
+      "uncertainty": "Preliminary, no field validation. Governorate chart sums to 10,581, three fewer than headline; preserve both. Zero detected damaged hospitals does not establish absence of hospital damage, especially later. No incident-level responsibility established.",
+      "rights": "Maxar imagery copyright; link only."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1064",
+      "title": "António Guterres — Palestinian grievances and Hamas attacks",
+      "date": "2023-10-24",
+      "source": "UN Secretary-General",
+      "url": "https://unsco.unmissions.org/sites/default/files/sgs_remarks_to_the_security_council_on_the_middle_east_-_24_october_2023.pdf",
+      "classification": "Official English as-delivered transcript; audio alignment outstanding",
+      "quote": "the grievances of the Palestinian people cannot justify the appalling attacks by Hamas.",
+      "language": "English",
+      "summary": "Context: condemned the October 7 terrorist attacks, called for release of hostages and argued against collective punishment. October 25 clarification restated this distinction.",
+      "uncertainty": "PDF text retrieved; visual check failed. Statement is a political and legal position, not proof of each allegation."
+    },
+    {
+      "collection": "In Their Own Words",
+      "id": "QUOTE-1065",
+      "title": "Bob Rae — civilian lives",
+      "date": "2023-10-27",
+      "source": "UN General Assembly verbatim record",
+      "url": "https://digitallibrary.un.org/record/4037654/files/A_ES-10_PV.41-EN.pdf",
+      "classification": "Official English transcript",
+      "quote": "Any life lost is a tragedy. There is no hierarchy of death.",
+      "language": "English",
+      "summary": "Canada’s representative introduced an amendment specifically condemning Hamas and hostage-taking, while supporting humanitarian relief for Palestinians.",
+      "uncertainty": "PDF text checked; screenshot and recording alignment not established."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-980",
+      "title": "Hostage’s parents plead for UN to help free those held by Hamas",
+      "date": "2023-10-23",
+      "publication_date": "2023-10-23",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=Bnabw9asNkY",
+      "classification": "Original broadcaster interview catalogue",
+      "summary": "Interview with parents of Hersh Goldberg-Polin by Lester Holt.",
+      "duration": "Not verified",
+      "language": "English",
+      "rights": "Link only; rights unverified",
+      "uncertainty": "Catalogue checked; full playback and transcript not verified."
+    },
+    {
+      "collection": "Video & Audio Archive",
+      "id": "AV-981",
+      "title": "UN General Assembly adopts Gaza resolution calling for immediate & sustained humanitarian truce",
+      "date": "2023-10-27",
+      "publication_date": "2023-10-27",
+      "source": "United Nations official YouTube channel",
+      "url": "https://www.youtube.com/watch?v=W9wAZVTlAZM",
+      "classification": "Institutional audiovisual catalogue; edited coverage",
+      "summary": "October 27 vote and excerpts of explanations; compare official meeting record A/ES-10/PV.41.",
+      "duration": "Not verified",
+      "language": "English catalogue",
+      "rights": "Link only; reproduction rights not audited",
+      "uncertainty": "Not established as full recording; no playback or synchronization check."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1444",
+      "title": "October 24 Guterres remarks — context versus justification",
+      "date": "2023-10-24",
+      "classification": "Comparative transcript and attributed political criticism",
+      "url": "https://unsco.unmissions.org/sites/default/files/sgs_remarks_to_the_security_council_on_the_middle_east_-_24_october_2023.pdf",
+      "summary": "Guterres explicitly condemned Hamas terrorism and rejected justification based on Palestinian grievances while criticizing occupation and collective punishment. Israeli officials argued his contextual framing rationalized the attack; he rejected that reading on October 25.",
+      "support": "https://unsco.unmissions.org/en/news/secretary-generals-remarks-press-encounter-situation-middle-east",
+      "counterevidence": "https://www.foxnews.com/world/israeli-un-ambassador-demands-un-secretary-general-resign-shocking-speech",
+      "uncertainty": "Full text contradicts claim that he explicitly endorsed attacks; evaluation of framing or systematic institutional bias requires separate evidence."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1445",
+      "title": "UN October 27 vote — condemnation, release of captives and diplomatic objections",
+      "date": "2023-10-27",
+      "classification": "Documentary comparison of adopted text and rejected amendment",
+      "url": "https://digitallibrary.un.org/record/4025940?ln=en&v=pdf",
+      "summary": "Adopted resolution condemned terrorism generally, called for a humanitarian truce and unconditional release of illegally held civilians; did not name Hamas. Canada’s amendment explicitly naming Hamas failed 88–55–23 (61.5% of yes/no, below two-thirds). Final vote 120–14–45. Jamaica and Iraq subsequently reported intended affirmative votes. A UN guide reports 121–14–44; UN News reports 85 rather than 88 for amendment; official minutes control.",
+      "support": "https://digitallibrary.un.org/record/4037654/files/A_ES-10_PV.41-EN.pdf",
+      "counterevidence": "https://www.international.gc.ca/news-nouvelles/2023/2023-10-27-un-onu-statement.aspx?lang=eng ; https://www.un.org/unispal/en/document/general-assembly-adopts-gaza-resolution-calling-for-immediate-and-sustained-humanitarian-truce-news-item",
+      "uncertainty": "Votes do not independently establish motives or legal guilt. Distinguish nonbinding General Assembly recommendation from binding Security Council decisions."
+    },
+    {
+      "collection": "Building the Case...",
+      "id": "CASE-1446",
+      "title": "Rafah humanitarian access — truck entry versus adequate delivery",
+      "date": "2023-10-31",
+      "classification": "Comparison of institutional estimates; no independent distribution audit",
+      "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-25",
+      "summary": "OCHA recorded 20 trucks October 21, 14 October 22 and 217 cumulatively by October 31 including 59 that day. Fuel was excluded and Kerem Shalom remained closed. Arrival does not establish civilian receipt or nutritional adequacy; prewar all-goods imports differ from emergency aid.",
+      "support": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-15 ; https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-16",
+      "counterevidence": "Trucks vary in load and distribution constraints; volumes alone cannot settle questions of legal compliance or intentional deprivation.",
+      "uncertainty": "No independent manifests or household-level distribution data checked."
+    }
+  ]
+}
