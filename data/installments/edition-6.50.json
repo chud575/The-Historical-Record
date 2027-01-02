@@ -1,0 +1,256 @@
+{
+  "edition": "6.50",
+  "predecessor": "6.49",
+  "period": "May–June 2023",
+  "records": [
+    {
+      "id": "E650-001",
+      "event_date": "2023-05-09",
+      "publication_date": "2023-05-09",
+      "source": "ABC News",
+      "kind": "Video catalogue",
+      "title": "Israeli airstrikes in Gaza leave 13 Palestinians dead, including 4 children",
+      "summary": "ABC reported the opening of the May escalation and attributed accounts to Israel and Palestinian Islamic Jihad.",
+      "url": "https://abcnews.com/video/99196134/",
+      "notes": "Original catalogue headline preserved; not a final casualty assessment. Playback and duration unverified.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-002",
+      "event_date": "2023-05-13",
+      "publication_date": "2023-05-13",
+      "source": "Associated Press / VOA",
+      "kind": "News article",
+      "title": "Islamic Jihad Leader Says Cease-Fire Reached with Israel",
+      "summary": "AP reported an Egyptian-mediated ceasefire after five days of fighting.",
+      "url": "https://www.voanews.com/a/islamic-jihad-leader-says-cease-fire-reached-with-israel-/7092129.html",
+      "notes": "Contemporary preliminary reporting; compare OCHA May 15 reference date.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-003",
+      "event_date": "2023-05-16",
+      "publication_date": "2023-05-16",
+      "source": "Shelter Cluster Palestine / UNISPAL",
+      "kind": "Infographic catalogue",
+      "title": "Gaza Escalation Dashboard 09-13 May 2023 – Shelter Cluster Infographic",
+      "summary": "Preliminary shelter assessment reports housing damage and displacement by region.",
+      "url": "https://www.un.org/unispal/document/gaza-escalation-dashboard-09-13-may-2023-shelter-cluster-infographic/",
+      "notes": "Reporting interval May 9–13; updated May 16. PDF mirror extracted, screenshot failed.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-004",
+      "event_date": "2023-05-18",
+      "publication_date": "2023-05-18",
+      "source": "NBC News",
+      "kind": "Video catalogue",
+      "title": "'Jerusalem is ours forever': Israeli cabinet member joins nationalist Flag March",
+      "summary": "NBC catalogue describes Ben-Gvir participating in the Jerusalem Day march.",
+      "url": "https://www.youtube.com/watch?v=Z9phmgSKWo8",
+      "notes": "Headline is an attributed translated remark, not an independently verified sovereignty claim. Playback unverified.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-005",
+      "event_date": "2023-05-24",
+      "publication_date": "2023-05-24",
+      "source": "United Nations",
+      "kind": "Webcast catalogue",
+      "title": "Briefing by Special Coordinator Wennesland to the UN Security Council (S/PV.9328)",
+      "summary": "The meeting included UN and Gisha briefings regarding humanitarian and security developments.",
+      "url": "https://www.un.org/unispal/en/document/briefing-by-special-coordinator-wennesland-to-the-un-security-council-s-pv-9328",
+      "notes": "Verbatim record catalogue cross-check: https://digitallibrary.un.org/record/4012413?ln=en ; recording not played.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-006",
+      "event_date": "2023-06-13",
+      "publication_date": "2023-06-13",
+      "source": "Amnesty International",
+      "kind": "Investigative report",
+      "title": "ISRAEL/OPT: INVESTIGATE POSSIBLE WAR CRIMES DURING ISRAEL’S MILITARY OFFENSIVE ON GAZA IN MAY 2023",
+      "summary": "Amnesty called for investigations of Israeli strikes and Palestinian armed-group attacks; it documented harm to civilians on both sides.",
+      "url": "https://www.amnesty.org/en/documents/mde15/6848/2023/en/",
+      "notes": "Report allegations and findings are not judicial determinations; full case files not reviewed.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-007",
+      "event_date": "2023-06-14",
+      "publication_date": "2023-06-14",
+      "source": "Palestinian President’s Office",
+      "kind": "Official statement",
+      "title": "President Abbas, Chinese counterpart Xi agree on establishment of Palestine-China strategic partnership",
+      "summary": "The Palestinian presidency announced a strategic partnership following talks in Beijing.",
+      "url": "https://president.ps/Eng/NewsPage/490769",
+      "notes": "Official English account of diplomatic commitments; implementation not established.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-008",
+      "event_date": "2023-02-26",
+      "publication_date": "2023-06-15",
+      "source": "CNN / WRAL",
+      "kind": "Retrospective investigation",
+      "title": "Israel’s military called the settler attack on this Palestinian town a ‘pogrom.’ Videos show soldiers did little to stop it",
+      "summary": "CNN investigated the February Huwara violence and military response, published in June.",
+      "url": "https://www.wral.com/archive/20910989/",
+      "notes": "WRAL publication June 15; KTVZ syndication June 14 local time. Direct CNN domain blocked. Video evidence not independently audited.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-009",
+      "event_date": "2023-06-18",
+      "publication_date": "2023-06-18",
+      "source": "Israeli Prime Minister’s Office",
+      "kind": "Government decision",
+      "title": "הליכי התכנון והבנייה ביהודה ושומרון - תיקון החלטת ממשלה",
+      "summary": "Decision 657 amended settlement planning procedures and reassigned specified powers during the 37th government while an additional defense ministry minister serves.",
+      "url": "https://www.gov.il/he/pages/dec657-2023",
+      "notes": "Indexed Hebrew official text checked; direct open returned no readable lines. Not a declaration of sovereignty.",
+      "language": "Hebrew",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-010",
+      "event_date": "2023-06-21",
+      "publication_date": "2023-06-21",
+      "source": "Associated Press / CBS News",
+      "kind": "News article",
+      "title": "Israeli settlers rampage through Palestinian town as violence escalates in occupied West Bank",
+      "summary": "AP documented settler violence in Turmus Ayya after an attack against Israelis the previous day.",
+      "url": "https://www.cbsnews.com/news/israel-settlement-attack-eli-west-bank-settlers-storm-palestinian-town/?ftag=CNM-00-10aab4i",
+      "notes": "Residents and officials attributed claims; no independent individual liability finding.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    },
+    {
+      "id": "E650-011",
+      "event_date": "2023-06-27",
+      "publication_date": "2023-06-27",
+      "source": "United Nations",
+      "kind": "Press release",
+      "title": "Middle East Special Coordinator Says Choice Is Clear: “Continue Along Downward Spiral or Turn Towards Constructive Dialogue”",
+      "summary": "Security Council meeting 9361 addressed intensifying West Bank violence and settlement expansion.",
+      "url": "https://www.un.org/unispal/en/document/middle-east-special-coordinator-says-choice-is-clear-continue-along-downward-spiral-or-turn-towards-constructive-dialogue-press-release",
+      "notes": "Press release is not a verbatim transcript.",
+      "language": "English",
+      "status": "Indexed source text and date checked; underlying evidence not independently audited"
+    }
+  ],
+  "collections": {
+    "The Land Through Time": [
+      {
+        "id": "MAP-663",
+        "title": "Gaza Escalation – May 2023 Dashboard",
+        "period": "2023-05-09 to 2023-05-13",
+        "created": "Updated 2023-05-16",
+        "source": "Shelter Cluster Palestine / UNISPAL; ECOI PDF mirror",
+        "url": "https://www.un.org/unispal/document/gaza-escalation-dashboard-09-13-may-2023-shelter-cluster-infographic/",
+        "classification": "Contemporary thematic humanitarian infographic; extracted PDF data checked, screenshot failed",
+        "summary": "Five regional categories; 2,943 housing units damaged or destroyed, 1,132 internally displaced people; preliminary estimates, not final counts.",
+        "uncertainty": "PDF mirror https://www.ecoi.net/en/file/local/2092045/Gaza%20escalation%20May%202023%20dashboard-%20SC.pdf#page=1 ; original UN PDF inaccessible and mirror screenshot failed. Not a sovereign boundary or cadastral map; GIS and methodology unverified.",
+        "rights": "Link only; reproduction rights unverified"
+      }
+    ],
+    "In Their Own Words": [
+      {
+        "id": "QUOTE-1053",
+        "title": "Tor Wennesland — de-escalation",
+        "date": "2023-05-24",
+        "source": "UNSCO",
+        "url": "https://unsco.unmissions.org/en/node/14287",
+        "classification": "Indexed official English transcript marked as delivered; full recording alignment pending",
+        "quote": "There is no time to spare",
+        "language": "English",
+        "summary": "Warning about urgent humanitarian financing and political action, not a prediction of specific later events.",
+        "uncertainty": "Corroborated by UN News https://un.dk/no-time-to-spare-israel-palestine-ceasefire-holds-but-hunger-tensions-mount/ ; direct transcript open failed."
+      },
+      {
+        "id": "QUOTE-1054",
+        "title": "Israeli cabinet decision 657 — reassignment of powers",
+        "date": "2023-06-18",
+        "source": "Israeli Prime Minister’s Office",
+        "url": "https://www.gov.il/he/pages/dec657-2023",
+        "classification": "Indexed original Hebrew government decision; written text, not oral speech",
+        "quote": "משר הביטחון לשר הנוסף במשרד הביטחון",
+        "language": "Hebrew; English translation: from the minister of defense to the additional minister in the Ministry of Defense",
+        "summary": "Excerpt from clause 2; limited to specified powers under decision 150 during the 37th government and while the additional minister serves.",
+        "uncertainty": "Direct page open returned no readable text; underlying signed secretariat version not obtained."
+      }
+    ],
+    "Video & Audio Archive": [
+      {
+        "id": "AV-972",
+        "title": "Briefing by Special Coordinator Wennesland to the UN Security Council (S/PV.9328)",
+        "date": "2023-05-24",
+        "publication_date": "2023-05-24 (catalogue)",
+        "source": "United Nations Security Council / UNISPAL",
+        "url": "https://www.un.org/unispal/en/document/briefing-by-special-coordinator-wennesland-to-the-un-security-council-s-pv-9328",
+        "classification": "Institutional webcast catalogue with companion verbatim record",
+        "summary": "Briefing by Tor Wennesland and Gisha executive director Tania Hary.",
+        "language": "Original and interpretation tracks not verified",
+        "duration": "Unverified",
+        "uncertainty": "Full playback, upload timestamp, duration, transcript alignment pending. Record catalogue https://digitallibrary.un.org/record/4012413?ln=en .",
+        "rights": "Link only; reproduction rights unverified"
+      }
+    ],
+    "Building the Case...": [
+      {
+        "id": "CASE-1432",
+        "title": "May Gaza escalation — military objectives versus civilian protection",
+        "date": "2023-06-13",
+        "classification": "Comparative legal evidence; not a judicial determination",
+        "url": "https://www.amnesty.org/en/documents/mde15/6848/2023/en/",
+        "summary": "Israeli authorities asserted military objectives; Amnesty documented possible violations by Israeli forces and Palestinian armed groups. The existence of a military objective does not independently establish proportionality or sufficient precautions; indiscriminate attacks on civilians are unlawful regardless of perpetrator.",
+        "support": "https://www.ochaopt.org/content/flash-update-5-15-may-2023",
+        "counterevidence": "https://unsco.unmissions.org/en/node/14287",
+        "uncertainty": "Target-specific evidence, operational records and complete legal case files not independently audited. Preliminary OCHA classifications may change."
+      },
+      {
+        "id": "CASE-1433",
+        "title": "June settlement planning decision — administrative authority versus sovereignty",
+        "date": "2023-06-18",
+        "classification": "Comparative administrative and international legal assessment",
+        "url": "https://www.gov.il/he/pages/dec657-2023",
+        "summary": "Decision 657 amended prior procedures and moved specified powers to the additional minister in the Defense Ministry for the stated period. UN officials warned accelerated planning would undermine a two-state solution. Administrative authority does not itself settle sovereign title or individual ownership; claims of de facto annexation require examination of practice as well as text.",
+        "support": "https://www.gov.il/en/pages/the-israeli-palestinian-interim-agreement-annex-iii",
+        "counterevidence": "https://www.un.org/unispal/wp-content/uploads/2023/06/UNSCOSTATE_190523.pdf",
+        "uncertainty": "Original signed decision, prior decision 150, planning files, implementation and legal analysis pending."
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "id": "I17-021",
+      "finding": "OCHA webpage displayed 16 May 2023; report reference is 15 May; UN mirror lists publication 15 May. Preserve both catalogue dates separately.",
+      "url": "https://www.ochaopt.org/content/flash-update-5-15-may-2023"
+    },
+    {
+      "id": "I412-001",
+      "finding": "CNN headline says 87-day hunger strike; UN May 24 briefing says 86 days. Preserve source-specific counts; start-time convention unresolved.",
+      "url": "https://unsco.unmissions.org/en/node/14287"
+    },
+    {
+      "id": "I17-019",
+      "finding": "Fox AMP metadata reverified (May 14 publication, May 17 update); not a new record.",
+      "url": "https://www.foxnews.com/world/palestinian-militants-fire-rocket-israel-just-hours-agreeing-cease-fire.amp"
+    },
+    {
+      "finding": "CNN February event investigation published June 14/15 is explicitly retrospective and kept at event date. No direct CNN publisher access."
+    },
+    {
+      "finding": "Shelter Cluster PDF screenshot failed; map catalogue and extracted data checked, no visual authentication claimed."
+    }
+  ],
+  "duplicate_candidates_skipped": []
+}
