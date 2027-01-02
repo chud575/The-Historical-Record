@@ -1,0 +1,84 @@
+{
+  "edition": "6.46",
+  "items": [
+    {
+      "id": "MAP-662",
+      "title": "Israel–Lebanon 2022 maritime boundary — coordinate reconstruction",
+      "period": "2022-10-27",
+      "created": "2027-01-02 reconstruction from 2022 submissions",
+      "publication_date": "2023 (UN Bulletin 110 reproduction)",
+      "source": "UN Division for Ocean Affairs and the Law of the Sea; Israeli government draft",
+      "url": "https://www.un.org/depts/los/doalos_publications/LOSBulletins/bulletinpdf/LOSBulletin110EngWebRev.pdf#page=18",
+      "classification": "Modern coordinate reconstruction, not contemporary chart or cadastral map",
+      "summary": "Four matching WGS84 positions define the agreed offshore line; near-shore segment and land boundary remain undelimited under section 1B. See companion GeoJSON; vertices represent legal geodesic segments, not a navigation chart.",
+      "uncertainty": "Draft page 2 screenshot verified; UN Bulletin screenshot failed but text tables match. No hydrographic, GIS or coast-line verification. See MAP-420 for retrospective CRS map.",
+      "rights": "Original reconstruction of factual coordinates; underlying documents linked, no facsimile reproduced.",
+      "collection": "The Land Through Time"
+    },
+    {
+      "id": "QUOTE-1047",
+      "title": "Israeli military — final Abu Akleh investigation (Hebrew)",
+      "date": "2022-09-05",
+      "source": "IDF",
+      "url": "https://www.idf.il/76056/",
+      "classification": "Official Hebrew written institutional conclusion",
+      "quote": "סבירות גבוהה יותר היא כי נפגעה בשוגג מירי צה״ל",
+      "language": "Hebrew original; translation: It is more likely that she was accidentally hit by IDF fire.",
+      "summary": "The military assessed accidental Israeli fire as more probable but retained an alternative explanation.",
+      "uncertainty": "Attributed investigation, not independent proof of intent or exoneration.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "QUOTE-1048",
+      "title": "Saudi Press Agency — Palestinian reconciliation election provision",
+      "date": "2022-10-13",
+      "source": "Saudi Press Agency",
+      "url": "https://www.spa.gov.sa/2392259",
+      "classification": "Arabic contemporary report of declaration; not signed original",
+      "quote": "في فترة أقصاها عام من تاريخ التوقيع على هذا الإعلان",
+      "language": "Arabic; translation: within a maximum period of one year from the signing of this declaration.",
+      "summary": "Reported deadline for presidential and legislative elections; UN and CNN corroborate the commitment.",
+      "uncertainty": "Original signed declaration and implementation audit pending; SPA refers to 13 factions for the particular provision while UN reports 14 signatories overall.",
+      "collection": "In Their Own Words"
+    },
+    {
+      "id": "AV-969",
+      "title": "EU-Israel Association Council - October 2022",
+      "date": "2022-10-03",
+      "publication_date": "2022-10-03 (catalogue)",
+      "source": "Council of the European Union",
+      "url": "https://newsroom.consilium.europa.eu/events/20221003-eu-israel-association-council-october-2022",
+      "classification": "Official audiovisual event catalogue; multiple clips",
+      "summary": "Includes informal exchange parts 1 and 2, Borrell–Lapid videoconference, and Borrell–Stern meeting. Not verified as complete council recording.",
+      "duration": "Unverified",
+      "language": "Catalogue English; recording languages unverified",
+      "rights": "Link only; clip-specific terms pending",
+      "uncertainty": "No full playback, exact duration or transcript synchronization.",
+      "collection": "Video & Audio Archive"
+    },
+    {
+      "id": "CASE-1425",
+      "title": "Gaza movement — easing versus continuing restrictions",
+      "date": "2022-09-30",
+      "classification": "Comparative access data, retrospective report",
+      "url": "https://www.ochaopt.org/content/movement-and-out-gaza-update-covering-september-2022",
+      "summary": "OCHA reports 43,360 exits via Israel in September, highest since 2005, versus about 9% of the 2000 monthly average. Work-related permits rose from 15,500 to 17,000. Repeated exits are not unique people. Restrictions at Egyptian crossing also affect access.",
+      "support": "https://www.un.org/unispal/wp-content/uploads/2022/10/OCHAGAZAMMSEPT22_171022.pdf#page=1",
+      "counterevidence": "https://www.timesofisrael.com/idf-announces-closures-on-west-bank-gaza-crossings-during-upcoming-holidays/",
+      "uncertainty": "Report publication October 17. Security rationales and necessity of individual restrictions require separate verification; charts not visually authenticated.",
+      "collection": "Building the Case..."
+    },
+    {
+      "id": "CASE-1426",
+      "title": "Israel–Lebanon offshore agreement — coordinate-based delimitation versus land sovereignty",
+      "date": "2022-10-27",
+      "classification": "Primary-document comparison; extends CASE-844",
+      "url": "https://www.gov.il/BlobFolder/reports/seder_gov121022/he/Seder_Gov_Oct%2010%202022%20Maritime%20Deal%20no%20watermarks.pdf#page=2",
+      "summary": "Government draft section 1B expressly leaves landward segment undelimited; matching coordinates submitted by both states and reproduced in UN Bulletin 110. UN register dates entry into force October 27, registration December 22. Agreement does not settle land sovereignty, Palestinian borders, or diplomatic normalization.",
+      "support": "https://www.un.org/depts/los/doalos_publications/LOSBulletins/bulletinpdf/LOSBulletin110EngWebRev.pdf#page=18",
+      "counterevidence": "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/STATEFILES/ISR.htm",
+      "uncertainty": "Draft visual check is not inspection of signed letters; resource implementation and hydrographic validation remain pending.",
+      "collection": "Building the Case..."
+    }
+  ]
+}
